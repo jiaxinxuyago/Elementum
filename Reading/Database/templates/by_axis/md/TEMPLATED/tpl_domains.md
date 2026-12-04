@@ -19,48 +19,57 @@
 | `domain_gaps.Wealth.month` | Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on. |
 | `domain_gaps.Wealth.day` | From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches. |
 | `domain_gaps.Wealth.hour` | In your Late Chapter, you measure money by what it lets you do this year, the bills met and a good week shared with the people after you. |
-| `domain_gaps.Family.month` | From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings. |
+| `domain_gaps.Family.month` | From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others. |
 | `domain_gaps.Family.day` | From your mid-thirties you run family life on the habits your earlier years built, bringing them into whatever home you make. |
-| `domain_gaps.Family.hour` | In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close. |
+| `domain_gaps.Family.hour` | In your Late Chapter, you meet your family through the younger ones in it and gather close the people who matter most to you. |
 | `domain_gaps.Health.month` | From sixteen you run your body on the reserve your childhood gave you, because work and study come first. |
-| `domain_gaps.Health.day` | From your mid-thirties you stay well on habits formed long before, drawing on the strength each decade brings to your home and your days. |
-| `domain_gaps.Health.hour` | In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape. |
-| `domain_gaps.Career.month` | From sixteen you take work as it comes through study, friends and family, and each decade turns the jobs of the moment into a direction. |
-| `domain_gaps.Career.day` | From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match. |
-| `domain_gaps.Career.hour` | In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you. |
-| `domain_gaps.Social.month` | Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free. |
-| `domain_gaps.Social.day` | From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings. |
-| `domain_gaps.Social.hour` | In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle. |
+| `domain_gaps.Health.day` | From your mid-thirties you lean on habits formed long before, keeping your strength through busy days and full weeks. |
+| `domain_gaps.Health.hour` | In your Late Chapter, you take your energy from the life you are in, and the people after you give your days their shape. |
+| `domain_gaps.Career.month` | From sixteen you take work as it comes through study, friends and family, turning the jobs of the moment into a direction of your own. |
+| `domain_gaps.Career.day` | From your mid-thirties you fit work around the life you have chosen, setting your ambitions to match it. |
+| `domain_gaps.Career.hour` | In your Late Chapter, you put your work into the people after you and the hours that are yours, choosing each year what is worth your effort. |
+| `domain_gaps.Social.month` | Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings the week leaves free. |
+| `domain_gaps.Social.day` | From your mid-thirties you see your friends by plan more than by chance, guarding the evenings you set aside for them. |
+| `domain_gaps.Social.hour` | In your Late Chapter, you keep company with the younger ones around you and the friends who have lasted, adding new faces as your life changes. |
 | `domain_gaps.Mind.month` | Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions. |
 | `domain_gaps.Mind.day` | From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn. |
-| `domain_gaps.Mind.hour` | In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention. |
+| `domain_gaps.Mind.hour` | In your Late Chapter, you turn your curiosity to practical things and to the people after you, following whatever holds your attention that year. |
 | `domain_gaps.Growth.month` | Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach. |
-| `domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, the work and the home, while each decade sets the pace of change. |
-| `domain_gaps.Growth.hour` | In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns. |
-| `domain_unruled.Health` | Your health has no single character of its own, and you feel each decade in your body sooner than most do. You feel well for some stretches and worn for others, noticing the change as one decade gives way to the next. |
-| `domain_unruled.Wealth` | Your money answers to each decade, and you trust one good year less than most people do. You read the turn before anyone around you does, because some decades bring it in and others draw it out. |
-| `domain_unruled.Mind` | Your thinking takes its colour from each decade, studious in one and restless or practical in another. You notice the change in what you read before you notice it in yourself. |
-| `domain_unruled.Growth` | Your growth moves at the speed of the decade you are in. You change fast in some decades and stand still in others, and only once one ends do you see which kind it was. |
-| `domain_unruled.Social` | Your friendships follow no fixed pattern of their own. You have crowded years and quiet ones, and the change arrives with the decade more than with any choice you make. |
-| `domain_unruled_headline.Wealth` | Your money rises and falls with each decade. |
-| `domain_unruled_headline.Health` | Your health moves with the decade you are in. |
-| `domain_unruled_headline.Mind` | Your thinking changes character with each decade. |
-| `domain_unruled_headline.Growth` | Your growth keeps the pace of each decade. |
-| `domain_unruled_headline.Social` | Your circle widens and thins with the decades. |
-| `domain_waiting.Wealth` | The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course. |
-| `domain_waiting.Health` | Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time. |
-| `domain_waiting.Career` | Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time. |
-| `domain_waiting.Family` | The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others. |
-| `domain_waiting.Social` | Your friendships get their own character later in life, and for now each decade sets the course. You make friends by the decade, adding to your circle as each one turns. |
-| `domain_waiting.Mind` | Your mind has its own character still to come, and for now each decade sets what you think about. You follow the questions your present years raise, one subject at a time. |
-| `domain_waiting.Growth` | Your growth meets its own character later, and for now each decade sets the pace. You grow in step with the years you are in, changing when they ask it of you. |
-| `domain_waiting_headline.Wealth` | Your money finds its own character later in life. |
-| `domain_waiting_headline.Health` | Your health answers to each decade for now. |
-| `domain_waiting_headline.Career` | Your career takes its course from the decades for now. |
-| `domain_waiting_headline.Family` | Your family life waits on a later chapter. |
-| `domain_waiting_headline.Social` | Your friendships find their own character in time. |
-| `domain_waiting_headline.Mind` | Your mind follows each decade until its own character arrives. |
-| `domain_waiting_headline.Growth` | Your growth keeps time with the decades for now. |
+| `domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets. |
+| `domain_gaps.Growth.hour` | In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you. |
+| `domain_unruled.Health` | You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it. |
+| `domain_unruled.Wealth` | Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does. |
+| `domain_unruled.Mind` | Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself. |
+| `domain_unruled.Growth` | You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends. |
+| `domain_unruled.Social` | Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come. |
+| `domain_unruled_headline.Wealth` | Your money rises and falls with the years. |
+| `domain_unruled_headline.Health` | Your body keeps its own calendar. |
+| `domain_unruled_headline.Mind` | Your thinking changes colour with the years. |
+| `domain_unruled_headline.Growth` | Your growth keeps its own time. |
+| `domain_unruled_headline.Social` | Your friendships come in seasons. |
+| `domain_waiting.Wealth` | You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it. |
+| `domain_waiting.Health` | You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it. |
+| `domain_waiting.Career` | You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time. |
+| `domain_waiting.Family` | You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course. |
+| `domain_waiting.Social` | You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change. |
+| `domain_waiting.Mind` | You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed. |
+| `domain_waiting.Growth` | You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years. |
+| `domain_waiting_headline.Wealth` | Your money moves in step with your days. |
+| `domain_waiting_headline.Health` | Your body tells you early when things change. |
+| `domain_waiting_headline.Career` | You build your working direction as you go. |
+| `domain_waiting_headline.Family` | You stay close to family in your own way. |
+| `domain_waiting_headline.Social` | Your circle grows with your life. |
+| `domain_waiting_headline.Mind` | Your mind follows the questions in front of you. |
+| `domain_waiting_headline.Growth` | Your growth keeps pace with your life. |
+| `domain_note.ahead.Wealth` | From here your money follows the life you are living, and you shape it with the choices you make. |
+| `domain_note.ahead.Family` | From here you shape your family ties by how you show up for them. |
+| `domain_note.ahead.Career` | From here your work goes where your own choices take it. |
+| `domain_note.ahead.Social` | From here your circle follows the life you lead. |
+| `domain_note.ahead.Mind` | From here your mind follows the questions your life puts to you. |
+| `domain_note.ahead.Growth` | From here you grow through the choices you make, one year at a time. |
+| `domain_note.ahead.Health` | From here your body follows the habits you keep. |
+| `domain_note.love.before35` | What you look for in love is already part of you, and it grows clearer with the years. |
+| `domain_note.love.from35` | What you look for in love holds steady through the years. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -132,3 +141,40 @@
 | `retired_2026-12-03_beta1_batch.domain_gaps.Growth.month` | Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you. |
 | `retired_2026-12-03_beta1_batch.domain_gaps.Mind.day` | From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you. |
 | `retired_2026-12-03_beta1_batch.domain_unruled.Health` | Each decade moves your health more than any single habit of yours. You feel well for some stretches of years and worn for others, with each turn arriving as one decade gives way to the next. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Social.day` | From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Career.day` | From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting.Career` | Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting.Family` | The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting.Growth` | Your growth meets its own character later, and for now each decade sets the pace. You grow in step with the years you are in, changing when they ask it of you. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting.Health` | Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting.Mind` | Your mind has its own character still to come, and for now each decade sets what you think about. You follow the questions your present years raise, one subject at a time. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting.Social` | Your friendships get their own character later in life, and for now each decade sets the course. You make friends by the decade, adding to your circle as each one turns. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting.Wealth` | The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting_headline.Career` | Your career takes its course from the decades for now. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting_headline.Family` | Your family life waits on a later chapter. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting_headline.Growth` | Your growth keeps time with the decades for now. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting_headline.Health` | Your health answers to each decade for now. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting_headline.Mind` | Your mind follows each decade until its own character arrives. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting_headline.Social` | Your friendships find their own character in time. |
+| `retired_2026-12-04_beta1_rescore.domain_waiting_headline.Wealth` | Your money finds its own character later in life. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled.Growth` | Your growth moves at the speed of the decade you are in. You change fast in some decades and stand still in others, and only once one ends do you see which kind it was. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled.Health` | Your health has no single character of its own, and you feel each decade in your body sooner than most do. You feel well for some stretches and worn for others, noticing the change as one decade gives way to the next. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled.Mind` | Your thinking takes its colour from each decade, studious in one and restless or practical in another. You notice the change in what you read before you notice it in yourself. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled.Social` | Your friendships follow no fixed pattern of their own. You have crowded years and quiet ones, and the change arrives with the decade more than with any choice you make. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled.Wealth` | Your money answers to each decade, and you trust one good year less than most people do. You read the turn before anyone around you does, because some decades bring it in and others draw it out. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled_headline.Growth` | Your growth keeps the pace of each decade. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled_headline.Health` | Your health moves with the decade you are in. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled_headline.Mind` | Your thinking changes character with each decade. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled_headline.Social` | Your circle widens and thins with the decades. |
+| `retired_2026-12-04_beta1_rescore.domain_unruled_headline.Wealth` | Your money rises and falls with each decade. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Career.hour` | In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Career.month` | From sixteen you take work as it comes through study, friends and family, and each decade turns the jobs of the moment into a direction. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Family.hour` | In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Family.month` | From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, the work and the home, while each decade sets the pace of change. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Growth.hour` | In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Health.day` | From your mid-thirties you stay well on habits formed long before, drawing on the strength each decade brings to your home and your days. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Health.hour` | In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Mind.hour` | In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Social.hour` | In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle. |
+| `retired_2026-12-04_beta1_rescore.domain_gaps.Social.month` | Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free. |

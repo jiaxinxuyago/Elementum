@@ -20,11 +20,11 @@
       "Health"
     ],
     "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
-    "reading": "In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, so you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for everything before, and it becomes your one risk when you stop making plans.",
+    "reading": "In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, which is why you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for the years of effort behind you, and it becomes your one risk when you stop making plans.",
     "teaser": "You grow easier with age, and in later life you share the comfort you earned as freely as you enjoy it.",
     "domain_readings": {
       "Family": "As you grow older, chosen family counts as fully as blood for you. Your kitchen stays the family’s true address. You keep hosting past the point that seems sensible, and the people at your table are the ones who look after you in turn.",
-      "Health": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, and you recover as soon as it returns."
+      "Health": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, recovering as soon as it returns."
     },
     "life_chapter": null,
     "relations": "Your people in later life are old friends, neighbours who drop in and the younger ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them.",
@@ -40,8 +40,8 @@
         "ahead": "Through your Late Chapter you cook for the pleasure of it, and the people after you stay at your table longer each year. You make no fuss over any of it, and you keep a place ready for whoever turns up."
       },
       "Health": {
-        "headline": "You stay well by enjoying your days.",
-        "recognition": "You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. You rest easily, and you let a good week of it stretch into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week.",
+        "headline": "Enjoying your days keeps your body strong.",
+        "recognition": "You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. You rest easily, and you let a good week of it stretch into a slow month before you notice. A forced regime wears you out faster than an idle week, and you keep going on pleasure instead.",
         "lived": "In your Late Chapter your sleep has deepened and your appetite has steadied, and you have enjoyed your food more than ever. Because time alone leaves you flat, you have made a habit of filling the house with guests.",
         "ahead": "Through your Late Chapter you settle your body into an easy rhythm of long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did."
       }
@@ -114,6 +114,12 @@
         "domain_climb.Health.headline": "Your body grows easier to live in each decade.",
         "domain_climb.Family.ahead": "Through your Late Chapter you cook for the pleasure of it, and the people after you stay at your table longer each year. Your kitchen becomes the thing they miss most when they are away, because you make no fuss over any of it.",
         "domain_readings.Family": "As you grow older, whoever you feed becomes kin, and chosen family counts as fully as blood. Your kitchen stays the family’s true address. You keep hosting past the point that seems sensible, and the people you feed are the ones who look after you in turn."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_climb.Health.headline": "You stay well by enjoying your days.",
+        "domain_climb.Health.recognition": "You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. You rest easily, and you let a good week of it stretch into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week.",
+        "domain_readings.Health": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, and you recover as soon as it returns.",
+        "reading": "In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, so you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for everything before, and it becomes your one risk when you stop making plans."
       }
     }
   },
@@ -406,6 +412,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-015 (DOM-491); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Health.headline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-125)"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-126)"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-297)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-359)"
     }
   ]
 }

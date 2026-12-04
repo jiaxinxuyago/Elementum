@@ -20,11 +20,11 @@
       "Career"
     ],
     "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
-    "reading": "Your early life carried pressure that others could see, a demanding home or a tough school or a name you had to defend. You were tested young and in public, and people learned to respect you early, with authority coming to you sooner than to your friends. That start made you hard to push around, and you still take the measure of every new group or job before you settle into it.",
+    "reading": "A demanding home, a tough school or a name you had to defend kept you in public view as a child. People learned to respect you early, and authority came to you sooner than to your friends. That made you hard to push around, and you take the measure of every new group or job before you settle into it.",
     "teaser": "You carried real pressure from the start, and it forged you early. You still draw on it in every hard test you take on.",
     "domain_readings": {
       "Social": "You sort the people in your life by respect, and they either match your intensity or orbit around it. You walked into each group as a force and learned diplomacy later, if you learned it at all. You stay honest with friends who push back, because unopposed you forget how heavy your authority is.",
-      "Career": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick, and you choose one worth wearing it for."
+      "Career": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick and choose one worth wearing it for."
     },
     "life_chapter": null,
     "relations": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory of those years. The strength you now lead with came from them, however rough their forge was.",
@@ -104,6 +104,10 @@
         "domain_readings.Career": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick, so you do best in one worth wearing it for.",
         "domain_readings.Social": "You sort the people in your life by respect, and they either match your intensity or orbit around it, and both suit you. You walked into each group as a force and learned diplomacy later, if you learned it at all. You stay honest when two peers push back, because without friction you forget how heavy your authority is.",
         "turn_friction": "When your armour stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "Your early life carried pressure that others could see, a demanding home or a tough school or a name you had to defend. You were tested young and in public, and people learned to respect you early, with authority coming to you sooner than to your friends. That start made you hard to push around, and you still take the measure of every new group or job before you settle into it.",
+        "domain_readings.Career": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick, and you choose one worth wearing it for."
       }
     }
   },
@@ -385,6 +389,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-031 (DOM-500); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-149)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-292)"
     }
   ]
 }

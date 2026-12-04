@@ -33,9 +33,9 @@
 | `turn_catalyst` | A steady salary lets your instincts idle, and you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use. |
 | `turn_friction` | When you treat every season as hunting season, you count rest as a loss. Sit out one obvious opening on purpose, and notice that you came through fine. |
 | `shadow_line` | You gamble your own harvest once your nose for the next deal runs too hot, staking each win again until it is gone. |
-| `health_line` | Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones, and you rest through them poorly. |
+| `health_line` | Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones and rest through them poorly. |
 | `domain_climb.Career.headline` | You build a career by spotting openings first. |
-| `domain_climb.Career.recognition` | You are drawn to work where timing matters, buying and selling or finding things before others notice them. You read change early, and a job where nothing moves bores you until you leave it sooner than you planned. In any role you end up as the person who sees what is coming next. |
+| `domain_climb.Career.recognition` | You are drawn to work where timing matters, buying and selling or finding things before others notice them. You read change early, and a job where nothing moves bores you into leaving sooner than you planned. In any role you end up as the person who sees what is coming next. |
 | `domain_climb.Career.lived` | Since your late teens your best jobs have been the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you have widened your range of contacts, until a chance reaches you before anyone announces it. |
 | `domain_climb.Career.lived_past` | From your late teens to your mid-thirties your best jobs were the ones where you could spot a trend first, in trading or sales or putting the right people together. With every move you widened your range of contacts, until chances reached you before they were announced. |
 | `domain_climb.Wealth.headline` | Your money comes in strong seasons and quiet ones. |
@@ -82,3 +82,5 @@
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | When a steady salary lets your instincts idle, you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use. |
 | `retired_2026-12-03_beta1_batch.health_line` | Your energy runs in bright sprints and flat spells. You come back strongest when you treat the fallow weeks as part of the harvest and rest through them. |
 | `retired_2026-12-03_beta1_batch.relations` | You do best beside colleagues of the opposite temper, people patient enough to hold what you catch. You pick them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth. |
+| `retired_2026-12-04_beta1_rescore.health_line` | Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones, and you rest through them poorly. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Career.recognition` | You are drawn to work where timing matters, buying and selling or finding things before others notice them. You read change early, and a job where nothing moves bores you until you leave it sooner than you planned. In any role you end up as the person who sees what is coming next. |

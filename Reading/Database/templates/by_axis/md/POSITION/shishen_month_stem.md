@@ -35,7 +35,7 @@
 | `shadow_line` | You make pleasantness your whole method and stop making progress, loved in every meeting but absent from every decision. |
 | `health_line` | You work at the pace of your appetite, so your output and your hunger rise and fall together. When you skip meals and breaks, your work dips the same day. |
 | `domain_climb.Career.headline` | You earn most from the work you enjoy. |
-| `domain_climb.Career.recognition` | Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between. |
+| `domain_climb.Career.recognition` | Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You set your own pace and rest between pieces of work, whatever the schedule says. |
 | `domain_climb.Career.lived` | From your late teens on, a parent or a first boss has mistaken your ease for a lack of drive. You have answered each doubt with something finished, and a craft of your own has grown out of the jobs you enjoyed. |
 | `domain_climb.Career.lived_past` | From sixteen to your mid-thirties a parent or a first boss mistook your ease for a lack of drive. You answered each doubt with something finished, and a craft of your own grew out of the jobs you enjoyed. |
 | `domain_climb.Social.headline` | Your easy manner wins you friends at work. |
@@ -84,3 +84,4 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | If pleasantness becomes your whole method, you stop making progress and end up loved in every meeting but absent from every decision. |
 | `retired_2026-12-03_beta1_batch.turn_friction` | When work comes too easily, you drift between pleasant projects and finish few. Pick one project this month and see it through to the end. |
 | `retired_2026-12-03_beta1_batch.domain_readings.Career` | At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You do well where you make something whole, a design, a lesson or an event people enjoy. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Career.recognition` | Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between. |

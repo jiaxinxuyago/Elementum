@@ -26,10 +26,10 @@
     "domain_readings": {
       "Love": "In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay for someone who ranges widely, and you want them to know where home is.",
       "Social": "You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own. You set the dates and host on purpose, and your evenings work as a quiet engine that runs on invitations.",
-      "Wealth": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, and your love and your money end up in one pot."
+      "Wealth": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, until your affections and your money run together."
     },
     "life_chapter": null,
-    "relations": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it.",
+    "relations": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts the people around you bring, and you check each one kindly before you rely on it.",
     "turn_catalyst": "If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill.",
     "turn_friction": "You keep open house until every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans.",
     "shadow_line": "You bring your eye for openings home with you, and your charm turns into a trade that prices affection without a word said.",
@@ -37,9 +37,9 @@
     "domain_climb": {
       "Love": {
         "headline": "You fall for people who widen your life.",
-        "recognition": "In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and you lose interest within months in a partner who only offers closeness. You want someone who brings the world home and grow restless with anyone who shuts it out.",
+        "recognition": "In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and closeness on its own soon leaves you restless. You want someone who brings the world home, and anyone who shuts it out loses you.",
         "lived": "So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them.",
-        "ahead": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a move somewhere new. In these years you are drawn to a partner who keeps widening your life, and you give most to the one who keeps heading somewhere new with you.",
+        "ahead": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who widens your life, and you give most to the one who keeps heading somewhere new with you.",
         "lived_past": "From your mid-thirties to your late forties you were drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You learned in those years to tell the person from the life around them."
       },
       "Social": {
@@ -137,6 +137,12 @@
         "domain_climb.Love.ahead": "From your mid-thirties you let love and money move together. In these years you are drawn to a partner who brings an opening into your life and keeps heading somewhere new with you.",
         "domain_climb.Wealth.lived_past": "Between your mid-thirties and your late forties you earned the most from an opening someone close handed you, a job offer or a deal over dinner. You lost some of it the same way, on ventures you joined blind, yet the circle that brought you chances only widened.",
         "relations": "You meet this energy in a partner with reach and in your father’s side of the family, the relatives who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_readings.Wealth": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, and your love and your money end up in one pot.",
+        "relations": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it.",
+        "domain_climb.Love.recognition": "In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and you lose interest within months in a partner who only offers closeness. You want someone who brings the world home and grow restless with anyone who shuts it out.",
+        "domain_climb.Love.ahead": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a move somewhere new. In these years you are drawn to a partner who keeps widening your life, and you give most to the one who keeps heading somewhere new with you."
       }
     }
   },
@@ -566,6 +572,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-020 (DOM-493); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-014)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-015)"
+    },
+    {
+      "field": "domain_climb.Love.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-016)"
+    },
+    {
+      "field": "domain_climb.Love.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-340)"
     }
   ]
 }

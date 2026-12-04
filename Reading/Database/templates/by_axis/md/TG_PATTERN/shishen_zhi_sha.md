@@ -26,7 +26,7 @@
 | `reading` | Stress reaches you already half handled, which is rare. Deadlines that wear other people down turn into output in your hands, and you are at your calmest when the pressure is closest. You produce that composure, and it costs you energy. Protect the rest, the craft, and the small pleasures it comes from, and pressure keeps working for you. |
 | `fused_line` | You keep your ease right beside your pressure and hold firm against every strain that reaches you. |
 | `domain_lines.Career` | Underneath, you do your calmest work closest to pressure, because the deadlines that grind other people turn into steady output in your hands. |
-| `domain_lines.Health` | You find your protection in comfort, because good food and work with your hands turn pressure into something you can use. |
+| `domain_lines.Health` | You find your protection in comfort, because good food and work with your hands turn pressure into something useful to you. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -38,3 +38,4 @@
 | `retired_2026-10-21_section_audit.name_en` | The Artisan tames the General |
 | `retired_2026-11-14_rulings_round.domain_lines.Health` | Comfort is what protects you, because good food and work with your hands turn pressure into something you can use. |
 | `retired_2026-11-14_rulings_round.fused_line` | In you this runs close to the surface, and you turn pressure into calm almost as soon as it lands. |
+| `retired_2026-12-04_beta1_rescore.domain_lines.Health` | You find your protection in comfort, because good food and work with your hands turn pressure into something you can use. |

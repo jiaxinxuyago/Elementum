@@ -24,12 +24,12 @@
 | `slot_kind` | branch |
 | `domains` | Love · Health |
 | `defline` | The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure. |
-| `reading` | You are drawn to a partner whose will is as strong as yours, and a calm, easy match leaves you restless. You feel most alive under pressure, and you run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at home, where you give a partner your full force and want theirs back. |
+| `reading` | Pressure is how you know a bond is real, which is why a calm, easy match leaves you restless. You run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at close range, where you give your full force and want it back. |
 | `teaser` | Up close you want intensity, a partner with force and a home with some weather in it. You love best when that pressure points outward. |
-| `domain_readings.Love` | In love you respect a partner who says no to you, and you lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
+| `domain_readings.Love` | In love you respect a partner who says no to you and lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
 | `domain_readings.Health` | Your body carries every quarrel with someone you love, and a season of fighting lands in your sleep, your shoulders and your appetite. When you make up before midnight, your strength holds, and the tension leaves you before it settles in. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | A partner who suits you brings force of their own, an authority that is unimpressed by yours. With a partner like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole. |
+| `relations` | A partner who suits you brings force of their own, an authority that is unimpressed by yours. With someone like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole. |
 | `turn_catalyst` | You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions. |
 | `turn_friction` | When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move. |
 | `shadow_line` | You take your appetite for a fight too far and turn home into a battlefield, winning arguments while your love loses ground. |
@@ -42,7 +42,7 @@
 | `domain_climb.Health.headline` | Your body grows strong under hard tests. |
 | `domain_climb.Health.recognition` | You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. You meet pressure by bracing against it, and a long strain close to home goes into your sleep before you admit it is there. You recover within days once the fight is over. |
 | `domain_climb.Health.lived` | Up to now you have held up on nerve through the stretches when home and work both tested you. You have left each test tougher and surer of where your limit sits. |
-| `domain_climb.Health.ahead` | From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. You are at your strongest in these years when the person closest to you pulls in your direction. |
+| `domain_climb.Health.ahead` | From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. In these years you notice at once whether the people closest to you pull with you or against you. |
 | `domain_climb.Health.lived_past` | Between your mid-thirties and your late forties you held up on nerve through the stretches when home and work both tested you. You left each test tougher and surer of where your limit sat. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -101,3 +101,7 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | When your appetite for a fight goes too far, you turn home into a battlefield and fight to win arguments while your love loses ground. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | If you hold your intensity in at home, you let passion with a partner fade into politeness. Start a shared project this season, because your love runs on missions. |
 | `retired_2026-12-03_beta1_batch.relations` | A partner who suits you brings force of their own, an authority that is unimpressed by yours. You work best as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole. |
+| `retired_2026-12-04_beta1_rescore.reading` | You are drawn to a partner whose will is as strong as yours, and a calm, easy match leaves you restless. You feel most alive under pressure, and you run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at home, where you give a partner your full force and want theirs back. |
+| `retired_2026-12-04_beta1_rescore.relations` | A partner who suits you brings force of their own, an authority that is unimpressed by yours. With a partner like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Health.ahead` | From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. You are at your strongest in these years when the person closest to you pulls in your direction. |
+| `retired_2026-12-04_beta1_rescore.domain_readings.Love` | In love you respect a partner who says no to you, and you lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |

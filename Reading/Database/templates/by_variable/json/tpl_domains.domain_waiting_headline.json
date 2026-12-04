@@ -87,7 +87,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Career",
-          "text": "Your career takes its course from the decades for now."
+          "text": "You build your working direction as you go."
         }
       ]
     },
@@ -97,7 +97,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Wealth",
-          "text": "Your money finds its own character later in life."
+          "text": "Your money moves in step with your days."
         }
       ]
     },
@@ -111,7 +111,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Family",
-          "text": "Your family life waits on a later chapter."
+          "text": "You stay close to family in your own way."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Social",
-          "text": "Your friendships find their own character in time."
+          "text": "Your circle grows with your life."
         }
       ]
     },
@@ -131,7 +131,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Health",
-          "text": "Your health answers to each decade for now."
+          "text": "Your body tells you early when things change."
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Mind",
-          "text": "Your mind follows each decade until its own character arrives."
+          "text": "Your mind follows the questions in front of you."
         }
       ]
     },
@@ -151,7 +151,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Growth",
-          "text": "Your growth keeps time with the decades for now."
+          "text": "Your growth keeps pace with your life."
         }
       ]
     }

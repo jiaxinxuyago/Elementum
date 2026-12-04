@@ -33,7 +33,7 @@
         "id": "bijian_year_branch",
         "key": "比肩在年支",
         "canonical_name": "The Twin inside the Year Gate",
-        "value": "Some part of you grew up fast and private, learning to need very little. That toughness still holds, and you let people in only when you decide to."
+        "value": "Some part of you grew up fast and private, learning to need very little. That toughness still holds, and people get in only when you decide."
       },
       {
         "id": "bijian_month_stem",
@@ -63,7 +63,7 @@
         "id": "bijian_hour_branch",
         "key": "比肩在时支",
         "canonical_name": "The Twin inside the Hour Gate",
-        "value": "In later life you count on a few friends who turned into family. You treat that circle as a pension no market can touch, and you keep paying in."
+        "value": "In later life you count on a few friends who turned into family, and you give that small circle your best hours."
       },
       {
         "id": "jiecai_year_stem",
@@ -105,7 +105,7 @@
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "You pass your boldness on to those who follow you, and you enjoy it most when they turn it into ideas of their own."
+        "value": "In later life you pass your boldness on to those who follow you, and you enjoy it most when they turn it into ideas of their own."
       },
       {
         "id": "shishen_year_stem",
@@ -135,7 +135,7 @@
         "id": "shishen_day_branch",
         "key": "食神在日支",
         "canonical_name": "The Artisan inside the Day Gate",
-        "value": "You make a warm table the centre of your home, and a gentle partner who shares it with you feeds you in more ways than one."
+        "value": "You make a warm table the centre of your home, and anyone gentle who shares it with you feeds you in more ways than one."
       },
       {
         "id": "shishen_hour_stem",
@@ -267,13 +267,13 @@
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "You trust slow saving over quick wins, and in later life you live on what you built. You keep paying in through the years when your plans change."
+        "value": "In your later years you trust slow saving over quick wins, and you still enjoy watching what you built grow. You share it with the people you care for."
       },
       {
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "You feel safer with age because you plan ahead for everyone, yourself last. You teach thrift to those who come after you by how you live."
+        "value": "You grow calmer with age, seeing to everyone’s needs before your own. You teach the people who come after you thrift by how you live."
       },
       {
         "id": "qisha_year_stem",
@@ -333,25 +333,25 @@
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "You climb by rank and record at work and in your studies, and you keep that record clean. Your reputation is worth more than your salary."
+        "value": "You climb by rank and record at work and in your studies, keeping that record clean. Your reputation is worth more than your salary."
       },
       {
         "id": "zhengguan_month_branch",
         "key": "正官在月支",
         "canonical_name": "The Magistrate inside the Month Gate",
-        "value": "You take on responsibility early, at work and in your studies, and you carry it well. You keep each title you earn by doing the next task properly."
+        "value": "You take on responsibility early, at work and in your studies, carrying it well. You keep each title you earn by doing the next task properly."
       },
       {
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "You are made for committed love, with a principled partner and promises kept. You steady once a bond is clear and settled, and you want romance with weight that stays."
+        "value": "You are made for committed love, with promises kept on both sides. You steady once a bond is clear and settled, and you want romance with weight that stays."
       },
       {
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "You gain standing as you age, and you collect most of your honours late. You become the measure the younger people around you hold themselves to."
+        "value": "You gain standing as you age and collect most of your honours late. You become the measure the younger people around you hold themselves to."
       },
       {
         "id": "zhengguan_hour_branch",
@@ -405,13 +405,13 @@
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out."
+        "value": "You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher and seek one out."
       },
       {
         "id": "zhengyin_year_branch",
         "key": "正印在年支",
         "canonical_name": "The Sage inside the Year Gate",
-        "value": "You carry real nurture from your first years, a warmth at home that lasted. You trust people by default, and you settle quickly wherever someone is kind to you."
+        "value": "You carry real nurture from your first years, a warmth at home that lasted. You trust people by default and settle quickly wherever someone is kind to you."
       },
       {
         "id": "zhengyin_month_stem",
@@ -429,7 +429,7 @@
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "You thrive when someone cares for you up close and you trust it. You find shelter with a steady partner, and you rest more deeply for it."
+        "value": "You thrive when someone cares for you up close and you trust it. You find shelter in steady people and rest more deeply for it."
       },
       {
         "id": "zhengyin_hour_stem",

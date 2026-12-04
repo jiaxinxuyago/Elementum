@@ -21,7 +21,7 @@
       "Social"
     ],
     "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
-    "reading": "In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, and you push hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you.",
+    "reading": "In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, pushing hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you.",
     "teaser": "At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. You take your best risks with money that answers to you alone.",
     "domain_readings": {
       "Career": "You suit sales, competitive teams, new businesses and any work scored in public. In your first jobs you pick up a skill within weeks of a target going up for everyone to see. Paired with one patient operator, you turn your daring into a business instead of a story.",
@@ -38,8 +38,8 @@
       "Career": {
         "headline": "You are at your best with a rival at the next desk.",
         "recognition": "You come alive when the score is public, a sales board or a ranking or a race for one target. To know you are good you have to beat the people beside you, and you push hardest in the weeks a colleague pulls level. You make your boldest moves with a partner who shares the risk and lose most when nobody does.",
-        "lived": "Since your late teens you have chosen work where you were measured against colleagues, by results anyone could see. You have won big beside partners and lost ground to them, and the race has made you faster than the job alone would have.",
-        "lived_past": "Between sixteen and your mid-thirties you chose work where you were measured against colleagues, by results anyone could see. You won big beside partners and lost ground to them, and the race made you faster than the job alone could have."
+        "lived": "Since your late teens you have chosen work where you were measured against colleagues, by results anyone could see. You have won big beside teammates and lost ground to them, and the race has made you faster than the job alone would have.",
+        "lived_past": "Between sixteen and your mid-thirties you chose work where you were measured against colleagues, by results anyone could see. You won big beside teammates and lost ground to them, and the race made you faster than the job alone could have."
       },
       "Wealth": {
         "headline": "You earn hardest when someone is racing you.",
@@ -117,6 +117,11 @@
         "shadow_line": "If taking risks becomes who you are, you start betting to feel real rather than to win.",
         "turn_friction": "When risk takes over, you raise every stake to stay ahead of the people beside you. Name your limit before the next bet and stop when you reach it.",
         "domain_readings.Career": "You suit sales, competitive teams, new businesses and any work scored in public. In your first jobs you pick up skills fastest when a target is posted for everyone to see. Paired with one patient operator, you turn your daring into a business instead of a story."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, and you push hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you.",
+        "domain_climb.Career.lived": "Since your late teens you have chosen work where you were measured against colleagues, by results anyone could see. You have won big beside partners and lost ground to them, and the race has made you faster than the job alone would have.",
+        "domain_climb.Career.lived_past": "Between sixteen and your mid-thirties you chose work where you were measured against colleagues, by results anyone could see. You won big beside partners and lost ground to them, and the race made you faster than the job alone could have."
       }
     }
   },
@@ -447,6 +452,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-383); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-274)"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-336)"
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-337)"
     }
   ]
 }

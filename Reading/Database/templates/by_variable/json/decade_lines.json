@@ -78,7 +78,7 @@
             },
             "heavy": {
               "lived": "You would not ask anyone further along for help, and you learned every step the long way round. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own.",
-              "ahead": "You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let one equal work beside you and show you a shorter way."
+              "ahead": "You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let a peer check your work and show you a shorter way."
             }
           },
           "Social": {
@@ -199,7 +199,7 @@
             },
             "heavy": {
               "lived": "You clashed with the people in charge at work, and every blunt word cost you favour. You found each next post on the strength of your skill rather than on anyone's goodwill.",
-              "ahead": "You run up against authority, and a frank remark costs you more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand."
+              "ahead": "You run up against authority, and a frank remark costs you more than it used to. You stay in demand through work done in your own voice, outside a strict chain of command."
             }
           }
         }

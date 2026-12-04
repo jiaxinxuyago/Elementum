@@ -84,11 +84,11 @@
     },
     {
       "key": "STRUCTURE jianlu_ge · status.strained.unchecked",
-      "text": "Pressure reaches you raw, with nothing in your chart to turn it into finished work. You take each test head on and alone, spending more force on it than it needed."
+      "text": "Pressure reaches you raw, with nothing in your chart to turn it into finished work. You take each test head on and alone, spending more force on it than it needs."
     },
     {
       "key": "STRUCTURE officer · status.broken.unchecked",
-      "text": "The General bears down with nothing to check it, and more is asked of you than you can carry alone. You get through on the allies beside you, and each hard stretch leaves you tougher."
+      "text": "The General bears down with nothing to check it, and more is asked of you than one person carries alone. You get through on the allies beside you, and each hard stretch leaves you tougher."
     },
     {
       "key": "STRUCTURE officer · status.broken.virtuoso",
@@ -192,7 +192,7 @@
     },
     {
       "key": "STRUCTURE pianyin_ge · status.strained.excess",
-      "text": "More private thinking fills your days than you can turn into anything. You go deeper into a niche than anyone can follow, alone with ideas nobody asks to see."
+      "text": "More private thinking fills your days than you ever turn into work. You go deeper into a niche than anyone follows, alone with ideas nobody asks to see."
     },
     {
       "key": "STRUCTURE pianyin_ge · status.strained.money",
@@ -276,7 +276,7 @@
     },
     {
       "key": "STRUCTURE shangguan_ge · status.broken.magistrate",
-      "text": "Every rule above you turns into an argument nothing softens, and the people in charge hear your sharpest lines. You get through on talent people pay for outside any chain of command."
+      "text": "You look like the one who keeps the rules, yet every rule above you turns into an argument. You get through on talent people pay for outside any chain of command."
     },
     {
       "key": "STRUCTURE shangguan_ge · status.formed.cured",
@@ -464,7 +464,7 @@
     },
     {
       "key": "STRUCTURE zhengguan_ge · status.formed.cured",
-      "text": "Something in your chart pushes against the order you keep, and something else in it settles the matter before it costs you the role. You hold your standing through the friction."
+      "text": "Something in your chart pushes against the order you keep, and something else in it settles the matter before it costs you the role. You hold your standing through the pushback."
     },
     {
       "key": "STRUCTURE zhengguan_ge · status.formed.cured.output",
@@ -472,7 +472,7 @@
     },
     {
       "key": "STRUCTURE zhengguan_ge · status.formed.cured.seal",
-      "text": "Friction reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go."
+      "text": "Pushback reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go."
     },
     {
       "key": "STRUCTURE zhengguan_ge · status.formed.none",
@@ -516,7 +516,7 @@
     },
     {
       "key": "STRUCTURE zhengyin_ge · status.strained.excess",
-      "text": "More support and study surround you than you can put to use, and preparing keeps standing in for doing. You stay well looked after and underused, ready for work you could already do."
+      "text": "More support and study surround you than you put to use, and preparing keeps standing in for doing. You stay well looked after and underused, ready for work you could already do."
     },
     {
       "key": "STRUCTURE zhengyin_ge · status.strained.money",

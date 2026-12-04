@@ -32,7 +32,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Rival inside the Year Gate** | 劫财在年支 | When your competitive side runs low, you let relatives take the bigger share and say nothing. Ask for your part out loud once this season. |
 | **The Rival at the Month Gate** | 劫财在月干 | You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you. |
 | **The Rival inside the Month Gate** | 劫财在月支 | When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive. |
-| **The Rival inside the Day Gate** | 劫财在日支 | When the arguing stops at home, you let love cool from passion into politeness. Have one honest argument this week with someone you love. |
+| **The Rival inside the Day Gate** | 劫财在日支 | When this side of you runs low, you let closeness cool from passion into politeness. Have one honest argument this week with someone close. |
 | **The Rival at the Hour Gate** | 劫财在时干 | You keep your nerve and stop backing anyone with it. Put a small stake behind one friend’s plan this month, a sum you could lose without minding. |
 | **The Rival inside the Hour Gate** | 劫财在时支 | You go without bold company when this side of you stays quiet. Back one bold plan by a friend this month, with a set sum on it. |
 | **The Artisan at the Year Gate** | 食神在年干 | When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them. |
@@ -60,15 +60,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Steward inside the Year Gate** | 正财在年支 | If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns. |
 | **The Steward at the Month Gate** | 正财在月干 | If you leave the trust you have earned unclaimed, your reliable work stays invisible. Ask for the raise this quarter, because the ledger of your work supports the request. |
 | **The Steward inside the Month Gate** | 正财在月支 | You delay the slow work, and your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient. |
-| **The Steward inside the Day Gate** | 正财在日支 | When you hold back on looking after money and the house, home feels unsteady and you worry in silence. Sort out one household bill this week. |
-| **The Steward at the Hour Gate** | 正财在时干 | If you hold off on saving for later life, you leave that part of your ledger blank. Open one small savings pot and add to it each payday. |
-| **The Steward inside the Hour Gate** | 正财在时支 | You put off saving and stand on a thinner floor than you planned. Set up a small standing transfer today, since a late start still compounds. |
+| **The Steward inside the Day Gate** | 正财在日支 | When you hold back on looking after money and the house, the place feels unsteady and you worry in silence. Sort out one overdue bill this week. |
+| **The Steward at the Hour Gate** | 正财在时干 | When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month. |
+| **The Steward inside the Hour Gate** | 正财在时支 | You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend. |
 | **The General at the Year Gate** | 七杀在年干 | You have earned authority and dodge the arenas that need it, leaving your command idle. Take the demanding role this season and use your early training. |
 | **The General inside the Year Gate** | 七杀在年支 | If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested. |
 | **The General at the Month Gate** | 七杀在月干 | You hold this side of yourself back and let others make the hard calls at work that you could make. Take charge of one difficult job this quarter. |
 | **The General inside the Month Gate** | 七杀在月支 | You fill your calendar with ease and leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
 | **The General inside the Day Gate** | 七杀在日支 | You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions. |
-| **The General at the Hour Gate** | 七杀在时干 | You turn down the hard jobs your authority is ready for, and you leave your post empty. Answer the next call for help, since steadying others is your best work. |
+| **The General at the Hour Gate** | 七杀在时干 | You turn down the hard jobs your authority is ready for and leave your post empty. Answer the next call for help, since steadying others is your best work. |
 | **The General inside the Hour Gate** | 七杀在时支 | Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine. |
 | **The Magistrate at the Year Gate** | 正官在年干 | You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |
@@ -81,13 +81,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Alchemist inside the Year Gate** | 偏印在年支 | If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment. |
 | **The Alchemist at the Month Gate** | 偏印在月干 | If you play this side down, you have real expertise but no sign on your door saying so. Announce your niche publicly this quarter, by name. |
 | **The Alchemist inside the Month Gate** | 偏印在月支 | When this side of you runs low, you go hungry for real study. Set aside one hour of deep reading every day and guard it like income. |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | When your private side runs low, you give every hour at home to others and lose the quiet you think in. Keep one hour a day for yourself. |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | When your private side runs low, you give every free hour to others and lose the quiet you think in. Keep one hour a day for yourself. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | You answer the easy questions and leave the odd ones to others when this side of you runs low. Take on one hard problem nobody else wants this month. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | You fill your days with errands when your depth runs low, and you stop thinking anything through. Give one question a whole quiet morning this week. |
 | **The Sage at the Year Gate** | 正印在年干 | You leave the help close at hand unclaimed while you say nothing. Ask a mentor for one thing this month, since what you were given works once you ask. |
 | **The Sage inside the Year Gate** | 正印在年支 | When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you. |
 | **The Sage at the Month Gate** | 正印在月干 | If you study steadily but put off claiming it, your credentials sit unfinished. Finish one public qualification this year, because your name grows on paper. |
 | **The Sage inside the Month Gate** | 正印在月支 | If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it. |
-| **The Sage inside the Day Gate** | 正印在日支 | You rarely let anyone look after you, and you forget how to accept care. Next time you are run down, let someone close to you take over. |
+| **The Sage inside the Day Gate** | 正印在日支 | You rarely let anyone look after you and forget how to accept care. Next time you are run down, let someone close to you take over. |
 | **The Sage at the Hour Gate** | 正印在时干 | You teach only out loud, and people hear what you know but have nothing to keep. Write one page of notes this month and give it to someone who asks. |
 | **The Sage inside the Hour Gate** | 正印在时支 | You wave help away and leave goodwill sitting unused. Accept the next three offers outright, because you earned them. |

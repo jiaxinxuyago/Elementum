@@ -17,90 +17,90 @@
 | Variable | Value |
 |---|---|
 | `units.GOD bijian · missing` | Going it alone is never your first move. With a team or a close friend beside you, you find your footing faster and hold it longer. |
-| `units.GOD bijian · season_need.hidden` | You carry a thin seam of your own element deep down, enough to keep you upright when the season weighs heavily on you. |
-| `units.GOD bijian · season_need.rooted` | Out of sight, you brace yourself with your own element, and that private footing keeps the season from pushing you off balance. |
-| `units.GOD bijian · season_need.shown` | You lean on yourself in plain view and work side by side with equals, and that open self-reliance gives your birth season the balance it calls for. |
+| `units.GOD bijian · season_need.hidden` | You carry a thin seam of self-reliance under everything you do, enough to stay standing when the weather turns against you. |
+| `units.GOD bijian · season_need.rooted` | Privately you trust your own footing, and that quiet self-reliance keeps you upright when the months turn against you. |
+| `units.GOD bijian · season_need.shown` | You lean on yourself in plain view and work side by side with equals, standing level with whatever the year throws at you. |
 | `units.GOD bijian · seen.inside` | In private you want to answer to nobody and would rather finish a job alone than wait for a hand. |
 | `units.GOD bijian · seen.plain` | You come across as someone who carries their own weight and asks for little help. |
 | `units.GOD bijian · year_domain.Family` | With siblings and cousins weighing in, you settle family matters this year between equals of your own age. |
 | `units.GOD bijian · year_domain.Growth` | This year you see your own shape by working alongside equals, leaning less on anyone's approval and more on your own judgement. |
 | `units.GOD bijian · year_domain.Social` | Among friends this year, you spend more time with peers who do what you do than with anyone who looks up to you. |
 | `units.GOD jiecai · missing` | Winning for its own sake leaves you cold, and you rarely line yourself up against friends. When a colleague wants the same post, you find out how much you want it. |
-| `units.GOD jiecai · season_need.hidden` | Deep down, you keep a quiet wish to win that wakes when the season pushes hardest against you, and you stand your ground with it. |
-| `units.GOD jiecai · season_need.rooted` | Out of sight, you keep a competitive reserve and draw on it to stand your ground when the season pushes back. |
-| `units.GOD jiecai · season_need.shown` | In the open, you compete hard and share what you win with the people around you, a bold streak that steadies a season leaning against you. |
-| `units.GOD jiecai · seen.inside` | You keep score with the people closest to you, and you want to win more than you let on. |
+| `units.GOD jiecai · season_need.hidden` | When the pressure is highest, you find a quiet wish to win that holds your ground. |
+| `units.GOD jiecai · season_need.rooted` | Out of sight, you keep a competitive reserve and draw on it to stand your ground when things push back. |
+| `units.GOD jiecai · season_need.shown` | In the open, you compete hard and share what you win with the people around you, a bold streak you use when your birth month leans against you. |
+| `units.GOD jiecai · seen.inside` | With the people closest to you, you keep score and want to win more than you let on. |
 | `units.GOD jiecai · seen.plain` | To most people you look bold and openhanded, quick to share what you have and quicker to race for more. |
-| `units.GOD jiecai · year_domain.Career` | You keep your share this year by naming it before anyone else does, as a colleague or partner reaches for the same credit. |
+| `units.GOD jiecai · year_domain.Career` | You keep your share this year by naming it before anyone else does, as a colleague or teammate reaches for the same credit. |
 | `units.GOD jiecai · year_domain.Social` | This year you compete with friends for the same invitations and attention, sharing your circle more widely than you planned. |
 | `units.GOD jiecai · year_domain.Wealth` | You decide how much of your own money to put in this year, as shared purchases and a friend's request for help both ask for it. |
 | `units.GOD piancai · missing` | Offers you did not chase seldom find you, and side doors stay shut until you knock. You earn by the front route, one job at a time, trusting what you worked for over a windfall. |
-| `units.GOD piancai · season_need.hidden` | Hidden deep, you keep a small taste for range, and the rare chance you take far from home gives your season something to work on. |
-| `units.GOD piancai · season_need.rooted` | Quietly, you keep a side door open to deals and chances, a steady source of new openings that keeps your season in balance. |
-| `units.GOD piancai · season_need.shown` | You take chances in full view, widening your circle with every deal, and that wide reach is the opening your season wants. |
-| `units.GOD piancai · seen.inside` | You have a second plan that nobody has heard about and want more open roads than you admit. |
+| `units.GOD piancai · season_need.hidden` | Once in a while, you take a chance far from home, and that rare reach is the range your birth month asks of you. |
+| `units.GOD piancai · season_need.rooted` | Quietly, you keep a side door open to deals and chances, a steady source of new openings you draw on all year. |
+| `units.GOD piancai · season_need.shown` | You take chances in full view and widen your circle with every deal, the reach your birth month wants from you. |
+| `units.GOD piancai · seen.inside` | Behind the plan everyone knows, you keep a second one and want more open roads than you admit. |
 | `units.GOD piancai · seen.plain` | In company you are easy with newcomers and quick with an offer, the one who always knows someone useful. |
 | `units.GOD piancai · year_domain.Family` | Your family life widens this year to relatives far away or newly met, drawing your time and money to people beyond your own door. |
 | `units.GOD piancai · year_domain.Social` | You move easily this year between groups that never meet each other, carried there by introductions and unplanned encounters. |
 | `units.GOD piancai · year_domain.Wealth` | Through a second job or an unexpected offer, you take in money by side doors this year and spread it across more ventures than usual. |
 | `units.GOD pianyin · missing` | Odd subjects and second thoughts rarely pull at you. You take knowledge as it is taught and act on a straight answer before you think to question it. |
-| `units.GOD pianyin · season_need.hidden` | Underneath it all, you keep a thin thread of private study, a trickle that feeds you through the season. |
-| `units.GOD pianyin · season_need.rooted` | In private, you feed yourself by a back route, an unusual method or subject that gives your season the support it calls for. |
-| `units.GOD pianyin · season_need.shown` | You work openly from an unusual angle and feed yourself from sources few people use, the support your season looks for. |
-| `units.GOD pianyin · seen.inside` | You think in strange directions and keep most of those thoughts to yourself. |
+| `units.GOD pianyin · season_need.hidden` | On hard weeks you return to a thin thread of private study that runs under your days. |
+| `units.GOD pianyin · season_need.rooted` | In private, you feed yourself by a back route, an unusual method or subject you return to whenever ordinary input runs dry. |
+| `units.GOD pianyin · season_need.shown` | You work openly from an unusual angle and feed yourself from sources few people use. |
+| `units.GOD pianyin · seen.inside` | Your thoughts run in strange directions, most of them kept to yourself. |
 | `units.GOD pianyin · seen.plain` | From the outside you look unusual and hard to read, with a specialist interest nobody saw coming. |
 | `units.GOD pianyin · year_domain.Career` | This year you learn more out of sight than you earn in plain view, with your work turned toward study and specialist skill. |
 | `units.GOD pianyin · year_domain.Growth` | Out of public view, you grow more yourself this year through solitary study and interests nobody assigned you. |
 | `units.GOD pianyin · year_domain.Mind` | You study alone this year, pulled toward odd, specialist subjects nobody nearby would think to ask about. |
 | `units.GOD qisha · missing` | You do not go looking for a fight to prove yourself. You find out how strong you are only when someone pushes you hard, and the answer surprises you. |
-| `units.GOD qisha · season_need.hidden` | Under everything else, you carry a thin edge of discipline that wakes when it counts and tempers a season that would go slack. |
-| `units.GOD qisha · season_need.rooted` | Inside, you hold yourself to a demanding standard, and that unseen pressure gives you the backbone your season calls for. |
-| `units.GOD qisha · season_need.shown` | Up front and in plain sight, you take on demanding work, and its pressure shapes you into the firmness your season wants. |
+| `units.GOD qisha · season_need.hidden` | When it counts, you find a thin edge of discipline that keeps you from going slack. |
+| `units.GOD qisha · season_need.rooted` | Inside, you hold yourself to a demanding standard, an unseen pressure that gives you backbone through a slack season. |
+| `units.GOD qisha · season_need.shown` | Up front and in plain sight, you take on demanding work and let its pressure shape you into something firmer. |
 | `units.GOD qisha · seen.inside` | You want a harder test than anyone sets you and push yourself to meet it where nobody sees. |
 | `units.GOD qisha · seen.plain` | You read as tough and hard to rattle, the person people send in when the stakes are high. |
 | `units.GOD qisha · year_domain.Career` | You hold up better than anyone expects this year, when a demanding task or a hard deadline tests your work. |
 | `units.GOD qisha · year_domain.Growth` | You grow fastest this year where something forces you to, a deadline or a tough brief or a role with real stakes. |
 | `units.GOD qisha · year_domain.Health` | Pressure settles into your body this year as tension you carry without noticing, and you feel it first in your sleep. |
-| `units.GOD shangguan · missing` | Arguing back is not your first reflex when a plan looks wrong. You follow the brief as written and raise objections late and politely, after the decision is made. |
-| `units.GOD shangguan · season_need.hidden` | Buried deep, you keep a faint vent for your sharp voice, enough to release the force a closed season would otherwise trap. |
-| `units.GOD shangguan · season_need.rooted` | Behind the scenes, you sharpen your talent and your opinions, a steady vent for the pressure your season builds up in you. |
-| `units.GOD shangguan · season_need.shown` | You speak up in front of everyone, letting your talent cut a channel for the force your season keeps pent up in you. |
-| `units.GOD shangguan · seen.inside` | You rewrite other people's work in your head and want your talent noticed without having to point to it. |
+| `units.GOD shangguan · missing` | Talking back is not where your force goes. You make your case with what you do rather than what you say, and the sharp reply comes to you after the meeting ends. |
+| `units.GOD shangguan · season_need.hidden` | Now and then you let your sharp voice out, enough to release the force a closed season would otherwise trap. |
+| `units.GOD shangguan · season_need.rooted` | Behind the scenes, you sharpen your talent and your opinions, a steady vent for the pressure that builds up in you. |
+| `units.GOD shangguan · season_need.shown` | You speak up in front of everyone, letting your talent cut a channel for the force that builds in you. |
+| `units.GOD shangguan · seen.inside` | In your head you rewrite other people's work and want your talent noticed without having to point to it. |
 | `units.GOD shangguan · seen.plain` | You strike people as quick and outspoken, the one who says what the rest of the meeting was thinking. |
 | `units.GOD shangguan · year_domain.Career` | Sure of your skill and short with the rules, you say out loud this year what colleagues only grumble about. |
 | `units.GOD shangguan · year_domain.Mind` | You sharpen your thinking against the ideas you are handed this year, finding flaws in what others accept faster than you manage to keep quiet about them. |
 | `units.GOD shangguan · year_domain.Social` | Your conversations with friends grow sharper and wittier this year, until you are the one your circle quotes the next day. |
 | `units.GOD shishen · missing` | A free afternoon needs a reason before you let yourself have it. You plan your pleasures like tasks, a booked dinner or a day off on the calendar, and relax best when someone else sets the table. |
-| `units.GOD shishen · season_need.hidden` | Far below the surface, you keep a narrow outlet, a small habit of making things that lets out some of what the season holds in. |
-| `units.GOD shishen · season_need.rooted` | Away from view, you keep making things at an easy pace, a steady release for the force the season stores in you. |
-| `units.GOD shishen · season_need.shown` | With your making on show, you turn what builds up in you into things people enjoy, the outlet your season calls for. |
+| `units.GOD shishen · season_need.hidden` | In lean months you keep a small habit of making things, and it lets out some of what you hold in. |
+| `units.GOD shishen · season_need.rooted` | Away from view, you keep making things at an easy pace, a steady release you lean on all year. |
+| `units.GOD shishen · season_need.shown` | With your making on show, you turn what builds up in you into things people enjoy. |
 | `units.GOD shishen · seen.inside` | You want comfort more than you show, good food and an evening with nothing planned. |
 | `units.GOD shishen · seen.plain` | You seem easygoing and warm, the friend who cooks for everyone and makes hard work look light. |
 | `units.GOD shishen · year_domain.Career` | You get paid more readily this year for what you enjoy making, because your work grows easier and pleases people. |
 | `units.GOD shishen · year_domain.Family` | This year you cook, host and make the place feel lived in, with the people around you gathering over food and easy company. |
 | `units.GOD shishen · year_domain.Health` | Your body follows the pace you set this year, with meals, sleep and easy pleasures filling more of your days. |
 | `units.GOD zhengcai · missing` | You do the books when you must and not a day sooner. You handle money in bursts and forget it for months, leaning on a reminder or a spreadsheet to keep track. |
-| `units.GOD zhengcai · season_need.hidden` | Deep in reserve, you hold a small and solid store of earned value, something steady to work with whatever the season brings. |
-| `units.GOD zhengcai · season_need.rooted` | You keep a steady store out of sight, money earned and kept with care, and that quiet order gives your season firm ground. |
-| `units.GOD zhengcai · season_need.shown` | You earn steadily and keep good order in plain view, and that careful habit gives the season something solid to hold. |
-| `units.GOD zhengcai · seen.inside` | You keep a private tally of what things cost and sleep better with something put aside. |
+| `units.GOD zhengcai · season_need.hidden` | Somewhere nobody looks, you keep a small, solid store of earned value to work with when a lean month comes. |
+| `units.GOD zhengcai · season_need.rooted` | Out of view you keep money earned and kept with care, a steady store you draw on when the cold months press. |
+| `units.GOD zhengcai · season_need.shown` | You earn steadily and keep good order in plain view, and that careful habit gives you something solid to stand on. |
+| `units.GOD zhengcai · seen.inside` | At night you run a private tally of what things cost and sleep better with something put aside. |
 | `units.GOD zhengcai · seen.plain` | You give the impression of a careful provider, the one who pays on time and keeps count. |
 | `units.GOD zhengcai · year_domain.Career` | Your pay tracks your effort this year, earned through the hours you put in and the details you get right. |
 | `units.GOD zhengcai · year_domain.Family` | You watch the money in your family this year, keeping track of what is owed and what is put by, and take the worry of it on yourself. |
 | `units.GOD zhengcai · year_domain.Wealth` | Your attention turns to bills, savings and the slow work of keeping accounts this year, until you know where each part of your money goes. |
 | `units.GOD zhengguan · missing` | No rulebook comes built into you. You find where the lines are by crossing one, and you take a rule seriously once someone shows you what it protects. |
-| `units.GOD zhengguan · season_need.hidden` | Tucked into one deep corner, you keep a slight sense of measure, a quiet check that gives your season some shape. |
-| `units.GOD zhengguan · season_need.rooted` | Without making a show of it, you keep your commitments and your role in order, the frame that steadies your season. |
-| `units.GOD zhengguan · season_need.shown` | In plain sight, you keep to the rules and the role you hold, and that visible order gives your season the measure it needs. |
+| `units.GOD zhengguan · season_need.hidden` | In one quiet corner, you keep a slight sense of measure, a check you rely on when things sprawl. |
+| `units.GOD zhengguan · season_need.rooted` | Without making a show of it, you keep your commitments and your role in order, a frame that steadies you. |
+| `units.GOD zhengguan · season_need.shown` | In plain sight, you keep to the rules and the role you hold, and that visible order gives your birth month the measure it needs. |
 | `units.GOD zhengguan · seen.inside` | You hold yourself to rules nobody wrote down and want a clear title that is yours alone. |
 | `units.GOD zhengguan · seen.plain` | You present as reliable and correct, the person others trust to follow the rules and keep their word. |
 | `units.GOD zhengguan · year_domain.Career` | You are given a title, a set of rules or a formal promise at work this year, ending it more trusted than you began. |
 | `units.GOD zhengguan · year_domain.Family` | You carry family duties in full view of your relatives this year, from the forms that need filling to speaking up for the people you belong to. |
 | `units.GOD zhengguan · year_domain.Social` | You take on roles among friends this year, a committee seat or a host's duty, and become known for showing up when you said you would. |
-| `units.GOD zhengyin · missing` | You learned early to reassure yourself and to praise your own effort. You trust help more when you did not have to ask for it. |
-| `units.GOD zhengyin · season_need.hidden` | Somewhere deep, you hold a faint source of care and learning that you go back to whenever the season turns hard. |
-| `units.GOD zhengyin · season_need.rooted` | Underneath, you draw on a quiet source of learning and care, the steady nourishment your season leans on. |
-| `units.GOD zhengyin · season_need.shown` | You take help and learning openly, from people who teach and look after you, and that care feeds you the way your season wants. |
+| `units.GOD zhengyin · missing` | You learned early to reassure yourself and to praise your own effort. You trust help more when you have not had to ask for it. |
+| `units.GOD zhengyin · season_need.hidden` | Whenever the year turns hard, you go back to a faint source of care and learning that stays with you. |
+| `units.GOD zhengyin · season_need.rooted` | Underneath, you draw on a quiet source of learning and care, the steady nourishment you lean on in hard months. |
+| `units.GOD zhengyin · season_need.shown` | You take help and learning openly, from people who teach and look after you, and that care feeds you all year. |
 | `units.GOD zhengyin · seen.inside` | Privately you want to be looked after and stay close to the people who once taught you. |
 | `units.GOD zhengyin · seen.plain` | You look calm and well taught, someone a teacher or an older friend has clearly looked after. |
 | `units.GOD zhengyin · year_domain.Family` | You get more help and more opinions from a relative this year than you asked for, looked after whether you planned it or not. |
@@ -233,8 +233,8 @@
 | `units.STRUCTURE jianlu_ge · status.formed.none.officer` | A clear role puts your strength to work, with rules you respect and people who count on what you deliver. You do your part without being asked and earn your place by doing it. |
 | `units.STRUCTURE jianlu_ge · status.formed.none.wealth` | Your strength has money to work on, and the more effort you put in the more comes back to you. You go after it yourself and keep what you earn by your own hand. |
 | `units.STRUCTURE jianlu_ge · status.strained.idle` | Your strength has nothing to work on, no task or prize or person to answer to. You spend it on restless plans of your own, getting back less than you put in. |
-| `units.STRUCTURE jianlu_ge · status.strained.unchecked` | Pressure reaches you raw, with nothing in your chart to turn it into finished work. You take each test head on and alone, spending more force on it than it needed. |
-| `units.STRUCTURE officer · status.broken.unchecked` | The General bears down with nothing to check it, and more is asked of you than you can carry alone. You get through on the allies beside you, and each hard stretch leaves you tougher. |
+| `units.STRUCTURE jianlu_ge · status.strained.unchecked` | Pressure reaches you raw, with nothing in your chart to turn it into finished work. You take each test head on and alone, spending more force on it than it needs. |
+| `units.STRUCTURE officer · status.broken.unchecked` | The General bears down with nothing to check it, and more is asked of you than one person carries alone. You get through on the allies beside you, and each hard stretch leaves you tougher. |
 | `units.STRUCTURE officer · status.broken.virtuoso` | The Virtuoso talks back to the Magistrate unchecked, and you lose roles over what you say to the people above you. You come through on work judged by results more than rank. |
 | `units.STRUCTURE officer · status.formed.none` | Duty and pressure work in your favour, and the demands placed on you come with standing attached. You stand on your title and your word, and you carry heavy roles without losing your footing. |
 | `units.STRUCTURE officer · status.strained.general` | The General stands beside your Magistrate, and you answer to two bosses with different rules. You spend effort working out whose terms apply, and your record looks less settled than your work deserves. |
@@ -262,7 +262,7 @@
 | `units.STRUCTURE pianyin_ge · status.formed.none` | Your unusual mind has somewhere to work, and the odd angle you take on a problem keeps paying off. What you lean on is your intuition, and a method nobody handed you. |
 | `units.STRUCTURE pianyin_ge · status.formed.none.drained` | You know more than you need for yourself, and you put that unusual knowledge to work in things you make or money you earn. You keep your odd angle sharp by using it. |
 | `units.STRUCTURE pianyin_ge · status.formed.none.officer` | The demands and roles you answer to keep feeding your private study, and each one gives what you know a real use. You meet each one with a method of your own. |
-| `units.STRUCTURE pianyin_ge · status.strained.excess` | More private thinking fills your days than you can turn into anything. You go deeper into a niche than anyone can follow, alone with ideas nobody asks to see. |
+| `units.STRUCTURE pianyin_ge · status.strained.excess` | More private thinking fills your days than you ever turn into work. You go deeper into a niche than anyone follows, alone with ideas nobody asks to see. |
 | `units.STRUCTURE pianyin_ge · status.strained.money` | Money tugs at your private study, and the subject only you understand gives way to whatever pays. You set the puzzle aside for paid work, and it sits untouched a little longer each time. |
 | `units.STRUCTURE pianyin_ge · status.strained.starved` | Your private study eats into the part of you that finishes things and enjoys them, and second thoughts take the work before it is made. You know far more than you have ever shown. |
 | `units.STRUCTURE qisha_ge · reading` | Your chart answers to pressure, the hard test and the person who pushes back. You rise when the risk is real and the deadline is close. In the thick of a fight, you are at your steadiest. |
@@ -285,7 +285,7 @@
 | `units.STRUCTURE self · status.formed.none` | Your own strength carries you, and you have real work to spend it on. You finish what you start without waiting for help, and you stand firm when others wobble. |
 | `units.STRUCTURE self · status.strained.idle` | Your strength has nothing to work on, no task or prize or person to answer to. You spend it on restless plans and contests with friends, and you get back less than you put in. |
 | `units.STRUCTURE shangguan_ge · reading` | Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you do, on a stage or under your own name. When nobody stands over you, you do your finest work. |
-| `units.STRUCTURE shangguan_ge · status.broken.magistrate` | Every rule above you turns into an argument nothing softens, and the people in charge hear your sharpest lines. You get through on talent people pay for outside any chain of command. |
+| `units.STRUCTURE shangguan_ge · status.broken.magistrate` | You look like the one who keeps the rules, yet every rule above you turns into an argument. You get through on talent people pay for outside any chain of command. |
 | `units.STRUCTURE shangguan_ge · status.formed.cured` | Something in your chart pushes back against your voice, and something else in it already answers. You keep your edge without paying for every sharp remark. |
 | `units.STRUCTURE shangguan_ge · status.formed.cured.jinshui` | The rules you push against bring the warmth your chart needs, and the person in charge steadies your talent instead of silencing it. You keep your edge and use it inside a frame that holds. |
 | `units.STRUCTURE shangguan_ge · status.formed.cured.seal` | Study and good advice temper your sharp voice, and you make your point to the people in charge without losing their trust. You hold on to both your edge and your place. |
@@ -337,9 +337,9 @@
 | `units.STRUCTURE zhengcai_ge · status.strained.peers` | Friends and equals stand close to what you earn, and they keep drawing on it. You hold most of it, though every loan and shared bill takes its piece. |
 | `units.STRUCTURE zhengguan_ge · reading` | Your chart is built around duty kept and a role held in public. You do best inside a clear order, with a title and terms written down. You keep your word long after others have bent theirs. |
 | `units.STRUCTURE zhengguan_ge · status.broken.virtuoso` | A sharp voice in your own chart argues with the rules above you, and nothing holds it back. You lose roles over what you say upward, but work judged by results carries you. |
-| `units.STRUCTURE zhengguan_ge · status.formed.cured` | Something in your chart pushes against the order you keep, and something else in it settles the matter before it costs you the role. You hold your standing through the friction. |
+| `units.STRUCTURE zhengguan_ge · status.formed.cured` | Something in your chart pushes against the order you keep, and something else in it settles the matter before it costs you the role. You hold your standing through the pushback. |
 | `units.STRUCTURE zhengguan_ge · status.formed.cured.output` | A harsher kind of pressure mixes with the rules you follow, and your practical skill clears it away before it muddies your role. You keep one clear standing and the trust that goes with it. |
-| `units.STRUCTURE zhengguan_ge · status.formed.cured.seal` | Friction reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go. |
+| `units.STRUCTURE zhengguan_ge · status.formed.cured.seal` | Pushback reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go. |
 | `units.STRUCTURE zhengguan_ge · status.formed.none` | Order runs in your favour, and the duties that land on you come with standing attached. You lean on your good name, because people take your word before they check it. |
 | `units.STRUCTURE zhengguan_ge · status.strained.heavy` | Your roles weigh more than the strength you bring to them, and each new duty lands before the last is done. You meet every commitment by spending strength you needed for yourself. |
 | `units.STRUCTURE zhengguan_ge · status.strained.mixed` | Two kinds of authority press on you at once, a rule that wants compliance and a push that wants proof. You switch between asking for ground and taking it, and the credit goes elsewhere. |
@@ -351,12 +351,12 @@
 | `units.STRUCTURE zhengyin_ge · status.formed.none` | Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes. |
 | `units.STRUCTURE zhengyin_ge · status.formed.none.drained` | More support and learning surround you than you need, and you put them to work in what you make or earn. You stay well taught and busy, turning what you learn into results. |
 | `units.STRUCTURE zhengyin_ge · status.formed.none.officer` | Your role and your learning back each other, and each new demand sends you back to study. You count on what you know and on the respect it earns you. |
-| `units.STRUCTURE zhengyin_ge · status.strained.excess` | More support and study surround you than you can put to use, and preparing keeps standing in for doing. You stay well looked after and underused, ready for work you could already do. |
+| `units.STRUCTURE zhengyin_ge · status.strained.excess` | More support and study surround you than you put to use, and preparing keeps standing in for doing. You stay well looked after and underused, ready for work you could already do. |
 | `units.STRUCTURE zhengyin_ge · status.strained.money` | Money pulls at your learning, and study keeps losing out to whatever pays this month. You trade mentors and courses for earnings, while the shelter behind you wears thinner. |
-| `units.TEMPLATED tpl_depth · bond.bind.day_hour` | Your home with a partner pulls the younger people in your life close, and that household anchors your later years. |
+| `units.TEMPLATED tpl_depth · bond.bind.day_hour` | You draw the younger people in your life into your home, and it becomes the anchor of your later years. |
 | `units.TEMPLATED tpl_depth · bond.bind.day_hour.coming` | In your Late Chapter, you draw the younger people in your life into your home and make that household the anchor of your later years. |
-| `units.TEMPLATED tpl_depth · bond.bind.day_hour.lived` | In your Late Chapter, you have drawn younger people into the home you made with a partner, and that household has become the centre of your later years. |
-| `units.TEMPLATED tpl_depth · bond.bind.month_day` | Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin. |
+| `units.TEMPLATED tpl_depth · bond.bind.day_hour.lived` | In your Late Chapter, you have drawn younger people into the home you made and turned it into the centre of your later years. |
+| `units.TEMPLATED tpl_depth · bond.bind.month_day` | Your job and your home draw on the same circle of people, colleagues and old family friends among them, and you keep only a thin line between them. |
 | `units.TEMPLATED tpl_depth · bond.bind.month_day.coming` | In your Home Chapter, you let work and home share one circle of people and keep only a thin line between them. |
 | `units.TEMPLATED tpl_depth · bond.bind.month_day.lived` | In your Home Chapter, you have let your job and your home draw on one circle of people and kept only a thin line between the two. |
 | `units.TEMPLATED tpl_depth · bond.bind.month_day.lived_past` | In your Home Chapter, you let your job and your home draw on one circle of people and kept only a thin line between the two. |
@@ -372,9 +372,9 @@
 | `units.TEMPLATED tpl_depth · bond.bind.year_hour.lived` | In your Late Chapter, you have handed the ways of your first family down to those who come after you, your later years mirroring your childhood. |
 | `units.TEMPLATED tpl_depth · bond.bind.year_month` | Your first family stays tied to your working life, with a trade or a contact or a loyalty from home going into every job you hold. |
 | `units.TEMPLATED tpl_depth · bond.bind.year_month.lived_past` | In your Rising Chapter, you kept your first family tied to your working life, taking a trade or a contact or a loyalty from home into every job you held. |
-| `units.TEMPLATED tpl_depth · bond.clash.day_hour` | The people after you pull against the life you share with a partner, but you keep both by moving house or reworking your days. |
+| `units.TEMPLATED tpl_depth · bond.clash.day_hour` | The people after you pull against the life you have built, and you keep both by moving house or reworking your days. |
 | `units.TEMPLATED tpl_depth · bond.clash.day_hour.coming` | In your Late Chapter, you keep your home life and anyone you raise or train in step by moving house or reworking your days when they pull apart. |
-| `units.TEMPLATED tpl_depth · bond.clash.day_hour.lived` | In your Late Chapter, you have felt the people after you pull against the home you share with a partner, and kept both by moving house or reworking your days. |
+| `units.TEMPLATED tpl_depth · bond.clash.day_hour.lived` | You have felt the ones who came up behind you pull against the life you built, and kept both by moving house or reworking your days. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_day` | Your work and your home compete for the same hours, and a new job or a new address follows whenever the strain grows too loud. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_day.coming` | In your Home Chapter, you answer the strain between your work and your home by changing jobs or moving house when it grows too loud. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_day.lived` | In your Home Chapter, you have changed jobs or moved house whenever your work and your home pulled too hard on the same hours. |
@@ -382,33 +382,33 @@
 | `units.TEMPLATED tpl_depth · bond.clash.month_hour` | What you build at work in your rising years stops fitting your later life, and you change course when that chapter opens rather than hold on to it. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_hour.coming` | In your Late Chapter, you outgrow the career of your rising years and change course rather than cling to it. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_hour.lived` | In your Late Chapter, you have let go of the career your rising years built and turned toward work that fits your later life. |
-| `units.TEMPLATED tpl_depth · bond.clash.year_day` | You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other. |
+| `units.TEMPLATED tpl_depth · bond.clash.year_day` | You make a life that breaks sharply from the home of your childhood, keeping your closest bond and your first family at a careful distance from each other. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_day.coming` | In your Home Chapter, you build a household that breaks sharply from the home of your childhood and keep your first family at a careful distance from it. |
-| `units.TEMPLATED tpl_depth · bond.clash.year_day.lived` | In your Home Chapter, you have made a household that breaks sharply from the home of your childhood and kept a partner and your first family carefully apart. |
-| `units.TEMPLATED tpl_depth · bond.clash.year_day.lived_past` | In your Home Chapter, you made a home that broke sharply from your childhood home and kept your closest bond and your first family carefully apart. |
+| `units.TEMPLATED tpl_depth · bond.clash.year_day.lived` | In your Home Chapter, you have made a life that breaks sharply from the home of your childhood and kept your closest bond and your first family carefully apart. |
+| `units.TEMPLATED tpl_depth · bond.clash.year_day.lived_past` | In your Home Chapter, you made a life that broke sharply from your childhood home and kept your closest bond and your first family carefully apart. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_hour` | You raise or train the people after you by rules you wrote yourself, because little from the house you grew up in passes to them cleanly. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_hour.coming` | In your Late Chapter, you guide the people after you by rules you write yourself, because little from the house you grew up in passes to them cleanly. |
-| `units.TEMPLATED tpl_depth · bond.clash.year_hour.lived` | You have guided the people after you by rules you wrote yourself, because little from the house you grew up in passes to them cleanly. |
+| `units.TEMPLATED tpl_depth · bond.clash.year_hour.lived` | You have guided the people after you by rules you wrote yourself, because little from the house you grew up in passed to them cleanly. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_month` | You choose work that breaks with what your family expected and make your own way in a trade they did not pick for you. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_month.coming` | In your Rising Chapter, you make your own way early and away from home, in work your family never pictured for you. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_month.lived` | In your Rising Chapter, you have made your own way early and away from home, in a trade nobody in your family had chosen. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_month.lived_past` | In your Rising Chapter, you made your own way early and away from home, in a trade nobody in your family had chosen. |
-| `units.TEMPLATED tpl_depth · bond.frame.day_hour` | You, a partner and the young ones you raise or train pull together around one shared aim, your household growing stronger with each passing year. |
-| `units.TEMPLATED tpl_depth · bond.frame.day_hour.coming` | In your Late Chapter, you rally the people at home and anyone younger you raise or train around one shared aim and watch your household grow stronger. |
-| `units.TEMPLATED tpl_depth · bond.frame.day_hour.lived` | In your Late Chapter, you have pulled together with a partner and the young ones you raised or trained around one shared aim and watched your household grow stronger. |
-| `units.TEMPLATED tpl_depth · bond.frame.month_day` | Your work feeds straight into your household, with you and a partner backing the same plan or running something together. |
+| `units.TEMPLATED tpl_depth · bond.frame.day_hour` | You and the young ones you raise or train pull together around one shared aim, and the circle around you grows stronger each year. |
+| `units.TEMPLATED tpl_depth · bond.frame.day_hour.coming` | In your Late Chapter, you rally the people at home and the younger ones you raise or train around one shared aim, and watch your household grow stronger. |
+| `units.TEMPLATED tpl_depth · bond.frame.day_hour.lived` | In your Late Chapter, you have pulled the people close to you and the young ones you trained around one shared aim, and watched that circle grow stronger. |
+| `units.TEMPLATED tpl_depth · bond.frame.month_day` | Your work feeds straight into your home life, with both built around the same plan. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day.coming` | In your Home Chapter, you feed your work straight into your home life, backing the same plan as anyone you share it with or running something together. |
-| `units.TEMPLATED tpl_depth · bond.frame.month_day.lived` | In your Home Chapter, you have fed your work straight into your household, with a partner backing the same plan or running something with you. |
+| `units.TEMPLATED tpl_depth · bond.frame.month_day.lived` | In your Home Chapter, you have fed your work straight into your home life and built both around the same plan. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day.lived_past` | In your Home Chapter, you fed your work straight into your home life, with those closest to you backing the same plan or running something with you. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day_hour` | Work, home and the people after you build on each other, and you keep growing what you start in your rising years through every later decade. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day_hour.coming` | In your Late Chapter, you keep adding to what you start in your rising years, with your home and the next generation building on it too. |
-| `units.TEMPLATED tpl_depth · bond.frame.month_day_hour.lived` | What you started in your rising years has grown through your Home Chapter into your later life, with work, a partner and the next generation adding to it. |
+| `units.TEMPLATED tpl_depth · bond.frame.month_day_hour.lived` | What you started in your rising years has grown through your Home Chapter into your later life, with your work, your closest people and the next generation adding to it. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_hour` | You carry the momentum of your work well into later life, counting the people you train along the way among your strongest allies. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_hour.coming` | In your Late Chapter, you carry the drive of your working years forward, with the people you train standing beside you as allies. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_hour.lived` | In your Late Chapter, you have carried the drive of your working years into later life, with the people you trained standing beside you as allies. |
-| `units.TEMPLATED tpl_depth · bond.frame.year_day` | Your first family stands behind the home you make, keeping their help close at hand while you build a household with a partner. |
+| `units.TEMPLATED tpl_depth · bond.frame.year_day` | Your first family stands behind the life you make, and you keep their help close at hand while you build it. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_day.coming` | In your Home Chapter, you make a household of your own with your first family standing behind you and their help close at hand. |
-| `units.TEMPLATED tpl_depth · bond.frame.year_day.lived` | In your Home Chapter, you have built a household with a partner and had your first family standing behind you with help close at hand. |
+| `units.TEMPLATED tpl_depth · bond.frame.year_day.lived` | In your Home Chapter, you have built a life of your own with your first family standing behind you and help close at hand. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_day.lived_past` | In your Home Chapter, you built a home of your own with your first family standing behind you and help close at hand. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_day_hour` | You bring your first family and the people who follow you together, making your own home the place where three generations meet. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_day_hour.coming` | In your Late Chapter, you make your own home the place where your first family meets the people who come after you. |
@@ -416,7 +416,7 @@
 | `units.TEMPLATED tpl_depth · bond.frame.year_hour` | You pass something your first family began to the young ones after you, adding to it alongside them through your later years. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_hour.coming` | In your Late Chapter, you add to something your first home started, with the people after you working beside you. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_hour.lived` | In your Late Chapter, you have taken up something your first family started and built on it beside the people after you. |
-| `units.TEMPLATED tpl_depth · bond.frame.year_month` | Your working life starts at a run from the household you grew up in, through doors your parents or siblings open for you. |
+| `units.TEMPLATED tpl_depth · bond.frame.year_month` | Your working life starts at a run from the home you grew up in, through doors your parents or siblings open for you. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month.coming` | In your Rising Chapter, you start your working life at a run, through doors your parents or siblings open for you. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month.lived` | In your Rising Chapter, you have started your working life at a run, through openings your parents or siblings made for you. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month.lived_past` | In your Rising Chapter, you started your working life at a run, through openings your parents or siblings made for you. |
@@ -424,26 +424,26 @@
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_day.coming` | In your Home Chapter, you line up your first family, your work and your own home behind one aim and carry it with more force at each stage. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_day.lived` | In your Home Chapter, you have lined up your first family, your work and your own home behind one aim and carried it with more force at each stage. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_day.lived_past` | In your Home Chapter, you lined up your first family, your work and your own home behind one aim and carried it with more force at each stage. |
-| `units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour` | You watch one story gather weight across every part of your life, from your first home through work and partnership to the people after you. |
+| `units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour` | You watch one story gather weight across every part of your life, from your first home through work and love to the people after you. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour.coming` | In your Late Chapter, you watch one story gather weight from your first home through work and the home you make to the people after you. |
-| `units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour.lived` | In your Late Chapter, you have watched one story gather weight across your whole life, from your first home through work and partnership to the people after you. |
+| `units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour.lived` | In your Late Chapter, you have watched one story gather weight across your whole life, from your first home through work and love to the people after you. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_hour` | You carry skills learned in your first home through your career into the people you train, becoming the link that passes them forward. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_hour.coming` | In your Late Chapter, you carry skills learned in your first home through your career into the people you train and become the link that passes them forward. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_hour.lived` | In your Late Chapter, you have carried skills learned in your first home through your career into the people you trained and become the link that passes them forward. |
-| `units.TEMPLATED tpl_depth · bond.harm.day_hour` | You spend years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud. |
-| `units.TEMPLATED tpl_depth · bond.harm.day_hour.coming` | In your Late Chapter, you smooth over a quiet friction between your home life and the young people in your life, the complaints nobody says out loud. |
-| `units.TEMPLATED tpl_depth · bond.harm.day_hour.lived` | You have spent years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud. |
+| `units.TEMPLATED tpl_depth · bond.harm.day_hour` | You spend years smoothing over a quiet strain between your home life and the young people you guide, the complaints nobody says out loud. |
+| `units.TEMPLATED tpl_depth · bond.harm.day_hour.coming` | In your Late Chapter, you smooth over a quiet strain between your home life and the younger people you guide, the complaints nobody says out loud. |
+| `units.TEMPLATED tpl_depth · bond.harm.day_hour.lived` | You have spent years smoothing over a quiet strain between your home life and the young people you guide, the complaints nobody says out loud. |
 | `units.TEMPLATED tpl_depth · bond.harm.month_day` | Late evenings and calls on days off wear quietly at your home life, and you guard one part of every week from your work. |
 | `units.TEMPLATED tpl_depth · bond.harm.month_day.coming` | In your Home Chapter, you notice late evenings and calls on days off wearing at your home life and guard one part of every week from your work. |
-| `units.TEMPLATED tpl_depth · bond.harm.month_day.lived` | In your Home Chapter, you have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work. |
-| `units.TEMPLATED tpl_depth · bond.harm.month_day.lived_past` | In your Home Chapter, you felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work. |
+| `units.TEMPLATED tpl_depth · bond.harm.month_day.lived` | You have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work. |
+| `units.TEMPLATED tpl_depth · bond.harm.month_day.lived_past` | You felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work. |
 | `units.TEMPLATED tpl_depth · bond.harm.month_hour` | Your work rubs at the people after you in small ways, a missed evening or a forgotten promise that you make up to them in person. |
 | `units.TEMPLATED tpl_depth · bond.harm.month_hour.coming` | In your Late Chapter, you make up in person for the small ways your work rubs at the people after you, a missed evening or a forgotten promise. |
-| `units.TEMPLATED tpl_depth · bond.harm.month_hour.lived` | In your Late Chapter, you have made up in person for the small ways your work rubs at the people after you, a missed evening or a forgotten promise. |
-| `units.TEMPLATED tpl_depth · bond.harm.year_day` | You settle an old irritation from your first home one small argument at a time, after it follows you into your life with a partner. |
+| `units.TEMPLATED tpl_depth · bond.harm.month_hour.lived` | You have made up in person for the small ways your work rubs at the young people who look up to you, a missed evening or a forgotten promise. |
+| `units.TEMPLATED tpl_depth · bond.harm.year_day` | You settle an old irritation from your first home one small argument at a time, after it follows you into your own home. |
 | `units.TEMPLATED tpl_depth · bond.harm.year_day.coming` | In your Home Chapter, you settle an old irritation from your first home one small argument at a time, when it follows you into a home of your own. |
-| `units.TEMPLATED tpl_depth · bond.harm.year_day.lived` | In your Home Chapter, you have settled an old irritation from your first home one small argument at a time, after it followed you into your life with a partner. |
-| `units.TEMPLATED tpl_depth · bond.harm.year_day.lived_past` | In your Home Chapter, you settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond. |
+| `units.TEMPLATED tpl_depth · bond.harm.year_day.lived` | You have settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond. |
+| `units.TEMPLATED tpl_depth · bond.harm.year_day.lived_past` | You settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond. |
 | `units.TEMPLATED tpl_depth · bond.harm.year_hour` | You notice a tone or a rule from your childhood rubbing at how you treat the children you raise or train, and smooth it over before it grows. |
 | `units.TEMPLATED tpl_depth · bond.harm.year_hour.coming` | In your Late Chapter, you hear a tone or a rule from your childhood in how you treat anyone younger you guide, and smooth it over before it grows. |
 | `units.TEMPLATED tpl_depth · bond.harm.year_hour.lived` | You have heard a tone or a rule from your childhood in how you treat anyone younger in your keeping, and smoothed it over before it grew. |
@@ -452,42 +452,42 @@
 | `units.TEMPLATED tpl_depth · bond.none_hard` | You move from one chapter of your life to the next without a sharp break, because the four chapters of your chart sit easily beside each other. |
 | `units.TEMPLATED tpl_depth · bond.punish.day_hour` | The same argument returns at home between you and those who follow you, but you break the loop by changing your own rule first. |
 | `units.TEMPLATED tpl_depth · bond.punish.day_hour.coming` | In your Late Chapter, you meet the same argument again and again at home with those who follow you, and break the loop by changing your own rule first. |
-| `units.TEMPLATED tpl_depth · bond.punish.day_hour.lived` | In your Late Chapter, you have met the same argument again and again at home with those who followed you, and broken the loop by changing your own rule first. |
-| `units.TEMPLATED tpl_depth · bond.punish.month_day` | You bring the standards of your work home, holding a partner to the demands you make of colleagues until you draw a line where the job stops. |
+| `units.TEMPLATED tpl_depth · bond.punish.day_hour.lived` | You have met the same argument again and again at home with those who followed you, and broken the loop by changing your own rule first. |
+| `units.TEMPLATED tpl_depth · bond.punish.month_day` | You bring the standards of your work home and hold the people closest to you to them, until you draw a line where the job stops. |
 | `units.TEMPLATED tpl_depth · bond.punish.month_day.coming` | In your Home Chapter, you hold the people closest to you to the demands you make at work, until you draw a line where the job stops. |
-| `units.TEMPLATED tpl_depth · bond.punish.month_day.lived` | In your Home Chapter, you have brought your work standards home and held a partner to what you asked of colleagues until you drew a line where the job stopped. |
+| `units.TEMPLATED tpl_depth · bond.punish.month_day.lived` | You have brought your work standards home and held the people closest to you to them, until you drew a line where the job stopped. |
 | `units.TEMPLATED tpl_depth · bond.punish.month_day.lived_past` | In your Home Chapter, you brought your work standards home and held the people closest to you to them, until you drew a line where the job stopped. |
 | `units.TEMPLATED tpl_depth · bond.punish.month_hour` | You pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years. |
 | `units.TEMPLATED tpl_depth · bond.punish.month_hour.coming` | In your Late Chapter, you pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years. |
-| `units.TEMPLATED tpl_depth · bond.punish.month_hour.lived` | In your Late Chapter, you have passed the pressure you put on yourself at work to the people you trained, easing it once you saw them repeat your hardest years. |
-| `units.TEMPLATED tpl_depth · bond.punish.year_day` | You hear old house rules from your childhood in your own voice with a partner, and rewrite them one at a time as they come back. |
+| `units.TEMPLATED tpl_depth · bond.punish.month_hour.lived` | You have passed the pressure you put on yourself at work to the people you trained, easing it once you saw them repeat your hardest years. |
+| `units.TEMPLATED tpl_depth · bond.punish.year_day` | You hear old house rules from your childhood in your own voice, and you rewrite them one at a time as they come back. |
 | `units.TEMPLATED tpl_depth · bond.punish.year_day.coming` | In your Home Chapter, you hear old house rules from your childhood in your own voice and rewrite them one at a time as they come back. |
-| `units.TEMPLATED tpl_depth · bond.punish.year_day.lived` | You have heard old house rules from your childhood in your own voice with a partner, and rewritten them one at a time as they came back. |
-| `units.TEMPLATED tpl_depth · bond.punish.year_day.lived_past` | In your Home Chapter, you heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back. |
-| `units.TEMPLATED tpl_depth · bond.punish.year_hour` | You hold the people after you to the standards you were raised on, with the same friction repeating until you decide which of those rules to keep. |
-| `units.TEMPLATED tpl_depth · bond.punish.year_hour.coming` | In your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same friction until you decide which rules to keep. |
-| `units.TEMPLATED tpl_depth · bond.punish.year_hour.lived` | In your Late Chapter, you have held the people after you to the standards you were raised on, meeting the same friction until you chose which rules to keep. |
+| `units.TEMPLATED tpl_depth · bond.punish.year_day.lived` | You have heard old house rules from your childhood in your own voice with someone close, and rewritten them one at a time as they came back. |
+| `units.TEMPLATED tpl_depth · bond.punish.year_day.lived_past` | You heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back. |
+| `units.TEMPLATED tpl_depth · bond.punish.year_hour` | You hold the people after you to the standards you were raised on, with the same pushback repeating until you decide which of those rules to keep. |
+| `units.TEMPLATED tpl_depth · bond.punish.year_hour.coming` | In your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same pushback until you decide which rules to keep. |
+| `units.TEMPLATED tpl_depth · bond.punish.year_hour.lived` | You have held the people after you to the standards you were raised on, meeting the same pushback until you chose which rules to keep. |
 | `units.TEMPLATED tpl_depth · bond.punish.year_month` | Your family's expectations follow you into every job, driving you harder than any boss asks until you settle on your own measure. |
-| `units.TEMPLATED tpl_depth · bond.punish.year_month.lived_past` | In your Rising Chapter, you carried your family's expectations into every job and drove yourself harder than any boss asked, until you settled on your own measure. |
+| `units.TEMPLATED tpl_depth · bond.punish.year_month.lived_past` | You carried your family's expectations into every job and drove yourself harder than any boss asked, until you settled on your own measure. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.day_hour` | What you struggle with at home shows up again in the people after you, and you break the habit in yourself before they take it on. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.day_hour.coming` | In your Late Chapter, you see your struggles at home show up again in the people after you, and break the habit in yourself before they take it on. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.day_hour.lived` | You have seen what you struggle with at home show up again in the people after you, and broken the habit in yourself before they took it on. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_day` | You make the same mistake at work and at home, taking on too much and resenting it later, catching it sooner each time it returns. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_day.coming` | In your Home Chapter, you take on too much at work and at home and resent it later, catching the habit sooner each time it returns. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived` | You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returned. |
-| `units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived_past` | In your Home Chapter, you took on too much at work and at home and resented it later, catching the mistake sooner each time it returned. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived_past` | You took on too much at work and at home and resented it later, catching the mistake sooner each time it returned. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_hour` | You meet a habit that holds you back at work a second time in your later life, seeing it coming early and turning it down. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_hour.coming` | In your Late Chapter, you meet an old working habit a second time, but this time you see it coming and turn it down. |
-| `units.TEMPLATED tpl_depth · bond.selfpunish.month_hour.lived` | In your Late Chapter, you have met a habit from your working years a second time, and recognised it soon enough to turn it down. |
-| `units.TEMPLATED tpl_depth · bond.selfpunish.year_day` | The quarrel you grew up around repeats in your own home with a partner, and you end it by changing your own part in it. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.month_hour.lived` | You have met a habit from your working years a second time, and recognised it soon enough to turn it down. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.year_day` | The quarrel you grew up around comes back in your own home, and you end it by changing your own part in it. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.year_day.coming` | In your Home Chapter, you meet the quarrel you grew up around again in your own home and end it by changing your part in it. |
-| `units.TEMPLATED tpl_depth · bond.selfpunish.year_day.lived` | In your Home Chapter, you have met the quarrel you grew up around again in your own home with a partner and ended it by changing your part in it. |
-| `units.TEMPLATED tpl_depth · bond.selfpunish.year_day.lived_past` | In your Home Chapter, you met the quarrel you grew up around again in your own home and ended it by changing your part in it. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.year_day.lived` | You have met the quarrel you grew up around again in your own home and ended it by changing your part in it. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.year_day.lived_past` | You met the quarrel you grew up around again in your own home and ended it by changing your part in it. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.year_hour` | Your childhood plays out again around the young ones in your care, and the old scene gets a different ending once you recognise it early. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.year_hour.coming` | In your Late Chapter, you see your childhood play out again around anyone young in your care and give the old scene a different ending by recognising it early. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.year_hour.lived` | You have watched your childhood play out again around the young ones in your care, and given the old scene a different ending by recognising it early. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.year_month` | You play the role you had in your family again at work, the peacemaker or the one who carries everything, and change it once you see it twice. |
-| `units.TEMPLATED tpl_depth · bond.selfpunish.year_month.lived_past` | In your Rising Chapter, you played your old family role again at work as the peacemaker or the one who carried everything, and changed it once you saw it twice. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.year_month.lived_past` | You played your old family role again at work as the peacemaker or the one who carried everything, and changed it once you saw it twice. |
 | `units.TEMPLATED tpl_depth · bridge.season_breaker` | Your season leans on the same force that strains what your chart is built on. You use it for balance and watch what it takes from your work. |
 | `units.TEMPLATED tpl_depth · bridge.season_structure` | Your chart is built on {element}, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you. |
 | `units.TEMPLATED tpl_depth · rescue.officer` | Outside pressure protects it, a boss or a rule or a deadline, and you meet that pressure in {when}. |
@@ -534,11 +534,11 @@
 | `units.TEMPLATED tpl_depth · structure_rule.passed` | Only your own element shows from your strongest seat, and an equal cannot lead your chart. The {god} who holds the seat leads it instead, and you answer to it first. |
 | `units.TEMPLATED tpl_depth · structure_rule.ren` | Your strongest seat holds your own element at its sharpest. Your chart is built around your own will, and you answer first to what you decide. |
 | `units.TEMPLATED tpl_depth · structure_rule.residual` | A trace of {element} deep in your strongest seat shows on {count} of your stems. That makes the {god} the organising force of your life, and you answer to it more than to the {holder} who holds the seat. |
-| `units.TEMPLATED tpl_depth · year_bond.bind.day` | You draw a partner or a household closer this year, and the life you share takes on a firmer shape. |
+| `units.TEMPLATED tpl_depth · year_bond.bind.day` | You draw the people closest to you nearer this year, and the life you are building takes on a firmer shape. |
 | `units.TEMPLATED tpl_depth · year_bond.bind.month` | You tie yourself to a workplace or a team this year more firmly than before, by contract or by loyalty. |
-| `units.TEMPLATED tpl_depth · year_bond.clash.day` | You change something at home this year, an address or the way you share your life with a partner. |
+| `units.TEMPLATED tpl_depth · year_bond.clash.day` | You change something at home this year, an address or the way you share your days with the people closest to you. |
 | `units.TEMPLATED tpl_depth · year_bond.clash.month` | You leave a role or a team you have outgrown this year, by your own choice or by theirs. |
-| `units.TEMPLATED tpl_depth · year_bond.frame.day` | You make a decision about home or partnership this year that you have been circling for a while. |
+| `units.TEMPLATED tpl_depth · year_bond.frame.day` | You make a decision about home or love this year that you have been circling for a while. |
 | `units.TEMPLATED tpl_depth · year_bond.frame.month` | You gather people and momentum around one idea at work this year, and it carries further than you planned. |
 | `units.TG_PATTERN bi_jie_duo_cai · blueprint_line` | Because equals and money share your chart, you lose most where you share most with friends and family but keep what stays in your own name. |
 | `units.TG_PATTERN cai_guan_xiang_sheng · blueprint_line` | Your good results keep earning you a bigger role, and promotion comes on your record more than on anything you ask for. |
@@ -1042,3 +1042,97 @@
 | `retired_2026-12-03_beta1_batch.units.STRUCTURE piancai_ge · status.strained.heavywealth` | More chances reach you than your strength can follow up, and deals you opened stall half done. You spread yourself across every opening, and none gets the weight it needs. |
 | `retired_2026-12-03_beta1_batch.units.GOD jiecai · season_need.hidden` | Deep down, you hold a sliver of your element's other half, a quiet will to win that answers the season when it pushes hardest against you. |
 | `retired_2026-12-03_beta1_batch.units.GOD jiecai · season_need.rooted` | Out of sight, you keep your element in its second form as a competitive reserve, ready to stand your ground when the season pushes back. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.bind.day_hour.lived` | In your Late Chapter, you have drawn younger people into the home you made with a partner, and that household has become the centre of your later years. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.clash.day_hour.lived` | In your Late Chapter, you have felt the people after you pull against the home you share with a partner, and kept both by moving house or reworking your days. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.clash.year_day.lived` | In your Home Chapter, you have made a household that breaks sharply from the home of your childhood and kept a partner and your first family carefully apart. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.day_hour.lived` | In your Late Chapter, you have pulled together with a partner and the young ones you raised or trained around one shared aim and watched your household grow stronger. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.month_day.lived` | In your Home Chapter, you have fed your work straight into your household, with a partner backing the same plan or running something with you. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.year_day.lived` | In your Home Chapter, you have built a household with a partner and had your first family standing behind you with help close at hand. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.month_day_hour.lived` | What you started in your rising years has grown through your Home Chapter into your later life, with work, a partner and the next generation adding to it. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour.lived` | In your Late Chapter, you have watched one story gather weight across your whole life, from your first home through work and partnership to the people after you. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.day_hour.lived` | You have spent years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.year_day.lived` | In your Home Chapter, you have settled an old irritation from your first home one small argument at a time, after it followed you into your life with a partner. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.month_day.lived` | In your Home Chapter, you have brought your work standards home and held a partner to what you asked of colleagues until you drew a line where the job stopped. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.year_day.lived` | You have heard old house rules from your childhood in your own voice with a partner, and rewritten them one at a time as they came back. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.selfpunish.year_day.lived` | In your Home Chapter, you have met the quarrel you grew up around again in your own home with a partner and ended it by changing your part in it. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.bind.day_hour` | Your home with a partner pulls the younger people in your life close, and that household anchors your later years. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.bind.month_day` | Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.clash.day_hour` | The people after you pull against the life you share with a partner, but you keep both by moving house or reworking your days. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.clash.year_day` | You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.day_hour` | You, a partner and the young ones you raise or train pull together around one shared aim, your household growing stronger with each passing year. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.month_day` | Your work feeds straight into your household, with you and a partner backing the same plan or running something together. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.year_day` | Your first family stands behind the home you make, keeping their help close at hand while you build a household with a partner. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour` | You watch one story gather weight across every part of your life, from your first home through work and partnership to the people after you. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.day_hour` | You spend years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.year_day` | You settle an old irritation from your first home one small argument at a time, after it follows you into your life with a partner. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.month_day` | You bring the standards of your work home, holding a partner to the demands you make of colleagues until you draw a line where the job stops. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.year_day` | You hear old house rules from your childhood in your own voice with a partner, and rewrite them one at a time as they come back. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.selfpunish.year_day` | The quarrel you grew up around repeats in your own home with a partner, and you end it by changing your own part in it. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.year_month` | Your working life starts at a run from the household you grew up in, through doors your parents or siblings open for you. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · year_bond.bind.day` | You draw a partner or a household closer this year, and the life you share takes on a firmer shape. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · year_bond.clash.day` | You change something at home this year, an address or the way you share your life with a partner. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · year_bond.frame.day` | You make a decision about home or partnership this year that you have been circling for a while. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.month_day.lived` | In your Home Chapter, you have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.month_day.lived_past` | In your Home Chapter, you felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.month_hour.lived` | In your Late Chapter, you have made up in person for the small ways your work rubs at the people after you, a missed evening or a forgotten promise. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.year_day.lived_past` | In your Home Chapter, you settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.day_hour.lived` | In your Late Chapter, you have met the same argument again and again at home with those who followed you, and broken the loop by changing your own rule first. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.month_hour.lived` | In your Late Chapter, you have passed the pressure you put on yourself at work to the people you trained, easing it once you saw them repeat your hardest years. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.year_day.lived_past` | In your Home Chapter, you heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.year_month.lived_past` | In your Rising Chapter, you carried your family's expectations into every job and drove yourself harder than any boss asked, until you settled on your own measure. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived_past` | In your Home Chapter, you took on too much at work and at home and resented it later, catching the mistake sooner each time it returned. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.selfpunish.month_hour.lived` | In your Late Chapter, you have met a habit from your working years a second time, and recognised it soon enough to turn it down. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.selfpunish.year_day.lived_past` | In your Home Chapter, you met the quarrel you grew up around again in your own home and ended it by changing your part in it. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.selfpunish.year_month.lived_past` | In your Rising Chapter, you played your old family role again at work as the peacemaker or the one who carried everything, and changed it once you saw it twice. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.year_hour.lived` | In your Late Chapter, you have held the people after you to the standards you were raised on, meeting the same friction until you chose which rules to keep. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.year_hour.coming` | In your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same friction until you decide which rules to keep. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.punish.year_hour` | You hold the people after you to the standards you were raised on, with the same friction repeating until you decide which of those rules to keep. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.harm.day_hour.coming` | In your Late Chapter, you smooth over a quiet friction between your home life and the young people in your life, the complaints nobody says out loud. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.clash.year_hour.lived` | You have guided the people after you by rules you wrote yourself, because little from the house you grew up in passes to them cleanly. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.clash.year_day.lived_past` | In your Home Chapter, you made a home that broke sharply from your childhood home and kept your closest bond and your first family carefully apart. |
+| `retired_2026-12-04_beta1_rescore.units.TEMPLATED tpl_depth · bond.frame.day_hour.coming` | In your Late Chapter, you rally the people at home and anyone younger you raise or train around one shared aim and watch your household grow stronger. |
+| `retired_2026-12-04_beta1_rescore.units.GOD bijian · season_need.shown` | You lean on yourself in plain view and work side by side with equals, and that open self-reliance gives your birth season the balance it calls for. |
+| `retired_2026-12-04_beta1_rescore.units.GOD bijian · season_need.rooted` | Out of sight, you brace yourself with your own element, and that private footing keeps the season from pushing you off balance. |
+| `retired_2026-12-04_beta1_rescore.units.GOD bijian · season_need.hidden` | You carry a thin seam of your own element deep down, enough to keep you upright when the season weighs heavily on you. |
+| `retired_2026-12-04_beta1_rescore.units.GOD jiecai · season_need.shown` | In the open, you compete hard and share what you win with the people around you, a bold streak that steadies a season leaning against you. |
+| `retired_2026-12-04_beta1_rescore.units.GOD jiecai · season_need.rooted` | Out of sight, you keep a competitive reserve and draw on it to stand your ground when the season pushes back. |
+| `retired_2026-12-04_beta1_rescore.units.GOD jiecai · season_need.hidden` | Deep down, you keep a quiet wish to win that wakes when the season pushes hardest against you, and you stand your ground with it. |
+| `retired_2026-12-04_beta1_rescore.units.GOD piancai · season_need.shown` | You take chances in full view, widening your circle with every deal, and that wide reach is the opening your season wants. |
+| `retired_2026-12-04_beta1_rescore.units.GOD piancai · season_need.rooted` | Quietly, you keep a side door open to deals and chances, a steady source of new openings that keeps your season in balance. |
+| `retired_2026-12-04_beta1_rescore.units.GOD piancai · season_need.hidden` | Hidden deep, you keep a small taste for range, and the rare chance you take far from home gives your season something to work on. |
+| `retired_2026-12-04_beta1_rescore.units.GOD pianyin · season_need.shown` | You work openly from an unusual angle and feed yourself from sources few people use, the support your season looks for. |
+| `retired_2026-12-04_beta1_rescore.units.GOD pianyin · season_need.rooted` | In private, you feed yourself by a back route, an unusual method or subject that gives your season the support it calls for. |
+| `retired_2026-12-04_beta1_rescore.units.GOD pianyin · season_need.hidden` | Underneath it all, you keep a thin thread of private study, a trickle that feeds you through the season. |
+| `retired_2026-12-04_beta1_rescore.units.GOD qisha · season_need.shown` | Up front and in plain sight, you take on demanding work, and its pressure shapes you into the firmness your season wants. |
+| `retired_2026-12-04_beta1_rescore.units.GOD qisha · season_need.rooted` | Inside, you hold yourself to a demanding standard, and that unseen pressure gives you the backbone your season calls for. |
+| `retired_2026-12-04_beta1_rescore.units.GOD qisha · season_need.hidden` | Under everything else, you carry a thin edge of discipline that wakes when it counts and tempers a season that would go slack. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shangguan · season_need.shown` | You speak up in front of everyone, letting your talent cut a channel for the force your season keeps pent up in you. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shangguan · season_need.rooted` | Behind the scenes, you sharpen your talent and your opinions, a steady vent for the pressure your season builds up in you. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shangguan · season_need.hidden` | Buried deep, you keep a faint vent for your sharp voice, enough to release the force a closed season would otherwise trap. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shishen · season_need.shown` | With your making on show, you turn what builds up in you into things people enjoy, the outlet your season calls for. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shishen · season_need.rooted` | Away from view, you keep making things at an easy pace, a steady release for the force the season stores in you. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shishen · season_need.hidden` | Far below the surface, you keep a narrow outlet, a small habit of making things that lets out some of what the season holds in. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengcai · season_need.shown` | You earn steadily and keep good order in plain view, and that careful habit gives the season something solid to hold. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengcai · season_need.rooted` | You keep a steady store out of sight, money earned and kept with care, and that quiet order gives your season firm ground. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengcai · season_need.hidden` | Deep in reserve, you hold a small and solid store of earned value, something steady to work with whatever the season brings. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengguan · season_need.shown` | In plain sight, you keep to the rules and the role you hold, and that visible order gives your season the measure it needs. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengguan · season_need.rooted` | Without making a show of it, you keep your commitments and your role in order, the frame that steadies your season. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengguan · season_need.hidden` | Tucked into one deep corner, you keep a slight sense of measure, a quiet check that gives your season some shape. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengyin · season_need.shown` | You take help and learning openly, from people who teach and look after you, and that care feeds you the way your season wants. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengyin · season_need.rooted` | Underneath, you draw on a quiet source of learning and care, the steady nourishment your season leans on. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengyin · season_need.hidden` | Somewhere deep, you hold a faint source of care and learning that you go back to whenever the season turns hard. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shangguan · seen.inside` | You rewrite other people's work in your head and want your talent noticed without having to point to it. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengcai · seen.inside` | You keep a private tally of what things cost and sleep better with something put aside. |
+| `retired_2026-12-04_beta1_rescore.units.GOD piancai · seen.inside` | You have a second plan that nobody has heard about and want more open roads than you admit. |
+| `retired_2026-12-04_beta1_rescore.units.GOD jiecai · seen.inside` | You keep score with the people closest to you, and you want to win more than you let on. |
+| `retired_2026-12-04_beta1_rescore.units.GOD pianyin · seen.inside` | You think in strange directions and keep most of those thoughts to yourself. |
+| `retired_2026-12-04_beta1_rescore.units.GOD shangguan · missing` | Arguing back is not your first reflex when a plan looks wrong. You follow the brief as written and raise objections late and politely, after the decision is made. |
+| `retired_2026-12-04_beta1_rescore.units.GOD zhengyin · missing` | You learned early to reassure yourself and to praise your own effort. You trust help more when you did not have to ask for it. |
+| `retired_2026-12-04_beta1_rescore.units.STRUCTURE shangguan_ge · status.broken.magistrate` | Every rule above you turns into an argument nothing softens, and the people in charge hear your sharpest lines. You get through on talent people pay for outside any chain of command. |
+| `retired_2026-12-04_beta1_rescore.units.STRUCTURE pianyin_ge · status.strained.excess` | More private thinking fills your days than you can turn into anything. You go deeper into a niche than anyone can follow, alone with ideas nobody asks to see. |
+| `retired_2026-12-04_beta1_rescore.units.STRUCTURE zhengguan_ge · status.formed.cured.seal` | Friction reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go. |
+| `retired_2026-12-04_beta1_rescore.units.STRUCTURE zhengguan_ge · status.formed.cured` | Something in your chart pushes against the order you keep, and something else in it settles the matter before it costs you the role. You hold your standing through the friction. |
+| `retired_2026-12-04_beta1_rescore.units.STRUCTURE jianlu_ge · status.strained.unchecked` | Pressure reaches you raw, with nothing in your chart to turn it into finished work. You take each test head on and alone, spending more force on it than it needed. |
+| `retired_2026-12-04_beta1_rescore.units.STRUCTURE zhengyin_ge · status.strained.excess` | More support and study surround you than you can put to use, and preparing keeps standing in for doing. You stay well looked after and underused, ready for work you could already do. |
+| `retired_2026-12-04_beta1_rescore.units.STRUCTURE officer · status.broken.unchecked` | The General bears down with nothing to check it, and more is asked of you than you can carry alone. You get through on the allies beside you, and each hard stretch leaves you tougher. |
+| `retired_2026-12-04_beta1_rescore.units.GOD jiecai · year_domain.Career` | You keep your share this year by naming it before anyone else does, as a colleague or partner reaches for the same credit. |

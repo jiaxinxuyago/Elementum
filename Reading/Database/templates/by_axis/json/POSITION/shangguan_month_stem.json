@@ -20,11 +20,11 @@
       "Social"
     ],
     "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
-    "reading": "At work and in class you run out of patience quickly with rules that exist only for show. You need your work to be judged fairly, and you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
+    "reading": "At work and in class you run out of patience quickly with rules that exist only for show. You need your work to be judged fairly, shining under bosses who reward results and stalling under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
     "teaser": "You show your talent first and your discipline later, and both are real. You get in the door on the first and stay on the second.",
     "domain_readings": {
       "Career": "You do better on a stage than at a desk, and work with performance in it suits you. Pitching, teaching, creating and leading from the front all bring out your best. You wilt under close supervision and grow under a spotlight.",
-      "Social": "You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, and you let the detractors keep each other company. You choose the sides yourself, and you accept being polarising as the cost of being heard."
+      "Social": "You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, while the detractors keep each other company. You choose the sides yourself and accept being polarising as the cost of being heard."
     },
     "life_chapter": null,
     "relations": "Among your bosses and teachers you remember the ones who bet on you and the ones who tried to leash you. You are fiercely loyal at work as long as you are respected, and a boss who learns that early saves you both a wasted season.",
@@ -101,6 +101,10 @@
         "shadow_line": "When performing takes over, you keep the show running all day and need applause even at breakfast.",
         "turn_friction": "When you turn every gathering into a stage, your colleagues become an audience and your meetings become reviews. Do one thing anonymously this month.",
         "domain_readings.Social": "You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, and you let the detractors keep each other company. Being polarising works for you when you choose the sides."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "At work and in class you run out of patience quickly with rules that exist only for show. You need your work to be judged fairly, and you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
+        "domain_readings.Social": "You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, and you let the detractors keep each other company. You choose the sides yourself, and you accept being polarising as the cost of being heard."
       }
     }
   },
@@ -347,6 +351,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-406); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-294)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-295)"
     }
   ]
 }

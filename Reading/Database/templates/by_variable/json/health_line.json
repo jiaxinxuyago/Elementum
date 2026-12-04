@@ -33,7 +33,7 @@
         "id": "bijian_year_branch",
         "key": "比肩在年支",
         "canonical_name": "The Twin inside the Year Gate",
-        "value": "You are quietly durable, and you carry a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best."
+        "value": "You are quietly durable, carrying a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best."
       },
       {
         "id": "bijian_month_stem",
@@ -51,7 +51,7 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. You mend within days in the weeks you say it early."
+        "value": "You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. In weeks you admit it early, you recover within days."
       },
       {
         "id": "bijian_hour_stem",
@@ -195,7 +195,7 @@
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "You feel lively in motion, and your energy pools when you sit still for long. You stay in good running order with daily walks and a trip each season."
+        "value": "You feel lively in motion, and your energy pools when you sit still for long. A day indoors leaves you heavier than a long walk does."
       },
       {
         "id": "piancai_year_branch",
@@ -213,7 +213,7 @@
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones, and you rest through them poorly."
+        "value": "Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones and rest through them poorly."
       },
       {
         "id": "piancai_day_branch",
@@ -243,7 +243,7 @@
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "You come from steady stock and keep well on routine, and you wear down only through neglect that slips past you."
+        "value": "You come from steady stock and keep well on routine, wearing down only through neglect that slips past you."
       },
       {
         "id": "zhengcai_month_stem",
@@ -339,7 +339,7 @@
         "id": "zhengguan_month_branch",
         "key": "正官在月支",
         "canonical_name": "The Magistrate inside the Month Gate",
-        "value": "You stay well on a working rhythm, and regular hours suit your body. When your weekends stay free of the working week, you feel better in both."
+        "value": "A working rhythm and regular hours suit your body. When your weekends stay free of the working week, you feel better in both."
       },
       {
         "id": "zhengguan_day_branch",
@@ -351,7 +351,7 @@
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, and you ration them."
+        "value": "You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, though you ration them."
       },
       {
         "id": "zhengguan_hour_branch",
@@ -411,7 +411,7 @@
         "id": "zhengyin_year_branch",
         "key": "正印在年支",
         "canonical_name": "The Sage inside the Year Gate",
-        "value": "You recover on trust and rest, and you only rest properly when someone close insists on it."
+        "value": "You recover on trust and rest, though you only rest properly when someone close insists on it."
       },
       {
         "id": "zhengyin_month_stem",

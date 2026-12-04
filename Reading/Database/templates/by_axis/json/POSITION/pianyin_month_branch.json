@@ -50,8 +50,8 @@
       "Career": {
         "headline": "Your work pays for what only you know.",
         "recognition": "You are the specialist people call when the usual answers fail. You trust knowledge you have dug out yourself, and you are drawn to a narrow field the mainstream ignores, preferring pay for strange work to praise for ordinary work. You earn more from the niche you choose than any ladder would pay you.",
-        "lived": "Your working life so far has run underground, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew.",
-        "lived_past": "Until your mid-thirties your working life ran underground, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew."
+        "lived": "So far you have worked out of sight, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew.",
+        "lived_past": "Until your mid-thirties you worked out of sight, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew."
       }
     },
     "__ore": {
@@ -114,6 +114,10 @@
         "shadow_line": "If you trust your insight too far, it sours into suspicion and you see motives in what is only a passing mood.",
         "turn_friction": "When thinking takes over, you keep researching instead of acting, and the errand has no end. Finish one thing and hand it over before you open the next book.",
         "domain_readings.Career": "From your first jobs and courses you become the one people call when the usual answers fail. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_climb.Career.lived": "Your working life so far has run underground, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew.",
+        "domain_climb.Career.lived_past": "Until your mid-thirties your working life ran underground, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew."
       }
     }
   },
@@ -429,6 +433,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-014 (DOM-520); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-199)"
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-200)"
     }
   ]
 }

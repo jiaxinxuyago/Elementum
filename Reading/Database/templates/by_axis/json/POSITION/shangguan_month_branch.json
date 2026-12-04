@@ -20,11 +20,11 @@
       "Mind"
     ],
     "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
-    "reading": "You spot the better version of a plan, a process or a piece of work almost at once, and the weaker version nags at you for days. An unfixed flaw weighs on you more than hard work does, and you keep improving things long after others call them finished, still thinking about them at night. Managers find you tiring and colleagues find you useful, and you are proud of being both.",
+    "reading": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, still turning things over at night, and that pace costs you rest. Managers find you tiring and colleagues find you useful, and you are proud of being both.",
     "teaser": "In work and study you cannot leave a flaw alone, and you earn best where people want your notes.",
     "domain_readings": {
-      "Career": "Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. You aim your critique at systems more easily than at people, and the systems are the ones that thank you.",
-      "Mind": "You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You build mastery when you take on one worthy revision at a time, and you spread yourself thin when you take on all of them at once."
+      "Career": "Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. You aim your critique at systems more easily than at people, and the systems are the ones that thank you.",
+      "Mind": "You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You start more revisions than you finish, and the ones you carry all the way through are the ones that make your name."
     },
     "life_chapter": null,
     "relations": "You see every colleague and classmate as improvable. The ones who welcome your notes become allies for life, while the rest need your silence more than your insight. Learning to tell them apart through your working years is your whole social curriculum.",
@@ -41,7 +41,7 @@
       },
       "Mind": {
         "headline": "Your mind never stops improving what it sees.",
-        "recognition": "You think in revisions, turning over a plan or an idea or your own opinion until it is better, and nothing feels quite finished to you. You carry a fault you have noticed until it is mended, and your mind keeps working when the day is over. You sleep best in the weeks when one hard problem has all of your attention.",
+        "recognition": "You think in revisions, turning over a plan or an idea or your own opinion until it is better, and nothing feels quite finished to you. You carry a fault you have noticed until it is mended, and your mind keeps working when the day is over. You take one hard problem to bed with you and wake with the next draft of it.",
         "lived": "Your mind has gone looking for faults since your late teens, in what you were taught and in what you believed yourself. You have changed big views only after arguing yourself into the new one, which leaves you with beliefs that survived your own questions.",
         "lived_past": "From sixteen to your mid-thirties your mind went looking for faults, in what you were taught and in what you believed yourself. You changed big views only after arguing yourself into the new one, which left you with beliefs that had survived your own questions."
       }
@@ -90,6 +90,12 @@
         "shadow_line": "When your inner editor turns on you, you revise yourself endlessly and do not let yourself reach a final draft.",
         "turn_catalyst": "When you see improvements and keep them to yourself, they compost into frustration. Make one fix public this month, however small.",
         "domain_readings.Career": "Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. You do your best work when your critique lands on systems rather than people, because systems thank you and people vary."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_climb.Mind.recognition": "You think in revisions, turning over a plan or an idea or your own opinion until it is better, and nothing feels quite finished to you. You carry a fault you have noticed until it is mended, and your mind keeps working when the day is over. You sleep best in the weeks when one hard problem has all of your attention.",
+        "domain_readings.Mind": "You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You build mastery when you take on one worthy revision at a time, and you spread yourself thin when you take on all of them at once.",
+        "reading": "You spot the better version of a plan, a process or a piece of work almost at once, and the weaker version nags at you for days. An unfixed flaw weighs on you more than hard work does, and you keep improving things long after others call them finished, still thinking about them at night. Managers find you tiring and colleagues find you useful, and you are proud of being both.",
+        "domain_readings.Career": "Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. You aim your critique at systems more easily than at people, and the systems are the ones that thank you."
       }
     }
   },
@@ -310,6 +316,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-405); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-121)"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-135)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-146)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-147)"
     }
   ]
 }

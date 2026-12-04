@@ -21,7 +21,7 @@
       "Growth"
     ],
     "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
-    "reading": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, and you stop chasing the views of others and follow your own questions further each year. You pass your thinking to the younger people around you slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it.",
+    "reading": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. With age you pass your thinking to the younger people around you slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it.",
     "teaser": "You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows.",
     "domain_readings": {
       "Family": "In your later years you keep a home where a shut door is respected, and your ties there stay quiet and lasting. You come out of your study for meals and conversation, and the people at home know you by those returns.",
@@ -132,6 +132,9 @@
         "turn_catalyst": "When your depth runs low, you fill your days with errands and stop thinking anything through. Give one question a whole quiet morning this week.",
         "health_line": "As you age, your energy follows your stillness. You keep steady on long quiet hours and a daily walk, and a crowded calendar wears you thin.",
         "domain_readings.Growth": "Your growth in later years works like a still, drawing off what you have learned until only what mattered is left. You refine more than you collect now, and what comes out clear is what you share with the people who ask."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, and you stop chasing the views of others and follow your own questions further each year. You pass your thinking to the younger people around you slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it."
       }
     }
   },
@@ -498,6 +501,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-041 (DOM-508); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-088)"
     }
   ]
 }

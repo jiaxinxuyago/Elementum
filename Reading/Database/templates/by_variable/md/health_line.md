@@ -22,10 +22,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Archetype | Key | Value |
 |---|---|---|
 | **The Twin at the Year Gate** | 比肩在年干 | You carry your loads without mentioning them, and your strong frame hides how much you are holding. You feel lighter in the weeks you set one of them down. |
-| **The Twin inside the Year Gate** | 比肩在年支 | You are quietly durable, and you carry a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best. |
+| **The Twin inside the Year Gate** | 比肩在年支 | You are quietly durable, carrying a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best. |
 | **The Twin at the Month Gate** | 比肩在月干 | Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. |
 | **The Twin inside the Month Gate** | 比肩在月支 | You run hot and quiet at work, and you push on until your body forces a pause. You recover best when rest is a task on your own list. |
-| **The Twin inside the Day Gate** | 比肩在日支 | You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. You mend within days in the weeks you say it early. |
+| **The Twin inside the Day Gate** | 比肩在日支 | You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. In weeks you admit it early, you recover within days. |
 | **The Twin at the Hour Gate** | 比肩在时干 | You stay strong in later life through steady training, and you stiffen up when pride keeps you from asking for a hand. |
 | **The Twin inside the Hour Gate** | 比肩在时支 | You stay well in later life through company, and caring for your friendships is caring for your body. You look after both on a walk with a friend. |
 | **The Rival at the Year Gate** | 劫财在年干 | You burn energy in bursts and borrow from tomorrow, so brilliant days come before flat weeks. You feel sharpest when meals and sleep keep an even pace. |
@@ -49,15 +49,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Virtuoso inside the Day Gate** | 伤官在日支 | How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | You rally for big occasions and run flat afterwards, a rhythm your energy keeps through your Late Chapter. You stay well when you plan the rest that follows each one. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | You run warm into your Late Chapter on the fire of an engaged mind, a fire that forgets to want sleep. You burn steadily in the weeks you sleep enough. |
-| **The Horizon at the Year Gate** | 偏财在年干 | You feel lively in motion, and your energy pools when you sit still for long. You stay in good running order with daily walks and a trip each season. |
+| **The Horizon at the Year Gate** | 偏财在年干 | You feel lively in motion, and your energy pools when you sit still for long. A day indoors leaves you heavier than a long walk does. |
 | **The Horizon inside the Year Gate** | 偏财在年支 | You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. A change of scenery restores you before sameness wears you down. |
 | **The Horizon at the Month Gate** | 偏财在月干 | You run on the chase, bright while you pursue something and flat between hunts. You get through the lulls best on steady meals, sleep and walks. |
-| **The Horizon inside the Month Gate** | 偏财在月支 | Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones, and you rest through them poorly. |
+| **The Horizon inside the Month Gate** | 偏财在月支 | Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones and rest through them poorly. |
 | **The Horizon inside the Day Gate** | 偏财在日支 | You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling. |
 | **The Horizon at the Hour Gate** | 偏财在时干 | Your energy in later life feeds on new places, young voices and plans on the calendar. The one thing you need to dodge is a long spell of sitting still. |
 | **The Horizon inside the Hour Gate** | 偏财在时支 | You feel loose and easy while you keep moving, and you stiffen when you park yourself at home. Long walks and the odd flight keep your energy up. |
 | **The Steward at the Year Gate** | 正财在年干 | You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Honest routines keep your energy even. |
-| **The Steward inside the Year Gate** | 正财在年支 | You come from steady stock and keep well on routine, and you wear down only through neglect that slips past you. |
+| **The Steward inside the Year Gate** | 正财在年支 | You come from steady stock and keep well on routine, wearing down only through neglect that slips past you. |
 | **The Steward at the Month Gate** | 正财在月干 | You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Regular sleep keeps your energy solvent. |
 | **The Steward inside the Month Gate** | 正财在月支 | Your body runs on routine the way machinery runs on oil. You stay well through small daily habits that keep little strains from growing into big ones. |
 | **The Steward inside the Day Gate** | 正财在日支 | You run on regular meals and early nights, and you tire fast in a week when the routine goes. You rest easily once the day’s jobs are done. |
@@ -73,9 +73,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Magistrate at the Year Gate** | 正官在年干 | You hold yourself correctly and pay for it in stiffness, with shoulders that carry the family name. You loosen up only where it feels safe to slouch. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | You settle into routine gladly and quietly rebel against chaos, and irregular days drain you faster than hard work does. You keep the schedule, and it keeps you. |
 | **The Magistrate at the Month Gate** | 正官在月干 | You carry on with your duties and file your body’s tiredness under later. A full day off each season clears that file faster than you expect. |
-| **The Magistrate inside the Month Gate** | 正官在月支 | You stay well on a working rhythm, and regular hours suit your body. When your weekends stay free of the working week, you feel better in both. |
+| **The Magistrate inside the Month Gate** | 正官在月支 | A working rhythm and regular hours suit your body. When your weekends stay free of the working week, you feel better in both. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | You keep your body to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first. |
-| **The Magistrate at the Hour Gate** | 正官在时干 | You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, and you ration them. |
+| **The Magistrate at the Hour Gate** | 正官在时干 | You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, though you ration them. |
 | **The Magistrate inside the Hour Gate** | 正官在时支 | In your Late Chapter you sleep better each time a duty comes off your list, because your body rests once things are done. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | You run sensitive and private, picking up what others miss and tiring from what others enjoy. You come back to yourself with an early night after a busy day. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | You are particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. You go by your own sense of enough. |
@@ -85,7 +85,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Alchemist at the Hour Gate** | 偏印在时干 | Your energy in later years burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | As you age, your energy follows your stillness. You spend long quiet hours and take a daily walk, and a crowded calendar wears you thin. |
 | **The Sage at the Year Gate** | 正印在年干 | You respond to care the way a garden responds to rain, and you flourish when someone tends you. Going it alone drains you faster than it drains most people. |
-| **The Sage inside the Year Gate** | 正印在年支 | You recover on trust and rest, and you only rest properly when someone close insists on it. |
+| **The Sage inside the Year Gate** | 正印在年支 | You recover on trust and rest, though you only rest properly when someone close insists on it. |
 | **The Sage at the Month Gate** | 正印在月干 | You spend real energy holding the calm for others. You get it back fastest on evenings when someone else cooks and you have nothing to solve. |
 | **The Sage inside the Month Gate** | 正印在月支 | You thrive on a scholar’s rhythm of reading, walking and sleep, and chaos costs you double. When your days hold their shape, your mind settles and your body follows. |
 | **The Sage inside the Day Gate** | 正印在日支 | Your body runs on home cooking and familiar routines. You get your energy back under your own roof, with a pot of tea and nothing asked of you. |

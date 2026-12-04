@@ -20,7 +20,7 @@
       "Growth"
     ],
     "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
-    "reading": "In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. The younger people who count on you trust that you will turn up when you said, and few of them see what that certainty costs you.",
+    "reading": "In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. As you age you turn up when you said you would for the younger people who count on you, though few of them see what that certainty costs you.",
     "teaser": "In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you.",
     "domain_readings": {
       "Family": "As you age you give your family order, and every duty you take on gets done. Reliability is what the younger ones learn from you without being told. The order you keep protects them, and the stories you tell are what make them feel like family, which is the part that comes to you less easily.",
@@ -112,6 +112,9 @@
         "teaser": "You put your later years in order, seeing to your duties and keeping your name in good repair. You earn the trust of the people after you.",
         "turn_catalyst": "You mean to put your affairs in order and keep putting it off, with papers still unfiled. File them this season, since order is how you show love.",
         "turn_friction": "When the need to finish takes over, you keep polishing affairs that are already in order. Call the ledger closed and go outside."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. The younger people who count on you trust that you will turn up when you said, and few of them see what that certainty costs you."
       }
     }
   },
@@ -399,6 +402,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-2 (DOM-377); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-092)"
     }
   ]
 }

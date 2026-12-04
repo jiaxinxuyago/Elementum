@@ -37,7 +37,7 @@
     "domain_climb": {
       "Family": {
         "headline": "You love your family through ideas more than fuss.",
-        "recognition": "You show love to your family through ideas and help with problems more than through surface warmth. The care you got early was quiet and odd, and you trust a relative who understands you over one who fusses, feeling lonely at noisy gatherings. You come home as the quiet one, a part your relatives have long stopped trying to change.",
+        "recognition": "You show love to your family through ideas and help with problems more than through surface warmth. The care you got early was quiet and odd, and you trust a relative who understands you over one who fusses. You come home as the quiet one at noisy gatherings, a part your relatives have long stopped trying to change.",
         "lived": "Instead of the usual fuss you got books, questions and hours of silence from an adult in the house who lived in their own head. What you took from it was the habit of working out your own puzzles before you thought to ask anyone else."
       },
       "Mind": {
@@ -109,6 +109,9 @@
         "domain_climb.Growth.recognition": "You grow fastest through unusual people and unplanned turns, the odd expert or the subject you stumble on. Because the standard routes never fitted how you learn, you find them dull and leave them early. You grow in your own order, and others notice only when it is done.",
         "domain_climb.Mind.recognition": "You learn best alone, from books and odd sources and your own testing, at a pace no class has ever matched. Because nobody handed you a set path, you trust the understanding you dig out yourself, and you forget what you were simply told. You know a great deal that you have never shown anyone.",
         "turn_friction": "If you lean on this side too hard, you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_climb.Family.recognition": "You show love to your family through ideas and help with problems more than through surface warmth. The care you got early was quiet and odd, and you trust a relative who understands you over one who fusses, feeling lonely at noisy gatherings. You come home as the quiet one, a part your relatives have long stopped trying to change."
       }
     }
   },
@@ -392,6 +395,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-143); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-331)"
     }
   ]
 }

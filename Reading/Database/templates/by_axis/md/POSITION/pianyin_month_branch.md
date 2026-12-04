@@ -45,8 +45,8 @@
 | `domain_climb.Growth.lived_past` | Through your Rising Chapter your growth looked slow from the outside, years spent studying or testing or changing direction while friends settled. Most of what you could do by your mid-thirties, you taught yourself in those years. |
 | `domain_climb.Career.headline` | Your work pays for what only you know. |
 | `domain_climb.Career.recognition` | You are the specialist people call when the usual answers fail. You trust knowledge you have dug out yourself, and you are drawn to a narrow field the mainstream ignores, preferring pay for strange work to praise for ordinary work. You earn more from the niche you choose than any ladder would pay you. |
-| `domain_climb.Career.lived` | Your working life so far has run underground, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew. |
-| `domain_climb.Career.lived_past` | Until your mid-thirties your working life ran underground, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew. |
+| `domain_climb.Career.lived` | So far you have worked out of sight, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew. |
+| `domain_climb.Career.lived_past` | Until your mid-thirties you worked out of sight, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -92,3 +92,5 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | If you trust your insight too far, it sours into suspicion and you see motives in what is only a passing mood. |
 | `retired_2026-12-03_beta1_batch.turn_friction` | When thinking takes over, you keep researching instead of acting, and the errand has no end. Finish one thing and hand it over before you open the next book. |
 | `retired_2026-12-03_beta1_batch.domain_readings.Career` | From your first jobs and courses you become the one people call when the usual answers fail. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Career.lived` | Your working life so far has run underground, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Career.lived_past` | Until your mid-thirties your working life ran underground, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew. |

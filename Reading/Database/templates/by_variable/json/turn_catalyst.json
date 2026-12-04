@@ -93,7 +93,7 @@
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "When the arguing stops at home, you let love cool from passion into politeness. Have one honest argument this week with someone you love."
+        "value": "When this side of you runs low, you let closeness cool from passion into politeness. Have one honest argument this week with someone close."
       },
       {
         "id": "jiecai_hour_stem",
@@ -261,19 +261,19 @@
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "When you hold back on looking after money and the house, home feels unsteady and you worry in silence. Sort out one household bill this week."
+        "value": "When you hold back on looking after money and the house, the place feels unsteady and you worry in silence. Sort out one overdue bill this week."
       },
       {
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "If you hold off on saving for later life, you leave that part of your ledger blank. Open one small savings pot and add to it each payday."
+        "value": "When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month."
       },
       {
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "You put off saving and stand on a thinner floor than you planned. Set up a small standing transfer today, since a late start still compounds."
+        "value": "You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend."
       },
       {
         "id": "qisha_year_stem",
@@ -309,7 +309,7 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "You turn down the hard jobs your authority is ready for, and you leave your post empty. Answer the next call for help, since steadying others is your best work."
+        "value": "You turn down the hard jobs your authority is ready for and leave your post empty. Answer the next call for help, since steadying others is your best work."
       },
       {
         "id": "qisha_hour_branch",
@@ -387,7 +387,7 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "When your private side runs low, you give every hour at home to others and lose the quiet you think in. Keep one hour a day for yourself."
+        "value": "When your private side runs low, you give every free hour to others and lose the quiet you think in. Keep one hour a day for yourself."
       },
       {
         "id": "pianyin_hour_stem",
@@ -429,7 +429,7 @@
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "You rarely let anyone look after you, and you forget how to accept care. Next time you are run down, let someone close to you take over."
+        "value": "You rarely let anyone look after you and forget how to accept care. Next time you are run down, let someone close to you take over."
       },
       {
         "id": "zhengyin_hour_stem",

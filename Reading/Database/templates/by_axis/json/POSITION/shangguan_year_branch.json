@@ -20,7 +20,7 @@
       "Growth"
     ],
     "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
-    "reading": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, and you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out.",
+    "reading": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out.",
     "teaser": "You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience.",
     "domain_readings": {
       "Family": "As an adult you get on best with the relatives who let you disagree with them. At family gatherings you ask the question everyone else steps around, and you would rather be thought difficult than pretend.",
@@ -89,6 +89,9 @@
         "shadow_line": "If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse.",
         "turn_friction": "When every exchange feels like the old house rule, you treat bosses as parents and hear feedback as control. Sort the past from the present before you reply.",
         "domain_readings.Family": "As an adult you get on best with family wherever honesty is allowed, and a home that asks you to keep quiet feels cold to you. At family gatherings you are the one who says what others leave unsaid, and you would rather be thought difficult than pretend."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, and you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out."
       }
     }
   },
@@ -303,6 +306,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-013 (DOM-519); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-296)"
     }
   ]
 }

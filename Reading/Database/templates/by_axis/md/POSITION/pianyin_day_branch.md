@@ -24,14 +24,14 @@
 | `slot_kind` | branch |
 | `domains` | Love · Mind |
 | `defline` | The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own. |
-| `reading` | You want someone close and hours that belong to you alone, and at home you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. In those stretches you are thinking, and you do that in private. From your mid-thirties you settle into a rhythm of company and solitude at home, and you feel most at ease beside someone who leaves your silences alone. |
+| `reading` | You want someone close and hours that belong to you alone, and at home you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. In those stretches you are thinking, and you do that in private. From your mid-thirties you settle into a rhythm of company and solitude at home, most at ease beside someone who leaves your silences alone. |
 | `teaser` | You look for a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door. |
 | `domain_readings.Love` | You fall for a mind before a face, and love grows for you through long talks on subjects most people skip. A partner who follows your thinking wins you more surely than one who flatters you. |
-| `domain_readings.Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring a partner the finished thought rather than the first reaction, so a question asked over dinner gets its full answer from you a week later. |
+| `domain_readings.Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring the people closest to you the finished thought rather than the first reaction, which is why a question asked over dinner gets its full answer a week later. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | The partner who suits you treats your solitude as something you share, and guards it. A partner like that explains you to puzzled relatives week after week, and you count that translating as an act of devotion. |
-| `turn_catalyst` | When your private side runs low, you give every hour at home to others and lose the quiet you think in. Keep one hour a day for yourself. |
-| `turn_friction` | You shut yourself away once privacy takes over, and the people at home live beside you, not with you. Come out first this week with one thing to share. |
+| `turn_catalyst` | When your private side runs low, you give every free hour to others and lose the quiet you think in. Keep one hour a day for yourself. |
+| `turn_friction` | You shut yourself away once privacy takes over, and anyone close to you sees you without reaching you. Come out first this week with one thing to share. |
 | `shadow_line` | You let a mood set the weather at home, and the people around you have to live under it. |
 | `health_line` | You recharge alone and run down in crowds, even crowds you love. A quiet evening on your own restores you faster than any night out. |
 | `domain_climb.Love.headline` | You love best with time alone built in. |
@@ -41,9 +41,9 @@
 | `domain_climb.Love.lived_past` | From your mid-thirties to your late forties you kept time alone with your thoughts, and you felt closest to anyone who let it be. From those years you learned to say that your silence was thinking and not distance. |
 | `domain_climb.Mind.headline` | You think alone and speak once you are sure. |
 | `domain_climb.Mind.recognition` | For days you turn a problem over in private before you say a word about it, and you say it only once you have an answer. A half-formed thought feels unsafe to you, and the people closest to you hear your conclusions without the reasoning. You let one person further into your thinking than anyone, and even they see only part of it. |
-| `domain_climb.Mind.lived` | Your clearest thinking so far has happened alone with a subject, late at night or on long walks away from the people you live with. From those hours you have built a command of one unusual field that nobody at home can follow. |
+| `domain_climb.Mind.lived` | Your clearest thinking so far has happened alone with a subject, late at night or on long walks by yourself. From those hours you have built a command of one unusual field that almost nobody near you follows. |
 | `domain_climb.Mind.ahead` | From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and the work gets better for it. |
-| `domain_climb.Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. In those hours you built a command of one unusual field that nobody at home could follow. |
+| `domain_climb.Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks by yourself. In those hours you built a command of one unusual field that almost nobody near you followed. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -92,3 +92,9 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | When you let your moods take over, you set the weather for the whole house and everyone else has to live under it. |
 | `retired_2026-12-03_beta1_batch.turn_friction` | Once privacy takes over, you shut yourself away and the people at home live beside you, not with you. Come out first this week with one thing to share. |
 | `retired_2026-12-03_beta1_batch.teaser` | You do best with a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door. |
+| `retired_2026-12-04_beta1_rescore.turn_catalyst` | When your private side runs low, you give every hour at home to others and lose the quiet you think in. Keep one hour a day for yourself. |
+| `retired_2026-12-04_beta1_rescore.turn_friction` | You shut yourself away once privacy takes over, and the people at home live beside you, not with you. Come out first this week with one thing to share. |
+| `retired_2026-12-04_beta1_rescore.domain_readings.Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring a partner the finished thought rather than the first reaction, so a question asked over dinner gets its full answer from you a week later. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Mind.lived` | Your clearest thinking so far has happened alone with a subject, late at night or on long walks away from the people you live with. From those hours you have built a command of one unusual field that nobody at home can follow. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. In those hours you built a command of one unusual field that nobody at home could follow. |
+| `retired_2026-12-04_beta1_rescore.reading` | You want someone close and hours that belong to you alone, and at home you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. In those stretches you are thinking, and you do that in private. From your mid-thirties you settle into a rhythm of company and solitude at home, and you feel most at ease beside someone who leaves your silences alone. |

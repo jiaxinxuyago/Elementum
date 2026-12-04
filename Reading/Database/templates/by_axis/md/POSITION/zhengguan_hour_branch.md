@@ -24,7 +24,7 @@
 | `slot_kind` | branch |
 | `domains` | Family · Growth |
 | `defline` | The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well. |
-| `reading` | In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. The younger people who count on you trust that you will turn up when you said, and few of them see what that certainty costs you. |
+| `reading` | In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. As you age you turn up when you said you would for the younger people who count on you, though few of them see what that certainty costs you. |
 | `teaser` | In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you. |
 | `domain_readings.Family` | As you age you give your family order, and every duty you take on gets done. Reliability is what the younger ones learn from you without being told. The order you keep protects them, and the stories you tell are what make them feel like family, which is the part that comes to you less easily. |
 | `domain_readings.Growth` | You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows. |
@@ -93,3 +93,4 @@
 | `retired_2026-12-03_beta1_batch.teaser` | You put your later years in order, seeing to your duties and keeping your name in good repair. You earn the trust of the people after you. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | You mean to put your affairs in order and keep putting it off, with papers still unfiled. File them this season, since order is how you show love. |
 | `retired_2026-12-03_beta1_batch.turn_friction` | When the need to finish takes over, you keep polishing affairs that are already in order. Call the ledger closed and go outside. |
+| `retired_2026-12-04_beta1_rescore.reading` | In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. The younger people who count on you trust that you will turn up when you said, and few of them see what that certainty costs you. |

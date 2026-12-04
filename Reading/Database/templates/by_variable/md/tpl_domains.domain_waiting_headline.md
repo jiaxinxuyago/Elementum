@@ -38,11 +38,11 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `Career` | written |   | `domain_waiting_headline.Career` | Your career takes its course from the decades for now. |
-| `Wealth` | written |   | `domain_waiting_headline.Wealth` | Your money finds its own character later in life. |
+| `Career` | written |   | `domain_waiting_headline.Career` | You build your working direction as you go. |
+| `Wealth` | written |   | `domain_waiting_headline.Wealth` | Your money moves in step with your days. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
-| `Family` | written |   | `domain_waiting_headline.Family` | Your family life waits on a later chapter. |
-| `Social` | written |   | `domain_waiting_headline.Social` | Your friendships find their own character in time. |
-| `Health` | written |   | `domain_waiting_headline.Health` | Your health answers to each decade for now. |
-| `Mind` | written |   | `domain_waiting_headline.Mind` | Your mind follows each decade until its own character arrives. |
-| `Growth` | written |   | `domain_waiting_headline.Growth` | Your growth keeps time with the decades for now. |
+| `Family` | written |   | `domain_waiting_headline.Family` | You stay close to family in your own way. |
+| `Social` | written |   | `domain_waiting_headline.Social` | Your circle grows with your life. |
+| `Health` | written |   | `domain_waiting_headline.Health` | Your body tells you early when things change. |
+| `Mind` | written |   | `domain_waiting_headline.Mind` | Your mind follows the questions in front of you. |
+| `Growth` | written |   | `domain_waiting_headline.Growth` | Your growth keeps pace with your life. |

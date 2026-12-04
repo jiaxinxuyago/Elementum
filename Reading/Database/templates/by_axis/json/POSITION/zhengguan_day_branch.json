@@ -21,13 +21,13 @@
     ],
     "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
     "reading": "You want a partner whose word holds as firmly as yours, and you offer the same in return. You show care by keeping promises, so you judge someone from the start by what they do on ordinary days. Through your Home Chapter that seriousness turns part of your love into routine, and the warmth goes quiet before you notice.",
-    "teaser": "You are made for committed love, with a principled partner and promises kept. You steady once a bond is clear and settled, and you want romance with weight that stays.",
+    "teaser": "You are made for committed love, with promises kept on both sides. You steady once a bond is clear and settled, and you want romance with weight that stays.",
     "domain_readings": {
       "Love": "With a partner you look for character first and chemistry a close second. You mark anniversaries, remember the small dates and keep up the little ceremonies that most couples let slide. Your love lives on the forms you keep, and when a partner treats them as optional you feel it at once.",
-      "Family": "You bring clear standards and shared duties to the people you live with, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most."
+      "Family": "You bring clear standards and shared duties to the people close to you, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most."
     },
     "life_chapter": null,
-    "relations": "You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting once a bond is settled, since for you the promise is the frame and romance keeps it warm.",
+    "relations": "You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting long after the promise is made, since for you the promise is the frame and romance keeps it warm.",
     "turn_catalyst": "When you hold back in love, you feel ready to commit and leave the promise unsaid. Say one promise aloud this month, since you love by building.",
     "turn_friction": "You run your love life like an office once duty takes over, with everything filed correctly. Leave one evening a week unplanned and see what happens.",
     "shadow_line": "You weigh a promise above the person you made it to, seeing to every duty and taking that person for granted.",
@@ -35,10 +35,10 @@
     "domain_climb": {
       "Love": {
         "headline": "You love with promises, and you keep them.",
-        "recognition": "You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner to count on for life and give the same in return.",
-        "lived": "So far in love you have made plans early and stood by every promise. You have built a quiet standing at home as the one who follows through, and you have learned that a promise holds best with warmth inside it.",
+        "recognition": "You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner whose word you never have to check, and you give the same in return.",
+        "lived": "So far in love you have made plans early and stood by every promise. You have become known as the one who follows through, and you have learned that a promise holds best with warmth inside it.",
         "ahead": "From your mid-thirties you want love that is steady and plainly stated, with each of you sure where the other stands. You look for its warmth in the small rituals two people keep together, more than in the duty itself.",
-        "lived_past": "From your mid-thirties to your late forties you made plans early in love and stood by every promise. You built a quiet standing at home in those years as the one who followed through, and you learned that a promise held best with warmth inside it."
+        "lived_past": "From your mid-thirties to your late forties you made plans early in love and stood by every promise. You became known in those years as the one who followed through, and you learned that a promise held best with warmth inside it."
       },
       "Family": {
         "headline": "Your home runs on kept promises.",
@@ -119,6 +119,14 @@
         "relations": "You want a household where you and a partner each rely on the other. A partner’s family respects you early, because they see how seriously you take your word. You keep courting inside a commitment, since for you the promise puts up the walls and romance keeps the house warm.",
         "health_line": "You stay well when home runs to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first.",
         "domain_climb.Family.lived_past": "Between your mid-thirties and your late forties you built a life at home on set routines and arrangements that held. When others forgot, you kept the household's promises, and relatives came to rely on you for it."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "teaser": "You are made for committed love, with a principled partner and promises kept. You steady once a bond is clear and settled, and you want romance with weight that stays.",
+        "domain_readings.Family": "You bring clear standards and shared duties to the people you live with, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most.",
+        "domain_climb.Love.recognition": "You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner to count on for life and give the same in return.",
+        "domain_climb.Love.lived": "So far in love you have made plans early and stood by every promise. You have built a quiet standing at home as the one who follows through, and you have learned that a promise holds best with warmth inside it.",
+        "domain_climb.Love.lived_past": "From your mid-thirties to your late forties you made plans early in love and stood by every promise. You built a quiet standing at home in those years as the one who followed through, and you learned that a promise held best with warmth inside it.",
+        "relations": "You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting once a bond is settled, since for you the promise is the frame and romance keeps it warm."
       }
     }
   },
@@ -484,6 +492,42 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch-coordinator-rows.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (CO-01); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-039)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-040)"
+    },
+    {
+      "field": "domain_climb.Love.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-041)"
+    },
+    {
+      "field": "domain_climb.Love.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-042)"
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-043)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-158)"
     }
   ]
 }

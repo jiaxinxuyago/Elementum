@@ -74,7 +74,7 @@
       "lines": [
         {
           "key": "domain_waiting.Career",
-          "text": "Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time."
+          "text": "You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time."
         }
       ]
     },
@@ -84,7 +84,7 @@
       "lines": [
         {
           "key": "domain_waiting.Wealth",
-          "text": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course."
+          "text": "You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it."
         }
       ]
     },
@@ -98,7 +98,7 @@
       "lines": [
         {
           "key": "domain_waiting.Family",
-          "text": "The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others."
+          "text": "You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course."
         }
       ]
     },
@@ -108,7 +108,7 @@
       "lines": [
         {
           "key": "domain_waiting.Social",
-          "text": "Your friendships get their own character later in life, and for now each decade sets the course. You make friends by the decade, adding to your circle as each one turns."
+          "text": "You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change."
         }
       ]
     },
@@ -118,7 +118,7 @@
       "lines": [
         {
           "key": "domain_waiting.Health",
-          "text": "Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time."
+          "text": "You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it."
         }
       ]
     },
@@ -128,7 +128,7 @@
       "lines": [
         {
           "key": "domain_waiting.Mind",
-          "text": "Your mind has its own character still to come, and for now each decade sets what you think about. You follow the questions your present years raise, one subject at a time."
+          "text": "You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed."
         }
       ]
     },
@@ -138,7 +138,7 @@
       "lines": [
         {
           "key": "domain_waiting.Growth",
-          "text": "Your growth meets its own character later, and for now each decade sets the pace. You grow in step with the years you are in, changing when they ask it of you."
+          "text": "You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years."
         }
       ]
     }

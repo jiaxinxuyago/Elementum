@@ -24,7 +24,7 @@
 | `slot_kind` | stem |
 | `domains` | Mind · Growth · Career |
 | `defline` | The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know. |
-| `reading` | In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You built your method alone, and the young people who seek you out learn from you what no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows. |
+| `reading` | In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. As you age you teach the young people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows. |
 | `teaser` | You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects. |
 | `domain_readings.Mind` | You see the odd connection first and work out the explanation afterwards, which leaves people a step behind you for a while. Ordinary puzzles bore you, and one unusual problem a season keeps your mind wide awake. |
 | `domain_readings.Growth` | Through your Late Chapter you grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens. |
@@ -35,7 +35,7 @@
 | `turn_friction` | When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose. |
 | `shadow_line` | You lose yourself in your method, and people consult you while almost none of them keep you company. |
 | `health_line` | Your energy in later years burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep. |
-| `domain_climb.Mind.headline` | You see further than you can explain. |
+| `domain_climb.Mind.headline` | You see further than you have words for. |
 | `domain_climb.Mind.recognition` | You see the shape of a problem before anyone has finished describing it to you. Your judgement rests on patterns gathered from odd corners, and you name the answer long before you are able to show the working, which people find hard to follow. You rarely explain how you got there, and some people stop asking. |
 | `domain_climb.Mind.lived` | By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack. |
 | `domain_climb.Mind.ahead` | Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharp on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words. |
@@ -112,3 +112,5 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | If you lose yourself in your method, people consult you but almost none of them keep you company. |
 | `retired_2026-12-03_beta1_batch.domain_readings.Growth` | Year by year you grow towards the arcane, studying deeper and gathering knowledge few people pursue. Your appetite for what others overlook serves you best in these later decades, and you follow a subject well past the point where most people turn back. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | When this side of you runs low, you answer the easy questions and leave the odd ones to others. Take on one hard problem nobody else wants this year. |
+| `retired_2026-12-04_beta1_rescore.reading` | In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You built your method alone, and the young people who seek you out learn from you what no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Mind.headline` | You see further than you can explain. |

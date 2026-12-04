@@ -36,7 +36,7 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 | `Growth.helping.lived` | You made progress among peers who matched you, people you learned beside rather than beneath. You set your own standard and met it, and built a confidence that held. |
 | `Growth.helping.ahead` | You get further on your own effort than before. You work out what you need without waiting to be shown, train beside equals who keep your pace and end up more capable by your own measure. |
 | `Growth.heavy.lived` | You would not ask anyone further along for help, and you learned every step the long way round. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own. |
-| `Growth.heavy.ahead` | You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let one equal work beside you and show you a shorter way. |
+| `Growth.heavy.ahead` | You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let a peer check your work and show you a shorter way. |
 | `Social.helping.lived` | You made friends among equals, people who matched your pace and asked nothing extra. Level with every friend, you never had to shrink to be liked. |
 | `Social.helping.ahead` | You settle into a circle of equals, friends with lives and strength of their own. You trust that small, solid circle more than any crowd. |
 | `Social.heavy.lived` | You held yourself apart from most groups, sure that few people matched your standard. You let your circle shrink, and you stood on your own and found yourself good company. |
@@ -91,7 +91,7 @@ Note: Each god holds its three parts of life, each for a helping and a heavy dec
 | `Career.helping.lived` | You made your name on talent, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that. |
 | `Career.helping.ahead` | You earn recognition for original work, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms. |
 | `Career.heavy.lived` | You clashed with the people in charge at work, and every blunt word cost you favour. You found each next post on the strength of your skill rather than on anyone's goodwill. |
-| `Career.heavy.ahead` | You run up against authority, and a frank remark costs you more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand. |
+| `Career.heavy.ahead` | You run up against authority, and a frank remark costs you more than it used to. You stay in demand through work done in your own voice, outside a strict chain of command. |
 
 ### The Horizon · 偏财
 

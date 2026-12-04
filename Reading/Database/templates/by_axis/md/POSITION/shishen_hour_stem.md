@@ -24,7 +24,7 @@
 | `slot_kind` | stem |
 | `domains` | Family · Career |
 | `defline` | The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give. |
-| `reading` | In later life people see you cooking, mending or teaching for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls. |
+| `reading` | In later life you cook, mend and teach for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls. |
 | `teaser` | Later in life you do some of your finest making, and you pass your gifts to the people learning beside you. |
 | `domain_readings.Family` | In your Late Chapter you carry the family’s sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice. You teach them by cooking with them, and your recipes are the lessons they keep. |
 | `domain_readings.Career` | In your later working years you turn generous, toward mentoring and finishing the projects you set aside when life was busier. You treat your Late Chapter as a productive stretch rather than a rest. You choose work that serves people directly, from teaching a skill to making something they use every day. |
@@ -96,3 +96,4 @@
 | `retired_2026-12-03_beta1_batch.domain_readings.Family` | You carry the family’s sweetness as an elder, the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice. You teach them by cooking with them, and your recipes are the lessons they keep. |
 | `retired_2026-12-03_beta1_batch.relations` | Students and younger relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year and give it to someone you love. |
+| `retired_2026-12-04_beta1_rescore.reading` | In later life people see you cooking, mending or teaching for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls. |

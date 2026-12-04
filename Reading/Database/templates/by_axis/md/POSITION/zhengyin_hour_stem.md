@@ -24,7 +24,7 @@
 | `slot_kind` | stem |
 | `domains` | Family · Growth · Mind |
 | `defline` | The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects. |
-| `reading` | In later life care and knowledge are what you have to give, and you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |
+| `reading` | In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |
 | `teaser` | Later on you become the elder people consult, and you keep your knowledge warm by giving it away. |
 | `domain_readings.Family` | By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first. |
 | `domain_readings.Growth` | In your later years you grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do. |
@@ -115,3 +115,4 @@
 | `retired_2026-12-03_beta1_batch.reading` | Because care and knowledge are what you have to give, you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks. |
 | `retired_2026-12-03_beta1_batch.domain_climb.Mind.ahead` | Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and you feel most yourself when someone leaves understanding more than they came with. |
+| `retired_2026-12-04_beta1_rescore.reading` | In later life care and knowledge are what you have to give, and you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |

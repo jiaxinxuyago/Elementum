@@ -28,14 +28,14 @@ Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS]
 | Field | Value |
 |---|---|
 | `Career` | Underneath, you do your calmest work closest to pressure, because the deadlines that grind other people turn into steady output in your hands. |
-| `Health` | You find your protection in comfort, because good food and work with your hands turn pressure into something you can use. |
+| `Health` | You find your protection in comfort, because good food and work with your hands turn pressure into something useful to you. |
 
 ### The Virtuoso harnessed by the Sage · 伤官配印
 
 | Field | Value |
 |---|---|
 | `Career` | Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public. |
-| `Mind` | You also learn best when you show what you learn, turning every course you finish into something you say out loud. |
+| `Mind` | You also learn by showing what you learn, turning every course you finish into something you say out loud. |
 
 ### The Alchemist starves the Artisan · 枭神夺食
 
@@ -84,4 +84,4 @@ Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS]
 | Field | Value |
 |---|---|
 | `Career` | You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way. |
-| `Mind` | You also learn well inside a frame like a school or a discipline, studying on long after the course has ended. |
+| `Mind` | You also take to the frame of a school or a discipline, studying on long after the course has ended. |

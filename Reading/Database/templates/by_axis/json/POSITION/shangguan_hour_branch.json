@@ -20,7 +20,7 @@
       "Mind"
     ],
     "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
-    "reading": "In later life you keep saying what you think, and you look for younger people who will take you on. Being heard has always kept you well, and the ones who stand up to you become your favourites. The people after you get your sharpest wit and your newest plans, and you stay closest to the ones who also get your warmth.",
+    "reading": "In later life you keep saying what you think and look for younger people who will take you on. Being heard has always kept you well, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you.",
     "teaser": "In your later years you keep making, correcting and dazzling, and your voice does not retire. Staying in the conversation is what keeps you sharp.",
     "domain_readings": {
       "Family": "In your Late Chapter you keep your family loud with ideas. You make debate the house language around your table, and your affection arrives as banter. The younger ones come back for the conversation, and you keep it going, since a family that thinks together stays entertained together.",
@@ -37,7 +37,7 @@
         "headline": "Your family stays sharp with talk and argument.",
         "recognition": "You love your family through talk, about ideas and plans and whatever they are getting wrong. Saying the true thing is how you stay close, which makes you sharper with the people you love than with anyone else, and the gentler ones keep their distance. You want a family with plenty to say, and a quiet week with them is the one you like least.",
         "lived": "In your Late Chapter you have taught the young around you to answer you back, and your gatherings have grown funnier and quicker for it. You have been proudest when one of them beat you in an argument, though you have rarely said so.",
-        "ahead": "Through your Late Chapter you give the people after you talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
+        "ahead": "Through your Late Chapter you give the people after you frank talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
       },
       "Mind": {
         "headline": "Your mind stays quick and restless with every decade.",
@@ -112,6 +112,10 @@
         "relations": "Whether they are children in your family or people you train, they learn to argue like you and then turn it on you, which was the point. You take real pleasure in losing an argument to them. Each loss is the diploma you were handing out all along.",
         "domain_readings.Mind": "Your mind stays quick in later life because you keep finding something to question, including ideas you held for years. You think best out loud and in company. You stay sharp while you have projects and arguments worth having, and without work your mind makes trouble instead of resting.",
         "turn_catalyst": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "In later life you keep saying what you think, and you look for younger people who will take you on. Being heard has always kept you well, and the ones who stand up to you become your favourites. The people after you get your sharpest wit and your newest plans, and you stay closest to the ones who also get your warmth.",
+        "domain_climb.Family.ahead": "Through your Late Chapter you give the people after you talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
       }
     }
   },
@@ -398,6 +402,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-012 (DOM-518); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-082)"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-334)"
     }
   ]
 }

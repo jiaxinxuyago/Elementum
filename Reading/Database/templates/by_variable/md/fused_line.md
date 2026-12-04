@@ -31,6 +31,6 @@ Fields that draw `TG_PATTERN.fused_line`, each as `[UI Field] - [Var] - [AXIS] �
 | **The Virtuoso confronts the Magistrate** | 伤官见官 | You keep your voice and your role tied together, which makes the position you hold your first argument. |
 | **Pressure feeds the Sage** | 杀印相生 | You learn from pressure and rarely meet a strain without taking something from it. |
 | **The peers contest the purse** | 比劫夺财 | Your people and your money are so closely tied that you rarely own anything that is only yours. |
-| **The maker’s economy** | 食伤生财 | You link making and earning so closely that you barely see a line between your craft and your income. |
+| **The maker’s economy** | 食伤生财 | You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing. |
 | **Wealth underwrites rank** | 财官相生 | You keep money and rank working together, and each gain you make argues quietly for your next step up. |
 | **Rank shelters the scholar** | 官印相生 | You grow in rank and in learning together, gaining little of one without the other. |

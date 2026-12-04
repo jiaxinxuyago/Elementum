@@ -72,7 +72,7 @@ export const TG_PATTERNS = [
     targets: ['Wealth', 'Career'],
     line: 'The things you create become income with rare ease, because making feeds earning directly in your chart. Build one channel where creating flows straight to earning, and keep it yours.',
     reading: 'What you make turns into money with unusual ease. The work that feels like play earns you more than the work that feels like duty, and this improves with age. Keep one channel where creating flows straight to earning, and protect your appetite to make things. Your income depends on it.',
-    fused_line: 'You link making and earning so closely that you barely see a line between your craft and your income.',
+    fused_line: 'You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing.',
   },
   {
     key: 'cai_guan_xiang_sheng', zh: '财官相生', en: 'Wealth underwrites rank',

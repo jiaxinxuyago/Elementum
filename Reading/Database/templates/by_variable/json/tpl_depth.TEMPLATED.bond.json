@@ -60,7 +60,7 @@
   "station_rows": [
     {
       "key": "TEMPLATED tpl_depth · bond.bind.day_hour",
-      "text": "Your home with a partner pulls the younger people in your life close, and that household anchors your later years."
+      "text": "You draw the younger people in your life into your home, and it becomes the anchor of your later years."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.bind.day_hour.coming",
@@ -68,11 +68,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.bind.day_hour.lived",
-      "text": "In your Late Chapter, you have drawn younger people into the home you made with a partner, and that household has become the centre of your later years."
+      "text": "In your Late Chapter, you have drawn younger people into the home you made and turned it into the centre of your later years."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.bind.month_day",
-      "text": "Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin."
+      "text": "Your job and your home draw on the same circle of people, colleagues and old family friends among them, and you keep only a thin line between them."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.bind.month_day.coming",
@@ -136,7 +136,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.day_hour",
-      "text": "The people after you pull against the life you share with a partner, but you keep both by moving house or reworking your days."
+      "text": "The people after you pull against the life you have built, and you keep both by moving house or reworking your days."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.day_hour.coming",
@@ -144,7 +144,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.day_hour.lived",
-      "text": "In your Late Chapter, you have felt the people after you pull against the home you share with a partner, and kept both by moving house or reworking your days."
+      "text": "You have felt the ones who came up behind you pull against the life you built, and kept both by moving house or reworking your days."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.month_day",
@@ -176,7 +176,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.year_day",
-      "text": "You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other."
+      "text": "You make a life that breaks sharply from the home of your childhood, keeping your closest bond and your first family at a careful distance from each other."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.year_day.coming",
@@ -184,11 +184,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.year_day.lived",
-      "text": "In your Home Chapter, you have made a household that breaks sharply from the home of your childhood and kept a partner and your first family carefully apart."
+      "text": "In your Home Chapter, you have made a life that breaks sharply from the home of your childhood and kept your closest bond and your first family carefully apart."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.year_day.lived_past",
-      "text": "In your Home Chapter, you made a home that broke sharply from your childhood home and kept your closest bond and your first family carefully apart."
+      "text": "In your Home Chapter, you made a life that broke sharply from your childhood home and kept your closest bond and your first family carefully apart."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.year_hour",
@@ -200,7 +200,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.year_hour.lived",
-      "text": "You have guided the people after you by rules you wrote yourself, because little from the house you grew up in passes to them cleanly."
+      "text": "You have guided the people after you by rules you wrote yourself, because little from the house you grew up in passed to them cleanly."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.clash.year_month",
@@ -220,19 +220,19 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.day_hour",
-      "text": "You, a partner and the young ones you raise or train pull together around one shared aim, your household growing stronger with each passing year."
+      "text": "You and the young ones you raise or train pull together around one shared aim, and the circle around you grows stronger each year."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.day_hour.coming",
-      "text": "In your Late Chapter, you rally the people at home and anyone younger you raise or train around one shared aim and watch your household grow stronger."
+      "text": "In your Late Chapter, you rally the people at home and the younger ones you raise or train around one shared aim, and watch your household grow stronger."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.day_hour.lived",
-      "text": "In your Late Chapter, you have pulled together with a partner and the young ones you raised or trained around one shared aim and watched your household grow stronger."
+      "text": "In your Late Chapter, you have pulled the people close to you and the young ones you trained around one shared aim, and watched that circle grow stronger."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.month_day",
-      "text": "Your work feeds straight into your household, with you and a partner backing the same plan or running something together."
+      "text": "Your work feeds straight into your home life, with both built around the same plan."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.month_day.coming",
@@ -240,7 +240,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.month_day.lived",
-      "text": "In your Home Chapter, you have fed your work straight into your household, with a partner backing the same plan or running something with you."
+      "text": "In your Home Chapter, you have fed your work straight into your home life and built both around the same plan."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.month_day.lived_past",
@@ -256,7 +256,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.month_day_hour.lived",
-      "text": "What you started in your rising years has grown through your Home Chapter into your later life, with work, a partner and the next generation adding to it."
+      "text": "What you started in your rising years has grown through your Home Chapter into your later life, with your work, your closest people and the next generation adding to it."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.month_hour",
@@ -272,7 +272,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_day",
-      "text": "Your first family stands behind the home you make, keeping their help close at hand while you build a household with a partner."
+      "text": "Your first family stands behind the life you make, and you keep their help close at hand while you build it."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_day.coming",
@@ -280,7 +280,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_day.lived",
-      "text": "In your Home Chapter, you have built a household with a partner and had your first family standing behind you with help close at hand."
+      "text": "In your Home Chapter, you have built a life of your own with your first family standing behind you and help close at hand."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_day.lived_past",
@@ -312,7 +312,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_month",
-      "text": "Your working life starts at a run from the household you grew up in, through doors your parents or siblings open for you."
+      "text": "Your working life starts at a run from the home you grew up in, through doors your parents or siblings open for you."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_month.coming",
@@ -344,7 +344,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour",
-      "text": "You watch one story gather weight across every part of your life, from your first home through work and partnership to the people after you."
+      "text": "You watch one story gather weight across every part of your life, from your first home through work and love to the people after you."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour.coming",
@@ -352,7 +352,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour.lived",
-      "text": "In your Late Chapter, you have watched one story gather weight across your whole life, from your first home through work and partnership to the people after you."
+      "text": "In your Late Chapter, you have watched one story gather weight across your whole life, from your first home through work and love to the people after you."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.frame.year_month_hour",
@@ -368,15 +368,15 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.day_hour",
-      "text": "You spend years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud."
+      "text": "You spend years smoothing over a quiet strain between your home life and the young people you guide, the complaints nobody says out loud."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.day_hour.coming",
-      "text": "In your Late Chapter, you smooth over a quiet friction between your home life and the young people in your life, the complaints nobody says out loud."
+      "text": "In your Late Chapter, you smooth over a quiet strain between your home life and the younger people you guide, the complaints nobody says out loud."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.day_hour.lived",
-      "text": "You have spent years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud."
+      "text": "You have spent years smoothing over a quiet strain between your home life and the young people you guide, the complaints nobody says out loud."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.month_day",
@@ -388,11 +388,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.month_day.lived",
-      "text": "In your Home Chapter, you have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work."
+      "text": "You have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.month_day.lived_past",
-      "text": "In your Home Chapter, you felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work."
+      "text": "You felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.month_hour",
@@ -404,11 +404,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.month_hour.lived",
-      "text": "In your Late Chapter, you have made up in person for the small ways your work rubs at the people after you, a missed evening or a forgotten promise."
+      "text": "You have made up in person for the small ways your work rubs at the young people who look up to you, a missed evening or a forgotten promise."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.year_day",
-      "text": "You settle an old irritation from your first home one small argument at a time, after it follows you into your life with a partner."
+      "text": "You settle an old irritation from your first home one small argument at a time, after it follows you into your own home."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.year_day.coming",
@@ -416,11 +416,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.year_day.lived",
-      "text": "In your Home Chapter, you have settled an old irritation from your first home one small argument at a time, after it followed you into your life with a partner."
+      "text": "You have settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.year_day.lived_past",
-      "text": "In your Home Chapter, you settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond."
+      "text": "You settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.harm.year_hour",
@@ -452,11 +452,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.day_hour.lived",
-      "text": "In your Late Chapter, you have met the same argument again and again at home with those who followed you, and broken the loop by changing your own rule first."
+      "text": "You have met the same argument again and again at home with those who followed you, and broken the loop by changing your own rule first."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.month_day",
-      "text": "You bring the standards of your work home, holding a partner to the demands you make of colleagues until you draw a line where the job stops."
+      "text": "You bring the standards of your work home and hold the people closest to you to them, until you draw a line where the job stops."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.month_day.coming",
@@ -464,7 +464,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.month_day.lived",
-      "text": "In your Home Chapter, you have brought your work standards home and held a partner to what you asked of colleagues until you drew a line where the job stopped."
+      "text": "You have brought your work standards home and held the people closest to you to them, until you drew a line where the job stopped."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.month_day.lived_past",
@@ -480,11 +480,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.month_hour.lived",
-      "text": "In your Late Chapter, you have passed the pressure you put on yourself at work to the people you trained, easing it once you saw them repeat your hardest years."
+      "text": "You have passed the pressure you put on yourself at work to the people you trained, easing it once you saw them repeat your hardest years."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_day",
-      "text": "You hear old house rules from your childhood in your own voice with a partner, and rewrite them one at a time as they come back."
+      "text": "You hear old house rules from your childhood in your own voice, and you rewrite them one at a time as they come back."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_day.coming",
@@ -492,23 +492,23 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_day.lived",
-      "text": "You have heard old house rules from your childhood in your own voice with a partner, and rewritten them one at a time as they came back."
+      "text": "You have heard old house rules from your childhood in your own voice with someone close, and rewritten them one at a time as they came back."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_day.lived_past",
-      "text": "In your Home Chapter, you heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back."
+      "text": "You heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_hour",
-      "text": "You hold the people after you to the standards you were raised on, with the same friction repeating until you decide which of those rules to keep."
+      "text": "You hold the people after you to the standards you were raised on, with the same pushback repeating until you decide which of those rules to keep."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_hour.coming",
-      "text": "In your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same friction until you decide which rules to keep."
+      "text": "In your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same pushback until you decide which rules to keep."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_hour.lived",
-      "text": "In your Late Chapter, you have held the people after you to the standards you were raised on, meeting the same friction until you chose which rules to keep."
+      "text": "You have held the people after you to the standards you were raised on, meeting the same pushback until you chose which rules to keep."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_month",
@@ -516,7 +516,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.punish.year_month.lived_past",
-      "text": "In your Rising Chapter, you carried your family's expectations into every job and drove yourself harder than any boss asked, until you settled on your own measure."
+      "text": "You carried your family's expectations into every job and drove yourself harder than any boss asked, until you settled on your own measure."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour",
@@ -544,7 +544,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.lived_past",
-      "text": "In your Home Chapter, you took on too much at work and at home and resented it later, catching the mistake sooner each time it returned."
+      "text": "You took on too much at work and at home and resented it later, catching the mistake sooner each time it returned."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.month_hour",
@@ -556,11 +556,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.month_hour.lived",
-      "text": "In your Late Chapter, you have met a habit from your working years a second time, and recognised it soon enough to turn it down."
+      "text": "You have met a habit from your working years a second time, and recognised it soon enough to turn it down."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day",
-      "text": "The quarrel you grew up around repeats in your own home with a partner, and you end it by changing your own part in it."
+      "text": "The quarrel you grew up around comes back in your own home, and you end it by changing your own part in it."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.coming",
@@ -568,11 +568,11 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.lived",
-      "text": "In your Home Chapter, you have met the quarrel you grew up around again in your own home with a partner and ended it by changing your part in it."
+      "text": "You have met the quarrel you grew up around again in your own home and ended it by changing your part in it."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.lived_past",
-      "text": "In your Home Chapter, you met the quarrel you grew up around again in your own home and ended it by changing your part in it."
+      "text": "You met the quarrel you grew up around again in your own home and ended it by changing your part in it."
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.year_hour",
@@ -592,7 +592,7 @@
     },
     {
       "key": "TEMPLATED tpl_depth · bond.selfpunish.year_month.lived_past",
-      "text": "In your Rising Chapter, you played your old family role again at work as the peacemaker or the one who carried everything, and changed it once you saw it twice."
+      "text": "You played your old family role again at work as the peacemaker or the one who carried everything, and changed it once you saw it twice."
     }
   ]
 }

@@ -26,7 +26,7 @@
 | `target_domains` | Wealth · Career |
 | `line` | The things you create become income with rare ease, because making feeds earning directly in your chart. Build one channel where creating flows straight to earning, and keep it yours. |
 | `reading` | What you make turns into money with unusual ease. The work that feels like play earns you more than the work that feels like duty, and this improves with age. Keep one channel where creating flows straight to earning, and protect your appetite to make things. Your income depends on it. |
-| `fused_line` | You link making and earning so closely that you barely see a line between your craft and your income. |
+| `fused_line` | You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing. |
 | `domain_lines.Wealth` | What you make turns into money more easily for you than for most, and the work that feels like play is the work that pays you best. |
 | `domain_lines.Career` | You also rise by making more rather than by climbing, as each piece of work you finish brings the next one to your door. |
 
@@ -43,3 +43,4 @@
 | `retired_2026-11-14_rulings_round.domain_lines.Wealth` | What you make turns into money more easily for you than for most, and you earn most from the work that feels like play. |
 | `retired_2026-11-14_rulings_round.domain_lines.Career` | You are also paid best for the work you would do unpaid, and you grow your income by making more rather than by climbing. |
 | `retired_2026-11-14_rulings_round.fused_line` | In you making and earning sit close together, and you are paid in the same season that you make. |
+| `retired_2026-12-04_beta1_rescore.fused_line` | You link making and earning so closely that you barely see a line between your craft and your income. |

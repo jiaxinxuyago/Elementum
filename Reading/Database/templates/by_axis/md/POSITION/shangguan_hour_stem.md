@@ -24,7 +24,7 @@
 | `slot_kind` | stem |
 | `domains` | Career · Growth |
 | `defline` | The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly. |
-| `reading` | From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do. |
+| `reading` | From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. In your Late Chapter you pass your talent to the people after you, along with your dislike of being told what to do. |
 | `teaser` | You do your boldest work in later life, and you say things plainly enough for the young to quote you. |
 | `domain_readings.Career` | In your Late Chapter your filters thin out just as your craft peaks, and that mix makes your work dangerous and wonderful at once. You have no wish to retire into rest. You treat your later working years as a fresh start and put your sharpest ideas into them. |
 | `domain_readings.Growth` | You keep growing with an edge through your Late Chapter, as long as you keep changing what you work on and who you do it for. You look for new formats, new audiences and new fights worth having. Sameness dulls you, and each unfamiliar setting turns more of your candour into wisdom. |
@@ -32,7 +32,7 @@
 | `relations` | In later life you are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too. |
 | `turn_catalyst` | You leave your best material in the wings, ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
 | `turn_friction` | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
-| `shadow_line` | You make the last word your only goal, and you end up right, loud and alone. |
+| `shadow_line` | You make the last word your only goal and end up right, loud and alone. |
 | `health_line` | You rally for big occasions and run flat afterwards, a rhythm your energy keeps through your Late Chapter. You stay well when you plan the rest that follows each one. |
 | `domain_climb.Career.headline` | Your work says what others will not. |
 | `domain_climb.Career.recognition` | You do your best work where you are free to say what you think, and a job that asks for quiet manners tires you. Your skill has grown faster than your patience for rules, and you are better at the job than many who manage it. You judge yourself by the work alone, never by the rank of whoever praised it. |
@@ -93,3 +93,5 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | When having the last word becomes your only goal, you end up right, loud and alone. |
 | `retired_2026-12-03_beta1_batch.relations` | You are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
+| `retired_2026-12-04_beta1_rescore.reading` | From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do. |
+| `retired_2026-12-04_beta1_rescore.shadow_line` | You make the last word your only goal, and you end up right, loud and alone. |

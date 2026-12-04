@@ -30,7 +30,7 @@
     "fused_line": "You grow in rank and in learning together, gaining little of one without the other.",
     "domain_lines": {
       "Career": "You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way.",
-      "Mind": "You also learn well inside a frame like a school or a discipline, studying on long after the course has ended."
+      "Mind": "You also take to the frame of a school or a discipline, studying on long after the course has ended."
     },
     "__ore": {
       "domains_round1_retired_2026-10-21": {
@@ -46,6 +46,9 @@
         "domain_lines.Career": "You also find your mentors inside the structures you join, and your name gathers weight the slow and lasting way.",
         "domain_lines.Mind": "You also learn well inside a frame like a school or a discipline, and you keep studying long after the course has ended.",
         "fused_line": "In you the two move together, and you rise in rank and in learning at once."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_lines.Mind": "You also learn well inside a frame like a school or a discipline, studying on long after the course has ended."
       }
     }
   },
@@ -108,6 +111,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "domain_lines.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-132)"
     }
   ],
   "__ore": {

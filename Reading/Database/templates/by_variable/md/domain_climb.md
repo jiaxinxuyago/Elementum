@@ -57,8 +57,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 |---|---|
 | `Career.headline` | You do your best work as nobody's junior. |
 | `Career.recognition` | You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Your own effort is the measure you use, and you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself. |
-| `Career.lived` | Since your late teens you have been handed the tasks that need one person to see them through, and you have built a record of carrying them over the line. You have learned to put your name on your work early, because shared credit sits badly with you. |
-| `Career.lived_past` | From sixteen to your mid-thirties you were handed the tasks that needed one person to see them through, and you built a record of carrying them over the line. You learned to put your name on your work early, because shared credit sat badly with you. |
+| `Career.lived` | Since your late teens you have been handed the tasks that need one person to carry them, and you have built a record of seeing them through. You have learned to plan a task from its first step to its last. |
+| `Career.lived_past` | From sixteen to your mid-thirties you were handed the tasks that needed one person to carry them, and you built a record of seeing them through. You learned to plan a task from its first step to its last. |
 | `Social.headline` | Your friends are your equals, or they drift. |
 | `Social.recognition` | You choose friends who match you, people who carry their own weight and expect you to carry yours. You hold everyone to your own standard and pull away from anyone who leans on you, rarely saying why. You keep a small circle, and you keep it for years. |
 | `Social.lived` | Since your late teens your closest friends have been people at your own stage, classmates and colleagues who grew up beside you like siblings. You have learned among them to settle your own trouble first and to mention it once it is solved. |
@@ -70,7 +70,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 |---|---|
 | `Career.headline` | You work best when the whole job is yours. |
 | `Career.recognition` | You take a task from start to finish and want your name on the result. Your sense of worth comes from your own output, and you lose energy fast in any job where freedom exists only on paper. You speed up with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would. |
-| `Career.lived` | You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that is yours alone, made in the jobs that gave you a free hand. |
+| `Career.lived` | You have picked work you could own outright since your late teens, even when a shared role paid better. You have started a record of work that is yours alone, made in the jobs that gave you a free hand. |
 | `Career.lived_past` | From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You left those years with a body of work that is yours alone, made in the jobs that gave you a free hand. |
 | `Growth.headline` | Your skills are yours, and nobody can take them. |
 | `Growth.recognition` | You grow by mastering things fully, until the skill belongs to you and nobody else. Trusting only what you have built yourself, you keep going alone long after a second pair of eyes would have helped. Your progress is fastest the moment an equal works beside you, and that is the moment you keep putting off. |
@@ -82,10 +82,10 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Love.headline` | You love best as an equal, or not at all. |
-| `Love.recognition` | You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. You feel respected only when you stand level, and you keep your own friends, money and plans inside the relationship to stay that way. You find it harder to be carried, even for a day, than to carry yourself. |
-| `Love.lived` | In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have built a way of loving side by side, with neither of you walking behind. |
+| `Love.recognition` | You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. You feel respected only when you stand level, keeping your own friends, money and plans to stay that way. You find it harder to be carried, even for a day, than to carry yourself. |
+| `Love.lived` | In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have learned to say early what you take on and what you leave to them. |
 | `Love.ahead` | From your mid-thirties you look for love between two people who each run their own lives and still choose each other. In these years you learn to lean on someone you love without feeling smaller, because you already stand on your own feet. |
-| `Love.lived_past` | From your mid-thirties to your late forties you loved as an equal, rescuing no one and asking no one to rescue you. From those years you built a way of loving side by side, with neither of you walking behind. |
+| `Love.lived_past` | From your mid-thirties to your late forties you loved as an equal, rescuing no one and asking no one to rescue you. You kept from those years a clear sense of what level love asks of you, and you noticed at once whenever it tipped. |
 | `Social.headline` | Your friends are few, level and loyal. |
 | `Social.recognition` | Your closest friends are the few you would let into your home, people who meet you on equal terms. That even footing is what keeps you close to anyone, and you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there. |
 | `Social.lived` | Your closest friendships so far have been between equals, people who never needed you to rescue them. You have kept every friendship level, with nothing owed in either direction. |
@@ -123,7 +123,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Wealth.headline` | You spend at the pace your friends set. |
-| `Wealth.recognition` | You spend quickly and in company, and money that comes in through friends goes out keeping up with them. You grew up where a free hand with money was admired, and saving still feels cautious to you in a way you dislike. Your bank balance swings more than most people's, yet you stay calm about it until a lean month arrives. |
+| `Wealth.recognition` | You spend quickly and in company, and money that comes in through friends goes out keeping up with them. A free hand with money still feels like the right way to live, and saving feels cautious to you in a way you dislike. Your bank balance swings more than most people's, yet you stay calm about it until a lean month arrives. |
 | `Wealth.lived` | Money in your family moved fast while you were growing up, won boldly and shared out among whoever was close. By your teens you matched your family's daring, spending what you had almost as soon as you had it. |
 | `Social.headline` | You win people over quickly, and in numbers. |
 | `Social.recognition` | You make friends fast, and within an evening a new group counts you in. Generosity and rivalry sit together in you, and you give to friends freely and race them just as hard. You think more of a friend who beats you at something, and less of one who lets you win. |
@@ -159,8 +159,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 |---|---|
 | `Career.headline` | You are at your best with a rival at the next desk. |
 | `Career.recognition` | You come alive when the score is public, a sales board or a ranking or a race for one target. To know you are good you have to beat the people beside you, and you push hardest in the weeks a colleague pulls level. You make your boldest moves with a partner who shares the risk and lose most when nobody does. |
-| `Career.lived` | Since your late teens you have chosen work where you were measured against colleagues, by results anyone could see. You have won big beside partners and lost ground to them, and the race has made you faster than the job alone would have. |
-| `Career.lived_past` | Between sixteen and your mid-thirties you chose work where you were measured against colleagues, by results anyone could see. You won big beside partners and lost ground to them, and the race made you faster than the job alone could have. |
+| `Career.lived` | Since your late teens you have chosen work where you were measured against colleagues, by results anyone could see. You have won big beside teammates and lost ground to them, and the race has made you faster than the job alone would have. |
+| `Career.lived_past` | Between sixteen and your mid-thirties you chose work where you were measured against colleagues, by results anyone could see. You won big beside teammates and lost ground to them, and the race made you faster than the job alone could have. |
 | `Wealth.headline` | You earn hardest when someone is racing you. |
 | `Wealth.recognition` | You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Keeping up is how you show you belong, and you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, because each win goes on keeping pace. |
 | `Wealth.lived` | Since your late teens your income has climbed and dipped along with your circle's, and most of each gain has been spent on staying level with them. You have built a secure place in the race and a thin reserve behind it. |
@@ -175,15 +175,15 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Love.headline` | Your love runs on sharing, and on keeping count. |
-| `Love.recognition` | You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. You measure yourself against the person you love, and small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back. |
+| `Love.recognition` | You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. When you love someone you measure yourself against them, and small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back. |
 | `Love.lived` | So far you have loved by pooling what you have and then racing over who puts in more. You have sharpened your eye for an uneven split, and grown a soft spot for anyone who gives as good as they get. |
 | `Love.ahead` | From your mid-thirties you want love to work as a team of two, with money and plans divided fairly and every win counted as joint. In these years you would rather race beside a partner than against one. |
 | `Love.lived_past` | From your mid-thirties to your late forties you loved by pooling everything and then racing over who put in more. You sharpened your eye for an uneven split in those years, and grew a soft spot for anyone who gave as good as they got. |
-| `Wealth.headline` | Your money at home is shared, and contested. |
-| `Wealth.recognition` | You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Sharing and competing feel like one thing to you, which is why you match every gift and every bill and argue about it later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage. |
+| `Wealth.headline` | You share money freely, and you keep count. |
+| `Wealth.recognition` | Among the people you love, money goes into one pot, and you give freely when one of them wants something. Sharing and competing feel like one thing to you, which is why you match every gift and every bill and argue about it later. You are calmest about money when each share is kept apart, a split you seldom manage. |
 | `Wealth.lived` | Up to now you have treated money with the people closest to you as a quiet contest over who earns more and who gives more. You have tried to win it by giving, which is why your spending has swung between generous seasons and tight ones. |
 | `Wealth.ahead` | From your mid-thirties, whenever money and love share a pot, you keep count of who brings more in and who takes more out. You argue hardest over the split and grow calmer once each side holds a share of its own. |
-| `Wealth.lived_past` | Between your mid-thirties and your late forties you treated money at home as a quiet contest over who earned more and who spent faster. You won most of those contests by giving more than you took, which is why your spending swung between generous seasons and tight ones. |
+| `Wealth.lived_past` | Between your mid-thirties and your late forties you treated money with the people closest to you as a quiet contest over who earned more and who gave more. You tried to win it by giving, which is why your spending swung between generous seasons and tight ones. |
 
 ### The Rival at the Hour Gate · 劫财在时干
 
@@ -207,7 +207,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.lived` | In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to and would do most of it again. |
 | `Family.ahead` | Through your Late Chapter you divide your attention among the people after you, though each of them is sure their claim comes first. You enjoy those warm and risky years most while your home and your money stay in your own hands. |
 | `Wealth.headline` | Your later money always has company. |
-| `Wealth.recognition` | You treat money as something shared, and you find it hard to say no when someone close asks for help. You put loyalty before a full account, giving first and counting later, and the counting rarely feels good. You keep wealth best when the limit is fixed before anyone asks. |
+| `Wealth.recognition` | You treat money as something shared, and you find it hard to say no when someone close asks for help. You put loyalty before a full account, giving first and counting later, and the counting rarely feels good. The limit you fix before anyone asks is the one you keep. |
 | `Wealth.lived` | In your Late Chapter you have split what you had with friends in a bad year and with younger people starting out. You have been repaid in trust more than cash, and that trust has built a circle that would stand by you in a lean season. |
 | `Wealth.ahead` | Through your Late Chapter you turn your money into common ground, pooling it with friends and splitting it among the people after you. You divide it fairly enough that nobody needs to keep score. |
 
@@ -238,7 +238,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Career.headline` | You earn most from the work you enjoy. |
-| `Career.recognition` | Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between. |
+| `Career.recognition` | Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You set your own pace and rest between pieces of work, whatever the schedule says. |
 | `Career.lived` | From your late teens on, a parent or a first boss has mistaken your ease for a lack of drive. You have answered each doubt with something finished, and a craft of your own has grown out of the jobs you enjoyed. |
 | `Career.lived_past` | From sixteen to your mid-thirties a parent or a first boss mistook your ease for a lack of drive. You answered each doubt with something finished, and a craft of your own grew out of the jobs you enjoyed. |
 | `Social.headline` | Your easy manner wins you friends at work. |
@@ -273,10 +273,10 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.lived` | The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent. |
 | `Family.ahead` | Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals. |
 | `Family.lived_past` | From your mid-thirties to your late forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent. |
-| `Health.headline` | Your body stays well on good food and rest. |
-| `Health.recognition` | Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night. |
+| `Health.headline` | Good food and rest keep your body steady. |
+| `Health.recognition` | Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You come back to yourself through ordinary comfort, a shared meal and an early night. |
 | `Health.lived` | Up to now you have made home cooking the habit you return to whenever a week gets busy. You have leaned on that habit to stay well more than on any plan or programme. |
-| `Health.ahead` | From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. You stay well in the fullest of these years because you take the time to enjoy them. |
+| `Health.ahead` | From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. Your body shows how much you enjoy the fullest of these years. |
 | `Health.lived_past` | Between your mid-thirties and your late forties you made home cooking the habit you returned to whenever a week got busy. You leaned on that habit to stay well more than on any plan or programme. |
 
 ### The Artisan at the Hour Gate · 食神在时干
@@ -300,8 +300,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.recognition` | You treat anyone who eats at your home every week as family, and a regular guest matters to you as much as a cousin. Cooking for people is the pleasure you never tire of, and you keep inviting them in years when others have given up hosting. You would feel lost in a home that no one visits, and yours stays busy because of it. |
 | `Family.lived` | Through your Late Chapter you have filled your table with the generation after you, and with friends who come for the food. You have hosted more in this stretch than in any earlier decade, and lately the ones you once fed have started to cook for you. |
 | `Family.ahead` | Through your Late Chapter you cook for the pleasure of it, and the people after you stay at your table longer each year. You make no fuss over any of it, and you keep a place ready for whoever turns up. |
-| `Health.headline` | You stay well by enjoying your days. |
-| `Health.recognition` | You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. You rest easily, and you let a good week of it stretch into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week. |
+| `Health.headline` | Enjoying your days keeps your body strong. |
+| `Health.recognition` | You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. You rest easily, and you let a good week of it stretch into a slow month before you notice. A forced regime wears you out faster than an idle week, and you keep going on pleasure instead. |
 | `Health.lived` | In your Late Chapter your sleep has deepened and your appetite has steadied, and you have enjoyed your food more than ever. Because time alone leaves you flat, you have made a habit of filling the house with guests. |
 | `Health.ahead` | Through your Late Chapter you settle your body into an easy rhythm of long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did. |
 
@@ -349,7 +349,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Career.lived` | In class, in teams and in your first jobs you have been the one who said out loud what could be better. You have clashed with bosses over it, and you are still the first person they call when a project goes wrong. |
 | `Career.lived_past` | Through your Rising Chapter, in class and in teams and in your first jobs, you were the one who said out loud what could be better. You clashed with bosses over it, yet they called you first when a project went wrong. |
 | `Mind.headline` | Your mind never stops improving what it sees. |
-| `Mind.recognition` | You think in revisions, turning over a plan or an idea or your own opinion until it is better, and nothing feels quite finished to you. You carry a fault you have noticed until it is mended, and your mind keeps working when the day is over. You sleep best in the weeks when one hard problem has all of your attention. |
+| `Mind.recognition` | You think in revisions, turning over a plan or an idea or your own opinion until it is better, and nothing feels quite finished to you. You carry a fault you have noticed until it is mended, and your mind keeps working when the day is over. You take one hard problem to bed with you and wake with the next draft of it. |
 | `Mind.lived` | Your mind has gone looking for faults since your late teens, in what you were taught and in what you believed yourself. You have changed big views only after arguing yourself into the new one, which leaves you with beliefs that survived your own questions. |
 | `Mind.lived_past` | From sixteen to your mid-thirties your mind went looking for faults, in what you were taught and in what you believed yourself. You changed big views only after arguing yourself into the new one, which left you with beliefs that had survived your own questions. |
 
@@ -358,10 +358,10 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Love.headline` | You love the person who can answer you back. |
-| `Love.recognition` | You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. You feel close only when your mind is met, and you pick arguments for the thrill of the reply until some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half. |
-| `Love.lived` | So far you have fallen for quick wit, for someone who argues well and laughs at the right moments. You have learned which of your true words a partner can take, and that a cold spell starts when the truth comes before the warmth. |
+| `Love.recognition` | You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. You feel close only when your mind is met, picking arguments for the thrill of the reply until some evenings end colder than you meant. You want praise and honesty in the same person and rarely settle for half. |
+| `Love.lived` | So far you have fallen for quick wit, for someone who argues well and laughs at the right moments. You have learned how much of your honesty love can take, and that a cold spell starts when the truth comes before the warmth. |
 | `Love.ahead` | From your mid-thirties you fill love with talk, and you look for a partner who matches you word for word. In these years you grow closer through the arguments you enjoy, and you learn which of your sharpest words to spare the one you love. |
-| `Love.lived_past` | From your mid-thirties to your late forties you fell for quick wit, for someone who argued well and laughed at the right moments. You learned which of your true words a partner could take, and that a cold spell started when the truth came before the warmth. |
+| `Love.lived_past` | From your mid-thirties to your late forties you fell for quick wit, for someone who argued well and laughed at the right moments. You learned how much of your honesty love could take, and that a cold spell started when the truth came before the warmth. |
 | `Mind.headline` | Your mind is sharpest in conversation with someone close. |
 | `Mind.recognition` | You think best out loud, with one person close enough to hear the rough version and sharp enough to push back. Your ideas only feel real once they have been tested on someone, which is why an evening of silence at home leaves you restless. You give the person closest to you your best ideas first and your harshest opinions with them. |
 | `Mind.lived` | Until now you have done your strongest thinking in argument, in late talks where every point you made was questioned. You have changed your mind only when someone argued better, and those talks have given you the sharpest voice in any group. |
@@ -388,7 +388,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.headline` | Your family stays sharp with talk and argument. |
 | `Family.recognition` | You love your family through talk, about ideas and plans and whatever they are getting wrong. Saying the true thing is how you stay close, which makes you sharper with the people you love than with anyone else, and the gentler ones keep their distance. You want a family with plenty to say, and a quiet week with them is the one you like least. |
 | `Family.lived` | In your Late Chapter you have taught the young around you to answer you back, and your gatherings have grown funnier and quicker for it. You have been proudest when one of them beat you in an argument, though you have rarely said so. |
-| `Family.ahead` | Through your Late Chapter you give the people after you talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had. |
+| `Family.ahead` | Through your Late Chapter you give the people after you frank talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had. |
 | `Mind.headline` | Your mind stays quick and restless with every decade. |
 | `Mind.recognition` | You keep your mind busy with projects and opinions, and an empty week wears you down faster than a hard one. An idea feels finished to you only once it has been argued, and you go looking for a debate when none comes to you. Your thinking stays quick while it has something to take apart, and it dulls within days when it has none. |
 | `Mind.lived` | In your Late Chapter you have taken up a new cause each time an old one ran out. You have argued your way through every one of them, and the habit has left you quicker than most people your age. |
@@ -402,7 +402,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Wealth.recognition` | You spend on people and plans easily, and a good opening excites you more than money sitting still. You learned in childhood that the best things arrive unplanned, and you take bets that frighten more careful people. You find it hardest to keep a nest egg apart from your generosity, and a windfall rarely stays long enough to start one. |
 | `Wealth.lived` | Growing up you saw money come into your first home through side doors and leave again on visitors and new plans. By your teens you had a quick eye for a chance, and saving was something you had to teach yourself. |
 | `Family.headline` | Generosity runs in your family, price and all. |
-| `Family.recognition` | You are generous with your family in bursts, the trip paid for and the outing nobody planned. A wide door is what feels like home to you, and you say yes to a relative’s plan before you ask what it costs. You widen the circle you treat past what your month allows, and you notice only when the bill arrives. |
+| `Family.recognition` | You are generous with your family in bursts, the trip paid for and the outing nobody planned. A wide door is what feels like home to you, and you say yes to a relative’s plan before you ask what it costs. You widen the circle you treat past what your pocket allows, and you notice only when the bill arrives. |
 | `Family.lived` | An older relative kept an open door at home and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household. |
 
 ### The Horizon inside the Year Gate · 偏财在年支
@@ -411,7 +411,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 |---|---|
 | `Family.headline` | Your family holds together across distance. |
 | `Family.recognition` | You keep close ties with relatives who live far away, and you are the one who calls first. Distance was ordinary when you were growing up, which is why a long absence never feels to you like a break in love. You are the link between relatives who would otherwise lose touch. |
-| `Family.lived` | In your first years your family was spread out, and visits and phone calls did the work of living nearby. You grew up able to go months without seeing a relative and pick up exactly where you left off. |
+| `Family.lived` | In your first years your family was spread out, and visits and phone calls did the work of living nearby. By your teens you were the one who carried news from one side of the family to the other. |
 | `Wealth.headline` | Your chances with money grow the further you go. |
 | `Wealth.recognition` | You find your best chances away from home, in a new city or an unfamiliar market or among people you have just met. Familiar places feel small to you, and you look outward for money before you look nearby. You earn far from home and feel safe only once the money is back in one place. |
 | `Wealth.lived` | When you were young, the things that excited you came from somewhere else, a visitor from far off or news of work in another town. You looked past your own streets for every chance, and a coin from a distance pleased you more than any from next door. |
@@ -438,7 +438,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Career.headline` | You build a career by spotting openings first. |
-| `Career.recognition` | You are drawn to work where timing matters, buying and selling or finding things before others notice them. You read change early, and a job where nothing moves bores you until you leave it sooner than you planned. In any role you end up as the person who sees what is coming next. |
+| `Career.recognition` | You are drawn to work where timing matters, buying and selling or finding things before others notice them. You read change early, and a job where nothing moves bores you into leaving sooner than you planned. In any role you end up as the person who sees what is coming next. |
 | `Career.lived` | Since your late teens your best jobs have been the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you have widened your range of contacts, until a chance reaches you before anyone announces it. |
 | `Career.lived_past` | From your late teens to your mid-thirties your best jobs were the ones where you could spot a trend first, in trading or sales or putting the right people together. With every move you widened your range of contacts, until chances reached you before they were announced. |
 | `Wealth.headline` | Your money comes in strong seasons and quiet ones. |
@@ -451,9 +451,9 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Love.headline` | You fall for people who widen your life. |
-| `Love.recognition` | In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and you lose interest within months in a partner who only offers closeness. You want someone who brings the world home and grow restless with anyone who shuts it out. |
+| `Love.recognition` | In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and closeness on its own soon leaves you restless. You want someone who brings the world home, and anyone who shuts it out loses you. |
 | `Love.lived` | So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them. |
-| `Love.ahead` | From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a move somewhere new. In these years you are drawn to a partner who keeps widening your life, and you give most to the one who keeps heading somewhere new with you. |
+| `Love.ahead` | From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who widens your life, and you give most to the one who keeps heading somewhere new with you. |
 | `Love.lived_past` | From your mid-thirties to your late forties you were drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You learned in those years to tell the person from the life around them. |
 | `Social.headline` | Your friends come with plans. |
 | `Social.recognition` | You collect friends who are going somewhere, the ones with a trip planned and a contact for everything. You are drawn to range, enough to lose touch with friends whose lives stay small, and you feel guilty about it only later. You know a great many people, and you let only a few of them close. |
@@ -544,12 +544,12 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 
 | Field | Value |
 |---|---|
-| `Love.headline` | You love by keeping a life running for two. |
-| `Love.recognition` | You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening. |
-| `Love.lived` | So far you have felt safest with someone who cares about upkeep and careful money as much as you do. You have kept the everyday running so smoothly that a quiet spell in the romance has crept up on you. |
+| `Love.headline` | You love by keeping everyday life running. |
+| `Love.recognition` | You show love by providing, the rent covered and the car serviced before anyone thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. When the accounts fill your evenings, you let romance wait first. |
+| `Love.lived` | So far you have felt safest with someone who cares about upkeep and careful money as much as you do. You have learned to keep the everyday running smoothly, and to notice when the upkeep starts to crowd out the warmth. |
 | `Love.ahead` | From your mid-thirties you treat love as the steadiest part of your life, and you tend it as carefully as your savings. You keep the warmth by giving romance its place beside the upkeep. |
-| `Love.lived_past` | From your mid-thirties to your late forties you felt safest with someone who cared about upkeep and careful money as much as you did. You kept the everyday running so smoothly that a quiet spell in the romance crept up on you. |
-| `Family.headline` | You keep a household that never runs short. |
+| `Love.lived_past` | From your mid-thirties to your late forties you felt safest with someone who cared about upkeep and careful money as much as you did. You learned to keep the everyday running smoothly, and to notice when the upkeep began to crowd out the warmth. |
+| `Family.headline` | You make sure your family never runs short. |
 | `Family.recognition` | You keep things running wherever you live, the cupboards full and the bills paid before they are due. Careful keeping is how you show love, and you feel uneasy when a job around you is left undone. You rarely tell your family how much you do, and they feel safe without knowing it. |
 | `Family.lived` | Up to now you have been the one at home who knows where the spare keys and the papers are. You have carried relatives through lean weeks on your careful keeping, with something always put by for whoever needed it. |
 | `Family.ahead` | From your mid-thirties your household runs on what you put by, the savings and the repairs done before anything breaks. You spend these years keeping it stocked and mended, and every lean spell that passes through finds it ready. |
@@ -561,7 +561,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 |---|---|
 | `Wealth.headline` | Your money gets steadier every decade. |
 | `Wealth.recognition` | You plan for the long run even when the present is messy, and a small regular saving pleases you more than a big win. Security matters more to you than excitement, and you judge a year by what you kept rather than what you earned. You are building something slowly, and you know it. |
-| `Wealth.lived` | In your Late Chapter you have settled your accounts, with the debts cleared and the savings finally in view. You have become the one in your family with enough, quietly paying for more than you mention. |
+| `Wealth.lived` | In your Late Chapter you have paid your own way, with no debts and money enough for what you want. You have become the one in your family with enough, quietly paying for more than you mention. |
 | `Wealth.ahead` | Once your Late Chapter opens, you let a plain budget pay you back and trust the totals you already know. You spend on the people you love without a second look, because you know the numbers hold. |
 | `Family.headline` | You end up as the one who provides. |
 | `Family.recognition` | You show love for the people who rely on you by making sure they are covered. Provision is how you say what matters, and you would rather pay for something than talk about it. You want the people around you to be safe this year, and you spend on that before you spend on yourself. |
@@ -580,9 +580,9 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Health.recognition` | You keep your strength the way you keep your savings, a little put by each day and none of it used up in one go. Routine is what keeps you feeling safe, and you choose small daily care over any sudden effort. You notice the first sign of tiredness and stop before your stores run down. |
 | `Health.lived` | In your Late Chapter your energy has held steady, because you kept your sleep and your habits in good order. You have more of it in reserve than people who spent theirs freely, and that reserve has been worth every early night. |
 | `Health.ahead` | Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You hold your pace long after people who run themselves down have slowed, and every ordinary habit proves worth its cost. |
-| `Wealth.headline` | Your money ends up settled and secure. |
-| `Wealth.recognition` | You keep reserves for every possible need, and a full account calms you more than any purchase. You work for security, spending on others easily and on yourself with reluctance. You have more put by than you let yourself spend. |
-| `Wealth.lived` | In your Late Chapter your finances have settled, and your household has felt the hard times around it less than most. You built your savings slowly and kept them whole through every lean year, and they have become the fund your household falls back on. |
+| `Wealth.headline` | Your money stays steady and calm. |
+| `Wealth.recognition` | You like your money steady, and a full account calms you more than any purchase. You work for security, spending on others easily and on yourself with reluctance. You let yourself enjoy far less than you have. |
+| `Wealth.lived` | In your Late Chapter you have kept your money steady while hard times went on around you. You have built a calm about money that the people near you lean on whenever a lean month comes. |
 | `Wealth.ahead` | Through your Late Chapter you keep your money steady while others worry, and you know each month what comes in and what goes out. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss. |
 
 ### The General at the Year Gate · 七杀在年干
@@ -607,7 +607,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.recognition` | You grow when life is hard, and you lose direction when it gets too easy. Difficulty was where you first found your strength, which is why you sign up for the harder option by choice, and a year with nothing hard in it leaves you restless. You have done your best learning in stretches other people would call their worst. |
 | `Growth.lived` | Each tough season of your childhood left you more capable than the last, at school or at home or in a sport. By your teens you trusted a challenge more than a smooth ride, and went looking for one. |
 | `Health.headline` | Your body is strong and holds its strain. |
-| `Health.recognition` | Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You recover well once you finally stop, and the stop comes late every time. |
+| `Health.recognition` | Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You bounce back quickly once you finally stop, and the stop comes late every time. |
 | `Health.lived` | In your first years you were hardy, slow to complain and the last to quit a tough game. Your grit carried you through hard weeks most children never faced, long before you were fifteen. |
 
 ### The General at the Month Gate · 七杀在月干
@@ -648,7 +648,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Health.headline` | Your body grows strong under hard tests. |
 | `Health.recognition` | You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. You meet pressure by bracing against it, and a long strain close to home goes into your sleep before you admit it is there. You recover within days once the fight is over. |
 | `Health.lived` | Up to now you have held up on nerve through the stretches when home and work both tested you. You have left each test tougher and surer of where your limit sits. |
-| `Health.ahead` | From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. You are at your strongest in these years when the person closest to you pulls in your direction. |
+| `Health.ahead` | From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. In these years you notice at once whether the people closest to you pull with you or against you. |
 | `Health.lived_past` | Between your mid-thirties and your late forties you held up on nerve through the stretches when home and work both tested you. You left each test tougher and surer of where your limit sat. |
 
 ### The General at the Hour Gate · 七杀在时干
@@ -664,7 +664,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived` | In your Late Chapter you have met each hard test with sharper timing and a cooler head than in your younger fights. You have picked the battles that mattered and let the rest pass, and made far fewer enemies than you once did. |
 | `Growth.ahead` | Once your Late Chapter opens, you meet tests of nerve more than of strength, with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it. |
 | `Family.headline` | Your family learns to rise to your pressure. |
-| `Family.recognition` | You protect your family by making them strong, the hard lesson given early and the risk faced together. You trust pressure to build people, and you push the young ones harder than outsiders and stand closest to them in a crisis. You are at your best with them in a storm, and less sure of yourself on the calm days. |
+| `Family.recognition` | You protect your family by making them strong, the hard lesson given early and the risk faced together. You trust pressure to build people, and you push the young ones harder than outsiders and stand closest to them in a crisis. In a storm you know exactly what to do for them, and the calm days leave you less sure of yourself. |
 | `Family.lived` | Through your Late Chapter you have been the one the people after you bring their hardest weeks to, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next. |
 | `Family.ahead` | Once your Late Chapter opens, you lend the people after you the nerve you showed them as they take on fights of their own. You soften with them as they toughen, the one they want beside them when the stakes are real. |
 
@@ -673,12 +673,12 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Health.headline` | Your body stays strong by being tested. |
-| `Health.recognition` | You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you. |
+| `Health.recognition` | You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. You gain energy from a week that asks something hard of you. |
 | `Health.lived` | In your Late Chapter you have passed every test you set yourself in training, and you have come back fitter from each new round. Once too proud to rest, you have learned to plan your easy weeks as carefully as your hardest ones. |
 | `Health.ahead` | Through your Late Chapter you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you. |
 | `Family.headline` | Your family feels your protection first. |
 | `Family.recognition` | You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Pressure steadies you, and you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it. |
-| `Family.lived` | In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have carried the heaviest part of each one yourself. You have kept your own worries out of sight, and that calm has made you the person they reach for first. |
+| `Family.lived` | In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on the younger ones. |
 | `Family.ahead` | Through your Late Chapter you are the one the people after you turn to first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there. |
 | `Growth.headline` | Hard tasks you set yourself keep you growing. |
 | `Growth.recognition` | You grow the way you always have, by taking on something difficult and holding yourself to it. An easy stretch makes you uneasy, which is why you start a new practice or project long after others have stopped, and you finish it. You find unplanned days harder than hard work, and the quiet is what tests you most. |
@@ -734,7 +734,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived_past` | From sixteen to your mid-thirties you put one formal step after another behind you, each qualification finished and each rank reached. You did best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure. |
 | `Social.headline` | People rely on you to keep things steady. |
 | `Social.recognition` | You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Order calms you, and you take on the organising without being asked until people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for. |
-| `Social.lived` | Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended. |
+| `Social.lived` | Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends with no shared task drifted away, and you have stayed in touch with the ones bound to you by duty. |
 | `Social.lived_past` | You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away. |
 
 ### The Magistrate inside the Day Gate · 正官在日支
@@ -742,10 +742,10 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Love.headline` | You love with promises, and you keep them. |
-| `Love.recognition` | You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner to count on for life and give the same in return. |
-| `Love.lived` | So far in love you have made plans early and stood by every promise. You have built a quiet standing at home as the one who follows through, and you have learned that a promise holds best with warmth inside it. |
+| `Love.recognition` | You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner whose word you never have to check, and you give the same in return. |
+| `Love.lived` | So far in love you have made plans early and stood by every promise. You have become known as the one who follows through, and you have learned that a promise holds best with warmth inside it. |
 | `Love.ahead` | From your mid-thirties you want love that is steady and plainly stated, with each of you sure where the other stands. You look for its warmth in the small rituals two people keep together, more than in the duty itself. |
-| `Love.lived_past` | From your mid-thirties to your late forties you made plans early in love and stood by every promise. You built a quiet standing at home in those years as the one who followed through, and you learned that a promise held best with warmth inside it. |
+| `Love.lived_past` | From your mid-thirties to your late forties you made plans early in love and stood by every promise. You became known in those years as the one who followed through, and you learned that a promise held best with warmth inside it. |
 | `Family.headline` | Your home runs on kept promises. |
 | `Family.recognition` | You bring clear duties and fair rules to wherever you live, and the people around you know what to expect from you. Order is how you protect the people you love, which is why a broken promise at home reaches you faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict. |
 | `Family.lived` | So far you have built your days on set routines and arrangements that hold. When others have forgotten, you have kept the promises made at home, and relatives have come to rely on you for it. |
@@ -798,7 +798,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Family.headline` | You love your family through ideas more than fuss. |
-| `Family.recognition` | You show love to your family through ideas and help with problems more than through surface warmth. The care you got early was quiet and odd, and you trust a relative who understands you over one who fusses, feeling lonely at noisy gatherings. You come home as the quiet one, a part your relatives have long stopped trying to change. |
+| `Family.recognition` | You show love to your family through ideas and help with problems more than through surface warmth. The care you got early was quiet and odd, and you trust a relative who understands you over one who fusses. You come home as the quiet one at noisy gatherings, a part your relatives have long stopped trying to change. |
 | `Family.lived` | Instead of the usual fuss you got books, questions and hours of silence from an adult in the house who lived in their own head. What you took from it was the habit of working out your own puzzles before you thought to ask anyone else. |
 | `Mind.headline` | Your mind runs on what you find out alone. |
 | `Mind.recognition` | You learn best alone, from books and odd sources and your own testing, at a pace no class has ever matched. Nobody handed you a set path, and you trust the understanding you dig out yourself and forget what you were simply told. You know a great deal that you have never shown anyone. |
@@ -834,8 +834,8 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Growth.lived_past` | Through your Rising Chapter your growth looked slow from the outside, years spent studying or testing or changing direction while friends settled. Most of what you could do by your mid-thirties, you taught yourself in those years. |
 | `Career.headline` | Your work pays for what only you know. |
 | `Career.recognition` | You are the specialist people call when the usual answers fail. You trust knowledge you have dug out yourself, and you are drawn to a narrow field the mainstream ignores, preferring pay for strange work to praise for ordinary work. You earn more from the niche you choose than any ladder would pay you. |
-| `Career.lived` | Your working life so far has run underground, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew. |
-| `Career.lived_past` | Until your mid-thirties your working life ran underground, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew. |
+| `Career.lived` | So far you have worked out of sight, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew. |
+| `Career.lived_past` | Until your mid-thirties you worked out of sight, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew. |
 
 ### The Alchemist inside the Day Gate · 偏印在日支
 
@@ -848,15 +848,15 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Love.lived_past` | From your mid-thirties to your late forties you kept time alone with your thoughts, and you felt closest to anyone who let it be. From those years you learned to say that your silence was thinking and not distance. |
 | `Mind.headline` | You think alone and speak once you are sure. |
 | `Mind.recognition` | For days you turn a problem over in private before you say a word about it, and you say it only once you have an answer. A half-formed thought feels unsafe to you, and the people closest to you hear your conclusions without the reasoning. You let one person further into your thinking than anyone, and even they see only part of it. |
-| `Mind.lived` | Your clearest thinking so far has happened alone with a subject, late at night or on long walks away from the people you live with. From those hours you have built a command of one unusual field that nobody at home can follow. |
+| `Mind.lived` | Your clearest thinking so far has happened alone with a subject, late at night or on long walks by yourself. From those hours you have built a command of one unusual field that almost nobody near you follows. |
 | `Mind.ahead` | From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and the work gets better for it. |
-| `Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. In those hours you built a command of one unusual field that nobody at home could follow. |
+| `Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks by yourself. In those hours you built a command of one unusual field that almost nobody near you followed. |
 
 ### The Alchemist at the Hour Gate · 偏印在时干
 
 | Field | Value |
 |---|---|
-| `Mind.headline` | You see further than you can explain. |
+| `Mind.headline` | You see further than you have words for. |
 | `Mind.recognition` | You see the shape of a problem before anyone has finished describing it to you. Your judgement rests on patterns gathered from odd corners, and you name the answer long before you are able to show the working, which people find hard to follow. You rarely explain how you got there, and some people stop asking. |
 | `Mind.lived` | By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack. |
 | `Mind.ahead` | Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharp on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words. |
@@ -891,7 +891,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Family.headline` | You carry the shelter of your first home. |
-| `Family.recognition` | The steady, patient care you had early is the measure you hold family to, and you notice quickly when it is missing. Your first home gave you shelter and someone to learn from, which is why you go to a relative for support before you go to a friend. In return you look after your family the way it looked after you. |
+| `Family.recognition` | The steady, patient care you had early is the measure you hold your family to, and you notice quickly when it is missing. Your first home gave you shelter and someone to learn from, which is why you go to a relative for support before you go to a friend. In return you look after your family the way it looked after you. |
 | `Family.lived` | When you were small, a gentle adult watched over you and helped with your schoolwork. By your teens you had picked up their manners and their love of learning, and people outside the house saw it in you. |
 | `Mind.headline` | You are a student for life. |
 | `Mind.recognition` | You approach a new subject expecting to be taught well, and you go looking for the best teacher before you open a book. A guide makes learning feel safe to you, and you value a qualification for its own sake. You find it harder to learn where nobody is showing you the way. |
@@ -916,7 +916,7 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | Field | Value |
 |---|---|
 | `Career.headline` | Your career grows under the people who teach you. |
-| `Career.recognition` | You pick up a new role fastest with someone senior beside you, and within weeks you know what took them years. You learn best under someone's wing and rarely have to sell yourself, and open competition puts you off. You give your best where trust is already in place. |
+| `Career.recognition` | You pick up a new role fastest with someone senior beside you, and within weeks you know what took them years. You learn best under someone's wing and rarely have to sell yourself, while open competition puts you off. You let your record speak for you and stay out of any scramble for attention. |
 | `Career.lived` | Older people at work have backed you since your late teens, vouched for you or quietly put your name forward. You have collected qualifications and references in those years that still carry weight wherever you apply, and you have needed to push less than most. |
 | `Career.lived_past` | From sixteen to your mid-thirties older people at work backed you, vouched for you or quietly put your name forward. You collected qualifications and references that carried weight wherever you applied and needed to push less than most. |
 | `Mind.headline` | Knowledge becomes second nature to you. |
@@ -955,14 +955,14 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Love.ahead` | From your mid-thirties love turns into care that runs both ways, and you learn to give back the patience you once took for granted. You notice what a partner carries for you and take some of the weight yourself. |
 | `Love.lived_past` | From your mid-thirties to your late forties you loved by leaning on someone who handled the practical side without fuss. You handed whole parts of your life over to that support and lost the knack of running those parts yourself. |
 | `Family.headline` | Your home shelters everyone who walks into it. |
-| `Family.recognition` | You make the place you live gentle, with voices kept low and nobody left out. Calm is what steadies you, and you protect it among the people you live with before anything else, smoothing over some arguments without ever settling them. You meet the rest of your life from that safety and guard it from whatever would shake it. |
+| `Family.recognition` | You make any place you live gentle, with voices kept low and nobody left out. Calm is what steadies you, and you protect it before anything else, smoothing over some arguments without ever settling them. You meet the rest of your life from that safety and guard it from whatever would shake it. |
 | `Family.lived` | Up to now you have been the one relatives turn to when things go wrong elsewhere, and you have taken them in with no fuss. You have kept the peace with steady support and with the things you chose not to say. |
-| `Family.ahead` | From your mid-thirties you start returning the care you have been given, looking after the people at home as closely as they look after you. You hold the household together in these years and speak up more than you used to. |
+| `Family.ahead` | From your mid-thirties you start giving back the shelter you were given, and the place you live becomes somewhere people come to rest. You speak up more than you used to, and you defend that calm in words as well as in care. |
 | `Family.lived_past` | Between your mid-thirties and your late forties you were the one relatives turned to when things went wrong elsewhere, and you took them in with no fuss. You kept the peace with steady support and with the things you chose not to say. |
 | `Health.headline` | Being looked after keeps you strong. |
-| `Health.recognition` | You sleep well and eat well when someone at home takes care of you, and both slip in the weeks you are left to cope alone. Being cared for is how your body settles, and you mend soonest after a rough patch with a person you trust close by. You are strongest in the seasons you feel most looked after. |
+| `Health.recognition` | You sleep well and eat well when someone close takes care of you, and both slip in the weeks you are left to cope alone. Being cared for is how your body settles, and you mend soonest after a rough patch with a person you trust close by. You notice the change in yourself within days of feeling looked after again. |
 | `Health.lived` | Through the hard stretches so far, you have recovered fastest when someone checked on you and the house kept running. You have learned to accept that help without apology and to give it back in kind. |
-| `Health.ahead` | From your mid-thirties you let care run both ways in your closest bond, and looking after someone steadies you as surely as being looked after. You feel better in your forties than you have in years, held up by the support you give as much as the support you get. |
+| `Health.ahead` | From your mid-thirties you let care run both ways in your closest bond, and looking after someone steadies you as surely as being looked after. In your forties you draw as much strength from the support you give as from the support you get. |
 | `Health.lived_past` | Through the hard stretches of your late thirties and forties, the person who checked on you and kept the house running did more for your health than any plan you made. You learned to accept that care without apology and to give it back in kind. |
 
 ### The Sage at the Hour Gate · 正印在时干
@@ -991,10 +991,10 @@ Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (h
 | `Family.lived` | In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years. |
 | `Family.ahead` | Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year. |
 | `Health.headline` | Your health in later life rests on gentle rhythm. |
-| `Health.recognition` | You stay well when people check on you and take care of you, and you sleep badly in a week without them. Being looked after restores you, and you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge. |
-| `Health.lived` | In your Late Chapter you have settled into a gentler daily rhythm, one shaped by the relatives and friends who look in on you. With that support behind you, you have bounced back from each tired spell sooner than you once did. |
+| `Health.recognition` | You sleep and eat well in company, and a week alone shows first in your energy. Being looked after restores you, though you let others slow you down for longer than it helps. You come back to yourself in a week that holds one small challenge. |
+| `Health.lived` | In your Late Chapter you have found a gentler daily rhythm, shaped around the relatives and friends you see each week. With that support behind you, you have bounced back from each tired spell sooner than you once did. |
 | `Health.ahead` | Through your Late Chapter you keep your body well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout. |
 | `Mind.headline` | Your mind stays clear through daily habit. |
-| `Mind.recognition` | You keep your thinking clear with reading, routine and conversation with people who are kind to you. Your mind learns best in calm, and you avoid arguments and noise while a year with nothing new to study leaves you restless. You think best with one good question in front of you and a patient hour to answer it. |
+| `Mind.recognition` | You keep your thinking clear with reading, routine and conversation with people who are kind to you. Calm is where your mind does its learning, and you avoid arguments and noise. A year with nothing new to study leaves you restless, and you settle again over one good question with a patient hour to answer it. |
 | `Mind.lived` | In your Late Chapter you have grown surer in your judgement season by season, guided by a few wise teachers. You now take a hard problem slowly and trust the conclusion you reach. |
 | `Mind.ahead` | Through your Late Chapter you fill more of your days with reading, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it. |

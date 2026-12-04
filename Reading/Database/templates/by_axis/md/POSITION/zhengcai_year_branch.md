@@ -24,16 +24,16 @@
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
 | `defline` | The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted. |
-| `reading` | You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years. |
+| `reading` | You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, one you carry even in good years. |
 | `teaser` | Your thrift goes back to your first home, and you grow your savings quietly, earlier than anyone notices. |
 | `domain_readings.Family` | You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech. |
-| `domain_readings.Wealth` | You build wealth layer by layer from habits you formed young, and you turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. |
+| `domain_readings.Wealth` | You build wealth layer by layer and turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. A windfall unsettles you more than a slow year does. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. The enjoyment they kept putting off is the part of the lesson left for you to finish. |
 | `turn_catalyst` | If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns. |
 | `turn_friction` | Your counting gets too tight, and you treat each joy as a bill against your future. Spend one planned sum on pure delight. |
 | `shadow_line` | You save out of fear instead of for a plan once thrift turns into the worry you absorbed at home, and the money stops feeling like safety. |
-| `health_line` | You come from steady stock and keep well on routine, and you wear down only through neglect that slips past you. |
+| `health_line` | You come from steady stock and keep well on routine, wearing down only through neglect that slips past you. |
 | `domain_climb.Family.headline` | Your family pays back what it is given, and so do you. |
 | `domain_climb.Family.recognition` | You rely on your family more than on friends, because help between you has come back each time it was needed. Your first home kept careful accounts, and you keep track of what is owed between relatives without saying so. You give help readily, and a debt left open sits on your mind until it is settled. |
 | `domain_climb.Family.lived` | As a child you knew that money at home was handled carefully and that nothing was spent without a reason. Early on you counted your own money and saved it the way the household did. |
@@ -82,3 +82,6 @@
 | `retired_2026-12-03_beta1_batch.reading` | You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years. |
 | `retired_2026-12-03_beta1_batch.shadow_line` | When thrift turns into the worry you absorbed at home, you save out of fear instead of for a plan, and the money stops feeling like safety. |
 | `retired_2026-12-03_beta1_batch.turn_friction` | When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight. |
+| `retired_2026-12-04_beta1_rescore.domain_readings.Wealth` | You build wealth layer by layer from habits you formed young, and you turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. |
+| `retired_2026-12-04_beta1_rescore.reading` | You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years. |
+| `retired_2026-12-04_beta1_rescore.health_line` | You come from steady stock and keep well on routine, and you wear down only through neglect that slips past you. |

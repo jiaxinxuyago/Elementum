@@ -24,16 +24,16 @@
 | `slot_kind` | branch |
 | `domains` | Family · Health · Wealth |
 | `defline` | The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for. |
-| `reading` | In later life you want your money steady, with the bills met, something kept back and little left to chance. Providing is how you love, and you pay for what the people around you need before anyone asks. The people coming up behind you, at home or at work, come to count on how steady you keep things. Your hardest task in these years is enjoying what you have earned, and you come to it slowly. |
-| `teaser` | You feel safer with age because you plan ahead for everyone, yourself last. You teach thrift to those who come after you by how you live. |
+| `reading` | In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you pay for what the people around you need before anyone asks. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last. |
+| `teaser` | You grow calmer with age, seeing to everyone’s needs before your own. You teach the people who come after you thrift by how you live. |
 | `domain_readings.Family` | In your Late Chapter you hold your family up with what you provide, the bills met and the table full this month. You spend on the people after you now, on days you share with them, and you count a good week together as money well used. |
-| `domain_readings.Health` | As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your savings do, and it leaves you the energy to enjoy the years you planned for. |
+| `domain_readings.Health` | As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have now. |
 | `domain_readings.Wealth` | In your Late Chapter your money is steady, with savings you add to each month and a floor under you that holds through hard times. You built it with years of patient saving, and you spend part of it now on comfort you have earned twice over. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | Later in life you provide for the younger relatives around you and for whoever shares your table. They feel the warmth and miss the work behind it, because you keep the ledger to yourself. |
-| `turn_catalyst` | You put off saving and stand on a thinner floor than you planned. Set up a small standing transfer today, since a late start still compounds. |
-| `turn_friction` | You put reserves before living once saving runs you, and you postpone every comfort. Book the trip, since your savings can spare it. |
-| `shadow_line` | You let providing stand in for you, and you say your love only through what you pay for. |
+| `turn_catalyst` | You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend. |
+| `turn_friction` | You put the balance before living once keeping takes over, postponing every comfort. Book the trip, since what you have can spare it. |
+| `shadow_line` | You let providing stand in for you, saying your love only through what you pay for. |
 | `health_line` | You keep your strength into later life through steady walks, early nights and honest portions. A little upkeep every week suits you better than any big effort. |
 | `domain_climb.Family.headline` | Your family rests on what you quietly arrange. |
 | `domain_climb.Family.recognition` | You keep your family covered, the bills paid and the plans made for whoever needs them. To you care means provision, and you say almost nothing about what you have paid for. You prefer it when your family sees the calm and not the work behind it. |
@@ -43,9 +43,9 @@
 | `domain_climb.Health.recognition` | You keep your strength the way you keep your savings, a little put by each day and none of it used up in one go. Routine is what keeps you feeling safe, and you choose small daily care over any sudden effort. You notice the first sign of tiredness and stop before your stores run down. |
 | `domain_climb.Health.lived` | In your Late Chapter your energy has held steady, because you kept your sleep and your habits in good order. You have more of it in reserve than people who spent theirs freely, and that reserve has been worth every early night. |
 | `domain_climb.Health.ahead` | Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You hold your pace long after people who run themselves down have slowed, and every ordinary habit proves worth its cost. |
-| `domain_climb.Wealth.headline` | Your money ends up settled and secure. |
-| `domain_climb.Wealth.recognition` | You keep reserves for every possible need, and a full account calms you more than any purchase. You work for security, spending on others easily and on yourself with reluctance. You have more put by than you let yourself spend. |
-| `domain_climb.Wealth.lived` | In your Late Chapter your finances have settled, and your household has felt the hard times around it less than most. You built your savings slowly and kept them whole through every lean year, and they have become the fund your household falls back on. |
+| `domain_climb.Wealth.headline` | Your money stays steady and calm. |
+| `domain_climb.Wealth.recognition` | You like your money steady, and a full account calms you more than any purchase. You work for security, spending on others easily and on yourself with reluctance. You let yourself enjoy far less than you have. |
+| `domain_climb.Wealth.lived` | In your Late Chapter you have kept your money steady while hard times went on around you. You have built a calm about money that the people near you lean on whenever a lean month comes. |
 | `domain_climb.Wealth.ahead` | Through your Late Chapter you keep your money steady while others worry, and you know each month what comes in and what goes out. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -112,3 +112,12 @@
 | `retired_2026-12-03_beta1_batch.reading` | In later life you want things settled, with savings kept, care arranged and nothing left to chance. Because providing is how you love, you make arrangements for others long before anyone asks, and your own days run as tidily as your accounts. The people coming up behind you, at home or at work, come to count on how settled you keep things. Your hardest task in these years is enjoying what you have secured, and you come to it slowly. |
 | `retired_2026-12-03_beta1_batch.relations` | Later in life you provide for the younger relatives around you and for a household that rests on your quiet arrangements. They feel the warmth and miss the work behind it, because you keep the ledger to yourself. |
 | `retired_2026-12-03_beta1_batch.shadow_line` | When providing goes too far, you let the arrangements have the last word and say your love only through what you have set up. |
+| `retired_2026-12-04_beta1_rescore.reading` | In later life you want your money steady, with the bills met, something kept back and little left to chance. Providing is how you love, and you pay for what the people around you need before anyone asks. The people coming up behind you, at home or at work, come to count on how steady you keep things. Your hardest task in these years is enjoying what you have earned, and you come to it slowly. |
+| `retired_2026-12-04_beta1_rescore.teaser` | You feel safer with age because you plan ahead for everyone, yourself last. You teach thrift to those who come after you by how you live. |
+| `retired_2026-12-04_beta1_rescore.turn_catalyst` | You put off saving and stand on a thinner floor than you planned. Set up a small standing transfer today, since a late start still compounds. |
+| `retired_2026-12-04_beta1_rescore.turn_friction` | You put reserves before living once saving runs you, and you postpone every comfort. Book the trip, since your savings can spare it. |
+| `retired_2026-12-04_beta1_rescore.domain_readings.Health` | As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your savings do, and it leaves you the energy to enjoy the years you planned for. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Wealth.headline` | Your money ends up settled and secure. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Wealth.recognition` | You keep reserves for every possible need, and a full account calms you more than any purchase. You work for security, spending on others easily and on yourself with reluctance. You have more put by than you let yourself spend. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Wealth.lived` | In your Late Chapter your finances have settled, and your household has felt the hard times around it less than most. You built your savings slowly and kept them whole through every lean year, and they have become the fund your household falls back on. |
+| `retired_2026-12-04_beta1_rescore.shadow_line` | You let providing stand in for you, and you say your love only through what you pay for. |

@@ -37,11 +37,11 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `Career` | written |   | `domain_waiting.Career` | Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time. |
-| `Wealth` | written |   | `domain_waiting.Wealth` | The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course. |
+| `Career` | written |   | `domain_waiting.Career` | You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time. |
+| `Wealth` | written |   | `domain_waiting.Wealth` | You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
-| `Family` | written |   | `domain_waiting.Family` | The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others. |
-| `Social` | written |   | `domain_waiting.Social` | Your friendships get their own character later in life, and for now each decade sets the course. You make friends by the decade, adding to your circle as each one turns. |
-| `Health` | written |   | `domain_waiting.Health` | Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time. |
-| `Mind` | written |   | `domain_waiting.Mind` | Your mind has its own character still to come, and for now each decade sets what you think about. You follow the questions your present years raise, one subject at a time. |
-| `Growth` | written |   | `domain_waiting.Growth` | Your growth meets its own character later, and for now each decade sets the pace. You grow in step with the years you are in, changing when they ask it of you. |
+| `Family` | written |   | `domain_waiting.Family` | You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course. |
+| `Social` | written |   | `domain_waiting.Social` | You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change. |
+| `Health` | written |   | `domain_waiting.Health` | You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it. |
+| `Mind` | written |   | `domain_waiting.Mind` | You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed. |
+| `Growth` | written |   | `domain_waiting.Growth` | You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years. |

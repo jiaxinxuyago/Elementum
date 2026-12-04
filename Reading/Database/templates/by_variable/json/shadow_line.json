@@ -93,7 +93,7 @@
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "You turn passion into rivalry, win the argument and lose the evening with the person you love."
+        "value": "You turn passion into rivalry, win the argument and lose the evening with someone you love."
       },
       {
         "id": "jiecai_hour_stem",
@@ -177,13 +177,13 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "Your critical eye takes over, and you stop enjoying the person you love and start marking their work."
+        "value": "Your critical eye takes over, and you stop enjoying someone you love and start marking their work."
       },
       {
         "id": "shangguan_hour_stem",
         "key": "伤官在时干",
         "canonical_name": "The Virtuoso at the Hour Gate",
-        "value": "You make the last word your only goal, and you end up right, loud and alone."
+        "value": "You make the last word your only goal and end up right, loud and alone."
       },
       {
         "id": "shangguan_hour_branch",
@@ -201,7 +201,7 @@
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "You mistake restlessness for purpose, and you keep leaving and rarely let yourself arrive."
+        "value": "You mistake restlessness for purpose, leaving again and again and rarely letting yourself arrive."
       },
       {
         "id": "piancai_month_stem",
@@ -273,7 +273,7 @@
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "You let providing stand in for you, and you say your love only through what you pay for."
+        "value": "You let providing stand in for you, saying your love only through what you pay for."
       },
       {
         "id": "qisha_year_stem",
@@ -309,7 +309,7 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "You cannot stand down once your commanding side runs too strong, and you manage times of peace instead of enjoying them."
+        "value": "You cannot stand down once your commanding side runs too strong, managing times of peace instead of enjoying them."
       },
       {
         "id": "qisha_hour_branch",
@@ -333,7 +333,7 @@
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "You lean so hard on your job title that it stands in for who you are, and you stop tending the person behind it."
+        "value": "You lean so hard on your job title that it stands in for who you are, and the person behind it goes untended."
       },
       {
         "id": "zhengguan_month_branch",

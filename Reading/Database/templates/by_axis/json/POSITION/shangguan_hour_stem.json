@@ -20,7 +20,7 @@
       "Growth"
     ],
     "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
-    "reading": "From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do.",
+    "reading": "From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. In your Late Chapter you pass your talent to the people after you, along with your dislike of being told what to do.",
     "teaser": "You do your boldest work in later life, and you say things plainly enough for the young to quote you.",
     "domain_readings": {
       "Career": "In your Late Chapter your filters thin out just as your craft peaks, and that mix makes your work dangerous and wonderful at once. You have no wish to retire into rest. You treat your later working years as a fresh start and put your sharpest ideas into them.",
@@ -30,7 +30,7 @@
     "relations": "In later life you are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too.",
     "turn_catalyst": "You leave your best material in the wings, ready and unseen. Say the true thing at your next chance, because it is riper than you think.",
     "turn_friction": "When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further.",
-    "shadow_line": "You make the last word your only goal, and you end up right, loud and alone.",
+    "shadow_line": "You make the last word your only goal and end up right, loud and alone.",
     "health_line": "You rally for big occasions and run flat afterwards, a rhythm your energy keeps through your Late Chapter. You stay well when you plan the rest that follows each one.",
     "domain_climb": {
       "Career": {
@@ -112,6 +112,10 @@
         "shadow_line": "When having the last word becomes your only goal, you end up right, loud and alone.",
         "relations": "You are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too.",
         "turn_catalyst": "If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do.",
+        "shadow_line": "You make the last word your only goal, and you end up right, loud and alone."
       }
     }
   },
@@ -398,6 +402,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-347); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-090)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-293)"
     }
   ]
 }

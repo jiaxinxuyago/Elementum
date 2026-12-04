@@ -27,7 +27,7 @@
 | `reading` | You travel a protected road. The structures you work inside keep teaching you, and the positions you hold keep sheltering you. You find mentors within hierarchies, you are promoted without scandal, and your name gains weight slowly and durably. Your one risk is staying in a structure after it has stopped being worth it. Review the ladder you are on every few years, then keep climbing. |
 | `fused_line` | You grow in rank and in learning together, gaining little of one without the other. |
 | `domain_lines.Career` | You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way. |
-| `domain_lines.Mind` | You also learn well inside a frame like a school or a discipline, studying on long after the course has ended. |
+| `domain_lines.Mind` | You also take to the frame of a school or a discipline, studying on long after the course has ended. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -41,3 +41,4 @@
 | `retired_2026-11-14_rulings_round.domain_lines.Career` | You also find your mentors inside the structures you join, and your name gathers weight the slow and lasting way. |
 | `retired_2026-11-14_rulings_round.domain_lines.Mind` | You also learn well inside a frame like a school or a discipline, and you keep studying long after the course has ended. |
 | `retired_2026-11-14_rulings_round.fused_line` | In you the two move together, and you rise in rank and in learning at once. |
+| `retired_2026-12-04_beta1_rescore.domain_lines.Mind` | You also learn well inside a frame like a school or a discipline, studying on long after the course has ended. |

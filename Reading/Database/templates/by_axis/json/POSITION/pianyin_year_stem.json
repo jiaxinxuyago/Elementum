@@ -23,7 +23,7 @@
     "reading": "Adults noticed your difference early, and some of them were unsure what to make of it. You took in the world on your own terms, and teachers found you older than your years while other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance.",
     "teaser": "You were the watchful child who learned differently, and your path stays unusual. You make your way with the strange skills you gathered early.",
     "domain_readings": {
-      "Mind": "Your mind stood out from the start, reading sideways, learning at odd angles and reaching answers by unmarked roads. People still know you by that way of thinking. Ordinary input starves your mind, and you go looking for something unusual to feed it every week.",
+      "Mind": "Your mind stood out from the start, and you reached answers by routes your teachers had not shown you. People still know you by that way of thinking. Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week.",
       "Social": "You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You grew into the adult people confide in, precisely because you are not everywhere. You treat your friendships as savings you hold rather than cash you spend."
     },
     "life_chapter": null,
@@ -89,6 +89,9 @@
         "reading": "Adults noticed your difference early, and some of them were unsure what to make of it. Because you took in the world on your own terms, teachers found you older than your years and other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance.",
         "shadow_line": "When you make your difference into a fortress, few people understand you and even fewer try to come near.",
         "turn_catalyst": "Whenever you hide your oddness, you cap your own lens and ration what you notice. Show your strange skill openly this month, because it has been your asset all along."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_readings.Mind": "Your mind stood out from the start, reading sideways, learning at odd angles and reaching answers by unmarked roads. People still know you by that way of thinking. Ordinary input starves your mind, and you go looking for something unusual to feed it every week."
       }
     }
   },
@@ -304,6 +307,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-148); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-348)"
     }
   ]
 }

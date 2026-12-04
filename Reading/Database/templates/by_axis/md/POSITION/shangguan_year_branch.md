@@ -24,7 +24,7 @@
 | `slot_kind` | branch |
 | `domains` | Family · Growth |
 | `defline` | The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home. |
-| `reading` | You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, and you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out. |
+| `reading` | You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out. |
 | `teaser` | You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience. |
 | `domain_readings.Family` | As an adult you get on best with the relatives who let you disagree with them. At family gatherings you ask the question everyone else steps around, and you would rather be thought difficult than pretend. |
 | `domain_readings.Growth` | You grow by upgrading what you are handed, which makes you allergic to received wisdom and brilliant at revision. When your doubt has real material such as systems, drafts and broken things, it turns from rebellion into engineering. |
@@ -76,3 +76,4 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse. |
 | `retired_2026-12-03_beta1_batch.turn_friction` | When every exchange feels like the old house rule, you treat bosses as parents and hear feedback as control. Sort the past from the present before you reply. |
 | `retired_2026-12-03_beta1_batch.domain_readings.Family` | As an adult you get on best with family wherever honesty is allowed, and a home that asks you to keep quiet feels cold to you. At family gatherings you are the one who says what others leave unsaid, and you would rather be thought difficult than pretend. |
+| `retired_2026-12-04_beta1_rescore.reading` | You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, and you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out. |

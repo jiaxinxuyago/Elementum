@@ -20,10 +20,10 @@
       "Growth"
     ],
     "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
-    "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit.",
-    "teaser": "In later life you count on a few friends who turned into family. You treat that circle as a pension no market can touch, and you keep paying in.",
+    "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, though you lean on the few people you trust more than you admit.",
+    "teaser": "In later life you count on a few friends who turned into family, and you give that small circle your best hours.",
     "domain_readings": {
-      "Family": "In later life you choose your family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
+      "Family": "In later life anyone who meets you level becomes kin to you, whatever the family tree says. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers and enjoy being argued with as an equal.",
       "Growth": "You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving."
     },
     "life_chapter": null,
@@ -110,6 +110,11 @@
         "shadow_line": "If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company.",
         "domain_readings.Family": "You choose your later family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
         "domain_climb.Growth.lived": "In your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "teaser": "In later life you count on a few friends who turned into family. You treat that circle as a pension no market can touch, and you keep paying in.",
+        "domain_readings.Family": "In later life you choose your family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
+        "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit."
       }
     }
   },
@@ -384,6 +389,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-029 (DOM-477); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 3 (DRC-097)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-143)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-266)"
     }
   ]
 }

@@ -21,10 +21,10 @@
       "Growth"
     ],
     "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
-    "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people coming up after you feel protected by you more than held.",
+    "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. As you age you protect the people coming up after you more than you hold them close.",
     "teaser": "You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain.",
     "domain_readings": {
-      "Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
+      "Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
       "Family": "Through your Late Chapter you build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days the household feels cherished as well as guarded.",
       "Growth": "You grow in later life by putting your discipline to work on something new, a craft, a sport or a demanding practice you take up from scratch. You stay strong at your core because you keep that discipline in use, and each hard thing you finish leaves you steadier."
     },
@@ -37,14 +37,14 @@
     "domain_climb": {
       "Health": {
         "headline": "Your body stays strong by being tested.",
-        "recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+        "recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. You gain energy from a week that asks something hard of you.",
         "lived": "In your Late Chapter you have passed every test you set yourself in training, and you have come back fitter from each new round. Once too proud to rest, you have learned to plan your easy weeks as carefully as your hardest ones.",
         "ahead": "Through your Late Chapter you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you."
       },
       "Family": {
         "headline": "Your family feels your protection first.",
         "recognition": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Pressure steadies you, and you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
-        "lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have carried the heaviest part of each one yourself. You have kept your own worries out of sight, and that calm has made you the person they reach for first.",
+        "lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on the younger ones.",
         "ahead": "Through your Late Chapter you are the one the people after you turn to first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there."
       },
       "Growth": {
@@ -137,6 +137,12 @@
         "domain_readings.Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You do best on a daily walk, a stretch every night and rest you take as if it were an order.",
         "health_line": "You stay strongest in later life on a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together.",
         "domain_climb.Growth.ahead": "Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people coming up after you feel protected by you more than held.",
+        "domain_climb.Health.recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+        "domain_climb.Family.lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have carried the heaviest part of each one yourself. You have kept your own worries out of sight, and that calm has made you the person they reach for first.",
+        "domain_readings.Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order."
       }
     }
   },
@@ -521,6 +527,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-033 (DOM-481); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-086)"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-119)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-196)"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-286)"
     }
   ]
 }

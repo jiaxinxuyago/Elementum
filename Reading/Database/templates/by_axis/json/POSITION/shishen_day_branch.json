@@ -21,8 +21,8 @@
       "Health"
     ],
     "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
-    "reading": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, and you look after the people you live with through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.",
-    "teaser": "You make a warm table the centre of your home, and a gentle partner who shares it with you feeds you in more ways than one.",
+    "reading": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, which is why you look after the people close to you through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.",
+    "teaser": "You make a warm table the centre of your home, and anyone gentle who shares it with you feeds you in more ways than one.",
     "domain_readings": {
       "Love": "You show love through ease, the small daily comforts that make someone’s ordinary evening softer. A partner who suits you gives warmth back without keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
       "Family": "You turn wherever you live into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds your people together through busy years. You keep your table warm enough to outlast any argument held around it.",
@@ -50,10 +50,10 @@
         "lived_past": "From your mid-thirties to your late forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
       },
       "Health": {
-        "headline": "Your body stays well on good food and rest.",
-        "recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
+        "headline": "Good food and rest keep your body steady.",
+        "recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You come back to yourself through ordinary comfort, a shared meal and an early night.",
         "lived": "Up to now you have made home cooking the habit you return to whenever a week gets busy. You have leaned on that habit to stay well more than on any plan or programme.",
-        "ahead": "From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. You stay well in the fullest of these years because you take the time to enjoy them.",
+        "ahead": "From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. Your body shows how much you enjoy the fullest of these years.",
         "lived_past": "Between your mid-thirties and your late forties you made home cooking the habit you returned to whenever a week got busy. You leaned on that habit to stay well more than on any plan or programme."
       }
     },
@@ -129,6 +129,13 @@
         "domain_readings.Health": "You stay healthiest when home life goes well and you feel loved in plain, everyday ways. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your household routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside.",
         "health_line": "You take in the mood at home along with the food, and tension there hits your appetite first. You stay steady when the people you eat with are at ease.",
         "relations": "You do best with a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, because the house works best with two people looking after it."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "teaser": "You make a warm table the centre of your home, and a gentle partner who shares it with you feeds you in more ways than one.",
+        "reading": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, and you look after the people you live with through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.",
+        "domain_climb.Health.headline": "Your body stays well on good food and rest.",
+        "domain_climb.Health.recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
+        "domain_climb.Health.ahead": "From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. You stay well in the fullest of these years because you take the time to enjoy them."
       }
     }
   },
@@ -508,6 +515,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-409); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-030)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 1 (DRC-031)"
+    },
+    {
+      "field": "domain_climb.Health.headline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-122)"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-123)"
+    },
+    {
+      "field": "domain_climb.Health.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-124)"
     }
   ]
 }

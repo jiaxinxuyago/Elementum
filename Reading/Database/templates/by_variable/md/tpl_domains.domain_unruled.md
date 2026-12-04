@@ -38,10 +38,10 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `Career` | not written for (see to_write in the record) |   |   |   |
-| `Wealth` | written |   | `domain_unruled.Wealth` | Your money answers to each decade, and you trust one good year less than most people do. You read the turn before anyone around you does, because some decades bring it in and others draw it out. |
+| `Wealth` | written |   | `domain_unruled.Wealth` | Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
 | `Family` | not written for (see to_write in the record) |   |   |   |
-| `Social` | written |   | `domain_unruled.Social` | Your friendships follow no fixed pattern of their own. You have crowded years and quiet ones, and the change arrives with the decade more than with any choice you make. |
-| `Health` | written |   | `domain_unruled.Health` | Your health has no single character of its own, and you feel each decade in your body sooner than most do. You feel well for some stretches and worn for others, noticing the change as one decade gives way to the next. |
-| `Mind` | written |   | `domain_unruled.Mind` | Your thinking takes its colour from each decade, studious in one and restless or practical in another. You notice the change in what you read before you notice it in yourself. |
-| `Growth` | written |   | `domain_unruled.Growth` | Your growth moves at the speed of the decade you are in. You change fast in some decades and stand still in others, and only once one ends do you see which kind it was. |
+| `Social` | written |   | `domain_unruled.Social` | Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come. |
+| `Health` | written |   | `domain_unruled.Health` | You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it. |
+| `Mind` | written |   | `domain_unruled.Mind` | Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself. |
+| `Growth` | written |   | `domain_unruled.Growth` | You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends. |

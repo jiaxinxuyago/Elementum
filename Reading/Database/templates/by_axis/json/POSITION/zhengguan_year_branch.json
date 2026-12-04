@@ -20,11 +20,11 @@
       "Growth"
     ],
     "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
-    "reading": "Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, and you formed a firm sense of right and a strong conscience early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people. You still measure yourself by the standards you learned at home, and you do best wherever the next step is written down.",
+    "reading": "Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, which is why you formed a firm sense of right early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people.",
     "teaser": "You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking.",
     "domain_readings": {
       "Family": "Your family ran on expectations that each of you kept, and you learned early to show care by doing your part. Whether you hold that order out of love or out of fear decides how it ages in you.",
-      "Growth": "You grow within clear frameworks, finishing your courses and earning each step, and you keep raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for, and you leave the ones that give nothing back."
+      "Growth": "You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for and leave the ones that give nothing back."
     },
     "life_chapter": null,
     "relations": "Your parents set the standards you grew up with, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Even now you hear it first when you are about to cut a corner.",
@@ -96,6 +96,10 @@
         "shadow_line": "When your conscience gets too strict, you guard yourself like a warden and punish each small mistake long after everyone else has forgotten it.",
         "domain_readings.Growth": "You grow within clear frameworks, finishing your courses and earning each step, and you keep raising the standards you took in young. You climb a framework the way a vine climbs a trellis. Your effort deserves a framework that gives back as much as you put in.",
         "teaser": "Discipline was the air of your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, and you formed a firm sense of right and a strong conscience early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people. You still measure yourself by the standards you learned at home, and you do best wherever the next step is written down.",
+        "domain_readings.Growth": "You grow within clear frameworks, finishing your courses and earning each step, and you keep raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for, and you leave the ones that give nothing back."
       }
     }
   },
@@ -341,6 +345,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-033 (DOM-502); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 + 9 (DRC-138)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-315)"
     }
   ]
 }

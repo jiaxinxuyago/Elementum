@@ -29,7 +29,7 @@
     "fused_line": "You keep your ease right beside your pressure and hold firm against every strain that reaches you.",
     "domain_lines": {
       "Career": "Underneath, you do your calmest work closest to pressure, because the deadlines that grind other people turn into steady output in your hands.",
-      "Health": "You find your protection in comfort, because good food and work with your hands turn pressure into something you can use."
+      "Health": "You find your protection in comfort, because good food and work with your hands turn pressure into something useful to you."
     },
     "__ore": {
       "domains_round1_retired_2026-10-21": {
@@ -43,6 +43,9 @@
       "retired_2026-11-14_rulings_round": {
         "domain_lines.Health": "Comfort is what protects you, because good food and work with your hands turn pressure into something you can use.",
         "fused_line": "In you this runs close to the surface, and you turn pressure into calm almost as soon as it lands."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_lines.Health": "You find your protection in comfort, because good food and work with your hands turn pressure into something you can use."
       }
     }
   },
@@ -98,6 +101,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "domain_lines.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 8 (DRC-264)"
     }
   ],
   "__ore": {

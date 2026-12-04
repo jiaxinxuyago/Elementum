@@ -51,7 +51,7 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "You turn equal footing into a contest and argue over every choice with the person closest to you. Give way on one of them this week, on purpose."
+        "value": "You treat your independence as a rule and refuse help from the person closest to you, even when you need it. Accept one offer of help from them this week."
       },
       {
         "id": "bijian_hour_stem",
@@ -177,7 +177,7 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "You cross-examine the one you love every night once your wit takes over at home. Call off the questioning, because your affection needs no proof."
+        "value": "You cross-examine whoever is closest to you once your wit takes over at home. Call off the questioning, because your affection needs no proof."
       },
       {
         "id": "shangguan_hour_stem",
@@ -273,7 +273,7 @@
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "You put reserves before living once saving runs you, and you postpone every comfort. Book the trip, since your savings can spare it."
+        "value": "You put the balance before living once keeping takes over, postponing every comfort. Book the trip, since what you have can spare it."
       },
       {
         "id": "qisha_year_stem",
@@ -309,7 +309,7 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "When your authority takes over at home, you keep giving orders and run the place like a garrison. Drop one house rule every season."
+        "value": "When your authority takes over, you keep giving orders and run every meeting like a garrison. Let one decision go to someone else this month without checking it."
       },
       {
         "id": "qisha_hour_branch",
@@ -351,7 +351,7 @@
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "Your standards run high, and you check even the youngest in the family for correctness. Let one small mistake pass this week without a word."
+        "value": "With standards this high, you check even the youngest in the family for correctness. Let one small mistake pass this week without a word."
       },
       {
         "id": "zhengguan_hour_branch",
@@ -387,7 +387,7 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "You shut yourself away once privacy takes over, and the people at home live beside you, not with you. Come out first this week with one thing to share."
+        "value": "You shut yourself away once privacy takes over, and anyone close to you sees you without reaching you. Come out first this week with one thing to share."
       },
       {
         "id": "pianyin_hour_stem",

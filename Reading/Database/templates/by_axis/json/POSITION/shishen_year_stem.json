@@ -23,11 +23,11 @@
     "reading": "As a child you drew affection without effort, from the older relatives around you and from children you had only just met. Being liked came so easily that you walk into new places expecting a welcome. You pay for that ease when a welcome does not come, because a cool reception unsettles you more than you let anyone see.",
     "teaser": "You spoke warmth as your first language, and you still open doors with charm and good taste.",
     "domain_readings": {
-      "Social": "People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your social credit rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest.",
-      "Health": "You started life with an easy constitution, and you keep it by enjoying things at a steady pace. You wear yourself down with too much socialising, and a busy month of parties and visits tires you before you notice it. You spend a quiet day at home after the busy ones, and you are yourself again by evening."
+      "Social": "People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your standing rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest.",
+      "Health": "You started life with an easy constitution, and you keep it by enjoying things at a steady pace. Good food and good company restore you more than rest alone, and a lonely week shows in your energy first. You come back to yourself at a shared table."
     },
     "life_chapter": null,
-    "relations": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When the family gatherings pass to you, you host them gladly and in their style.",
+    "relations": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When it is your turn to host the family, you host gladly and in their style.",
     "turn_catalyst": "When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them.",
     "turn_friction": "You please the whole table once your charm takes over, and nobody remembers what you think. Save your real warmth for the people who have earned it.",
     "shadow_line": "Charm does all your work, and people like you everywhere you go while few of them really know you.",
@@ -93,6 +93,11 @@
         "shadow_line": "If you let charm do all your work, people like you everywhere you go but few of them really know you.",
         "domain_readings.Health": "You started life with an easy constitution, and you keep it by enjoying things at a steady pace. You wear yourself down with too much socialising, and a busy month of parties and visits tires you before you notice it. You recover best on quiet days at home between the busy ones.",
         "turn_friction": "When sweetness overflows, you please all comers and fade into the furniture. Save your real warmth for those who deserve it, and lukewarm is fine for the rest."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_readings.Health": "You started life with an easy constitution, and you keep it by enjoying things at a steady pace. You wear yourself down with too much socialising, and a busy month of parties and visits tires you before you notice it. You spend a quiet day at home after the busy ones, and you are yourself again by evening.",
+        "relations": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When the family gatherings pass to you, you host them gladly and in their style.",
+        "domain_readings.Social": "People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your social credit rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest."
       }
     }
   },
@@ -319,6 +324,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-013 (DOM-489); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-344)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-350)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-351)"
     }
   ]
 }

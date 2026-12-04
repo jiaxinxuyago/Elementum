@@ -21,12 +21,12 @@
       "Health"
     ],
     "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
-    "reading": "As a child you gave your family more strength than anyone thought to ask about, because home asked a lot of you. You had to be strong early, so you grew up quickly and learned to handle things before anyone showed you how. That left you with a habit of carrying everything alone, and you still rarely ask for help. Each hard stretch since has added to what you are able to carry, and you are steadier for it.",
+    "reading": "As a child you gave your family more strength than anyone thought to ask about, because home asked a lot of you. Having to be strong early, you grew up quickly and learned to handle things before anyone showed you how. That left you with a habit of carrying everything alone, and you still rarely ask for help. Each hard stretch since has added to what you are able to carry, leaving you steadier.",
     "teaser": "You turned the strain you lived with as a child into spine. You rise in a crisis, because hard times are what you know best.",
     "domain_readings": {
-      "Family": "You grew strong early in a home that did not see how much you carried. As an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it.",
+      "Family": "Nobody at home saw how much you carried, and as an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it.",
       "Growth": "You have been restless in easy times since your first years, because the hidden pressure back then set that pattern. You grow most when you choose difficulty on purpose through training, hard projects and honest stakes, and that turns an old reflex into an engine instead of a weight.",
-      "Health": "Your body kept the records of every early campaign, and you took on the tension along with the strength. You train under load on purpose, and you are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
+      "Health": "Your body kept the records of every early campaign, taking on the tension along with the strength. You train under load on purpose and are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
     },
     "life_chapter": null,
     "relations": "Your first household pressed on you, and you are tied to your family by the hard stretches you came through, together or on your own. Your ties to them are complicated and load-bearing. What held you and what pressed you both live in that tie, and your strength stays yours either way.",
@@ -47,7 +47,7 @@
       },
       "Health": {
         "headline": "Your body is strong and holds its strain.",
-        "recognition": "Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You recover well once you finally stop, and the stop comes late every time.",
+        "recognition": "Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You bounce back quickly once you finally stop, and the stop comes late every time.",
         "lived": "In your first years you were hardy, slow to complain and the last to quit a tough game. Your grit carried you through hard weeks most children never faced, long before you were fifteen."
       }
     },
@@ -114,6 +114,12 @@
         "shadow_line": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis, because crisis feels like home.",
         "turn_friction": "If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly.",
         "domain_readings.Health": "Your body kept the records of every early campaign, and you took on the tension along with the strength. You stay strongest when you train under load on purpose and treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_climb.Health.recognition": "Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You recover well once you finally stop, and the stop comes late every time.",
+        "domain_readings.Family": "You grew strong early in a home that did not see how much you carried. As an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it.",
+        "reading": "As a child you gave your family more strength than anyone thought to ask about, because home asked a lot of you. You had to be strong early, so you grew up quickly and learned to handle things before anyone showed you how. That left you with a habit of carrying everything alone, and you still rarely ask for help. Each hard stretch since has added to what you are able to carry, and you are steadier for it.",
+        "domain_readings.Health": "Your body kept the records of every early campaign, and you took on the tension along with the strength. You train under load on purpose, and you are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
       }
     }
   },
@@ -415,6 +421,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-402); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-140)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-154)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-290)"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-291)"
     }
   ]
 }

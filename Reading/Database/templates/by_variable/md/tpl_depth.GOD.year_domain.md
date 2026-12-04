@@ -42,7 +42,7 @@ The rows of this family in `TEMPLATED/tpl_depth.json`, by station key. The stati
 | `GOD bijian · year_domain.Family` | With siblings and cousins weighing in, you settle family matters this year between equals of your own age. |
 | `GOD bijian · year_domain.Growth` | This year you see your own shape by working alongside equals, leaning less on anyone's approval and more on your own judgement. |
 | `GOD bijian · year_domain.Social` | Among friends this year, you spend more time with peers who do what you do than with anyone who looks up to you. |
-| `GOD jiecai · year_domain.Career` | You keep your share this year by naming it before anyone else does, as a colleague or partner reaches for the same credit. |
+| `GOD jiecai · year_domain.Career` | You keep your share this year by naming it before anyone else does, as a colleague or teammate reaches for the same credit. |
 | `GOD jiecai · year_domain.Social` | This year you compete with friends for the same invitations and attention, sharing your circle more widely than you planned. |
 | `GOD jiecai · year_domain.Wealth` | You decide how much of your own money to put in this year, as shared purchases and a friend's request for help both ask for it. |
 | `GOD piancai · year_domain.Family` | Your family life widens this year to relatives far away or newly met, drawing your time and money to people beyond your own door. |

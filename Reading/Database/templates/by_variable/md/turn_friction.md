@@ -25,7 +25,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Twin inside the Year Gate** | 比肩在年支 | You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in. |
 | **The Twin at the Month Gate** | 比肩在月干 | At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose. |
 | **The Twin inside the Month Gate** | 比肩在月支 | You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair. |
-| **The Twin inside the Day Gate** | 比肩在日支 | You turn equal footing into a contest and argue over every choice with the person closest to you. Give way on one of them this week, on purpose. |
+| **The Twin inside the Day Gate** | 比肩在日支 | You treat your independence as a rule and refuse help from the person closest to you, even when you need it. Accept one offer of help from them this week. |
 | **The Twin at the Hour Gate** | 比肩在时干 | You keep such tight command of yourself that you turn down help even when it costs nothing to take. Accept one standing offer of help this month. |
 | **The Twin inside the Hour Gate** | 比肩在时支 | You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down. |
 | **The Rival at the Year Gate** | 劫财在年干 | Your boldness gets loud and you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it. |
@@ -46,7 +46,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | You hear the old house rule in every exchange, treating bosses as parents and feedback as control. Sort the past from the present before you reply. |
 | **The Virtuoso at the Month Gate** | 伤官在月干 | You turn every gathering into a stage, with your colleagues as the audience and your meetings as reviews. Do one thing anonymously this month. |
 | **The Virtuoso inside the Month Gate** | 伤官在月支 | If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure. |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | You cross-examine the one you love every night once your wit takes over at home. Call off the questioning, because your affection needs no proof. |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | You cross-examine whoever is closest to you once your wit takes over at home. Call off the questioning, because your affection needs no proof. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | You put correcting before connecting and edit your family more than you embrace them. Give the hug first and save your revisions for later. |
 | **The Horizon at the Year Gate** | 偏财在年干 | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
@@ -62,26 +62,26 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Steward inside the Month Gate** | 正财在月支 | When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar. |
 | **The Steward inside the Day Gate** | 正财在日支 | You run your days like a list of jobs once upkeep takes over, and the spark goes out. Break one routine this week for something unplanned. |
 | **The Steward at the Hour Gate** | 正财在时干 | You turn providing into control and use the purse to keep people close. Give one gift this month with no conditions attached. |
-| **The Steward inside the Hour Gate** | 正财在时支 | You put reserves before living once saving runs you, and you postpone every comfort. Book the trip, since your savings can spare it. |
+| **The Steward inside the Hour Gate** | 正财在时支 | You put the balance before living once keeping takes over, postponing every comfort. Book the trip, since what you have can spare it. |
 | **The General at the Year Gate** | 七杀在年干 | When you treat home like a posting, you turn every family dinner into a debriefing. Ask one question at the table tonight and take the answer without ranking it. |
 | **The General inside the Year Gate** | 七杀在年支 | Your guard stays up, and you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly. |
 | **The General at the Month Gate** | 七杀在月干 | When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week. |
 | **The General inside the Month Gate** | 七杀在月支 | When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it. |
 | **The General inside the Day Gate** | 七杀在日支 | When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move. |
-| **The General at the Hour Gate** | 七杀在时干 | When your authority takes over at home, you keep giving orders and run the place like a garrison. Drop one house rule every season. |
+| **The General at the Hour Gate** | 七杀在时干 | When your authority takes over, you keep giving orders and run every meeting like a garrison. Let one decision go to someone else this month without checking it. |
 | **The General inside the Hour Gate** | 七杀在时支 | When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned. |
 | **The Magistrate at the Year Gate** | 正官在年干 | When you let propriety rule you, your collar tightens and you police every appearance you make. Go somewhere once a week on purpose to be unremarkable. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | If you audit yourself all day, you keep filing reports on your own conduct until you are worn out. Approve of yourself once a day, without asking for evidence. |
 | **The Magistrate at the Month Gate** | 正官在月干 | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Take the title off with your shoes. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | You run your love life like an office once duty takes over, with everything filed correctly. Leave one evening a week unplanned and see what happens. |
-| **The Magistrate at the Hour Gate** | 正官在时干 | Your standards run high, and you check even the youngest in the family for correctness. Let one small mistake pass this week without a word. |
+| **The Magistrate at the Hour Gate** | 正官在时干 | With standards this high, you check even the youngest in the family for correctness. Let one small mistake pass this week without a word. |
 | **The Magistrate inside the Hour Gate** | 正官在时支 | When the need to finish takes over, you keep polishing work that is already done. Call it finished today and go outside. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | You lean on this side so hard that you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week. |
 | **The Alchemist at the Month Gate** | 偏印在月干 | You keep reading people even at dinner once this side takes over, picking apart their motives. Take everyone at face value for one evening this week. |
 | **The Alchemist inside the Month Gate** | 偏印在月支 | You keep researching instead of acting once thinking takes over, and the errand has no end. Finish one thing and hand it over before you open the next book. |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | You shut yourself away once privacy takes over, and the people at home live beside you, not with you. Come out first this week with one thing to share. |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | You shut yourself away once privacy takes over, and anyone close to you sees you without reaching you. Come out first this week with one thing to share. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | When this side of you takes over, you hoard what you know and keep your notebooks shut. Leave one out this month where others can read it. |
 | **The Sage at the Year Gate** | 正印在年干 | When you shelter under others too long, their protection turns into a ceiling and you stop growing. Step out from under it on purpose. |

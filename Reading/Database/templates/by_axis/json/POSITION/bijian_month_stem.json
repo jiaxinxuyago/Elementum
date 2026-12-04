@@ -20,11 +20,11 @@
       "Social"
     ],
     "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
-    "reading": "In study and at work you want tasks that are yours alone, and people see that in you early. Doing it yourself is what keeps you sure of your worth, and you take a job from start to finish and put your name to it. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through.",
+    "reading": "In study and at work people learn early that a job handed to you comes back done. Doing it yourself is what keeps you sure of your worth, and you put your name to a job from start to finish. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through.",
     "teaser": "At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you.",
     "domain_readings": {
-      "Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You go flat on shared projects where nobody can tell whose work is whose, and you start looking for the exit.",
-      "Social": "You move in a level circle, among peers rather than patrons, and you treat friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in, and you keep the wider crowd small on purpose."
+      "Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit.",
+      "Social": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd small on purpose."
     },
     "life_chapter": null,
     "relations": "You find your equals among brothers and sisters, peers who act like siblings and colleagues who become chosen family. They mirror you and sharpen you, and they expect from you the effort you expect from them. While things stay level between you, they stay your allies.",
@@ -36,8 +36,8 @@
       "Career": {
         "headline": "You do your best work as nobody's junior.",
         "recognition": "You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Your own effort is the measure you use, and you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself.",
-        "lived": "Since your late teens you have been handed the tasks that need one person to see them through, and you have built a record of carrying them over the line. You have learned to put your name on your work early, because shared credit sits badly with you.",
-        "lived_past": "From sixteen to your mid-thirties you were handed the tasks that needed one person to see them through, and you built a record of carrying them over the line. You learned to put your name on your work early, because shared credit sat badly with you."
+        "lived": "Since your late teens you have been handed the tasks that need one person to carry them, and you have built a record of seeing them through. You have learned to plan a task from its first step to its last.",
+        "lived_past": "From sixteen to your mid-thirties you were handed the tasks that needed one person to carry them, and you built a record of seeing them through. You learned to plan a task from its first step to its last."
       },
       "Social": {
         "headline": "Your friends are your equals, or they drift.",
@@ -97,6 +97,13 @@
         "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you were handed the tasks nobody else would see through on their own, and you built a record of carrying them over the line. You moved to a new team each time someone else took the credit for what you did.",
         "domain_readings.Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You move up fastest where your workmanship is on view, and you pick jobs that let it show.",
         "teaser": "You do your best work as nobody’s junior. You stay independent by agreeing clear terms before you share money with friends."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "In study and at work you want tasks that are yours alone, and people see that in you early. Doing it yourself is what keeps you sure of your worth, and you take a job from start to finish and put your name to it. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through.",
+        "domain_readings.Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You go flat on shared projects where nobody can tell whose work is whose, and you start looking for the exit.",
+        "domain_climb.Career.lived": "Since your late teens you have been handed the tasks that need one person to see them through, and you have built a record of carrying them over the line. You have learned to put your name on your work early, because shared credit sits badly with you.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you were handed the tasks that needed one person to see them through, and you built a record of carrying them over the line. You learned to put your name on your work early, because shared credit sat badly with you.",
+        "domain_readings.Social": "You move in a level circle, among peers rather than patrons, and you treat friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in, and you keep the wider crowd small on purpose."
       }
     }
   },
@@ -366,6 +373,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-009 (DOM-514); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-141)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-142)"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-193)"
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-194)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-267)"
     }
   ]
 }

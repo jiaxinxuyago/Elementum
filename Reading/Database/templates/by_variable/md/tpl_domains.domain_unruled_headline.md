@@ -39,10 +39,10 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `Career` | not written for (see to_write in the record) |   |   |   |
-| `Wealth` | written |   | `domain_unruled_headline.Wealth` | Your money rises and falls with each decade. |
+| `Wealth` | written |   | `domain_unruled_headline.Wealth` | Your money rises and falls with the years. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
 | `Family` | not written for (see to_write in the record) |   |   |   |
-| `Social` | written |   | `domain_unruled_headline.Social` | Your circle widens and thins with the decades. |
-| `Health` | written |   | `domain_unruled_headline.Health` | Your health moves with the decade you are in. |
-| `Mind` | written |   | `domain_unruled_headline.Mind` | Your thinking changes character with each decade. |
-| `Growth` | written |   | `domain_unruled_headline.Growth` | Your growth keeps the pace of each decade. |
+| `Social` | written |   | `domain_unruled_headline.Social` | Your friendships come in seasons. |
+| `Health` | written |   | `domain_unruled_headline.Health` | Your body keeps its own calendar. |
+| `Mind` | written |   | `domain_unruled_headline.Mind` | Your thinking changes colour with the years. |
+| `Growth` | written |   | `domain_unruled_headline.Growth` | Your growth keeps its own time. |

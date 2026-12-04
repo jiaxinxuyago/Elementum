@@ -20,18 +20,18 @@
       "Growth"
     ],
     "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
-    "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Being trusted that young taught you to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, and you take it only after you have tried alone.",
-    "teaser": "Some part of you grew up fast and private, learning to need very little. That toughness still holds, and you let people in only when you decide to.",
+    "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Being trusted that young taught you to trust yourself before anyone else, which is why you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, until you have tried alone first.",
+    "teaser": "Some part of you grew up fast and private, learning to need very little. That toughness still holds, and people get in only when you decide.",
     "domain_readings": {
       "Family": "You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, and it shows most when an occasion draws it out.",
       "Growth": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. You choose your teachers yourself, and you keep the ones who work alongside you."
     },
     "life_chapter": null,
-    "relations": "You grew up level with the other children of your first home, and you were loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways.",
+    "relations": "You grew up level with the other children of your first home, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways.",
     "turn_catalyst": "Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you.",
     "turn_friction": "You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in.",
     "shadow_line": "When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help.",
-    "health_line": "You are quietly durable, and you carry a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best.",
+    "health_line": "You are quietly durable, carrying a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best.",
     "domain_climb": {
       "Family": {
         "headline": "You meet your family as an equal.",
@@ -91,6 +91,12 @@
         "domain_climb.Growth.recognition": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let in.",
         "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Because you were trusted young, you came to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, and you take it only after you have tried alone.",
         "domain_readings.Growth": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. You grow fastest once you pick a teacher yourself and let them work alongside you."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Being trusted that young taught you to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, and you take it only after you have tried alone.",
+        "teaser": "Some part of you grew up fast and private, learning to need very little. That toughness still holds, and you let people in only when you decide to.",
+        "relations": "You grew up level with the other children of your first home, and you were loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways.",
+        "health_line": "You are quietly durable, and you carry a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best."
       }
     }
   },
@@ -305,6 +311,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-380); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-268)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-269)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-270)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-271)"
     }
   ]
 }

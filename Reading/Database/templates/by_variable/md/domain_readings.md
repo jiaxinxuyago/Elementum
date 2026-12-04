@@ -37,8 +37,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Career` | You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You go flat on shared projects where nobody can tell whose work is whose, and you start looking for the exit. |
-| `Social` | You move in a level circle, among peers rather than patrons, and you treat friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in, and you keep the wider crowd small on purpose. |
+| `Career` | You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit. |
+| `Social` | You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd small on purpose. |
 
 ### The Twin inside the Month Gate · 比肩在月支
 
@@ -51,7 +51,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Love` | A love built on leaning does not hold you, and you step back from anyone who needs you to decide for two. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest. |
+| `Love` | A love built on leaning does not hold you, and you step back from anyone who needs you to make every call. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
 | `Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. When you have a partner, you treat other couples as allies rather than an audience. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |
 
 ### The Twin at the Hour Gate · 比肩在时干
@@ -65,14 +65,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Family` | In later life you choose your family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal. |
+| `Family` | In later life anyone who meets you level becomes kin to you, whatever the family tree says. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers and enjoy being argued with as an equal. |
 | `Growth` | You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving. |
 
 ### The Rival at the Year Gate · 劫财在年干
 
 | Field | Value |
 |---|---|
-| `Wealth` | When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round, and to back their plans before your own. You hold on to more whenever the split is clear before the money arrives. |
+| `Wealth` | When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round and to back their plans before your own. Splitting fairly still matters more to you than keeping more, and you speak up first when a shared bill arrives. |
 | `Social` | You draw people quickly, warmly and in numbers. You win a crowd of allies with only a handful who hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches. |
 
 ### The Rival inside the Year Gate · 劫财在年支
@@ -80,7 +80,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Family` | You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives when the terms between you are spoken out loud, and you pay for it when they are left loose. |
-| `Wealth` | Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone, and you resent giving when all of it is open to a claim. |
+| `Wealth` | Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone and resent giving when all of it is open to a claim. |
 
 ### The Rival at the Month Gate · 劫财在月干
 
@@ -101,8 +101,8 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Love` | You get restless when the stakes go out of a relationship, and you know it. You stay for someone who is vivid and fully alive, and you want to be chosen again at the end of a loud evening. |
-| `Wealth` | If you share a household with a partner, money is where your two strong wills meet head on. You let shared accounts blur out of fondness, and later it costs you. You see the muddle clearly each time, and you argue about the money before you sort it out. |
+| `Love` | You get restless when the stakes go out of a relationship, and you know it. You stay for someone who is vivid and fully alive, wanting to be chosen again at the end of a loud evening. |
+| `Wealth` | When you share money with someone close, it is where your two strong wills meet head on. You let joint spending blur out of fondness and pay for it later. You see the muddle clearly each time and argue about the money before you sort it out. |
 
 ### The Rival at the Hour Gate · 劫财在时干
 
@@ -122,15 +122,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Social` | People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your social credit rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest. |
-| `Health` | You started life with an easy constitution, and you keep it by enjoying things at a steady pace. You wear yourself down with too much socialising, and a busy month of parties and visits tires you before you notice it. You spend a quiet day at home after the busy ones, and you are yourself again by evening. |
+| `Social` | People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your standing rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest. |
+| `Health` | You started life with an easy constitution, and you keep it by enjoying things at a steady pace. Good food and good company restore you more than rest alone, and a lonely week shows in your energy first. You come back to yourself at a shared table. |
 
 ### The Artisan inside the Year Gate · 食神在年支
 
 | Field | Value |
 |---|---|
-| `Family` | The family you grew up in carried a sweetness, because someone in its older generations cared for others generously. You feel that care now as an instinct for kinship, and you gather relatives the way a hearth gathers chairs. You are the one who keeps the family rituals going, from birthdays to the long holiday visits. |
-| `Health` | You have a friendly constitution, and you digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget. |
+| `Family` | Your family’s older generation kept an open door, and as a child you thought every home was like that. You feel it now as an instinct for kinship, gathering relatives the way a hearth gathers chairs. You are the one who keeps the family rituals going, from birthdays to the long holiday visits. |
+| `Health` | You have a friendly constitution and digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget. |
 
 ### The Artisan at the Month Gate · 食神在月干
 
@@ -166,7 +166,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Family` | As you grow older, chosen family counts as fully as blood for you. Your kitchen stays the family’s true address. You keep hosting past the point that seems sensible, and the people at your table are the ones who look after you in turn. |
-| `Health` | As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, and you recover as soon as it returns. |
+| `Health` | As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, recovering as soon as it returns. |
 
 ### The Virtuoso at the Year Gate · 伤官在年干
 
@@ -187,21 +187,21 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Career` | You do better on a stage than at a desk, and work with performance in it suits you. Pitching, teaching, creating and leading from the front all bring out your best. You wilt under close supervision and grow under a spotlight. |
-| `Social` | You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, and you let the detractors keep each other company. You choose the sides yourself, and you accept being polarising as the cost of being heard. |
+| `Social` | You split the people you work and study with into champions and detractors, with few in between. Your champions carry you further than any consensus would, while the detractors keep each other company. You choose the sides yourself and accept being polarising as the cost of being heard. |
 
 ### The Virtuoso inside the Month Gate · 伤官在月支
 
 | Field | Value |
 |---|---|
-| `Career` | Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. You aim your critique at systems more easily than at people, and the systems are the ones that thank you. |
-| `Mind` | You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You build mastery when you take on one worthy revision at a time, and you spread yourself thin when you take on all of them at once. |
+| `Career` | Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. You aim your critique at systems more easily than at people, and the systems are the ones that thank you. |
+| `Mind` | You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You start more revisions than you finish, and the ones you carry all the way through are the ones that make your name. |
 
 ### The Virtuoso inside the Day Gate · 伤官在日支
 
 | Field | Value |
 |---|---|
 | `Love` | You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening at home feels like a writers’ table. When you lead with the notes, the person across from you stops joking and starts defending. |
-| `Mind` | You keep your mind lit at close range, and the person closest to you hears your roughest drafts along with your best material. For you, closeness means thinking aloud with someone who is unafraid. The play in it is what keeps you sharp, and once you treat home as one more place to win, your brilliance starts to cost you. |
+| `Mind` | You keep your mind lit at close range, and the person closest to you hears your roughest drafts along with your finished ones. For you, closeness means thinking aloud with someone who is unafraid. The play in it is what keeps you sharp, and once you treat home as one more place to win, your brilliance starts to cost you. |
 
 ### The Virtuoso at the Hour Gate · 伤官在时干
 
@@ -221,15 +221,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Wealth` | Your money comes through open doors rather than vaults, much as your family’s money did when you were young. You earn through people you have only just met, and you spend on the next chance before the last one has paid. You keep less than you make, and you count the contacts as part of the return. |
-| `Family` | You grew up in a household that spent on visitors and new plans, and it taught you what a wide door is worth and what it costs. You still treat relatives to the trip or the outing first, and you look at what is left afterwards. |
+| `Wealth` | Your money comes through open doors rather than vaults, much as your family’s money did when you were young. Each contact leads to the next, and you spend on the next chance before the last one has paid. You keep less than you make and count the contacts as part of the return. |
+| `Family` | You grew up in a household that spent on visitors and new plans, and it taught you what a wide door is worth and what it costs. You still treat relatives to the trip or the outing first and look at what is left afterwards. |
 
 ### The Horizon inside the Year Gate · 偏财在年支
 
 | Field | Value |
 |---|---|
-| `Family` | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter, and you leave again without guilt. |
-| `Wealth` | Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you make far away back to bank near home, and you close that loop every time. |
+| `Family` | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt. |
+| `Wealth` | Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you earn abroad back to save near home, and you close that loop every time. |
 
 ### The Horizon at the Month Gate · 偏财在月干
 
@@ -252,7 +252,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|
 | `Love` | In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay for someone who ranges widely, and you want them to know where home is. |
 | `Social` | You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own. You set the dates and host on purpose, and your evenings work as a quiet engine that runs on invitations. |
-| `Wealth` | Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, and your love and your money end up in one pot. |
+| `Wealth` | Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, until your affections and your money run together. |
 
 ### The Horizon at the Hour Gate · 偏财在时干
 
@@ -272,7 +272,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Wealth` | Money came to you with limits attached when you were small, and the limits stuck. You started saving younger than most, you spend from a list, and your savings grow quietly while louder people show off. You keep rising on boring progress, one careful choice at a time. |
+| `Wealth` | You spend from a list and let your savings grow quietly while louder people show off. A big purchase leaves you uneasy for days, even when the money is there. You keep rising on boring progress, one careful choice at a time. |
 | `Family` | You treat family as a household to keep running more than a stage to perform on. You meet what you owe your relatives, look after your elders and help with groceries and paid bills rather than speeches. In your first home that was how love looked, and it is still the way you show yours. |
 
 ### The Steward inside the Year Gate · 正财在年支
@@ -280,13 +280,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Family` | You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech. |
-| `Wealth` | You build wealth layer by layer from habits you formed young, and you turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. |
+| `Wealth` | You build wealth layer by layer and turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. A windfall unsettles you more than a slow year does. |
 
 ### The Steward at the Month Gate · 正财在月干
 
 | Field | Value |
 |---|---|
-| `Career` | At work you are the one who checks what nobody else bothers to check, and the things in your care stay straight. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes. |
+| `Career` | At work you are the one who checks what nobody else bothers to check. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes. |
 | `Wealth` | You build wealth along a smooth line, banking your salary and saving from each raise, while other people spike and crash. Patience rewards you and borrowed excitement costs you, so you keep to steady work and steady saving. Your line keeps rising, because for you predictability is the thing that pays. |
 
 ### The Steward inside the Month Gate · 正财在月支
@@ -294,20 +294,20 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Career` | At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. You grow in your career the way a farmer’s field grows, season by season and a little more each year. Your character is the business model, and you trust it over any shortcut. |
-| `Wealth` | You grow your money slowly and on purpose, slower than you want at first and further than you would guess later on. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you. |
+| `Wealth` | You grow your money on purpose, a fixed amount put by from every pay and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you. |
 
 ### The Steward inside the Day Gate · 正财在日支
 
 | Field | Value |
 |---|---|
-| `Love` | You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept for two at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let a partner feel it. |
+| `Love` | You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept clear at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let someone you love feel it. |
 | `Family` | You keep the place you live well stocked, with the bills covered and the cupboards full, and whoever stays with you feels safe without knowing why. You make yourself the steady point of the family. When trouble comes through, the people you love have somewhere to go, because you built it carefully. |
 
 ### The Steward at the Hour Gate · 正财在时干
 
 | Field | Value |
 |---|---|
-| `Wealth` | In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up, because you stayed with patient saving when it looked slow. You keep paying in, and you let yourself enjoy part of what you built. |
+| `Wealth` | In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt. |
 | `Family` | In your family you are the one who plans, and the people after you feel safer for it. You show them how you budget, save and wait, and you answer their questions about money plainly. You also spend on good days with them now, which teaches them what the saving is for. |
 
 ### The Steward inside the Hour Gate · 正财在时支
@@ -315,7 +315,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Family` | In your Late Chapter you hold your family up with what you provide, the bills met and the table full this month. You spend on the people after you now, on days you share with them, and you count a good week together as money well used. |
-| `Health` | As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your savings do, and it leaves you the energy to enjoy the years you planned for. |
+| `Health` | As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have now. |
 | `Wealth` | In your Late Chapter your money is steady, with savings you add to each month and a floor under you that holds through hard times. You built it with years of patient saving, and you spend part of it now on comfort you have earned twice over. |
 
 ### The General at the Year Gate · 七杀在年干
@@ -323,15 +323,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Social` | You sort the people in your life by respect, and they either match your intensity or orbit around it. You walked into each group as a force and learned diplomacy later, if you learned it at all. You stay honest with friends who push back, because unopposed you forget how heavy your authority is. |
-| `Career` | You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick, and you choose one worth wearing it for. |
+| `Career` | You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick and choose one worth wearing it for. |
 
 ### The General inside the Year Gate · 七杀在年支
 
 | Field | Value |
 |---|---|
-| `Family` | You grew strong early in a home that did not see how much you carried. As an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it. |
+| `Family` | Nobody at home saw how much you carried, and as an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it. |
 | `Growth` | You have been restless in easy times since your first years, because the hidden pressure back then set that pattern. You grow most when you choose difficulty on purpose through training, hard projects and honest stakes, and that turns an old reflex into an engine instead of a weight. |
-| `Health` | Your body kept the records of every early campaign, and you took on the tension along with the strength. You train under load on purpose, and you are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep. |
+| `Health` | Your body kept the records of every early campaign, taking on the tension along with the strength. You train under load on purpose and are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep. |
 
 ### The General at the Month Gate · 七杀在月干
 
@@ -344,29 +344,29 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Career` | You are wired like a fine machine, built to perform and costly to run. You do your sharpest work on tight deadlines and hard briefs, and you burn more fuel doing it than people see. You keep your edge for a long time when you give the upkeep as much attention as the output. |
+| `Career` | You are wired like a fine machine, built to perform and costly to run. You do your sharpest work on tight deadlines and hard briefs, taking the assignment others have turned down. Colleagues learn to send you the impossible job, and you finish it and win the standing to choose the next one. |
 | `Health` | You spend your body like a salary, drawing on adrenaline daily and putting off the bills. The rest you skip in your working years catches up with you in the weeks after each hard push. You wind down badly, and you are learning to treat it as a professional skill. |
 
 ### The General inside the Day Gate · 七杀在日支
 
 | Field | Value |
 |---|---|
-| `Love` | In love you respect a partner who says no to you, and you lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
+| `Love` | In love you respect a partner who says no to you and lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled. |
 | `Health` | Your body carries every quarrel with someone you love, and a season of fighting lands in your sleep, your shoulders and your appetite. When you make up before midnight, your strength holds, and the tension leaves you before it settles in. |
 
 ### The General at the Hour Gate · 七杀在时干
 
 | Field | Value |
 |---|---|
-| `Career` | In your Late Chapter you still take the hard cases, the rescue job and the crisis others step back from, and you still answer the midnight call. Your authority deepens under pressure instead of fading. You keep one demanding project running long after others have set theirs down, and you look for the next hard test before this one ends. |
+| `Career` | In your Late Chapter you still take the hard cases, the rescue job and the crisis others step back from, still answering the midnight call. Your authority deepens under pressure instead of fading. You keep one demanding project running long after others have set theirs down, looking for the next hard test before this one ends. |
 | `Growth` | In later life you lead with the same force aimed better, used more sparingly and steered more wisely, and that refining is how you grow. You learn to win without spending soldiers. Teaching fierce young people the restraint you learned takes you furthest of all. |
-| `Family` | Through your Late Chapter you are the one in your family who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. When a crisis comes they call you first, because you stay calm under fire and you know what to do next. |
+| `Family` | Through your Late Chapter you are the one in your family who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. You stay level when a plan falls apart, and you hand each person a next step. |
 
 ### The General inside the Hour Gate · 七杀在时支
 
 | Field | Value |
 |---|---|
-| `Health` | Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order. |
+| `Health` | Your body answers training in later life gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order. |
 | `Family` | Through your Late Chapter you build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days the household feels cherished as well as guarded. |
 | `Growth` | You grow in later life by putting your discipline to work on something new, a craft, a sport or a demanding practice you take up from scratch. You stay strong at your core because you keep that discipline in use, and each hard thing you finish leaves you steadier. |
 
@@ -382,7 +382,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Family` | Your family ran on expectations that each of you kept, and you learned early to show care by doing your part. Whether you hold that order out of love or out of fear decides how it ages in you. |
-| `Growth` | You grow within clear frameworks, finishing your courses and earning each step, and you keep raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for, and you leave the ones that give nothing back. |
+| `Growth` | You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for and leave the ones that give nothing back. |
 
 ### The Magistrate at the Month Gate · 正官在月干
 
@@ -404,15 +404,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Love` | With a partner you look for character first and chemistry a close second. You mark anniversaries, remember the small dates and keep up the little ceremonies that most couples let slide. Your love lives on the forms you keep, and when a partner treats them as optional you feel it at once. |
-| `Family` | You bring clear standards and shared duties to the people you live with, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most. |
+| `Family` | You bring clear standards and shared duties to the people close to you, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most. |
 
 ### The Magistrate at the Hour Gate · 正官在时干
 
 | Field | Value |
 |---|---|
-| `Family` | In your Late Chapter you become the one at home whose opinion settles a question, and the younger members of the family listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard, and you let them see you forgive your own mistakes. |
-| `Social` | In later life you become the one your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, and you give it even when it costs you their good mood. |
-| `Career` | Later in your working life you move toward governing, and you are drawn to the committee, the review and the rulebook more than the front line. You handle handovers well, and whoever takes over from you finds the work in order and the reasons written down. |
+| `Family` | In your Late Chapter you become the one at home whose opinion settles a question, and the younger members of the family listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes. |
+| `Social` | In later life you are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood. |
+| `Career` | Later in your working life you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves. |
 
 ### The Magistrate inside the Hour Gate · 正官在时支
 
@@ -425,7 +425,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Mind` | Your mind stood out from the start, reading sideways, learning at odd angles and reaching answers by unmarked roads. People still know you by that way of thinking. Ordinary input starves your mind, and you go looking for something unusual to feed it every week. |
+| `Mind` | Your mind stood out from the start, and you reached answers by routes your teachers had not shown you. People still know you by that way of thinking. Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. |
 | `Social` | You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You grew into the adult people confide in, precisely because you are not everywhere. You treat your friendships as savings you hold rather than cash you spend. |
 
 ### The Alchemist inside the Year Gate · 偏印在年支
@@ -456,7 +456,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Love` | You fall for a mind before a face, and love grows for you through long talks on subjects most people skip. A partner who follows your thinking wins you more surely than one who flatters you. |
-| `Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring a partner the finished thought rather than the first reaction, so a question asked over dinner gets its full answer from you a week later. |
+| `Mind` | Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring the people closest to you the finished thought rather than the first reaction, which is why a question asked over dinner gets its full answer a week later. |
 
 ### The Alchemist at the Hour Gate · 偏印在时干
 
@@ -485,15 +485,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Family` | You had a caretaker at home whose steadiness became your own. You grew up believing the best of your relatives, and you still find it hard to think badly of any of them. For you that steady start is worth more than any talent. |
-| `Growth` | You grow from safety, so you try hardest from a sheltered place and learn best when you feel held. You set up a secure base before each big move, and you go further for having it. Needing that base is simply how you are made, and what you build from it succeeds sooner. |
-| `Health` | Your constitution is kind and forgiving, and you bounce back well from tiring weeks. It asks one thing of you, that you accept care instead of only giving it. In the weeks you let someone look after you, you pick up fast, because your body remembers being loved. |
+| `Family` | You had a caretaker at home whose steadiness became your own. You grew up believing the best of your relatives and still find it hard to think badly of any of them. For you that steady start is worth more than any talent. |
+| `Growth` | You grow from safety, trying hardest from a sheltered place and learning best when you feel held. You set up a secure base before each big move and go further for having it. Needing that base is simply how you are made, and what you build from it succeeds sooner. |
+| `Health` | Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. In the weeks you let someone look after you, you pick up fast, because your body remembers being loved. |
 
 ### The Sage at the Month Gate · 正印在月干
 
 | Field | Value |
 |---|---|
-| `Career` | You pick up a new role at the side of someone senior, and you would rather be recommended than compete in the open. You give a manager who trusts you your full effort, and you hold back with one who keeps testing you. |
+| `Career` | You pick up a new role at the side of someone senior, glad to be recommended rather than compete in the open. You give a manager who trusts you your full effort and hold back with one who keeps testing you. |
 | `Mind` | You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You underrate what you know, and a friend or a teacher has to point it out to you. You trust a fact once you have it from a good source, and you keep it for years. |
 | `Social` | Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the steady voice in every storm. The more senior you get, the bigger that role grows. The counsel table you keep has no closing time, and you leave it after everyone else has gone home. |
 
@@ -501,7 +501,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Field | Value |
 |---|---|
-| `Mind` | You learn by going deep, one subject at a time, and you understand a thing only when you could teach it. You check your thinking against the books before you trust it. A half-learned idea makes you uneasy, and you keep it to yourself until you know it from the ground up. |
+| `Mind` | You learn by going deep, one subject at a time, understanding a thing only when you could teach it. You check your thinking against the books before you trust it. A half-learned idea makes you uneasy, and you keep it to yourself until you know it from the ground up. |
 | `Career` | At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise. What you study out of sight is what gets you noticed in daylight, on its own slow schedule. |
 | `Growth` | You grow in sheltered steps, with a teacher or a senior close by each time you move. A deadline set by someone else moves you further than months of preparing alone. The steps you take this way hold, and you rarely have to take one back. |
 
@@ -510,7 +510,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Love` | In love you choose the one who nurtures you over the one who dazzles you, and you know you are loved when someone looks after you in small practical ways. The hard part for you is taking that care without second-guessing it, and learning that is the whole lesson. |
-| `Family` | You bring everyday kindness to the people you live with, as a rule rather than a special occasion. In time your door is where the whole family comes to recover, and you recover there first. You protect that softness more fiercely than anyone guesses, because gentleness gives you a real edge in a hard world. |
+| `Family` | You bring everyday kindness to the people close to you, as a rule rather than a special occasion. In time your door is where the whole family comes to recover, and you recover there first. You protect that softness more fiercely than anyone guesses, because gentleness gives you a real edge in a hard world. |
 | `Health` | Your health follows the mood of your home. You sleep better and wake with more energy after a peaceful dinner, and a week of quarrels shows up in your body just as fast. For you, keeping the peace at home is part of looking after yourself, and it does more for your sleep than any new routine. |
 
 ### The Sage at the Hour Gate · 正印在时干
@@ -526,5 +526,5 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Field | Value |
 |---|---|
 | `Family` | In your Late Chapter you take your family’s help and want to return every favour the same day. You count what they do for you, and they would rather you did not. You thank them plainly on your better days and let the favour stand. |
-| `Health` | Through your later years you stay well with the help of people glad to look in on you. Your health turns into something you share, looked after by you and by them together. You get more energy from an afternoon visit than from a whole quiet day of rest. |
-| `Mind` | You keep your mind clear into later life the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table. |
+| `Health` | Through your later years you stay healthy on visits and shared meals more than on routines. You look after your health alongside the people close to you, and they look after it with you. You get more energy from an afternoon visit than from a whole quiet day of rest. |
+| `Mind` | You keep your mind clear into later life the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table. |

@@ -25,7 +25,7 @@
 | `domains` | Family · Mind |
 | `defline` | The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught. |
 | `reading` | As a child you did your best work with an adult close by, checking in and cheering you on. Learning was valued at home, and teachers took to you early while help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own. |
-| `teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out. |
+| `teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher and seek one out. |
 | `domain_readings.Family` | The protection you had at home gave you a baseline of trust that most people have to build for themselves. Your family stays your first idea of safety, and you measure every home you walk into against the one you grew up in. |
 | `domain_readings.Mind` | You grew up around adults who answered your questions properly, and your mind still expects every question to have a good answer somewhere. You stay a student in some form in every decade, and that early start keeps working for you while you do. |
 | `life_chapter` | *(unauthored)* |
@@ -35,7 +35,7 @@
 | `shadow_line` | You trust in being looked after so deeply that you wait to be rescued, putting your own ability on hold until someone arrives. |
 | `health_line` | You respond to care the way a garden responds to rain, and you flourish when someone tends you. Going it alone drains you faster than it drains most people. |
 | `domain_climb.Family.headline` | You carry the shelter of your first home. |
-| `domain_climb.Family.recognition` | The steady, patient care you had early is the measure you hold family to, and you notice quickly when it is missing. Your first home gave you shelter and someone to learn from, which is why you go to a relative for support before you go to a friend. In return you look after your family the way it looked after you. |
+| `domain_climb.Family.recognition` | The steady, patient care you had early is the measure you hold your family to, and you notice quickly when it is missing. Your first home gave you shelter and someone to learn from, which is why you go to a relative for support before you go to a friend. In return you look after your family the way it looked after you. |
 | `domain_climb.Family.lived` | When you were small, a gentle adult watched over you and helped with your schoolwork. By your teens you had picked up their manners and their love of learning, and people outside the house saw it in you. |
 | `domain_climb.Mind.headline` | You are a student for life. |
 | `domain_climb.Mind.recognition` | You approach a new subject expecting to be taught well, and you go looking for the best teacher before you open a book. A guide makes learning feel safe to you, and you value a qualification for its own sake. You find it harder to learn where nobody is showing you the way. |
@@ -80,3 +80,5 @@
 | `retired_2026-12-03_beta1_batch.reading` | As a child you did your best work with an adult close by, checking in and cheering you on. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own. |
 | `retired_2026-12-03_beta1_batch.shadow_line` | When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you were given works once you ask. |
+| `retired_2026-12-04_beta1_rescore.teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out. |
+| `retired_2026-12-04_beta1_rescore.domain_climb.Family.recognition` | The steady, patient care you had early is the measure you hold family to, and you notice quickly when it is missing. Your first home gave you shelter and someone to learn from, which is why you go to a relative for support before you go to a friend. In return you look after your family the way it looked after you. |

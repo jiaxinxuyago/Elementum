@@ -43,7 +43,7 @@
 | `decade_lines.Career.helping.lived` | You made your name on talent, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that. |
 | `decade_lines.Career.helping.ahead` | You earn recognition for original work, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms. |
 | `decade_lines.Career.heavy.lived` | You clashed with the people in charge at work, and every blunt word cost you favour. You found each next post on the strength of your skill rather than on anyone's goodwill. |
-| `decade_lines.Career.heavy.ahead` | You run up against authority, and a frank remark costs you more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand. |
+| `decade_lines.Career.heavy.ahead` | You run up against authority, and a frank remark costs you more than it used to. You stay in demand through work done in your own voice, outside a strict chain of command. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -112,3 +112,4 @@
 | `retired_2026-11-29_au.decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
 | `retired_2026-11-29_au.decade_lines.Mind.heavy.lived` | Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Mind.helping.lived` | Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument. |
+| `retired_2026-12-04_beta1_rescore.decade_lines.Career.heavy.ahead` | You run up against authority, and a frank remark costs you more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand. |

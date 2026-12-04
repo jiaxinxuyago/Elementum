@@ -42,21 +42,21 @@ The rows of this family in `TEMPLATED/tpl_domains.json`, by station key. The sta
 | `domain_gaps.Wealth.month` | Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on. |
 | `domain_gaps.Wealth.day` | From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches. |
 | `domain_gaps.Wealth.hour` | In your Late Chapter, you measure money by what it lets you do this year, the bills met and a good week shared with the people after you. |
-| `domain_gaps.Family.month` | From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings. |
+| `domain_gaps.Family.month` | From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others. |
 | `domain_gaps.Family.day` | From your mid-thirties you run family life on the habits your earlier years built, bringing them into whatever home you make. |
-| `domain_gaps.Family.hour` | In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close. |
+| `domain_gaps.Family.hour` | In your Late Chapter, you meet your family through the younger ones in it and gather close the people who matter most to you. |
 | `domain_gaps.Health.month` | From sixteen you run your body on the reserve your childhood gave you, because work and study come first. |
-| `domain_gaps.Health.day` | From your mid-thirties you stay well on habits formed long before, drawing on the strength each decade brings to your home and your days. |
-| `domain_gaps.Health.hour` | In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape. |
-| `domain_gaps.Career.month` | From sixteen you take work as it comes through study, friends and family, and each decade turns the jobs of the moment into a direction. |
-| `domain_gaps.Career.day` | From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match. |
-| `domain_gaps.Career.hour` | In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you. |
-| `domain_gaps.Social.month` | Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free. |
-| `domain_gaps.Social.day` | From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings. |
-| `domain_gaps.Social.hour` | In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle. |
+| `domain_gaps.Health.day` | From your mid-thirties you lean on habits formed long before, keeping your strength through busy days and full weeks. |
+| `domain_gaps.Health.hour` | In your Late Chapter, you take your energy from the life you are in, and the people after you give your days their shape. |
+| `domain_gaps.Career.month` | From sixteen you take work as it comes through study, friends and family, turning the jobs of the moment into a direction of your own. |
+| `domain_gaps.Career.day` | From your mid-thirties you fit work around the life you have chosen, setting your ambitions to match it. |
+| `domain_gaps.Career.hour` | In your Late Chapter, you put your work into the people after you and the hours that are yours, choosing each year what is worth your effort. |
+| `domain_gaps.Social.month` | Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings the week leaves free. |
+| `domain_gaps.Social.day` | From your mid-thirties you see your friends by plan more than by chance, guarding the evenings you set aside for them. |
+| `domain_gaps.Social.hour` | In your Late Chapter, you keep company with the younger ones around you and the friends who have lasted, adding new faces as your life changes. |
 | `domain_gaps.Mind.month` | Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions. |
 | `domain_gaps.Mind.day` | From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn. |
-| `domain_gaps.Mind.hour` | In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention. |
+| `domain_gaps.Mind.hour` | In your Late Chapter, you turn your curiosity to practical things and to the people after you, following whatever holds your attention that year. |
 | `domain_gaps.Growth.month` | Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach. |
-| `domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, the work and the home, while each decade sets the pace of change. |
-| `domain_gaps.Growth.hour` | In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns. |
+| `domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets. |
+| `domain_gaps.Growth.hour` | In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you. |

@@ -21,8 +21,8 @@
       "Social"
     ],
     "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
-    "reading": "You feel most yourself with a clear role and a job done right, and you look for that in every place you join. Steady reliability earns trust, so your responsibilities grow year by year and each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details.",
-    "teaser": "You take on responsibility early, at work and in your studies, and you carry it well. You keep each title you earn by doing the next task properly.",
+    "reading": "You feel most yourself with a clear role and a job done right, looking for that in every place you join. Steady reliability earns trust, and your responsibilities grow year by year while each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details.",
+    "teaser": "You take on responsibility early, at work and in your studies, carrying it well. You keep each title you earn by doing the next task properly.",
     "domain_readings": {
       "Career": "You build your working life inside institutions, and you grow there the way interest compounds in a bank. The price is your flexibility, which comes back only when you renegotiate your role and look again at the frame you work in.",
       "Growth": "You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. When a promotion or a new course takes you beyond one, you are still showing it loyalty, and you owe it no guilt for the climb.",
@@ -33,7 +33,7 @@
     "turn_catalyst": "You keep clear of institutions and leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
     "turn_friction": "When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title.",
     "shadow_line": "You cling to the safety of your workplace until you are held in more than held up, and security starts to feel like confinement.",
-    "health_line": "You stay well on a working rhythm, and regular hours suit your body. When your weekends stay free of the working week, you feel better in both.",
+    "health_line": "A working rhythm and regular hours suit your body. When your weekends stay free of the working week, you feel better in both.",
     "domain_climb": {
       "Career": {
         "headline": "Your career grows steadily inside an organisation.",
@@ -50,7 +50,7 @@
       "Social": {
         "headline": "People rely on you to keep things steady.",
         "recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Order calms you, and you take on the organising without being asked until people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
-        "lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
+        "lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends with no shared task drifted away, and you have stayed in touch with the ones bound to you by duty.",
         "lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away."
       }
     },
@@ -121,6 +121,12 @@
         "turn_catalyst": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
         "domain_climb.Career.lived": "In each workplace since your late teens you have learned the rules faster than anyone hired with you, and you have kept your word in every post. Your seniors noticed your reliability early, and you were trusted with more than your age suggested.",
         "domain_climb.Growth.lived": "Since your late teens you have put one formal step after another behind you, each qualification finished and each rank reached. You have done best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "health_line": "You stay well on a working rhythm, and regular hours suit your body. When your weekends stay free of the working week, you feel better in both.",
+        "domain_climb.Social.lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
+        "reading": "You feel most yourself with a clear role and a job done right, and you look for that in every place you join. Steady reliability earns trust, so your responsibilities grow year by year and each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details.",
+        "teaser": "You take on responsibility early, at work and in your studies, and you carry it well. You keep each title you earn by doing the next task properly."
       }
     }
   },
@@ -472,6 +478,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-018 (DOM-536); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-139)"
+    },
+    {
+      "field": "domain_climb.Social.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-197)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-311)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-312)"
     }
   ]
 }

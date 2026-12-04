@@ -24,15 +24,15 @@
 | `slot_kind` | stem |
 | `domains` | Career · Social |
 | `defline` | The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion. |
-| `reading` | You do what you said you would, on time, and people answer that by giving you more responsibility. Through your Rising Chapter you are seen as correct and dependable, and you are handed more to carry each year, which you carry without complaint. The cost is that a small slip bothers you far longer than it bothers anyone else. |
-| `teaser` | You climb by rank and record at work and in your studies, and you keep that record clean. Your reputation is worth more than your salary. |
+| `reading` | You do what you said you would, on time, and people answer that by giving you more responsibility. Through your Rising Chapter you are seen as correct and dependable, and you are handed more each year, which you take on without complaint. The cost is that a small slip bothers you far longer than it bothers anyone else. |
+| `teaser` | You climb by rank and record at work and in your studies, keeping that record clean. Your reputation is worth more than your salary. |
 | `domain_readings.Career` | At work you are the person a manager thinks of first when a post opens, because your work arrives finished and correct. You earn titles in steady order and keep them, since you treat each one as a duty rather than a prize. |
 | `domain_readings.Social` | Your circle makes you the responsible one, the emergency contact for whole departments and the friend who books the table. That is how they show you respect. You accept the role, and you save your silliest side for the two or three people who knew you before it. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for the next one up. |
+| `relations` | Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for whoever climbs next. |
 | `turn_catalyst` | You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think. |
 | `turn_friction` | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Take the title off with your shoes. |
-| `shadow_line` | You lean so hard on your job title that it stands in for who you are, and you stop tending the person behind it. |
+| `shadow_line` | You lean so hard on your job title that it stands in for who you are, and the person behind it goes untended. |
 | `health_line` | You carry on with your duties and file your body’s tiredness under later. A full day off each season clears that file faster than you expect. |
 | `domain_climb.Career.headline` | Your record earns you rank. |
 | `domain_climb.Career.recognition` | You climb at work through trust and the job done the proper way, whoever is watching. Order matters to you, and you hold to the rules others bend while senior people notice. You rise steadily and step back from any risk that could put a mark against your name. |
@@ -84,3 +84,7 @@
 | `retired_2026-12-03_beta1_batch.reading` | Your record speaks for you, and the answer it gets is responsibility. Through your Rising Chapter people see you as correct and dependable, so they hand you more to carry each year, and you carry it without complaint. The cost is that you guard that record closely, and a small slip on it bothers you far longer than it bothers anyone else. |
 | `retired_2026-12-03_beta1_batch.domain_readings.Social` | Your circle makes you the responsible one, the emergency contact for whole departments and the colleague senior people trust. That is how they show you respect. You accept the role and put a price on it, and you keep one hobby with no rules at all. |
 | `retired_2026-12-03_beta1_batch.domain_climb.Career.lived` | Since your late teens your record has spoken for you, each role carried out to the letter and each title kept clean. You have been promoted on schedule and have rarely had to ask for it. |
+| `retired_2026-12-04_beta1_rescore.teaser` | You climb by rank and record at work and in your studies, and you keep that record clean. Your reputation is worth more than your salary. |
+| `retired_2026-12-04_beta1_rescore.shadow_line` | You lean so hard on your job title that it stands in for who you are, and you stop tending the person behind it. |
+| `retired_2026-12-04_beta1_rescore.relations` | Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for the next one up. |
+| `retired_2026-12-04_beta1_rescore.reading` | You do what you said you would, on time, and people answer that by giving you more responsibility. Through your Rising Chapter you are seen as correct and dependable, and you are handed more to carry each year, which you carry without complaint. The cost is that a small slip bothers you far longer than it bothers anyone else. |

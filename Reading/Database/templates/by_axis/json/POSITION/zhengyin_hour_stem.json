@@ -21,7 +21,7 @@
       "Mind"
     ],
     "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
-    "reading": "In later life care and knowledge are what you have to give, and you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
+    "reading": "In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
     "teaser": "Later on you become the elder people consult, and you keep your knowledge warm by giving it away.",
     "domain_readings": {
       "Family": "By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
@@ -137,6 +137,9 @@
         "reading": "Because care and knowledge are what you have to give, you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
         "turn_catalyst": "When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks.",
         "domain_climb.Mind.ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and you feel most yourself when someone leaves understanding more than they came with."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "reading": "In later life care and knowledge are what you have to give, and you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings."
       }
     }
   },
@@ -516,6 +519,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-032 (DOM-480); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-081)"
     }
   ]
 }

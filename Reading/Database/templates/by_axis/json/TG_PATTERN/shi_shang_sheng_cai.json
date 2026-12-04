@@ -28,7 +28,7 @@
     ],
     "line": "The things you create become income with rare ease, because making feeds earning directly in your chart. Build one channel where creating flows straight to earning, and keep it yours.",
     "reading": "What you make turns into money with unusual ease. The work that feels like play earns you more than the work that feels like duty, and this improves with age. Keep one channel where creating flows straight to earning, and protect your appetite to make things. Your income depends on it.",
-    "fused_line": "You link making and earning so closely that you barely see a line between your craft and your income.",
+    "fused_line": "You also put a fair price on your craft without fuss, rarely making something you enjoy for nothing.",
     "domain_lines": {
       "Wealth": "What you make turns into money more easily for you than for most, and the work that feels like play is the work that pays you best.",
       "Career": "You also rise by making more rather than by climbing, as each piece of work you finish brings the next one to your door."
@@ -48,6 +48,9 @@
         "domain_lines.Wealth": "What you make turns into money more easily for you than for most, and you earn most from the work that feels like play.",
         "domain_lines.Career": "You are also paid best for the work you would do unpaid, and you grow your income by making more rather than by climbing.",
         "fused_line": "In you making and earning sit close together, and you are paid in the same season that you make."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "fused_line": "You link making and earning so closely that you barely see a line between your craft and your income."
       }
     }
   },
@@ -117,6 +120,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "fused_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-330)"
     }
   ],
   "__ore": {

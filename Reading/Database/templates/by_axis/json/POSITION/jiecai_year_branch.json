@@ -24,7 +24,7 @@
     "teaser": "You grew up where mine and yours blurred, and you learned that loose money costs you relationships before it costs you cash.",
     "domain_readings": {
       "Family": "You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives when the terms between you are spoken out loud, and you pay for it when they are left loose.",
-      "Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone, and you resent giving when all of it is open to a claim."
+      "Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone and resent giving when all of it is open to a claim."
     },
     "life_chapter": null,
     "relations": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you.",
@@ -96,6 +96,9 @@
         "reading": "As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Because nothing at home stayed yours for long, you learned to give quickly and to keep a quiet count. As an adult you say yes to family before you have worked out what it costs you.",
         "domain_readings.Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow it best inside the limits your first home lacked. You give gladly when some of it is yours alone, and you resent giving when all of it is open to a claim.",
         "domain_climb.Wealth.lived": "Growing up you watched cash pass from hand to hand among your relatives, and little of it was ever written down. By fifteen you had given away more than you could spare and learned which of them repaid what they borrowed."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_readings.Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone, and you resent giving when all of it is open to a claim."
       }
     }
   },
@@ -341,6 +344,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-011 (DOM-517); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-275)"
     }
   ]
 }

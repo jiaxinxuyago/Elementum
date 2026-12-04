@@ -20,23 +20,23 @@
       "Wealth"
     ],
     "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
-    "reading": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and you feel most alive in unfamiliar places and most at rest when you come back. You have always needed a fixed home to return to, however far you range from it.",
+    "reading": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you. You feel most alive in unfamiliar places and most at rest when you come back. You have always needed a fixed home to return to, however far you range from it.",
     "teaser": "You find more of your openings far from home, farther than feels comfortable, and you go after them anyway.",
     "domain_readings": {
-      "Family": "As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter, and you leave again without guilt.",
-      "Wealth": "Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you make far away back to bank near home, and you close that loop every time."
+      "Family": "As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt.",
+      "Wealth": "Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you earn abroad back to save near home, and you close that loop every time."
     },
     "life_chapter": null,
     "relations": "Your father, or whoever played that part, showed you how far a family’s ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do.",
     "turn_catalyst": "When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance.",
     "turn_friction": "You wander so long that you lose the map home, moving on to avoid what you would rather not face. Return on purpose, and bring the stories with you.",
-    "shadow_line": "You mistake restlessness for purpose, and you keep leaving and rarely let yourself arrive.",
+    "shadow_line": "You mistake restlessness for purpose, leaving again and again and rarely letting yourself arrive.",
     "health_line": "You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. A change of scenery restores you before sameness wears you down.",
     "domain_climb": {
       "Family": {
         "headline": "Your family holds together across distance.",
         "recognition": "You keep close ties with relatives who live far away, and you are the one who calls first. Distance was ordinary when you were growing up, which is why a long absence never feels to you like a break in love. You are the link between relatives who would otherwise lose touch.",
-        "lived": "In your first years your family was spread out, and visits and phone calls did the work of living nearby. You grew up able to go months without seeing a relative and pick up exactly where you left off."
+        "lived": "In your first years your family was spread out, and visits and phone calls did the work of living nearby. By your teens you were the one who carried news from one side of the family to the other."
       },
       "Wealth": {
         "headline": "Your chances with money grow the further you go.",
@@ -99,6 +99,13 @@
         "shadow_line": "When you mistake restlessness for purpose, you keep leaving and rarely let yourself arrive.",
         "turn_friction": "When you wander too long, you lose the map home and keep moving to avoid what you would rather not face. Return on purpose, and bring the stories with you.",
         "turn_catalyst": "When you leave your itch to travel unscratched, you hear the call and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance."
+      },
+      "retired_2026-12-04_beta1_rescore": {
+        "domain_climb.Family.lived": "In your first years your family was spread out, and visits and phone calls did the work of living nearby. You grew up able to go months without seeing a relative and pick up exactly where you left off.",
+        "reading": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and you feel most alive in unfamiliar places and most at rest when you come back. You have always needed a fixed home to return to, however far you range from it.",
+        "shadow_line": "You mistake restlessness for purpose, and you keep leaving and rarely let yourself arrive.",
+        "domain_readings.Family": "As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter, and you leave again without guilt.",
+        "domain_readings.Wealth": "Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you make far away back to bank near home, and you close that loop every time."
       }
     }
   },
@@ -338,6 +345,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
       "date": "2026-12-03",
       "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-044 (DOM-509); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-195)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-278)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-279)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-280)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-354)"
     }
   ]
 }
