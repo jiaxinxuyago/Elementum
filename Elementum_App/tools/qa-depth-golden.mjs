@@ -235,5 +235,18 @@ const reader = (birth, hu = false) => {
   eq('DOM-7.1 D074', 'joined block, switch off', joined(false), 'POSITION zhengcai_month_stem · domain_climb.Wealth.lived');
   eq('DOM-7.1 D074', 'joined block, switch on', joined(true), 'POSITION jiecai_month_branch · domain_climb.Wealth.lived');
 }
+{ // item 2 (B-001, B-010 to B-012, RB-002): part 4 holds back a pairing the state names as its cure or overrules
+  const pairs = (birth, dom7, hu = false) => { const { chart, opts } = reader(birth, hu); return resolveBlueprint(chart, resolvePositions(chart, hu), { ...opts, dom7 }).pairs.pairs.map((p) => p.key.split(' ')[1]).join(' '); };
+  // B075 (己巳 癸酉 甲戌 庚午): 正官格 formed through the seal (官逢伤而透印), so 伤官配印, 杀印相生 and 官印相生 restate the state
+  const b075 = { year: 1989, month: 9, day: 11, hour: 12, gender: 'female' };
+  eq('DOM-7.2 B075', 'pairings, switch off', pairs(b075, false), 'shang_guan_pei_yin sha_yin_xiang_sheng guan_yin_xiang_sheng');
+  eq('DOM-7.2 B075', 'pairings, switch on', pairs(b075, true), '');
+  // B074 (丁酉 癸丑 辛亥 癸巳): 食神格 formed.cured (食逢枭而就杀), so the Artisan does not also master the General
+  eq('DOM-7.2 B074', 'pairings, switch off', pairs({ year: 1958, month: 2, day: 3, hour: 10, gender: 'female' }, false), 'shishen_zhi_sha');
+  eq('DOM-7.2 B074', 'pairings, switch on', pairs({ year: 1958, month: 2, day: 3, hour: 10, gender: 'female' }, true), '');
+  // B017 (戊寅 丁巳 丙寅 戊戌): the Alchemist only inside two branches while the Artisan shows twice, so no 枭神夺食
+  eq('DOM-7.2 B017', 'pairings, switch off', pairs({ year: 1998, month: 5, day: 19, hour: 19, gender: 'female' }, false), 'xiao_shen_duo_shi');
+  eq('DOM-7.2 B017', 'pairings, switch on', pairs({ year: 1998, month: 5, day: 19, hour: 19, gender: 'female' }, true), '');
+}
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

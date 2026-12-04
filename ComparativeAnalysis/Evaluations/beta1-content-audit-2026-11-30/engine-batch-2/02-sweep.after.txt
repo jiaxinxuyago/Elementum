@@ -1,0 +1,26 @@
+142 of 1500 Blueprint pages change their pairings with the switch on
+  47	官印相生 held · zhengguan_ge · status.formed.cured.seal
+  33	杀印相生 held · zhengguan_ge · status.formed.cured.seal
+  19	杀印相生 held · qisha_ge · status.formed.none.seal
+  18	伤官配印 held · shangguan_ge · status.formed.cured.seal
+  14	杀印相生 held · qisha_ge · status.formed.cured.seal
+  14	官印相生 held · qisha_ge · status.formed.cured.seal
+  11	伤官配印 held · zhengguan_ge · status.formed.cured.seal
+  9	伤官配印 held · shangguan_ge · status.formed.none.seal
+  6	官印相生 held · zhengyin_ge · status.formed.cured.officer
+  4	杀印相生 held · pianyin_ge · status.formed.cured.officer
+  4	财官相生 held · zhengguan_ge · status.strained.mixed
+  3	杀印相生 held · zhengyin_ge · status.formed.cured.officer
+  3	官印相生 held · pianyin_ge · status.formed.cured.officer
+  3	食神制杀 held · shishen_ge · status.formed.cured
+  2	财官相生 held · qisha_ge · status.strained.mixed
+  2	枭神夺食 held · yueren_ge · status.formed.none.officer
+  2	官印相生 held · pianyin_ge · status.formed.none.officer
+  2	枭神夺食 held · jianlu_ge · status.formed.none.branch
+  2	枭神夺食 held · jianlu_ge · status.formed.none.officer
+  2	枭神夺食 held · zhengyin_ge · status.formed.none.drained
+  1	枭神夺食 held · shangguan_ge · status.formed.cured.jinshui
+  1	杀印相生 held · pianyin_ge · status.formed.none.officer
+  1	官印相生 held · zhengyin_ge · status.formed.none.officer
+  1	枭神夺食 held · yueren_ge · status.strained.idle
+  1	枭神夺食 held · yuejie_ge · status.formed.none.officer

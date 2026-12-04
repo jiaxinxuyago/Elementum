@@ -1,0 +1,48 @@
+
+══ B029 · born 2003-09-19 16:00 female · 癸未 辛酉 乙未 甲申
+  A General structure · 七杀格 · Formed. STRUCTURE qisha_ge · status.formed.cured.seal
+    "Demands come at you from two sides, and the backing and learning around you turn them into lessons instead of blows. You leave each demanding stretch with a new qualification."
+  -- switch OFF (elementum.life) · pairings: Pressure feeds the Sage · 杀印相生 | Rank shelters the scholar · 官印相生
+  -- switch ON (dev site) · pairings: none
+
+══ B066 · born 1995-02-27 10:00 male · 乙亥 戊寅 己丑 己巳
+  A Magistrate structure · 正官格 · Formed. STRUCTURE zhengguan_ge · status.formed.cured.seal
+    "Friction reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go."
+  -- switch OFF (elementum.life) · pairings: Pressure feeds the Sage · 杀印相生 | Rank shelters the scholar · 官印相生
+  -- switch ON (dev site) · pairings: none
+
+══ B075 · born 1989-09-11 12:00 female · 己巳 癸酉 甲戌 庚午
+  A Magistrate structure · 正官格 · Formed. STRUCTURE zhengguan_ge · status.formed.cured.seal
+    "Friction reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go."
+  -- switch OFF (elementum.life) · pairings: The Virtuoso harnessed by the Sage · 伤官配印 | Pressure feeds the Sage · 杀印相生 | Rank shelters the scholar · 官印相生
+  -- switch ON (dev site) · pairings: none
+
+══ B090 · born 1976-11-12 3:00 female · 丙辰 己亥 戊辰 甲寅
+  A General structure · 七杀格 · Formed. STRUCTURE qisha_ge · status.formed.none.seal
+    "Every demand you face sends you to learn something, and the backing around you turns pressure into skill. You grow steadier with each round you take on."
+  -- switch OFF (elementum.life) · pairings: Pressure feeds the Sage · 杀印相生
+  -- switch ON (dev site) · pairings: none
+
+══ B111 · born 2007-01-28 1:00 male · no birth hour · 丙戌 辛丑 壬戌 ··
+  A Sage structure · 正印格 · Formed. STRUCTURE zhengyin_ge · status.formed.cured.officer
+    "The need to earn tugs at your learning, and the role you hold turns that tug into support for it. You keep studying with your backing intact."
+  -- switch OFF (elementum.life) · pairings: Pressure feeds the Sage · 杀印相生 | Rank shelters the scholar · 官印相生
+  -- switch ON (dev site) · pairings: none
+
+══ B074 (first audit; B-010) · born 1958-02-03 10:00 female · 丁酉 癸丑 辛亥 癸巳
+  An Artisan structure · 食神格 · Formed. STRUCTURE shishen_ge · status.formed.cured
+    "Second thoughts eat into your ease, and your chart turns that study toward hard tests instead. You make less for pleasure and get through demanding work on what you know."
+  -- switch OFF (elementum.life) · pairings: The Artisan checks the General · 食神制杀
+  -- switch ON (dev site) · pairings: none
+
+══ B095 (first audit; B-011) · born 1977-07-12 4:00 female · 丁巳 丁未 庚午 戊寅
+  A Magistrate structure · 正官格 · Formed, under strain. STRUCTURE zhengguan_ge · status.strained.mixed
+    "Two kinds of authority press on you at once, a rule that wants compliance and a push that wants proof. You switch between asking for ground and taking it, and the credit goes elsewhere."
+  -- switch OFF (elementum.life) · pairings: Wealth underwrites rank · 财官相生
+  -- switch ON (dev site) · pairings: none
+
+══ B017 (B-012, RB-009) · born 1998-05-19 19:00 female · 戊寅 丁巳 丙寅 戊戌
+  A Self-made structure · 建禄格 · Formed. STRUCTURE jianlu_ge · status.formed.none.branch
+    "Your strength finds steady use in a skill you keep practising or a role you hold without fuss. You put your effort there yourself and it pays you back over time."
+  -- switch OFF (elementum.life) · pairings: The Alchemist starves the Artisan · 枭神夺食
+  -- switch ON (dev site) · pairings: none

@@ -22,7 +22,7 @@ import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { GATES } from '../../content/positions.js';
 import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, DOM7, childhoodDecade, MINOR_AGE, ROMANCE_GUESTS } from './domainsResolve.js';
-import { pairingContext, pairingHolds, STATE_PAIRING, ruleStrength } from '../../engine/depth/pairings.js';
+import { pairingContext, pairingHolds, STATE_PAIRING, stateHoldsPairing, ruleStrength } from '../../engine/depth/pairings.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf, STRUCTURE_NAME } from '../../engine/depth/index.js';
 import { relationOf } from '../../engine/index.js';
 // Life Chapters, energy first (owner 2026-10-21, L1–L10 A, live): its own resolver; the round-1 path retired (A4)
@@ -227,6 +227,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const dm = chart.pillars.day.stem; const dmEl = STEM_EL[dm];
   // 1 · the structure
   const v2 = opts.bpRules ?? DEPTH_RULES_V2;
+  const dom7 = opts.dom7 ?? DOM7; // DOM-7 A (owner 2026-12-01): the dev site first
   const s = structureOf(chart, { strength: ruleStrength(chart), hourUnknown: hu, luck: chart.luckPillars, rules: v2 ? 'v2' : 'v1' });
   const sGod = STRUCT_GOD[s.key] || s.key; const P = persona(sGod);
   const reading = unit(`STRUCTURE ${STRUCT_ID[s.key]} · reading`, `Your chart is built around the ${P}, and its ${GLOSS[sGod]} organises the rest of your reading.`);
@@ -304,6 +305,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   for (const tp of TG_PATTERNS) {
     const [a, b] = tp.gods; if (!a.some((g) => present.has(g)) || !b.some((g) => present.has(g))) continue;
     if (pctx && (!pairingHolds(tp.key, pctx) || STATE_PAIRING[s.breakerId] === tp.key)) continue;
+    if (pctx && dom7 && stateHoldsPairing(tp.key, s, positions)) continue; // DOM-7 A: nor one the state names as its cure or overrules
     const carriers = positions.filter((p) => !taken.has(p.id) && (a.includes(p.god) || b.includes(p.god)));
     if (!carriers.length) continue; carriers.forEach((p) => taken.add(p.id));
     pairs.push({ label: `${tp.en} · ${tp.zh}`, ...unit(`TG_PATTERN ${tp.key} · blueprint_line`, `${tp.en} runs through your chart, and you feel it in more than one part of your life.`) });

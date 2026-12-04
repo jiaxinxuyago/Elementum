@@ -61,6 +61,28 @@ export const PAIRING_RULES = {
 // a pairing the STATE already names is not printed again (R2 A, audit X-007)
 export const STATE_PAIRING = { virtuoso: 'shang_guan_jian_guan', magistrate: 'shang_guan_jian_guan', alchemist: 'xiao_shen_duo_shi', starved: 'xiao_shen_duo_shi', peers: 'bi_jie_duo_cai' };
 
+// DOM-7 A (owner 2026-12-01, the dev site first; findings B-001, B-010 to B-012, RB-002): R2 extended past the breakers.
+// A pairing is not printed beside a state that already names it as the cure, or that overrules it.
+// s: structureOf's result (rules 'v2'); positions: resolvePositions. Returns true when the pairing is held back.
+const OFFICER_SEAL = ['sha_yin_xiang_sheng', 'guan_yin_xiang_sheng'];
+export function stateHoldsPairing(key, s, positions = []) {
+  const formed = s.status === 'formed';
+  // 官杀化印 / 杀印相生: an officer structure formed through the seal (B-001, RB-002); 官逢伤而透印 also names 伤官配印
+  if (formed && (s.key === '七杀' || s.key === '正官') && s.path === 'seal') return OFFICER_SEAL.includes(key) || (key === 'shang_guan_pei_yin' && /伤/.test(s.source || ''));
+  // 官以化财 / 官印双全: a seal structure formed through the officer (B-001, RB-002)
+  if (formed && (s.key === '正印' || s.key === '偏印') && s.path === 'officer') return OFFICER_SEAL.includes(key);
+  // 伤官佩印: a Virtuoso structure formed through the seal (RB-002)
+  if (formed && s.key === '伤官' && s.path === 'seal') return key === 'shang_guan_pei_yin';
+  // 食逢枭而就杀: the Artisan gives way to the General, so it does not master it (B-010; 子平真诠 论食神)
+  if (key === 'shishen_zhi_sha') return formed && s.key === '食神' && s.breakerId === 'cured';
+  // a strained officer weighed by mixing, by the General or by its own weight is not rewarded by wealth (B-011; 子平真诠 论正官)
+  if (key === 'cai_guan_xiang_sheng') return s.status === 'strained' && ['mixed', 'general', 'heavy'].includes(s.breakerId);
+  // 枭神夺食 needs the Alchemist on a stem or holding the month branch, and not a state formed through output
+  // (B-012; 子平真诠 论食神: the 枭 must outweigh the 食)
+  if (key === 'xiao_shen_duo_shi') return (formed && s.path === 'output') || !positions.some((p) => p.god === '偏印' && (p.kind === 'stem' || p.gateKey === 'month'));
+  return false;
+}
+
 // AU-1 A (owner 2026-11-29): the depth rules read the band the reader is shown, not the raw strength word. A "moderate"
 // chart with one other energy dominant reads Overfueled or Underfueled on the page (energyRoles.resolveBand); the
 // structure states and the pairings follow it, so no page names a pairing or a state its own band contradicts.
