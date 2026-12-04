@@ -36,11 +36,11 @@ Outputs:
 
 | File | Size | What it is |
 |---|---|---|
-| `Reading/Documents/REA_03_Reading_Generation_Schema.md` | 376 KB (384,669 bytes), 2,406 lines | Rebuilt. Start: contents, how to read, the two definitions. Part A, generated: M1 flags, M2 totals, M3 axes, M4 variables, M5 the index of the 135 pages with a link to each table, M6 obsolete. Part B, hand-written: §2, §4b, §7, §10, where the older sections went, Appendix A, metadata |
-| `Reading/Documents/REA_03A_Data_Variable_Map_Pages.md` | 272 KB (278,601 bytes), 3,375 lines | The generated companion: every page and every field, one table a page, grouped by area, singletons first on catalogue and art pages. A short head says what it is and links back to REA_03. Each page has an anchor (`#reading-catalogue`) that the index of REA_03 links to |
+| `Reading/Documents/REA_03_Reading_Generation_Schema.md` | 388 KB (397,359 bytes), 2,439 lines | Rebuilt. Start: contents, how to read, the two definitions. Part A, generated: M1 flags, M2 totals, M3 axes, M4 variables, M5 the index of the 135 pages with a link to each table, M6 obsolete. Part B, hand-written: §2, §4b, §7, §10, where the older sections went, Appendix A, metadata |
+| `Reading/Documents/REA_03A_Data_Variable_Map_Pages.md` | 273 KB (279,448 bytes), 3,367 lines | The generated companion: every page and every field, one table a page, grouped by area, singletons first on catalogue and art pages. A short head says what it is and links back to REA_03. Each page has an anchor (`#reading-catalogue`) that the index of REA_03 links to |
 | `Reading/Documents/_ARCHIVE_REA_03_Reading_Generation_Schema_2026-12-04.md` | 57 KB | REA_03 as it stood, byte for byte |
 | `Reading/Documents/REA_01_Archetype_System.md` | +43 lines | One dated section at the end, with a generated block: the axes the map adds in three tiers, the axes REA_01 names that the code holds differently, the axes the map retires |
-| `Reading/Database/REA_03_generation_schema.xlsx` | 494 KB | Sheets: Flags 2,066 rows (new axes in three tiers first), Pages 1,600 (the display form is the first column), Variables 358, Axes 133, Axis members 927, By axis 122, Obsolete 265, Keys 25, Totals 162, and the hidden `_meta`. Arial 10, frozen header, filters, widths |
+| `Reading/Database/REA_03_generation_schema.xlsx` | 498 KB | Sheets: Flags 2,066 rows (new axes in three tiers first), Pages 1,600 (the display form is the first column), Variables 358, Axes 133, Axis members 986 (every member of every class, the sixty signs among them), By axis 133, Obsolete 265 (with the station files that hold each retired set), Keys 25, Totals 171, and the hidden `_meta`. Arial 10, frozen header, filters, widths |
 | `Reading/Database/_archive/REA_03_generation_schema_2026-12-04.xlsx` | 20 KB | The older workbook, byte for byte |
 | `Reading/Database/datamap/_generated.json` | 3 KB | The record of the run: the hash of the source, the hash of each file, the hash the workbook carries, the files of each writer (REA_03A among them), and four notes: what NEW_AXIS means and when an axis stops being new, the size limit, station text, quoted reasons. No date, so the same source gives the same file |
 | `Reading/Database/datamap/JUDGEMENT_CALLS.md` | 13 KB | Hand-written: the 49 judgement calls of `work/2/FLAGS.md` part 6, word for word, under a new head |
@@ -100,3 +100,43 @@ Every primitive is proven but the four with no list by definition (`TEMPLATED`, 
 4. **NEW_AXIS.** `load.mjs` holds no rule that tests the flag against the station's folders or REA_01, and its head says why. The head of the flags block (M1) says what NEW_AXIS means (new as of the map of 2026-12-04) and when an axis stops being new (its home is created and the flag is taken off in `axes.json` by hand). `_generated.json` carries the same note. `work/2/validate.py` is left alone and fails that one rule, as expected.
 
 Gates run again after the split: see the last lines of `PROGRESS.md`.
+
+## After the buddy check (work/3/QA.md and work/4/QA.md), every item in one line
+
+The source changed on purpose before this pass (`JIAZI` members, `WORLD_YEAR` aliases, `file_names` on 100 retired rows). All outputs are generated again from it.
+
+Should fix:
+- **S1, applied.** `--check` reads every cell of the workbook back (`xlsx.mjs` `verify`, 0.4 s) when the hash agrees. Shown: `Axes!E4` set to 99 in a copy in memory, the hash still agrees and `verify` names `Axes!R4C5`.
+- **S2, applied.** Three rules in `load.mjs`: the product less the cells cut, a lock under its tier (the same tier is let through when the field has a note), no extra flag on a binding unless the field's `flag_note` names it. The source passes. A scratch copy that breaks each fails with one line each. The head of `load.mjs` lists every rule left out.
+- **S3, applied.** An axis with no proof and no reason fails the count test. Shown with `QA_FAKE` × 7 in a scratch copy: exit 1.
+- **S4, applied.** V is "vocabulary constants owned by REA_02, never a generation target", with a sentence on how V sits among the `text.vocab` variables without being the same thing.
+- **S5, applied.** R6 and R7 are in §7 Still open as items 5 and 6, in their old words, each with a dated line on where the map holds it. R7's old words keep their dash and the word the house rules ban, because they are quoted as they stood. The §11 row says R5 alone rests with its variable. The §5 row names `tpl_carry_row`, `tpl_pool_bridge` and `tpl_pool_note` and the retired set that holds them, and M6 and the Obsolete sheet print `file_names`. A new row says where the renamed and never-written names of the older tables went. No row was added to the source.
+- **S6, applied.** "by area, then in the order of the source". "draws them together or picks between them". The sentences on partial variables are computed (`every` keyed by the calendar alone) and fall back to plain words when not. The members sentence states the rule of thirty.
+- **S7, applied.** A class of more than thirty prints its rule and four samples in the slim copy and in M3 (`JIAZI`: the rule and 甲子, 乙丑, 丙寅, 癸亥). The full list is in the source and in the sheet Axis members. For Phase 5: `members` of `JIAZI` is four samples again and `rule` is set, and no axis of the slim copy holds more than thirty members. Twenty classes given by a rule have no sample in the source, so their `members` is empty: only the source can name samples.
+- **S8, applied.** A partial variable keyed by the calendar alone prints "20 written (2 years). 10 due each year" in M1, M2 and the workbook. The units table has Units = Written + Missing on every row and a column Never written for the 480 cells of the metrics (the all row: 8,115, 7,787, 328, 480). A field its own tier also meets locked has its note printed under the table (`codex.hub`, `codex.entry`).
+
+From work/4/QA.md:
+- **B1, applied.** `_generated.json` counts no output marked `station: true` (547 station-view files counted, 500 left out).
+- **S8, applied.** A normal run calls the Phase 4 writer's `pruneStrayCards` and says what it took away. `--check` fails on a card `strayCards` finds.
+
+Notes:
+1. Kept: every block carries the source hash, so any change of the source makes the outputs stale.
+2. Applied: a writer that cannot make its files prints one plain line and exits 1, with no stack trace.
+3. Applied: By axis has 133 rows.
+4. Applied in part: "Complete today (nothing waits to be written or drawn)" replaces "whole". The other differences are the JSON's own words.
+5. Applied: the signs of a year in progress and the sign written in the lived form are named apart.
+6. Applied for `ELEMENT` (the engine's list, with the contract file's compared) and `FUNCTION_MEASURE_BAND` (bands and sides counted from the code). The +1 of `STAR` and of `LANDING` and the word keep of `DIRECTION` stay typed: each is the definition of the class by ruling.
+7. No change: none of the 15 can be proven in a second.
+8. For the director and Phase 5: the slim copy is a static file of `dist` (840 KB), outside the precache.
+9. Applied: the sentence on the consolidation of 2026-07-28 and the id REA_14 is back in the head, REA_04 is back among the companions, "categorize" is back.
+10. Applied: M6 opens with "Nothing in this list is authored further until the owner rules on it".
+11. Applied: the examples of "How to read" are rows of REA_03A as written.
+12. Applied: the contents table links to an anchor above each section.
+13. No change: a matter of the source (25 units a sign, 21 and 13 to write).
+14. Applied: the sentence on no singleton is left out where the page note already says it.
+15. Applied in part: the due line joins every distinct value. The lived split still reads `lived.` in the id, since the source has no key for it.
+16. Not a file of this phase (`Reading/Database/README.md` is Phase 4's).
+
+From check 9: part 4 of M1 says a field in two families is counted under each. A singleton heading gives fields and rows ("18 fields, 24 rows"). The members of `JIAZI` no longer print a proof note alone. The members of `FUNCTION_MEASURE·BAND` are a matter of the source.
+
+Sizes now: REA_03 388 KB, REA_03A 273 KB (limit 450 KB each), the workbook 498 KB, the slim copy 840 KB.
