@@ -6,7 +6,9 @@ rows=sorted([x for x in fl if x['page']==pid],key=lambda x:x['ord'])
 def short(s,n=70):
     s=str(s).replace('\n',' ')
     return s if len(s)<=n else s[:n]+'…'
+CH=('lf-nav','lf-hint','backrow','span.bico','plateimg','lf-prog','lf-meta')
 for x in rows:
+    if len(sys.argv)>2 and any(c in x.get('sel','') for c in CH): continue
     sel=x.get('sel','')
     tail=' > '.join(sel.split(' > ')[-2:])
     sm=x.get('samples') or []

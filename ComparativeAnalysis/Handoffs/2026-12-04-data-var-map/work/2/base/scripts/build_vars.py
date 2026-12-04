@@ -2,7 +2,7 @@
 """Phase 2A · build variables.json from work/1b, vars_def.py, axes.json and the engine facts."""
 import json, os, sys, collections, glob, re
 HERE = os.path.dirname(os.path.abspath(__file__)); BASE = os.path.dirname(HERE); sys.path.insert(0, HERE)
-from vars_def import REG, REMEDY_SPLIT, UNIT, TPL, T, R_, V, TP
+from vars_def import REG, REMEDY_SPLIT, UNIT, TPL, PER, CAL_ALONE, T, R_, V, TP
 B1 = os.path.join(BASE, '..', '..', '1b') + '/'
 VE = json.load(open(B1 + 'variables_existing.json')); ME = json.load(open(B1 + 'metrics_existing.json')); IE = json.load(open(B1 + 'icons_existing.json')); GE = json.load(open(B1 + 'images_existing.json'))
 AX = {a['id']: a for a in json.load(open(BASE + '/axes.json'))['axes']}
@@ -66,9 +66,22 @@ for t in VE['templated']:
             eng = f"Engine: {fam.get('reached_with_young')} of {fam.get('written')} written units drawn in the main and young runs" if fam and not push else ''
             v = mk(vid, typ, nm, axis, forms, fa, alt, units, None, None, st(f'TEMPLATED/{f}.json', f"candidates.units[\"{x.get('example_key', name)}\"] and its family"), ((note.rstrip('. ') + shapes).strip('. ') + ('.' if (note + shapes).strip() else '')), wu,
                    extra={'read': read, 'reader': x.get('reader') or [], 'station_units': station, 'engine': eng, **({'surface': 'push'} if push else {})})
-            if v:
+            if v and key in PER:
+                # ruling 26: the axis is the chart class, units is the need of one sign, written is counted over every sign written
+                signs = PER[key]; v['written'] = station - wu; v['status'] = 'live'
+                per = {'per': 'JIAZI', 'per_count': AX['JIAZI']['count'], 'per_written': len(signs), 'per_signs_written': signs, 'shown_as': f"{AX[axis]['display']} × {AX[axis]['count']}, each year sign",
+                       'per_due_next': 'By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24).'}
+                for k2, x2 in per.items(): v[k2] = x2
+                for f2 in ('NEW_AXIS', 'SPECIAL_FAMILY'):
+                    if f2 not in v['flags']: v['flags'].append(f2)
+                v['flag_note']['SPECIAL_FAMILY'] = (v['flag_note'].get('SPECIAL_FAMILY', '') + ' Written again for each year sign (JIAZI): ' + AX['JIAZI']['flag_note']['SPECIAL_FAMILY']).strip()
+                v['flag_note'].setdefault('NEW_AXIS', 'JIAZI: ' + AX['JIAZI']['flag_note'].get('NEW_AXIS', 'No folder in the station and no name in REA_01.'))
+                if v['units'] * len(signs) > v['written'] + wu or v['written'] > v['units'] * len(signs): problems.append(f"{vid}: per model: units {v['units']} × {len(signs)} signs against written {v['written']} + {wu}")
+            elif v:
                 w = station - wu; v['written'] = min(w, v['units']); v['status'] = 'live' if v['written'] >= v['units'] else 'partial'
                 if w > v['units']: problems.append(f"{vid}: station {station} less {wu} unreachable = {w} > units {v['units']}")
+                if key in CAL_ALONE:
+                    v['ruling'] = CAL_ALONE[key]; v['notes'] = (v['notes'] + ' Keyed by the calendar class alone: one is due a year (ruling 26).').strip()
             tpl_seen += 1
         else:
             jsx21 = f in ('tpl_hour_chip', 'tpl_relation_row') and name == 'pattern'
@@ -128,9 +141,9 @@ planned('MEASURES.pair_ask', R_, 'Pair measure ask line (what the measure measur
 planned('MEASURES.domain_ask', R_, 'Domain measure ask line (what the measure measures)', 'DOMAIN_MEASURE', 1, None, 1, None, st('(not in the station)', 'to be written'), 'CBR-1 A: 3 ask lines.', 'CBR-1 A')
 planned('tpl_almanac · GOD · month_line', R_, 'Month line for a part of life (the fuller line)', 'GOD_DOMAIN_PERIOD_SIDE', 1, None, 1, None, st('TEMPLATED/tpl_almanac.json', 'to be written (60 new units)'), 'CBR-2 A: the fuller line for a part of life in a month, 10 gods by their 3 parts of life by 2 sides. The slot exists on the month page and shows the short pair (tpl_almanac · GOD · favours) today.', 'CBR-2 A')
 planned('ELEMENT_GOD.edge_latent', R_, 'Edge lead for an energy to grow that the chart holds thin or absent', 'ELEMENT_GOD', 1, None, 1, None, st('ELEMENT_GOD/*.json', 'candidates.edge (a new key, to be written)'), 'CBR-3 A: 50 leads. Today the edge block is held back for such an energy.', 'CBR-3 A')
-ux7 = 'UX7 A: a Free portrait of two personal paragraphs. The ruling does not give the grain. Proposed here after the year\'s Free portrait (feel and makeup): the period\'s energy by its function and its state, 17 cells, two paragraphs each. The director confirms the grain before it is written.'
-planned('tpl_almanac · ENERGY · day_portrait', R_, 'Free portrait of a day (two paragraphs)', 'FAMILY_ENERGY_STATE', 2, 'PART', 1, None, st('TEMPLATED/tpl_almanac.json', 'to be written'), ux7, 'UX7 A', flags=['COUNT_UNPROVEN'], fn={'COUNT_UNPROVEN': 'The grain of the portrait is not ruled. 34 units is the proposal, not a count from code.'})
-planned('tpl_almanac · ENERGY · month_portrait', R_, 'Free portrait of a month (two paragraphs)', 'FAMILY_ENERGY_STATE', 2, 'PART', 1, None, st('TEMPLATED/tpl_almanac.json', 'to be written'), ux7, 'UX7 A', flags=['COUNT_UNPROVEN'], fn={'COUNT_UNPROVEN': 'The grain of the portrait is not ruled. 34 units is the proposal, not a count from code.'})
+ux7 = 'UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period\'s energy by its function and its state, 17 cells, two paragraphs each, after the year\'s Free portrait (feel and makeup). It is the director\'s proposal and is listed with the judgement calls for the owner.'
+planned('tpl_almanac · ENERGY · day_portrait', R_, 'Free portrait of a day (two paragraphs)', 'FAMILY_ENERGY_STATE', 2, 'PART', 1, None, st('TEMPLATED/tpl_almanac.json', 'to be written'), ux7, 'UX7 A')
+planned('tpl_almanac · ENERGY · month_portrait', R_, 'Free portrait of a month (two paragraphs)', 'FAMILY_ENERGY_STATE', 2, 'PART', 1, None, st('TEMPLATED/tpl_almanac.json', 'to be written'), ux7, 'UX7 A')
 # ── 5 · icons ──
 ICON = {'el': ('Element mark', None), 'fn': ('Function mark', None), 'dom': ('Part-of-life mark', None), 'dm-measure': ('Day measure mark', None), 'cm': ('Pair measure mark', None), 'ic-condition': ('Condition mark', None), 'ar': ('Grow and release arrow', 'Units 2, not 3: grow draws ar-up, release ar-down, and keep has no arrow.'), 'sign': ('Day sign', None), 'inline-el': ('First run element sign (drawn inline)', None), 'inline-yy': ('Taichi mark (drawn inline)', None)}
 fixed_icons = []; icon_obsolete = []
@@ -155,6 +168,7 @@ for f in GE['families']:
         vid, nm, axis, forms, fa, units, note = IMG[f['family']]; present = int(f['files_present'])
         v = mk(vid, 'image', nm, axis, forms, fa, 1, units, None, None, {'kind': 'asset', 'path': f['path_pattern'], 'key': f['helper']}, note, 0, extra={'files_on_disk': present, 'seen_new_design': f['seen_new_design'], 'fallback': f['fallback']})
         if v: v['written'] = min(present, v['units']); v['status'] = 'live' if v['written'] >= v['units'] else 'partial'
+        if v and vid == 'image.year_sign': v['ruling'] = 'ASR-3 A'; v['notes'] += ' Keyed by the calendar class alone: one is due a year (ruling 26).'
     elif not f.get('obsolete_feed') or str(f.get('obsolete_feed')) == 'False':
         fixed_images.append({'family': f['family'], 'path': f['path_pattern'], 'files': int(f['files_present']), 'note': 'Fixed: it does not change with the chart. A page lists it under fixed.images.' + (' ' + f['status_basis'] if f.get('status_basis') and f['status_basis'] != 'None' else '')})
 # ── 7 · text held in code (ruling 12) and the Mentor context (ruling 16) ──

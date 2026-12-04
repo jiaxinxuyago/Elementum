@@ -79,7 +79,7 @@ w(''); w('## 12. Not settled'); w('')
 w('- One structure state the code allows was not met in 337,129 charts (a Horizon structure, formed, nothing against it, no helper named). It reads a note that is written.')
 w('- The 23 units marked not met in 51,000 charts (ten early.b decade lines, six punish alternates of the year landing, one ground alternate, and the like) could be met by a rare chart. They are counted out of the units and named in the notes.')
 w('- The sentence counts of the measure facts (142 for a day, 53 for a pair) are the audit\'s. They carry COUNT_UNPROVEN.')
-w('- The grain of the Free portrait of a day and of a month (UX7 A) is not ruled. The 34 units each are a proposal and carry COUNT_UNPROVEN.')
+w('- The grain of the Free portrait of a day and of a month (UX7 A) is the director\'s proposal (ruling 30): 34 units each, for the owner to confirm.')
 open(BASE + '/counts.md', 'w').write('\n'.join(L) + '\n')
 # ── SUMMARY.md ──
 L = []; w = L.append
@@ -92,27 +92,32 @@ w(f"- Variables: {len(V)}, and {len(VJ['keys'])} keys. By status: " + ', '.join(
 w(f"- Obsolete rows: {len(O)}. " + ', '.join(f'{k} {c}' for k, c in collections.Counter(o['status'] for o in O).most_common()) + '.')
 w(f"- Flags on axes: " + ', '.join(f'{k} {c}' for k, c in collections.Counter(f for a in A for f in a['flags']).most_common()) + '. On variables: ' + ', '.join(f'{k} {c}' for k, c in collections.Counter(f for v in V for f in v['flags']).most_common()) + '.')
 w(''); w('## Variables by type and status, units written and missing'); w('')
-w('Units of a calendar class (a line keyed by a year sign or a world year) are shown apart: one sign is needed each year, so most of that class is not due.'); w('')
-w('| Type | Variables | Live | Partial | Planned | Units (chart classes) | Written | Missing | Units (calendar classes) | Written | Not due or missing |'); w('|---|---|---|---|---|---|---|---|---|---|---|')
+w('A line written again for each year sign (ruling 26) is counted apart: its units are the need of one sign, and its written is counted over the signs written today (丙午 and 丁未, and 乙巳 in the lived form). A line keyed by a calendar class alone (the sign\'s title, its tease, its painting, the world\'s sign) is in the same columns, with the need of one year.'); w('')
+w('| Type | Variables | Live | Partial | Planned | Units (chart classes) | Written | Missing | Need of one year sign | Written, over the signs written |'); w('|---|---|---|---|---|---|---|---|---|---|')
+calone = lambda v: not v.get('per') and v['axis'] in ('JIAZI', 'WORLD_YEAR') and v['type'] != 'metric'
 for t in ['text.reading', 'text.vocab', 'text.template', 'text.teaser', 'metric', 'derived', 'icon', 'image']:
-    vs = [v for v in V if v['type'] == t]; a = [v for v in vs if not cal(v)]; b = [v for v in vs if cal(v)]; c = collections.Counter(v['status'] for v in vs)
-    miss = lambda xs: sum(v['units'] - v['written'] for v in xs) if t not in ('metric', 'derived') else 0
-    w(f"| {t} | {len(vs)} | {c['live']} | {c['partial']} | {c['planned']} | {n(sum(v['units'] for v in a))} | {n(sum(v['written'] for v in a))} | {n(miss(a))} | {n(sum(v['units'] for v in b))} | {n(sum(v['written'] for v in b))} | {n(miss(b))} |")
+    vs = [v for v in V if v['type'] == t]; a = [v for v in vs if not v.get('per') and not calone(v)]; b = [v for v in vs if v.get('per') or calone(v)]; c = collections.Counter(v['status'] for v in vs)
+    miss = sum(v['units'] - v['written'] for v in a) if t not in ('metric', 'derived') else 0
+    one = sum(v['units'] if v.get('per') else v['units'] // v['count'] for v in b)
+    w(f"| {t} | {len(vs)} | {c['live']} | {c['partial']} | {c['planned']} | {n(sum(v['units'] for v in a))} | {n(sum(v['written'] for v in a))} | {n(miss)} | {n(one)} | {n(sum(v['written'] for v in b))} |")
+per = [v for v in V if v.get('per')]
+w(''); w(f"Each year sign: {len(per)} variables carry `per: JIAZI`. One sign in progress needs {sum(v['units'] for v in per if not v['id'].split(' · ')[1].startswith('lived'))} of their units and one lived sign {sum(v['units'] for v in per if v['id'].split(' · ')[1].startswith('lived'))}. Due next (ruling 24): by 4 February 2027 the lived form of 丙午, by 1 July 2027 the year after, 戊申.")
 pl = [v for v in V if v['status'] == 'planned']
 w(''); w(f"Planned and not written: {len(pl)} variables, {sum(v['units'] for v in pl)} units. " + ' '.join(f"{v['ruling']}: {v['id']} {v['units']}." for v in pl))
 w(''); w(f"Written and never reached by the engine: {sum(v.get('written_unreachable', 0) for v in V)} units in {sum(1 for v in V if v.get('written_unreachable'))} variables (`counts.md` section 11). Written with no page: {n(sum(o['units'] or 0 for o in O if o['status'] in ('written_no_page', 'old_design_only', 'parked_by_ruling')))} units. Retired in the station: {n(sum(o['units'] or 0 for o in O if o['status'] == 'retired_ore'))} units.")
 w(''); w('The obsolete feed of work/1b held 77 rows. Two left it by ruling 21 (tpl_hour_chip and tpl_relation_row are variables). Eight empty fields and one unit the engine settled (season_need) joined it: 84 variable rows.')
 w(''); w('## Counts proven by the engine'); w('')
 w(f"- STRUCTURE_STATE {AX['STRUCTURE_STATE']['count']} (the code allows 88). {F['structure']['status_notes']['asked_dense']} status notes are asked for and all are written. {F['structure']['status_notes']['written_unreached']} written notes are never read.")
-w(f"- STEM_MONTH 120 of 120. FAMILY_ENERGY_STATE 17 (the station writes 19). YEAR_REACTION 14, by function 22, by strength 42 (the station writes 44). COMPAT_ART 11. ENERGY_STATE 7. PERIOD_LEAD 37. JIAZI_LANDING 1,180 of 1,500.")
+w(f"- STEM_MONTH 120 of 120. FAMILY_ENERGY_STATE 17 (the station writes 19). YEAR_REACTION 14, by function 22, by strength 42 (the station writes 44). COMPAT_ART 11. ENERGY_STATE 7. PERIOD_LEAD 37. LANDING 25, of which a year sign leads with 13 to 21 (1,180 of 1,500 over the sixty signs).")
 w('- rescue: all 12 drawn. bridge: 1 of 2. season_need: never, now obsolete. title.meet: all 4 drawn. COUNT_UNPROVEN stays on no axis.')
 w(''); w('## Flagged axes'); w('')
 w('NEW_AXIS means no folder in the station and no name in REA_01, checked by grep for every axis (`new_axis_check` on each row). Each flagged axis has its one line in `axes.json` under `flag_note`, with its members and basis. They are grouped here by id and count.'); w('')
 new = [a for a in A if 'NEW_AXIS' in a['flags']]
-keyed = [a for a in new if a['used_by']['variables']]; rest = [a for a in new if not a['used_by']['variables']]
-w(f"NEW_AXIS and a variable is keyed by it ({len(keyed)}). (S) marks SPECIAL_FAMILY too:")
-w(', '.join(f"{a['id']} {n(a['count'])}{' (S)' if 'SPECIAL_FAMILY' in a['flags'] else ''}" for a in keyed) + '.'); w('')
-w(f"NEW_AXIS and a part or a set only ({len(rest)}): " + ', '.join(f"{a['id']} {a['count']}{' (S)' if 'SPECIAL_FAMILY' in a['flags'] else ''}" for a in rest) + '.'); w('')
+TIER = [('to_write', 'To write: a ruling asks for content keyed by this class that is not written. The owner\'s action list'), ('to_home', 'To home: the content is written and drawn. It lives inside a TEMPLATED file or in code and needs only a name and a home'), ('part_only', 'Part only: no variable is keyed by it alone. A part of a compound or a set of outcomes')]
+w(f"{len(new)} axes carry NEW_AXIS, in three tiers (ruling 29, decided by script from the variables). (S) marks SPECIAL_FAMILY too."); w('')
+for t, text in TIER:
+    xs = [a for a in new if a['new_axis_tier'] == t]
+    w(f"{text} ({len(xs)}): " + ', '.join(f"{a['id']} {n(a['count'])}{' (S)' if 'SPECIAL_FAMILY' in a['flags'] else ''}" for a in xs) + '.'); w('')
 sp = [a for a in A if 'SPECIAL_FAMILY' in a['flags'] and 'NEW_AXIS' not in a['flags']]
 w(f"SPECIAL_FAMILY and not new ({len(sp)}): " + ', '.join(f"{a['id']} {a['count']}" for a in sp) + '.'); w('')
 w('AXIS_CHANGED:')
@@ -120,24 +125,25 @@ for a in A:
     if 'AXIS_CHANGED' in a['flags']: w(f"- {a['id']} {a['count']}: {a['flag_note']['AXIS_CHANGED']}")
 w(''); w('## Judgement calls'); w('')
 JC = [
- ('STRUCTURE_STATE 87 against STRUCTURE 11 with the status as a form of 3', 'Ruling 10 names the status as a form. A breaker fixes the status, so the two do not multiply: 11 × 3 is 33 and the engine asks for 86 notes. I made the state one computed axis whose count is the cells the engine met.'),
+ ('STRUCTURE_STATE 87 against STRUCTURE 11 with the status as a form of 3', 'A breaker fixes the status, so the two do not multiply: 11 × 3 is 33 and the engine asks for 86 notes. The state is one computed axis whose count is the cells the engine met. Now ruling 27.'),
  ('REMEDY.term and REMEDY.defline against one CONDITION.term of 5', 'The station key CONDITION.term spans three conditions and two remedies. Ruling 2 has two axes, so the two remedy lines are variables of their own on REMEDY 2, and CONDITION.term is 3. A page that draws Channel or Refill binds REMEDY.term.'),
- ('ELEMENT_GOD_POLE 100 against ELEMENT_GOD 50 with two forms', 'The side (an energy to grow or to release) is a fact of the chart, the classical 喜忌, not a moment or a tier. So adj_chips and fn_reading are keyed by the compound. It sits inside the ELEMENT_GOD files, so no new folder is needed.'),
+ ('ELEMENT_GOD_DIRECTION 100 against ELEMENT_GOD 50 with two forms', 'The side (an energy to grow or to release) is a fact of the chart, the classical 喜忌, not a moment or a tier. So adj_chips and fn_reading are keyed by the compound. It sits inside the ELEMENT_GOD files, so no new folder is needed.'),
  ('GOD_DOMAIN_PERIOD_SIDE 60 with tense 2, for GOD.decade_lines', 'Ruling F gives the parts. I joined them into one compound so the count shown is 60 archetypes, each written lived and ahead.'),
  ('FAMILY_ENERGY_STATE 17 against 19', 'The station writes 19 a period. The engine never makes Mind or Order even, by rule and over every run. The count is 17 and the two written cells are named as unreachable.'),
- ('DIRECTION 2 beside POLE 3', 'Life Chapters writes its lines for grow and release only. A compound with POLE would count 15 where 10 exist, so I named the two-member set.'),
- ('The year reading is counted over all sixty signs', 'A line keyed by a year sign shows JIAZI_LANDING 1,180 and the like, not the two signs on the page. The notes say what is written today. The totals show calendar classes apart.'),
+ ('DIRECTION 2 beside POLE 3', 'Where no line is written for an energy held even, a compound with POLE would count 15 where 10 exist, so the two-member set has its own name. Now ruling 28: every compound with a two-member side names DIRECTION and every one with three names POLE.'),
+ ('A line written again for each year sign', 'Ruling 26: its axis is the chart class (FAMILY·ENERGY_STATE × 17, each year sign) and it carries per JIAZI. Twelve variables have this shape. No variable has it with another calendar class: the world\'s sign, its name, the sign\'s title, tease and painting are keyed by the calendar class alone and keep WORLD_YEAR 9 or JIAZI 60, one due a year. No line is written by solar term or by month sign.'),
  ('A unit family with several key shapes is one variable', 'tpl_almanac · TEMPLATED · head joins an energy half (13 cells) and a lead half (36). I kept one variable on PERIOD_LEAD with units as counted and the shapes in the notes, so the ids of work/1b stand.'),
  ('PERIOD, TIER and WORLD_PART as forms', 'A line written for a day and a month of the same archetype, for two tiers, or in ten fixed parts, holds forms of one variant (rulings A and 17). They are not multiplied into the count.'),
  ('The push lines stay variables', 'Five unit families of tpl_almanac are read by the push worker and by no page. They are live content, so they are in variables.json with surface push. The merge must not move them to the obsolete list.'),
  ('Fields that hold no text are in the obsolete list', 'Eight station fields are empty and unread (k2_card, life_chapter, who, energy_faces, and two templates REA_03 calls planned). They are listed as written_no_page with 0 units, so every station field has one place.'),
  ('SPECIAL_FAMILY by kind', 'Every computed, calendar and pair axis carries it, and a compound with such a part. The rulings name some of these as NEW_AXIS only (ANIMAL, YEAR_REACTION, HEXAGRAM). I added SPECIAL_FAMILY to them by the definition of the brief.'),
- ('UX7: the grain of the Free portrait', 'The ruling gives no axis. I proposed FAMILY_ENERGY_STATE 17 with two paragraphs, after the year\'s Free portrait, and flagged the count.'),
+ ('UX7: the grain of the Free portrait of a day and of a month', 'The owner ruling gives no axis. The grain is FAMILY_ENERGY_STATE 17 with two paragraphs, after the year\'s Free portrait: 34 units each. It is the director\'s proposal (ruling 30), for the owner to confirm before it is written.'),
 ]
 for a, b in JC: w(f'- **{a}.** {b}')
 w(''); w('## For the merge'); w('')
 w('- A variable carries `read` and `reader` from work/1b, and the Mentor context rows carry `pages_hint` guidance.mentor.')
 w('- A metric is one variable a family (`metric.function_measure.level`). `aliases` holds the ids of work/1b for each family and each measure.')
 w('- `variables.json · fixed` lists the icon and picture families that never change. A page files them under fixed.')
+w('- `remap.json` holds every id renamed or retired, old to new: five axis ids (rulings 26 and 28) and two variable ids. No variable id of work/1b was renamed.')
 open(BASE + '/SUMMARY.md', 'w').write('\n'.join(L) + '\n')
 print('counts.md lines', len(open(BASE + '/counts.md').read().split('\n')), 'SUMMARY.md lines', len(L))

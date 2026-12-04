@@ -47,9 +47,9 @@
       "proof": "components/onboarding/OnboardingSteps.jsx:498 calls searchCities(q, {count: 5}) and line 678 joins admin1 and country with a middle dot."
     },
     {
-      "id": "code.journeyData.EL_NAME",
+      "id": "code.archetypeSchema.ELEMENTS",
       "type": "text.vocab",
-      "name": "Element name (Wood, Fire, Earth, Metal, Water)",
+      "name": "Name of an element (Wood, Fire, Earth, Metal, Water)",
       "axis": "ELEMENT",
       "count": 5,
       "forms": 1,
@@ -60,8 +60,8 @@
       "status": "live",
       "source": {
         "kind": "code",
-        "path": "components/journey/journeyData.js",
-        "key": "EL_NAME"
+        "path": "contract/archetypeSchema.js",
+        "key": "ELEMENTS"
       },
       "pages": [],
       "flags": [
@@ -70,8 +70,8 @@
       "flag_note": {
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
-      "notes": "One id for the name of an element wherever a page prints it. Other code tables hold the same five words (the Almanac engine list ELEMENTS, the contract list). Also printed in capitals (EL_NAME upper-cased, journeyData.js:647).",
-      "proof": "journeyData.js:28 EL_NAME = { metal: 'Metal', earth: 'Earth', wood: 'Wood', water: 'Water', fire: 'Fire' }. buildJourneyModel line 398 sets name: EL_NAME[e.el] on every energy row, and every reading page prints r.name."
+      "notes": "",
+      "proof": "journeyData.js:28 EL_NAME holds the five names and buildJourneyModel line 398 sets name: EL_NAME[e.el] on every energy row."
     },
     {
       "id": "code.k2.K2_FUNCTIONS",
@@ -168,6 +168,33 @@
       "flag_note": {},
       "notes": "Engine facts behind the score. The written line of each test is tpl_codex_tests.",
       "proof": "journeyData.js:1001 to 1016 reads chart.dayMaster.strengthTests (season, root, allies: ok, and the count of allies) and prints +4, +2, +1 or +0 for each."
+    },
+    {
+      "id": "code.MergedViews.pillOf",
+      "type": "text.vocab",
+      "name": "Role word of an energy (Grow, Release, Keep)",
+      "axis": "POLE",
+      "count": 3,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/MergedViews.jsx",
+        "key": "pillOf"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+      },
+      "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole.",
+      "proof": "MergedViews.jsx:227 pillOf gives Release (pole friction), Grow (pole catalyst) or Keep (a Balanced chart), with \"it\" added on a button. WheelMotion.jsx:68 VERB holds the same three words for the wheel, and JourneyStage.jsx:515 to 518 writes them on the result pill."
     }
   ]
 }

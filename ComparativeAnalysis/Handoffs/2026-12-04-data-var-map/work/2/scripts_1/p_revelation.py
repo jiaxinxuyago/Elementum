@@ -1,6 +1,5 @@
 from lib import *
-import need
-EL='code.journeyData.EL_NAME'; FN='code.k2.K2_FUNCTIONS'; PCT='derived.percent_of_chart'
+from need import EL,FN,PCT,ROLE,PROG
 SIG='journey stage, the reveal is playing (div.rvl-overlay on screen). '
 P('revelation.naming',SIG+'The block div.rvl-inner.ladder. __goto(\'reveal\')',[
   F('Stage painting behind the name','image',['image.dm_stage'],[4],singleton=True,note='dmStage(m.stem), JourneyStage.jsx:717.'),

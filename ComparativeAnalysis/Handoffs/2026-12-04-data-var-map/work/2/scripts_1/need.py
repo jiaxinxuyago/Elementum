@@ -1,10 +1,9 @@
 from lib import *
 NIS={'NOT_IN_STATION':'The words live in a code table and the station has no file for them (ruling 12).'}
-N('code.journeyData.EL_NAME','text.vocab','Element name (Wood, Fire, Earth, Metal, Water)','ELEMENT',5,
-  {'kind':'code','path':'components/journey/journeyData.js','key':'EL_NAME'},
-  'journeyData.js:28 EL_NAME = { metal: \'Metal\', earth: \'Earth\', wood: \'Wood\', water: \'Water\', fire: \'Fire\' }. buildJourneyModel line 398 sets name: EL_NAME[e.el] on every energy row, and every reading page prints r.name.',
-  flags=['NOT_IN_STATION'],flag_note=NIS,
-  notes='One id for the name of an element wherever a page prints it. Other code tables hold the same five words (the Almanac engine list ELEMENTS, the contract list). Also printed in capitals (EL_NAME upper-cased, journeyData.js:647).')
+EL='code.archetypeSchema.ELEMENTS'   # coined by builder 2, reused here
+if EL not in OTHERS:
+    N(EL,'text.vocab','Name of an element (Wood, Fire, Earth, Metal, Water)','ELEMENT',5,{'kind':'code','path':'contract/archetypeSchema.js','key':'ELEMENTS'},
+      'journeyData.js:28 EL_NAME holds the five names and buildJourneyModel line 398 sets name: EL_NAME[e.el] on every energy row.',flags=['NOT_IN_STATION'],flag_note=NIS)
 N('code.k2.K2_FUNCTIONS','text.vocab','Function name (Body, Mind, Expression, Action, Order)','FAMILY',5,
   {'kind':'code','path':'content/k2.js','key':'K2_FUNCTIONS[].label'},
   'content/k2.js:33 K2_FUNCTIONS holds the five keys with their labels. journeyData.js:787 fnLabelFor reads the label by the pair cell\'s function.primary and falls back to FAMILY_FN (journeyData.js:38), which holds the same five words.',
@@ -22,3 +21,12 @@ N('derived.dm_strength_tests','derived','The three strength tests of the chart: 
   {'kind':'engine','path':'engine/calculator.js','key':'computeDMStrength · strengthTests'},
   'journeyData.js:1001 to 1016 reads chart.dayMaster.strengthTests (season, root, allies: ok, and the count of allies) and prints +4, +2, +1 or +0 for each.',
   notes='Engine facts behind the score. The written line of each test is tpl_codex_tests.')
+
+FN='code.k2.K2_FUNCTIONS'; PCT='derived.percent_of_chart'; ROLE='code.MergedViews.pillOf'; PROG='derived.reader_progress'
+if PROG not in OTHERS:
+    N(PROG,'derived','Reader progress: page k of n and the minutes of reading','NONE',0,{'kind':'code','path':'components/journey/V5Reader.jsx','key':'LeafReader'},'V5Reader.jsx prints the page count and the minutes left from the length of the text.')
+N(ROLE,'text.vocab','Role word of an energy (Grow, Release, Keep)','POLE',3,
+  {'kind':'code','path':'components/journey/MergedViews.jsx','key':'pillOf'},
+  'MergedViews.jsx:227 pillOf gives Release (pole friction), Grow (pole catalyst) or Keep (a Balanced chart), with "it" added on a button. WheelMotion.jsx:68 VERB holds the same three words for the wheel, and JourneyStage.jsx:515 to 518 writes them on the result pill.',
+  flags=['NOT_IN_STATION'],flag_note=NIS,
+  notes='One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole.')

@@ -40,6 +40,11 @@ def F(name,type,vars,ords,frm='free',locked=None,singleton=False,sel=None,flags=
 def P(id,signal,fields,fix_force=(),labels_extra=(),marks_names=None,note=None,kind=None,fixed_extra=None):
     PAGES[id]=dict(signal=signal,fields=fields,fix_force=set(fix_force),labels_extra=list(labels_extra),marks_names=marks_names or {},note=note,kind=kind,fixed_extra=fixed_extra or {})
     DONE.append(id)
+def RP(pid,frm='free',locked=None):
+    # the card reader's own progress: the dots and the line "k of n · m min" (same field name as builder 2 uses)
+    ords=[o for o,r in sorted(BYPAGE[pid].items()) if r['sel'].endswith('div.lf-bar > div.lf-prog') or 'div.lf-meta > span' in r['sel']]
+    if not ords: raise SystemExit('no reader chrome on '+pid)
+    return F('Reader progress (page k of n, minutes)','derived',['derived.reader_progress'],ords,frm=frm,locked=locked,note='The dots and the line "k of n · m min" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier.')
 def flagline(vid,v):
     out=[]
     fn=v.get('flag_note') or {}

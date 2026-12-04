@@ -9,3 +9,7 @@
 - check_base.py written and passes. counts.md and SUMMARY.md written by scripts/write_docs.py
 - to rebuild everything from the runs: scripts/build_all.sh. to run the engine again: node scripts/count_engine.mjs <from> <to> <out> full|dense, node scripts/count_calendar.mjs <from> <to> <out>, then scripts/merge_counts.py, merge_dense.py, merge_calendar.py (the run files sit in the scratchpad folder 2a)
 - DONE up to the merge. Waiting for the director's message to merge the three page builders (vars_needed_n.json, pages_n.json, trace_n.json) into work/2/datamap/
+- director's review: rulings 26 to 30 (section H) to apply: per model for year signs, ELEMENT_GOD_DIRECTION, new_axis_tier, UX7 flag dropped, remap.json
+- rulings 26 to 30 applied: 12 year variables carry per JIAZI on their chart class (LANDING 25 added, the four JIAZI_ compounds are aliases), ELEMENT_GOD_POLE renamed ELEMENT_GOD_DIRECTION, new_axis_tier on 91 axes (to_write 10, to_home 59, part_only 22), UX7 flag dropped, remap.json written
+- check_base.py updated for per, tiers, aliases and remap. PASS. SUMMARY.md and counts.md rebuilt (scripts/build_all.sh)
+- DONE up to the merge, again. Waiting for the director's merge message

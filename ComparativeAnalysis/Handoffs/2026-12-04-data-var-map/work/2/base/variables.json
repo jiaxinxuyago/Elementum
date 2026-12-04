@@ -271,7 +271,7 @@
       "id": "ELEMENT_GOD.adj_chips",
       "type": "text.vocab",
       "name": "Three trait chips of a god",
-      "axis": "ELEMENT_GOD_POLE",
+      "axis": "ELEMENT_GOD_DIRECTION",
       "count": 100,
       "forms": 3,
       "form_axis": "PART",
@@ -295,7 +295,7 @@
       "id": "ELEMENT_GOD.fn_reading",
       "type": "text.reading",
       "name": "Function reading of a god (define line and the three-angle ledger)",
-      "axis": "ELEMENT_GOD_POLE",
+      "axis": "ELEMENT_GOD_DIRECTION",
       "count": 100,
       "forms": 13,
       "form_axis": "PART",
@@ -1478,7 +1478,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
       "notes": "The station also writes mind.even and order.even in a and b (4 lines). The engine never reaches them.",
@@ -1513,7 +1513,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
       "notes": "The yin month of a pair reads the b line. The station also writes mind.even and order.even (4 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, FAMILY×5.ENERGY_STATE×7.ALTERNATE 19.",
@@ -1548,7 +1548,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
       "notes": "reader_exists_not_drawn: almanacResolve.js energyLine reads the Life Chapters unit of the same key first (tpl_chapters · ENERGY · year), and that unit is always written. main run: 0 of 42,600 year pages drew this copy.",
@@ -1613,7 +1613,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
       "read": "no",
@@ -1645,7 +1645,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "MARK: A calendar event of one reader."
       },
       "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
@@ -1677,7 +1677,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
       "read": "no",
@@ -1771,7 +1771,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR_DAY: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "STAR_DAY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "STAR_DAY: Computed from a day against the chart."
       },
       "notes": "Units 5, not 8: five stars can lead a day. 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line.",
@@ -1805,7 +1805,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -1839,7 +1839,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "",
@@ -1874,7 +1874,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "GROUND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "GROUND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "GROUND: Computed from a period's own stem and branch."
       },
       "notes": "",
@@ -1909,7 +1909,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PERIOD_LEAD: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "PERIOD_LEAD: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "PERIOD_LEAD: Computed from a day against the chart."
       },
       "notes": "Units as counted: 49. Two halves joined by the code. The energy half is keyed by FAMILY_PERIOD_POLE (13 met, 15 written). The lead half is keyed by the lead: 24 landings, 4 marks (5 written), 5 star days, return, turned, Void. A quiet period has no second half. Key shapes: PART.FAMILY×5.POLE×3 15, PART.EVENT_KIND×6.GATE×4 24, LEAD_KIND.MARK×5 5, LEAD_KIND×3 3, LEAD_KIND.STAR×5 5.",
@@ -1947,7 +1947,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "Units as counted: 46. 44 landing lines (a repeat never leads a month, so 4 of 48 do not exist) and the two lines for a Void day and a quiet period. Key shapes: PERIOD×2.EVENT_KIND×6.GATE×4 44, LEAD_KIND×2 2.",
@@ -1983,7 +1983,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "MARK: A calendar event of one reader."
       },
       "notes": "Units 4, not 5: a new decade falls on the birthday and the birthday mark leads, so mark.decade is written and never met.",
@@ -2018,7 +2018,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "LEAD_KIND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "LEAD_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "LEAD_KIND: Computed from a period against the chart."
       },
       "notes": "Units 2: the two pillar days, return (伏吟) and turned (反吟), of the twelve leads.",
@@ -2052,7 +2052,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart."
       },
       "notes": "Units 11: ten lines by function for grow and release, and one line for any even energy. Key shapes: FAMILY×5.POLE×2 10, POLE 1.",
@@ -2086,7 +2086,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 100, not 120: the Year Gate is never coming and the Hour Gate is never lived. main and young runs: 100 of 100 met.",
       "read": "yes",
@@ -2121,7 +2121,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -2154,7 +2154,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -2187,7 +2187,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Fourteen forms a cell: lived, coming and early in a and b, now, early.now for a reader under sixteen, late by tense in a and b, late.now, and teen. The ten early.b lines were not met in 51,000 charts: they need two decades that both begin by age 10 and share a function and a side. Key shapes: FAMILY×5.POLE×2.TENSE×4.ALTERNATE×2 70, FAMILY×5.POLE×2.TENSE.TENSE×2.ALTERNATE×2 40, FAMILY×5.POLE×2.TENSE×2.TENSE 20, FAMILY×5.POLE×2.TENSE 10.",
       "written_unreachable": 10,
@@ -2224,7 +2224,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 70, not 80: no god rules Love and a decade has no gate, so the ten Love lines are written and never met.",
       "written_unreachable": 10,
@@ -2261,7 +2261,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
       "notes": "The second year of a pair reads the b line. The station also writes mind.even and order.even (4 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, FAMILY×5.ENERGY_STATE×7.ALTERNATE 19.",
@@ -2297,7 +2297,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "Units as counted: 60 met of 66 written. 24 base lines, 18 early lines for a year lived under sixteen, 12 late lines, and b alternates. Six punish alternates (b and late.b) were not met in 51,000 charts. Key shapes: PERIOD.EVENT_KIND×6.GATE×4 24, PERIOD.EVENT_KIND×6.GATE×3.TENSE×2 30, PERIOD.EVENT_KIND×2.GATE×4.ALTERNATE 8, PERIOD.EVENT_KIND×2.GATE×2.TENSE.ALTERNATE 4.",
@@ -2333,7 +2333,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "GROUND_DIRECTION: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
       },
       "notes": "Units 39 of 40: ground.matches.grow.lived.b was not met in 51,000 charts. Key shapes: GROUND×5.POLE×2 10, GROUND×5.POLE×2.TENSE 10, GROUND×5.POLE×2.ALTERNATE 10, GROUND×5.POLE×2.TENSE.ALTERNATE 10.",
@@ -2404,7 +2404,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRENGTH_TEST_OUTCOME: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "STRENGTH_TEST_OUTCOME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "STRENGTH_TEST_OUTCOME: A computed outcome (ruling 23)."
       },
       "notes": "Slots: Core.",
@@ -2438,7 +2438,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
       },
       "notes": "Slots: Core, MonthEl, a.",
@@ -2473,7 +2473,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
       },
       "notes": "Units 2, not 3: the root test is passed or failed. Slots: Core.",
@@ -2507,7 +2507,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
       },
       "notes": "Units 2, not 3: the allies test is passed or failed. Slots: Core, N.",
@@ -2541,7 +2541,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
       },
       "notes": "",
@@ -2576,7 +2576,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
       },
       "notes": "Slots: They, You.",
@@ -2672,7 +2672,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "GOD_SHOWN: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "GOD_SHOWN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "GOD_SHOWN: One of its parts is a computed state (SHOWN)."
       },
       "notes": "main run: 30 of 30 met.",
@@ -2706,7 +2706,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GOD_SEEN_KIND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "GOD_SEEN_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -2739,7 +2739,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -2771,7 +2771,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STEM_MONTH: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "STEM_MONTH: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "main run: 120 of 120 met.",
       "read": "yes",
@@ -2804,7 +2804,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -2842,7 +2842,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE_STATE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "STRUCTURE_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "STRUCTURE_STATE: Keyed by a computed outcome of the structure rules."
       },
       "notes": "Units 86: the notes the engine asked for over 337,129 charts (87 states, two of which read one note). The station writes 116. 19 are notes by function for the older rules, which the live rules never read, and 11 are structure notes that a path note always replaces. Key shapes: STRUCTURE×11.STRUCTURE_STATUS×3.BREAKER×16 55, STRUCTURE×11.STRUCTURE_STATUS.BREAKER×2.BREAKER_DETAIL×12 42, FAMILY_KEY×5.STRUCTURE_STATUS×3.BREAKER×11 19.",
@@ -2879,7 +2879,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "BOND_GATE_SET: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "BOND_GATE_SET: One of its parts is computed (GATE_SET)."
       },
       "notes": "Units as counted: 98 met of 135 written. A bond that dates a change reads lived, coming or past by the reader's age. 37 base lines are never read because both their tense lines are written. One line reads when no hard bond sits between the gates. Key shapes: BOND×6.GATE_SET×11 41, BOND×6.GATE_SET×11.TENSE×3 93, LITERAL 1.",
@@ -3079,7 +3079,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE_RULE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "STRUCTURE_RULE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "STRUCTURE_RULE: A computed outcome of the structure rule."
       },
       "notes": "",
@@ -3114,7 +3114,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "reader_exists_not_drawn: almanacResolve.js landing reads it only where Life Chapters has no line for the landing, and Life Chapters has all 24. main and young runs: 0 of 51,000 year pages drew it. Units 6: three kinds on two gates are written.",
@@ -3181,7 +3181,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN_GATE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "DOMAIN_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -3213,7 +3213,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 5, not 8: Career, Family and Love always have a seat. main run: Growth, Health, Mind, Social and Wealth were met with none.",
@@ -3246,7 +3246,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 5, not 8, as tpl_domains · domain_unruled.",
@@ -3284,7 +3284,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 7, not 8: seven parts of life are written.",
@@ -3317,7 +3317,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 7, not 8.",
@@ -3581,7 +3581,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "ELEMENT_PAIR_OTHER: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "ELEMENT_PAIR_OTHER: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -3617,7 +3617,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_VOLUME: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "FAMILY_VOLUME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "dense run: 25 of 25 met.",
       "read": "yes",
@@ -3651,7 +3651,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_LEVEL_BAND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "FAMILY_LEVEL_BAND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "FAMILY_LEVEL_BAND: One of its parts is a computed outcome (LEVEL_BAND)."
       },
       "notes": "",
@@ -3687,7 +3687,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_POLE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "FAMILY_POLE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -3890,7 +3890,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "BRIDGE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "BRIDGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "BRIDGE: A computed case (ruling 23)."
       },
       "notes": "",
@@ -3925,7 +3925,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_BRIDGE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "FAMILY_BRIDGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE)."
       },
       "notes": "",
@@ -3960,7 +3960,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "CONDITION_FAMILY: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "CONDITION_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -4026,7 +4026,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "VOLUME: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "VOLUME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -4159,7 +4159,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 54, not 57: 魁罡 is read from the day pillar and never arrives. Three forms: with the decade now, with a decade coming, with a year. Key shapes: STAR×18.STAR_ARRIVAL_PERIOD.TENSE×2 36, STAR×18.STAR_ARRIVAL_PERIOD 18.",
       "read": "yes",
@@ -4193,7 +4193,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 37, not 38: 魁罡 has no arriving line. Key shapes: STAR×19 19, STAR×18.PART 18.",
       "read": "yes",
@@ -4225,7 +4225,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR_GATE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "STAR_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 172 met of 190 written. The 18 hour.lived lines are never read: the Hour Gate has no end. A Year Gate line is never coming.",
       "written_unreachable": 18,
@@ -4260,7 +4260,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR_KIND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "STAR_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 6: a note for a helping and a testing star and for the reader's own Empty Seat, each now and lived. Key shapes: STAR_KIND×2 2, STAR_KIND×2.TENSE 2, LITERAL 1, LITERAL.TENSE 1.",
       "read": "yes",
@@ -4397,7 +4397,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "NEED_STATE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "NEED_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "NEED_STATE: A computed state (ruling 23)."
       },
       "notes": "Slots: El.",
@@ -4451,14 +4451,14 @@
       "id": "tpl_year · animal",
       "type": "text.reading",
       "name": "Year animal reading",
-      "axis": "JIAZI_LANDING",
-      "count": 1180,
+      "axis": "LANDING",
+      "count": 25,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1180,
+      "units": 25,
       "written": 42,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4470,10 +4470,10 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_LANDING: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_LANDING: Keyed by a calendar sign and by a computed landing. It grows one sign a year."
+        "NEW_AXIS": "LANDING: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
-      "notes": "Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year). Key shapes: JIAZI×2.EVENT_KIND×6.GATE×4 48, JIAZI×2.LITERAL 2.",
+      "notes": "Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year). The reach differs by sign: 13 to 21 of the 25, and 21 for each of these two. Key shapes: JIAZI×2.EVENT_KIND×6.GATE×4 48, JIAZI×2.LITERAL 2.",
       "written_unreachable": 8,
       "read": "yes",
       "reader": [
@@ -4481,20 +4481,29 @@
         "journey/DepthViews.jsx (StarsPage)"
       ],
       "station_units": 50,
-      "engine": "Engine: 42 of 50 written units drawn in the main and young runs"
+      "engine": "Engine: 42 of 50 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 2,
+      "per_signs_written": [
+        "丙午",
+        "丁未"
+      ],
+      "shown_as": "LANDING × 25, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · closing",
       "type": "text.reading",
       "name": "Year closing line",
-      "axis": "JIAZI_POLE",
-      "count": 180,
+      "axis": "POLE",
+      "count": 3,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 180,
+      "units": 3,
       "written": 6,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4506,8 +4515,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_POLE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_POLE: Keyed by a calendar sign. It grows one sign a year."
+        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "Written for 丙午 and 丁未.",
       "read": "yes",
@@ -4515,7 +4524,16 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 6,
-      "engine": "Engine: 6 of 6 written units drawn in the main and young runs"
+      "engine": "Engine: 6 of 6 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 2,
+      "per_signs_written": [
+        "丙午",
+        "丁未"
+      ],
+      "shown_as": "POLE × 3, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · domain",
@@ -4539,7 +4557,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -4553,14 +4571,14 @@
       "id": "tpl_year · feel",
       "type": "text.reading",
       "name": "How the year feels",
-      "axis": "JIAZI_FAMILY_ENERGY_STATE",
-      "count": 1020,
+      "axis": "FAMILY_ENERGY_STATE",
+      "count": 17,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1020,
+      "units": 17,
       "written": 34,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4572,10 +4590,10 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_ENERGY_STATE: Keyed by a calendar sign and a computed state. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
-      "notes": "Written for 丙午 and 丁未: 17 lines a sign the engine can reach and 2 a sign it cannot (mind.even, order.even).",
+      "notes": "Written for 丙午 and 丁未: 17 lines a sign the engine can reach, and 2 a sign that are written and never met (mind.even, order.even).",
       "written_unreachable": 4,
       "read": "yes",
       "reader": [
@@ -4584,7 +4602,16 @@
         "journey/DepthViews.jsx + DomainsViews.jsx"
       ],
       "station_units": 38,
-      "engine": "Engine: 34 of 38 written units drawn in the main and young runs"
+      "engine": "Engine: 34 of 38 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 2,
+      "per_signs_written": [
+        "丙午",
+        "丁未"
+      ],
+      "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · hex",
@@ -4609,7 +4636,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
       "notes": "Units 449: a reading and six line readings for each of 64 hexagrams, and one line for a reader with no birth hour. main run: 384 of 384 hexagram lines met. Key shapes: HEXAGRAM×64 64, HEXAGRAM×64.HEXAGRAM_LINE×6 384, LITERAL 1.",
@@ -4646,7 +4673,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
       "notes": "",
@@ -4680,7 +4707,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "calendar run: all 24 landings met over the sixty years (a repeat lands, though it never leads).",
@@ -4697,14 +4724,14 @@
       "id": "tpl_year · lived.animal",
       "type": "text.reading",
       "name": "Year animal reading, lived form",
-      "axis": "JIAZI_LANDING",
-      "count": 1180,
+      "axis": "LANDING",
+      "count": 25,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1180,
+      "units": 25,
       "written": 13,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4716,8 +4743,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_LANDING: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_LANDING: Keyed by a calendar sign and by a computed landing. It grows one sign a year."
+        "NEW_AXIS": "LANDING: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "The lived form of tpl_year · animal. Written for 乙巳: 13 lines the engine can reach and 12 it cannot (in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads). Key shapes: JIAZI.EVENT_KIND×6.GATE×4 24, JIAZI.LITERAL 1.",
       "written_unreachable": 12,
@@ -4726,20 +4753,28 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 25,
-      "engine": "Engine: 13 of 25 written units drawn in the main and young runs"
+      "engine": "Engine: 13 of 25 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 1,
+      "per_signs_written": [
+        "乙巳"
+      ],
+      "shown_as": "LANDING × 25, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · lived.closing",
       "type": "text.reading",
       "name": "Year closing line, lived form",
-      "axis": "JIAZI_POLE",
-      "count": 180,
+      "axis": "POLE",
+      "count": 3,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 180,
+      "units": 3,
       "written": 3,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4751,8 +4786,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_POLE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_POLE: Keyed by a calendar sign. It grows one sign a year."
+        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "The lived form of tpl_year · closing. Written for 乙巳.",
       "read": "yes",
@@ -4761,7 +4796,15 @@
         "journey/ChaptersViews.jsx"
       ],
       "station_units": 3,
-      "engine": "Engine: 3 of 3 written units drawn in the main and young runs"
+      "engine": "Engine: 3 of 3 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 1,
+      "per_signs_written": [
+        "乙巳"
+      ],
+      "shown_as": "POLE × 3, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · lived.domain",
@@ -4785,7 +4828,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "The lived form of tpl_year · domain.",
       "read": "yes",
@@ -4800,14 +4843,14 @@
       "id": "tpl_year · lived.feel",
       "type": "text.reading",
       "name": "How the year felt, lived form",
-      "axis": "JIAZI_FAMILY_ENERGY_STATE",
-      "count": 1020,
+      "axis": "FAMILY_ENERGY_STATE",
+      "count": 17,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1020,
+      "units": 17,
       "written": 17,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4819,8 +4862,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_ENERGY_STATE: Keyed by a calendar sign and a computed state. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "The lived form of tpl_year · feel. Written for 乙巳.",
       "written_unreachable": 2,
@@ -4829,7 +4872,15 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 17 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 17 of 19 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 1,
+      "per_signs_written": [
+        "乙巳"
+      ],
+      "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · lived.land",
@@ -4854,7 +4905,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "The lived form of tpl_year · land. In 2025 the Snake year met 12 of the 24. The others are met in other years.",
@@ -4888,7 +4939,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "LUNAR_SIDE: A calendar fact of the year."
       },
       "notes": "",
@@ -4903,14 +4954,14 @@
       "id": "tpl_year · lived.makeup",
       "type": "text.template",
       "name": "The year against your makeup, lived form",
-      "axis": "JIAZI_FAMILY_ENERGY_STATE",
-      "count": 1020,
+      "axis": "FAMILY_ENERGY_STATE",
+      "count": 17,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1020,
+      "units": 17,
       "written": 17,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4922,8 +4973,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_ENERGY_STATE: Keyed by a calendar sign and a computed state. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "The lived form of tpl_year · makeup. Written for 乙巳.",
       "written_unreachable": 2,
@@ -4932,20 +4983,28 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 17 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 17 of 19 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 1,
+      "per_signs_written": [
+        "乙巳"
+      ],
+      "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · lived.mantra",
       "type": "text.reading",
       "name": "Year mantra, lived form",
-      "axis": "JIAZI_FAMILY_ENERGY_STATE",
-      "count": 1020,
+      "axis": "FAMILY_ENERGY_STATE",
+      "count": 17,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1020,
+      "units": 17,
       "written": 17,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -4957,8 +5016,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_ENERGY_STATE: Keyed by a calendar sign and a computed state. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "The lived form of tpl_year · mantra. Written for 乙巳.",
       "written_unreachable": 2,
@@ -4967,7 +5026,15 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 19,
-      "engine": "Engine: 17 of 19 written units drawn in the main and young runs"
+      "engine": "Engine: 17 of 19 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 1,
+      "per_signs_written": [
+        "乙巳"
+      ],
+      "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · lived.meet",
@@ -4992,7 +5059,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "",
@@ -5026,7 +5093,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart."
       },
       "notes": "The lived form of tpl_year · react. The same two lines cannot occur. Key shapes: YEAR_REACTION×13.FAMILY_KEY×5.STRENGTH×2 42, YEAR_REACTION.LITERAL.STRENGTH×2 2.",
@@ -5042,14 +5109,14 @@
       "id": "tpl_year · lived.seasons",
       "type": "text.reading",
       "name": "The seasons of the year, lived form",
-      "axis": "JIAZI_FAMILY_PERIOD_POLE",
-      "count": 780,
+      "axis": "FAMILY_PERIOD_POLE",
+      "count": 13,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 780,
+      "units": 13,
       "written": 13,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -5061,8 +5128,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_PERIOD_POLE: Keyed by a calendar sign and a computed side. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "The lived form of tpl_year · seasons. Written for 乙巳.",
       "written_unreachable": 2,
@@ -5071,7 +5138,15 @@
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 15,
-      "engine": "Engine: 13 of 15 written units drawn in the main and young runs"
+      "engine": "Engine: 13 of 15 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 1,
+      "per_signs_written": [
+        "乙巳"
+      ],
+      "shown_as": "FAMILY·PERIOD·POLE × 13, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · lived.star",
@@ -5095,7 +5170,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "The lived form of tpl_year · star. 魁罡 never arrives.",
       "written_unreachable": 1,
@@ -5193,7 +5268,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "",
@@ -5227,7 +5302,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart."
       },
       "notes": "A sparse override: 11 titles have a lived form of their own, and the others share the title of the year in progress (yearResolve.js:32).",
@@ -5292,7 +5367,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "A sparse override: 9 titles have a lived form of their own, 魁罡 among them, which never arrives.",
       "written_unreachable": 1,
@@ -5390,7 +5465,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TURN_KIND_POLE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "TURN_KIND_POLE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "TURN_KIND_POLE: Computed for a year."
       },
       "notes": "",
@@ -5424,16 +5499,17 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 4 variables wait for content a ruling asks for (ruling 24).",
         "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
       },
-      "notes": "The lived form of tpl_year · world. Written for 2025.",
+      "notes": "The lived form of tpl_year · world. Written for 2025. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 10,
-      "engine": "Engine: 10 of 10 written units drawn in the main and young runs"
+      "engine": "Engine: 10 of 10 written units drawn in the main and young runs",
+      "ruling": "ruling 24"
     },
     {
       "id": "tpl_year · lived.worldname",
@@ -5458,14 +5534,15 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 4 variables wait for content a ruling asks for (ruling 24).",
         "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
       },
-      "notes": "Written for 2025.",
+      "notes": "Written for 2025. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
       "reader": [],
       "station_units": 1,
-      "engine": "Engine: 1 of 1 written units drawn in the main and young runs"
+      "engine": "Engine: 1 of 1 written units drawn in the main and young runs",
+      "ruling": "ruling 24"
     },
     {
       "id": "tpl_year · lunar",
@@ -5490,7 +5567,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "LUNAR_SIDE: A calendar fact of the year."
       },
       "notes": "Both sides are met over 2024 to 2035. 2026 and 2027 read one side each.",
@@ -5505,14 +5582,14 @@
       "id": "tpl_year · makeup",
       "type": "text.template",
       "name": "The year against your makeup",
-      "axis": "JIAZI_FAMILY_ENERGY_STATE",
-      "count": 1020,
+      "axis": "FAMILY_ENERGY_STATE",
+      "count": 17,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1020,
+      "units": 17,
       "written": 34,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -5524,8 +5601,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_ENERGY_STATE: Keyed by a calendar sign and a computed state. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "Written for 丙午 and 丁未, as tpl_year · feel.",
       "written_unreachable": 4,
@@ -5535,20 +5612,29 @@
         "journey/ChaptersViews.jsx"
       ],
       "station_units": 38,
-      "engine": "Engine: 34 of 38 written units drawn in the main and young runs"
+      "engine": "Engine: 34 of 38 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 2,
+      "per_signs_written": [
+        "丙午",
+        "丁未"
+      ],
+      "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · mantra",
       "type": "text.reading",
       "name": "Year mantra",
-      "axis": "JIAZI_FAMILY_ENERGY_STATE",
-      "count": 1020,
+      "axis": "FAMILY_ENERGY_STATE",
+      "count": 17,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 1020,
+      "units": 17,
       "written": 34,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -5560,8 +5646,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_ENERGY_STATE: Keyed by a calendar sign and a computed state. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "Written for 丙午 and 丁未, as tpl_year · feel.",
       "written_unreachable": 4,
@@ -5571,7 +5657,16 @@
         "journey/DepthViews.jsx + DomainsViews.jsx"
       ],
       "station_units": 38,
-      "engine": "Engine: 34 of 38 written units drawn in the main and young runs"
+      "engine": "Engine: 34 of 38 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 2,
+      "per_signs_written": [
+        "丙午",
+        "丁未"
+      ],
+      "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · meet",
@@ -5596,7 +5691,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "main run: 4 of 4 met.",
@@ -5630,7 +5725,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart."
       },
       "notes": "The station writes 44. 羊刃驾杀 for a weak Day Master and 比劫帮身 for a strong one cannot occur. Key shapes: YEAR_REACTION×13.FAMILY_KEY×5.STRENGTH×2 42, YEAR_REACTION.LITERAL.STRENGTH×2 2.",
@@ -5646,14 +5741,14 @@
       "id": "tpl_year · seasons",
       "type": "text.reading",
       "name": "The seasons of the year",
-      "axis": "JIAZI_FAMILY_PERIOD_POLE",
-      "count": 780,
+      "axis": "FAMILY_PERIOD_POLE",
+      "count": 13,
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 780,
+      "units": 13,
       "written": 26,
-      "status": "partial",
+      "status": "live",
       "source": {
         "kind": "station",
         "path": "TEMPLATED/tpl_year.json",
@@ -5665,17 +5760,26 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI_FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI_FAMILY_PERIOD_POLE: Keyed by a calendar sign and a computed side. It grows one sign a year."
+        "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
-      "notes": "Written for 丙午 and 丁未: 13 lines a sign the engine can reach and 2 a sign it cannot.",
+      "notes": "Written for 丙午 and 丁未: 13 lines a sign the engine can reach, and 2 a sign that are written and never met.",
       "written_unreachable": 4,
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 30,
-      "engine": "Engine: 26 of 30 written units drawn in the main and young runs"
+      "engine": "Engine: 26 of 30 written units drawn in the main and young runs",
+      "per": "JIAZI",
+      "per_count": 60,
+      "per_written": 2,
+      "per_signs_written": [
+        "丙午",
+        "丁未"
+      ],
+      "shown_as": "FAMILY·PERIOD·POLE × 13, each year sign",
+      "per_due_next": "By 4 February 2027 the lived form of 丙午. By 1 July 2027 the year after, 戊申 (ruling 24)."
     },
     {
       "id": "tpl_year · star",
@@ -5699,7 +5803,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 18, not 19: 魁罡 is read from the day pillar and never arrives with a year (calendar run: 18 stars met over sixty years).",
       "written_unreachable": 1,
@@ -5733,16 +5837,17 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
+        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
-      "notes": "Two forms: the teaser shown to Free for Seeker and the one shown to Seeker for Advisor. Written for 丙午 and 丁未.",
+      "notes": "Two forms: the teaser shown to Free for Seeker and the one shown to Seeker for Advisor. Written for 丙午 and 丁未. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 4,
-      "engine": "Engine: 4 of 4 written units drawn in the main and young runs"
+      "engine": "Engine: 4 of 4 written units drawn in the main and young runs",
+      "ruling": "ruling 24"
     },
     {
       "id": "tpl_year · title.animal",
@@ -5767,17 +5872,18 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
+        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
-      "notes": "Written for 乙巳, 丙午 and 丁未.",
+      "notes": "Written for 乙巳, 丙午 and 丁未. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
         "dashboard/almanac/AlmanacYearB2.jsx"
       ],
       "station_units": 3,
-      "engine": "Engine: 3 of 3 written units drawn in the main and young runs"
+      "engine": "Engine: 3 of 3 written units drawn in the main and young runs",
+      "ruling": "ruling 24"
     },
     {
       "id": "tpl_year · title.domain",
@@ -5802,7 +5908,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 7, not 8: no god rules Love, so its title is written and never met.",
@@ -5932,7 +6038,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "read": "yes",
@@ -6029,7 +6135,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "Settled by the engine: yearResolve.js:57 reads it for each meeting, and the main run drew all 4 over 2026 and 2027.",
@@ -6061,7 +6167,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart."
       },
       "notes": "Key shapes: YEAR_REACTION×13.FAMILY_KEY×5 21, YEAR_REACTION.LITERAL 1.",
@@ -6126,7 +6232,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "魁罡 never arrives.",
       "written_unreachable": 1,
@@ -6225,7 +6331,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TURN_KIND_POLE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "TURN_KIND_POLE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "TURN_KIND_POLE: Computed for a year."
       },
       "notes": "",
@@ -6259,17 +6365,18 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 4 variables wait for content a ruling asks for (ruling 24).",
         "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
       },
-      "notes": "Written for 2026 and 2027.",
+      "notes": "Written for 2026 and 2027. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacYearB2.jsx",
         "journey/DepthViews.jsx (StarsPage)"
       ],
       "station_units": 20,
-      "engine": "Engine: 20 of 20 written units drawn in the main and young runs"
+      "engine": "Engine: 20 of 20 written units drawn in the main and young runs",
+      "ruling": "ruling 24"
     },
     {
       "id": "tpl_year · worldname",
@@ -6294,14 +6401,15 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 4 variables wait for content a ruling asks for (ruling 24).",
         "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
       },
-      "notes": "Written for 2026 and 2027.",
+      "notes": "Written for 2026 and 2027. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
       "reader": [],
       "station_units": 2,
-      "engine": "Engine: 2 of 2 written units drawn in the main and young runs"
+      "engine": "Engine: 2 of 2 written units drawn in the main and young runs",
+      "ruling": "ruling 24"
     },
     {
       "id": "metric.function_measure.level",
@@ -6391,7 +6499,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 4 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
       },
       "notes": "The rule is a draft and waits for a BaZi reader's check (MMR-2 A). Engine, main run: 25 of 25 measure by level cells met.",
@@ -6440,7 +6548,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. 5 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
       },
       "notes": "The rule is a draft and waits for a BaZi reader's check (MMR-2 A). Engine, main run: 35 of 35 measure by level cells met.",
@@ -6496,7 +6604,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
       },
       "notes": "Read inside the component, from numbers the engine holds. Engine, main run: weight met at 1, 2, 3, 4, 5. How it comes met at 1 to 5 and not shown.",
@@ -6535,7 +6643,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. 5 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
       },
       "notes": "Units 1, not 7: one number a pair, worked from the five level measures (MMR-3 A). Engine, main run: 17 of 21 values met, 54 to 86. The older table of 15 pairs stays as the fallback.",
@@ -6732,7 +6840,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
       },
       "notes": "One step a period. Life Chapters reads it for a decade too. Engine, calendar run: 5 of 5 steps met.",
@@ -6769,7 +6877,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
       },
       "notes": "Engine, calendar run: a day met 1, 2, 3, 4, 5. A month met 1, 2, 3, 4.",
@@ -6806,7 +6914,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "One mark a part of life. Engine, main run: 10 level and direction pairs met for a day.",
@@ -6980,8 +7088,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
+        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "Units 1 a year, not 60: the figure of the year in progress, its animal, and the reader's hexagram with one of six lines. Engine: 384 of 384 hexagram lines met.",
       "aliases": [
@@ -7038,7 +7146,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FUNCTION_MEASURE_BAND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "FUNCTION_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "FUNCTION_MEASURE_BAND: Keyed by a computed outcome (ruling 9)."
       },
       "notes": "CBR-1 A: a written line for each level of a measure. 75 drafts sit in the station under retired_gloss (10 traits by 2 sides by 3 bands, 5 style threads by 3 stands) and are to be revived, reviewed and gated. Not drawn today: the page shows the bar, its stand and the ask line.",
@@ -7067,7 +7175,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DAY_MEASURE_BAND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "DAY_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE_BAND: Keyed by a computed outcome of a day (ruling 9)."
       },
       "notes": "CBR-1 A: 30 new lines. They wait for the methods tests and the BaZi reader's check of the day rules (MMR-2 A).",
@@ -7096,7 +7204,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_MEASURE_BAND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "PAIR_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE_BAND: Keyed by a computed outcome of two charts (rulings 8 and 9)."
       },
       "notes": "CBR-1 A: 21 new lines. They wait for the methods tests and the BaZi reader's check of the pair rules (MMR-2 A).",
@@ -7125,7 +7233,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN_MEASURE_BAND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DOMAIN_MEASURE_BAND: Keyed by a computed outcome (ruling 9)."
       },
       "notes": "CBR-1 A: 9 new lines. Today the page shows a cue word built in code.",
@@ -7154,7 +7262,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 4 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
       },
       "notes": "CBR-1 A: 5 ask lines.",
@@ -7183,7 +7291,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. 5 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
       },
       "notes": "CBR-1 A: 7 ask lines.",
@@ -7212,7 +7320,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
       },
       "notes": "CBR-1 A: 3 ask lines.",
@@ -7288,15 +7396,13 @@
       "pages": [],
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "COUNT_UNPROVEN"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE).",
-        "COUNT_UNPROVEN": "The grain of the portrait is not ruled. 34 units is the proposal, not a count from code."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
-      "notes": "UX7 A: a Free portrait of two personal paragraphs. The ruling does not give the grain. Proposed here after the year's Free portrait (feel and makeup): the period's energy by its function and its state, 17 cells, two paragraphs each. The director confirms the grain before it is written.",
+      "notes": "UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner.",
       "ruling": "UX7 A"
     },
     {
@@ -7319,15 +7425,13 @@
       "pages": [],
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "COUNT_UNPROVEN"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE).",
-        "COUNT_UNPROVEN": "The grain of the portrait is not ruled. 34 units is the proposal, not a count from code."
+        "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
-      "notes": "UX7 A: a Free portrait of two personal paragraphs. The ruling does not give the grain. Proposed here after the year's Free portrait (feel and makeup): the period's energy by its function and its state, 17 cells, two paragraphs each. The director confirms the grain before it is written.",
+      "notes": "UX7 A: a Free portrait of two personal paragraphs. Ruling 30: the grain is the period's energy by its function and its state, 17 cells, two paragraphs each, after the year's Free portrait (feel and makeup). It is the director's proposal and is listed with the judgement calls for the owner.",
       "ruling": "UX7 A"
     },
     {
@@ -7403,7 +7507,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "The family also holds dom-rel, which no page draws.",
@@ -7432,7 +7536,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 4 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
       },
       "notes": "",
@@ -7461,7 +7565,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. 5 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
       },
       "notes": "",
@@ -7516,7 +7620,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "Units 2, not 3: grow draws ar-up, release ar-down, and keep has no arrow.",
       "picked_by": "grow (ar-up) or release (ar-down). POLE is 3 and 2 are drawn: keep has no arrow"
@@ -7544,7 +7648,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DAY_SIGN: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "DAY_SIGN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "DAY_SIGN: Keyed by a day's computed lead."
       },
       "notes": "",
@@ -7595,7 +7699,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "POLARITY: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "POLARITY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "picked_by": "the polarity of the Day Master: the whole taichi, or the reader’s side marked"
@@ -7722,7 +7826,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "STEM_ELEMENT: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "STEM_ELEMENT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "ASR-1 A: the scroll strip stands for all fifty, and the pair painting slot retires.",
       "files_on_disk": 50,
@@ -7751,7 +7855,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "ELEMENT_POLARITY: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "ELEMENT_POLARITY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "files_on_disk": 10,
@@ -7781,7 +7885,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "",
@@ -7812,7 +7916,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR_FAMILY: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "STAR_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
       },
       "notes": "",
@@ -7842,7 +7946,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "",
       "files_on_disk": 4,
@@ -7872,7 +7976,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "COMPAT_ART: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "COMPAT_ART: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "COMPAT_ART: Its home is two charts at once (ruling 8)."
       },
       "notes": "Engine: compatArt over all 25 ordered pairs gives 11 pictures, and 11 are on disk.",
@@ -7928,13 +8032,14 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
+        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
-      "notes": "ASR-3 A: one painting a year sign. The Year page shows three years (2025, 2026, 2027), and one of the three is painted (the Fire Horse). The Fire Goat is due before 4 February 2027. The full class is 60 and grows one a year.",
+      "notes": "ASR-3 A: one painting a year sign. The Year page shows three years (2025, 2026, 2027), and one of the three is painted (the Fire Horse). The Fire Goat is due before 4 February 2027. The full class is 60 and grows one a year. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "files_on_disk": 1,
       "seen_new_design": 1,
-      "fallback": "the year element painting"
+      "fallback": "the year element painting",
+      "ruling": "ASR-3 A"
     },
     {
       "id": "image.dot_sign",
@@ -8010,7 +8115,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -8093,7 +8198,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "LIFE_STAGE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "LIFE_STAGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": ""
@@ -8123,7 +8228,7 @@
         "COUNT_UNPROVEN"
       ],
       "flag_note": {
-        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 4 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
         "COUNT_UNPROVEN": "The 142 sentences are the audit's count, not recounted."
@@ -8155,7 +8260,7 @@
         "COUNT_UNPROVEN"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. 5 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
         "COUNT_UNPROVEN": "The 53 sentences are the audit's count, not recounted."
@@ -8186,7 +8291,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "THREAD_STAND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "THREAD_STAND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "THREAD_STAND: A computed outcome: where a thread measure stands.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -8216,7 +8321,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "LIFT: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "LIFT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -8246,7 +8351,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "TIE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "TIE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "TIE: Its home is two charts at once.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -8276,7 +8381,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "LEVEL: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "LEVEL: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -8305,7 +8410,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": "Two of the eleven share the English name Rival structure."
@@ -8333,7 +8438,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": ""
@@ -8361,7 +8466,7 @@
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": ""

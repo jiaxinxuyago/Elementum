@@ -3,7 +3,7 @@
 and the NEW_AXIS check run for every axis (a folder in the station, or a name in REA_01)."""
 import json, os, re, sys, itertools
 HERE = os.path.dirname(os.path.abspath(__file__)); BASE = os.path.dirname(HERE); sys.path.insert(0, HERE)
-from axes_def import AXES
+from axes_def import AXES, ALIASES
 ROOT = '/home/user/elementum/'; SRC = ROOT + 'Elementum_App/src/'; ST = ROOT + 'Reading/Database/templates/by_axis/json/'
 B1 = os.path.join(BASE, '..', '..', '1b') + '/'
 REA01 = open(ROOT + 'Reading/Documents/REA_01_Archetype_System.md').read().split('\n')
@@ -97,7 +97,7 @@ for a in AXES:
     if a.get('note'): row['note'] = a['note']
     out.append(row)
     report.append((aid, a['kind'], a['count'], status, ','.join(flags)))
-json.dump({'axes': out}, open(BASE + '/axes.json', 'w'), ensure_ascii=False, indent=2)
+json.dump({'axes': out, 'aliases': ALIASES}, open(BASE + '/axes.json', 'w'), ensure_ascii=False, indent=2)
 json.dump({'lines_moved_since_1b': moved}, open(BASE + '/scripts/axes_lines.json', 'w'), ensure_ascii=False)
 import collections
 print('axes', len(out), 'by kind', dict(collections.Counter(r[1] for r in report)), 'by status', dict(collections.Counter(r[3] for r in report)))

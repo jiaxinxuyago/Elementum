@@ -1,0 +1,124 @@
+{
+  "note": "Old id to new. The merge fixes the bindings of the page builders by this file. No variable id of work/1b was renamed.",
+  "axes": [
+    {
+      "old": "JIAZI_LANDING",
+      "new": "LANDING",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "JIAZI_FAMILY_ENERGY_STATE",
+      "new": "FAMILY_ENERGY_STATE",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "JIAZI_FAMILY_PERIOD_POLE",
+      "new": "FAMILY_PERIOD_POLE",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "JIAZI_POLE",
+      "new": "POLE",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "ELEMENT_GOD_POLE",
+      "new": "ELEMENT_GOD_DIRECTION",
+      "ruling": 28,
+      "how": "renamed"
+    }
+  ],
+  "variables": [
+    {
+      "old": "tpl_depth · TEMPLATED · season_need",
+      "new": null,
+      "now_in": "obsolete.json",
+      "how": "retired: no code builds its key and the engine never drew it"
+    },
+    {
+      "old": "tpl_share_coreline · pattern",
+      "new": null,
+      "now_in": "obsolete.json",
+      "how": "ruling 21: drawn nowhere"
+    }
+  ],
+  "variables_added_beside_a_1b_id": [
+    {
+      "beside": "CONDITION.term",
+      "added": "REMEDY.term",
+      "when": "the field draws Channel or Refill"
+    },
+    {
+      "beside": "CONDITION.defline",
+      "added": "REMEDY.defline",
+      "when": "the field draws the definition line of a remedy"
+    }
+  ],
+  "metric_aliases": {
+    "FUNCTION_MEASURE": "metric.function_measure.level",
+    "fn.body.independence": "metric.function_measure.level",
+    "fn.body.competitiveness": "metric.function_measure.level",
+    "fn.body.solo_team": "metric.function_measure.level",
+    "fn.mind.intuition": "metric.function_measure.level",
+    "fn.mind.stability": "metric.function_measure.level",
+    "fn.mind.instinct_research": "metric.function_measure.level",
+    "fn.expression.warmth": "metric.function_measure.level",
+    "fn.expression.creativity": "metric.function_measure.level",
+    "fn.expression.reserved_expressive": "metric.function_measure.level",
+    "fn.action.ambition": "metric.function_measure.level",
+    "fn.action.discipline": "metric.function_measure.level",
+    "fn.action.focused_multitasking": "metric.function_measure.level",
+    "fn.order.leadership": "metric.function_measure.level",
+    "fn.order.responsibility": "metric.function_measure.level",
+    "fn.order.flexible_structured": "metric.function_measure.level",
+    "DAY_MEASURE": "metric.day_measure.level",
+    "day.drive": "metric.day_measure.level",
+    "day.mood": "metric.day_measure.level",
+    "day.stamina": "metric.day_measure.level",
+    "day.closeness": "metric.day_measure.level",
+    "day.mind": "metric.day_measure.level",
+    "PAIR_MEASURE": "metric.pair_measure.level",
+    "pair.chemistry": "metric.pair_measure.level",
+    "pair.comfort": "metric.pair_measure.level",
+    "pair.trust": "metric.pair_measure.level",
+    "pair.growth": "metric.pair_measure.level",
+    "pair.lasting": "metric.pair_measure.level",
+    "pair.gives": "metric.pair_measure.level",
+    "pair.leads": "metric.pair_measure.level",
+    "DOMAIN_MEASURE": "metric.domain_measure.level",
+    "domain.weight": "metric.domain_measure.level",
+    "domain.year": "metric.domain_measure.level",
+    "domain.effort": "metric.domain_measure.level",
+    "PAIR_RING": "metric.pair_ring.number",
+    "ring_number": "metric.pair_ring.number",
+    "ELEMENT_SHARE": "metric.element_share.percent",
+    "wheel_numbers": "metric.element_share.percent",
+    "VOLUME": "metric.volume.band",
+    "ROLE": "metric.role.pole",
+    "relation_mark": "metric.role.pole",
+    "CONDITION": "metric.condition.band",
+    "DM_STRENGTH": "metric.dm_strength.score",
+    "LIFT": "metric.lift.step",
+    "lift_arrows": "metric.lift.step",
+    "LOUDNESS": "metric.loudness.level",
+    "ripples": "metric.loudness.level",
+    "PARTS_OF_LIFE": "metric.parts_of_life.level",
+    "PERIOD_KEYWORDS": "metric.period_keywords.words",
+    "STAR_COUNT": "metric.star_count.number",
+    "DECADE_STRIP": "metric.decade_strip.position",
+    "bead_count": "metric.decade_strip.position",
+    "BLUEPRINT_FIGURES": "metric.blueprint_figures.marks",
+    "gates_figure": "metric.blueprint_figures.marks",
+    "YEAR_SIGN": "metric.year_sign.figure",
+    "land_map": "metric.year_sign.figure",
+    "BIRTH_CHART": "derived.birth_chart"
+  }
+}

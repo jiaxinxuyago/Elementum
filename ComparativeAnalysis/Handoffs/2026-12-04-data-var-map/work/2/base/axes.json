@@ -34,7 +34,7 @@
           "ELEMENT_PAIR",
           "ELEMENT_PAIR_OTHER",
           "ELEMENT_PAIR_OTHER",
-          "ELEMENT_GOD_POLE",
+          "ELEMENT_GOD_DIRECTION",
           "STEM_ELEMENT",
           "ELEMENT_POLARITY",
           "ELEMENT_PAIR_UNORDERED",
@@ -66,7 +66,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -78,7 +78,8 @@
         "part_of": [
           "ELEMENT_POLARITY"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STEM",
@@ -152,7 +153,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of STEM_MONTH, JIAZI."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STEM_MONTH, JIAZI."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -165,7 +166,8 @@
           "STEM_MONTH",
           "JIAZI"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "GOD",
@@ -203,7 +205,7 @@
         "part_of": [
           "ELEMENT_GOD",
           "GOD_POSITION",
-          "ELEMENT_GOD_POLE",
+          "ELEMENT_GOD_DIRECTION",
           "GOD_DOMAIN",
           "GOD_SHOWN",
           "GOD_SEEN_KIND"
@@ -413,7 +415,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of YEAR_REACTION_FAMILY_STRENGTH."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of YEAR_REACTION_FAMILY_STRENGTH."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -425,7 +427,8 @@
         "part_of": [
           "YEAR_REACTION_FAMILY_STRENGTH"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "POLE",
@@ -460,22 +463,22 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
       },
       "used_by": {
-        "variables": 1,
+        "variables": 3,
         "as_form": 0,
         "part_of": [
           "FAMILY_POLE",
           "FAMILY_PERIOD_POLE",
-          "TURN_KIND_POLE",
-          "JIAZI_POLE"
+          "TURN_KIND_POLE"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "DIRECTION",
@@ -489,7 +492,7 @@
       ],
       "of": [],
       "unreachable": null,
-      "basis": "The same 喜忌 judgement where a line is written two ways only: an energy to grow or an energy to release. A rare even energy reads with grow.",
+      "basis": "The same 喜忌 judgement where no line is written or drawn for an energy held even: an energy to grow or an energy to release. A rare even energy reads with grow.",
       "count_source": "src/components/reading/chaptersResolve.js · readEnergy:52",
       "station_folder": null,
       "status": "live",
@@ -497,25 +500,26 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of ELEMENT_GOD_POLE, FAMILY_DIRECTION, FAMILY_GATE_DIRECTION, FAMILY_DOMAIN_DIRECTION, GROUND_DIRECTION, FUNCTION_MEASURE_BAND."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of ELEMENT_GOD_DIRECTION, FAMILY_DIRECTION, FAMILY_GATE_DIRECTION, FAMILY_DOMAIN_DIRECTION, GROUND_DIRECTION, FUNCTION_MEASURE_BAND."
       },
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
       },
-      "note": "POLE without keep. Used by the lines of Life Chapters.",
+      "note": "POLE without keep (ruling 28). Every compound whose side has two members names DIRECTION, and every one with three names POLE.",
       "used_by": {
         "variables": 0,
         "as_form": 0,
         "part_of": [
-          "ELEMENT_GOD_POLE",
+          "ELEMENT_GOD_DIRECTION",
           "FAMILY_DIRECTION",
           "FAMILY_GATE_DIRECTION",
           "FAMILY_DOMAIN_DIRECTION",
           "GROUND_DIRECTION",
           "FUNCTION_MEASURE_BAND"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "ROLE",
@@ -540,7 +544,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable of the base is keyed by it today: the engine or a page reads it as a set."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -551,7 +555,8 @@
         "variables": 0,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "VOLUME",
@@ -576,7 +581,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -588,7 +593,8 @@
         "part_of": [
           "FAMILY_VOLUME"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "POSITION",
@@ -653,7 +659,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -669,7 +675,8 @@
           "EVENT_KIND_GATE",
           "PERIOD_LEAD"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "DOMAIN",
@@ -698,7 +705,7 @@
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 8 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "AXIS_CHANGED": "The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "new_axis_check": {
@@ -716,7 +723,8 @@
           "FAMILY_DOMAIN_DIRECTION",
           "DOMAIN_MEASURE"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STAR",
@@ -755,7 +763,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 7 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -767,7 +775,8 @@
         "part_of": [
           "STAR_GATE"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STAR_KIND",
@@ -789,7 +798,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -799,7 +808,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STAR_FAMILY",
@@ -828,7 +838,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
       },
       "new_axis_check": {
@@ -839,7 +849,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STRUCTURE",
@@ -883,7 +894,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -895,7 +906,8 @@
         "part_of": [
           "STRUCTURE_STATE"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STRUCTURE_STATUS",
@@ -918,7 +930,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of STRUCTURE_STATE."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -930,7 +942,8 @@
         "part_of": [
           "STRUCTURE_STATE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "BOND",
@@ -956,7 +969,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of BOND_GATE_SET."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of BOND_GATE_SET."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -968,7 +981,8 @@
         "part_of": [
           "BOND_GATE_SET"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "TG_PAIRING",
@@ -1089,7 +1103,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1099,7 +1113,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "TRIGRAM",
@@ -1127,7 +1142,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable of the base is keyed by it today: the engine or a page reads it as a set."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1137,7 +1152,8 @@
         "variables": 0,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "HEXAGRAM",
@@ -1163,7 +1179,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
       "new_axis_check": {
@@ -1174,7 +1190,8 @@
         "variables": 2,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STEM_BAND",
@@ -1388,7 +1405,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1398,11 +1415,12 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
-      "id": "ELEMENT_GOD_POLE",
-      "display": "ELEMENT·GOD·POLE",
+      "id": "ELEMENT_GOD_DIRECTION",
+      "display": "ELEMENT·GOD·DIRECTION",
       "name": "God by Day Master element, to grow or to release",
       "kind": "compound",
       "count": 100,
@@ -1420,7 +1438,7 @@
       ],
       "unreachable": null,
       "basis": "十神 by 日主五行, read as 喜 or 忌: the same god is a gift where the chart grows its element and a cost where the chart must release it.",
-      "count_source": "src/content/k2.js · K2_CELLS:77. Engine: dense run: 100 of 100 cells met (ELEMENT_GOD·POLE, catalyst and friction)",
+      "count_source": "src/content/k2.js · K2_CELLS:77. Engine: dense run: 100 of 100 cells met (catalyst and friction)",
       "station_folder": "ELEMENT_GOD",
       "status": "live",
       "flags": [],
@@ -1429,7 +1447,7 @@
         "station_folder": "ELEMENT_GOD",
         "rea01_line": null
       },
-      "note": "Held inside the ELEMENT_GOD files as the two keys catalyst and friction.",
+      "note": "Held inside the ELEMENT_GOD files as the two keys catalyst and friction. Named ELEMENT_GOD_POLE before ruling 28.",
       "used_by": {
         "variables": 2,
         "as_form": 0,
@@ -1494,7 +1512,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1504,7 +1522,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "ELEMENT_POLARITY",
@@ -1537,7 +1556,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1547,7 +1566,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STEM_MONTH",
@@ -1575,7 +1595,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1585,7 +1605,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "GOD_DOMAIN",
@@ -1607,7 +1628,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1619,7 +1640,8 @@
         "part_of": [
           "GOD_DOMAIN_PERIOD_SIDE"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "GOD_DOMAIN_PERIOD_SIDE",
@@ -1729,7 +1751,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1739,7 +1761,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "GOD_SHOWN",
@@ -1793,7 +1816,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is a computed state (SHOWN)."
       },
       "new_axis_check": {
@@ -1804,7 +1827,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "GOD_SEEN_KIND",
@@ -1847,7 +1871,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1857,7 +1881,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "DOMAIN_GATE",
@@ -1879,7 +1904,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1889,7 +1914,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FAMILY_VOLUME",
@@ -1937,7 +1963,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -1947,7 +1973,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FAMILY_LEVEL_BAND",
@@ -1986,7 +2013,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is a computed outcome (LEVEL_BAND)."
       },
       "new_axis_check": {
@@ -1997,7 +2024,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FAMILY_POLE",
@@ -2035,7 +2063,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -2045,7 +2073,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FAMILY_BRIDGE",
@@ -2079,7 +2108,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is a computed case (BRIDGE)."
       },
       "new_axis_check": {
@@ -2090,7 +2119,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FAMILY_DIRECTION",
@@ -2123,7 +2153,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -2133,7 +2163,8 @@
         "variables": 2,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FAMILY_GATE_DIRECTION",
@@ -2162,7 +2193,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -2172,7 +2203,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FAMILY_DOMAIN_DIRECTION",
@@ -2201,7 +2233,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -2211,7 +2243,8 @@
         "variables": 2,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "CONDITION_FAMILY",
@@ -2233,7 +2266,7 @@
         "NEW_AXIS"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -2243,7 +2276,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "LEVEL",
@@ -2269,7 +2303,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome: the level a measure takes for this chart, this day or this pair."
       },
       "new_axis_check": {
@@ -2280,7 +2314,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "LEVEL_BAND",
@@ -2304,7 +2339,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of FAMILY_LEVEL_BAND, FUNCTION_MEASURE_BAND, DAY_MEASURE_BAND, PAIR_MEASURE_BAND, DOMAIN_MEASURE_BAND.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of FAMILY_LEVEL_BAND, FUNCTION_MEASURE_BAND, DAY_MEASURE_BAND, PAIR_MEASURE_BAND, DOMAIN_MEASURE_BAND.",
         "SPECIAL_FAMILY": "A computed outcome: the band a measure's level falls in."
       },
       "new_axis_check": {
@@ -2321,7 +2356,8 @@
           "PAIR_MEASURE_BAND",
           "DOMAIN_MEASURE_BAND"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "THREAD_STAND",
@@ -2347,7 +2383,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome: where a thread measure stands."
       },
       "new_axis_check": {
@@ -2358,7 +2394,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "LIFT",
@@ -2384,7 +2421,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome of a period read against the chart."
       },
       "new_axis_check": {
@@ -2395,7 +2432,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "ENERGY_STATE",
@@ -2423,7 +2461,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of FAMILY_ENERGY_STATE.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of FAMILY_ENERGY_STATE.",
         "SPECIAL_FAMILY": "A computed class joined from POLE, VOLUME and CONDITION (ruling 6)."
       },
       "new_axis_check": {
@@ -2436,7 +2474,8 @@
         "part_of": [
           "FAMILY_ENERGY_STATE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "FAMILY_ENERGY_STATE",
@@ -2459,7 +2498,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "Keyed by a computed state of a period (ENERGY_STATE)."
       },
       "new_axis_check": {
@@ -2467,12 +2506,11 @@
         "rea01_line": null
       },
       "used_by": {
-        "variables": 6,
+        "variables": 12,
         "as_form": 0,
-        "part_of": [
-          "JIAZI_FAMILY_ENERGY_STATE"
-        ]
-      }
+        "part_of": []
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "FAMILY_PERIOD_POLE",
@@ -2495,7 +2533,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed for a period, not a standing class of the chart."
       },
       "new_axis_check": {
@@ -2503,12 +2541,11 @@
         "rea01_line": null
       },
       "used_by": {
-        "variables": 1,
+        "variables": 3,
         "as_form": 0,
-        "part_of": [
-          "JIAZI_FAMILY_PERIOD_POLE"
-        ]
-      }
+        "part_of": []
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "PERIOD_SIDE",
@@ -2531,7 +2568,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of GOD_DOMAIN_PERIOD_SIDE.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_DOMAIN_PERIOD_SIDE.",
         "SPECIAL_FAMILY": "Computed for a period against the chart (ruling 20)."
       },
       "new_axis_check": {
@@ -2544,7 +2581,8 @@
         "part_of": [
           "GOD_DOMAIN_PERIOD_SIDE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "GROUND",
@@ -2570,7 +2608,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period's own stem and branch."
       },
       "new_axis_check": {
@@ -2583,7 +2621,8 @@
         "part_of": [
           "GROUND_DIRECTION"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "GROUND_DIRECTION",
@@ -2617,7 +2656,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is computed (GROUND)."
       },
       "new_axis_check": {
@@ -2628,7 +2667,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "CARRY_STATE",
@@ -2657,7 +2697,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of ELEMENT_PAIR_CARRY_STATE.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of ELEMENT_PAIR_CARRY_STATE.",
         "SPECIAL_FAMILY": "A computed state joined from POLE and VOLUME."
       },
       "new_axis_check": {
@@ -2670,7 +2710,8 @@
         "part_of": [
           "ELEMENT_PAIR_CARRY_STATE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "NEED_STATE",
@@ -2698,7 +2739,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed state (ruling 23)."
       },
       "new_axis_check": {
@@ -2709,7 +2750,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "BRIDGE",
@@ -2732,7 +2774,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed case (ruling 23)."
       },
       "new_axis_check": {
@@ -2745,7 +2787,8 @@
         "part_of": [
           "FAMILY_BRIDGE"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STRENGTH_TEST_OUTCOME",
@@ -2770,7 +2813,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome (ruling 23)."
       },
       "new_axis_check": {
@@ -2781,7 +2824,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "TEST_RESULT",
@@ -2805,7 +2849,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 3 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome (ruling 23)."
       },
       "new_axis_check": {
@@ -2816,7 +2860,8 @@
         "variables": 3,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STRUCTURE_RULE",
@@ -2846,7 +2891,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome of the structure rule."
       },
       "new_axis_check": {
@@ -2857,7 +2902,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "BREAKER",
@@ -2894,7 +2940,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of STRUCTURE_STATE.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE.",
         "SPECIAL_FAMILY": "A computed outcome of the structure rules."
       },
       "new_axis_check": {
@@ -2907,7 +2953,8 @@
         "part_of": [
           "STRUCTURE_STATE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "BREAKER_DETAIL",
@@ -2940,7 +2987,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of STRUCTURE_STATE.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE.",
         "SPECIAL_FAMILY": "A computed outcome of the structure rules."
       },
       "new_axis_check": {
@@ -2953,7 +3000,8 @@
         "part_of": [
           "STRUCTURE_STATE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "STRUCTURE_STATE",
@@ -2978,18 +3026,20 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Keyed by a computed outcome of the structure rules."
       },
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
       },
+      "note": "Ruling 27: the count stands at 87 and replaces the reading of ruling 10 that made the status a form.",
       "used_by": {
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "SHOWN",
@@ -3013,7 +3063,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of GOD_SHOWN.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_SHOWN.",
         "SPECIAL_FAMILY": "A computed state."
       },
       "new_axis_check": {
@@ -3026,7 +3076,8 @@
         "part_of": [
           "GOD_SHOWN"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "SEEN_KIND",
@@ -3049,7 +3100,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of GOD_SEEN_KIND.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_SEEN_KIND.",
         "SPECIAL_FAMILY": "A computed state."
       },
       "new_axis_check": {
@@ -3062,7 +3113,8 @@
         "part_of": [
           "GOD_SEEN_KIND"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "GATE_SET",
@@ -3094,7 +3146,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of BOND_GATE_SET.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of BOND_GATE_SET.",
         "SPECIAL_FAMILY": "A computed set."
       },
       "new_axis_check": {
@@ -3107,7 +3159,8 @@
         "part_of": [
           "BOND_GATE_SET"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "BOND_GATE_SET",
@@ -3130,7 +3183,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is computed (GATE_SET)."
       },
       "new_axis_check": {
@@ -3141,7 +3194,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "YEAR_REACTION",
@@ -3176,7 +3230,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of YEAR_REACTION_FAMILY.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of YEAR_REACTION_FAMILY.",
         "SPECIAL_FAMILY": "Computed from the year's stem against the chart."
       },
       "new_axis_check": {
@@ -3189,7 +3243,8 @@
         "part_of": [
           "YEAR_REACTION_FAMILY"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "YEAR_REACTION_FAMILY",
@@ -3212,7 +3267,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from the year against the chart."
       },
       "new_axis_check": {
@@ -3225,7 +3280,8 @@
         "part_of": [
           "YEAR_REACTION_FAMILY_STRENGTH"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "YEAR_REACTION_FAMILY_STRENGTH",
@@ -3248,7 +3304,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from the year against the chart."
       },
       "new_axis_check": {
@@ -3259,7 +3315,8 @@
         "variables": 2,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "MEET_KIND",
@@ -3284,7 +3341,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 4 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from the year's sign against the chart."
       },
       "new_axis_check": {
@@ -3295,7 +3352,8 @@
         "variables": 4,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "TURN_KIND",
@@ -3319,7 +3377,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of TURN_KIND_POLE.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of TURN_KIND_POLE.",
         "SPECIAL_FAMILY": "Computed for a year."
       },
       "new_axis_check": {
@@ -3332,7 +3390,8 @@
         "part_of": [
           "TURN_KIND_POLE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "TURN_KIND_POLE",
@@ -3365,7 +3424,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed for a year."
       },
       "new_axis_check": {
@@ -3376,7 +3435,8 @@
         "variables": 2,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "EVENT_KIND",
@@ -3403,7 +3463,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of EVENT_KIND_GATE.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of EVENT_KIND_GATE.",
         "SPECIAL_FAMILY": "Computed from a period's branch against the chart."
       },
       "new_axis_check": {
@@ -3416,7 +3476,8 @@
         "part_of": [
           "EVENT_KIND_GATE"
         ]
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "EVENT_KIND_GATE",
@@ -3464,7 +3525,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period against the chart."
       },
       "new_axis_check": {
@@ -3475,9 +3536,44 @@
         "variables": 6,
         "as_form": 0,
         "part_of": [
-          "JIAZI_LANDING"
+          "LANDING"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
+    },
+    {
+      "id": "LANDING",
+      "display": "LANDING",
+      "name": "The lead landing of a period, or none",
+      "kind": "computed",
+      "count": 25,
+      "members_rule": "the 24 cells of EVENT_KIND_GATE, and none",
+      "of": [
+        "EVENT_KIND_GATE"
+      ],
+      "unreachable": null,
+      "basis": "How a period lands on a chart: the landing that leads it and the gate it lands on, or no landing. The year's animal reads by it.",
+      "count_source": "src/engine/almanac/index.js · readPeriod:178. Engine: calendar run, 20,448 charts over the sixty years 2024 to 2083: a year leads with 21 of the 25 at most (a repeat scores under the lead line), and with 13 to 21 by sign, since each branch has landings another outranks (a Snake year leads with 13). 1,180 sign by landing cells met of 1,500",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a period against the chart."
+      },
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "LEAD_KIND",
@@ -3510,7 +3606,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period against the chart."
       },
       "new_axis_check": {
@@ -3523,7 +3619,8 @@
         "part_of": [
           "PERIOD_LEAD"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "PERIOD_LEAD",
@@ -3548,7 +3645,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a day against the chart."
       },
       "new_axis_check": {
@@ -3559,7 +3656,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "MARK",
@@ -3585,7 +3683,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A calendar event of one reader."
       },
       "new_axis_check": {
@@ -3598,7 +3696,8 @@
         "part_of": [
           "PERIOD_LEAD"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STAR_DAY",
@@ -3627,7 +3726,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a day against the chart."
       },
       "new_axis_check": {
@@ -3640,7 +3739,8 @@
         "part_of": [
           "PERIOD_LEAD"
         ]
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "DAY_SIGN",
@@ -3669,7 +3769,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Keyed by a day's computed lead."
       },
       "new_axis_check": {
@@ -3680,7 +3780,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "TIE",
@@ -3708,7 +3809,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once."
       },
       "new_axis_check": {
@@ -3719,7 +3820,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "FUNCTION_MEASURE",
@@ -3798,7 +3900,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 4 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "A measure of a day against the chart, not a standing class of the chart."
       },
       "new_axis_check": {
@@ -3811,7 +3913,8 @@
         "part_of": [
           "DAY_MEASURE_BAND"
         ]
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "PAIR_MEASURE",
@@ -3848,7 +3951,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 5 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "Its home is two charts at once."
       },
       "new_axis_check": {
@@ -3861,7 +3964,8 @@
         "part_of": [
           "PAIR_MEASURE_BAND"
         ]
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "DOMAIN_MEASURE",
@@ -3892,7 +3996,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "Read from a function body, and one member is a reading of the year in progress."
       },
       "new_axis_check": {
@@ -3905,7 +4009,8 @@
         "part_of": [
           "DOMAIN_MEASURE_BAND"
         ]
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "FUNCTION_MEASURE_BAND",
@@ -3929,7 +4034,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "Keyed by a computed outcome (ruling 9)."
       },
       "new_axis_check": {
@@ -3941,7 +4046,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "DAY_MEASURE_BAND",
@@ -3980,7 +4086,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "Keyed by a computed outcome of a day (ruling 9)."
       },
       "new_axis_check": {
@@ -3991,7 +4097,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "PAIR_MEASURE_BAND",
@@ -4036,7 +4143,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "Keyed by a computed outcome of two charts (rulings 8 and 9)."
       },
       "new_axis_check": {
@@ -4047,7 +4154,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "DOMAIN_MEASURE_BAND",
@@ -4080,7 +4188,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
         "SPECIAL_FAMILY": "Keyed by a computed outcome (ruling 9)."
       },
       "new_axis_check": {
@@ -4091,7 +4199,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "JIAZI",
@@ -4114,8 +4223,8 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "new_axis_check": {
         "station_folder": null,
@@ -4123,15 +4232,11 @@
       },
       "note": "The contract file lists annualPillar 60 as available. No list of the sixty stands in code: the count is the least common multiple of 10 and 12.",
       "used_by": {
-        "variables": 4,
+        "variables": 16,
         "as_form": 0,
-        "part_of": [
-          "JIAZI_LANDING",
-          "JIAZI_FAMILY_ENERGY_STATE",
-          "JIAZI_FAMILY_PERIOD_POLE",
-          "JIAZI_POLE"
-        ]
-      }
+        "part_of": []
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "ANIMAL",
@@ -4164,7 +4269,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable of the base is keyed by it today: the engine or a page reads it as a set.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads.",
         "SPECIAL_FAMILY": "A calendar sign of the year, not of the chart."
       },
       "new_axis_check": {
@@ -4175,7 +4280,8 @@
         "variables": 0,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "WORLD_YEAR",
@@ -4205,7 +4311,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 4 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 4 of its 4 variables wait for content a ruling asks for (ruling 24).",
         "SPECIAL_FAMILY": "A calendar class that grows: one entry a year, nine entered."
       },
       "new_axis_check": {
@@ -4216,7 +4322,8 @@
         "variables": 4,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_write"
     },
     {
       "id": "SOLAR_TERM",
@@ -4249,7 +4356,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable of the base is keyed by it today: the engine or a page reads it as a set.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads.",
         "SPECIAL_FAMILY": "A calendar class."
       },
       "new_axis_check": {
@@ -4260,7 +4367,8 @@
         "variables": 0,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "PERIOD",
@@ -4284,7 +4392,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
       },
       "new_axis_check": {
@@ -4295,7 +4403,8 @@
         "variables": 2,
         "as_form": 2,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STAR_ARRIVAL_PERIOD",
@@ -4318,7 +4427,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. No variable of the base is keyed by it today: the engine or a page reads it as a set.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads.",
         "SPECIAL_FAMILY": "A calendar horizon."
       },
       "new_axis_check": {
@@ -4329,7 +4438,8 @@
         "variables": 0,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "part_only"
     },
     {
       "id": "LUNAR_SIDE",
@@ -4352,7 +4462,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A calendar fact of the year."
       },
       "new_axis_check": {
@@ -4363,143 +4473,8 @@
         "variables": 2,
         "as_form": 0,
         "part_of": []
-      }
-    },
-    {
-      "id": "JIAZI_LANDING",
-      "display": "JIAZI_LANDING",
-      "name": "Year sign by its lead landing",
-      "kind": "calendar",
-      "count": 1180,
-      "members_rule": "JIAZI × EVENT_KIND_GATE, less the cells cut",
-      "of": [
-        "JIAZI",
-        "EVENT_KIND_GATE"
-      ],
-      "unreachable": "320 cut of 1,500 (60 signs by 24 landings and none): a repeat never leads a year, and each branch has landings another outranks (a Snake year leads with 13 of 25)",
-      "basis": "How a year's animal lands on a chart: the year sign by the landing that leads it and the gate it lands on, or no landing.",
-      "count_source": "src/engine/almanac/index.js · readPeriod:178. Engine: calendar run, 20,448 charts over the sixty years 2024 to 2083: 1,180 cells met, 13 to 21 a sign",
-      "station_folder": null,
-      "status": "live",
-      "flags": [
-        "NEW_AXIS",
-        "SPECIAL_FAMILY"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "Keyed by a calendar sign and by a computed landing. It grows one sign a year."
       },
-      "new_axis_check": {
-        "station_folder": null,
-        "rea01_line": null
-      },
-      "used_by": {
-        "variables": 2,
-        "as_form": 0,
-        "part_of": []
-      }
-    },
-    {
-      "id": "JIAZI_FAMILY_ENERGY_STATE",
-      "display": "JIAZI·FAMILY·ENERGY_STATE",
-      "name": "Year sign by function and state of its energy",
-      "kind": "calendar",
-      "count": 1020,
-      "members_rule": "JIAZI × FAMILY_ENERGY_STATE",
-      "of": [
-        "JIAZI",
-        "FAMILY_ENERGY_STATE"
-      ],
-      "unreachable": null,
-      "basis": "The year's element read for a chart by the function it is to the Day Master and by its state, written once a year sign.",
-      "count_source": "src/content/year.js · YEAR_UNITS:3. Engine: calendar run: 17 cells a sign, 1,020 over the sixty",
-      "station_folder": null,
-      "status": "live",
-      "flags": [
-        "NEW_AXIS",
-        "SPECIAL_FAMILY"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 6 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "Keyed by a calendar sign and a computed state. It grows one sign a year."
-      },
-      "new_axis_check": {
-        "station_folder": null,
-        "rea01_line": null
-      },
-      "used_by": {
-        "variables": 6,
-        "as_form": 0,
-        "part_of": []
-      }
-    },
-    {
-      "id": "JIAZI_FAMILY_PERIOD_POLE",
-      "display": "JIAZI·FAMILY·PERIOD·POLE",
-      "name": "Year sign by function and grow, release, even",
-      "kind": "calendar",
-      "count": 780,
-      "members_rule": "JIAZI × FAMILY_PERIOD_POLE",
-      "of": [
-        "JIAZI",
-        "FAMILY_PERIOD_POLE"
-      ],
-      "unreachable": null,
-      "basis": "The year's seasons read by the function of the year's element and by what the chart does with it, written once a year sign.",
-      "count_source": "src/content/year.js · YEAR_UNITS:3. Engine: calendar run: 13 cells a sign, 780 over the sixty",
-      "station_folder": null,
-      "status": "live",
-      "flags": [
-        "NEW_AXIS",
-        "SPECIAL_FAMILY"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "Keyed by a calendar sign and a computed side. It grows one sign a year."
-      },
-      "new_axis_check": {
-        "station_folder": null,
-        "rea01_line": null
-      },
-      "used_by": {
-        "variables": 2,
-        "as_form": 0,
-        "part_of": []
-      }
-    },
-    {
-      "id": "JIAZI_POLE",
-      "display": "JIAZI·POLE",
-      "name": "Year sign by grow, release, even",
-      "kind": "calendar",
-      "count": 180,
-      "members_rule": "JIAZI × POLE",
-      "of": [
-        "JIAZI",
-        "POLE"
-      ],
-      "unreachable": null,
-      "basis": "The year's closing line by what the chart does with the year's element, written once a year sign.",
-      "count_source": "src/content/year.js · YEAR_UNITS:3. Engine: calendar run: 3 cells a sign, 180 over the sixty",
-      "station_folder": null,
-      "status": "live",
-      "flags": [
-        "NEW_AXIS",
-        "SPECIAL_FAMILY"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created.",
-        "SPECIAL_FAMILY": "Keyed by a calendar sign. It grows one sign a year."
-      },
-      "new_axis_check": {
-        "station_folder": null,
-        "rea01_line": null
-      },
-      "used_by": {
-        "variables": 2,
-        "as_form": 0,
-        "part_of": []
-      }
+      "new_axis_tier": "to_home"
     },
     {
       "id": "ELEMENT_PAIR_UNORDERED",
@@ -4538,7 +4513,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
       },
       "new_axis_check": {
@@ -4549,7 +4524,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "PAIR_RELATION",
@@ -4575,7 +4551,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
       },
       "new_axis_check": {
@@ -4586,7 +4562,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "COMPAT_ART",
@@ -4621,7 +4598,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
       },
       "new_axis_check": {
@@ -4632,7 +4609,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "TENSE",
@@ -4903,7 +4881,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created.",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
         "SPECIAL_FAMILY": "A fixed list of entries that can grow, not a class of archetypes."
       },
       "new_axis_check": {
@@ -4914,7 +4892,8 @@
         "variables": 1,
         "as_form": 0,
         "part_of": []
-      }
+      },
+      "new_axis_tier": "to_home"
     },
     {
       "id": "STEM_BAND_PATTERN",
@@ -5326,5 +5305,26 @@
         "part_of": []
       }
     }
-  ]
+  ],
+  "aliases": {
+    "JIAZI_LANDING": {
+      "axis": "LANDING",
+      "per": "JIAZI"
+    },
+    "JIAZI_FAMILY_ENERGY_STATE": {
+      "axis": "FAMILY_ENERGY_STATE",
+      "per": "JIAZI"
+    },
+    "JIAZI_FAMILY_PERIOD_POLE": {
+      "axis": "FAMILY_PERIOD_POLE",
+      "per": "JIAZI"
+    },
+    "JIAZI_POLE": {
+      "axis": "POLE",
+      "per": "JIAZI"
+    },
+    "ELEMENT_GOD_POLE": {
+      "axis": "ELEMENT_GOD_DIRECTION"
+    }
+  }
 }

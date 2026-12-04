@@ -791,7 +791,7 @@
           "field": "Five energies: element name",
           "vars": [
             {
-              "var": "code.journeyData.EL_NAME",
+              "var": "code.archetypeSchema.ELEMENTS",
               "axis": "ELEMENT",
               "count": 5
             }
@@ -1027,7 +1027,7 @@
           "field": "Energy kicker: element and its function",
           "vars": [
             {
-              "var": "code.journeyData.EL_NAME",
+              "var": "code.archetypeSchema.ELEMENTS",
               "axis": "ELEMENT",
               "count": 5
             },
@@ -1056,7 +1056,7 @@
               "count": 1
             },
             {
-              "var": "code.journeyData.EL_NAME",
+              "var": "code.archetypeSchema.ELEMENTS",
               "axis": "ELEMENT",
               "count": 5,
               "when": "fills the slot for the element"
@@ -1083,13 +1083,13 @@
           "vars": [
             {
               "var": "ELEMENT_GOD.fn_reading",
-              "axis": "ELEMENT_GOD_POLE",
+              "axis": "ELEMENT_GOD_DIRECTION",
               "count": 100,
               "when": "the three ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers"
             },
             {
               "var": "ELEMENT_GOD.adj_chips",
-              "axis": "ELEMENT_GOD_POLE",
+              "axis": "ELEMENT_GOD_DIRECTION",
               "count": 100,
               "when": "when the cell has no ledger"
             },
@@ -1348,7 +1348,7 @@
           "field": "Energy row: element and its function",
           "vars": [
             {
-              "var": "code.journeyData.EL_NAME",
+              "var": "code.archetypeSchema.ELEMENTS",
               "axis": "ELEMENT",
               "count": 5
             },
@@ -1527,7 +1527,7 @@
               "when": "fills {Mode}"
             },
             {
-              "var": "code.journeyData.EL_NAME",
+              "var": "code.archetypeSchema.ELEMENTS",
               "axis": "ELEMENT",
               "count": 5,
               "when": "fills {El}, the energy to grow first"
@@ -1618,7 +1618,7 @@
               "when": "fills {Fuel} and {Bond}, in the plural for {Fuel}"
             },
             {
-              "var": "code.journeyData.EL_NAME",
+              "var": "code.archetypeSchema.ELEMENTS",
               "axis": "ELEMENT",
               "count": 5,
               "when": "fills {El}"
@@ -1741,7 +1741,7 @@
           "field": "Core energy kicker",
           "vars": [
             {
-              "var": "code.journeyData.EL_NAME",
+              "var": "code.archetypeSchema.ELEMENTS",
               "axis": "ELEMENT",
               "count": 5
             }
@@ -1868,6 +1868,1909 @@
         ],
         "icons": [],
         "images": [],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.catalogue",
+      "name": "Your reading: the catalogue (wheel, what the chart asks, tiles)",
+      "area": "reading",
+      "kind": "catalogue",
+      "component": "AlbumHub (in JourneyStage)",
+      "file": "src/components/journey/V5Views.jsx",
+      "reach": "__goto('app-reading'), __journeyGo('catalogue'). The Relations view is the second switch button",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-reading, journey screen catalogue (div.jscreen[data-screen=\"catalogue\"] with div.v5-hub). __goto('app-reading'), __journeyGo('catalogue')",
+      "fields": [
+        {
+          "field": "Identity: Day Master seal",
+          "vars": [
+            {
+              "var": "image.stem_seal",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.v5-hub > div.v5-id > span.v5-idseal > img~16/400",
+          "flags": [],
+          "note": "sealSrc, /concept-arts/stems/{py}.png (JourneyStage.jsx:450, V5Views.jsx:73)."
+        },
+        {
+          "field": "Identity: Day Master name",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.v5-hub > div.v5-id > button.v5-idnm.v5-iddoor > b~24/500",
+          "flags": [],
+          "note": "The door to the Day Master reading behind the name (reading.daymaster.*)."
+        },
+        {
+          "field": "Type line",
+          "vars": [
+            {
+              "var": "tpl_type · pattern",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {Fn}, the function the chart holds most of"
+            },
+            {
+              "var": "tpl_type · mode",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {mode}, by that function"
+            },
+            {
+              "var": "tpl_type · needs",
+              "axis": "NEED_STATE",
+              "count": 7,
+              "when": "fills {needs}, by the amount of the energy to grow, or same, or balanced"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills {El} inside the needs clause"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.scr2 > div.jstage > div.v5-hub > p.ty-line.v5-mani",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "g.type.line (journeyData.js:1032), drawn by TypeLine with its first sentence in bold. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. NEW_AXIS: NEED_STATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: NEED_STATE: A computed state (ruling 23)."
+        },
+        {
+          "field": "Dominance wheel",
+          "vars": [
+            {
+              "var": "metric.element_share.percent",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm",
+          "flags": [],
+          "note": "Five discs. In the Dominance view each disc is sized and seated by its share. In the Relations view the discs stand on two sides, to release and to grow (WheelMotion.jsx wheelLayout)."
+        },
+        {
+          "field": "Wheel: release and grow zones",
+          "vars": [
+            {
+              "var": "metric.role.pole",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > svg.wm-zones.zv-taichibw",
+          "flags": [],
+          "note": "Two brushed arcs behind the ring in the Relations view, each as long as its side (WheelMotion.jsx Zones). Not drawn on a Balanced chart. The census took its measure name from a label beside it."
+        },
+        {
+          "field": "Wheel centre: Day Master seal",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10,
+              "when": "every stem but 庚"
+            },
+            {
+              "var": "image.stem_seal",
+              "axis": "STEM",
+              "count": 10,
+              "when": "庚, the one stem with a seal chip"
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
+          "flags": [],
+          "note": "centerSrc (JourneyStage.jsx:457 to 459). The door to the Day Master reading behind the seal (reading.dm.*)."
+        },
+        {
+          "field": "Wheel node: painted dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.node.n-{el}",
+          "flags": [],
+          "note": "×5. The plate of each element is set in journey.css:71 (.node.n-{element}) as an embedded copy of the painted dot."
+        },
+        {
+          "field": "Wheel node: element mark",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.node.n-{el} > svg.elmark",
+          "flags": [],
+          "note": "×5."
+        },
+        {
+          "field": "Wheel node: share of the chart",
+          "vars": [
+            {
+              "var": "derived.percent_of_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.node.n-{el} > span.pc",
+          "flags": [],
+          "note": "×5."
+        },
+        {
+          "field": "Wheel node: role pip",
+          "vars": [
+            {
+              "var": "icon.ar",
+              "axis": "POLE",
+              "count": 3
+            },
+            {
+              "var": "metric.role.pole",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.wheel.mg-wheel.wm > button.node.n-{el} > span.pip.who.wm-{role} > svg",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "×5. An arrow up to grow, an arrow down to release, a plain disc on the core, nothing on a kept energy (WheelMotion.jsx:176 to 182). Flags: NEW_AXIS: POLE: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Wheel node: role word",
+          "vars": [
+            {
+              "var": "code.MergedViews.pillOf",
+              "axis": "POLE",
+              "count": 3
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.wheel.mg-wheel.wm > button.node.n-{el} > span.pip.who.wm-{role} > i.wm-verb",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "×5, shown in the Relations view. WheelMotion.jsx:68 VERB. Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Wheel node: function name",
+          "vars": [
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.node.n-{el} > span.fnlab",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "×5. fnNoun (JourneyStage.jsx:645). The census split off the word Mind. Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Wheel node: relation label",
+          "vars": [
+            {
+              "var": "tpl_cycle_line · relation_labels",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.node.n-{el} > span.mg-rv.{role}",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "×5, shown in the Relations view: more of you, feeds you, shapes you, you feed it, you shape it. Flags: AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Chart asks: energy ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "span.v5-rxg > span.v5-askrow > button.v5-askdot > span.v5-dot",
+          "flags": [],
+          "note": "×5 dots under Release and Grow, or under Keep on a Balanced chart (V5Views.jsx:92 to 100). An energy the chart does not hold is left out of Release."
+        },
+        {
+          "field": "Chart asks: element mark on the dot",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "span.v5-askrow > button.v5-askdot > span.v5-dot > svg",
+          "flags": [],
+          "note": "×5."
+        },
+        {
+          "field": "Chart asks: function name under the dot",
+          "vars": [
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "span.v5-rxg > span.v5-askrow > button.v5-askdot > small~8/400/uc",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "×5. The census split off the word Mind. Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Read count line",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.v5-hub > div.v5-readline > span~12/400",
+          "flags": [],
+          "note": "\"{done} of {n} read\" and \"{m} min left\" or \"All read\" (V5Views.jsx:105). App state, not chart data."
+        },
+        {
+          "field": "Circle tile: headline",
+          "vars": [
+            {
+              "var": "tpl_type · circle",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10,
+              "when": "fills {Fuel} in the plural, or {Bond}"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills {El}"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.v5-hub > div.v5-bento > button.v5-bt.wide.v5-circle > b.v5-cl.sm",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "The form head, or the form balanced on a Balanced chart. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Circle tile: plates",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "button.v5-bt.wide.v5-circle > span.v5-cir > span.cp > img~16/400",
+          "flags": [],
+          "note": "The two Fuel stems (none on a Balanced chart), the Bond stem and the reader's own stem as Mirror."
+        },
+        {
+          "field": "Circle tile: names under the plates",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.v5-bento > button.v5-bt.wide.v5-circle > span.v5-cir > em~14/600",
+          "flags": [],
+          "note": "Fuel and Mirror in the plural with \"The\" cut, built in code (V5Views.jsx:143 to 145). The names of other stems come from STEM_CARD_DATA[stem].identity.archetypeName."
+        },
+        {
+          "field": "Circle tile: foot question",
+          "vars": [
+            {
+              "var": "tpl_type · circle",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.v5-hub > div.v5-bento > button.v5-bt.wide.v5-circle > span.v5-ft",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form cta. One line for every reader. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Words note: condition chip",
+          "vars": [
+            {
+              "var": "CONDITION.term",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.wordsnote > div.wn-chips > button.role-pill.cond",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        },
+        {
+          "field": "Words note: condition mark",
+          "vars": [
+            {
+              "var": "icon.ic-condition",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.wordsnote > div.wn-chips > button.role-pill.cond > svg",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING",
+          "You are",
+          "Birth chart ›",
+          "YOUR FIVE ENERGIES",
+          "Dominance",
+          "Relations",
+          "Tap to read each energy.",
+          "What does my chart ask for?",
+          "Release",
+          "Keep",
+          "Grow",
+          "Need",
+          "Your circle",
+          "Fuel",
+          "Bond",
+          "Mirror",
+          "Your life, read from your chart",
+          "Domains, Life Chapters, Stars and your Blueprint",
+          "In Guidance",
+          "The words on this page · tap one",
+          "Core",
+          "Seat",
+          "Gate",
+          "Decade",
+          "Star",
+          "All read"
+        ],
+        "icons": [
+          "jny-ico-chev-r",
+          "jny-ico-share",
+          "jny-ar-down",
+          "jny-ar-up",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-01-top-band.png",
+          "/concept-arts/library/g_hero_3.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.daymaster.claims",
+      "name": "Day Master page (the name door): claims",
+      "area": "reading",
+      "kind": "reading",
+      "component": "DayMasterPage",
+      "file": "src/components/journey/MergedViews.jsx",
+      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with ul.dmp-claims (the card Your nature)",
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+          "flags": [],
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+        },
+        {
+          "field": "Nature painting",
+          "vars": [
+            {
+              "var": "image.dm_painting",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.dmp > div.cardstock.dmp-sec > div.dmp-flow > img.dmp-ink.nature",
+          "flags": [],
+          "note": "The second of the three paintings."
+        },
+        {
+          "field": "Inscription",
+          "vars": [
+            {
+              "var": "STEM.inscription",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.dmp > div.cardstock.dmp-sec > div.dmp-flow > p.dmp-ins",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Your nature",
+          "vars": [
+            {
+              "var": "STEM.yourNature_desc",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.dmp > div.cardstock.dmp-sec > div.dmp-flow > p.dmp-body",
+          "flags": [],
+          "note": "STEM_CARD_DATA[stem].yourNature.desc, the baseline of the stem (JourneyStage.jsx:995). The line by condition (STEM_BAND.yourNature_desc) is not read here."
+        },
+        {
+          "field": "As line and contrast line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec > p.dmp-body.dmp-contrast",
+          "flags": [],
+          "note": "Two paragraphs of one class: the row as_line above the list and the row contrast under it."
+        },
+        {
+          "field": "You might notice: three lines",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10,
+              "when": "the first line, the row behaviour"
+            },
+            {
+              "var": "STEM.dm_claims",
+              "axis": "STEM",
+              "count": 10,
+              "when": "the second and third lines, the two claims"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.dmp > div.cardstock.dmp-sec > ul.dmp-claims > li~16/400",
+          "flags": [],
+          "note": "×3 list rows."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · YOUR DAY MASTER",
+          "Your nature",
+          "You might notice",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "data:image/jpeg;base64,/9j/4AA#lwp1du"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.daymaster.edge",
+      "name": "Day Master page (the name door): edge",
+      "area": "reading",
+      "kind": "reading",
+      "component": "DayMasterPage",
+      "file": "src/components/journey/MergedViews.jsx",
+      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-inked with img.dmp-ink.edge",
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+          "flags": [],
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+        },
+        {
+          "field": "How your edge is built",
+          "vars": [
+            {
+              "var": "STEM.dm_mechanism",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-inked > p.dmp-body",
+          "flags": [],
+          "note": "DM_READING[stem].edge (JourneyStage.jsx:995)."
+        },
+        {
+          "field": "Taichi mark inside the line",
+          "vars": [
+            {
+              "var": "icon.inline-yy",
+              "axis": "POLARITY",
+              "count": 2
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-inked > p.dmp-body > span.tai-word > svg.taichi.{pol}",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "Flags: NEW_AXIS: POLARITY: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Edge painting",
+          "vars": [
+            {
+              "var": "image.dm_painting",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-inked > img.dmp-ink.edge",
+          "flags": [],
+          "note": "The third of the three paintings."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · YOUR DAY MASTER",
+          "How your edge is built",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "data:image/jpeg;base64,/9j/4AA#lwp1du"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.daymaster.five",
+      "name": "Day Master page (the name door): five",
+      "area": "reading",
+      "kind": "reading",
+      "component": "DayMasterPage",
+      "file": "src/components/journey/MergedViews.jsx",
+      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-five",
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+          "flags": [],
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+        },
+        {
+          "field": "Lead line: the five elements as one model",
+          "vars": [
+            {
+              "var": "tpl_ladder · model_heading",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-five > p.dmp-lead",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "One line for every reader. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Energy row: ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-fdot > span.v5-dot",
+          "flags": [],
+          "note": "×5 rows, heaviest first, the energy to grow last."
+        },
+        {
+          "field": "Energy row: element mark on the dot",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "button.dmp-face.d > span.dmp-fdot > span.v5-dot > svg",
+          "flags": [],
+          "note": "×5 rows."
+        },
+        {
+          "field": "Energy row: element and its function",
+          "vars": [
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-ftx > span.dmp-ftitle",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "×5 rows. \"{Element}, your {Function}\" written in JSX (MergedViews.jsx:158). Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Energy row: share of the chart",
+          "vars": [
+            {
+              "var": "derived.percent_of_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "button.dmp-face.d > span.dmp-ftx > span.dmp-ftitle > em~14/600",
+          "flags": [],
+          "note": "×5 rows."
+        },
+        {
+          "field": "Energy row: scroll strip painting",
+          "vars": [
+            {
+              "var": "image.scroll_strip",
+              "axis": "STEM_ELEMENT",
+              "count": 50
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-ftx > img.dmp-ink.pair",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "×5 rows. Flags: NEW_AXIS: STEM_ELEMENT: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Energy row: nature line",
+          "vars": [
+            {
+              "var": "tpl_ladder · nature_pair",
+              "axis": "ELEMENT_PAIR_OTHER",
+              "count": 20,
+              "when": "an energy that is not the core, by the core element and this element"
+            },
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10,
+              "when": "the core's own row, self_nature"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-ftx > span.dmp-fd.dmp-r1",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "×5 rows. Flags: NEW_AXIS: ELEMENT_PAIR_OTHER: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Energy row: the function in plain words",
+          "vars": [
+            {
+              "var": "tpl_ladder · function_plain",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-ftx > span.dmp-fd",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "×5 rows. Flags: AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Energy row: In you",
+          "vars": [
+            {
+              "var": "tpl_ladder · in_you",
+              "axis": "FAMILY_VOLUME",
+              "count": 25
+            },
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10,
+              "when": "where the stem has its own row (overrides in_you.<function>.<amount>)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-ftx > span.dmp-fd",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "×5 rows. By the function and the amount of the energy. Flags: NEW_AXIS: FAMILY_VOLUME: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Energy row: You might notice",
+          "vars": [
+            {
+              "var": "tpl_ladder · notice",
+              "axis": "FAMILY_LEVEL_BAND",
+              "count": 15
+            },
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10,
+              "when": "where the stem has its own row (overrides notice.<function>.<band>)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-ftx > span.dmp-fd",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "×5 rows. By the function and the band of the amount, low, mid or high (LADDER_NOTICE_BAND). The first letter is set in capitals in code. Flags: NEW_AXIS: FAMILY_LEVEL_BAND: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_LEVEL_BAND: One of its parts is a computed outcome (LEVEL_BAND)."
+        },
+        {
+          "field": "Energy row: role pill",
+          "vars": [
+            {
+              "var": "code.MergedViews.pillOf",
+              "axis": "POLE",
+              "count": 3
+            },
+            {
+              "var": "icon.ar",
+              "axis": "POLE",
+              "count": 3,
+              "when": "the arrow up or down"
+            },
+            {
+              "var": "icon.ic-condition",
+              "axis": "CONDITION",
+              "count": 3,
+              "when": "the Keep pill of a Balanced chart draws ic-balanced"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "button.dmp-face.d > span.dmp-ftx > span.dmp-fd.dmp-try > span.role-pill.fric",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "×5 rows. Release it, Grow it or Keep (pillOf, MergedViews.jsx:227). Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. NEW_AXIS: POLE: No folder in the station and no name in REA_01. AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        },
+        {
+          "field": "Energy row: try line",
+          "vars": [
+            {
+              "var": "tpl_ladder · try",
+              "axis": "FAMILY_POLE",
+              "count": 15,
+              "when": "by the function and the role"
+            },
+            {
+              "var": "tpl_ladder · try_bridged",
+              "axis": "FAMILY_BRIDGE",
+              "count": 10,
+              "when": "when the amount and the role pull apart"
+            },
+            {
+              "var": "tpl_ladder · bridge",
+              "axis": "BRIDGE",
+              "count": 2,
+              "when": "the bridging line before a bridged step"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-five > button.dmp-face.d > span.dmp-ftx > span.dmp-fd.dmp-try",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "×5 rows. ladderTry (content/ladder.js:323). Flags: NEW_AXIS: FAMILY_POLE: No folder in the station and no name in REA_01. NEW_AXIS: FAMILY_BRIDGE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE). NEW_AXIS: BRIDGE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: BRIDGE: A computed case (ruling 23)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · YOUR DAY MASTER",
+          "Through your five energies",
+          "In you",
+          "You might notice",
+          "Tap to go on",
+          "{Element}, your {Function}"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "data:image/jpeg;base64,/9j/4AA#lwp1du"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.daymaster.head",
+      "name": "Day Master page (the name door): head",
+      "area": "reading",
+      "kind": "reading",
+      "component": "DayMasterPage",
+      "file": "src/components/journey/MergedViews.jsx",
+      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-head",
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+          "flags": [],
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+        },
+        {
+          "field": "Day Master plate",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-head.dmp-sec > img.dmp-plate",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Day Master name",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-head.dmp-sec > h2.dmp-name",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Taichi mark: the yin or yang side",
+          "vars": [
+            {
+              "var": "icon.inline-yy",
+              "axis": "POLARITY",
+              "count": 2
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.dmp > div.cardstock.dmp-head.dmp-sec > span.dmp-lit.dmp-elline > svg.taichi.{pol}.dmp-tai",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "Flags: NEW_AXIS: POLARITY: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Element line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10
+            },
+            {
+              "var": "derived.dm_name",
+              "axis": "STEM",
+              "count": 10,
+              "when": "when the stem has no element line: the stem, its polarity and element in capitals"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-head.dmp-sec > span.dmp-lit.dmp-elline",
+          "flags": [],
+          "note": "The row element_line (MergedViews.jsx:123)."
+        },
+        {
+          "field": "Recognition line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-head.dmp-sec > p.dmp-recog",
+          "flags": [],
+          "note": "The row recognition."
+        },
+        {
+          "field": "Manifesto",
+          "vars": [
+            {
+              "var": "STEM.manifesto",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-head.dmp-sec > p.dmp-mani",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Foot line: what a Day Master is",
+          "vars": [
+            {
+              "var": "tpl_ladder · naming_footnote",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-head.dmp-sec > p.dmp-foot",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "One line for every reader. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · YOUR DAY MASTER",
+          "Your Day Master",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "data:image/jpeg;base64,/9j/4AA#lwp1du"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.daymaster.run",
+      "name": "Day Master page (the name door): run",
+      "area": "reading",
+      "kind": "reading",
+      "component": "DayMasterPage",
+      "file": "src/components/journey/MergedViews.jsx",
+      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with the card How you run (div.dmp-doors with one link)",
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+          "flags": [],
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+        },
+        {
+          "field": "Headline: how you run",
+          "vars": [
+            {
+              "var": "tpl_ladder · condition",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec > p.dmp-ins",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form heading. Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        },
+        {
+          "field": "Body",
+          "vars": [
+            {
+              "var": "tpl_ladder · condition",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec > p.dmp-body",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form body. Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        },
+        {
+          "field": "Try line",
+          "vars": [
+            {
+              "var": "tpl_ladder · condition",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec > p.dmp-body.dmp-try",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form try, after the fixed words \"Try this:\". Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · YOUR DAY MASTER",
+          "How you run",
+          "How am I running?",
+          "Tap to go on",
+          "Try this:"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "data:image/jpeg;base64,/9j/4AA#lwp1du"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.daymaster.sign",
+      "name": "Day Master page (the name door): sign",
+      "area": "reading",
+      "kind": "reading",
+      "component": "DayMasterPage",
+      "file": "src/components/journey/MergedViews.jsx",
+      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-signcard",
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+          "flags": [],
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+        },
+        {
+          "field": "Sign painting",
+          "vars": [
+            {
+              "var": "image.dm_painting",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-inked > img.dmp-ink.sign",
+          "flags": [],
+          "note": "The first of the three paintings (dmArt(stem, 1))."
+        },
+        {
+          "field": "Core energy: ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.dmp > div.cardstock.dmp-sec.dmp-inked > span.dmp-coresign > span.v5-dot",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Core energy: element mark on the dot",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.cardstock.dmp-sec.dmp-inked > span.dmp-coresign > span.v5-dot > svg",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Core energy kicker",
+          "vars": [
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.dmp > div.cardstock.dmp-sec.dmp-inked > span.dmp-coresign > span.mg-sk",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "note": "The element name, then the fixed words \"· your core energy\". Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Headline: what the core element is",
+          "vars": [
+            {
+              "var": "tpl_ladder · element_heading",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-inked > p.dmp-ins",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "The sign: overview",
+          "vars": [
+            {
+              "var": "STEM.dm_overview",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-inked > p.dmp-body",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Taichi mark inside the overview",
+          "vars": [
+            {
+              "var": "icon.inline-yy",
+              "axis": "POLARITY",
+              "count": 2
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-inked > p.dmp-body > span.tai-word > svg.taichi.{pol}",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "WithTaichi sets the mark before each word Yin or Yang in the text. Flags: NEW_AXIS: POLARITY: No folder in the station and no name in REA_01."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · YOUR DAY MASTER",
+          "The sign",
+          "Tap to go on",
+          "· your core energy"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "data:image/jpeg;base64,/9j/4AA#lwp1du"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "reading.daymaster.type",
+      "name": "Day Master page (the name door): type",
+      "area": "reading",
+      "kind": "reading",
+      "component": "DayMasterPage",
+      "file": "src/components/journey/MergedViews.jsx",
+      "reach": "the name on the catalogue (.v5-iddoor), then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with div.dmp-typecard",
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Page ground: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+          "flags": [],
+          "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+        },
+        {
+          "field": "Type card: stage painting",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-typecard > img.dmp-tstage",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Type label",
+          "vars": [
+            {
+              "var": "tpl_type · name",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10,
+              "when": "fills {Archetype}"
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {Fn}"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-typecard > span.mg-lab",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "After the fixed words \"Your type ·\". Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Mode line",
+          "vars": [
+            {
+              "var": "tpl_ladder · mode_plain",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-typecard > p.dmp-ins",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Need line",
+          "vars": [
+            {
+              "var": "tpl_ladder · need_pattern",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {Mode}"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills {El}"
+            },
+            {
+              "var": "tpl_ladder · need_phrase",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {phrase}"
+            },
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10,
+              "when": "fills {phrase} where the stem has its own row"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-typecard > p.dmp-body",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "Not drawn on a Balanced chart. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Type line (a Balanced chart)",
+          "vars": [
+            {
+              "var": "tpl_type · pattern",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {Fn}"
+            },
+            {
+              "var": "tpl_type · mode",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {mode}"
+            },
+            {
+              "var": "tpl_type · needs",
+              "axis": "NEED_STATE",
+              "count": 7,
+              "when": "fills {needs}, the form balanced"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-typecard > p.ty-line.dmp-tline",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Drawn in place of the need line, the step and the circle when the chart has no need (MergedViews.jsx:191). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. NEW_AXIS: NEED_STATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: NEED_STATE: A computed state (ruling 23)."
+        },
+        {
+          "field": "Start here: the step",
+          "vars": [
+            {
+              "var": "tpl_ladder · try",
+              "axis": "FAMILY_POLE",
+              "count": 15,
+              "when": "the step to grow the function of the needed energy"
+            },
+            {
+              "var": "tpl_ladder · try_bridged",
+              "axis": "FAMILY_BRIDGE",
+              "count": 10,
+              "when": "when the needed energy is already abundant or dominant"
+            },
+            {
+              "var": "tpl_ladder · bridge",
+              "axis": "BRIDGE",
+              "count": 2,
+              "when": "the bridging line before a bridged step"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-typecard > p.dmp-body.dmp-try",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Not drawn on a Balanced chart. Flags: NEW_AXIS: FAMILY_POLE: No folder in the station and no name in REA_01. NEW_AXIS: FAMILY_BRIDGE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE). NEW_AXIS: BRIDGE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: BRIDGE: A computed case (ruling 23)."
+        },
+        {
+          "field": "Circle: plates of the Day Masters who carry the needed energy",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.cardstock.dmp-sec.dmp-typecard > p.dmp-body.dmp-circ > span.dmp-cp > img~16/400",
+          "flags": [],
+          "note": "Two plates. Not drawn on a Balanced chart."
+        },
+        {
+          "field": "Circle line",
+          "vars": [
+            {
+              "var": "tpl_type · circle",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10,
+              "when": "fills {Fuel} in the plural"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills {El}"
+            },
+            {
+              "var": "tpl_ladder · circle_close",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "the closing question"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.dmp > div.cardstock.dmp-sec.dmp-typecard > p.dmp-body.dmp-circ > span~16/400",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "The form head. Not drawn on a Balanced chart. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Door: who completes your chart",
+          "vars": [
+            {
+              "var": "tpl_type · circle",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.dmp > div.cardstock.dmp-sec.dmp-typecard > div.dmp-doors > button.mg-link",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form cta. One line for every reader. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · YOUR DAY MASTER",
+          "Start here",
+          "Replay your first reading",
+          "The end of this section",
+          "Your type ·"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ar-up",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "data:image/jpeg;base64,/9j/4AA#lwp1du"
+        ],
         "marks": []
       }
     }

@@ -6,10 +6,6 @@ need('derived.reader_progress', 'derived', 'Reader progress: page k of n and the
      C('components/journey/V5Reader.jsx', 'LeafReader'),
      'V5Reader.jsx:141 draws one dot a page, line 142 prints `${cur + 1} of ${n} · ${min} min`. n is the count of pages the reading laid out for this chart and tier, min comes from the count of characters (minutesOf).',
      notes='Worked out on the page, never written.')
-need('code.archetypeSchema.ELEMENTS', 'text.vocab', 'Name of an element (Wood, Fire, Earth, Metal, Water)', 'ELEMENT', 5,
-     C('contract/archetypeSchema.js', 'ELEMENTS'),
-     'contract/archetypeSchema.js:52 ELEMENTS and engine/almanac/index.js:28 ELEMENTS hold the five names. BlueprintFigures.jsx:23 NAME prints them under the share figure. The chart carries the same words as chart.elements keys.',
-     notes='Five words. The same list is spelled in several files (BlueprintFigures.jsx NAME, depthResolve.js STEM_EL).')
 need('code.positions.DOMAIN_TAXONOMY', 'text.vocab', 'Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth)', 'DOMAIN', 8,
      C('content/positions.js', 'DOMAIN_TAXONOMY'),
      'content/positions.js:32 DOMAIN_TAXONOMY and engine/almanac/index.js:29 DOMAINS hold the eight names. A domain page prints page.domain, which is one of them (domainsResolve.js resolveDomains).')

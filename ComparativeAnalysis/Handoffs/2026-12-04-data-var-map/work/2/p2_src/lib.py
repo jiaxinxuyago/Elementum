@@ -15,6 +15,13 @@ _b = json.load(open(os.path.join(W, 'base', 'variables.json')))
 BASE = {v['id']: v for v in _b['variables']}
 AXES = {a['id']: a for a in json.load(open(os.path.join(W, 'base', 'axes.json')))['axes']}
 NEEDED = {}
+OTHERS = {}
+for _n in (1, 3, 4):
+    _f = os.path.join(W, 'vars_needed_%d.json' % _n)
+    if os.path.exists(_f):
+        try:
+            for _v in json.load(open(_f))['variables']: OTHERS[_v['id']] = _v
+        except Exception as e: print('could not read', _f, e)
 OUT = {}      # page id -> record
 TRACE = []
 TIER_ORDER = ['free', 'seeker', 'advisor']
@@ -37,7 +44,7 @@ def need(id, type, name, axis, count, source, proof, forms=1, form_axis=None, al
     return id
 
 def var(id):
-    return BASE.get(id) or NEEDED.get(id)
+    return BASE.get(id) or NEEDED.get(id) or OTHERS.get(id)
 
 def V(id, when=None, axis=None, count=None):
     v = var(id)
@@ -83,8 +90,27 @@ def chrome_rules(r):
     if 'span.readcirc' in t: return ('fixed', 'icons')
     return None
 
-def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=None, chrome=True, notes=None, fixed_note=None):
+def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=None, chrome=True, notes=None, fixed_note=None, rules=None, keep=()):
     p1 = PAGES1[id]; raw = RAW.get(id, {})
+    import copy
+    fields = [copy.deepcopy(f) for f in fields]; fixed = list(fixed)
+    if rules:
+        taken = set(o for f in fields for o in f['ords']) | set(fixed)
+        byname = {f['field']: f for f in fields}
+        for o in sorted(raw):
+            if o in taken: continue
+            r = raw[o]
+            for rule in rules:
+                rx, target = rule[0], rule[1]; pred = rule[2] if len(rule) > 2 else None
+                if not re.search(rx, r['sel']): continue
+                if pred and not pred(r): continue
+                if target == 'fixed': fixed.append(o)
+                elif target is None: pass
+                else:
+                    if target not in byname: raise SystemExit('%s: rule names no field: %s' % (id, target))
+                    byname[target]['ords'].append(o)
+                break
+        fields = [f for f in fields if f['ords'] or f['field'] in keep]
     assigned = {}
     for f in fields:
         for o in f['ords']:
@@ -124,7 +150,9 @@ def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=No
             vals = r.get('labels') or r.get('patterns') or r['samples']
             if r['kind'] == 'mark': vals = [r['field']]
             if r['kind'] == 'image': vals = [('ground plate (inline jpeg)' if str(x).startswith('data:') else x) for x in vals]
-            for x in vals: add(a[1], x)
+            for x in vals:
+                add(a[1], x)
+                if isinstance(x, str) and x.startswith('YOUR READING · ') and 'button.backrow' in r['sel']: add(a[1], 'GUIDANCE · ' + x[len('YOUR READING · '):])
             TRACE.append({'page': id, 'ord': o, 'to': 'fixed', 'list': a[1]})
         else:
             TRACE.append({'page': id, 'ord': o, 'to': 'field', 'field': a[1]})

@@ -81,7 +81,7 @@ Unordered element pairs: 15 of 15. Relations: 5 of 5. Ties: 7 of 7. Pair measure
 | ELEMENT_PAIR | 25 | none | not run: the count is read from the station keys or the code table |
 | GOD_POSITION | 70 | none | not run: the count is read from the station keys or the code table |
 | ELEMENT_PAIR_OTHER | 20 | 5 cut: the five same pairs have no relation to name | not run: the count is read from the station keys or the code table |
-| ELEMENT_GOD_POLE | 100 | none | dense run: 100 of 100 cells met (ELEMENT_GOD·POLE, catalyst and friction) |
+| ELEMENT_GOD_DIRECTION | 100 | none | dense run: 100 of 100 cells met (catalyst and friction) |
 | ELEMENT_PAIR_CARRY_STATE | 115 | 85 cut of 200: 35 cells do not exist (unrooted is the core's alone, and wide, missing and spared belong to another element), and the 50 catalyst and friction cells have no reader (journeyData.js stateTurn reads six states) | dense run: 115 of 115 cells met |
 | STEM_ELEMENT | 50 | none | dense run: 50 of 50 cells met |
 | ELEMENT_POLARITY | 10 | none | not run: the count is read from the station keys or the code table |
@@ -111,6 +111,7 @@ Unordered element pairs: 15 of 15. Relations: 5 of 5. Ties: 7 of 7. Pair measure
 | YEAR_REACTION_FAMILY_STRENGTH | 42 | 2 cut of 44: 羊刃驾杀 needs a strong Day Master and 比劫帮身 a weak one | main and calendar runs: 42 met. The station writes 44 |
 | TURN_KIND_POLE | 9 | none | calendar run: 9 of 9 met |
 | EVENT_KIND_GATE | 24 | none | calendar run: 24 of 24 met as the lead of a day. A month or a year leads with 20 (a repeat scores under the lead line) and lands all 24 |
+| LANDING | 25 | none | calendar run, 20,448 charts over the sixty years 2024 to 2083: a year leads with 21 of the 25 at most (a repeat scores under the lead line), and with 13 to 21 by sign, since each branch has landings another outranks (a Snake year leads with 13). 1,180 sign by landing cells met of 1,500 |
 | PERIOD_LEAD | 37 | a new decade never leads (the birthday mark of the same day comes first), and 文昌, 红鸾 score under the lead line | main and calendar runs: 37 met |
 | FUNCTION_MEASURE | 15 | none | not run: the count is read from the station keys or the code table |
 | DOMAIN_MEASURE | 3 | none | not run: the count is read from the station keys or the code table |
@@ -119,10 +120,6 @@ Unordered element pairs: 15 of 15. Relations: 5 of 5. Ties: 7 of 7. Pair measure
 | PAIR_MEASURE_BAND | 21 | none | main run: 35 of 35 measure by level cells met, so all 21 bands |
 | DOMAIN_MEASURE_BAND | 9 | none | main run: weight met at 1 to 5, how it comes at 1 to 5 and not shown |
 | JIAZI | 60 | 60 cut of 120: a yang stem pairs with a yang branch only | dense run: 60 of 60 met as day, month, year and hour signs. calendar run: the sixty years 2024 to 2083 carry each sign once |
-| JIAZI_LANDING | 1,180 | 320 cut of 1,500 (60 signs by 24 landings and none): a repeat never leads a year, and each branch has landings another outranks (a Snake year leads with 13 of 25) | calendar run, 20,448 charts over the sixty years 2024 to 2083: 1,180 cells met, 13 to 21 a sign |
-| JIAZI_FAMILY_ENERGY_STATE | 1,020 | none | calendar run: 17 cells a sign, 1,020 over the sixty |
-| JIAZI_FAMILY_PERIOD_POLE | 780 | none | calendar run: 13 cells a sign, 780 over the sixty |
-| JIAZI_POLE | 180 | none | calendar run: 3 cells a sign, 180 over the sixty |
 | ELEMENT_PAIR_UNORDERED | 15 | 10 cut of 25: a pair reads the same in either order | main run: 15 of 15 met |
 | COMPAT_ART | 11 | 14 cut of 25: the five same pairs share one painting, and a feeding or checking pair shares one in either order | compatArt run over all 25 ordered pairs: 11 pictures, 11 on disk. main run: 11 met |
 
@@ -170,15 +167,15 @@ The core's own element is met at all five amounts (absent, abundant, dominant, p
 | `tpl_year · lived.animal` | 12 | The lived form of tpl_year · animal. Written for 乙巳: 13 lines the engine can reach and 12 it cannot (in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads) |
 | `tpl_chapters · ENERGY · decade` | 10 | Fourteen forms a cell: lived, coming and early in a and b, now, early.now for a reader under sixteen, late by tense in a and b, late.now, and teen. The ten early.b lines were not met in 51,000 charts: they need two decades that both begin by age 10 and share a |
 | `tpl_chapters · ENERGY · favours` | 10 | Units 70, not 80: no god rules Love and a decade has no gate, so the ten Love lines are written and never met. |
-| `tpl_year · animal` | 8 | Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year) |
+| `tpl_year · animal` | 8 | Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year). The reach differs by sign: 13 to 21 of the 25, and 21 for each of these two |
 | `tpl_chapters · TEMPLATED · land` | 6 | Units as counted: 60 met of 66 written. 24 base lines, 18 early lines for a year lived under sixteen, 12 late lines, and b alternates. Six punish alternates (b and late.b) were not met in 51,000 charts |
 | `tpl_almanac · ENERGY · day` | 4 | The station also writes mind.even and order.even in a and b (4 lines). The engine never reaches them. |
 | `tpl_almanac · ENERGY · month` | 4 | The yin month of a pair reads the b line. The station also writes mind.even and order.even (4 lines), which the engine never reaches |
 | `tpl_chapters · ENERGY · year` | 4 | The second year of a pair reads the b line. The station also writes mind.even and order.even (4 lines), which the engine never reaches |
-| `tpl_year · feel` | 4 | Written for 丙午 and 丁未: 17 lines a sign the engine can reach and 2 a sign it cannot (mind.even, order.even). |
+| `tpl_year · feel` | 4 | Written for 丙午 and 丁未: 17 lines a sign the engine can reach, and 2 a sign that are written and never met (mind.even, order.even). |
 | `tpl_year · makeup` | 4 | Written for 丙午 and 丁未, as tpl_year · feel. |
 | `tpl_year · mantra` | 4 | Written for 丙午 and 丁未, as tpl_year · feel. |
-| `tpl_year · seasons` | 4 | Written for 丙午 and 丁未: 13 lines a sign the engine can reach and 2 a sign it cannot. |
+| `tpl_year · seasons` | 4 | Written for 丙午 and 丁未: 13 lines a sign the engine can reach, and 2 a sign that are written and never met. |
 | `tpl_almanac · TEMPLATED · head` | 3 | Units as counted: 49. Two halves joined by the code. The energy half is keyed by FAMILY_PERIOD_POLE (13 met, 15 written). The lead half is keyed by the lead: 24 landings, 4 marks (5 written), 5 star days, return, turned, Void. A quiet period has no second half |
 | `tpl_almanac · ENERGY · year` | 2 | reader_exists_not_drawn: almanacResolve.js energyLine reads the Life Chapters unit of the same key first (tpl_chapters · ENERGY · year), and that unit is always written. main run: 0 of 42,600 year pages drew this copy. |
 | `tpl_year · lived.feel` | 2 | The lived form of tpl_year · feel. Written for 乙巳. |
@@ -201,4 +198,4 @@ The core's own element is met at all five amounts (absent, abundant, dominant, p
 - One structure state the code allows was not met in 337,129 charts (a Horizon structure, formed, nothing against it, no helper named). It reads a note that is written.
 - The 23 units marked not met in 51,000 charts (ten early.b decade lines, six punish alternates of the year landing, one ground alternate, and the like) could be met by a rare chart. They are counted out of the units and named in the notes.
 - The sentence counts of the measure facts (142 for a day, 53 for a pair) are the audit's. They carry COUNT_UNPROVEN.
-- The grain of the Free portrait of a day and of a month (UX7 A) is not ruled. The 34 units each are a proposal and carry COUNT_UNPROVEN.
+- The grain of the Free portrait of a day and of a month (UX7 A) is the director's proposal (ruling 30): 34 units each, for the owner to confirm.

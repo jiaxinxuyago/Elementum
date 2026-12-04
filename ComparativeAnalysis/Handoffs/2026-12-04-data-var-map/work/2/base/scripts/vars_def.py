@@ -12,8 +12,8 @@ REG = {
  'CONDITION.run_short': (R_, 'Run line, short', 'CONDITION', 1, None, 1, None, 0, ''),
  'CONDITION.run_headline': (TP, 'Run headline', 'CONDITION', 1, None, 1, None, 0, ''),
  'CONDITION.appr_tail': (R_, 'Remedy tail line', 'REMEDY', 1, None, 1, None, 0, ''),
- 'ELEMENT_GOD.adj_chips': (V, 'Three trait chips of a god', 'ELEMENT_GOD_POLE', 3, 'PART', 1, None, 0, 'Three chips for the energy to grow and three for the energy to release, in each of the 50 files.'),
- 'ELEMENT_GOD.fn_reading': (R_, 'Function reading of a god (define line and the three-angle ledger)', 'ELEMENT_GOD_POLE', 13, 'PART', 1, None, 0, 'Thirteen lines a cell: one define line, and three ledger rows of a word and three angles (drive, cost to self, cost to others).'),
+ 'ELEMENT_GOD.adj_chips': (V, 'Three trait chips of a god', 'ELEMENT_GOD_DIRECTION', 3, 'PART', 1, None, 0, 'Three chips for the energy to grow and three for the energy to release, in each of the 50 files.'),
+ 'ELEMENT_GOD.fn_reading': (R_, 'Function reading of a god (define line and the three-angle ledger)', 'ELEMENT_GOD_DIRECTION', 13, 'PART', 1, None, 0, 'Thirteen lines a cell: one define line, and three ledger rows of a word and three angles (drive, cost to self, cost to others).'),
  'ELEMENT_GOD.edge': (R_, 'The edge of a god (lead, three parts of life, measure)', 'ELEMENT_GOD', 5, 'PART', 1, None, 0, 'Five lines a cell: the lead, three part-of-life lines, the measure line.'),
  'ELEMENT_PAIR.mechanism': (R_, 'How the energy acts on the Day Master (mechanism)', 'ELEMENT_PAIR', 4, 'PART', 1, None, 0, 'Four lines a pair: the classical line in Chinese, the base line, the turn for an energy to grow, the turn for an energy to release.'),
  'ELEMENT_PAIR.function': (R_, 'What the energy is for (function definition and advice)', 'ELEMENT_PAIR', 7, 'PART', 1, None, 0, 'Seven lines a pair: the function name, and a definition and an advice line for grow, release and keep.'),
@@ -101,18 +101,18 @@ UNIT = {
  'tpl_stars|STAR · reading': (R_, 'Star reading at a gate', 'STAR_GATE', 3, 'TENSE', 1, 172, 18, 'Units 172 met of 190 written. The 18 hour.lived lines are never read: the Hour Gate has no end. A Year Gate line is never coming.'),
  'tpl_stars|TEMPLATED · star_void': (R_, 'Empty Seat note beside a star', 'STAR_KIND', 2, 'TENSE', 1, 6, 0, 'Units 6: a note for a helping and a testing star and for the reader\'s own Empty Seat, each now and lived.'),
  # the year reading (REA_20). A line keyed by a year sign is needed once a year: two signs are on the page (the year in progress and the year after) and one in its lived form
- 'tpl_year|animal': (R_, 'Year animal reading', 'JIAZI_LANDING', 1, None, 1, None, 8, 'Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year).'),
- 'tpl_year|lived.animal': (R_, 'Year animal reading, lived form', 'JIAZI_LANDING', 1, None, 1, None, 12, 'The lived form of tpl_year · animal. Written for 乙巳: 13 lines the engine can reach and 12 it cannot (in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads).'),
- 'tpl_year|feel': (R_, 'How the year feels', 'JIAZI_FAMILY_ENERGY_STATE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未: 17 lines a sign the engine can reach and 2 a sign it cannot (mind.even, order.even).'),
- 'tpl_year|makeup': (TP, 'The year against your makeup', 'JIAZI_FAMILY_ENERGY_STATE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未, as tpl_year · feel.'),
- 'tpl_year|mantra': (R_, 'Year mantra', 'JIAZI_FAMILY_ENERGY_STATE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未, as tpl_year · feel.'),
- 'tpl_year|lived.feel': (R_, 'How the year felt, lived form', 'JIAZI_FAMILY_ENERGY_STATE', 1, None, 1, None, 2, 'The lived form of tpl_year · feel. Written for 乙巳.'),
- 'tpl_year|lived.makeup': (TP, 'The year against your makeup, lived form', 'JIAZI_FAMILY_ENERGY_STATE', 1, None, 1, None, 2, 'The lived form of tpl_year · makeup. Written for 乙巳.'),
- 'tpl_year|lived.mantra': (R_, 'Year mantra, lived form', 'JIAZI_FAMILY_ENERGY_STATE', 1, None, 1, None, 2, 'The lived form of tpl_year · mantra. Written for 乙巳.'),
- 'tpl_year|seasons': (R_, 'The seasons of the year', 'JIAZI_FAMILY_PERIOD_POLE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未: 13 lines a sign the engine can reach and 2 a sign it cannot.'),
- 'tpl_year|lived.seasons': (R_, 'The seasons of the year, lived form', 'JIAZI_FAMILY_PERIOD_POLE', 1, None, 1, None, 2, 'The lived form of tpl_year · seasons. Written for 乙巳.'),
- 'tpl_year|closing': (R_, 'Year closing line', 'JIAZI_POLE', 1, None, 1, None, 0, 'Written for 丙午 and 丁未.'),
- 'tpl_year|lived.closing': (R_, 'Year closing line, lived form', 'JIAZI_POLE', 1, None, 1, None, 0, 'The lived form of tpl_year · closing. Written for 乙巳.'),
+ 'tpl_year|animal': (R_, 'Year animal reading', 'LANDING', 1, None, 1, None, 8, 'Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year). The reach differs by sign: 13 to 21 of the 25, and 21 for each of these two.'),
+ 'tpl_year|lived.animal': (R_, 'Year animal reading, lived form', 'LANDING', 1, None, 1, None, 12, 'The lived form of tpl_year · animal. Written for 乙巳: 13 lines the engine can reach and 12 it cannot (in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads).'),
+ 'tpl_year|feel': (R_, 'How the year feels', 'FAMILY_ENERGY_STATE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未: 17 lines a sign the engine can reach, and 2 a sign that are written and never met (mind.even, order.even).'),
+ 'tpl_year|makeup': (TP, 'The year against your makeup', 'FAMILY_ENERGY_STATE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未, as tpl_year · feel.'),
+ 'tpl_year|mantra': (R_, 'Year mantra', 'FAMILY_ENERGY_STATE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未, as tpl_year · feel.'),
+ 'tpl_year|lived.feel': (R_, 'How the year felt, lived form', 'FAMILY_ENERGY_STATE', 1, None, 1, None, 2, 'The lived form of tpl_year · feel. Written for 乙巳.'),
+ 'tpl_year|lived.makeup': (TP, 'The year against your makeup, lived form', 'FAMILY_ENERGY_STATE', 1, None, 1, None, 2, 'The lived form of tpl_year · makeup. Written for 乙巳.'),
+ 'tpl_year|lived.mantra': (R_, 'Year mantra, lived form', 'FAMILY_ENERGY_STATE', 1, None, 1, None, 2, 'The lived form of tpl_year · mantra. Written for 乙巳.'),
+ 'tpl_year|seasons': (R_, 'The seasons of the year', 'FAMILY_PERIOD_POLE', 1, None, 1, None, 4, 'Written for 丙午 and 丁未: 13 lines a sign the engine can reach, and 2 a sign that are written and never met.'),
+ 'tpl_year|lived.seasons': (R_, 'The seasons of the year, lived form', 'FAMILY_PERIOD_POLE', 1, None, 1, None, 2, 'The lived form of tpl_year · seasons. Written for 乙巳.'),
+ 'tpl_year|closing': (R_, 'Year closing line', 'POLE', 1, None, 1, None, 0, 'Written for 丙午 and 丁未.'),
+ 'tpl_year|lived.closing': (R_, 'Year closing line, lived form', 'POLE', 1, None, 1, None, 0, 'The lived form of tpl_year · closing. Written for 乙巳.'),
  'tpl_year|tease': (T, 'Year teaser for the next tier', 'JIAZI', 2, 'TIER', 1, None, 0, 'Two forms: the teaser shown to Free for Seeker and the one shown to Seeker for Advisor. Written for 丙午 and 丁未.'),
  'tpl_year|title.animal': (V, 'Title of the animal section', 'JIAZI', 1, None, 1, None, 0, 'Written for 乙巳, 丙午 and 丁未.'),
  'tpl_year|world': (R_, 'The world\'s sign for the year, in ten parts', 'WORLD_YEAR', 10, 'WORLD_PART', 1, None, 0, 'Written for 2026 and 2027.'),
@@ -182,3 +182,9 @@ TPL = {
  'tpl_relation_row|pattern': (TP, 'Relation sentence (an element is your function)', 'TEMPLATED', 1, None, 1, None, 0, ''),
  'tpl_cycle_line|relation_labels': (V, 'Relation label (what an element is to you)', 'FAMILY', 1, None, 1, None, 0, ''),
 }
+
+# PER: the variables written again for each year sign (ruling 26). key -> the signs written today
+PER = {k: ['丙午', '丁未'] for k in ['tpl_year|animal', 'tpl_year|feel', 'tpl_year|makeup', 'tpl_year|mantra', 'tpl_year|seasons', 'tpl_year|closing']}
+PER.update({k: ['乙巳'] for k in ['tpl_year|lived.animal', 'tpl_year|lived.feel', 'tpl_year|lived.makeup', 'tpl_year|lived.mantra', 'tpl_year|lived.seasons', 'tpl_year|lived.closing']})
+# keyed by a calendar class alone: the axis stays the calendar class, one member is due a year (rulings 24 and 26)
+CAL_ALONE = {'tpl_year|tease': 'ruling 24', 'tpl_year|title.animal': 'ruling 24', 'tpl_year|world': 'ruling 24', 'tpl_year|lived.world': 'ruling 24', 'tpl_year|worldname': 'ruling 24', 'tpl_year|lived.worldname': 'ruling 24'}

@@ -24,31 +24,6 @@
       "proof": "V5Reader.jsx:141 draws one dot a page, line 142 prints `${cur + 1} of ${n} · ${min} min`. n is the count of pages the reading laid out for this chart and tier, min comes from the count of characters (minutesOf)."
     },
     {
-      "id": "code.archetypeSchema.ELEMENTS",
-      "type": "text.vocab",
-      "name": "Name of an element (Wood, Fire, Earth, Metal, Water)",
-      "axis": "ELEMENT",
-      "count": 5,
-      "forms": 1,
-      "form_axis": null,
-      "alternates": 1,
-      "units": 5,
-      "written": 5,
-      "status": "live",
-      "source": {
-        "kind": "code",
-        "path": "contract/archetypeSchema.js",
-        "key": "ELEMENTS"
-      },
-      "pages": [],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {},
-      "notes": "Five words. The same list is spelled in several files (BlueprintFigures.jsx NAME, depthResolve.js STEM_EL).",
-      "proof": "contract/archetypeSchema.js:52 ELEMENTS and engine/almanac/index.js:28 ELEMENTS hold the five names. BlueprintFigures.jsx:23 NAME prints them under the share figure. The chart carries the same words as chart.elements keys."
-    },
-    {
       "id": "code.positions.DOMAIN_TAXONOMY",
       "type": "text.vocab",
       "name": "Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth)",

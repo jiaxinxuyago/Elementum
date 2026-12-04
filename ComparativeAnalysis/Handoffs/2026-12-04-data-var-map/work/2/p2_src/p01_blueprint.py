@@ -23,7 +23,7 @@ page('guidance.blueprint.open', signal=SIG({'selector': 'div.dpp-page.dpp-bpopen
 
 page('guidance.blueprint.structure', signal=SIG({'eyebrow': '1 · Your structure'}), fields=gates('structure', [7], [10, 11, 12, 17, 18, 22, 23, 27, 28], [13, 14, 15, 24, 25]) + [
     F('Hidden stems of the strongest seat', [CHART, DOT, EL], 'derived', [31, 32, 33], locked_for=ADV, singleton=True, note='The one to three stems hidden in the month branch, each with its ink dot. The one that names the structure stays lit (BlueprintFigures.jsx:109 to 113).'),
-    F('Why this structure', ['tpl_depth · TEMPLATED · structure_rule', PERSONA, V('code.archetypeSchema.ELEMENTS', when='fills the slot {element}')], 'text.template', [35], locked_for=ADV,
+    F('Why this structure', ['tpl_depth · TEMPLATED · structure_rule', PERSONA, V('code.journeyData.EL_NAME', when='fills the slot {element}')], 'text.template', [35], locked_for=ADV,
       note='s.rule: the unit "structure_rule.{how}" filled with {element}, {count}, {god} and {holder} (depthResolve.js:334). how is one of nine rules that can name a structure.'),
     F('Structure state', ['code.depthResolve.statusLabel', 'tpl_depth · STRUCTURE · status'], 'text.reading', [36], locked_for=ADV,
       note='One paragraph: the status word in bold, then the state note keyed by structure, status, breaker and the path that formed it (depthResolve.js:247 to 262, DepthViews.jsx:504).'),
@@ -34,9 +34,9 @@ page('guidance.blueprint.structure', signal=SIG({'eyebrow': '1 · Your structure
 page('guidance.blueprint.runs', signal=SIG({'eyebrow': '2 · What your chart runs on and lacks'}), fields=[
     F('Share figure: five ink dots sized by share', ['metric.element_share.percent', DOT, EL, FIG], 'metric', [7, 8, 9], locked_for=ADV, singleton=True,
       note='ShareFigure (BlueprintFigures.jsx:118): the five element dots, each sized by its percent of the chart. The one or two leading elements are lit (B.fig.top).'),
-    F('Share figure: percent of each element', ['metric.element_share.percent'], 'metric', [10], locked_for=ADV, singleton=True, note='×5. The same shares the dominance wheel shows (bpShares, JourneyStage.jsx:585).'),
-    F('Share figure: element names', ['code.archetypeSchema.ELEMENTS'], 'text.vocab', [11], locked_for=ADV, note='All five names, always in the order wood, fire, earth, metal, water (BlueprintFigures.jsx:22 and 23).'),
-    F('Strongest energies line', ['tpl_depth · TEMPLATED · strongest', V('code.archetypeSchema.ELEMENTS', when='fills the slots {a} and {b}')], 'text.template', [13], locked_for=ADV,
+    F('Share figure: percent of each element', ['derived.percent_of_chart', 'metric.element_share.percent'], 'derived', [10], locked_for=ADV, singleton=True, note='×5. The same shares the dominance wheel shows (bpShares, JourneyStage.jsx:585).'),
+    F('Share figure: element names', ['code.journeyData.EL_NAME'], 'text.vocab', [11], locked_for=ADV, note='All five names, always in the order wood, fire, earth, metal, water (BlueprintFigures.jsx:22 and 23).'),
+    F('Strongest energies line', ['tpl_depth · TEMPLATED · strongest', V('code.journeyData.EL_NAME', when='fills the slots {a} and {b}')], 'text.template', [13], locked_for=ADV,
       note='The lead "Strongest." is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:274 to 276), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:61).'),
     F('Missing god: label', ['code.depthResolve.missing_label', PERSONA], 'text.template', [14, 15], locked_for=ADV, note='One label for each god the chart holds no seat of (depthResolve.js:279 to 281). ×0 to several.'),
     F('Missing god: line', ['tpl_depth · GOD · missing'], 'text.reading', [16], locked_for=ADV, note='The unit "GOD {god} · missing" (depthResolve.js:284), under its label.'),
@@ -51,7 +51,7 @@ page('guidance.blueprint.season', signal=SIG({'eyebrow': '2 · What your season 
       note='Two short words under each seal: the rank (first need, second need, third need, need, support) and where the stem shows (on show, inside, hidden deep, not in your chart, not in your known gates). BlueprintFigures.jsx:134 to 149.'),
     F('Season cell name', ['derived.season_cell'], 'derived', [14], locked_for=ADV, singleton=True, note='"{lunar month}{Day Master stem} · 穷通宝鉴", for example 八月乙 (DepthViews.jsx:496). The second half is a label.'),
     F('Season reading', ['tpl_depth · SEASON · reading'], 'text.reading', [20], locked_for=ADV, note='The unit "SEASON {stem}.{month branch} · reading" (depthResolve.js:285). All 120 cells are written and reached.'),
-    F('Season and structure bridge line', ['tpl_depth · TEMPLATED · bridge', V('code.archetypeSchema.ELEMENTS', when='fills the slot {element}')], 'text.template', [21], locked_for=ADV,
+    F('Season and structure bridge line', ['tpl_depth · TEMPLATED · bridge', V('code.journeyData.EL_NAME', when='fills the slot {element}')], 'text.template', [21], locked_for=ADV,
       note='Drawn only when the season warns against the god the structure is built on (depthResolve.js:288 to 289). One unit, bridge.season_structure, with the slot {element}.'),
     F('Season need: label', ['code.depthResolve.need_label', PERSONA, V(CHART, when='the stem the season asks for')], 'text.template', [13], locked_for=ADV, note='One label for each stem the season asks for that the chart holds (depthResolve.js:290). ×0 to 5.'),
     F('Season need: line', ['tpl_depth · GOD · season_need'], 'text.reading', [19], locked_for=ADV, note='The unit "GOD {god} · season_need.{shown|rooted|hidden}" (depthResolve.js:291).'),

@@ -101,6 +101,7 @@
       "fixed": {
         "labels": [
           "YOUR READING · ENERGY BLUEPRINT",
+          "GUIDANCE · ENERGY BLUEPRINT",
           "Your energy blueprint",
           "Your structure",
           "What your chart runs on and lacks",
@@ -391,6 +392,7 @@
       "fixed": {
         "labels": [
           "YOUR READING · ENERGY BLUEPRINT",
+          "GUIDANCE · ENERGY BLUEPRINT",
           "4 · Pairings and clashes",
           "?",
           "Hour",
@@ -490,12 +492,17 @@
           "field": "Share figure: percent of each element",
           "vars": [
             {
+              "var": "derived.percent_of_chart",
+              "axis": "NONE",
+              "count": 0
+            },
+            {
               "var": "metric.element_share.percent",
               "axis": "ELEMENT",
               "count": 5
             }
           ],
-          "type": "metric",
+          "type": "derived",
           "from": "advisor",
           "locked_for": [
             "free",
@@ -510,7 +517,7 @@
           "field": "Share figure: element names",
           "vars": [
             {
-              "var": "code.archetypeSchema.ELEMENTS",
+              "var": "code.journeyData.EL_NAME",
               "axis": "ELEMENT",
               "count": 5
             }
@@ -526,7 +533,7 @@
           "flags": [
             "NOT_IN_STATION"
           ],
-          "note": "All five names, always in the order wood, fire, earth, metal, water (BlueprintFigures.jsx:22 and 23)."
+          "note": "All five names, always in the order wood, fire, earth, metal, water (BlueprintFigures.jsx:22 and 23). NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
         },
         {
           "field": "Strongest energies line",
@@ -537,7 +544,7 @@
               "count": 1
             },
             {
-              "var": "code.archetypeSchema.ELEMENTS",
+              "var": "code.journeyData.EL_NAME",
               "axis": "ELEMENT",
               "count": 5,
               "when": "fills the slots {a} and {b}"
@@ -555,7 +562,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "The lead \"Strongest.\" is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:274 to 276), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:61). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "The lead \"Strongest.\" is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:274 to 276), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:61). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
         },
         {
           "field": "Missing god: label",
@@ -610,6 +617,7 @@
       "fixed": {
         "labels": [
           "YOUR READING · ENERGY BLUEPRINT",
+          "GUIDANCE · ENERGY BLUEPRINT",
           "2 · What your chart runs on and lacks",
           "Missing.",
           "Tap to go on",
@@ -861,7 +869,7 @@
               "count": 1
             },
             {
-              "var": "code.archetypeSchema.ELEMENTS",
+              "var": "code.journeyData.EL_NAME",
               "axis": "ELEMENT",
               "count": 5,
               "when": "fills the slot {element}"
@@ -879,7 +887,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "Drawn only when the season warns against the god the structure is built on (depthResolve.js:288 to 289). One unit, bridge.season_structure, with the slot {element}. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "Drawn only when the season warns against the god the structure is built on (depthResolve.js:288 to 289). One unit, bridge.season_structure, with the slot {element}. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
         },
         {
           "field": "Season need: line",
@@ -938,6 +946,7 @@
       "fixed": {
         "labels": [
           "YOUR READING · ENERGY BLUEPRINT",
+          "GUIDANCE · ENERGY BLUEPRINT",
           "2 · What your season asks",
           "your birth month asks for",
           "Your season · 调候.",
@@ -1108,6 +1117,7 @@
       "fixed": {
         "labels": [
           "YOUR READING · ENERGY BLUEPRINT",
+          "GUIDANCE · ENERGY BLUEPRINT",
           "3 · Seen",
           "Year",
           "Month",
@@ -1278,7 +1288,7 @@
               "when": "fills the slot for a persona"
             },
             {
-              "var": "code.archetypeSchema.ELEMENTS",
+              "var": "code.journeyData.EL_NAME",
               "axis": "ELEMENT",
               "count": 5,
               "when": "fills the slot {element}"
@@ -1297,7 +1307,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "s.rule: the unit \"structure_rule.{how}\" filled with {element}, {count}, {god} and {holder} (depthResolve.js:334). how is one of nine rules that can name a structure. NEW_AXIS: STRUCTURE_RULE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created. SPECIAL_FAMILY: STRUCTURE_RULE: A computed outcome of the structure rule."
+          "note": "s.rule: the unit \"structure_rule.{how}\" filled with {element}, {count}, {god} and {holder} (depthResolve.js:334). how is one of nine rules that can name a structure. NEW_AXIS: STRUCTURE_RULE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created. SPECIAL_FAMILY: STRUCTURE_RULE: A computed outcome of the structure rule. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
         },
         {
           "field": "Structure state",
@@ -1366,6 +1376,7 @@
       "fixed": {
         "labels": [
           "YOUR READING · ENERGY BLUEPRINT",
+          "GUIDANCE · ENERGY BLUEPRINT",
           "1 · Your structure",
           "Year",
           "Month",
@@ -1562,6 +1573,7 @@
       "fixed": {
         "labels": [
           "YOUR READING · ENERGY BLUEPRINT",
+          "GUIDANCE · ENERGY BLUEPRINT",
           "3 · Unseen",
           "Year",
           "Month",
