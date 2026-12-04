@@ -50,7 +50,7 @@
   },
   {
    "key": "POSITION shishen_day_branch · teaser",
-   "text": "You make a warm table the centre of wherever you live, and anyone gentle who shares it with you feeds you in more ways than one."
+   "text": "You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one."
   },
   {
    "key": "POSITION zhengcai_day_branch · turn_catalyst",
@@ -206,7 +206,7 @@
   },
   {
    "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour.coming",
-   "text": "In your Late Chapter, you watch one story gather weight from your first home through work and the life you make to the people after you."
+   "text": "You watch one story gather weight in your Late Chapter, from your first home through work and the life you make to the people after you."
   },
   {
    "key": "TEMPLATED tpl_depth · bond.harm.year_day",
@@ -214,7 +214,7 @@
   },
   {
    "key": "TEMPLATED tpl_depth · bond.harm.year_day.coming",
-   "text": "In your Home Chapter, you settle an old irritation from your first home one small argument at a time, whenever it follows you into the life you make."
+   "text": "Once your Home Chapter opens, you settle an old irritation from your first home one small argument at a time, whenever it follows you into the life you make."
   },
   {
    "key": "TEMPLATED tpl_depth · bond.harm.year_day.lived",
@@ -230,7 +230,7 @@
   },
   {
    "key": "TEMPLATED tpl_depth · bond.punish.day_hour.coming",
-   "text": "In your Late Chapter, you meet the same argument again and again with those who follow you, and break the loop by changing your own rule first."
+   "text": "Through your Late Chapter, you meet the same argument again and again with those who follow you, and break the loop by changing your own rule first."
   },
   {
    "key": "TEMPLATED tpl_depth · bond.punish.day_hour.lived",
@@ -242,7 +242,7 @@
   },
   {
    "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour.coming",
-   "text": "In your Late Chapter, you see your own struggles show up again in the people after you, and break the habit in yourself before they take it on."
+   "text": "By your Late Chapter, you see your own struggles show up again in the people after you, and break the habit in yourself before they take it on."
   },
   {
    "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour.lived",
@@ -254,7 +254,7 @@
   },
   {
    "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.coming",
-   "text": "In your Home Chapter, you meet the quarrel you grew up around again in your own adult life and end it by changing your part in it."
+   "text": "By your Home Chapter, you meet the quarrel you grew up around again in your own adult life and end it by changing your part in it."
   },
   {
    "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.lived",
@@ -378,7 +378,7 @@
   },
   {
    "key": "POSITION jiecai_hour_branch · domain_readings.Wealth",
-   "text": "You guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. Given from a safe base, your help earns thanks, and given past your limit, it becomes expected."
+   "text": "You guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. Help given from a safe base earns you thanks, and help given past your limit becomes expected."
   },
   {
    "key": "POSITION jiecai_hour_branch · health_line",
@@ -454,7 +454,7 @@
   },
   {
    "key": "POSITION pianyin_hour_branch · health_line",
-   "text": "Your energy follows your stillness. You spend long quiet hours and take a daily walk, and a crowded calendar wears you thin."
+   "text": "Your energy follows your stillness. You spend long still hours and take a daily walk, and a crowded calendar wears you thin."
   },
   {
    "key": "POSITION pianyin_hour_stem · reading",
@@ -498,7 +498,7 @@
   },
   {
    "key": "POSITION qisha_hour_branch · domain_readings.Family",
-   "text": "You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days they feel cherished as well as guarded."
+   "text": "You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open on purpose, and on those days they feel cherished as well as guarded."
   },
   {
    "key": "POSITION qisha_hour_branch · domain_readings.Growth",
@@ -602,7 +602,7 @@
   },
   {
    "key": "POSITION shishen_hour_stem · domain_readings.Career",
-   "text": "At work you lean toward mentoring and finishing what you started, and you choose jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake."
+   "text": "At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake."
   },
   {
    "key": "POSITION shishen_hour_stem · health_line",
@@ -678,7 +678,7 @@
   },
   {
    "key": "POSITION zhengguan_hour_branch · domain_readings.Growth",
-   "text": "You grow by refining rather than reinventing, holding the same values to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows."
+   "text": "You grow by refining rather than reinventing, holding the values you have always held to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows."
   },
   {
    "key": "POSITION zhengguan_hour_stem · reading",
@@ -710,7 +710,7 @@
   },
   {
    "key": "POSITION zhengyin_hour_branch · relations",
-   "text": "The people who look after you are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news."
+   "text": "Your people are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news."
   },
   {
    "key": "POSITION zhengyin_hour_branch · domain_readings.Family",
@@ -822,7 +822,7 @@
   },
   {
    "key": "TEMPLATED tpl_domains · domain_unruled.Mind",
-   "text": "You learn from what is in front of you, the book a friend lends, the course work sets, the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss."
+   "text": "You learn from what is in front of you, the book a friend lends or the course work sets or the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss."
   },
   {
    "key": "TEMPLATED tpl_domains · domain_unruled_headline.Mind",
@@ -1291,6 +1291,418 @@
   {
    "key": "GOD zhengyin · year_domain.Mind",
    "text": "This year you learn most when someone else sets the syllabus, with books, courses and a patient teacher filling your evenings."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.day_hour.coming",
+   "text": "Once your Late Chapter opens, you smooth over a quiet strain between your home life and the younger people you guide, the complaints nobody says out loud."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.month_day.coming",
+   "text": "Once your Home Chapter opens, you notice late evenings and calls on days off wearing at your home life and guard one part of every week from your work."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.month_hour.coming",
+   "text": "Once your Late Chapter opens, you make up in person for the small ways your work rubs at the people after you, a missed evening or a forgotten promise."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.year_hour.coming",
+   "text": "Once your Late Chapter opens, you hear a tone or a rule from your childhood in how you treat anyone you guide, and smooth it over before it grows."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.month_day.coming",
+   "text": "Through your Home Chapter, you hold the people closest to you to the demands you make at work, and learn to leave the job at the door."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.month_hour.coming",
+   "text": "Through your Late Chapter, you pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.year_day.coming",
+   "text": "Through your Home Chapter, you hear old house rules from your childhood in your own voice and rewrite them one at a time as they come back."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.year_hour.coming",
+   "text": "Through your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same pushback until you decide which rules to keep."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.coming",
+   "text": "By your Home Chapter, you take on too much at work and at home and resent it later, catching the habit sooner each time it returns."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.month_hour.coming",
+   "text": "By your Late Chapter, you meet an old working habit a second time, but this time you see it coming and turn it down."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.year_hour.coming",
+   "text": "By your Late Chapter, you see your childhood play out again around anyone young in your care and give the old scene a different ending by recognising it early."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.month_hour.coming",
+   "text": "You carry the drive of your working years into your Late Chapter, with the people you train standing beside you as allies."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_hour.coming",
+   "text": "You add to something your first home started once your Late Chapter opens, with the people after you working beside you."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month_hour.coming",
+   "text": "You carry skills learned in your first home through your career and into your Late Chapter, where the people you train take them forward."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month.coming",
+   "text": "In your Rising Chapter, you start your working life at a run, through doors your family opens for you."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.month_hour.lived",
+   "text": "Into your Late Chapter, you have carried the drive of your working years, with the people you trained standing beside you as allies."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_hour.lived",
+   "text": "Since your Late Chapter opened, you have taken up something your first family started and built on it beside the people after you."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.month_hour.lived",
+   "text": "Through your Late Chapter, you have kept the colleagues and skills of your rising years close to you."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.month_hour.lived",
+   "text": "Since your Late Chapter opened, you have let go of the career your rising years built and turned toward work that fits the life you lead now."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived",
+   "text": "In your Rising Chapter, you have started your working life at a run, through openings your family made for you."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived_past",
+   "text": "You started your working life at a run in your Rising Chapter, through openings your family made for you."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.year_month.lived_past",
+   "text": "Through your Rising Chapter, you kept your first family tied to your working life, taking a trade or a contact or a loyalty from home into every job you held."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.year_month.lived_past",
+   "text": "You answered your family's quiet doubt about the work you chose with results more than with arguments, all through your Rising Chapter."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.month_day.lived_past",
+   "text": "Through your Home Chapter, you changed jobs or moved house whenever your work and your home pulled too hard on the same hours."
+  },
+  {
+   "key": "GOD bijian · missing",
+   "text": "Standing apart from the group is not a reflex of yours. You take on a job alone by choice, and ask for company without feeling smaller for it."
+  },
+  {
+   "key": "GOD jiecai · missing",
+   "text": "Keeping score among friends is not a habit of yours. When a colleague wants the same post, you weigh how much you want it before you decide to race."
+  },
+  {
+   "key": "GOD qisha · missing",
+   "text": "Bracing for a test before it comes is not how you work. You meet hard demands as they arrive and learn your limit in the moment rather than in advance."
+  },
+  {
+   "key": "GOD shangguan · missing",
+   "text": "Talking back does not come to you by reflex. You make your case through what you do more than what you say, and the sharp reply reaches you after the meeting ends."
+  },
+  {
+   "key": "GOD bijian · seen.plain",
+   "text": "At first sight you seem to carry your own weight and ask for little help."
+  },
+  {
+   "key": "GOD qisha · seen.plain",
+   "text": "Under pressure you look tough and hard to rattle, the person people send in when the stakes are high."
+  },
+  {
+   "key": "GOD shishen · seen.plain",
+   "text": "To friends you seem easygoing and warm, the one who cooks for everyone and makes hard work look light."
+  },
+  {
+   "key": "GOD zhengguan · seen.plain",
+   "text": "In public you present as reliable and correct, the one people trust to follow the rules and keep a promise."
+  },
+  {
+   "key": "GOD qisha · seen.inside",
+   "text": "Where nobody sees, you push yourself toward a harder test than anyone sets you."
+  },
+  {
+   "key": "GOD shishen · seen.inside",
+   "text": "Underneath, you want more comfort than you show, good food and an evening with nothing planned."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · seen.close",
+   "text": "What sits inside you save for the few people who know you best."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Health",
+   "text": "Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. You feel it most in the weeks you look after everyone and nobody looks after you."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · reading",
+   "text": "Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. You judge a new place by how kind it is before you ask what it can teach you."
+  },
+  {
+   "key": "POSITION shangguan_month_stem · health_line",
+   "text": "You run on attention like sugar, with highs, dips and cravings. Your energy drops hardest on the evening after a big show, once the house has gone quiet."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Growth",
+   "text": "You grow in sheltered steps, with a teacher or a senior close by each time you move. You take a step once someone you trust has seen you ready for it. The steps you take this way hold, and you rarely have to take one back."
+  },
+  {
+   "key": "POSITION shishen_year_branch · health_line",
+   "text": "A hard week shows first in your appetite, and your meals stop keeping their hours. A full night's sleep puts you right faster than anything else does."
+  },
+  {
+   "key": "POSITION qisha_year_stem · reading",
+   "text": "A demanding home, a tough school or a name you had to defend kept you in public view as a child. You learned early that strength earned respect, and authority came to you sooner than to your friends. That made you hard to push around. The cost is that you size up every new group before you let it near you, and warmth reaches you late."
+  },
+  {
+   "key": "POSITION shangguan_month_branch · reading",
+   "text": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of."
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_readings.Love",
+   "text": "In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest."
+  },
+  {
+   "key": "POSITION piancai_year_stem · domain_readings.Wealth",
+   "text": "Your money comes through open doors rather than vaults, much as your family's money did when you were young. You spend on the next chance before the last one has paid, and you count the people you meet along the way as part of the return."
+  },
+  {
+   "key": "POSITION piancai_year_stem · turn_catalyst",
+   "text": "You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this month and see who you meet on the way."
+  },
+  {
+   "key": "POSITION piancai_year_branch · reading",
+   "text": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work."
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_readings.Wealth",
+   "text": "Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one."
+  },
+  {
+   "key": "POSITION piancai_year_branch · relations",
+   "text": "Whoever raised you showed you how far a family's ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do."
+  },
+  {
+   "key": "POSITION piancai_day_branch · reading",
+   "text": "You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties."
+  },
+  {
+   "key": "POSITION piancai_day_branch · relations",
+   "text": "A partner with reach suits you, someone with plans of their own and friends in other cities. You check each new contact kindly before you rely on it, and you keep the ones who prove themselves."
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_readings.Wealth",
+   "text": "Your money moves through your private life, and your windfalls come through side doors, a plan hatched on holiday or a venture begun at a kitchen table. You agree to a shared plan first and write it down later, if at all, until your affections and your money run together."
+  },
+  {
+   "key": "POSITION qisha_month_branch · health_line",
+   "text": "You hold each deadline in your shoulders until the work is handed in. A long walk on the evening it ends settles you faster than a lie-in."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · reading",
+   "text": "You do what you said you would, on time, and people answer that by giving you more responsibility. Keeping your word is how you know you are a good person, which is why you treat a promise to a friend as seriously as one to a boss. The cost is that a small slip bothers you far longer than it bothers anyone else."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · domain_readings.Mind",
+   "text": "Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. You read the footnote before the chapter and the forum before the manual. You trust an answer more when you found it by a road nobody showed you."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_readings.Career",
+   "text": "At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. Your career grows season by season, a little more each year. You trust your own character over any shortcut, and colleagues learn they can build on it."
+  },
+  {
+   "key": "POSITION shishen_year_branch · relations",
+   "text": "The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others, and the people you feed taste where you come from."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · reading",
+   "text": "You measure yourself against the boldest person around you, wanting to be the one who goes first. Nerve won the most praise in the house you grew up in, and you came to treat each challenge as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_readings.Wealth",
+   "text": "You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays."
+  },
+  {
+   "key": "POSITION bijian_month_branch · teaser",
+   "text": "You run on your own engine, and what you build without rescue holds."
+  },
+  {
+   "key": "POSITION bijian_month_stem · turn_catalyst",
+   "text": "When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion."
+  },
+  {
+   "key": "POSITION bijian_month_stem · relations",
+   "text": "Your people at work are the peers who feel like family, colleagues and classmates who mirror you and sharpen you. They expect from you the effort you expect from them, and while things stay level between you, they stay your allies."
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_readings.Social",
+   "text": "Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · relations",
+   "text": "Your people are teammates, business partners and the friends who lend you a hand when a plan runs short. They share your good years and carry your lean ones with you, and they trust you most when you tell them the odds honestly."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Social",
+   "text": "Your friendships run hot, quick to start and loud while they last. You turn friends into teammates and teammates into friends again, and your warmth stays real throughout. You keep the ones who stay calm when a plan goes wrong."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · turn_friction",
+   "text": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Say no to one request this month and keep it kind."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_readings.Family",
+   "text": "You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives once the terms between you are clear, and you pay for it whenever they are left loose."
+  },
+  {
+   "key": "POSITION piancai_month_stem · teaser",
+   "text": "You find work and money through people, and your circle and your income grow together."
+  },
+  {
+   "key": "POSITION piancai_month_stem · relations",
+   "text": "Your working circle feels like family, and underneath it you carry a lesson from your father's side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_readings.Mind",
+   "text": "You think things through privately and for a long time, taking ideas in from the side. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you."
+  },
+  {
+   "key": "POSITION qisha_year_stem · health_line",
+   "text": "Your body holds tension like an old uniform, worn loyally long after the drill. You shed it best with real exercise and then real rest."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_readings.Social",
+   "text": "You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unopposed you forget how heavy your authority is."
+  },
+  {
+   "key": "POSITION shishen_month_stem · reading",
+   "text": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends."
+  },
+  {
+   "key": "POSITION shishen_month_branch · relations",
+   "text": "You are drawn to fellow makers and colleagues who respect craft and to a mentor who teaches by hand. In time people come to watch you work, and you teach them the way you were taught."
+  },
+  {
+   "key": "POSITION shangguan_year_branch · reading",
+   "text": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you still bristle when anyone calls it that."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · reading",
+   "text": "You picked up your family's habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · teaser",
+   "text": "You learned early what things cost, and it shows in how carefully you build."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · relations",
+   "text": "Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. You learned from them that a plan is a kind of love, and you still trust a careful person over a charming one."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · teaser",
+   "text": "You were sheltered by a principled person, and it shows in how you hold yourself. You seek out a teacher wherever you go."
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_readings.Social",
+   "text": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you."
+  },
+  {
+   "key": "POSITION shangguan_day_branch · relations",
+   "text": "The partner who suits you is hard to intimidate and secretly your favourite audience, someone who chooses the entertainer in you as well as the person. You keep the bond strong for as long as they get the warm side of your wit and the world gets the sharp side."
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_readings.Love",
+   "text": "In love you show care through small daily comforts, the meal kept warm and the evening cleared, wanting warmth given back without anyone keeping score. You wear yourself out on anyone who treats your care like a service they are owed."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · relations",
+   "text": "The right partner for you finds upkeep romantic and gives it back in kind. With someone like that you become the pair other people quietly lean on, and the little time you keep for love alone counts most."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · health_line",
+   "text": "Regular meals and early nights keep your energy steady, and a week without them tires you fast. You sleep best on the days you finish what you planned."
+  },
+  {
+   "key": "POSITION qisha_day_branch · health_line",
+   "text": "You brace your body for every contest and stay braced after it ends. A week with nothing to push against restores you fully."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · shadow_line",
+   "text": "You take the love you are given as a service that will keep coming, and stop noticing what it costs."
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_note.ahead.Career",
+   "text": "From here your work moves with the rest of your life."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Family.lived",
+   "text": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on them."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_climb.Mind.recognition",
+   "text": "You learn by steady absorption, and what you study becomes part of how you think without effort. The learning feels natural to you, which is why you forget how much of it you have, and others notice it before you do. You underrate your own knowledge more than anyone around you does."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_climb.Love.recognition",
+   "text": "You show love by providing, the rent covered and the car serviced before anyone thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. When the accounts fill your evenings, you put romance off before anything else."
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Love.ahead",
+   "text": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who opens doors for you, and you give most to the one who keeps heading somewhere new with you."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Career.recognition",
+   "text": "You are handed the difficult cases in most places you work, before you have asked for them. Having grown up on hard tests, you find that serious work which makes others nervous feels like familiar ground. You rise through the toughest jobs and find easy ones dull within months."
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Career.recognition",
+   "text": "Your best results come from a skill you enjoy, in fields where the hands or the senses know things. The craft itself is the pleasure, which is why you stay with what you already do well and let harder chances pass. You are seldom the loudest on a team, though what you make is what holds up."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · domain_climb.Mind.ahead",
+   "text": "From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and your thinking sharpens for it."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_readings.Wealth",
+   "text": "You grow your money on purpose, a fixed amount put by from every pay packet and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Social",
+   "text": "You draw people quickly, warmly and in numbers. You win a crowd of allies, and only a handful of them hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_readings.Growth",
+   "text": "You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give each programme everything it asks for and leave any that gives nothing back."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_readings.Career",
+   "text": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for."
+  },
+  {
+   "key": "POSITION shishen_year_stem · relations",
+   "text": "The warm older people of your childhood set your idea of care, the ones who praised you, fed you and enjoyed you early on. You repay them by becoming like them. When it is your turn to host the family, you host gladly and in their style."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · health_line",
+   "text": "You settle into routine gladly and quietly rebel against chaos, and irregular days tire you more than long ones. You keep the schedule, and it keeps you."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · health_line",
+   "text": "You pour energy into every contest and notice the tiredness only when it is over. You get it back through walks, unhurried meals and early nights."
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.strained.unchecked",
+   "text": "Pressure comes at you unchecked, and every rivalry becomes a test of nerve. You come out ahead in most of those tests, and each one costs you rest and goodwill you meant for other things."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.none.seal",
+   "text": "Your talent rests on real study, and your sharp voice carries because you know what you are talking about. You say what others keep quiet about, with the knowledge to back it."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.year_hour",
+   "text": "You notice a tone or a rule from your childhood rubbing at how you treat anyone younger you guide, and smooth it over before it grows."
   },
   {
    "key": "TEMPLATED tpl_depth · bond.none_hard.nohour",

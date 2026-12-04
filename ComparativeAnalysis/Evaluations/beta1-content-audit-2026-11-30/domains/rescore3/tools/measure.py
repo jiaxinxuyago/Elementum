@@ -78,8 +78,9 @@ rest = {s: v for s, v in rest.items() if v}
 # 5
 BOND = re.compile(r'^TEMPLATED tpl_depth · bond\.\w+\.[a-z_]+\.(lived|coming|lived_past)$')
 def opener(t):
-    m = re.match(r'(In your \w+ Chapter, you|You have|You|By your|Once|Through|From|Across|Whenever|Each|Every|Over|Since|Between|In \w+)', t)
-    return m.group(1) if m else ' '.join(t.split()[:2])
+    m = re.match(r'(In your \w+ Chapter, you|You have|You|By your|Once|Through|Into|From|Across|Whenever|Each|Every|Over|Since|Between|In \w+|What)', t)
+    if not m: return ' '.join(t.split()[:2])
+    return 'In your … Chapter, you' if m.group(1).startswith('In your') else m.group(1)
 from collections import Counter
 bond_open = {}
 for tense in ('lived', 'coming', 'lived_past'):

@@ -45,7 +45,7 @@ ROWS = [
  N),
 ('QD-002', D+'domain_unruled_headline.Wealth', "Your money follows your goals.", 'Headline for the new line.'),
 ('QD-002', D+'domain_unruled.Mind',
- "You learn from what is in front of you, the book a friend lends, the course work sets, the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss.",
+ "You learn from what is in front of you, the book a friend lends or the course work sets or the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss.",
  N),
 ('QD-002', D+'domain_unruled_headline.Mind', "Your mind goes where your days point it.", 'Headline for the new line.'),
 ('QD-002', D+'domain_unruled.Growth',

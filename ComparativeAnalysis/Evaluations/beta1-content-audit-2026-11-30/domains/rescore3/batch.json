@@ -109,12 +109,12 @@
  },
  {
   "id": "DR3-013",
-  "item": "1 · a partner or a household as fact",
+  "item": "1 · a partner or a household as fact + 6 · seat cards, one job per field",
   "key": "POSITION shishen_day_branch · teaser",
   "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_day_branch.json",
   "old": "You make a warm table the centre of your home, and anyone gentle who shares it with you feeds you in more ways than one.",
-  "new": "You make a warm table the centre of wherever you live, and anyone gentle who shares it with you feeds you in more ways than one.",
-  "note": "(read) \"the centre of your home\" gave every reader from 18 a home of their own."
+  "new": "You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one.",
+  "note": "(read · read) \"the centre of your home\" gave every reader from 18 a home of their own. After item 1 (\"wherever you live\") it made the Family paragraph's claim; \"your private life\" keeps item 1's fix."
  },
  {
   "id": "DR3-014",
@@ -460,12 +460,12 @@
  },
  {
   "id": "DR3-052",
-  "item": "1 · a partner or a household as fact",
+  "item": "1 · a partner or a household as fact + 5 · Blueprint",
   "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour.coming",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
   "old": "In your Late Chapter, you watch one story gather weight from your first home through work and the home you make to the people after you.",
-  "new": "In your Late Chapter, you watch one story gather weight from your first home through work and the life you make to the people after you.",
-  "note": "(QB-008) \"the home you make\" forecast a home of the reader's own."
+  "new": "You watch one story gather weight in your Late Chapter, from your first home through work and the life you make to the people after you.",
+  "note": "(QB-008 · QB-030) \"the home you make\" forecast a home of the reader's own. QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts. Builds on item 1 (\"the home you make\" out)."
  },
  {
   "id": "DR3-053",
@@ -478,12 +478,12 @@
  },
  {
   "id": "DR3-054",
-  "item": "1 · a partner or a household as fact",
+  "item": "1 · a partner or a household as fact + 5 · Blueprint",
   "key": "TEMPLATED tpl_depth · bond.harm.year_day.coming",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
   "old": "In your Home Chapter, you settle an old irritation from your first home one small argument at a time, when it follows you into a home of your own.",
-  "new": "In your Home Chapter, you settle an old irritation from your first home one small argument at a time, whenever it follows you into the life you make.",
-  "note": "(QB-014) QB-014's fix as filed: \"a home of your own\" forecast a home at 19, and the clause order now reads forwards."
+  "new": "Once your Home Chapter opens, you settle an old irritation from your first home one small argument at a time, whenever it follows you into the life you make.",
+  "note": "(QB-014 · QB-030) QB-014's fix as filed: \"a home of your own\" forecast a home at 19, and the clause order now reads forwards. QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts. Builds on QB-014 (item 1)."
  },
  {
   "id": "DR3-055",
@@ -514,12 +514,12 @@
  },
  {
   "id": "DR3-058",
-  "item": "1 · a partner or a household as fact",
+  "item": "1 · a partner or a household as fact + 5 · Blueprint",
   "key": "TEMPLATED tpl_depth · bond.punish.day_hour.coming",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
   "old": "In your Late Chapter, you meet the same argument again and again at home with those who follow you, and break the loop by changing your own rule first.",
-  "new": "In your Late Chapter, you meet the same argument again and again with those who follow you, and break the loop by changing your own rule first.",
-  "note": "(QB-008) \"at home with those who follow you\" forecast a household with them."
+  "new": "Through your Late Chapter, you meet the same argument again and again with those who follow you, and break the loop by changing your own rule first.",
+  "note": "(QB-008 · QB-030) \"at home with those who follow you\" forecast a household with them. QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts. Builds on item 1 (\"at home\" out)."
  },
  {
   "id": "DR3-059",
@@ -541,12 +541,12 @@
  },
  {
   "id": "DR3-061",
-  "item": "1 · a partner or a household as fact",
+  "item": "1 · a partner or a household as fact + 5 · Blueprint",
   "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour.coming",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
   "old": "In your Late Chapter, you see your struggles at home show up again in the people after you, and break the habit in yourself before they take it on.",
-  "new": "In your Late Chapter, you see your own struggles show up again in the people after you, and break the habit in yourself before they take it on.",
-  "note": "(QB-008) \"your struggles at home\" set the people after the reader in the reader's home."
+  "new": "By your Late Chapter, you see your own struggles show up again in the people after you, and break the habit in yourself before they take it on.",
+  "note": "(QB-008 · QB-030) \"your struggles at home\" set the people after the reader in the reader's home. QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts. Builds on item 1."
  },
  {
   "id": "DR3-062",
@@ -568,12 +568,12 @@
  },
  {
   "id": "DR3-064",
-  "item": "1 · a partner or a household as fact",
+  "item": "1 · a partner or a household as fact + 5 · Blueprint",
   "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.coming",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
   "old": "In your Home Chapter, you meet the quarrel you grew up around again in your own home and end it by changing your part in it.",
-  "new": "In your Home Chapter, you meet the quarrel you grew up around again in your own adult life and end it by changing your part in it.",
-  "note": "(QB-008) \"in your own home\" forecast a home of the reader's own."
+  "new": "By your Home Chapter, you meet the quarrel you grew up around again in your own adult life and end it by changing your part in it.",
+  "note": "(QB-008 · QB-030) \"in your own home\" forecast a home of the reader's own. QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts. Builds on item 1."
  },
  {
   "id": "DR3-065",
@@ -851,7 +851,7 @@
   "key": "POSITION jiecai_hour_branch · domain_readings.Wealth",
   "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_hour_branch.json",
   "old": "In later life you guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. When you give from a safe base, people thank you for it. When you give past your own limit, they come to expect it.",
-  "new": "You guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. Given from a safe base, your help earns thanks, and given past your limit, it becomes expected.",
+  "new": "You guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. Help given from a safe base earns you thanks, and help given past your limit becomes expected.",
   "note": "(QS-002) QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18."
  },
  {
@@ -1018,12 +1018,12 @@
  },
  {
   "id": "DR3-114",
-  "item": "2 · Hour seat cards",
+  "item": "2 · Hour seat cards + 6 · seat cards, one job per field",
   "key": "POSITION pianyin_hour_branch · health_line",
   "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_hour_branch.json",
   "old": "As you age, your energy follows your stillness. You spend long quiet hours and take a daily walk, and a crowded calendar wears you thin.",
-  "new": "Your energy follows your stillness. You spend long quiet hours and take a daily walk, and a crowded calendar wears you thin.",
-  "note": "(QS-001) QS-001: \"As you age, your energy follows\" had the energy as the subject of the era clause. QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18."
+  "new": "Your energy follows your stillness. You spend long still hours and take a daily walk, and a crowded calendar wears you thin.",
+  "note": "(QS-001 · read) QS-001: \"As you age, your energy follows\" had the energy as the subject of the era clause. QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18. S063: the card's fifth \"quiet\". It also carries item 2's change (QS-001)."
  },
  {
   "id": "DR3-115",
@@ -1121,7 +1121,7 @@
   "key": "POSITION qisha_hour_branch · domain_readings.Family",
   "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_hour_branch.json",
   "old": "Through your Late Chapter you build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days the household feels cherished as well as guarded.",
-  "new": "You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days they feel cherished as well as guarded.",
+  "new": "You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open on purpose, and on those days they feel cherished as well as guarded.",
   "note": "(QS-002) QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18. \"the household\" out (item 1)."
  },
  {
@@ -1355,7 +1355,7 @@
   "key": "POSITION shishen_hour_stem · domain_readings.Career",
   "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_hour_stem.json",
   "old": "In your later working years you turn generous, toward mentoring and finishing the projects you set aside when life was busier. You treat your Late Chapter as a productive stretch rather than a rest. You choose work that serves people directly, from teaching a skill to making something they use every day.",
-  "new": "At work you lean toward mentoring and finishing what you started, and you choose jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake.",
+  "new": "At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake.",
   "note": "(QS-002) QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18."
  },
  {
@@ -1526,7 +1526,7 @@
   "key": "POSITION zhengguan_hour_branch · domain_readings.Growth",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_hour_branch.json",
   "old": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows.",
-  "new": "You grow by refining rather than reinventing, holding the same values to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows.",
+  "new": "You grow by refining rather than reinventing, holding the values you have always held to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows.",
   "note": "(QS-002) QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18."
  },
  {
@@ -1594,12 +1594,12 @@
  },
  {
   "id": "DR3-178",
-  "item": "2 · Hour seat cards",
+  "item": "2 · Hour seat cards + 6 · seat cards, one job per field",
   "key": "POSITION zhengyin_hour_branch · relations",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_hour_branch.json",
   "old": "Later on you are looked after by the younger ones in your family, your old students and the neighbours you were kind to years ago. They turn up with news and stay for your stories, and you value the staying more than the news.",
-  "new": "The people who look after you are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news.",
-  "note": "(QS-001) QS-001: \"Later on you are looked after by the younger ones\" (the era with others as actors). QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18."
+  "new": "Your people are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news.",
+  "note": "(QS-001 · read) QS-001: \"Later on you are looked after by the younger ones\" (the era with others as actors). QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18. S070: being looked after was in five fields; the people line no longer says it. It also carries item 2's change (QS-001)."
  },
  {
   "id": "DR3-179",
@@ -1850,7 +1850,7 @@
   "key": "TEMPLATED tpl_domains · domain_unruled.Mind",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
   "old": "Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself.",
-  "new": "You learn from what is in front of you, the book a friend lends, the course work sets, the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss.",
+  "new": "You learn from what is in front of you, the book a friend lends or the course work sets or the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss.",
   "note": "(QD-002) QD-002: a Barnum opener that fits anyone; rewritten to one recognisable act in its domain."
  },
  {
@@ -2905,5 +2905,932 @@
   "old": "You learn most this year when someone else sets the syllabus, with books, courses and a patient teacher filling your evenings.",
   "new": "This year you learn most when someone else sets the syllabus, with books, courses and a patient teacher filling your evenings.",
   "note": "(QD-003) Opens on a time or setting phrase in place of \"You\"; the reader stays the subject."
+ },
+ {
+  "id": "DR3-324",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.harm.day_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you smooth over a quiet strain between your home life and the younger people you guide, the complaints nobody says out loud.",
+  "new": "Once your Late Chapter opens, you smooth over a quiet strain between your home life and the younger people you guide, the complaints nobody says out loud.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-325",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.harm.month_day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you notice late evenings and calls on days off wearing at your home life and guard one part of every week from your work.",
+  "new": "Once your Home Chapter opens, you notice late evenings and calls on days off wearing at your home life and guard one part of every week from your work.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-326",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.harm.month_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you make up in person for the small ways your work rubs at the people after you, a missed evening or a forgotten promise.",
+  "new": "Once your Late Chapter opens, you make up in person for the small ways your work rubs at the people after you, a missed evening or a forgotten promise.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-327",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you hear a tone or a rule from your childhood in how you treat anyone younger you guide, and smooth it over before it grows.",
+  "new": "Once your Late Chapter opens, you hear a tone or a rule from your childhood in how you treat anyone you guide, and smooth it over before it grows.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-328",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.punish.month_day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you hold the people closest to you to the demands you make at work, until you draw a line where the job stops.",
+  "new": "Through your Home Chapter, you hold the people closest to you to the demands you make at work, and learn to leave the job at the door.",
+  "note": "(QB-034) QB-034's fix (two punish lines on one branch pair closed on \"until you …\"), with the varied opener. QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-329",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.punish.month_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years.",
+  "new": "Through your Late Chapter, you pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-330",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.punish.year_day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you hear old house rules from your childhood in your own voice and rewrite them one at a time as they come back.",
+  "new": "Through your Home Chapter, you hear old house rules from your childhood in your own voice and rewrite them one at a time as they come back.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-331",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.punish.year_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same pushback until you decide which rules to keep.",
+  "new": "Through your Late Chapter, you hold the people after you to the standards you were raised on, meeting the same pushback until you decide which rules to keep.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-332",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you take on too much at work and at home and resent it later, catching the habit sooner each time it returns.",
+  "new": "By your Home Chapter, you take on too much at work and at home and resent it later, catching the habit sooner each time it returns.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-333",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.month_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you meet an old working habit a second time, but this time you see it coming and turn it down.",
+  "new": "By your Late Chapter, you meet an old working habit a second time, but this time you see it coming and turn it down.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-334",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.year_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you see your childhood play out again around anyone young in your care and give the old scene a different ending by recognising it early.",
+  "new": "By your Late Chapter, you see your childhood play out again around anyone young in your care and give the old scene a different ending by recognising it early.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-335",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.month_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you carry the drive of your working years forward, with the people you train standing beside you as allies.",
+  "new": "You carry the drive of your working years into your Late Chapter, with the people you train standing beside you as allies.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-336",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you add to something your first home started, with the people after you working beside you.",
+  "new": "You add to something your first home started once your Late Chapter opens, with the people after you working beside you.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-337",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month_hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you carry skills learned in your first home through your career into the people you train and become the link that passes them forward.",
+  "new": "You carry skills learned in your first home through your career and into your Late Chapter, where the people you train take them forward.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-338",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Rising Chapter, you start your working life at a run, through doors your parents or siblings open for you.",
+  "new": "In your Rising Chapter, you start your working life at a run, through doors your family opens for you.",
+  "note": "(read) Item 1 read: \"your parents or siblings\" stated siblings the chart cannot know (QD-005's fault)."
+ },
+ {
+  "id": "DR3-339",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.month_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have carried the drive of your working years into later life, with the people you trained standing beside you as allies.",
+  "new": "Into your Late Chapter, you have carried the drive of your working years, with the people you trained standing beside you as allies.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-340",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have taken up something your first family started and built on it beside the people after you.",
+  "new": "Since your Late Chapter opened, you have taken up something your first family started and built on it beside the people after you.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-341",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.bind.month_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have kept the colleagues and skills of your rising years close to you.",
+  "new": "Through your Late Chapter, you have kept the colleagues and skills of your rising years close to you.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-342",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.clash.month_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have let go of the career your rising years built and turned toward work that fits your later life.",
+  "new": "Since your Late Chapter opened, you have let go of the career your rising years built and turned toward work that fits the life you lead now.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts. \"your later life\" also left (the label names the chapter)."
+ },
+ {
+  "id": "DR3-343",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Rising Chapter, you have started your working life at a run, through openings your parents or siblings made for you.",
+  "new": "In your Rising Chapter, you have started your working life at a run, through openings your family made for you.",
+  "note": "(read) Item 1 read: \"your parents or siblings\" stated siblings."
+ },
+ {
+  "id": "DR3-344",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Rising Chapter, you started your working life at a run, through openings your parents or siblings made for you.",
+  "new": "You started your working life at a run in your Rising Chapter, through openings your family made for you.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts. Item 1 read: \"your parents or siblings\" stated siblings."
+ },
+ {
+  "id": "DR3-345",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.bind.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Rising Chapter, you kept your first family tied to your working life, taking a trade or a contact or a loyalty from home into every job you held.",
+  "new": "Through your Rising Chapter, you kept your first family tied to your working life, taking a trade or a contact or a loyalty from home into every job you held.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-346",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Rising Chapter, you answered your family's quiet doubt about the work you chose with results more than with arguments.",
+  "new": "You answered your family's quiet doubt about the work you chose with results more than with arguments, all through your Rising Chapter.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-347",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · bond.clash.month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you changed jobs or moved house whenever your work and your home pulled too hard on the same hours.",
+  "new": "Through your Home Chapter, you changed jobs or moved house whenever your work and your home pulled too hard on the same hours.",
+  "note": "(QB-030) QB-030: opener varied so \"In your … Chapter, you\" no longer leads every line of this tense; the chapter is still named and the reader acts."
+ },
+ {
+  "id": "DR3-348",
+  "item": "5 · Blueprint",
+  "key": "GOD bijian · missing",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Going it alone is never your first move. With a team or a close friend beside you, you find your footing faster and hold it longer.",
+  "new": "Standing apart from the group is not a reflex of yours. You take on a job alone by choice, and ask for company without feeling smaller for it.",
+  "note": "(QB-018) QB-018: \"Going it alone is never your first move\" contradicted a chart built on its own element (B014, Water over half). Now the habit the reader does without, not a claim about their strength."
+ },
+ {
+  "id": "DR3-349",
+  "item": "5 · Blueprint",
+  "key": "GOD jiecai · missing",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Winning for its own sake leaves you cold, and you rarely line yourself up against friends. When a colleague wants the same post, you find out how much you want it.",
+  "new": "Keeping score among friends is not a habit of yours. When a colleague wants the same post, you weigh how much you want it before you decide to race.",
+  "note": "(QB-018) QB-018: \"Winning for its own sake leaves you cold\" was a claim about the reader's whole nature; now the habit only."
+ },
+ {
+  "id": "DR3-350",
+  "item": "5 · Blueprint",
+  "key": "GOD qisha · missing",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You do not go looking for a fight to prove yourself. You find out how strong you are only when someone pushes you hard, and the answer surprises you.",
+  "new": "Bracing for a test before it comes is not how you work. You meet hard demands as they arrive and learn your limit in the moment rather than in advance.",
+  "note": "(QB-018) QB-018: \"You do not go looking for a fight\" contradicted a Rival structure built on the contest (B087). Now the habit the reader does without."
+ },
+ {
+  "id": "DR3-351",
+  "item": "5 · Blueprint",
+  "key": "GOD shangguan · missing",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Talking back is not where your force goes. You make your case with what you do rather than what you say, and the sharp reply comes to you after the meeting ends.",
+  "new": "Talking back does not come to you by reflex. You make your case through what you do more than what you say, and the sharp reply reaches you after the meeting ends.",
+  "note": "(QB-018) QB-018: \"Talking back is not where your force goes\" was a claim about the reader's nature; now the habit only, the rest kept."
+ },
+ {
+  "id": "DR3-352",
+  "item": "5 · Blueprint",
+  "key": "GOD bijian · seen.plain",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You come across as someone who carries their own weight and asks for little help.",
+  "new": "At first sight you seem to carry your own weight and ask for little help.",
+  "note": "(part 3) Part 3 \"You\" run: the opener varied, the claim kept."
+ },
+ {
+  "id": "DR3-353",
+  "item": "5 · Blueprint",
+  "key": "GOD qisha · seen.plain",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You read as tough and hard to rattle, the person people send in when the stakes are high.",
+  "new": "Under pressure you look tough and hard to rattle, the person people send in when the stakes are high.",
+  "note": "(part 3) Part 3 \"You\" run: the opener varied, the claim kept."
+ },
+ {
+  "id": "DR3-354",
+  "item": "5 · Blueprint",
+  "key": "GOD shishen · seen.plain",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You seem easygoing and warm, the friend who cooks for everyone and makes hard work look light.",
+  "new": "To friends you seem easygoing and warm, the one who cooks for everyone and makes hard work look light.",
+  "note": "(part 3) Part 3 \"You\" run: the opener varied, the claim kept."
+ },
+ {
+  "id": "DR3-355",
+  "item": "5 · Blueprint",
+  "key": "GOD zhengguan · seen.plain",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You present as reliable and correct, the person others trust to follow the rules and keep their word.",
+  "new": "In public you present as reliable and correct, the one people trust to follow the rules and keep a promise.",
+  "note": "(QB-027) QB-027's fix (\"their word\" read first as the others' word, and was the third \"word\" on a Magistrate page), with the opener varied for the part 3 \"You\" run."
+ },
+ {
+  "id": "DR3-356",
+  "item": "5 · Blueprint",
+  "key": "GOD qisha · seen.inside",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You want a harder test than anyone sets you and push yourself to meet it where nobody sees.",
+  "new": "Where nobody sees, you push yourself toward a harder test than anyone sets you.",
+  "note": "(part 3) Part 3 \"You\" run: the opener varied, the claim kept."
+ },
+ {
+  "id": "DR3-357",
+  "item": "5 · Blueprint",
+  "key": "GOD shishen · seen.inside",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You want comfort more than you show, good food and an evening with nothing planned.",
+  "new": "Underneath, you want more comfort than you show, good food and an evening with nothing planned.",
+  "note": "(part 3) Part 3 \"You\" run: the opener varied, the claim kept."
+ },
+ {
+  "id": "DR3-358",
+  "item": "5 · Blueprint",
+  "key": "TEMPLATED tpl_depth · seen.close",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You save what sits inside for the few people who know you best.",
+  "new": "What sits inside you save for the few people who know you best.",
+  "note": "(part 3) Part 3 \"You\" run: the close no longer opens on \"You\"."
+ },
+ {
+  "id": "DR3-359",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengyin_year_branch · domain_readings.Health",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_year_branch.json",
+  "old": "Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. In the weeks you let someone look after you, you pick up fast, because your body remembers being loved.",
+  "new": "Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. You feel it most in the weeks you look after everyone and nobody looks after you.",
+  "note": "(QS-009) QS-009's fix as filed: the card's second \"you do best when\" sentence, closing a domain paragraph, and the health line's claim again."
+ },
+ {
+  "id": "DR3-360",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengyin_year_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_year_branch.json",
+  "old": "Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. After a hard season you still go back to the people who love you and come away steadier.",
+  "new": "Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. You judge a new place by how kind it is before you ask what it can teach you.",
+  "note": "(QS-010) QS-010's fix as filed: the reading closed on the low turn line's advice and the teaser's claim."
+ },
+ {
+  "id": "DR3-361",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shangguan_month_stem · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_month_stem.json",
+  "old": "You run on attention like sugar, with highs, dips and cravings. Quiet work that nobody watches settles your nerves, and you feel steadier on the days you do some.",
+  "new": "You run on attention like sugar, with highs, dips and cravings. Your energy drops hardest on the evening after a big show, once the house has gone quiet.",
+  "note": "(QS-011) QS-011: the health close repeated the high turn line (\"Do one thing anonymously\"). The filed fix says \"the room\", which the seat gate rations, so \"the house\"."
+ },
+ {
+  "id": "DR3-362",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengyin_month_branch · domain_readings.Growth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_month_branch.json",
+  "old": "You grow in sheltered steps, with a teacher or a senior close by each time you move. A deadline set by someone else moves you further than months of preparing alone. The steps you take this way hold, and you rarely have to take one back.",
+  "new": "You grow in sheltered steps, with a teacher or a senior close by each time you move. You take a step once someone you trust has seen you ready for it. The steps you take this way hold, and you rarely have to take one back.",
+  "note": "(QS-028) QS-028's fix as filed: the deadline sentence was the high turn line's advice (\"Book that leap with a date on it\")."
+ },
+ {
+  "id": "DR3-363",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shishen_year_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_year_branch.json",
+  "old": "You carry strain in your appetite, eating too little or too much when a week goes wrong. A full night’s sleep puts you right faster than anything else does.",
+  "new": "A hard week shows first in your appetite, and your meals stop keeping their hours. A full night's sleep puts you right faster than anything else does.",
+  "note": "(QS-023) QS-023's fix as filed: \"eating too little or too much\" read close to disordered eating for this readership."
+ },
+ {
+  "id": "DR3-364",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION qisha_year_stem · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
+  "old": "A demanding home, a tough school or a name you had to defend kept you in public view as a child. People learned to respect you early, and authority came to you sooner than to your friends. That made you hard to push around, and you take the measure of every new group or job before you settle into it.",
+  "new": "A demanding home, a tough school or a name you had to defend kept you in public view as a child. You learned early that strength earned respect, and authority came to you sooner than to your friends. That made you hard to push around. The cost is that you size up every new group before you let it near you, and warmth reaches you late.",
+  "note": "(QS-017) QS-017's fix as filed: the reading named no cost."
+ },
+ {
+  "id": "DR3-365",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shangguan_month_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_month_branch.json",
+  "old": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, still turning things over at night, and that pace costs you rest. Managers find you tiring and colleagues find you useful, and you are proud of being both.",
+  "new": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of.",
+  "note": "(QS-012) QS-012's fix with its third sentence's joint folded (rule 9): the reading's cost (turning things over at night) was the health line's claim."
+ },
+ {
+  "id": "DR3-366",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION bijian_day_branch · domain_readings.Love",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json",
+  "old": "A love built on leaning does not hold you, and you step back from anyone who needs you to make every call. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest.",
+  "new": "In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest.",
+  "note": "(QS-013) QS-013's fix as filed: it repeated the reading's \"leans on you for every choice\"."
+ },
+ {
+  "id": "DR3-367",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_year_stem · domain_readings.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_year_stem.json",
+  "old": "Your money comes through open doors rather than vaults, much as your family’s money did when you were young. Each contact leads to the next, and you spend on the next chance before the last one has paid. You keep less than you make and count the contacts as part of the return.",
+  "new": "Your money comes through open doors rather than vaults, much as your family's money did when you were young. You spend on the next chance before the last one has paid, and you count the people you meet along the way as part of the return.",
+  "note": "(QS-014) QS-014's fix as filed: it repeated the reading's \"one contact led to the next\" and \"give faster than you keep\"."
+ },
+ {
+  "id": "DR3-368",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_year_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_year_stem.json",
+  "old": "You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this season, because your chances find you on the move.",
+  "new": "You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this month and see who you meet on the way.",
+  "note": "(QS-014) QS-014 (its note): \"your chances find you on the move\" restated the teaser."
+ },
+ {
+  "id": "DR3-369",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_year_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_year_branch.json",
+  "old": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you. You feel most alive in unfamiliar places and most at rest when you come back. You have always needed a fixed home to return to, however far you range from it.",
+  "new": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work.",
+  "note": "(QS-015) QS-015's fix as filed: two sentences made one claim, the coming-home claim the Wealth paragraph and the high turn line also make."
+ },
+ {
+  "id": "DR3-370",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_year_branch · domain_readings.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_year_branch.json",
+  "old": "Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you earn abroad back to save near home, and you close that loop every time.",
+  "new": "Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one.",
+  "note": "(QS-015) QS-015: \"you close that loop\" was the coming-home claim a third time; the high turn line keeps it."
+ },
+ {
+  "id": "DR3-371",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_year_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_year_branch.json",
+  "old": "Your father, or whoever played that part, showed you how far a family’s ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do.",
+  "new": "Whoever raised you showed you how far a family's ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do.",
+  "note": "(QS-025) QS-025's fix as filed: both Horizon Year people lines opened on the father."
+ },
+ {
+  "id": "DR3-372",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_day_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
+  "old": "You want a home life with somewhere to go in it. Your appetite for new chances does not switch off when you get home, and the people closest to you end up in your plans. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. You feel this most from your mid-thirties to your late forties.",
+  "new": "You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties.",
+  "note": "(QS-016) QS-016: the close put an age span in the present tense, and \"the people closest to you end up in your plans\" was the claim four other fields make. The filed fix closes \"Through your Home Chapter you feel this pull in every free evening\", still present for a reader past it; this one names the span without saying the reader is in it."
+ },
+ {
+  "id": "DR3-373",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_day_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
+  "old": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts the people around you bring, and you check each one kindly before you rely on it.",
+  "new": "A partner with reach suits you, someone with plans of their own and friends in other cities. You check each new contact kindly before you rely on it, and you keep the ones who prove themselves.",
+  "note": "(QS-016) QS-016 (S033: the people close to you bring openings, in five fields): the people line now names the kind of person, and leaves the leads to the Wealth paragraph."
+ },
+ {
+  "id": "DR3-374",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_day_branch · domain_readings.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
+  "old": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, until your affections and your money run together.",
+  "new": "Your money moves through your private life, and your windfalls come through side doors, a plan hatched on holiday or a venture begun at a kitchen table. You agree to a shared plan first and write it down later, if at all, until your affections and your money run together.",
+  "note": "(QS-016) QS-016 (S033): \"a lead passed on by someone close\" was the fifth telling of the people-bring-openings claim. The owner saw this paragraph as a DOM-3 sample; it changes only where that rule requires."
+ },
+ {
+  "id": "DR3-375",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION qisha_month_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_month_branch.json",
+  "old": "You run at the red line without a word, pushing through strain and noticing the cost late. Your pride is what cancels the breaks your energy asks for.",
+  "new": "You hold each deadline in your shoulders until the work is handed in. A long walk on the evening it ends settles you faster than a lie-in.",
+  "note": "(QS-018) QS-018's fix, two words shorter to fit the budget: it made the claim the reading and the Health paragraph already make."
+ },
+ {
+  "id": "DR3-376",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengguan_month_stem · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_month_stem.json",
+  "old": "You do what you said you would, on time, and people answer that by giving you more responsibility. Through your Rising Chapter you are seen as correct and dependable, and you are handed more each year, which you take on without complaint. The cost is that a small slip bothers you far longer than it bothers anyone else.",
+  "new": "You do what you said you would, on time, and people answer that by giving you more responsibility. Keeping your word is how you know you are a good person, which is why you treat a promise to a friend as seriously as one to a boss. The cost is that a small slip bothers you far longer than it bothers anyone else.",
+  "note": "(QS-020) QS-020: its first two sentences made one claim and the cause was missing. The filed fix says \", so you treat\", which the Domains gate's \", so\" ban would fail on a beat; \"which is why\" keeps it."
+ },
+ {
+  "id": "DR3-377",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION pianyin_year_stem · domain_readings.Mind",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_year_stem.json",
+  "old": "Your mind stood out from the start, and you reached answers by routes your teachers had not shown you. People still know you by that way of thinking. Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week.",
+  "new": "Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. You read the footnote before the chapter and the forum before the manual. You trust an answer more when you found it by a road nobody showed you.",
+  "note": "(QS-021) QS-021's fix as filed: it repeated the teaser's \"learned differently\"."
+ },
+ {
+  "id": "DR3-378",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_month_branch · domain_readings.Career",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_month_branch.json",
+  "old": "At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. You grow in your career the way a farmer’s field grows, season by season and a little more each year. Your character is the business model, and you trust it over any shortcut.",
+  "new": "At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. Your career grows season by season, a little more each year. You trust your own character over any shortcut, and colleagues learn they can build on it.",
+  "note": "(QS-024) QS-024's fix as filed: two images in one paragraph and the card's third \"the way X\" simile."
+ },
+ {
+  "id": "DR3-379",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shishen_year_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_year_branch.json",
+  "old": "The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others. Hosting is how you thank them, though they never asked for thanks.",
+  "new": "The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others, and the people you feed taste where you come from.",
+  "note": "(QS-025) QS-025's fix as filed: both Artisan Year people lines closed on hosting as repayment."
+ },
+ {
+  "id": "DR3-380",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION jiecai_year_stem · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_year_stem.json",
+  "old": "You measure yourself against the boldest person around you, wanting to be the one who dares first. Daring won the most praise in the house you grew up in, and you came to see each dare as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone.",
+  "new": "You measure yourself against the boldest person around you, wanting to be the one who goes first. Nerve won the most praise in the house you grew up in, and you came to treat each challenge as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone.",
+  "note": "(QS-026) QS-026's fix as filed: \"dare\" three times in the reading and eight on the card."
+ },
+ {
+  "id": "DR3-381",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_month_stem · domain_readings.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_month_stem.json",
+  "old": "You build wealth along a smooth line, banking your salary and saving from each raise, while other people spike and crash. Patience rewards you and borrowed excitement costs you, so you keep to steady work and steady saving. Your line keeps rising, because for you predictability is the thing that pays.",
+  "new": "You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays.",
+  "note": "(QS-027) QS-027: it made the Career paragraph's steady-earning claim again. The filed fix says \", so you leave\", which reads as the \", so\" joint the Domains gate bars; \"which is why\" keeps it."
+ },
+ {
+  "id": "DR3-382",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION bijian_month_branch · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_month_branch.json",
+  "old": "You run on your own engine, and what you build without rescue holds. You pick the work nobody else has a hand in, and the result is plainly yours.",
+  "new": "You run on your own engine, and what you build without rescue holds.",
+  "note": "(read) The second sentence (\"You pick the work nobody else has a hand in\") was the reading's claim (owning the result)."
+ },
+ {
+  "id": "DR3-383",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION bijian_month_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_month_stem.json",
+  "old": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot.",
+  "new": "When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion.",
+  "note": "(read) S003: the low turn line (\"Make one task wholly yours\") restated the teaser's one-task claim."
+ },
+ {
+  "id": "DR3-384",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION bijian_month_stem · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_month_stem.json",
+  "old": "You find your equals among brothers and sisters, peers who act like siblings and colleagues who become chosen family. They mirror you and sharpen you, and they expect from you the effort you expect from them. While things stay level between you, they stay your allies.",
+  "new": "Your people at work are the peers who feel like family, colleagues and classmates who mirror you and sharpen you. They expect from you the effort you expect from them, and while things stay level between you, they stay your allies.",
+  "note": "(read) \"You find your equals among brothers and sisters\" stated siblings the chart cannot know (item 1's fault); and the level-circle claim belongs to the Social paragraph, which now leaves it."
+ },
+ {
+  "id": "DR3-385",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION bijian_month_stem · domain_readings.Social",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_month_stem.json",
+  "old": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd small on purpose.",
+  "new": "Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance.",
+  "note": "(read) It restated the people line (peers, a pact between equals)."
+ },
+ {
+  "id": "DR3-386",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION jiecai_month_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_month_branch.json",
+  "old": "The people in your bets with you are teammates, business partners and the brothers, sisters or friends who lend you a hand. They share your good years and carry your lean ones with you. They trust you most when you tell them the odds honestly.",
+  "new": "Your people are teammates, business partners and the friends who lend you a hand when a plan runs short. They share your good years and carry your lean ones with you, and they trust you most when you tell them the odds honestly.",
+  "note": "(read) \"the brothers, sisters or friends\" stated siblings (item 1's fault), and the bets were the Wealth paragraph's claim."
+ },
+ {
+  "id": "DR3-387",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION jiecai_month_branch · domain_readings.Social",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_month_branch.json",
+  "old": "At work your friends double as the people you share your bets with. You turn friends into teammates and teammates into costs, and your warmth stays real throughout. You keep those friendships through every risky plan by putting each split in writing.",
+  "new": "Your friendships run hot, quick to start and loud while they last. You turn friends into teammates and teammates into friends again, and your warmth stays real throughout. You keep the ones who stay calm when a plan goes wrong.",
+  "note": "(read) It made the Wealth paragraph's claim (friends as the people you share bets with, the splits in writing)."
+ },
+ {
+  "id": "DR3-388",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION jiecai_year_branch · turn_friction",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_year_branch.json",
+  "old": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly.",
+  "new": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Say no to one request this month and keep it kind.",
+  "note": "(read) \"Set your limits\" repeated the Wealth paragraph's \"You set yourself the limits\"."
+ },
+ {
+  "id": "DR3-389",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION jiecai_year_branch · domain_readings.Family",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_year_branch.json",
+  "old": "You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives when the terms between you are spoken out loud, and you pay for it when they are left loose.",
+  "new": "You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives once the terms between you are clear, and you pay for it whenever they are left loose.",
+  "note": "(read) \"spoken out loud\" was the low turn line's act (\"Ask for your part out loud\")."
+ },
+ {
+  "id": "DR3-390",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_month_stem · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_month_stem.json",
+  "old": "You find work and money through people, a tip from a friend or a contact met at the right moment. You grow your circle and your income together.",
+  "new": "You find work and money through people, and your circle and your income grow together.",
+  "note": "(read) Its example (\"a tip from a friend or a contact met at the right moment\") was the reading's and the people line's claim."
+ },
+ {
+  "id": "DR3-391",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION piancai_month_stem · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_month_stem.json",
+  "old": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both.",
+  "new": "Your working circle feels like family, and underneath it you carry a lesson from your father's side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both.",
+  "note": "(read) \"contacts turn into friends and friends turn into deals\" was the teaser's and the reading's claim."
+ },
+ {
+  "id": "DR3-392",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION pianyin_month_branch · domain_readings.Mind",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_month_branch.json",
+  "old": "You think things through privately and for a long time, taking ideas in from the side. When you share a conclusion it looks sudden to other people, because they did not see the months behind it. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you.",
+  "new": "You think things through privately and for a long time, taking ideas in from the side. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you.",
+  "note": "(read) \"it looks sudden to other people\" was the third looks-quiet-from-outside claim on the card (the reading and Growth make it)."
+ },
+ {
+  "id": "DR3-393",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION qisha_year_stem · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
+  "old": "You were trained by pressure early, and your body still wears that tension loyally, like an old uniform. You shed it best with real exercise and then real rest.",
+  "new": "Your body holds tension like an old uniform, worn loyally long after the drill. You shed it best with real exercise and then real rest.",
+  "note": "(read) S043: \"trained by pressure early\" was the teaser's and the Career paragraph's claim."
+ },
+ {
+  "id": "DR3-394",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION qisha_year_stem · domain_readings.Social",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
+  "old": "You sort the people in your life by respect, and they either match your intensity or orbit around it. You walked into each group as a force and learned diplomacy later, if you learned it at all. You stay honest with friends who push back, because unopposed you forget how heavy your authority is.",
+  "new": "You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unopposed you forget how heavy your authority is.",
+  "note": "(read) \"You walked into each group as a force\" restated the reading (authority early, sizing up each group)."
+ },
+ {
+  "id": "DR3-395",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shishen_month_stem · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_month_stem.json",
+  "old": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. Friends and colleagues find you easy company, and most of your openings come through them rather than through pushing. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
+  "new": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
+  "note": "(read) \"Friends and colleagues find you easy company\" was the people line's and the Social paragraph's claim."
+ },
+ {
+  "id": "DR3-396",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shishen_month_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_month_branch.json",
+  "old": "You are drawn to fellow makers and colleagues who respect craft. Mentors teach you by hand, and in time younger people come to watch yours. Your family learns to look for you wherever the work is, and part of what you make has been for them all along.",
+  "new": "You are drawn to fellow makers and colleagues who respect craft and to a mentor who teaches by hand. In time people come to watch you work, and you teach them the way you were taught.",
+  "note": "(read) \"Your family learns to look for you wherever the work is\" was the reading's cost (evenings the family hoped to share)."
+ },
+ {
+  "id": "DR3-397",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shangguan_year_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_year_branch.json",
+  "old": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out.",
+  "new": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you still bristle when anyone calls it that.",
+  "note": "(read) \"you are closest now to the relatives who heard you out\" was the Family paragraph's claim."
+ },
+ {
+  "id": "DR3-398",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_year_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_year_branch.json",
+  "old": "You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, one you carry even in good years.",
+  "new": "You picked up your family's habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt.",
+  "note": "(read) \"a small worry about running short\" was the shadow's claim (saving out of a worry absorbed at home)."
+ },
+ {
+  "id": "DR3-399",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_year_stem · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_year_stem.json",
+  "old": "You learned early what things cost, and it shows in how carefully you build. You grow your money the slow way, and it starts close to home.",
+  "new": "You learned early what things cost, and it shows in how carefully you build.",
+  "note": "(read) \"You grow your money the slow way\" was the Wealth paragraph's claim."
+ },
+ {
+  "id": "DR3-400",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_year_stem · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_year_stem.json",
+  "old": "Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. They looked after you in practical ways, and you return that care. Your relatives trust you with family arrangements, which you carry best as a role you hold rather than a debt you owe.",
+  "new": "Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. You learned from them that a plan is a kind of love, and you still trust a careful person over a charming one.",
+  "note": "(read) \"you return that care ... rather than a debt you owe\" was the Family paragraph's claim (meeting what you owe your relatives)."
+ },
+ {
+  "id": "DR3-401",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengyin_year_stem · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_year_stem.json",
+  "old": "You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher and seek one out.",
+  "new": "You were sheltered by a principled person, and it shows in how you hold yourself. You seek out a teacher wherever you go.",
+  "note": "(read) \"You learn best beside a teacher\" was the reading's claim (your best work with an adult close by)."
+ },
+ {
+  "id": "DR3-402",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION bijian_day_branch · domain_readings.Social",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json",
+  "old": "You earn friends through respect, as equals, and keep them like family instead of collecting them. When you have a partner, you treat other couples as allies rather than an audience. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you.",
+  "new": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you.",
+  "note": "(read) \"When you have a partner, you treat other couples as allies\" made the people line's pair claim."
+ },
+ {
+  "id": "DR3-403",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shangguan_day_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "old": "The partner who suits you is a sparring partner, quick, hard to intimidate and secretly your favourite audience. They choose the entertainer in you as well as the person. You keep the bond strong for as long as they get the warm side of your wit and the world gets the sharp side.",
+  "new": "The partner who suits you is hard to intimidate and secretly your favourite audience, someone who chooses the entertainer in you as well as the person. You keep the bond strong for as long as they get the warm side of your wit and the world gets the sharp side.",
+  "note": "(read) S026: \"quick\" sparring partner was the reading's want (a partner quick enough to argue with)."
+ },
+ {
+  "id": "DR3-404",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shishen_day_branch · domain_readings.Love",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_day_branch.json",
+  "old": "You show love through ease, the small daily comforts that make someone’s ordinary evening softer. A partner who suits you gives warmth back without keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
+  "new": "In love you show care through small daily comforts, the meal kept warm and the evening cleared, wanting warmth given back without anyone keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
+  "note": "(read) \"A partner who suits you gives warmth back\" was the people line's claim."
+ },
+ {
+  "id": "DR3-405",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_day_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "The right partner for you is steady, finds upkeep romantic and gives it back in kind. With someone like that you become the pair other people quietly lean on. You give most of your time and money to everyone else, so the little you keep for love alone counts most.",
+  "new": "The right partner for you finds upkeep romantic and gives it back in kind. With someone like that you become the pair other people quietly lean on, and the little time you keep for love alone counts most.",
+  "note": "(read) \"is steady\" was the teaser's claim (a steady partner)."
+ },
+ {
+  "id": "DR3-406",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_day_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "You run on regular meals and early nights, and you tire fast in a week when the routine goes. You rest easily once the day’s jobs are done.",
+  "new": "Regular meals and early nights keep your energy steady, and a week without them tires you fast. You sleep best on the days you finish what you planned.",
+  "note": "(read) \"once the day's jobs are done\" was the high turn line's claim (days run like a list of jobs)."
+ },
+ {
+  "id": "DR3-407",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION qisha_day_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_day_branch.json",
+  "old": "You hold tension in your body long after a fight is over, and it shortens your sleep. A week with nothing to brace against restores you fully.",
+  "new": "You brace your body for every contest and stay braced after it ends. A week with nothing to push against restores you fully.",
+  "note": "(read) It made the Health paragraph's claim (quarrels landing in your sleep)."
+ },
+ {
+  "id": "DR3-408",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengyin_day_branch · shadow_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_day_branch.json",
+  "old": "You get so comfortable being cared for that you stop carrying your share, treating the love you are given as a service that will keep coming.",
+  "new": "You take the love you are given as a service that will keep coming, and stop noticing what it costs.",
+  "note": "(read) \"you stop carrying your share\" was the reading's cost (staying in a safe arrangement)."
+ },
+ {
+  "id": "DR3-409",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Career",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "From here your work goes where your own choices take it.",
+  "new": "From here your work moves with the rest of your life.",
+  "note": "(QD-022) QD-022: the note sat under gap rows that already say \"choosing\" and \"the life you have chosen\". The filed text (\"From here your work follows the life you lead.\") would copy the Social note (\"From here your circle follows the life you lead.\"), so the close differs; same meaning."
+ },
+ {
+  "id": "DR3-410",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION qisha_hour_branch · domain_climb.Family.lived",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_hour_branch.json",
+  "old": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on the younger ones.",
+  "new": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on them.",
+  "note": "(QD-023) QD-023's fix as filed (\"the younger ones\" twice)."
+ },
+ {
+  "id": "DR3-411",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION zhengyin_month_stem · domain_climb.Mind.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_month_stem.json",
+  "old": "You learn by steady absorption, and what you study becomes part of how you think without effort. The learning feels natural to you, and you forget how much of it you have until others notice before you do. You underrate your own knowledge more than anyone around you does.",
+  "new": "You learn by steady absorption, and what you study becomes part of how you think without effort. The learning feels natural to you, which is why you forget how much of it you have, and others notice it before you do. You underrate your own knowledge more than anyone around you does.",
+  "note": "(QD-024) QD-024: \"until … before you do\" was redundant. The filed fix joins on \", so you forget\", which the Domains gate bars; \"which is why\" keeps it."
+ },
+ {
+  "id": "DR3-412",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Love.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "You show love by providing, the rent covered and the car serviced before anyone thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. When the accounts fill your evenings, you let romance wait first.",
+  "new": "You show love by providing, the rent covered and the car serviced before anyone thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. When the accounts fill your evenings, you put romance off before anything else.",
+  "note": "(QD-025) QD-025's fix as filed (a broken idiom, \"you let romance wait first\")."
+ },
+ {
+  "id": "DR3-413",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION piancai_day_branch · domain_climb.Love.ahead",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
+  "old": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who widens your life, and you give most to the one who keeps heading somewhere new with you.",
+  "new": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who opens doors for you, and you give most to the one who keeps heading somewhere new with you.",
+  "note": "(QD-027) QD-027's fix as filed (it repeated the headline's \"widen your life\")."
+ },
+ {
+  "id": "DR3-414",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION qisha_year_stem · domain_climb.Career.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
+  "old": "You are handed the difficult cases in most places you work, before you have asked for them. You grew up on hard tests, and you walk toward serious work that makes others nervous as if it were familiar ground. You rise through the toughest jobs and find easy ones dull within months.",
+  "new": "You are handed the difficult cases in most places you work, before you have asked for them. Having grown up on hard tests, you find that serious work which makes others nervous feels like familiar ground. You rise through the toughest jobs and find easy ones dull within months.",
+  "note": "(QD-030) QD-030: \"as if\" attached to the wrong clause. The filed fix joins on \", so serious work\", which the Domains gate bars (\", so\"); the same sentence with the cause in front."
+ },
+ {
+  "id": "DR3-415",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION shishen_month_branch · domain_climb.Career.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_month_branch.json",
+  "old": "Your best work comes from a skill you enjoy, in fields where the hands or the senses know things. The work itself is the pleasure, which is why you stay with what you already do well and let harder chances pass. You are seldom the loudest on a team, though your work is the work that holds up.",
+  "new": "Your best results come from a skill you enjoy, in fields where the hands or the senses know things. The craft itself is the pleasure, which is why you stay with what you already do well and let harder chances pass. You are seldom the loudest on a team, though what you make is what holds up.",
+  "note": "(QD-031) QD-031's fix as filed (\"work\" four times in three sentences)."
+ },
+ {
+  "id": "DR3-416",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION pianyin_day_branch · domain_climb.Mind.ahead",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_day_branch.json",
+  "old": "From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and the work gets better for it.",
+  "new": "From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and your thinking sharpens for it.",
+  "note": "(QD-033) QD-033: the beat closed on \"the work\" as subject. The filed close (\"and you think better for it\") is the best-when shape the Domains gate bars as a close, so the thinking is the subject of the joined clause and the reader of the sentence."
+ },
+ {
+  "id": "DR3-417",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION zhengcai_month_branch · domain_readings.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_month_branch.json",
+  "old": "You grow your money on purpose, a fixed amount put by from every pay and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you.",
+  "new": "You grow your money on purpose, a fixed amount put by from every pay packet and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you.",
+  "note": "(QS-029) QS-029's fix as filed (\"every pay\")."
+ },
+ {
+  "id": "DR3-418",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION jiecai_year_stem · domain_readings.Social",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_year_stem.json",
+  "old": "You draw people quickly, warmly and in numbers. You win a crowd of allies with only a handful who hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches.",
+  "new": "You draw people quickly, warmly and in numbers. You win a crowd of allies, and only a handful of them hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches.",
+  "note": "(QS-030) QS-030's fix as filed (a grammar slip)."
+ },
+ {
+  "id": "DR3-419",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION zhengguan_year_branch · domain_readings.Growth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_year_branch.json",
+  "old": "You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for and leave the ones that give nothing back.",
+  "new": "You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give each programme everything it asks for and leave any that gives nothing back.",
+  "note": "(QS-031) QS-031's fix as filed (a number slip)."
+ },
+ {
+  "id": "DR3-420",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION qisha_year_stem · domain_readings.Career",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
+  "old": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick and choose one worth wearing it for.",
+  "new": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for.",
+  "note": "(QS-032) QS-032's fix (its second \", and you\" folded, rule 9) (\"pick and choose\" parsed twice and read as an order)."
+ },
+ {
+  "id": "DR3-421",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION shishen_year_stem · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_year_stem.json",
+  "old": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When it is your turn to host the family, you host gladly and in their style.",
+  "new": "The warm older people of your childhood set your idea of care, the ones who praised you, fed you and enjoyed you early on. You repay them by becoming like them. When it is your turn to host the family, you host gladly and in their style.",
+  "note": "(QS-033) QS-033's fix as filed (a broken apposition)."
+ },
+ {
+  "id": "DR3-422",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION zhengguan_year_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_year_branch.json",
+  "old": "You settle into routine gladly and quietly rebel against chaos, and irregular days drain you faster than hard work does. You keep the schedule, and it keeps you.",
+  "new": "You settle into routine gladly and quietly rebel against chaos, and irregular days tire you more than long ones. You keep the schedule, and it keeps you.",
+  "note": "(QS-034) QS-034's fix as filed (a six-word run shared with the Horizon Year health line)."
+ },
+ {
+  "id": "DR3-423",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "POSITION jiecai_day_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "You burn energy in every contest and notice the tiredness only when it is over. You get it back through walks, unhurried meals and early nights.",
+  "new": "You pour energy into every contest and notice the tiredness only when it is over. You get it back through walks, unhurried meals and early nights.",
+  "note": "(QS-035) QS-035's fix as filed (both Rival health lines opened \"You burn energy in\")."
+ },
+ {
+  "id": "DR3-424",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "STRUCTURE yuejie_ge · status.strained.unchecked",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Pressure comes at you unchecked, and every rivalry becomes a test of nerve. You win most of those tests, and each win costs you rest and goodwill you meant for other things.",
+  "new": "Pressure comes at you unchecked, and every rivalry becomes a test of nerve. You come out ahead in most of those tests, and each one costs you rest and goodwill you meant for other things.",
+  "note": "(QB-024) QB-024's fix as filed (\"win\" five times on the page)."
+ },
+ {
+  "id": "DR3-425",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "STRUCTURE shangguan_ge · status.formed.none.seal",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Your talent rests on real study, and your sharp voice carries because you know what you are talking about. You say what others keep quiet about, with the study to prove it.",
+  "new": "Your talent rests on real study, and your sharp voice carries because you know what you are talking about. You say what others keep quiet about, with the knowledge to back it.",
+  "note": "(QB-025) QB-025's fix as filed (\"study\" twice)."
+ },
+ {
+  "id": "DR3-426",
+  "item": "8 · TWEAKs from the three reports",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_hour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You notice a tone or a rule from your childhood rubbing at how you treat the children you raise or train, and smooth it over before it grows.",
+  "new": "You notice a tone or a rule from your childhood rubbing at how you treat anyone younger you guide, and smooth it over before it grows.",
+  "note": "(QB-039) QB-039's fix as filed (\"the children you raise or train\" stated children as fact; item 1 too)."
  }
 ]
