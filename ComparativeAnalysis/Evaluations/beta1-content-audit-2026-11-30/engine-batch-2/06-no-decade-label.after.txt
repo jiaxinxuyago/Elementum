@@ -1,0 +1,31 @@
+
+══ B014 re-score · born 1978-12-26 18:00 female · 戊午 甲子 壬戌 己酉 · A Rival structure · 月刃格
+  decades: 1984(6) 劫财 · 1994(16) 比肩 · 2004(26) 正印 · 2014(36) 偏印 · 2024(46) 正官 · 2034(56) 七杀 · 2044(66) 正财 · 2054(76) 偏财 · 2064(86) 伤官
+  MISSING no Twin · your Twin decade 1994 to 2003 is lived
+  MISSING no Virtuoso · it arrives with your decade 2064 to 2073
+  MISSING no Horizon · your season asks for it too · it arrives with your decade 2054 to 2063
+  MISSING no Alchemist · your Alchemist decade 2014 to 2023 is lived
+
+══ B095 re-score · born 2000-12-08 23:00 male · 庚辰 戊子 辛丑 戊子 · An Artisan structure · 食神格
+  decades: 2009(9) 偏印 · 2019(19) 劫财 · 2029(29) 比肩 · 2039(39) 伤官 · 2049(49) 食神 · 2059(59) 正财 · 2069(69) 偏财 · 2079(79) 正官 · 2089(89) 七杀
+  MISSING no Virtuoso · your season asks for it too · it arrives with your decade 2039 to 2048
+  MISSING no Steward · your season asks for it too · it arrives with your decade 2059 to 2068
+  MISSING no General · it arrives with your decade 2089 to 2098
+  MISSING no Magistrate · your season asks for it too · it arrives with your decade 2079 to 2088
+
+══ B060 re-score · born 1963-06-23 21:00 male · 癸卯 戊午 丁酉 辛亥 · A Self-made structure · 建禄格
+  decades: 1969(6) 比肩 · 1979(16) 劫财 · 1989(26) 偏印 · 1999(36) 正印 · 2009(46) 七杀 · 2019(56) 正官 · 2029(66) 偏财 · 2039(76) 正财 · 2049(86) 食神
+  MISSING no Rival · your Rival decade 1979 to 1988 is lived
+  MISSING no Steward · your season asks for it too · it arrives with your decade 2039 to 2048
+
+══ rescue .none (建禄 unchecked, its Artisan decade from 85) · born 1979-12-22 9:00 female · 己未 丙子 癸亥 丁巳 · A Self-made structure · 建禄格
+  decades: 1984(5) 偏财 · 1994(15) 正官 · 2004(25) 七杀 · 2014(35) 正印 · 2024(45) 偏印 · 2034(55) 劫财 · 2044(65) 比肩 · 2054(75) 伤官 · 2064(85) 食神
+  MISSING no Alchemist · your season asks for it too · it comes with your decade now, 2024 to 2033
+  WHAT PROTECTS IT · what protects it · Artisan decade 2064 to 2073
+    TEMPLATED tpl_depth · rescue.output: What you make protects it, work you finish and show, and you find the time for that work in a later decade.
+
+══ rescue .none (正官 strained by the Virtuoso, its Sage decade from 77) · born 1977-01-27 12:00 female · 丙辰 辛丑 甲申 庚午 · A Magistrate structure · 正官格
+  decades: 1984(7) 七杀 · 1994(17) 正财 · 2004(27) 偏财 · 2014(37) 伤官 · 2024(47) 食神 · 2034(57) 劫财 · 2044(67) 比肩 · 2054(77) 正印 · 2064(87) 偏印
+  MISSING no Twin · it arrives with your decade 2044 to 2053
+  WHAT PROTECTS IT · what protects it · Sage decade 2054 to 2063 · Alchemist decade 2064 to 2073
+    TEMPLATED tpl_depth · rescue.seal: Support protects it, a teacher or a backer or a home base, and you find that support in a later decade.

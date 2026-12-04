@@ -255,6 +255,9 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const statusUnit = fill(statusKey, { breakers: breakers.join(' and the '), stand: pl(breakers.length, 'stands', 'stand'), gods: P }, statusText2);
   const rel = (l) => (l === cur ? 'now' : cur && l.startYear === (luck[luck.indexOf(cur) + 1] || {}).startYear ? 'next' : l.endAge < age ? 'already lived' : 'later');
   let rescueDecs = s.rescueDecades.map((r) => luck.find((l) => l.startYear === r.startYear)).filter((l) => l && l.startAge <= DEC_MAX);
+  // RB-003: with none inside the reading window, the decades past 75 the engine computes, before the .none form says no
+  // decade brings it
+  if (!rescueDecs.length) rescueDecs = s.rescueDecades.map((r) => luck.find((l) => l.startYear === r.startYear)).filter(Boolean);
   // DOM-7 A (B-005): an idle self structure names the family of its nearest decade still to come (officer, wealth or
   // output), with that family's decades; with none to come it reads the officer, as before
   let rescueFam = s.rescue;
@@ -276,7 +279,8 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const season = seasonOf(chart, { hourUnknown: hu });
   const seasonGods = new Set((season?.asks || []).map((a) => a.god));
   const missing = profile.filter((g) => g.state === 'absent').map((g) => {
-    const decs = luck.filter((l) => l.god === g.god && l.startAge <= DEC_MAX);
+    // every decade the engine computes, not only those to 75: "no decade of yours brings it" only where none does (RB-003)
+    const decs = luck.filter((l) => l.god === g.god);
     const nowOrNext = decs.find((l) => l.endAge >= age);
     const tag = [hu ? `not in your three known gates · your Hour Gate could hold it` : `no ${persona(g.god)}`, seasonGods.has(g.god) ? 'your season asks for it too' : null,
       nowOrNext ? (nowOrNext.startAge <= age ? `it comes with your decade now, ${nowOrNext.startYear} to ${nowOrNext.endYear}` : `it arrives with your decade ${nowOrNext.startYear} to ${nowOrNext.endYear}`) : decs.length ? `your ${persona(g.god)} decade ${decs[decs.length - 1].startYear} to ${decs[decs.length - 1].endYear} is lived` : 'no decade of yours brings it'].filter(Boolean).join(' · ');

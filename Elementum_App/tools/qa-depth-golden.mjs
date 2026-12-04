@@ -224,6 +224,14 @@ const reader = (birth, hu = false) => {
   // the golden chart: nothing thin to release and nothing absent, so every block stays
   eq('DM-1 golden', 'sheet', sheet({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }, false), 'Release Metal and Earth. Grow Fire, Wood and Water. || Metal abundant R* · Earth abundant R* · Fire thin E* · Wood abundant E* · Water thin E*');
 }
+{ // RB-003 (live): "no decade of yours brings it" only where no decade the engine computes brings it. B095 (born 2000):
+  // the General comes from 89 and the Magistrate from 79, past the reading window of 75
+  const { chart, opts } = reader({ year: 2000, month: 12, day: 8, hour: 23, gender: 'male' }); const B = resolveBlueprint(chart, resolvePositions(chart, false), opts);
+  eq('RB-003 B095', 'missing labels', B.runs.missing.filter((m) => /General|Magistrate/.test(m.label)).map((m) => m.label).join(' | '), 'no General · it arrives with your decade 2089 to 2098 | no Magistrate · your season asks for it too · it arrives with your decade 2079 to 2088');
+  // its rescue: the Artisan decade from 85 (a 建禄 strained by the unchecked General) read the .none form
+  const g = reader({ year: 1979, month: 12, day: 22, hour: 9, gender: 'female' }); const x = resolveBlueprint(g.chart, resolvePositions(g.chart, false), g.opts).structure.rescue;
+  eq('RB-003 1979-12-22', 'rescue', `${x.key.split('· ')[1]} | ${x.label}`, 'rescue.output | what protects it · Artisan decade 2064 to 2073');
+}
 // ── DOM-7 A (owner 2026-12-01, "on the dev site first"): each case reads both states of the switch. dom7: false is
 // elementum.life (today's output, unchanged), dom7: true is the dev site (DOM7 in domainsResolve.js). ──
 { // item 1 (D-001, RD-005): two seats in one gate. D074 (己 born 戌, Wealth): How you are reads the Rival inside the Month

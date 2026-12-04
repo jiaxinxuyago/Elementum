@@ -1,0 +1,65 @@
+
+══ B015 first audit (建禄, officer path) · born 1979-11-20 23:00 male · 己未 乙亥 壬辰 庚子
+  stems: year 己 正官 · month 乙 伤官 · hour 庚 偏印
+  seated: year-stem 正官 · year-branch 正官 · month-stem 伤官 · month-branch 比肩 · day-branch 七杀 · hour-stem 偏印 · hour-branch 劫财
+  today, both states: A Self-made structure · 建禄格 · Formed. STRUCTURE jianlu_ge · status.formed.none.officer
+
+══ B145 first audit (月刃, officer path) · born 2004-03-16 22:00 female · 甲申 丁卯 甲午 乙亥
+  stems: year 甲 比肩 · month 丁 伤官 · hour 乙 劫财
+  seated: year-stem 比肩 · year-branch 七杀 · month-stem 伤官 · month-branch 劫财 · day-branch 伤官 · hour-stem 劫财 · hour-branch 偏印
+  today, both states: A Rival structure · 月刃格 · Formed. STRUCTURE yueren_ge · status.formed.none.officer
+
+  B015: the officer test the Magistrate structure uses (正官格: 伤官 seated → a seal anywhere cures it, 官逢伤而透印) finds
+        the seal 庚 on the hour stem and keeps it formed. The report's parenthetical (伤官 on a stem beside the officer
+        strains it unless a seal or wealth sits between) finds 乙 beside 己 with nothing between and strains it.
+  B145: the officer is the General 庚, inside the year branch 申. The officer structures' test for a General treats the
+        Virtuoso 丁 as its control (伤官驾杀, 食神制杀), not a breaker; the report counts 丁 on show as the breaker.
+
+Sweep of 3000 charts: self structures formed on the officer path, by what sits with the officer
+  32	jianlu_ge · officer 正官 on show · 伤官 none · seal yes · wealth yes
+  16	jianlu_ge · officer 正官 on show · 伤官 none · seal yes · wealth no
+  11	yueren_ge · officer 正官 on show · 伤官 none · seal yes · wealth yes
+  11	yueren_ge · officer 七杀 only · 伤官 none · seal yes · wealth yes
+  11	yuejie_ge · officer 正官 on show · 伤官 none · seal yes · wealth yes
+  9	jianlu_ge · officer 正官 on show · 伤官 on show · seal yes · wealth no
+  7	jianlu_ge · officer 正官 on show · 伤官 on show · seal no · wealth yes
+  7	jianlu_ge · officer 正官 on show · 伤官 on show · seal yes · wealth yes
+  6	yuejie_ge · officer 正官 on show · 伤官 none · seal no · wealth yes
+  6	yuejie_ge · officer 正官 on show · 伤官 none · seal yes · wealth no
+  6	yueren_ge · officer 正官 on show · 伤官 none · seal yes · wealth no
+  5	yueren_ge · officer 正官 inside · 伤官 none · seal yes · wealth yes
+  4	yueren_ge · officer 七杀 only · 伤官 on show · seal yes · wealth yes
+  4	yuejie_ge · officer 正官 on show · 伤官 on show · seal no · wealth yes
+  4	yueren_ge · officer 正官 on show · 伤官 none · seal no · wealth yes
+  4	yueren_ge · officer 正官 inside · 伤官 none · seal yes · wealth no
+  4	yueren_ge · officer 七杀 only · 伤官 none · seal yes · wealth no
+  4	jianlu_ge · officer 正官 on show · 伤官 inside · seal yes · wealth yes
+  4	yueren_ge · officer 正官 inside · 伤官 on show · seal yes · wealth yes
+  4	jianlu_ge · officer 正官 on show · 伤官 none · seal no · wealth yes
+  3	yueren_ge · officer 正官 on show · 伤官 inside · seal yes · wealth yes
+  3	jianlu_ge · officer 正官 on show · 伤官 none · seal no · wealth no
+  3	yuejie_ge · officer 正官 on show · 伤官 inside · seal yes · wealth yes
+  2	yueren_ge · officer 正官 inside · 伤官 none · seal no · wealth yes
+  2	yueren_ge · officer 七杀 only · 伤官 none · seal no · wealth yes
+  2	yueren_ge · officer 正官 inside · 伤官 none · seal no · wealth no
+  2	yueren_ge · officer 七杀 only · 伤官 inside · seal yes · wealth no
+  2	yuejie_ge · officer 正官 on show · 伤官 inside · seal no · wealth yes
+  2	yueren_ge · officer 正官 on show · 伤官 inside · seal yes · wealth no
+  2	yueren_ge · officer 七杀 only · 伤官 inside · seal yes · wealth yes
+  2	jianlu_ge · officer 正官 on show · 伤官 on show · seal no · wealth no
+  2	yueren_ge · officer 七杀 only · 伤官 on show · seal no · wealth yes
+  2	yueren_ge · officer 正官 inside · 伤官 on show · seal no · wealth yes
+  2	yueren_ge · officer 七杀 only · 伤官 on show · seal yes · wealth no
+  1	jianlu_ge · officer 正官 on show · 伤官 inside · seal no · wealth yes
+  1	yueren_ge · officer 正官 on show · 伤官 on show · seal yes · wealth no
+  1	yuejie_ge · officer 正官 on show · 伤官 none · seal no · wealth no
+  1	yuejie_ge · officer 正官 on show · 伤官 on show · seal yes · wealth yes
+  1	yuejie_ge · officer 正官 on show · 伤官 inside · seal yes · wealth no
+  1	yueren_ge · officer 正官 inside · 伤官 on show · seal yes · wealth no
+  1	yueren_ge · officer 正官 inside · 伤官 inside · seal yes · wealth yes
+  1	yuejie_ge · officer 正官 on show · 伤官 on show · seal yes · wealth no
+  1	yuejie_ge · officer 正官 on show · 伤官 inside · seal no · wealth no
+  1	jianlu_ge · officer 正官 on show · 伤官 inside · seal yes · wealth no
+  1	yueren_ge · officer 正官 inside · 伤官 inside · seal yes · wealth no
+  1	yueren_ge · officer 正官 inside · 伤官 inside · seal no · wealth yes
+  1	yueren_ge · officer 正官 on show · 伤官 inside · seal no · wealth yes
