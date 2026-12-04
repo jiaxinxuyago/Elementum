@@ -7,7 +7,11 @@ def N(s):
     s = s.replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"').replace(' ', ' ').replace('…', '...')
     return re.sub(r'\s+', ' ', s).strip()
 def K(s):  # match key: lower case, no trailing punctuation
-    return re.sub(r'[\s.!?:;,—–-]+$', '', N(s).lower())
+    return re.sub(r'[\s.!?:;,—–-]+$', '', N(s))
+def K2(s):  # letters, digits and CJK only, case kept: for a line whose dots or quote marks the page changes
+    return re.sub(r'[^A-Za-z0-9\u4e00-\u9fff]+', '', N(s))
+IDKEY = re.compile(r'(^|\.)(metric|domains|dm_element|door_note|function|ruling_domains|target_domains|family_key|key|slot_kind|trigger_gods|gods|god|primary)(\[\d+\])?(\.[a-z]+)?$')
+SNAKE = re.compile(r'^[a-z0-9]+(_[a-z0-9]+)+$')
 SENT = re.compile(r'(?<=[.!?])["\')\]]*\s+(?=[A-Z0-9"\'(一-鿿{])')
 def sents(s):
     return [x for x in (p.strip() for p in SENT.split(N(s))) if x]
@@ -17,6 +21,7 @@ def words(s): return WORD.findall(N(s).lower())
 class Index:
     def __init__(self, content_json):
         self.exact = collections.defaultdict(list)   # K(sentence or whole) -> [(src, file, key)]
+        self.exact2 = collections.defaultdict(list)
         self.tpl = []                                # (regex, src, file, key)
         self.tpl_gram = collections.defaultdict(set) # word 2-gram -> template ids
         self.nst = 0; self.nct = 0; self.files = set()
@@ -43,6 +48,10 @@ class Index:
                     yield from walk(d.get('candidates', {}), '', ax + '/' + fn)
     def add(self, src, f, kp, v):
         ref = (src, f, kp)
+        # an id or a tag is not a line a reader sees (edge.metric, edge.domains[], door_note, function ...)
+        if SNAKE.match(v.strip()) or (IDKEY.search(kp) and len(v.split()) <= 2): return
+        k2 = K2(v)
+        if (len(k2) >= 20 or (re.search(r'[\u4e00-\u9fff]', k2) and len(k2) >= 6)) and len(self.exact2[k2]) < 20: self.exact2[k2].append(ref)
         parts = [v] + ([x for x in v.split('|')] if '|' in v and len(v) < 160 else [])
         for part in parts:
             units = [part] + sents(part)
@@ -64,6 +73,8 @@ class Index:
         k = K(u)
         if not k: return []
         if k in self.exact: return self.exact[k]
+        k2 = K2(u)
+        if k2 in self.exact2: return self.exact2[k2]
         w = words(u); cand = collections.Counter()
         for i in range(len(w) - 1):
             for t in self.tpl_gram.get((w[i], w[i + 1]), ()): cand[t] += 1

@@ -128,12 +128,22 @@ def family_grammar(file,fam,rows):
         out.append(d)
     return out,dict(bad)
 def strict_class(vals):
-    """a set of sub keys of a registry field: the set whose members hold every value, or None."""
+    """a set of sub keys: the set whose members hold every value, or None."""
     vals=set(vals)
-    order=['DOMAIN','GATE','FAMILY','TENSE','ALTERNATE','VOLUME','CONDITION','ELEMENT','GOD','STAR','EVENT_KIND','GROUND','SHOWN','STRENGTH','TIER','FAMILY_KEY']
+    if not vals: return None
+    if all(re.fullmatch(r'[A-Z][a-z]+×[A-Z][a-z]+',v) for v in vals): return 'ELEMENT_PAIR_UNORDERED'
+    if all(re.fullmatch(r'[a-z]+>[a-z]+',v) for v in vals): return 'ELEMENT_PAIR'
+    order=['DOMAIN','GATE','FAMILY','TENSE','ALTERNATE','VOLUME','CONDITION','ELEMENT','GOD','STAR','EVENT_KIND','GROUND','SHOWN','STRENGTH','TIER','LEVEL_BAND','PAIR_RELATION','BRIDGE','PERIOD_SIDE','SELF_REPORT_CHAPTER','SELF_REPORT_DOMAIN']
     for c in order:
         if vals<=SETS[c]: return c
-    if vals<= {'catalyst','friction','balanced'} or vals<={'grow','release','keep'} or vals<={'helping','heavy'}: return 'POLE'
+    if vals<= {'catalyst','friction','balanced'} or vals<={'grow','release','keep'} or vals<={'grow','release','even'}: return 'POLE'
     if vals<=SETS['CARRY_STATE']: return 'CARRY_STATE'
     if vals<= {v.capitalize() for v in SETS['FAMILY']}: return 'FAMILY'
+    if vals<=SETS['RELATION_ALIAS'] or vals<=SETS['FAMILY_KEY']: return 'FAMILY'
+    return None
+ALIAS_NOTE={'RELATION':'written with the relation aliases own, feeds, tames, you_feed, you_tame','KEY':'written with the family keys self, output, wealth, officer, resource'}
+def alias_of(vals):
+    vals=set(vals)
+    if vals<=SETS['RELATION_ALIAS']: return ALIAS_NOTE['RELATION']
+    if vals<=SETS['FAMILY_KEY']: return ALIAS_NOTE['KEY']
     return None

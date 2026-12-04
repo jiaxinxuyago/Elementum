@@ -8,3 +8,4 @@
 - 07:47 pass 1 done: 57 jobs, 0 missed, 0 page errors. Coordinator asked for every disclosure opened at every tier: pass 2 (disclosures only, jobs2.txt, files p2-*) launched. build.py drops pass 1 door records when p2 files are present
 - 08:34 pass 2 and 3 (disclosures at every tier) done: 48 + 12 jobs, 0 missed, 0 page errors. Final build: 125 pages, 2983 fields. Outputs written: pages.json, fields_raw.json, walk_log.txt, SUMMARY.md, raw/. Server on 5190 stopped
 - 09:06 buddy check FAIL (4 blockers, 10 should fix). Rework started: walker and collector changes, new walks, new build rules
+- 09:09 rework walk launched (jobs3.txt, raw in 1a-raw/v3): two new charts (1984-07-22 09:00 at clock 2026-07-07, 1968-12-25 no hour at clock 2027-03-15) full at three tiers. The Almanac rewalked for every old chart, tier and date, with the door pages and the year templates split

@@ -27,3 +27,7 @@
 - second deep pass done (3 runs, 0 failed). Dev server on 5191 stopped
 - AFTER THE BUDDY CHECK, DONE: all six JSON files and SUMMARY.md rebuilt (section 9 lists each QA finding and the change). Order to make them again: codemap.mjs > inv_station.py (uses keygram.py) > inv_code.mjs > map_content.mjs > assets.py > deepwalk.mjs runs (server on 5191) > probe_walk.py > build_outputs.py > inv_icons.mjs > build_outputs2.py > build_outputs3.py > build_summary.py
 - second check: narrow FAIL. Reading QA2.md and rulings section E
+- second check, applied: keygram.py, inv_station.py, inv_code.mjs (82 sets: PERIOD_SIDE, BREAKER, BREAKER_DETAIL, LUNAR_SIDE added, POLE and FAMILY fixed), build_outputs.py (keys table 13, forced answers, thin yes with a named reader 19, two-level templates, code table statuses)
+- count check by script: 103 unit families (78 full product, 25 with stated absent cells, 0 unexplained), 78 other templates (0 unexplained)
+- obsolete feed 77 rows (written_no_page 62, old_design_only 12, parked_by_ruling 3). Kept out: 7 reader_exists_not_drawn, 13 keys, 13 empty or push
+- AFTER THE SECOND CHECK, DONE: six JSON files and SUMMARY.md rebuilt (176 lines, new section 10). No server was run. Nothing written outside work/1b
