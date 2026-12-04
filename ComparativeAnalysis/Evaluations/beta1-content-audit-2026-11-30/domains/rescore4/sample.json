@@ -1,0 +1,376 @@
+{
+ "D": [
+  {
+   "id": "D007",
+   "title": "Mind · Underfueled · age 35 · born 1991-2-8 3:00 male"
+  },
+  {
+   "id": "D011",
+   "title": "Social · Underfueled · age 35 · born 1991-5-11 9:00 female"
+  },
+  {
+   "id": "D015",
+   "title": "Health · Underfueled · age 35 · born 1991-5-11 9:00 female"
+  },
+  {
+   "id": "D018",
+   "title": "Career · Underfueled · age 35 · born 1991-8-14 15:00 male"
+  },
+  {
+   "id": "D023",
+   "title": "Family · Underfueled · age 35 · born 1991-11-17 21:00 female"
+  },
+  {
+   "id": "D035",
+   "title": "Growth · Underfueled · age 34 · born 1992-2-15 3:00 male"
+  },
+  {
+   "id": "D041",
+   "title": "Wealth · Underfueled · age 34 · born 1992-5-18 9:00 female"
+  },
+  {
+   "id": "D044",
+   "title": "Family · Underfueled · age 34 · born 1992-8-21 15:00 male"
+  },
+  {
+   "id": "D056",
+   "title": "Love · Overfueled · age 34 · born 1992-11-24 21:00 female"
+  },
+  {
+   "id": "D057",
+   "title": "Career · Overfueled · age 33 · no birth hour · born 1993-2-22 3:00 male"
+  },
+  {
+   "id": "D074",
+   "title": "Wealth · Overfueled · age 33 · born 1993-11-4 21:00 female"
+  },
+  {
+   "id": "D079",
+   "title": "Growth · Overfueled · age 33 · born 1993-11-4 21:00 female"
+  },
+  {
+   "id": "D091",
+   "title": "Mind · Balanced · age 32 · born 1994-8-8 15:00 male"
+  },
+  {
+   "id": "D099",
+   "title": "Health · Underfueled · age 31 · no birth hour · born 1995-5-12 9:00 female"
+  },
+  {
+   "id": "D119",
+   "title": "Social · Overfueled · age 29 · born 1997-2-23 3:00 male"
+  },
+  {
+   "id": "D123",
+   "title": "Wealth · Balanced · age 29 · no birth hour · born 1997-8-2 15:00 male"
+  },
+  {
+   "id": "D141",
+   "title": "Social · Balanced · age 24 · no birth hour · born 2002-2-4 3:00 male"
+  },
+  {
+   "id": "D144",
+   "title": "Family · Overfueled · age 23 · born 2003-2-11 3:00 male"
+  },
+  {
+   "id": "D147",
+   "title": "Social · Overfueled · age 23 · born 2003-8-17 15:00 male"
+  },
+  {
+   "id": "D155",
+   "title": "Love · Underfueled · age 68 · born 1958-2-20 3:00 male"
+  },
+  {
+   "id": "D158",
+   "title": "Career · Underfueled · age 68 · born 1958-5-23 9:00 female"
+  },
+  {
+   "id": "D171",
+   "title": "Health · Underfueled · age 68 · born 1958-11-2 21:00 female"
+  },
+  {
+   "id": "D190",
+   "title": "Wealth · Overfueled · age 67 · born 1959-11-9 21:00 female"
+  },
+  {
+   "id": "D205",
+   "title": "Mind · Underfueled · age 66 · born 1960-11-16 21:00 female"
+  },
+  {
+   "id": "D206",
+   "title": "Family · Balanced · age 65 · born 1961-5-17 9:00 female"
+  },
+  {
+   "id": "D221",
+   "title": "Love · Underfueled · age 63 · born 1963-8-7 15:00 male"
+  },
+  {
+   "id": "D226",
+   "title": "Love · Overfueled · age 62 · born 1964-2-8 3:00 male"
+  },
+  {
+   "id": "D235",
+   "title": "Career · Underfueled · age 59 · born 1967-2-2 3:00 male"
+  },
+  {
+   "id": "D236",
+   "title": "Mind · Underfueled · age 59 · born 1967-2-2 3:00 male"
+  },
+  {
+   "id": "D240",
+   "title": "Growth · Overfueled · age 56 · born 1970-2-23 3:00 male"
+  },
+  {
+   "id": "D999",
+   "title": "Units no sampled chart reaches (123); read as a seat sheet"
+  }
+ ],
+ "B": [
+  {
+   "id": "B011",
+   "title": "Blueprint · A Virtuoso structure · 伤官格 · 己 Balanced · born 1997-8-24 23:00"
+  },
+  {
+   "id": "B014",
+   "title": "Blueprint · A Rival structure · 月刃格 · 壬 Overfueled · born 1978-12-26 18:00"
+  },
+  {
+   "id": "B016",
+   "title": "Blueprint · A Steward structure · 正财格 · 丙 Underfueled · no birth hour · born 1982-1-13 16:00"
+  },
+  {
+   "id": "B017",
+   "title": "Blueprint · A Self-made structure · 建禄格 · 丙 Overfueled · born 1998-5-19 19:00"
+  },
+  {
+   "id": "B022",
+   "title": "Blueprint · An Alchemist structure · 偏印格 · 癸 Overfueled · no birth hour · born 1973-9-24 13:00"
+  },
+  {
+   "id": "B025",
+   "title": "Blueprint · A Virtuoso structure · 伤官格 · 丁 Underfueled · born 1988-4-12 13:00"
+  },
+  {
+   "id": "B029",
+   "title": "Blueprint · A General structure · 七杀格 · 乙 Underfueled · born 2003-9-19 16:00"
+  },
+  {
+   "id": "B045",
+   "title": "Blueprint · A Magistrate structure · 正官格 · 癸 Underfueled · born 2001-10-27 21:00"
+  },
+  {
+   "id": "B048",
+   "title": "Blueprint · A Virtuoso structure · 伤官格 · 丙 Underfueled · no birth hour · born 1998-7-18 0:00"
+  },
+  {
+   "id": "B060",
+   "title": "Blueprint · A Self-made structure · 建禄格 · 丁 Overfueled · born 1963-6-23 21:00"
+  },
+  {
+   "id": "B066",
+   "title": "Blueprint · A Magistrate structure · 正官格 · 己 Underfueled · born 1995-2-27 10:00"
+  },
+  {
+   "id": "B069",
+   "title": "Blueprint · A Rival structure · 月劫格 · 癸 Overfueled · born 1961-11-26 19:00"
+  },
+  {
+   "id": "B075",
+   "title": "Blueprint · A Magistrate structure · 正官格 · 甲 Underfueled · born 1989-9-11 12:00"
+  },
+  {
+   "id": "B076",
+   "title": "Blueprint · An Artisan structure · 食神格 · 辛 Overfueled · born 1958-2-3 10:00"
+  },
+  {
+   "id": "B077",
+   "title": "Blueprint · A Horizon structure · 偏财格 · 乙 Balanced · born 2001-7-21 17:00"
+  },
+  {
+   "id": "B087",
+   "title": "Blueprint · A Rival structure · 月刃格 · 庚 Overfueled · born 2007-9-23 17:00"
+  },
+  {
+   "id": "B089",
+   "title": "Blueprint · A Steward structure · 正财格 · 丁 Balanced · no birth hour · born 1985-8-16 14:00"
+  },
+  {
+   "id": "B090",
+   "title": "Blueprint · A General structure · 七杀格 · 戊 Balanced · born 1976-11-12 3:00"
+  },
+  {
+   "id": "B092",
+   "title": "Blueprint · A Virtuoso structure · 伤官格 · 丁 Underfueled · no birth hour · born 1976-5-5 1:00"
+  },
+  {
+   "id": "B095",
+   "title": "Blueprint · An Artisan structure · 食神格 · 辛 Underfueled · born 2000-12-8 23:00"
+  },
+  {
+   "id": "B102",
+   "title": "Blueprint · A Rival structure · 月劫格 · 己 Overfueled · born 1985-10-27 22:00"
+  },
+  {
+   "id": "B111",
+   "title": "Blueprint · A Sage structure · 正印格 · 壬 Underfueled · no birth hour · born 2007-1-28 1:00"
+  },
+  {
+   "id": "B116",
+   "title": "Blueprint · A Horizon structure · 偏财格 · 庚 Underfueled · born 1991-3-1 2:00"
+  },
+  {
+   "id": "B117",
+   "title": "Blueprint · A Horizon structure · 偏财格 · 戊 Underfueled · born 1976-12-2 20:00"
+  },
+  {
+   "id": "B131",
+   "title": "Blueprint · An Alchemist structure · 偏印格 · 壬 Balanced · born 1962-6-2 23:00"
+  },
+  {
+   "id": "B133",
+   "title": "Blueprint · A Horizon structure · 偏财格 · 辛 Overfueled · born 1981-7-12 3:00"
+  },
+  {
+   "id": "B143",
+   "title": "Blueprint · A Self-made structure · 建禄格 · 戊 Overfueled · born 1988-5-3 9:00"
+  },
+  {
+   "id": "B148",
+   "title": "Blueprint · An Artisan structure · 食神格 · 丙 Overfueled · born 1999-2-23 19:00"
+  },
+  {
+   "id": "B150",
+   "title": "Blueprint · A Rival structure · 月刃格 · 甲 Overfueled · born 2004-3-16 22:00"
+  },
+  {
+   "id": "B154",
+   "title": "Blueprint · A Sage structure · 正印格 · 乙 Overfueled · born 1971-11-16 15:00"
+  },
+  {
+   "id": "B999",
+   "title": "Units no sampled chart reaches (105), read raw"
+  }
+ ],
+ "S": [
+  {
+   "id": "S003",
+   "title": "The Twin at the Month Gate · The Rising Chapter · ruled domains Career, Social"
+  },
+  {
+   "id": "S005",
+   "title": "The Twin inside the Day Gate · The Home Chapter · ruled domains Love, Social"
+  },
+  {
+   "id": "S007",
+   "title": "The Twin inside the Hour Gate · The Late Chapter · ruled domains Family, Growth"
+  },
+  {
+   "id": "S008",
+   "title": "The Rival at the Year Gate · The Early Chapter · ruled domains Wealth, Social"
+  },
+  {
+   "id": "S012",
+   "title": "The Rival inside the Day Gate · The Home Chapter · ruled domains Love, Wealth"
+  },
+  {
+   "id": "S013",
+   "title": "The Rival at the Hour Gate · The Late Chapter · ruled domains Wealth, Growth"
+  },
+  {
+   "id": "S015",
+   "title": "The Artisan at the Year Gate · The Early Chapter · ruled domains Social, Health"
+  },
+  {
+   "id": "S016",
+   "title": "The Artisan inside the Year Gate · The Early Chapter · ruled domains Family, Health"
+  },
+  {
+   "id": "S021",
+   "title": "The Artisan inside the Hour Gate · The Late Chapter · ruled domains Family, Health"
+  },
+  {
+   "id": "S024",
+   "title": "The Virtuoso at the Month Gate · The Rising Chapter · ruled domains Career, Social"
+  },
+  {
+   "id": "S025",
+   "title": "The Virtuoso inside the Month Gate · The Rising Chapter · ruled domains Career, Mind"
+  },
+  {
+   "id": "S026",
+   "title": "The Virtuoso inside the Day Gate · The Home Chapter · ruled domains Love, Mind"
+  },
+  {
+   "id": "S029",
+   "title": "The Horizon at the Year Gate · The Early Chapter · ruled domains Wealth, Family"
+  },
+  {
+   "id": "S030",
+   "title": "The Horizon inside the Year Gate · The Early Chapter · ruled domains Family, Wealth"
+  },
+  {
+   "id": "S033",
+   "title": "The Horizon inside the Day Gate · The Home Chapter · ruled domains Love, Social, Wealth"
+  },
+  {
+   "id": "S038",
+   "title": "The Steward at the Month Gate · The Rising Chapter · ruled domains Career, Wealth"
+  },
+  {
+   "id": "S039",
+   "title": "The Steward inside the Month Gate · The Rising Chapter · ruled domains Career, Wealth"
+  },
+  {
+   "id": "S041",
+   "title": "The Steward at the Hour Gate · The Late Chapter · ruled domains Wealth, Family"
+  },
+  {
+   "id": "S043",
+   "title": "The General at the Year Gate · The Early Chapter · ruled domains Social, Career"
+  },
+  {
+   "id": "S046",
+   "title": "The General inside the Month Gate · The Rising Chapter · ruled domains Career, Health"
+  },
+  {
+   "id": "S048",
+   "title": "The General at the Hour Gate · The Late Chapter · ruled domains Career, Growth, Family"
+  },
+  {
+   "id": "S051",
+   "title": "The Magistrate inside the Year Gate · The Early Chapter · ruled domains Family, Growth"
+  },
+  {
+   "id": "S052",
+   "title": "The Magistrate at the Month Gate · The Rising Chapter · ruled domains Career, Social"
+  },
+  {
+   "id": "S055",
+   "title": "The Magistrate at the Hour Gate · The Late Chapter · ruled domains Family, Social, Career"
+  },
+  {
+   "id": "S057",
+   "title": "The Alchemist at the Year Gate · The Early Chapter · ruled domains Mind, Social"
+  },
+  {
+   "id": "S061",
+   "title": "The Alchemist inside the Day Gate · The Home Chapter · ruled domains Love, Mind"
+  },
+  {
+   "id": "S063",
+   "title": "The Alchemist inside the Hour Gate · The Late Chapter · ruled domains Family, Mind, Growth"
+  },
+  {
+   "id": "S065",
+   "title": "The Sage inside the Year Gate · The Early Chapter · ruled domains Family, Growth, Health"
+  },
+  {
+   "id": "S067",
+   "title": "The Sage inside the Month Gate · The Rising Chapter · ruled domains Mind, Career, Growth"
+  },
+  {
+   "id": "S070",
+   "title": "The Sage inside the Hour Gate · The Late Chapter · ruled domains Family, Health, Mind"
+  }
+ ]
+}

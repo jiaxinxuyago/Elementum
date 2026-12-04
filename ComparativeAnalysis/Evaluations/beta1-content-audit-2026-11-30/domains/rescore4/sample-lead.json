@@ -1,0 +1,278 @@
+{
+ "D007": {
+  "first_rescore_id": "D007"
+ },
+ "D011": {
+  "first_rescore_id": "D011"
+ },
+ "D015": {
+  "first_rescore_id": "D015"
+ },
+ "D018": {
+  "first_rescore_id": "D018"
+ },
+ "D023": {
+  "first_rescore_id": "D023"
+ },
+ "D035": {
+  "first_rescore_id": "D035"
+ },
+ "D041": {
+  "first_rescore_id": "D041"
+ },
+ "D044": {
+  "first_rescore_id": "D044"
+ },
+ "D056": {
+  "first_rescore_id": "D056"
+ },
+ "D057": {
+  "first_rescore_id": "D057"
+ },
+ "D074": {
+  "first_rescore_id": "D074"
+ },
+ "D079": {
+  "first_rescore_id": "D079"
+ },
+ "D091": {
+  "first_rescore_id": "D091"
+ },
+ "D099": {
+  "first_rescore_id": "D099"
+ },
+ "D119": {
+  "first_rescore_id": "D119"
+ },
+ "D123": {
+  "first_rescore_id": "D123"
+ },
+ "D141": {
+  "first_rescore_id": "D141"
+ },
+ "D144": {
+  "first_rescore_id": "D144"
+ },
+ "D147": {
+  "first_rescore_id": "D147"
+ },
+ "D155": {
+  "first_rescore_id": "D155"
+ },
+ "D158": {
+  "first_rescore_id": "D158"
+ },
+ "D171": {
+  "first_rescore_id": "D171"
+ },
+ "D190": {
+  "first_rescore_id": "D190"
+ },
+ "D205": {
+  "first_rescore_id": "D205"
+ },
+ "D206": {
+  "first_rescore_id": "D206"
+ },
+ "D221": {
+  "first_rescore_id": "D221"
+ },
+ "D226": {
+  "first_rescore_id": "D226"
+ },
+ "D235": {
+  "first_rescore_id": "D235"
+ },
+ "D236": {
+  "first_rescore_id": "D236"
+ },
+ "D240": {
+  "first_rescore_id": "D240"
+ },
+ "D999": {
+  "first_rescore_id": "D999"
+ },
+ "B011": {
+  "first_rescore_id": "B011"
+ },
+ "B014": {
+  "first_rescore_id": "B014"
+ },
+ "B016": {
+  "first_rescore_id": "B016"
+ },
+ "B017": {
+  "first_rescore_id": "B017"
+ },
+ "B022": {
+  "first_rescore_id": "B022"
+ },
+ "B025": {
+  "first_rescore_id": "B025"
+ },
+ "B029": {
+  "first_rescore_id": "B029"
+ },
+ "B045": {
+  "first_rescore_id": "B045"
+ },
+ "B048": {
+  "first_rescore_id": "B048"
+ },
+ "B060": {
+  "first_rescore_id": "B060"
+ },
+ "B066": {
+  "first_rescore_id": "B066"
+ },
+ "B069": {
+  "first_rescore_id": "B069"
+ },
+ "B075": {
+  "first_rescore_id": "B075"
+ },
+ "B076": {
+  "first_rescore_id": "B076"
+ },
+ "B077": {
+  "first_rescore_id": "B077"
+ },
+ "B087": {
+  "first_rescore_id": "B087"
+ },
+ "B089": {
+  "first_rescore_id": "B089"
+ },
+ "B090": {
+  "first_rescore_id": "B090"
+ },
+ "B092": {
+  "first_rescore_id": "B092"
+ },
+ "B095": {
+  "first_rescore_id": "B095"
+ },
+ "B102": {
+  "first_rescore_id": "B102"
+ },
+ "B111": {
+  "first_rescore_id": "B111"
+ },
+ "B116": {
+  "first_rescore_id": "B116"
+ },
+ "B117": {
+  "first_rescore_id": "B117"
+ },
+ "B131": {
+  "first_rescore_id": "B131"
+ },
+ "B133": {
+  "first_rescore_id": "B133"
+ },
+ "B143": {
+  "first_rescore_id": "B143"
+ },
+ "B148": {
+  "first_rescore_id": "B148"
+ },
+ "B150": {
+  "first_rescore_id": "B150"
+ },
+ "B154": {
+  "first_rescore_id": "B154"
+ },
+ "B999": {
+  "first_rescore_id": "B999"
+ },
+ "S003": {
+  "first_rescore_id": "S003"
+ },
+ "S005": {
+  "first_rescore_id": "S005"
+ },
+ "S007": {
+  "first_rescore_id": "S007"
+ },
+ "S008": {
+  "first_rescore_id": "S008"
+ },
+ "S012": {
+  "first_rescore_id": "S012"
+ },
+ "S013": {
+  "first_rescore_id": "S013"
+ },
+ "S015": {
+  "first_rescore_id": "S015"
+ },
+ "S016": {
+  "first_rescore_id": "S016"
+ },
+ "S021": {
+  "first_rescore_id": "S021"
+ },
+ "S024": {
+  "first_rescore_id": "S024"
+ },
+ "S025": {
+  "first_rescore_id": "S025"
+ },
+ "S026": {
+  "first_rescore_id": "S026"
+ },
+ "S029": {
+  "first_rescore_id": "S029"
+ },
+ "S030": {
+  "first_rescore_id": "S030"
+ },
+ "S033": {
+  "first_rescore_id": "S033"
+ },
+ "S038": {
+  "first_rescore_id": "S038"
+ },
+ "S039": {
+  "first_rescore_id": "S039"
+ },
+ "S041": {
+  "first_rescore_id": "S041"
+ },
+ "S043": {
+  "first_rescore_id": "S043"
+ },
+ "S046": {
+  "first_rescore_id": "S046"
+ },
+ "S048": {
+  "first_rescore_id": "S048"
+ },
+ "S051": {
+  "first_rescore_id": "S051"
+ },
+ "S052": {
+  "first_rescore_id": "S052"
+ },
+ "S055": {
+  "first_rescore_id": "S055"
+ },
+ "S057": {
+  "first_rescore_id": "S057"
+ },
+ "S061": {
+  "first_rescore_id": "S061"
+ },
+ "S063": {
+  "first_rescore_id": "S063"
+ },
+ "S065": {
+  "first_rescore_id": "S065"
+ },
+ "S067": {
+  "first_rescore_id": "S067"
+ },
+ "S070": {
+  "first_rescore_id": "S070"
+ }
+}

@@ -726,3 +726,61 @@ Open, for the owner: the six held units (`rescore/batch-held.json`: the AU-11 se
 Not verified: no second re-score yet and no independent reading of the landed pages; no screen was opened in a browser (the Domains screen prints the notes the resolver returns, and no `.jsx` file was edited). The P-1, ", and you" and best-when rules are word patterns: they fail the live station where the batch's measures found the breach, but a sentence of the shape in other words would pass them.
 
 Reverse by: restore a unit from `candidates.__ore.retired_2026-12-04_beta1_rescore` in its station file (the `$provenance` row names the batch row), put the same text back in `positions.js` for a seat card field and in `tgPatterns.js` for the fused line, remove `candidates.domain_note` from `tpl_domains.json` (the resolver then builds the notes as before), rerun the two generators and the twins; revert the resolver and gate commit.
+
+## Domains final pass
+
+Landed 2026-12-04 by a landing session, under the owner's rulings of 2026-12-01 (option A on every audit ruling for this section; `RULINGS.md`) and the person-first ruling of 2026-12-02. This is the last corrective pass after the second Domains, Blueprint and seat readings re-score (`domains/rescore2/audit/`), written and gated in `domains/rescore3/` (`tools/rows/i*.py` by item, `tools/build.py --gate`); not a TWEAK set. The rows are not listed here: `domains/rescore3/batch.json` holds the 429 rows on existing keys (id, item, key, file, old, new, note), `rescore3/batch-new-keys.json` the 2 new keys, and `rescore3/batch-landed.json` the set exactly as it stands in the station (431 rows).
+
+| | Rows |
+|---|---|
+| `rescore3/batch.json`, landed | 429 of 429 |
+| `rescore3/batch.json`, dropped | 0 |
+| `rescore3/batch-new-keys.json`, landed | 2 of 2 (see "New keys") |
+| `rescore/batch-held.json` and the deflines | not touched; `batch_land.py` refuses a held key, a defline and any other naming field |
+| Units replaced in the station | 429: 206 seat units in 59 `POSITION` files (181 card fields, 25 `domain_climb` beats), 102 decade lines in the 10 `GOD` files, 92 units of `TEMPLATED/tpl_depth.json` (62 bond lines, 16 year lines, 7 seen, 4 missing, 2 structure states, 1 Day year bond), 29 of `TEMPLATED/tpl_domains.json` (14 waiting lines and headlines, 10 unruled lines and headlines, 4 gap rows, the Career note) |
+| Seat strings replaced whole in `src/content/positions.js` | 181 |
+| Other hand-copied strings | none: `export-reading-templates.mjs --check` was in sync after the two generators (no `TG_PATTERN` row in this pass) |
+
+Rows per item (a row can carry two items, so the counts overlap; 11 rows carry two):
+
+| Item | What it holds | Rows |
+|---|---|---|
+| 1 | a partner or a household as fact | 81 |
+| 2 | Hour seat cards: the era named at most twice, the rest true from 18, no "this year" | 106 |
+| 3 | the waiting and unruled openers | 24 |
+| 4 | "You" runs in the decade and year tail | 112 |
+| 5 | Blueprint (bond openers, part 3 "You" openers) | 40 |
+| 6 | seat cards, one job per field | 59 |
+| 7 | the Love note and the no-hour bond line (new keys) | 2 |
+| 8 | TWEAKs from the three reports | 18 |
+
+Item 1, read and changed (`rescore3/tools/measure.py`): 484 lines read (208 Day-seat units, 82 Day Gate bond or year-bond lines, 21 gap rows, 173 Family lines a reader under 35 can meet); 81 changed by item 1 rows (29 Day-seat, 38 Day Gate bond or year bond, 4 gap rows, 10 Family). Station units stating a partner or a household as fact by the gates' pattern: 0 (already 0); by the pass's wider pattern: 6 left.
+
+New keys:
+- `TEMPLATED tpl_domains · domain_note.ahead.Love` ("From here your love life follows what you learn about yourself.") is in the station and carried to the app (`DOMAINS_CONTENT.notes.ahead.Love`), but **no chart reaches it today**. The batch's note expected it on the Love page of a reader under 48 with no later Love seat. A resolver run over 2,832 charts (1950 to 2008, hour known and unknown) found that Love is ruled by the Day branch seat alone, on every chart, and `domainsResolve.js` counts a Day seat as a later seat for any reader under 48, so the condition that prints `notes.ahead[d]` never holds for Love; from 48 the Love page takes `love.from35` and its other branch excludes Love. No resolver edit was made (the brief allowed none). `qa-depth-golden.mjs` pins both facts ("DOM final pass": the key is carried; the golden reader of 31 still reads only `love.before35` on Love), so a change that makes the note reachable shows. For the owner or the next code batch: the note prints only if the Love condition changes.
+- `TEMPLATED tpl_depth · bond.none_hard.nohour` is **stored and unread**: `depthResolve.js` still reads `bond.none_hard` for every reader. Its wording waits on the owner's answer to ENG-Q3; the code it needs is in the row's `resolver` field. `qa-domains-gate.mjs` walks it as a bond line (kind bond) and passes it. `tools/qa-data-var-map.mjs` counted its last key part as a new gate set (GATE_SET 12, BOND·GATE_SET 42 against the map's 11 and 41), so its two bond regexes now skip `bond.none_hard.*` (a counting fix; no map axis changed).
+
+How: `domains/rescore3/batch_land.py --write` (adapted from `domains/rescore/batch_land.py`) asserted that every row's old text was the live text at its key (all 429 matched, and each of the 181 seat strings in `positions.js`), confirmed that each of the 71 station files re-serialises byte for byte before the change (indent and key order kept; the new `tpl_depth` unit sits in key order with the others), replaced each unit in place, moved the 429 old texts to `candidates.__ore.retired_2026-12-04_beta1_final`, keyed by field path, and added one `$provenance` row per field (ruling "Beta 1 content audit, final pass, item <n> (<row id>)"; the two new keys say so, and the no-hour line says it is not read). Then `build-domains-content.mjs`, `build-depth-content.mjs` (534 units) and `build-template-twins.mjs`.
+
+Gate rules added (stricter only; nothing loosened). The station before the pass fails them on the counts given; the landed station passes all of them; no rule fires on a held line, so no exemption was needed.
+- **Item 2,** `tools/qa-seat-gate.mjs`: on an Hour seat card the era (`ERA`, the phrases DOM-1 already recognises) is named in at most two of the gated fields (the defline is not gated there), and no Hour seat field holds "this year". Before: 20 of 20 Hour cards over the cap (5 to 7 fields each), 1 field with "this year" (`zhengcai_hour_stem · reading`).
+- **Item 4,** `tools/domains-gate/gate.mjs`: a decade line's two sentences do not both open on "You" ("Your" is not counted, as in `measure.py`). Before: 99 decade lines.
+
+Gates, all run with the landed set in place: `qa-domains-gate.mjs --au` PASS, 1191 units (the new bond line included). `qa-seat-gate.mjs` PASS, 650 seat units. `export-reading-templates.mjs --check` in sync across 253 files. `voice-audit.mjs` clean (71 registry rows). `npm run check` exit 0 (`DOM7_LIVE` and the DOM-7 paths untouched). `qa-reading-coverage.mjs --n 1200` PASS, 0 failing lines on every section (Domains Blueprint 0 of 24,104). `npm run build` exit 0.
+
+Golden expectation changed (one): `qa-depth-golden.mjs` "DOM corrective golden · notes at 31", the Career note, from "From here your work goes where your own choices take it." to "From here your work moves with the rest of your life." (row DR3-413, item 8, on `domain_note.ahead.Career`). Two cases added ("DOM final pass", above).
+
+Third re-score pages: `domains/rescore4/` (`domains/` 241 pages and `blueprint/` 161 pages from `pages.mjs`; `seats/pages.json`, `groups/`, `sample.json`, `sample-lead.json` from `rescore4/build.mjs`, a copy of `rescore2/build.mjs` that takes `rescore2/sample.json` by page title, so samples D (31), B (31) and S (30) are the same pages as the first and second re-scores; only the title of the "units no sampled chart reaches" page moved, 104 to 105). `RESCORE_NOTE.md` is `rescore2`'s with the lines "Added 2026-12-04" (the Hour card and decade rules, and not to read `../rescore/`, `../rescore2/` or `../rescore3/`); `audit/` empty. No old text of the pass is on a rebuilt page; 414 of the 429 new texts are on rebuilt pages (248 in the samples). The Love note is on none (no chart reaches it); the no-hour bond line is only on the Blueprint "unreached" page, read raw.
+
+Measures on the rebuilt pages, before (`rescore2/`) and after (`rescore4/`), with `measure.py`'s patterns:
+- Longest run of sentences opening on "You" on a Domains page (seat cards excluded): all 241 pages, max 13 to 5, mean 5.66 to 2.15, pages over 5 116 to 0; sample D, max 11 to 5, mean 6.03 to 2.26.
+- Era mentions per Hour seat card (20 cards, the defline excluded, `measure.py`'s wider ERA): 5 to 8 (mean 6.75) to exactly 2 on every card; fields naming the era by the gate's phrases 5 to 7 to 2; Hour fields with "this year" 1 to 0.
+- Decade lines on the Domains pages with both sentences opening on "You": 97 to 0.
+- Blueprint (161 pages): most "In your … Chapter," bond openers on a page 5 to 3, pages with three or more 32 to 9; longest part 3 "You" run 7 to 3, mean 2.25 to 0.86.
+- Station: cards with a restated claim (`measure.py` item 4) 35, restated pairs 45, to check on the re-score.
+
+Open, for the owner: the Love note is unreachable as the resolver stands; `bond.none_hard.nohour` waits on ENG-Q3; the six held units of `rescore/batch-held.json`, the "add your birth hour" notes and the "No seat" label, as before.
+
+Not verified: no third re-score yet and no independent reading of the landed pages; no screen was opened in a browser (no `.jsx` file or resolver was edited). The two new rules are word patterns: the era rule counts the gate's era phrases, so an era named in other words would pass it.
+
+Reverse by: restore a unit from `candidates.__ore.retired_2026-12-04_beta1_final` in its station file (the `$provenance` row names the batch row), put the same text back in `positions.js` for a seat card field, remove `domain_note.ahead.Love` and `bond.none_hard.nohour`, rerun the two generators and the twins; revert the gate commit.
