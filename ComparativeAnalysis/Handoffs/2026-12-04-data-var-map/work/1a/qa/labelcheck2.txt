@@ -1,0 +1,2 @@
+LABEL fields in walked areas 748 checked (same slot seen by me, no non-label field on the slot) 389 slots that show other strings 1
+  firstrun.welcome | ('p.welcome-tagline', 'div.welcome-wordmark') | census: ["Ten signs. Five energies. Which one are you?"] | mine extra 1 : {"Ten signs. Five energies.Which one are you?": ["q5/seeker", "q6/advisor", "ref/advisor", "ref/free"]}
