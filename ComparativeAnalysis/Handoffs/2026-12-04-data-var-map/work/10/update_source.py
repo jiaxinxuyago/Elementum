@@ -16,7 +16,8 @@
 #                                the nine variables it draws list it, and the sentence "meets the older year layout"
 #                                is corrected wherever the map says it (the axis JIAZI, 17 variables, 32 fields).
 #                                The six obsolete rows of the older year layouts say they are no longer reached.
-#   F7  profile.hour.result      the name and the runner chips, with no animal. The two code variables' proof
+#   F7  profile.hour.result      the clock window is the title and the field of the animal name leaves the page. The runner
+#                                chips read by sign and clock. The two code variables' proof and notes
 #   F8  upgrade.sheet, upgrade.welcome, guidance.mentor    the labels without the Energy Manual and the Elemental Draw
 #   F9  guidance.mentor          the Self-Report labels go, the context field's note, the four parked rows' reason
 #   F14 guidance.blueprint.season and five Life Chapters pages    Seek becomes Grow, Ease becomes Release
@@ -61,7 +62,7 @@ def lab_add(page, new, after=None):
     L = PAGE[page]['fixed']['labels']
     if new in L: return
     L.insert(L.index(after) + 1 if after in L else len(L), new)
-def field(page, name, new_name=None):
+def field(page, name, new_name=None):   # by its name, or by the name this script gives it
     for f in PAGE[page]['fields']:
         if f['field'] == name or (new_name and f['field'] == new_name): return f
     problems.append(f'{page}: no field {name!r}'); return {}
@@ -86,21 +87,26 @@ swap(field('profile', 'Birth data: location'), 'note',
 lab_add('profile', 'Not set', after='Location')
 
 # ── F7 ──────────────────────────────────────────────────────────────────────────────────────────────────────────
-lab_swap('profile.hour.result', 'The {Animal} Hour', 'The {Branch name} Hour')
+# Ruling Q1 A of the director (4 December): the clock window is the title for all twelve hours and the small line is
+# dropped. So the field of the animal name leaves the page, and the clock window field is the title.
+lab_drop('profile.hour.result', 'The {Animal} Hour')
 lab_swap('profile.hour.result', 'also resonant · {branch} {Animal}', 'also resonant · {branch} {clock window}')
-swap(field('profile.hour.result', 'Found hour: name'), 'note', '`The {Animal} Hour`.',
-     '`The {Branch name} Hour`: the branch in the romanised spelling the app holds (PINYIN, components/reading/pinyin.js), Si for 巳. No animal names the hour of the reader (ruling Q9 of 4 December). hourName, at the foot of ChartResonanceScreen.jsx.',
-     'profile.hour.result · Found hour: name')
+HR = PAGE['profile.hour.result']
+HR['fields'] = [f for f in HR['fields'] if f['field'] != 'Found hour: name']
+f = field('profile.hour.result', 'Found hour: clock window')
+swap(f, 'sel', 'div.el-shell > div.el-frame > div~16/400 > div~13/400', 'div.el-shell > div.el-frame > div~16/400 > div~26/400', 'profile.hour.result · Found hour: clock window sel')
+swap(f, 'note', '', 'The title of the result, under the branch character (ChartResonanceScreen.jsx:148). No animal names the hour of the reader (ruling Q9 of 4 December), so the line `The {Animal} Hour` and the small clock line under it are not drawn.',
+     'profile.hour.result · Found hour: clock window note')
 swap(field('profile.hour.result', 'Runner chips'), 'note', '×2: the second and third best hours.',
      '×2: the second and third best hours, each by its branch character and its clock window.', 'profile.hour.result · Runner chips')
 v = VAR.get('code.ChartResonanceScreen.HOURS') or problems.append('variables.json: no code.ChartResonanceScreen.HOURS') or {}
 swap(v, 'proof',
      'ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146), `The {top.animal} Hour` (:148) and top.win (:150). The runner chips print h.br and h.animal (:161).',
-     'ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146), the name of the hour (:148) and top.win (:150). The runner chips print h.br and h.win (:161). The name is `The {Branch name} Hour`, the branch in the romanised spelling of PINYIN (components/reading/pinyin.js). The animal column is printed only where the design pass is off.',
+     'ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146) and top.win as its title (:148). The runner chips print h.br and h.win (:161). The animal column is printed only where the design pass is off (:148, :150 and :161).',
      'code.ChartResonanceScreen.HOURS proof')
 swap(v, 'notes',
      'Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours.',
-     'Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour is named by its branch, spelled from PINYIN (components/reading/pinyin.js), a table of keys that is not a variable of its own.',
+     'Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version.',
      'code.ChartResonanceScreen.HOURS notes')
 v = VAR.get('code.ChartResonanceScreen.result_templates') or problems.append('variables.json: no code.ChartResonanceScreen.result_templates') or {}
 swap(v, 'proof',
@@ -212,13 +218,13 @@ if not problems:
         'reach': "__goto('app-year') and a year on the switch that has no written reading. With the clock of 4 December 2026 every offered year is written. From 4 February 2027 the year before (the Fire Horse year, lived) has none, and from 1 July 2027 the year after (the Earth Monkey year)",
         'tiers': ['free', 'seeker', 'advisor'],
         'from_code': True,
-        'signal': {'route': 'app-year', 'screen': None, 'reader': None, 'selector': 'main.al.yc .yc-unwritten', 'text': 'This year’s reading is being written.',
+        'signal': {'route': 'app-year', 'screen': None, 'reader': None, 'selector': 'main.al.yc .yc-unwritten', 'text': 'The reading for the {Element} {Animal} year is being written.',
                    'test': {'visible': 'main.al.yc .yc-unwritten'},
                    'how': 'route app-year. `main.al.yc` holds `section.alp.paper.yc-unwritten` (YearUnwritten, at the foot of AlmanacYearB2.jsx), drawn when resolveYear gives no reading for the picked year.'},
         'fields': fields,
-        'fixed': {'labels': ['Almanac · Year', 'The year after', 'The year before', 'This year', 'Seeker', 'from 1 July', 'This year’s reading is being written.'],
+        'fixed': {'labels': ['Almanac · Year', 'The year after', 'The year before', 'This year', 'Seeker', 'from 1 July', 'The reading for the {Element} {Animal} year is being written.'],
                   'icons': ['jny-ico-chev-l', 'jny-ico-lock'], 'images': ['/backgrounds/bg-energymap-02-corner-quartet.png'], 'marks': []},
-        'note': 'Ruling Q12 of 4 December: a year with no reading opens in the new layout, on the year the reader picked, with its name, dates and sign and one line in place of the reading. Read from code and from a walk with the clock set to 1 March 2027 and 1 August 2027 (work/10). No singleton on this page: the dev bar shows every field (ruling 36).',
+        'note': 'Ruling Q12 of 4 December: a year with no reading opens in the new layout, on the year the reader picked, with its name, dates and sign and one line in place of the reading. The line names the year, so it is true on each of the three tabs. Read from code and from a walk with the clock set to 1 March 2027 and 1 August 2027 (work/10). No singleton on this page: the dev bar shows every field (ruling 36).',
     }
     ids = [p['id'] for p in P['pages']]
     if NEW_ID in ids: P['pages'][ids.index(NEW_ID)] = page
