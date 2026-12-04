@@ -10,6 +10,9 @@ title of the session that wrote it (as shown in the Claude Code sidebar), lowerc
 **Rules**
 - One file per handoff; never rewrite an old handoff — write a new one (the newest file is the live one,
   older files are history).
+- An old note may be deleted on the owner's word once every line in it that lives nowhere else has been
+  carried into the newest note or a key document (first done 2026-12-04: the five September notes, carried
+  into `2026-12-04_housekeeping-qa-and-code-review.md` §3 and §4).
 - A handoff records: standing laws, current workstream state (with the head commit), pending/parked
   items, and pointers into the doc roots. It never duplicates what the docs already record — it points.
 - A session picking up on another machine reads the NEWEST file here first, then follows its pointers.

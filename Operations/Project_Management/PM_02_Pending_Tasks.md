@@ -260,7 +260,7 @@ Record: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md` (what was deleted and move
 | d | `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/round-2` to `round-4` | 3.8 MB | ✅ DONE 2026-12-04: the three rounds and the four scripts deleted |
 | e | Four handoff folders a tool reads (`2026-10-17-domains`, `2026-12-02-year-reading`, `2026-11-29-humanized-language`, `2026-10-01-geng-golden-v07`) | 7 MB | Ruled A 2026-12-04. Done for `2026-10-01-geng-golden-v07`. The other three wait for the audit to close (in use by running sessions), with item c |
 | f | `ComparativeAnalysis/Prompts/handoff.mjs` | Ruled A 2026-12-04: leave it |
-| g | The five September notes in `Memory/` | 57 KB | Ruled A 2026-12-04: see the housekeeping record for the result |
+| g | The five September notes in `Memory/` | 57 KB | ✅ DONE 2026-12-04: deleted. The lines that lived only there are carried into `Memory/2026-12-04_housekeeping-qa-and-code-review.md` |
 | h | `ComparativeAnalysis/Reference/competitor-voice/owner-screenshots/` | 10.5 MB | ✅ DONE 2026-12-04: the three largest compressed, 8.65 MB to 1.26 MB |
 | i | The older evaluation records (batches 1 to 5, the domains audit, the September evaluation) | 9 MB | Ruled A 2026-12-04: keep in place |
 | j | The Design Library pages kept twice (`Design/Library/` and `Elementum_App/public/Library/`) | 15 MB | Ruled A 2026-12-04, changed on inspection: the copies in `public/Library/` were the newer ones, so `Design/Library/` was brought level with them. The mirror is not deleted, it is what the dev link serves. Waits on the owner |

@@ -351,6 +351,6 @@ The owner ruled every item of `PM_02` HK-11 A, and added two items from the code
 | HK-11 a, f, i | Ruled A, which was to keep or leave. Nothing to do. |
 | HK-11 c | Ruled A: wait until the Beta 1 audit closes. |
 | HK-11 e, three folders | `2026-10-17-domains`, `2026-12-02-year-reading` and `2026-11-29-humanized-language` were not moved. All three were committed to between 29 November and 3 December by the sessions that own them, a Domains batch landed on main today, the Beta 1 audit's scripts read two of them, and 72 station files name paths in the first. Moving them under running sessions would break their next commit. They go with item c, when the audit closes. |
-| HK-11 g | The five September notes: see the line added below when the check of their rulings is finished. |
+| HK-11 g | Done. Every claim in the five September notes was searched in the key documents, the newest note, the handoffs, the evaluations and the code. Two notes (2026-09-21, 2026-09-23) held nothing that lives only there. Three held a few lines found nowhere else: three working rules, the sampling-test backlog and echo measurements of 2026-09-16, and two chart counts. Those lines are carried into `Memory/2026-12-04_housekeeping-qa-and-code-review.md` §3 and §4, and the five notes (57 KB) are deleted. They are in git history at `2f36c924`. |
 | HK-11 j | The mirror in `Elementum_App/public/Library/` stays until the owner confirms. Deleting it removes the library pages from the dev link. |
 | HK-11 m | The design pass session moves its three folders. |
