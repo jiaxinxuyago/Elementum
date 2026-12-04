@@ -95,8 +95,8 @@ for ax in sorted(os.listdir(J)):
             if k=='__ore': continue
             fd=fields.setdefault((ax,k),dict(id=ax+'.'+k,key=k,axis_folder=ax,files=0,with_text=0,units=0,labels=0,words=0,empty_slots=0,per_variant=[],kinds=collections.Counter(),shape=collections.Counter(),slots=collections.Counter(),null_files=[]))
             u,w,l=count(v); allstr=[s for _,s in leaves(v) if s.strip()]
-            fd['files']+=1; fd['units']+=u; fd['labels']+=l; fd['words']+=w; fd['empty_slots']+=nulls(v); fd['per_variant'].append(len(allstr)); fd['kinds'][type(v).__name__]+=1
-            if allstr: fd['with_text']+=1
+            fd['files']+=1; fd['units']+=u; fd['labels']+=l; fd['words']+=w; fd['empty_slots']+=nulls(v); fd['per_variant'].append(u+l); fd['kinds'][type(v).__name__]+=1
+            if u+l: fd['with_text']+=1
             else: fd['null_files'].append(f[:-5])
             for pth,n in shape_of(v).items(): fd['shape'][pth]+=n
             for s in allstr:

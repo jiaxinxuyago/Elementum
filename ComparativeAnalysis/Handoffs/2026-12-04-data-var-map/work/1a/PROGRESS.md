@@ -1,2 +1,6 @@
 - 06:22 started 1A, read brief and the walkers
 - 06:39 collector.js, lib.mjs, walk.mjs written and tested on the reading tab. index-content.mjs built. Test walks t3-a/b/c running (raw in scratchpad 1a-raw)
+- 06:52 full walk launched: 57 jobs, 4 at a time, raw in scratchpad 1a-raw/full, list in scripts/jobs.txt
+- 06:57 restarted the full walk after fixing text joining (collector) and the codex step; build.py, pageid.py, textindex.py written and tested on trial data
+- 07:00 registry.py, naming.py, finalize.py written (tested on trial data). Waiting on the full walk
+- 07:06 second restart of the full walk: the collector dropped blank text nodes, which fused words. Fixed. Page rules and classifier patched (pageid.py, build.py)

@@ -52,21 +52,33 @@
     const owners = new Map();
     const tw = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT);
     for (let n = tw.nextNode(); n; n = tw.nextNode()) {
-      if (!n.nodeValue || !n.nodeValue.trim()) continue;
+      if (!n.nodeValue) continue;
+      const blank = !n.nodeValue.trim();
       let p = n.parentElement; if (!p) continue;
       if (p.closest('script,style,noscript,template,title,desc,defs,symbol')) continue;
       let o = p;
       if (p.namespaceURI === 'http://www.w3.org/2000/svg') { o = p.closest('text') || p; }
       else { for (let k = 0; o && k < 8; k++) { const d = getComputedStyle(o).display; if (d !== 'inline' && d !== 'contents') break; if (!o.parentElement || o.parentElement === document.body) break; o = o.parentElement; } }
       if (!vis(p)) continue;
-      let g = owners.get(o); if (!g) { g = []; owners.set(o, g); }
-      g.push(n.nodeValue);
+      let g = owners.get(o); if (!g) { if (blank) continue; g = []; owners.set(o, g); }
+      let top = p; while (top !== o && top.parentElement && top.parentElement !== o) top = top.parentElement;
+      g.push([n.nodeValue, p, top === o ? null : top, !!(n.previousSibling && n.previousSibling.nodeName === 'BR')]);
     }
-    for (const [o, parts] of owners) {
-      const t = ws(parts.join(''))  ; if (!t) continue;
+    for (const [o, raw] of owners) {
+      // pieces from different elements are joined with a space where the page shows a gap the markup does not hold
+      let joined = ''; let prevEl = null; const segs = []; let segTop; let segTxt = '';
+      for (const [v, el, top, br] of raw) {
+        if (joined && (el !== prevEl || br) && /[A-Za-z0-9%),.:;!?\u4e00-\u9fff]$/.test(joined) && /^[A-Za-z0-9(\u4e00-\u9fff]/.test(v) && (br || /[A-Za-z0-9%)\u4e00-\u9fff]$/.test(joined))) joined += ' ';
+        joined += v; prevEl = el;
+        if (segTop !== top && segTxt.trim()) { segs.push(ws(segTxt)); segTxt = ''; }
+        segTop = top; segTxt += v;
+      }
+      if (segTxt.trim()) segs.push(ws(segTxt));
+      const parts = null; const t = ws(joined); if (!t) continue;
       const inl = [...o.querySelectorAll(':scope b, :scope em, :scope i, :scope strong, :scope span')].filter((c) => hasCls(c) && getComputedStyle(c).display === 'inline').map((c) => tok(c)).slice(0, 4);
       const it = { k: 't', p: pathOf(o), t: t.slice(0, 1200), b: box(o), o: ord++ };
       if (inl.length) it.inl = [...new Set(inl)];
+      if (segs.length > 1 && segs.length <= 14) it.sg = segs.map((x) => x.slice(0, 400));
       const btn = o.closest('button,a,[role="button"],[role="tab"]'); if (btn) it.act = 1;
       items.push(it);
     }

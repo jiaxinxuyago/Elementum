@@ -39,31 +39,48 @@ def leaves(v,path=()):
     elif isinstance(v,list):
         for i,x in enumerate(v): yield from leaves(x,path+(i,))
 res={}
-def add(vid,s):
-    r=res.setdefault(vid,dict(strings=0,probed=0,on=0,before=0,only_before=0,screens=collections.Counter(),screens_before=collections.Counter(),unseen_sample=[]))
-    r['strings']+=1
-    if len(WORD.findall(s))<3: 
-        n=norm(s)
-        if len(n)>=3:
-            r.setdefault('labels',0); r['labels']+=1
-            if re.search(r'(^|[^a-z])'+re.escape(n)+r'($|[^a-z])',allon): r.setdefault('labels_on',0); r['labels_on']+=1
-            elif re.search(r'(^|[^a-z])'+re.escape(n)+r'($|[^a-z])',allbefore): r.setdefault('labels_before',0); r['labels_before']+=1
-        return
-    t=test(s)
-    if t is None: return
-    on,bf,ps=t; r['probed']+=1
-    if on:
-        r['on']+=1
-        if r['on']<=40:
+PENDING=[]   # (vid, string)
+def add(vid,s): PENDING.append((vid,s))
+def owner(vid): return vid if '.units::' in vid else vid.split('::')[0]
+def settle():
+    own=collections.defaultdict(set)
+    for vid,s in PENDING:
+        if len(WORD.findall(s))<3: continue
+        for p in probes(s): own[p].add(owner(vid))
+    for vid,s in PENDING:
+        r=res.setdefault(vid,dict(strings=0,probed=0,on=0,before=0,only_before=0,on_shared=0,shared_with=collections.Counter(),screens=collections.Counter(),screens_before=collections.Counter(),unseen_sample=[]))
+        r['strings']+=1
+        if len(WORD.findall(s))<3:
+            n=norm(s)
+            if len(n)>=3:
+                r.setdefault('labels',0); r['labels']+=1
+                rx=r'(^|[^a-z])'+re.escape(n)+r'($|[^a-z])'
+                if re.search(rx,allon): r.setdefault('labels_on',0); r['labels_on']+=1
+                if re.search(rx,allbefore): r.setdefault('labels_before',0); r['labels_before']+=1
+            continue
+        ps=probes(s)
+        if not ps: continue
+        r['probed']+=1
+        mine=[p for p in ps if len(own[p])==1]
+        on=any(p in allon for p in mine); bf=any(p in allbefore for p in mine)
+        if on:
+            r['on']+=1
+            if r['on']<=40:
+                for p in mine:
+                    for lab in where(p,'on'): r['screens'][lab]+=1
+        elif any(p in allon for p in ps):
+            r['on_shared']+=1
             for p in ps:
-                for lab in where(p,'on'): r['screens'][lab]+=1
-    if bf:
-        r['before']+=1
-        if not on:
-            r['only_before']+=1
-            for p in ps:
-                for lab in where(p,'before'): r['screens_before'][lab]+=1
-    if not on and not bf and len(r['unseen_sample'])<2: r['unseen_sample'].append(s[:60])
+                if p in allon:
+                    for o in own[p]:
+                        if o!=owner(vid): r['shared_with'][o]+=1
+        if bf:
+            r['before']+=1
+            if not on:
+                r['only_before']+=1
+                for p in mine:
+                    for lab in where(p,'before'): r['screens_before'][lab]+=1
+        if not on and not bf and len(r['unseen_sample'])<2: r['unseen_sample'].append(s[:60])
 for ax in sorted(os.listdir(J)):
     p=J+ax
     if not os.path.isdir(p): continue
@@ -86,7 +103,8 @@ for ax in sorted(os.listdir(J)):
                     add(vid,s)
                     # also by first sub-key for the wide registry fields
                     if ax!='TEMPLATED' and pth and isinstance(pth[0],str) and isinstance(v,dict) and len(v)<=12: add(vid+'::'+pth[0],s)
-out={k:dict(v,screens=dict(v['screens'].most_common(8)),screens_before=dict(v['screens_before'].most_common(6))) for k,v in res.items()}
+settle()
+out={k:dict(v,screens=dict(v['screens'].most_common(8)),screens_before=dict(v['screens_before'].most_common(6)),shared_with=dict(v['shared_with'].most_common(4))) for k,v in res.items()}
 allimg={m:sorted({i for s in imgs[m].values() for i in s}) for m in imgs}
 img_screens={m:{i:sorted(l for l,s in imgs[m].items() if i in s) for i in allimg[m]} for m in imgs}
 json.dump(dict(runs=meta,seen=out,images=img_screens,labels={m:sorted(big[m]) for m in big},chars={m:len(allon if m=='on' else allbefore) for m in big}),open(W+'tmp/seen.json','w'),ensure_ascii=False,separators=(',',':'))

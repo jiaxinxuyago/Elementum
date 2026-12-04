@@ -7,3 +7,11 @@
 - inv_code.mjs (axes), map_content.mjs, inv_icons.mjs, assets.py rerun done
 - probe_walk.py + build_outputs.py work end to end on the before run; waiting for the 5 switch-on runs
 - build_outputs2.py (metrics, images, axes) and build_outputs3.py (retired) written and tested; ore sets 112 (audit) + 3 new = 115 verified against the audit's inventory.json
+- all text walks done (0 missed on the 5 switch-on runs); seatwalk.mjs added for the seats list (elsec dom): before run joins the probe, on run kept apart (hook only, no door in DP2)
+- found: the census walk opens only the first tile of the year, day and month catalogues; yearwalk.mjs walks all tiles (8 charts, 4 parallel runs) -> tmp/tw-almanac-*-on.json
+- self-check by hand: POSITION 70 = 10 x 7, STAR 19, DOMAIN 8; five variables recounted and agree (lines per variant now counts text strings only)
+- almanac walks done (4 x 26 readings, 0 not opened)
+- all six JSON outputs and SUMMARY.md built
+- dev server on 5191 stopped. To make every output again, in this order (the walks need a dev server on port 5191):
+  node scripts/codemap.mjs (from Elementum_App) > python3 scripts/inv_station.py > node scripts/inv_code.mjs > node scripts/map_content.mjs > importers (inline in the session log, kept in tmp/importers.json) > python3 scripts/assets.py > node scripts/textwalk.mjs <charts> <tiers> <out> all <on|before> > node scripts/yearwalk.mjs > node scripts/seatwalk.mjs > python3 scripts/probe_walk.py > python3 scripts/build_outputs.py > node scripts/inv_icons.mjs > python3 scripts/build_outputs2.py > python3 scripts/build_outputs3.py > python3 scripts/build_summary.py
+- DONE: variables_existing.json, metrics_existing.json, icons_existing.json, images_existing.json, retired.json, axes_existing.json, SUMMARY.md

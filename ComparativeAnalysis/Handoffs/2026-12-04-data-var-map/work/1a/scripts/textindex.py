@@ -131,7 +131,43 @@ class Source:
                     if pat in line and not line.strip().startswith('//'): return (rel, i + 1)
         return None
     def class_at(self, tokens):
+        # the file that holds most of the path's classes, then the line of the nearest class in that file
+        votes = collections.Counter()
+        for t in dict.fromkeys(tokens):
+            for f in {h[0] for h in self.cls.get(t, [])}: votes[f] += 1
+        if not votes: return None, []
+        top = max(votes.values()); files = [f for f, v in votes.items() if v == top]
         for t in tokens:
-            h = self.cls.get(t)
-            if h: return t, h
+            hs = [h for h in self.cls.get(t, []) if h[0] in files]
+            if hs: return t, hs
         return None, []
+    def build_blob(self):
+        parts = []; self.off = []; pos = 0
+        for rel, L in self.lines.items():
+            for i, line in enumerate(L):
+                st = line.strip()
+                if st.startswith('//') or st.startswith('*') or st.startswith('/*'): continue
+                t = N(line.replace('&apos;', "'").replace('&amp;', '&').replace("\\'", "'")) + '\n'
+                parts.append(t); self.off.append((pos, rel, i + 1)); pos += len(t)
+        self.blob = ''.join(parts)
+    def find_sub(self, text):
+        """the longest run of the text's own words (two or more, nine characters or more) found verbatim in a source line"""
+        if not hasattr(self, 'blob'): self.build_blob()
+        import bisect
+        t = N(text); toks = [m for m in re.finditer(r"\S+", t)]
+        for size in (6, 4, 3, 2):
+            for i in range(0, len(toks) - size + 1):
+                sub = t[toks[i].start():toks[i + size - 1].end()].strip('.,;:!?"()')
+                if len(sub) < 9: continue
+                p = self.blob.find(sub)
+                if p >= 0:
+                    j = bisect.bisect_right([o[0] for o in self.off], p) - 1 if len(self.off) < 5000 else self._bis(p)
+                    return (self.off[j][1], self.off[j][2], size)
+        return None
+    def _bis(self, p):
+        lo, hi = 0, len(self.off) - 1
+        while lo < hi:
+            mid = (lo + hi + 1) // 2
+            if self.off[mid][0] <= p: lo = mid
+            else: hi = mid - 1
+        return lo
