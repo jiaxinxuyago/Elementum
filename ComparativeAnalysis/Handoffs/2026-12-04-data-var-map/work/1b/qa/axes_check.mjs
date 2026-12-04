@@ -1,0 +1,56 @@
+// checker's own recount of every set from the code's constants
+const S='/home/user/elementum/Elementum_App/src/';
+const n=v=>v==null?'MISSING':Array.isArray(v)?v.length:(v instanceof Set||v instanceof Map)?v.size:typeof v==='object'?Object.keys(v).length:typeof v;
+const rows=[
+['ELEMENT','contract/archetypeSchema.js','ELEMENTS'],
+['POLARITY','engine/calculator.js','STEM_YIN',m=>new Set(Object.values(m.STEM_YIN)).size],
+['STEM','engine/calculator.js','HS'],
+['BRANCH','engine/calculator.js','EB'],
+['ANIMAL','engine/almanac/yearSign.js','YEAR_ANIMAL'],
+['GOD','engine/almanac/index.js','GOD_ID'],
+['FAMILY','components/journey/journeyData.js','FAMILY_FN'],
+['CONDITION','components/journey/journeyData.js','CONDITION'],
+['BAND','contract/archetypeSchema.js','BANDS'],
+['REMEDY','components/journey/journeyData.js','APPROACH'],
+['POLE','content/ladder.js','LADDER_TRY_POLE'],
+['ROLE','engine/energyRoles.js','ROLE_ORDER'],
+['LEVEL_BAND','content/metrics.js','FUNCTION_METRIC_SCALE'],
+['POSITION','content/positions.js','SLOTS'],
+['GATE','content/positions.js','GATES'],
+['DOMAIN','engine/almanac/index.js','DOMAINS'],
+['LIFT','components/dashboard/almanac/almanacResolve.js','LIFT_WORD'],
+['TIER','infra/pricing.js','TIERS'],
+['STEM_BAND','content/stemVariants.js','STEM_VARIANTS'],
+['ELEMENT_GOD','content/k2.js','K2_CELLS'],
+['ELEMENT_PAIR','content/pairs.js','PAIR_CELLS'],
+['GOD_POSITION','content/positions.js','POSITION_READINGS'],
+['TG_PATTERN','content/tgPatterns.js','TG_PATTERNS'],
+['PAIRING_RULE','engine/depth/pairings.js','PAIRING_RULES'],
+['TG_STRUCTURE_PATTERN','contract/archetypeSchema.js','PATTERNS'],
+['DM_ELEMENT_PAIR_UNORDERED','content/compatContent.js','COMPAT_PAIR_TEXT'],
+['PAIR_RELATION','content/compatContent.js','COMPAT_TEASER'],
+['EVENT_KIND','engine/almanac/index.js','KIND'],
+['DAY_SIGN','icons/readingIcons.js','READING_ICONS',m=>{const k=Array.isArray(m.READING_ICONS)?m.READING_ICONS.map(x=>x.id||x):Object.keys(m.READING_ICONS);return k.filter(x=>String(x).startsWith('sign-')).length+' sign- of '+k.length}],
+['STAR_DAY','engine/almanac/index.js','STAR_DAY'],
+['MARK','engine/almanac/index.js','MARK_SCORE'],
+['SOLAR_TERM','engine/almanac/solarTerms.js','TERM_NAMES'],
+['STAR','engine/depth/stars.js','STARS'],
+['STAR_KIND','engine/depth/stars.js','STARS',m=>{const a=Array.isArray(m.STARS)?m.STARS:Object.values(m.STARS);return [...new Set(a.map(x=>x.kind))].join(',')}],
+['STRUCTURE','engine/depth/chartDepth.js','STRUCTURE_NAME'],
+['STEM_MONTH','engine/depth/seasonTable.js','SEASON_TABLE',m=>{const t=m.SEASON_TABLE;const k=Object.keys(t);let c=0;for(const x of k){const v=t[x];c+= (v&&typeof v==='object')?Object.keys(v).length:1}return k.length+' top keys, '+c+' cells'}],
+['YEAR_REACTION','engine/almanac/yearReactions.js','REACTION_ID'],
+['HEXAGRAM','engine/almanac/heluo.js','GRID',m=>{const g=m.GRID;return Array.isArray(g)?g.length+' rows, '+g.flat().length+' cells, distinct '+new Set(g.flat()).size:n(g)}],
+['TRIGRAM','engine/almanac/heluo.js','TRI'],
+['WORLD_YEAR','engine/almanac/yearReactions.js','WORLD'],
+['LIFE_STAGE','engine/dayMetrics.js','STAGES'],
+['FUNCTION_MEASURE','content/metrics.js','FUNCTION_METRICS',m=>{const f=m.FUNCTION_METRICS;return Object.keys(f).length+' fns, '+Object.values(f).reduce((a,v)=>a+(Array.isArray(v)?v.length:(v.bars||v.metrics||[]).length),0)+' bars'}],
+['DRAW_DECK','content/elementalDraw.js','DRAW_DECKS'],
+['SELF_REPORT_CHAPTER','content/selfReportContent.js','CHAPTER_ELEMENT'],
+['SELF_REPORT_DOMAIN','content/selfReportContent.js','DOMAIN_ELEMENT'],
+['SCHEMA_LIFE_DOMAIN','contract/archetypeSchema.js','VARY_DIMENSIONS'],
+];
+for(const [id,f,c,fn] of rows){
+  try{const m=await import(S+f);const v=m[c];
+    console.log(id.padEnd(28),f,c, v===undefined?'NOT EXPORTED':(fn?fn(m):n(v)), v!==undefined&&!fn&&typeof v==='object'?JSON.stringify(Array.isArray(v)?v.slice(0,14):Object.keys(v).slice(0,16)).slice(0,170):'');
+  }catch(e){console.log(id.padEnd(28),f,c,'IMPORT ERR',String(e.message).slice(0,120))}
+}
