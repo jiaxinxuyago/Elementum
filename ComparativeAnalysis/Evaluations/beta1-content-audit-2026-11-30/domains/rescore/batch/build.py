@@ -10,7 +10,7 @@ APPROVED = set()
 for g in json.load(open(os.path.join(os.path.dirname(R), 'samples.json'))):
     for s in g['samples']: APPROVED.add(s['key'].split(' (')[0])
 rows = {}; order = []
-for f in sorted(glob.glob(os.path.join(H, 'rows', 'r*.py'))):
+for f in sorted(glob.glob(os.path.join(H, 'rows', 'r*.py')), key=lambda f: int(re.match(r'r(\d+)', os.path.basename(f)).group(1))):
     name = os.path.basename(f)[:-3]
     spec = importlib.util.spec_from_file_location(name, f); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     for r in m.ROWS:
@@ -23,11 +23,18 @@ for f in sorted(glob.glob(os.path.join(H, 'rows', 'r*.py'))):
                 prev['rules'] += [RULE[name]] + extra; prev['finding'] += ' · ' + fid; prev['new'] = new; prev['note'] += ' ' + note
             continue
         rows[key] = {'finding': fid, 'rules': [RULE[name]] + extra, 'key': key, 'new': new, 'note': note}; order.append(key)
+JOINT = re.compile(r', and you\b')
+NEWT = {k: rows[k]['new'] for k in order}
+def card_joints(seat, src):
+    return sum(len(JOINT.findall(src(k))) for k in ST if k.startswith(f'POSITION {seat} · ') and not k.endswith('· defline') and '· domain_climb.' not in k)
 out = []
 for i, k in enumerate(order, 1):
     r = rows[k]; f, old = ST[k]
     if r['new'] == old: sys.exit(f'no change: {k}')
     note = r['note'].strip()
+    if '9 · ", and you"' in r['rules'] and k.startswith('POSITION ') and '· domain_climb.' not in k:
+        seat = k.split(' · ')[0][9:]
+        note += f' ", and you" in this field {len(JOINT.findall(old))} to {len(JOINT.findall(r["new"]))}; on the card {card_joints(seat, lambda x: ST[x][1])} to {card_joints(seat, lambda x: NEWT.get(x, ST[x][1]))}.'
     if k in APPROVED and 'sample' not in note.lower(): note += ' The owner saw this line as a sample; it changes only where the rule above requires it.'
     out.append({'id': f'DRC-{i:03d}', 'finding': r['finding'], 'rule': ' + '.join(dict.fromkeys(r['rules'])), 'key': k, 'file': f, 'old': old, 'new': r['new'], 'note': note})
 json.dump(out, open(os.path.join(R, 'batch.json'), 'w'), indent=1, ensure_ascii=False)

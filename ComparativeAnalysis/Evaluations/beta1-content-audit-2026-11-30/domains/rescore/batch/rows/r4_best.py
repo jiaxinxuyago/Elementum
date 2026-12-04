@@ -72,4 +72,7 @@ ROWS = [
 ('DOM-3 sweep', P+'zhengguan_month_branch · health_line',
  "A working rhythm and regular hours suit your body. When your weekends stay free of the working week, you feel better in both.",
  "Two best-when sentences in one line (\"You stay well on a working rhythm\")."),
+('DOM-3 sweep', P+'qisha_year_branch · domain_climb.Health.recognition',
+ "Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You bounce back quickly once you finally stop, and the stop comes late every time.",
+ "Closed on \"You recover well once\"."),
 ]

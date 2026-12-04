@@ -1,0 +1,101 @@
+[
+ {
+  "id": "NK-001",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here your money follows the life you are living, and you shape it with the choices you make.",
+  "note": "New key. Replaces the code-built notes \"Nothing in your later chapters rules …, so your decades set its course from here.\" and \"All four of your chapters have opened, so … moves with your decades from here.\" (RD-003: the \"later chapters\" notes on 6 pages). The Social line is the auditor's sample, reworded off \"the years you are in\".",
+  "code": "Elementum_App/src/components/reading/domainsResolve.js lines 182 and 184 (as of 2026-12-04): push content.notes.ahead[d] in place of the two template strings \"Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.\" and \"All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.\" (one line serves both conditions). tools/build-domains-content.mjs line 43: add notes: tpl.domain_note to the content object. tools/qa-domains-gate.mjs section 3: walk domain_note.* as kind 'note' (gate.mjs BUDGET: note [6, 24, 1, 1])."
+ },
+ {
+  "id": "NK-002",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Family",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here you shape your family ties by how you show up for them.",
+  "note": "New key. Replaces the code-built notes \"Nothing in your later chapters rules …, so your decades set its course from here.\" and \"All four of your chapters have opened, so … moves with your decades from here.\" (RD-003: the \"later chapters\" notes on 6 pages). The Social line is the auditor's sample, reworded off \"the years you are in\".",
+  "code": "Elementum_App/src/components/reading/domainsResolve.js lines 182 and 184 (as of 2026-12-04): push content.notes.ahead[d] in place of the two template strings \"Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.\" and \"All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.\" (one line serves both conditions). tools/build-domains-content.mjs line 43: add notes: tpl.domain_note to the content object. tools/qa-domains-gate.mjs section 3: walk domain_note.* as kind 'note' (gate.mjs BUDGET: note [6, 24, 1, 1])."
+ },
+ {
+  "id": "NK-003",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Career",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here your work goes where your own choices take it.",
+  "note": "New key. Replaces the code-built notes \"Nothing in your later chapters rules …, so your decades set its course from here.\" and \"All four of your chapters have opened, so … moves with your decades from here.\" (RD-003: the \"later chapters\" notes on 6 pages). The Social line is the auditor's sample, reworded off \"the years you are in\".",
+  "code": "Elementum_App/src/components/reading/domainsResolve.js lines 182 and 184 (as of 2026-12-04): push content.notes.ahead[d] in place of the two template strings \"Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.\" and \"All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.\" (one line serves both conditions). tools/build-domains-content.mjs line 43: add notes: tpl.domain_note to the content object. tools/qa-domains-gate.mjs section 3: walk domain_note.* as kind 'note' (gate.mjs BUDGET: note [6, 24, 1, 1])."
+ },
+ {
+  "id": "NK-004",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Social",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here your circle follows the life you lead.",
+  "note": "New key. Replaces the code-built notes \"Nothing in your later chapters rules …, so your decades set its course from here.\" and \"All four of your chapters have opened, so … moves with your decades from here.\" (RD-003: the \"later chapters\" notes on 6 pages). The Social line is the auditor's sample, reworded off \"the years you are in\".",
+  "code": "Elementum_App/src/components/reading/domainsResolve.js lines 182 and 184 (as of 2026-12-04): push content.notes.ahead[d] in place of the two template strings \"Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.\" and \"All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.\" (one line serves both conditions). tools/build-domains-content.mjs line 43: add notes: tpl.domain_note to the content object. tools/qa-domains-gate.mjs section 3: walk domain_note.* as kind 'note' (gate.mjs BUDGET: note [6, 24, 1, 1])."
+ },
+ {
+  "id": "NK-005",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Mind",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here your mind follows the questions your life puts to you.",
+  "note": "New key. Replaces the code-built notes \"Nothing in your later chapters rules …, so your decades set its course from here.\" and \"All four of your chapters have opened, so … moves with your decades from here.\" (RD-003: the \"later chapters\" notes on 6 pages). The Social line is the auditor's sample, reworded off \"the years you are in\".",
+  "code": "Elementum_App/src/components/reading/domainsResolve.js lines 182 and 184 (as of 2026-12-04): push content.notes.ahead[d] in place of the two template strings \"Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.\" and \"All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.\" (one line serves both conditions). tools/build-domains-content.mjs line 43: add notes: tpl.domain_note to the content object. tools/qa-domains-gate.mjs section 3: walk domain_note.* as kind 'note' (gate.mjs BUDGET: note [6, 24, 1, 1])."
+ },
+ {
+  "id": "NK-006",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Growth",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here you grow through the choices you make, one year at a time.",
+  "note": "New key. Replaces the code-built notes \"Nothing in your later chapters rules …, so your decades set its course from here.\" and \"All four of your chapters have opened, so … moves with your decades from here.\" (RD-003: the \"later chapters\" notes on 6 pages). The Social line is the auditor's sample, reworded off \"the years you are in\".",
+  "code": "Elementum_App/src/components/reading/domainsResolve.js lines 182 and 184 (as of 2026-12-04): push content.notes.ahead[d] in place of the two template strings \"Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.\" and \"All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.\" (one line serves both conditions). tools/build-domains-content.mjs line 43: add notes: tpl.domain_note to the content object. tools/qa-domains-gate.mjs section 3: walk domain_note.* as kind 'note' (gate.mjs BUDGET: note [6, 24, 1, 1])."
+ },
+ {
+  "id": "NK-007",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Health",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here your body follows the habits you keep.",
+  "note": "New key. Replaces the code-built notes \"Nothing in your later chapters rules …, so your decades set its course from here.\" and \"All four of your chapters have opened, so … moves with your decades from here.\" (RD-003: the \"later chapters\" notes on 6 pages). The Social line is the auditor's sample, reworded off \"the years you are in\".",
+  "code": "Elementum_App/src/components/reading/domainsResolve.js lines 182 and 184 (as of 2026-12-04): push content.notes.ahead[d] in place of the two template strings \"Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.\" and \"All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.\" (one line serves both conditions). tools/build-domains-content.mjs line 43: add notes: tpl.domain_note to the content object. tools/qa-domains-gate.mjs section 3: walk domain_note.* as kind 'note' (gate.mjs BUDGET: note [6, 24, 1, 1])."
+ },
+ {
+  "id": "NK-008",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.love.before35",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "What you look for in love is already part of you, and it grows clearer with the years.",
+  "note": "New key. Replaces \"Love has no decade of its own, and you read it from your Home Chapter alone.\" (RD-003, the Love note on 4 pages). Shown under 35.",
+  "code": "domainsResolve.js line 183: push content.notes.love[age < 35 ? 'before35' : 'from35'] in place of the two \"Love has no decade of its own …\" strings. Build and gate as for domain_note.ahead."
+ },
+ {
+  "id": "NK-009",
+  "finding": "RD-003",
+  "rule": "6 · person first (2026-12-02)",
+  "key": "TEMPLATED tpl_domains · domain_note.love.from35",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "What you look for in love holds steady through the years.",
+  "note": "New key, the auditor's sample as filed. Replaces \"Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps.\" Shown from 35.",
+  "code": "domainsResolve.js line 183: push content.notes.love[age < 35 ? 'before35' : 'from35'] in place of the two \"Love has no decade of its own …\" strings. Build and gate as for domain_note.ahead."
+ }
+]

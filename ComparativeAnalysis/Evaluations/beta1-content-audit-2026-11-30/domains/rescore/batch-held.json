@@ -1,0 +1,62 @@
+[
+ {
+  "id": "HELD-1",
+  "finding": "RD-006 (MINOR)",
+  "key": "TEMPLATED tpl_depth · seat.heavy_decade",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "A decade that weighs on this same side of you runs through those years, so you earn it slowly and pay for it first.",
+  "new": "In those years you also carry more weight on this side of yourself, reaching it slowly and with more effort.",
+  "status": "HELD for the owner",
+  "note": "AU-11 approved this sentence word for word, so it changes only on the owner's word. RD-006: \"it\" has no referent, \"earn it … pay for it first\" makes no sense after a Health or a spending beat, and the decade, not the reader, is the subject. The auditor's draft (\"… so you reach all of this slowly …\") carries \", so\", which the Domains gate bars, and names the decade; this one keeps the reader as subject, explains no mechanism and reads on a Health page. Gate: passes the domains gate as kind \"lived\" (one sentence, reader subject)."
+ },
+ {
+  "id": "HELD-2",
+  "finding": "S-012 (first audit)",
+  "key": "POSITION shishen_year_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_year_stem.json",
+  "old": "When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them.",
+  "new": null,
+  "status": "HELD (since 2026-12-01)",
+  "note": "Not touched by this batch, as instructed."
+ },
+ {
+  "id": "HELD-3",
+  "finding": "RS-004, RD-007",
+  "key": "POSITION zhengcai_hour_stem · defline",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_hour_stem.json",
+  "old": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+  "new": null,
+  "status": "needs a ruling (AU-16 rules the defline as naming)",
+  "note": "RS-004, RD-007: \"Your later life is ordered and well provided for.\" is the provided-for picture the Late Chapter ruling removes. AU-16 protects the defline as two whole sentences of naming, so no rewrite is offered in the landing set; see the report's \"needs the engine or a ruling\" (RS-004). A draft for the first, from RS-004: \"The Steward stands at your Hour Gate, in plain view. In later life people see how carefully you look after what you have.\""
+ },
+ {
+  "id": "HELD-4",
+  "finding": "RD-007",
+  "key": "POSITION zhengcai_hour_branch · defline",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_hour_branch.json",
+  "old": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+  "new": null,
+  "status": "needs a ruling (AU-16 rules the defline as naming)",
+  "note": "RD-007: \"a quiet habit of keeping everything provided for\". AU-16 protects the defline as naming; listed for the owner with RS-004."
+ },
+ {
+  "id": "HELD-5",
+  "finding": "RD-002, sample-D section 5",
+  "key": "POSITION jiecai_hour_branch · defline",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_hour_branch.json",
+  "old": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+  "new": null,
+  "status": "needs a ruling (AU-16 rules the defline as naming)",
+  "note": "RD-002, sample-D section 5: \"What you build in later life you will share, and you will defend your part of it.\" forecasts with \"will\" twice. AU-16 protects the defline as naming; listed for the owner with RS-004."
+ },
+ {
+  "id": "HELD-6",
+  "finding": "RS section 5",
+  "key": "POSITION shishen_hour_branch · defline",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_hour_branch.json",
+  "old": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+  "new": null,
+  "status": "needs a ruling (AU-16 rules the defline as naming)",
+  "note": "RS section 5: \"Your later life settles into good food, deep sleep …\" (softer). AU-16 protects the defline as naming; listed for the owner with RS-004."
+ }
+]

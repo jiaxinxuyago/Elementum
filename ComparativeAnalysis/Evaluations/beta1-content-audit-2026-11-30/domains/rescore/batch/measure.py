@@ -21,7 +21,8 @@ def day_scope(k):
     if re.match(r'TEMPLATED tpl_depth · year_bond\.\w+\.day$', k): return True
     if re.match(r'TEMPLATED tpl_domains · domain_gaps\.\w+\.day$', k): return True
     return False
-p1 = sorted(k for k, t in S.items() if day_scope(k) and FACT.search(t))
+COND = re.compile(r'^(If|In a shared|With a partner|When you (have|share|live with)|Any home you share|Wherever you live)\b')  # the gate's conditional openers (P-1): a sentence that opens on the condition may name a partner
+p1 = sorted(k for k, t in S.items() if day_scope(k) and any(FACT.search(x) and not COND.match(x) for x in sents(t)))
 # 2 · cards with more than three ", and you" joints (the defline excluded)
 JOINT = re.compile(r', and you\b')
 joints = {s: sum(len(JOINT.findall(t)) for f, t in card(s)) for s in SEATS}

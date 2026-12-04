@@ -5,8 +5,8 @@
 P = 'POSITION '
 ROWS = [
 ('RS-007', P+'bijian_hour_branch · teaser',
- "In later life you count on a few friends who turned into family, and you treat them as equals rather than as help. That small circle gets your best hours.",
- "RS-007's rewrite: \"a pension no market can touch, and you keep paying in\"."),
+ "In later life you count on a few friends who turned into family, and you give that small circle your best hours.",
+ "RS-007's rule (\"a pension no market can touch, and you keep paying in\"); its draft's \"equals rather than help\" restated the reading (rule 5), so the line keeps only the circle."),
 ('RD-007 · RD-002', P+'zhengcai_hour_branch · reading',
  "In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you pay for what the people around you need before anyone asks. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last.",
  "RD-007: \"something kept back\". RD-002: \"The people coming up behind you\" had no era. RD-007's draft carried the defline; this keeps the reading only. Second joint turned (rule 9).", ['r2_hour']),

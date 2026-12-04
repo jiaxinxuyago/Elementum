@@ -1,0 +1,42 @@
+# Rule 6 · the owner's direction of 2026-12-02 (the reading speaks to the person; nothing on a reading page explains the
+# system), RD-003 on 18 of 30 pages. Every waiting and unruled template and headline, and every gap row that ended on
+# "each decade sets …", is rewritten as a personal line that says what the reader does while this part of life has no
+# strong mark, with no mechanism ("character", "decade", "arrives", "read it from"). The three NOTE texts are built in
+# code and go in batch-new-keys.json.
+D = 'TEMPLATED tpl_domains · '
+ROWS = [
+('RD-003', D+'domain_waiting.Career', "You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time.", "RD-003: \"Your career waits on a character who arrives later in life, and until then each decade sets its course.\""),
+('RD-003', D+'domain_waiting.Family', "You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course.", "RD-003: \"The character that shapes your family arrives in a later chapter\"."),
+('RD-003', D+'domain_waiting.Growth', "You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years.", "RD-003: \"Your growth meets its own character later, and for now each decade sets the pace.\""),
+('RD-003', D+'domain_waiting.Health', "You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it.", "RD-003: \"Your health has a character of its own that arrives in a later chapter\"."),
+('RD-003', D+'domain_waiting.Mind', "You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed.", "RD-003: \"Your mind has its own character still to come\" (quoted by the auditor)."),
+('RD-003', D+'domain_waiting.Social', "You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change.", "RD-003: \"Your friendships get their own character later in life\"."),
+('RD-003', D+'domain_waiting.Wealth', "You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it.", "RD-003's sample as filed: \"The character that rules your money arrives later in your life\" (D041, one of the three weakest lines)."),
+('RD-003', D+'domain_waiting_headline.Career', "You build your working direction as you go.", "RD-003: \"Your career takes its course from the decades for now.\""),
+('RD-003', D+'domain_waiting_headline.Family', "You stay close to family in your own way.", "RD-003: \"Your family life waits on a later chapter.\""),
+('RD-003', D+'domain_waiting_headline.Growth', "Your growth keeps pace with your life.", "RD-003: \"Your growth keeps time with the decades for now.\""),
+('RD-003', D+'domain_waiting_headline.Health', "Your body tells you early when things change.", "RD-003: \"Your health answers to each decade for now.\""),
+('RD-003', D+'domain_waiting_headline.Mind', "Your mind follows the questions in front of you.", "RD-003: \"Your mind follows each decade until its own character arrives.\""),
+('RD-003', D+'domain_waiting_headline.Social', "Your circle grows with your life.", "RD-003: \"Your friendships find their own character in time.\""),
+('RD-003', D+'domain_waiting_headline.Wealth', "Your money moves in step with your days.", "RD-003: \"Your money finds its own character later in life.\""),
+('RD-003', D+'domain_unruled.Growth', "You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends.", "RD-003: \"Your growth moves at the speed of the decade you are in.\""),
+('RD-003', D+'domain_unruled.Health', "You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it.", "RD-003's sample, with its close joint folded (the template family allows none): \"Your health has no single character of its own\" (D015, B 2)."),
+('RD-003', D+'domain_unruled.Mind', "Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself.", "RD-003: \"takes its colour from each decade\"."),
+('RD-003', D+'domain_unruled.Social', "Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come.", "RD-003: \"the change arrives with the decade more than with any choice you make\"."),
+('RD-003', D+'domain_unruled.Wealth', "Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does.", "RD-003: \"Your money answers to each decade … because some decades bring it in and others draw it out\"."),
+('RD-003', D+'domain_unruled_headline.Growth', "Your growth keeps its own time.", "RD-003: \"Your growth keeps the pace of each decade.\""),
+('RD-003', D+'domain_unruled_headline.Health', "Your body keeps its own calendar.", "RD-003: \"Your health moves with the decade you are in.\""),
+('RD-003', D+'domain_unruled_headline.Mind', "Your thinking changes colour with the years.", "RD-003: \"Your thinking changes character with each decade.\""),
+('RD-003', D+'domain_unruled_headline.Social', "Your friendships come in seasons.", "RD-003: \"Your circle widens and thins with the decades.\""),
+('RD-003', D+'domain_unruled_headline.Wealth', "Your money rises and falls with the years.", "RD-003: \"Your money rises and falls with each decade.\""),
+('RD-003', D+'domain_gaps.Career.hour', "In your Late Chapter, you put your work into the people after you and the hours that are yours, choosing each year what is worth your effort.", "RD-003: \"each decade sets what it asks of you\"."),
+('RD-003', D+'domain_gaps.Career.month', "From sixteen you take work as it comes through study, friends and family, turning the jobs of the moment into a direction of your own.", "RD-003: \"each decade turns the jobs of the moment into a direction\"."),
+('RD-003', D+'domain_gaps.Family.hour', "In your Late Chapter, you meet your family through the younger ones in it and gather close the people who matter most to you.", "RD-003: \"with each decade deciding who gathers close\"."),
+('RD-015', D+'domain_gaps.Family.month', "From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others.", "RD-015's rewrite: \"your first home\" twice on D044 (AU-9) and \"each decade sets the tone\"."),
+('RD-003', D+'domain_gaps.Growth.day', "From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets.", "RD-003: \"while each decade sets the pace of change\" (D035, D079)."),
+('RD-003', D+'domain_gaps.Growth.hour', "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you.", "RD-003: \"as each decade turns\"."),
+('RD-003 · DOM-3', D+'domain_gaps.Health.day', "From your mid-thirties you lean on habits formed long before, keeping your strength through busy days and full weeks.", "RD-003: \"drawing on the strength each decade brings\"; the row also closed on \"you stay well on\" (rule 4).", ['r4_best']),
+('RD-003', D+'domain_gaps.Health.hour', "In your Late Chapter, you take your energy from the life you are in, and the people after you give your days their shape.", "RD-003: \"you take your energy from the decade you are in\"."),
+('RD-003', D+'domain_gaps.Mind.hour', "In your Late Chapter, you turn your curiosity to practical things and to the people after you, following whatever holds your attention that year.", "RD-003: \"while each decade sets what holds your attention\"."),
+('RD-003', D+'domain_gaps.Social.hour', "In your Late Chapter, you keep company with the younger ones around you and the friends who have lasted, adding new faces as your life changes.", "RD-003: \"with each new decade adding faces to the circle\"; the Hour people phrase varied (AU-9)."),
+]
