@@ -1400,3 +1400,6 @@ Adopted: every phase is built by one agent and checked by a different one, which
 
 Owner, verbatim, before logging off: "Make sure every phase will have a buddy-check. The result should specifically notify me any new axis needs to be created, any data field that needs to be flag since it homes to a special family. These needs to be specially flagged. Now give me a total estimate of how long this task will run in cloud? I am about of log off"
 Adopted in the brief (§4b): every axis and field carries flags (`NEW_AXIS`, `SPECIAL_FAMILY`, `COUNT_UNPROVEN`, `AXIS_CHANGED`), gathered at the top of the document, on their own sheet, as a dev bar filter, and in the final report. Estimate given: about 9 to 12 hours in the cloud with a buddy check on each of the six phases.
+
+Owner, verbatim, logging off: "I am logging off, show me the time stamp and short deliverable report after each phase and I look forward to a full completion when I get up, good night"
+Adopted: after each phase and its buddy check, a short report with its UTC time stamp is posted in the session and appended to `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/PHASE_LOG.md`.

@@ -3,3 +3,5 @@
 - unit key grammars surveyed for 5 unit files
 - dev server 5191 up; textwalk.mjs (census clone, text sampler) started for ref
 - inv_station.py written: 98 registry fields, 34 templated, 115 ore sets
+- textwalk runs started in parallel: bal, nohour, x1-4, x5-8 (on), ref advisor (before); outputs tmp/tw-*.json
+- inv_code.mjs (axes), map_content.mjs, inv_icons.mjs, assets.py rerun done

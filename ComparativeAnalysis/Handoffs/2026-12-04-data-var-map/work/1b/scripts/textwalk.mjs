@@ -29,6 +29,9 @@ await ctx.addInitScript((design) => {
     const lines = (root.innerText || '').split('\n');
     for (const ln of lines) { const s = ln.replace(/\s+/g, ' ').trim(); if (s.length >= 2) D.t[s] = 1; }
     for (const e of document.querySelectorAll('[aria-label]')) { const s = (e.getAttribute('aria-label') || '').trim(); if (s.length > 12 && vis(e)) D.t['@aria ' + s] = 1; }
+    D.img ||= {};
+    for (const e of document.querySelectorAll('img, image, [style*="url("]')) { if (!vis(e)) continue; const raw = (e.getAttribute('src') || '') + ' ' + (e.getAttribute('href') || '') + ' ' + (e.getAttribute('style') || ''); for (const m of raw.matchAll(/\/(?:concept-arts|art|backgrounds|icons)\/[^'")\s?]+/g)) D.img[decodeURIComponent(m[0])] = 1; }
+    for (const u of document.querySelectorAll('use')) { const h = u.getAttribute('href') || u.getAttribute('xlink:href') || ''; const id = h.split('#')[1]; const sv = u.ownerSVGElement; if (id && sv && vis(sv)) (D.use ||= {})[id] = 1; }
     D.dp2 = document.documentElement.classList.contains('dp2') ? 1 : 0;
   };
   C.sample = sample; setInterval(() => { try { sample(); } catch {} }, 300);
@@ -36,7 +39,7 @@ await ctx.addInitScript((design) => {
 const page = await ctx.newPage(); const errs = []; page.on('pageerror', (e) => errs.push(String(e).slice(0, 140)));
 await page.goto('http://localhost:5191/', { waitUntil: 'networkidle' }); await page.waitForFunction(() => !!window.__seedBirth);
 const reached = []; const missed = []; const ACC = {};
-const flush = async () => { let d = {}; try { d = await page.evaluate(() => { window.__census.sample(); const x = window.__census.data; window.__census.data = {}; return x; }); } catch {} for (const [l, v] of Object.entries(d)) { const a = (ACC[l] ||= { t: {}, dp2: v.dp2 }); Object.assign(a.t, v.t); } };
+const flush = async () => { let d = {}; try { d = await page.evaluate(() => { window.__census.sample(); const x = window.__census.data; window.__census.data = {}; return x; }); } catch {} for (const [l, v] of Object.entries(d)) { const a = (ACC[l] ||= { t: {}, img: {}, use: {}, dp2: v.dp2 }); Object.assign(a.t, v.t); Object.assign(a.img, v.img || {}); Object.assign(a.use, v.use || {}); } };
 const reload = async () => { await flush(); await page.reload({ waitUntil: 'networkidle' }); await page.waitForFunction(() => !!window.__seedBirth); };
 const label = async (l) => { await page.evaluate((x) => { window.__census.sample(); window.__census.label = x; }, l); reached.push(l); };
 const goto = async (r, ms = 1100) => { await page.evaluate((x) => window.__goto(x), r); await sleep(ms); };
@@ -96,7 +99,7 @@ for (const ch of chartList) { chart = ch; for (const tier of tiers) {
   await step('revelation', async () => { await label('The revelation'); await goto('reveal', 2000); for (let k = 0; k < 16; k++) { if (await page.evaluate(() => typeof window.__journeyGo === 'function')) await jgo('story', k); else await sleep(500); } });
   await label('end');
 } }
-await flush(); const data = Object.fromEntries(Object.entries(ACC).map(([l, v]) => [l, { dp2: v.dp2, t: Object.keys(v.t) }]));
+await flush(); const data = Object.fromEntries(Object.entries(ACC).map(([l, v]) => [l, { dp2: v.dp2, t: Object.keys(v.t), img: Object.keys(v.img || {}), use: Object.keys(v.use || {}) }]));
 fs.writeFileSync(out, JSON.stringify({ chart: chartName, tiers, design, data, missed, errs: errs.slice(0, 12) }));
 console.log(chartName, design, 'labels', Object.keys(data).length, 'lines', Object.values(data).reduce((n, d) => n + d.t.length, 0), 'missed', missed.length, 'errs', errs.length);
 await b.close();
