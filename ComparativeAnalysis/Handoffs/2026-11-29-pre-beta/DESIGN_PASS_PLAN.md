@@ -1380,3 +1380,20 @@ Found:
 - **Head start from the audit of 2026-12-03:** 72 reading fields traced to their station text and axis, 18 measure families, 17 picture families, and the icon census (73 line icons in use).
 
 Estimate given to the owner: six phases, two lanes in parallel, fresh agents briefed from files rather than forks of this session (a fork starts with this session's whole context, about twice the cost per step). Roughly four to six hours of wall clock and $80 to $160 at max effort, less at high effort. Waiting for the owner's go.
+
+### Owner go-ahead for the data variable map, 2026-12-04
+
+Owner, verbatim, while the estimate was being written: "This is a critical step that will determine the scale, quality, and efficiency of our massive templatized content for our entire app, please do this diligently"
+
+Owner, verbatim, after the estimate (the session's model switched back to Fable 5.2 by the owner):
+"1. I have switched to fable and my weekly limit only has 9% used.
+2. JSON is the source file and we need document and spreadsheet generate from it. Replace the old ones, archive them or work based off the old ones and house the retired content in a retired section. Pick the best approach"
+
+Taken as the go. Decisions by the director, under the owner's leave to choose:
+- **The source is JSON** in `Reading/Database/datamap/`. One tool generates everything else from it: the document, the spreadsheet, and the module the dev bar reads. A check in `npm run check` fails if any of them drifts.
+- **The old files: all three of the owner's options, each where it fits.** REA_03 keeps its number and path, because many documents and code comments cite it. Its hand-written law stays (the definitions, the assembly model, the standing rules, the decisions). Its tables become generated blocks. Its stale page index and every retired field move into a generated Obsolete section. Before any of that, today's REA_03 and its spreadsheet are archived untouched beside the others.
+- Effort stays as the session has it. The owner's answer was that budget is not the constraint.
+- Working folder: `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/`. The brief every builder reads first is `00_BRIEF.md` there.
+
+Owner, verbatim, as the work began: "Can you do a buddy check from a different agent after each phase and proceed with the next phase after a buddy-check (QA check)? so that the full task can run auto-pilot"
+Adopted: every phase is built by one agent and checked by a different one, which re-derives a sample and writes PASS or FAIL with evidence. Blockers are fixed and rechecked before the next phase starts. The task runs through without waiting on the owner, and stops only for something only the owner can decide.
