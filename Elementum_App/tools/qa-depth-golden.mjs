@@ -154,7 +154,9 @@ const reader = (birth, hu = false) => {
   // Stars: neither romance guest (红鸾, 桃花) with a decade or under a year lived under sixteen.
   const adult = /Career|Wealth|Love/;
   for (const [birth, yearsWant, guestsWant] of [
-    [{ year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }, '2026:14:- 2027:15:frame.day.early 2028:16:punish.hour 2029:17:clash.day 2030:18:clash.month 2031:19:clash.hour', '2029 · the Blossom Charmer'], // 桃花 comes at 17, so it stays
+    // the landings follow the age today (Life Chapters re-score R4-001, 2026-12-04): a reader of 14 reads child lines in the years
+    // she turns 16 to 19 too, and none for the Hour Gate, which has no child line (it read punish.hour, clash.day, clash.month, clash.hour)
+    [{ year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }, '2026:14:- 2027:15:frame.day.early 2028:16:- 2029:17:clash.day.early 2030:18:clash.month.early 2031:19:-', '2029 · the Blossom Charmer'], // 桃花 comes at 17, so it stays
     [{ year: 2015, month: 8, day: 20, hour: 15, gender: 'male' }, null, '2026 · the Ram Warrior | 2027 · the Temple Poet | 2030 · the Empty Seat'], // 桃花 at 14 (2029) is held back
   ]) {
     const { chart, opts } = reader(birth); const L = resolveEnergyChapters(chart, resolvePositions(chart, false), opts); const S = resolveStars(chart, opts); const k = `P-3 ${birth.year}-${birth.month}-${birth.day}`;
@@ -181,8 +183,9 @@ const reader = (birth, hu = false) => {
   eq('LC batch 2012-04-12', 'now decade, key missing', without(/early\.now$/, () => decs(page(kid), (d) => d.tense === 'now')), '13:body · decade.grow.now');
   eq('LC batch golden, aged 31', 'now decade, adult', decs(page({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }), (d) => d.tense === 'now').replace(/^\d+:/, '').includes('early'), false);
   // P-3: a year lived under sixteen reads the landing's child line, and none where no child line is written (the Hour Gate)
-  eq('LC batch 2012-04-12', 'landings', lands(page(kid)), '- frame.day.early punish.hour clash.day clash.month clash.hour');
-  eq('LC batch 2012-04-12', 'landings, keys missing', without(/land\.year\..*\.early$/, () => lands(page(kid))), '- - punish.hour clash.day clash.month clash.hour');
+  // (by the age today, R4-001: the years she turns 16 to 19 read child lines too, and the Hour Gate none)
+  eq('LC batch 2012-04-12', 'landings', lands(page(kid)), '- frame.day.early - clash.day.early clash.month.early -');
+  eq('LC batch 2012-04-12', 'landings, keys missing', without(/land\.year\..*\.early$/, () => lands(page(kid))), '- - - - - -');
   // LC-3: a lived decade that began at 11 to 15 reads its teen line, and the next lived decade of that energy reads .a
   const teen = { year: 1990, month: 5, day: 4, hour: 9, gender: 'male' };
   eq('LC batch 1990-05-04', 'lived decades', decs(page(teen), (d) => d.tense === 'lived'), '1:expression · decade.grow.early.a 11:action · decade.grow.teen.a 21:action · decade.grow.lived.a');

@@ -176,10 +176,13 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     const b0 = y.bonds.map((x) => ({ ...x, g: x.gates.find((gg) => GATE_ORDER.includes(gg)) })).filter((x) => x.g)
       .sort((a, c) => (BOND_PRI[c.type] - BOND_PRI[a.type]) || (GATE_RANK[c.g] - GATE_RANK[a.g]))[0] || null;
     // P-3 A: a year lived under sixteen shows its landing only where the child line (.early) is written (2026-12-03), else none
-    const under = age + (y.year - yearNow) < MINOR_AGE; const earlyK = under && b0 ? `TEMPLATED tpl_almanac · land.year.${BOND_KIND[b0.type]}.${b0.g}.early` : null;
-    const b = under ? (earlyK && CHAPTER_UNITS[earlyK] != null ? b0 : null) : b0;
+    const under = age + (y.year - yearNow) < MINOR_AGE;
+    // the landing follows the reader's age today (P-3 is about what a reader under 16 sees; Life Chapters re-score R4-001,
+    // R2-002, R3-002): a reader under 16 reads the child line for every year ahead, and no landing where none is written
+    const earlyK = minor && b0 ? `TEMPLATED tpl_almanac · land.year.${BOND_KIND[b0.type]}.${b0.g}.early` : null;
+    const b = minor ? (earlyK && CHAPTER_UNITS[earlyK] != null ? b0 : null) : b0;
     const kind = b ? BOND_KIND[b.type] : null;
-    let landU = !b ? null : under ? unit(earlyK, '') : unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`);
+    let landU = !b ? null : minor ? unit(earlyK, '') : unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`);
     // LC-2 A (2026-12-03): the second year card that reads one landing key reads its .b line where one is written
     if (landU && !landU.draft) { landSeen[landU.key] = (landSeen[landU.key] || 0) + 1; if (landSeen[landU.key] === 2 && CHAPTER_UNITS[`${landU.key}.b`] != null) landU = unit(`${landU.key}.b`, ''); }
     return {
