@@ -1451,3 +1451,31 @@ No message from the owner in this session since the good night. The owner switch
 - App code touched by this task, all dev-only: one effect in `src/App.jsx` that sets `window.__screen` behind the dev flag (about 70 bytes in the readers' entry chunk, never run there), the `__schemaPage` hook in `src/devtools.js`, `src/components/dev/`. Build config: the dev bar's chunk is out of the readers' precache, and a build without dev tools deletes the map's copy.
 - The director's own mistakes tonight, each recovered: a rebase that stashed the working tree under a running dev server (12:33 UTC, one sweep run cut), and a twin tool run after the map tool had refused a source edit (18:45 UTC, the map's generated views deleted and written again by the next run).
 - Phase 6, the final independent check, started at 20:40 UTC.
+
+### ENG1 checked again and ENG1-LIVE-2 ruled, 2026-12-04 (engine session `session_01YXTNNSYJUKgTjAvQLGL3pR`)
+
+**The owner's word on ENG1-LIVE-2, 2026-12-04:** "Keep these new changes on dev link with the new version switch, we will migrate to the final link to publish later together". So `ENG1_LIVE` stays `false`. The new reckoning is released with the new version, not before it. This replaces ENG1-LIVE A of 2026-12-03, which was held because its scope was wider than its text.
+
+What follows, and the owner has it in front of them: if the new version is not on elementum.life by 1 January 2027, then from 1 January to 3 February elementum.life's Consultant and Energy Manual take the year as 丁未 2027, while Your Almanac on the same site says 丙午.
+
+**ENG1 as built, checked again on `main` at `a7ad55c` (no engine change in this session).**
+- `node tools/qa-flow-calendar.mjs`: the chart's current flow agrees with `periodOf` on every day of 2024 to 2030, in 8 time zones, 10,265 readings each, 0 differences.
+- The three dates asked for, by a script of this session's own (a Beijing clock at noon; year, month, day):
+
+| Local date | Before (older reckoning) | After (ENG1) | `periodOf` |
+|---|---|---|---|
+| 15 Jan 2027 | 2027 丁未 · 辛丑 · 甲午 | 2026 丙午 · 辛丑 · 甲午 | 2026 丙午 · 辛丑 · 甲午 |
+| 3 Feb 2027 | 2027 丁未 · 辛丑 · 癸丑 | 2026 丙午 · 辛丑 · 癸丑 | 2026 丙午 · 辛丑 · 癸丑 |
+| 5 Feb 2027 | 2027 丁未 · 壬寅 · 乙卯 | 2027 丁未 · 壬寅 · 乙卯 | 2027 丁未 · 壬寅 · 乙卯 |
+
+On a New York clock 3 February is already 2027 丁未 · 壬寅 after the change (立春 falls there on 3 February at 20:42). The same as §11.
+- Gates on that tree: `npx eslint .` 0 errors; `node tools/qa-engine-regression.mjs` matches the golden (6 cases, nothing re-blessed); `npm run build` passes; `npm run check` exit 0.
+
+**What the switch would change on elementum.life, measured (the scope ENG1-LIVE-2 was ruled on).** Over every day of 2027 and 2028 the only chart entries that differ between the two reckonings are `currentFlowYear`, `currentFlowMonth` and `currentFlowDay`. For a reader with a chart:
+- The AI Consultant's context: the year, month and day, their dates, the twelve 节 months (§11).
+- The Energy Manual's "Current chapter" sentence (Seeker): the year's number on 34 days a year (1 January to 立春). In January 2027 the element is Fire either way (丁 and 丙). In January 2028 the older reckoning gives the element of the wrong year (Earth for Fire), and with it the closing clause.
+- The Guidance page's Daily Draw tile ("Fire day") and the Draw's opening deck: the day turns at midnight. Today it turns late on some clocks: never on a Beijing, Tokyo or UTC clock; 60 minutes in summer time in London and New York; 65 minutes all year in Singapore. A chart is cached for the day, so a reader who opens the app in that time keeps yesterday's day until the next day.
+- Not changed: Today, Day, Month and Year. With a chart they are Your Almanac's pages, which read `periodOf`. The legacy pages show only without a chart, and then there is no current flow to read. This narrows the list in the note of 2026-12-03 above.
+- A cached chart recomputes once.
+
+**The Energy Manual's year (ruling ENG1-EM, 2026-12-04).** With ENG1 the sentence says "2026 runs on Fire" on 15 January 2027, with no dates. Asked what the sentence should do, the owner said: "Leave the sentence as the full title, show the date as a subtitle below it. Or use data metrics to present the data, consider the best design for this". Built on dev behind `ENG1` (`EnergyManualScreen.jsx`): the sentence is unchanged, and under it a strip of two cells gives the chapter (its element, "Age 27 to 36") and the year (its element and animal, "Fire Horse", and "4 Feb 2026 to 3 Feb 2027", written as the Almanac's Year page writes it). Checked in a browser with the clock at 15 January and 5 February 2027, at 390 and 320 wide: no sideways scroll, no console errors, each date stays whole. With `ENG1` off (elementum.life, the dev bar's "before" view) the card is as it was. This is for the owner to see on the dev link.

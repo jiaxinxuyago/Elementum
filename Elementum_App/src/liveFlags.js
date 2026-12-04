@@ -90,6 +90,9 @@ export const DRAW_LIVE = true;
 // (ENG1 = (ENG1_LIVE || IS_DEV_TOOLS) && not the dev bar's "before" view, in designPass.js); elementum.life
 // keeps the older reckoning, which takes the Western year from 1 January to 立春. Flip to true only on the
 // owner's word, then delete the older reckoning (setLegacyCurrentFlow in engine/calculator.js).
+// The owner's word so far (ENG1-LIVE-2, 2026-12-04, which replaces ENG1-LIVE A of 2026-12-03): "Keep these
+// new changes on dev link with the new version switch, we will migrate to the final link to publish later
+// together". So this is released with the new version, not before it.
 export const ENG1_LIVE = false;
 
 // ENG5_LIVE — the chart's current chapter turns at the birthday (owner ENG5 A, 2026-12-03), as the Life Chapters

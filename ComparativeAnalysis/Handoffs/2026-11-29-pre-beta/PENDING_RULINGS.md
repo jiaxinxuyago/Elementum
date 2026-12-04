@@ -4,6 +4,8 @@
 
 Still needed from the owner: the name of the BaZi reader (MMR-2), and the word on release to elementum.life (REL2).
 
+Changed since: ENG1-LIVE A was not built, because the switch reaches further than its row says. The owner ruled it again on 2026-12-04 with the true scope (ENG1-LIVE-2): the new reckoning stays on the dev link and is released with the new version (`PM_04` §3).
+
 New since the rulings, not yet a ruling: the icon redesign (ICR), which starts from a page of every icon in the app.
 
 ---
