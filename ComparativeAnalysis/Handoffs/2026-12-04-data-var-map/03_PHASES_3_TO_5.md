@@ -70,3 +70,16 @@ All of it is dev tooling, loaded only inside the dev bar's own chunk. Nothing a 
 - The dev bar's own look stays as it is (its fonts, its dark panel). No new colours beyond what it uses.
 - `tools/qa-schema-sweep.mjs`: with a dev server, visits every page of the map by its `reach` (the walker steps of `work/1a/scripts/` show how), and fails when `__schemaPage()` gives no id, a wrong id, no rows, or a row with no variable, axis or count. Pages marked `from_code` are listed as not walked. Its last line is a total.
 - Gates before the director pushes: eslint, `npm run build`, `npm run check`, the journey sweep, the route sweep, the schema sweep, and the switch-off check (the live build must show no change).
+
+## 5. Added after Phase 2's rulings (26 to 53)
+
+The source carries keys that section 1 of `02_PHASE2.md` did not have. Every writer and the dev bar must show them:
+- `per`, `per_count`, `per_written` on a variable and on a field's `vars` entry: a line written again for each year sign. Show it as `[UI Field] - [Var] - [AXIS] × [Count], each year sign`. Totals keep the need of one year sign apart from the chart classes.
+- `new_axis_tier` on a `NEW_AXIS` axis: `to_write`, `to_home`, `part_only`. The flags block, the Flags sheet and the dev bar's Flags view list the three apart, `to_write` first.
+- The status `dormant` (a fallback that cannot fire today): shown in the variables tables and sheets under its own heading, never among the obsolete rows.
+- `surface` (`push`), and the Mentor context field of `guidance.mentor`: variables a reader meets outside a page.
+- `source.also`: more code homes of the same words. Shown on the variable.
+- A page `note`. A field's `all_shown` (the whole set shows to every reader): the dev bar marks it "all shown". `from_code` on a page that was not walked.
+- The axes `CHART` × 1 and `PAIR` × 1 for a fact of one chart or one pair, and `TEMPLATED` × 1 for text written once.
+- `work/2/FLAGS.md` and `work/2/FOUND_ON_THE_WAY.md` are hand-finished lists for the owner. Phase 3 keeps `FOUND_ON_THE_WAY.md` beside the source as `Reading/Database/datamap/FOUND_ON_THE_WAY.md`. The flags block of REA_03 is generated from the JSON, and the judgement calls of `FLAGS.md` part 6 move into `Reading/Database/datamap/JUDGEMENT_CALLS.md` (hand-written, linked from the block).
+- A catalogue with no singleton shows every field (ruling 36).
