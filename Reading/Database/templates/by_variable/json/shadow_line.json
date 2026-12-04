@@ -303,7 +303,7 @@
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "You take your appetite for a fight too far and turn home into a battlefield, winning arguments while your love loses ground."
+        "value": "You take your appetite for a fight too far and turn closeness into a battlefield, winning arguments while your love loses ground."
       },
       {
         "id": "qisha_hour_stem",
@@ -315,7 +315,7 @@
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "You protect your family so hard that you hem them in, and the people you love end up safe but short of air."
+        "value": "You treat every disagreement as a threat to be met, and the people near you stop telling you things."
       },
       {
         "id": "zhengguan_year_stem",
@@ -357,7 +357,7 @@
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "You make good repair your whole later life, keeping it maintained and correct and leaving it unlived."
+        "value": "You keep everything maintained and correct, and you forget to live in it."
       },
       {
         "id": "pianyin_year_stem",
@@ -387,7 +387,7 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "You let a mood set the weather at home, and the people around you have to live under it."
+        "value": "You let a mood set the weather around you and leave anyone close guessing at the forecast."
       },
       {
         "id": "pianyin_hour_stem",
@@ -429,7 +429,7 @@
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "You get so comfortable being cared for that you stop carrying your share, treating the love you are given as a service that will keep coming."
+        "value": "You take the love you are given as a service that will keep coming, and stop noticing what it costs."
       },
       {
         "id": "zhengyin_hour_stem",

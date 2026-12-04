@@ -45,13 +45,13 @@
         "id": "bijian_month_branch",
         "key": "比肩在月支",
         "canonical_name": "The Twin inside the Month Gate",
-        "value": "You run on your own engine, and what you build without rescue holds. You pick the work nobody else has a hand in, and the result is plainly yours."
+        "value": "You run on your own engine, and what you build without rescue holds."
       },
       {
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "In love you need an equal, someone with a spine that matches yours. With a partner you work as one of two captains, and you take turns to steer."
+        "value": "In love you need an equal, someone with a spine that matches yours. In any bond you want two captains who take turns to steer."
       },
       {
         "id": "bijian_hour_stem",
@@ -135,7 +135,7 @@
         "id": "shishen_day_branch",
         "key": "食神在日支",
         "canonical_name": "The Artisan inside the Day Gate",
-        "value": "You make a warm table the centre of your home, and anyone gentle who shares it with you feeds you in more ways than one."
+        "value": "You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one."
       },
       {
         "id": "shishen_hour_stem",
@@ -147,7 +147,7 @@
         "id": "shishen_hour_branch",
         "key": "食神在时支",
         "canonical_name": "The Artisan inside the Hour Gate",
-        "value": "You grow easier with age, and in later life you share the comfort you earned as freely as you enjoy it."
+        "value": "You grow easier with age, sharing the comfort you earned as freely as you enjoy it."
       },
       {
         "id": "shangguan_year_stem",
@@ -177,7 +177,7 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "You need a partner who applauds, and you notice when they do not. You love best side by side against the world, never against each other."
+        "value": "In love you need someone who applauds, and you notice at once when the applause stops. You love best side by side against the world, never against each other."
       },
       {
         "id": "shangguan_hour_stem",
@@ -207,7 +207,7 @@
         "id": "piancai_month_stem",
         "key": "偏财在月干",
         "canonical_name": "The Horizon at the Month Gate",
-        "value": "You find work and money through people, a tip from a friend or a contact met at the right moment. You grow your circle and your income together."
+        "value": "You find work and money through people, and your circle and your income grow together."
       },
       {
         "id": "piancai_month_branch",
@@ -231,13 +231,13 @@
         "id": "piancai_hour_branch",
         "key": "偏财在时支",
         "canonical_name": "The Horizon inside the Hour Gate",
-        "value": "You keep your later years wide open, with travel, new ventures and younger company. You find money more easily while part of your life stays on the move."
+        "value": "In later life you keep your world wide, with a bag half packed and a reason to visit someone far away."
       },
       {
         "id": "zhengcai_year_stem",
         "key": "正财在年干",
         "canonical_name": "The Steward at the Year Gate",
-        "value": "You learned early what things cost, and it shows in how carefully you build. You grow your money the slow way, and it starts close to home."
+        "value": "You learned early what things cost, and it shows in how carefully you build."
       },
       {
         "id": "zhengcai_year_branch",
@@ -273,7 +273,7 @@
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "You grow calmer with age, seeing to everyone’s needs before your own. You teach the people who come after you thrift by how you live."
+        "value": "You grow calmer with age and teach the people after you thrift just by how you live."
       },
       {
         "id": "qisha_year_stem",
@@ -405,7 +405,7 @@
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher and seek one out."
+        "value": "You were sheltered by a principled person, and it shows in how you hold yourself. You seek out a teacher wherever you go."
       },
       {
         "id": "zhengyin_year_branch",

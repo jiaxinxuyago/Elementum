@@ -60,6 +60,11 @@
         {
           "key": "TEMPLATED tpl_depth · bond.none_hard",
           "text": "You move from one chapter of your life to the next without a sharp break, because the four chapters of your chart sit easily beside each other."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · bond.none_hard.nohour",
+          "form": "nohour",
+          "text": "You move between the stages of your life with no sharp break, because the three chapters your chart can read fit easily together."
         }
       ]
     }

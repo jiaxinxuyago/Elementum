@@ -20,18 +20,18 @@
       "Family"
     ],
     "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
-    "reading": "In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and you cover what they need this year without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped.",
+    "reading": "In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and in those years you cover what they need without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped.",
     "teaser": "In your later years you trust slow saving over quick wins, and you still enjoy watching what you built grow. You share it with the people you care for.",
     "domain_readings": {
-      "Wealth": "In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt.",
-      "Family": "In your family you are the one who plans, and the people after you feel safer for it. You show them how you budget, save and wait, and you answer their questions about money plainly. You also spend on good days with them now, which teaches them what the saving is for."
+      "Wealth": "You always know where your money stands, while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt. Your accounts stay calm because you check them before you need to.",
+      "Family": "In your family you are the one who plans the spending, and the others learn by watching. You show them how you budget and wait for what you want. You also spend on good days with them, which teaches them what the saving is for."
     },
     "life_chapter": null,
-    "relations": "In later life the younger people you bring along, in the family or at work, learn about money by watching your hands. Providing for them is how you say the important things, and paying comes easier to you than talking.",
+    "relations": "The people you bring along, in the family or at work, bring their money questions to you first. You give them straight numbers and no lecture, and they trust you for it.",
     "turn_catalyst": "When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month.",
     "turn_friction": "You turn providing into control and use the purse to keep people close. Give one gift this month with no conditions attached.",
     "shadow_line": "You rank the balance above your evenings and put off comfort you have already earned.",
-    "health_line": "In later years your energy follows small daily habits. You look after your body early instead of fixing it late, with the patience you give your accounts.",
+    "health_line": "You keep your energy with small daily habits and look after your body early instead of fixing it late. You bring it the patience you give your accounts.",
     "domain_climb": {
       "Wealth": {
         "headline": "Your money gets steadier every decade.",
@@ -41,9 +41,9 @@
       },
       "Family": {
         "headline": "You end up as the one who provides.",
-        "recognition": "You show love for the people who rely on you by making sure they are covered. Provision is how you say what matters, and you would rather pay for something than talk about it. You want the people around you to be safe this year, and you spend on that before you spend on yourself.",
+        "recognition": "You show love by making sure the people you care about are covered. Provision is how you say what matters, and you would rather pay for something than talk about it. You want the people around you to be safe, and you spend on that before you spend on yourself.",
         "lived": "Through your Late Chapter you have covered the gaps in your family, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time.",
-        "ahead": "Once your Late Chapter opens, you put what you have saved to work for the family that leans on it, paying for what is needed in the year it is needed. You become the relative everyone trusts to organise things, saying in words at last what your money has long said."
+        "ahead": "Once your Late Chapter opens, you put what you have saved to work for the people after you, paying for what is needed in the year it is needed. You become the relative whose judgement on spending everyone trusts, saying in words at last what your money has long said."
       }
     },
     "__ore": {
@@ -117,6 +117,15 @@
         "reading": "In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and you pay for what they need this year without being asked. You find it hard to ask for help with money, even from those you have helped, and you give your family more than numbers.",
         "domain_readings.Wealth": "In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up, because you stayed with patient saving when it looked slow. You keep paying in, and you let yourself enjoy part of what you built.",
         "domain_climb.Wealth.lived": "In your Late Chapter you have settled your accounts, with the debts cleared and the savings finally in view. You have become the one in your family with enough, quietly paying for more than you mention."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "domain_climb.Family.recognition": "You show love for the people who rely on you by making sure they are covered. Provision is how you say what matters, and you would rather pay for something than talk about it. You want the people around you to be safe this year, and you spend on that before you spend on yourself.",
+        "domain_climb.Family.ahead": "Once your Late Chapter opens, you put what you have saved to work for the family that leans on it, paying for what is needed in the year it is needed. You become the relative everyone trusts to organise things, saying in words at last what your money has long said.",
+        "reading": "In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and you cover what they need this year without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped.",
+        "relations": "In later life the younger people you bring along, in the family or at work, learn about money by watching your hands. Providing for them is how you say the important things, and paying comes easier to you than talking.",
+        "domain_readings.Family": "In your family you are the one who plans, and the people after you feel safer for it. You show them how you budget, save and wait, and you answer their questions about money plainly. You also spend on good days with them now, which teaches them what the saving is for.",
+        "domain_readings.Wealth": "In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt.",
+        "health_line": "In later years your energy follows small daily habits. You look after your body early instead of fixing it late, with the patience you give your accounts."
       }
     }
   },
@@ -458,6 +467,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 3 (DRC-110)"
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-073)"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-074)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-160)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-161)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-162)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-163)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-164)"
     }
   ]
 }

@@ -22,9 +22,9 @@
     ],
     "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
     "reading": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, which is why you look after the people close to you through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.",
-    "teaser": "You make a warm table the centre of your home, and anyone gentle who shares it with you feeds you in more ways than one.",
+    "teaser": "You make a warm table the centre of your private life, and anyone gentle who shares it with you feeds you in more ways than one.",
     "domain_readings": {
-      "Love": "You show love through ease, the small daily comforts that make someone’s ordinary evening softer. A partner who suits you gives warmth back without keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
+      "Love": "In love you show care through small daily comforts, the meal kept warm and the evening cleared, wanting warmth given back without anyone keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
       "Family": "You turn wherever you live into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds your people together through busy years. You keep your table warm enough to outlast any argument held around it.",
       "Health": "Your health follows how loved you feel in plain, everyday ways, and it dips in a tense season with someone close. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your daily routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside."
     },
@@ -46,7 +46,7 @@
         "headline": "You become the host your family returns to.",
         "recognition": "Wherever you live is where your family ends up, for meals and holidays and the nights someone needs a bed. A full table makes you feel settled, and you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end.",
         "lived": "The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent.",
-        "ahead": "Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals.",
+        "ahead": "Once you are past your mid-thirties, more of your family gathers wherever you live, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals.",
         "lived_past": "From your mid-thirties to your late forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
       },
       "Health": {
@@ -136,6 +136,11 @@
         "domain_climb.Health.headline": "Your body stays well on good food and rest.",
         "domain_climb.Health.recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
         "domain_climb.Health.ahead": "From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. You stay well in the fullest of these years because you take the time to enjoy them."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "teaser": "You make a warm table the centre of your home, and anyone gentle who shares it with you feeds you in more ways than one.",
+        "domain_climb.Family.ahead": "Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals.",
+        "domain_readings.Love": "You show love through ease, the small daily comforts that make someone’s ordinary evening softer. A partner who suits you gives warmth back without keeping score. You wear yourself out on anyone who treats your care like a service they are owed."
       }
     }
   },
@@ -545,6 +550,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-124)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 + 6 (DR3-013)"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-027)"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-404)"
     }
   ]
 }

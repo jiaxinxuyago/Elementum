@@ -20,18 +20,18 @@
       "Growth"
     ],
     "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
-    "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, though you lean on the few people you trust more than you admit.",
+    "reading": "In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be.",
     "teaser": "In later life you count on a few friends who turned into family, and you give that small circle your best hours.",
     "domain_readings": {
-      "Family": "In later life anyone who meets you level becomes kin to you, whatever the family tree says. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers and enjoy being argued with as an equal.",
-      "Growth": "You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving."
+      "Family": "You treat anyone who meets you level as kin, whatever the family tree says. At your table you put respect ahead of ceremony. You would rather the people after you argue with you as an equal than defer to you.",
+      "Growth": "You keep growing through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving."
     },
     "life_chapter": null,
-    "relations": "You share your later years with the equals you chose. They are old friends with a key to your house, younger people who grew into your peers and newer companions who knock without ceremony. You keep them close and few, and your circle holds by depth rather than width.",
+    "relations": "Your people are the equals you chose, old friends with a key to your door and newer companions who knock without ceremony. You keep that company close and let wider acquaintance go without regret.",
     "turn_catalyst": "When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.",
     "turn_friction": "You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down.",
     "shadow_line": "You pick your people so strictly that your chosen few shrink to none, and you keep your dignity at the cost of your company.",
-    "health_line": "You stay well in later life through company, and caring for your friendships is caring for your body. You look after both on a walk with a friend.",
+    "health_line": "Company keeps your body going, and caring for your friendships is caring for your health. A walk with a friend does more for you than an hour alone.",
     "domain_climb": {
       "Family": {
         "headline": "Your family in later life is chosen as much as born.",
@@ -115,6 +115,13 @@
         "teaser": "In later life you count on a few friends who turned into family. You treat that circle as a pension no market can touch, and you keep paying in.",
         "domain_readings.Family": "In later life you choose your family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
         "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, though you lean on the few people you trust more than you admit.",
+        "relations": "You share your later years with the equals you chose. They are old friends with a key to your house, younger people who grew into your peers and newer companions who knock without ceremony. You keep them close and few, and your circle holds by depth rather than width.",
+        "domain_readings.Family": "In later life anyone who meets you level becomes kin to you, whatever the family tree says. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers and enjoy being argued with as an equal.",
+        "domain_readings.Growth": "You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving.",
+        "health_line": "You stay well in later life through company, and caring for your friendships is caring for your body. You look after both on a walk with a friend."
       }
     }
   },
@@ -407,6 +414,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-266)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 + 6 (DR3-082)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-083)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-084)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-085)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-086)"
     }
   ]
 }

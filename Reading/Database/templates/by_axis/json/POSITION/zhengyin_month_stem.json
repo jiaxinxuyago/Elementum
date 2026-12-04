@@ -43,7 +43,7 @@
       },
       "Mind": {
         "headline": "Knowledge becomes second nature to you.",
-        "recognition": "You learn by steady absorption, and what you study becomes part of how you think without effort. The learning feels natural to you, and you forget how much of it you have until others notice before you do. You underrate your own knowledge more than anyone around you does.",
+        "recognition": "You learn by steady absorption, and what you study becomes part of how you think without effort. The learning feels natural to you, which is why you forget how much of it you have, and others notice it before you do. You underrate your own knowledge more than anyone around you does.",
         "lived": "From your late teens you have taken in courses, books and advice from people who knew more, and kept nearly all of it. In that time you have learned fastest from the ones who trusted you early, and what they taught has become the base you build on.",
         "lived_past": "From sixteen to your mid-thirties you took in courses, books and advice from people who knew more, and kept nearly all of it. You learned fastest from the ones who trusted you early, and what they taught became the base you built on."
       },
@@ -110,6 +110,9 @@
         "reading": "The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. You give a great deal of calm away, and you are rarely the one anyone thinks to look after.",
         "domain_readings.Career": "You pick up a new role at the side of someone senior, and you would rather be recommended than compete in the open. You give a manager who trusts you your full effort, and you hold back with one who keeps testing you.",
         "relations": "At work you are helped along by mentors who sponsor you and seniors who vouch for you. You become the next link in that line, and you start backing others before you feel senior enough."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "domain_climb.Mind.recognition": "You learn by steady absorption, and what you study becomes part of how you think without effort. The learning feels natural to you, and you forget how much of it you have until others notice before you do. You underrate your own knowledge more than anyone around you does."
       }
     }
   },
@@ -398,6 +401,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-321)"
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 8 (DR3-415)"
     }
   ]
 }

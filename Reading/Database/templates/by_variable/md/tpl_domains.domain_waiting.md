@@ -37,11 +37,11 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `Career` | written |   | `domain_waiting.Career` | You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time. |
-| `Wealth` | written |   | `domain_waiting.Wealth` | You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it. |
+| `Career` | written |   | `domain_waiting.Career` | You take the job in front of you and learn from it what you want next, a skill you liked or a kind of boss you never want again. You let each role point the next one in a better direction. |
+| `Wealth` | written |   | `domain_waiting.Wealth` | Your money follows your week, the rent and the round of drinks and the thing you saved three months for. What you spend on says more about this stretch of your life than any plan you have written down. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
-| `Family` | written |   | `domain_waiting.Family` | You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course. |
-| `Social` | written |   | `domain_waiting.Social` | You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change. |
-| `Health` | written |   | `domain_waiting.Health` | You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it. |
-| `Mind` | written |   | `domain_waiting.Mind` | You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed. |
-| `Growth` | written |   | `domain_waiting.Growth` | You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years. |
+| `Family` | written |   | `domain_waiting.Family` | You keep up with your family on the terms your week allows, the birthday you never miss and the visit you keep moving. You stay close by choice more than by habit. |
+| `Social` | written |   | `domain_waiting.Social` | You make friends through whatever fills your days, the course, the job or the team. You keep the two or three who would answer your call at midnight. |
+| `Health` | written |   | `domain_waiting.Health` | You run your body on the rhythm of your week, sleeping deeply when it is calm and lightly when it is not. You feel a late night by the next afternoon and an early one by the next morning. |
+| `Mind` | written |   | `domain_waiting.Mind` | You learn what the week in front of you needs, a new tool at work or the answer to a friend's question. You drop each subject without regret once it has done its job. |
+| `Growth` | written |   | `domain_waiting.Growth` | You change through what your days ask of you, a harder job or a move or a friend who expects more. You measure yourself against who you were a year ago and against nobody else. |

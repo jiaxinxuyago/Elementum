@@ -32,18 +32,18 @@
 | `family_element.appetite` | identity, autonomy, and the standard you hold yourself to |
 | `family_element.notAlone` | not pride alone, but the self the other four energies turn around |
 | `ruling_domains` | Family · Growth · Social |
-| `decade_lines.Family.helping.lived` | At home you were level with your relatives, an equal whose voice counted as much as anyone's. You stood on your own feet, and nobody in the family spoke over you. |
-| `decade_lines.Family.helping.ahead` | You share the effort with your family, and each person carries a fair part of the load. You pull your weight as a matter of course and meet every relative as one equal meets another. |
-| `decade_lines.Family.heavy.lived` | You held yourself apart at home, declining help and keeping your plans to yourself. You stayed close to the relatives who stood level with you, and the distance stayed quiet rather than cold. |
-| `decade_lines.Family.heavy.ahead` | You and your relatives are equally proud, and each of you insists on your own way and quarrels over it. You hold your own by doing your part well and leaving others to theirs. |
-| `decade_lines.Growth.helping.lived` | You made progress among peers who matched you, people you learned beside rather than beneath. You set your own standard and met it, and built a confidence that held. |
-| `decade_lines.Growth.helping.ahead` | You get further on your own effort than before. You work out what you need without waiting to be shown, train beside equals who keep your pace and end up more capable by your own measure. |
-| `decade_lines.Growth.heavy.lived` | You would not ask anyone further along for help, and you learned every step the long way round. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own. |
-| `decade_lines.Growth.heavy.ahead` | You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let a peer check your work and show you a shorter way. |
+| `decade_lines.Family.helping.lived` | At home you were level with your relatives, an equal whose voice counted as much as anyone's. Standing on your own feet, you let nobody in the family speak over you. |
+| `decade_lines.Family.helping.ahead` | You share the effort with your family, and each person carries a fair part of the load. As a matter of course, you pull your weight and meet every relative as one equal meets another. |
+| `decade_lines.Family.heavy.lived` | You held yourself apart at home, declining help and keeping your plans to yourself. Except with the relatives who matched you, you kept a distance that stayed quiet rather than cold. |
+| `decade_lines.Family.heavy.ahead` | You and your relatives are equally proud, and each of you insists on your own way and quarrels over it. Doing your part well, you hold your own and leave others to theirs. |
+| `decade_lines.Growth.helping.lived` | You made progress among peers who matched you, people you learned beside rather than beneath. Setting your own standard and meeting it, you built a confidence that held. |
+| `decade_lines.Growth.helping.ahead` | You get further on your own effort than before. Without waiting to be shown, you work out what you need, train beside equals who keep your pace and end up more capable by your own measure. |
+| `decade_lines.Growth.heavy.lived` | You would not ask anyone further along for help, and you learned every step the long way round. Slower than you needed to be, you progressed on the knowledge that every skill you gained was your own. |
+| `decade_lines.Growth.heavy.ahead` | You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. Once you let a peer check your work and show you a shorter way, you keep growing. |
 | `decade_lines.Social.helping.lived` | You made friends among equals, people who matched your pace and asked nothing extra. Level with every friend, you never had to shrink to be liked. |
-| `decade_lines.Social.helping.ahead` | You settle into a circle of equals, friends with lives and strength of their own. You trust that small, solid circle more than any crowd. |
-| `decade_lines.Social.heavy.lived` | You held yourself apart from most groups, sure that few people matched your standard. You let your circle shrink, and you stood on your own and found yourself good company. |
-| `decade_lines.Social.heavy.ahead` | You find little company that truly matches you, and crowded groups wear you out quickly. You lean on your own strength and prize a quiet evening over a full calendar. |
+| `decade_lines.Social.helping.ahead` | You settle into a circle of equals, friends with lives and strength of their own. More than any crowd, you trust that small and solid circle. |
+| `decade_lines.Social.heavy.lived` | You held yourself apart from most groups, sure that few people matched your standard. Letting your circle shrink, you stood on your own and found yourself good company. |
+| `decade_lines.Social.heavy.ahead` | You find little company that truly matches you, and crowded groups wear you out quickly. Instead you lean on your own strength and prize a quiet evening over a full calendar. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -124,3 +124,14 @@
 | `retired_2026-12-03_beta1_batch.decade_lines.Growth.heavy.lived` | You measured yourself against your peers and would not ask anyone further along for help. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Family.helping.ahead` | You live in a household that runs on shared effort, with each person carrying a fair part of the load. You pull your weight as a matter of course and meet every relative as one equal meets another. |
 | `retired_2026-12-04_beta1_rescore.decade_lines.Growth.heavy.ahead` | You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let one equal work beside you and show you a shorter way. |
+| `retired_2026-12-04_beta1_final.decade_lines.Growth.helping.lived` | You made progress among peers who matched you, people you learned beside rather than beneath. You set your own standard and met it, and built a confidence that held. |
+| `retired_2026-12-04_beta1_final.decade_lines.Growth.helping.ahead` | You get further on your own effort than before. You work out what you need without waiting to be shown, train beside equals who keep your pace and end up more capable by your own measure. |
+| `retired_2026-12-04_beta1_final.decade_lines.Growth.heavy.lived` | You would not ask anyone further along for help, and you learned every step the long way round. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own. |
+| `retired_2026-12-04_beta1_final.decade_lines.Growth.heavy.ahead` | You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let a peer check your work and show you a shorter way. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.helping.ahead` | You settle into a circle of equals, friends with lives and strength of their own. You trust that small, solid circle more than any crowd. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.heavy.lived` | You held yourself apart from most groups, sure that few people matched your standard. You let your circle shrink, and you stood on your own and found yourself good company. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.heavy.ahead` | You find little company that truly matches you, and crowded groups wear you out quickly. You lean on your own strength and prize a quiet evening over a full calendar. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.helping.lived` | At home you were level with your relatives, an equal whose voice counted as much as anyone's. You stood on your own feet, and nobody in the family spoke over you. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.helping.ahead` | You share the effort with your family, and each person carries a fair part of the load. You pull your weight as a matter of course and meet every relative as one equal meets another. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.lived` | You held yourself apart at home, declining help and keeping your plans to yourself. You stayed close to the relatives who stood level with you, and the distance stayed quiet rather than cold. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.ahead` | You and your relatives are equally proud, and each of you insists on your own way and quarrels over it. You hold your own by doing your part well and leaving others to theirs. |

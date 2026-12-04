@@ -59,7 +59,7 @@
     },
     {
       "key": "domain_gaps.Wealth.day",
-      "text": "From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches."
+      "text": "From your mid-thirties you shape your money around a life of your own, deciding for yourself how far it stretches."
     },
     {
       "key": "domain_gaps.Wealth.hour",
@@ -67,7 +67,7 @@
     },
     {
       "key": "domain_gaps.Family.month",
-      "text": "From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others."
+      "text": "From sixteen you carry the ways you grew up with into how you deal with your own relatives, keeping some and quietly dropping others."
     },
     {
       "key": "domain_gaps.Family.day",
@@ -119,7 +119,7 @@
     },
     {
       "key": "domain_gaps.Mind.day",
-      "text": "From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn."
+      "text": "From your mid-thirties you put your mind to the work and the life in front of you, and you study whatever those two ask of you."
     },
     {
       "key": "domain_gaps.Mind.hour",
@@ -131,7 +131,7 @@
     },
     {
       "key": "domain_gaps.Growth.day",
-      "text": "From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets."
+      "text": "From your mid-thirties you grow through the life you already have, its work and its people, changing at the pace that life sets."
     },
     {
       "key": "domain_gaps.Growth.hour",

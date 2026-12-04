@@ -39,33 +39,33 @@ The rows of this family in `TEMPLATED/tpl_depth.json`, by station key. The stati
 
 | Station key | Text |
 |---|---|
-| `GOD bijian · year_domain.Family` | With siblings and cousins weighing in, you settle family matters this year between equals of your own age. |
+| `GOD bijian · year_domain.Family` | With relatives of your own age weighing in, you settle family matters this year between equals. |
 | `GOD bijian · year_domain.Growth` | This year you see your own shape by working alongside equals, leaning less on anyone's approval and more on your own judgement. |
 | `GOD bijian · year_domain.Social` | Among friends this year, you spend more time with peers who do what you do than with anyone who looks up to you. |
-| `GOD jiecai · year_domain.Career` | You keep your share this year by naming it before anyone else does, as a colleague or teammate reaches for the same credit. |
+| `GOD jiecai · year_domain.Career` | This year you keep your share at work by naming it first, as a colleague or teammate reaches for the same credit. |
 | `GOD jiecai · year_domain.Social` | This year you compete with friends for the same invitations and attention, sharing your circle more widely than you planned. |
-| `GOD jiecai · year_domain.Wealth` | You decide how much of your own money to put in this year, as shared purchases and a friend's request for help both ask for it. |
+| `GOD jiecai · year_domain.Wealth` | Over the year you decide how much of your own money to put in, as shared purchases and a friend's request for help both ask for it. |
 | `GOD piancai · year_domain.Family` | Your family life widens this year to relatives far away or newly met, drawing your time and money to people beyond your own door. |
-| `GOD piancai · year_domain.Social` | You move easily this year between groups that never meet each other, carried there by introductions and unplanned encounters. |
+| `GOD piancai · year_domain.Social` | This year you move easily between groups that never meet each other, carried there by introductions and unplanned encounters. |
 | `GOD piancai · year_domain.Wealth` | Through a second job or an unexpected offer, you take in money by side doors this year and spread it across more ventures than usual. |
 | `GOD pianyin · year_domain.Career` | This year you learn more out of sight than you earn in plain view, with your work turned toward study and specialist skill. |
 | `GOD pianyin · year_domain.Growth` | Out of public view, you grow more yourself this year through solitary study and interests nobody assigned you. |
-| `GOD pianyin · year_domain.Mind` | You study alone this year, pulled toward odd, specialist subjects nobody nearby would think to ask about. |
-| `GOD qisha · year_domain.Career` | You hold up better than anyone expects this year, when a demanding task or a hard deadline tests your work. |
-| `GOD qisha · year_domain.Growth` | You grow fastest this year where something forces you to, a deadline or a tough brief or a role with real stakes. |
-| `GOD qisha · year_domain.Health` | Pressure settles into your body this year as tension you carry without noticing, and you feel it first in your sleep. |
+| `GOD pianyin · year_domain.Mind` | Alone with your books this year, you study odd, specialist subjects nobody nearby would think to ask about. |
+| `GOD qisha · year_domain.Career` | Tested by a hard task or a deadline, you hold up better this year than anyone expects. |
+| `GOD qisha · year_domain.Growth` | This year you grow fastest where something forces you to, a deadline or a tough brief or a role with real stakes. |
+| `GOD qisha · year_domain.Health` | This year you carry pressure in your body as tension you hardly register, and you feel it first in your sleep. |
 | `GOD shangguan · year_domain.Career` | Sure of your skill and short with the rules, you say out loud this year what colleagues only grumble about. |
-| `GOD shangguan · year_domain.Mind` | You sharpen your thinking against the ideas you are handed this year, finding flaws in what others accept faster than you manage to keep quiet about them. |
+| `GOD shangguan · year_domain.Mind` | Against the ideas you are handed this year, you sharpen your thinking, finding flaws in what others accept faster than you manage to keep quiet about them. |
 | `GOD shangguan · year_domain.Social` | Your conversations with friends grow sharper and wittier this year, until you are the one your circle quotes the next day. |
-| `GOD shishen · year_domain.Career` | You get paid more readily this year for what you enjoy making, because your work grows easier and pleases people. |
+| `GOD shishen · year_domain.Career` | This year you get paid more readily for what you enjoy making, because your work grows easier and pleases people. |
 | `GOD shishen · year_domain.Family` | This year you cook, host and make the place feel lived in, with the people around you gathering over food and easy company. |
 | `GOD shishen · year_domain.Health` | Your body follows the pace you set this year, with meals, sleep and easy pleasures filling more of your days. |
 | `GOD zhengcai · year_domain.Career` | Your pay tracks your effort this year, earned through the hours you put in and the details you get right. |
-| `GOD zhengcai · year_domain.Family` | You watch the money in your family this year, keeping track of what is owed and what is put by, and take the worry of it on yourself. |
+| `GOD zhengcai · year_domain.Family` | All year you watch the money in your family, keeping track of what is owed and what is put by, and take the worry of it on yourself. |
 | `GOD zhengcai · year_domain.Wealth` | Your attention turns to bills, savings and the slow work of keeping accounts this year, until you know where each part of your money goes. |
-| `GOD zhengguan · year_domain.Career` | You are given a title, a set of rules or a formal promise at work this year, ending it more trusted than you began. |
-| `GOD zhengguan · year_domain.Family` | You carry family duties in full view of your relatives this year, from the forms that need filling to speaking up for the people you belong to. |
-| `GOD zhengguan · year_domain.Social` | You take on roles among friends this year, a committee seat or a host's duty, and become known for showing up when you said you would. |
-| `GOD zhengyin · year_domain.Family` | You get more help and more opinions from a relative this year than you asked for, looked after whether you planned it or not. |
+| `GOD zhengguan · year_domain.Career` | This year you are given a title, a set of rules or a formal promise at work, ending it more trusted than you began. |
+| `GOD zhengguan · year_domain.Family` | In full view of your relatives this year, you carry family duties, from the forms that need filling to speaking up for the people you belong to. |
+| `GOD zhengguan · year_domain.Social` | This year you take on roles among friends, a committee seat or a host's duty, and become known for showing up when you said you would. |
+| `GOD zhengyin · year_domain.Family` | This year you get more help and more opinions from a relative than you asked for, looked after whether you planned it or not. |
 | `GOD zhengyin · year_domain.Health` | This year you accept more looking after than you normally allow, leaning on quiet evenings, a calm home and someone else's care. |
-| `GOD zhengyin · year_domain.Mind` | You learn most this year when someone else sets the syllabus, with books, courses and a patient teacher filling your evenings. |
+| `GOD zhengyin · year_domain.Mind` | This year you learn most when someone else sets the syllabus, with books, courses and a patient teacher filling your evenings. |

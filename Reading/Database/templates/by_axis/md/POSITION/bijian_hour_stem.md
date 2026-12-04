@@ -24,16 +24,16 @@
 | `slot_kind` | stem |
 | `domains` | Growth · Family |
 | `defline` | The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms. |
-| `reading` | In later life you look after yourself and turn down help politely, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing. |
+| `reading` | Through your Late Chapter you look after yourself and keep your own pace, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing. |
 | `teaser` | You make independence look easy in later life. You teach the younger people around you to stand on their own just by letting them watch. |
-| `domain_readings.Growth` | You do not retire from growing, and through your Late Chapter you learn new skills and raise your standards with no one watching. You keep an apprenticeship going in some form, as the teacher or as the learner. In those years you grow more fully into who you are. |
-| `domain_readings.Family` | In your Late Chapter you are the one in your family who needs little and misses little. They see your strength every day and hear it from you far less. You steady them by what you show, and you comfort them on the days you say it out loud. |
+| `domain_readings.Growth` | You keep learning new skills and raising your standards with no one watching. Some apprenticeship is always running in your life, with you as the teacher or the learner. Each skill you add makes you more fully yourself. |
+| `domain_readings.Family` | In your family you sort out your own problems before anyone hears of them, and the others learn to do the same by watching you. You steady them by what you do more than by what you say. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | Later in life the people after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then. Asking them for something is the one gift your strength holds back. |
+| `relations` | The people after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then, and asking is the one gift your strength holds back. |
 | `turn_catalyst` | You have the skill and leave your initiative on hold. Take up the project you postponed and give it one hour this week. |
 | `turn_friction` | You keep such tight command of yourself that you turn down help even when it costs nothing to take. Accept one standing offer of help this month. |
 | `shadow_line` | If you hold yourself up as the example too rigidly, you harden into a distant figure, admired from across a gap that no one chose. |
-| `health_line` | You stay strong in later life through steady training, and you stiffen up when pride keeps you from asking for a hand. |
+| `health_line` | You stay strong through steady training, and you stiffen up when pride keeps you from asking for a hand. |
 | `domain_climb.Growth.headline` | Your growth runs on your own measure. |
 | `domain_climb.Growth.recognition` | You measure yourself against your own last attempt now, not against the crowd. Your own standard is the only one you answer to, and you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down. |
 | `domain_climb.Growth.lived` | In your Late Chapter you have taught yourself one new skill after another, without a class or a coach to keep you at it. You have become more fully your own person than at any age before, and less willing to be judged by others. |
@@ -96,3 +96,8 @@
 | `retired_2026-12-03_beta1_batch.relations` | The people who come up after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then. Asking them for something is the one gift your strength holds back. |
 | `retired_2026-12-03_beta1_batch.turn_catalyst` | You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed and give it one hour this week. |
 | `retired_2026-12-03_beta1_batch.domain_climb.Family.lived` | Through your Late Chapter you have handled your own affairs, the paperwork and the repairs and the lean months alike. You turned down so much help that the people after you stopped offering it and started copying you instead. |
+| `retired_2026-12-04_beta1_final.reading` | In later life you look after yourself and turn down help politely, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing. |
+| `retired_2026-12-04_beta1_final.relations` | Later in life the people after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then. Asking them for something is the one gift your strength holds back. |
+| `retired_2026-12-04_beta1_final.health_line` | You stay strong in later life through steady training, and you stiffen up when pride keeps you from asking for a hand. |
+| `retired_2026-12-04_beta1_final.domain_readings.Growth` | You do not retire from growing, and through your Late Chapter you learn new skills and raise your standards with no one watching. You keep an apprenticeship going in some form, as the teacher or as the learner. In those years you grow more fully into who you are. |
+| `retired_2026-12-04_beta1_final.domain_readings.Family` | In your Late Chapter you are the one in your family who needs little and misses little. They see your strength every day and hear it from you far less. You steady them by what you show, and you comfort them on the days you say it out loud. |

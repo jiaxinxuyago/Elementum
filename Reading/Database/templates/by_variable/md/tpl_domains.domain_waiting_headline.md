@@ -38,11 +38,11 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `Career` | written |   | `domain_waiting_headline.Career` | You build your working direction as you go. |
-| `Wealth` | written |   | `domain_waiting_headline.Wealth` | Your money moves in step with your days. |
+| `Career` | written |   | `domain_waiting_headline.Career` | You find your direction one job at a time. |
+| `Wealth` | written |   | `domain_waiting_headline.Wealth` | Your spending keeps a diary of your life. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
-| `Family` | written |   | `domain_waiting_headline.Family` | You stay close to family in your own way. |
-| `Social` | written |   | `domain_waiting_headline.Social` | Your circle grows with your life. |
-| `Health` | written |   | `domain_waiting_headline.Health` | Your body tells you early when things change. |
-| `Mind` | written |   | `domain_waiting_headline.Mind` | Your mind follows the questions in front of you. |
-| `Growth` | written |   | `domain_waiting_headline.Growth` | Your growth keeps pace with your life. |
+| `Family` | written |   | `domain_waiting_headline.Family` | You stay close to family on your own terms. |
+| `Social` | written |   | `domain_waiting_headline.Social` | You keep a few friends through every change. |
+| `Health` | written |   | `domain_waiting_headline.Health` | Your body keeps time with your week. |
+| `Mind` | written |   | `domain_waiting_headline.Mind` | Your mind is practical before it is curious. |
+| `Growth` | written |   | `domain_waiting_headline.Growth` | Your growth comes from what you take on. |

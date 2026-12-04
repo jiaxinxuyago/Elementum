@@ -26,10 +26,10 @@
     "domain_readings": {
       "Career": "You suit sales, competitive teams, new businesses and any work scored in public. In your first jobs you pick up a skill within weeks of a target going up for everyone to see. Paired with one patient operator, you turn your daring into a business instead of a story.",
       "Wealth": "Through your working years your money follows your rivals and teammates, into matched bets, joint plans and rounds you will not let anyone else pay for. You lose more by keeping pace than by any one mistake. You keep what you win once every bet you share has its terms agreed before it starts.",
-      "Social": "At work your friends double as the people you share your bets with. You turn friends into teammates and teammates into costs, and your warmth stays real throughout. You keep those friendships through every risky plan by putting each split in writing."
+      "Social": "Your friendships run hot, quick to start and loud while they last. You turn friends into teammates and teammates into friends again, and your warmth stays real throughout. You keep the ones who stay calm when a plan goes wrong."
     },
     "life_chapter": null,
-    "relations": "The people in your bets with you are teammates, business partners and the brothers, sisters or friends who lend you a hand. They share your good years and carry your lean ones with you. They trust you most when you tell them the odds honestly.",
+    "relations": "Your people are teammates, business partners and the friends who lend you a hand when a plan runs short. They share your good years and carry your lean ones with you, and they trust you most when you tell them the odds honestly.",
     "turn_catalyst": "When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive.",
     "turn_friction": "You raise every stake to stay ahead of the people beside you once risk takes over. Name your limit before the next bet and stop when you reach it.",
     "shadow_line": "You make risk into who you are, and you start betting to feel real rather than to win.",
@@ -122,6 +122,10 @@
         "reading": "In work and study you need something on the line, and you want the people around you to have put something in too. You measure yourself against whoever is next to you, and you push hardest when a friend is in the race. You build more than you keep through these years, and it rarely troubles you.",
         "domain_climb.Career.lived": "Since your late teens you have chosen work where you were measured against colleagues, by results anyone could see. You have won big beside partners and lost ground to them, and the race has made you faster than the job alone would have.",
         "domain_climb.Career.lived_past": "Between sixteen and your mid-thirties you chose work where you were measured against colleagues, by results anyone could see. You won big beside partners and lost ground to them, and the race made you faster than the job alone could have."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "relations": "The people in your bets with you are teammates, business partners and the brothers, sisters or friends who lend you a hand. They share your good years and carry your lean ones with you. They trust you most when you tell them the odds honestly.",
+        "domain_readings.Social": "At work your friends double as the people you share your bets with. You turn friends into teammates and teammates into costs, and your warmth stays real throughout. You keep those friendships through every risky plan by putting each split in writing."
       }
     }
   },
@@ -470,6 +474,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-337)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-386)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-387)"
     }
   ]
 }

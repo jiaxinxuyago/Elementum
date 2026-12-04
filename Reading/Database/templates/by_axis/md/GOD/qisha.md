@@ -32,17 +32,17 @@
 | `family_element.appetite` | challenge, pressure, and the trials that forge you |
 | `family_element.notAlone` | not control alone, but everything that tests you and steadies you |
 | `ruling_domains` | Career · Health · Growth |
-| `decade_lines.Career.helping.ahead` | You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through. |
-| `decade_lines.Career.helping.lived` | You were handed the hard tasks, and you met pressure that would have stopped most people. You rose by handling it and learned your strength in the worst weeks. |
-| `decade_lines.Career.heavy.lived` | You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference. |
-| `decade_lines.Career.heavy.ahead` | You take on demands at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go. |
-| `decade_lines.Growth.helping.ahead` | You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back. |
-| `decade_lines.Growth.helping.lived` | You grew through challenges, and each hard test you passed raised the bar for the next one. You met pressure head on and built a courage that stayed with you. |
+| `decade_lines.Career.helping.ahead` | You take on hard assignments and real pressure, and you rise because of them. With every one you see through, you gain authority. |
+| `decade_lines.Career.helping.lived` | You were handed the hard tasks, and you met pressure that would have stopped most people. Handling it, you rose and learned your strength in the worst weeks. |
+| `decade_lines.Career.heavy.lived` | You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. On sheer grit you kept going, and the few people who stood by you made the difference. |
+| `decade_lines.Career.heavy.ahead` | You take on demands at work faster than you clear them, and a calm week feels like falling behind. Choosing which fights matter, you hold your ground and let the rest go. |
+| `decade_lines.Growth.helping.ahead` | You grow fastest through pressure, a hard role or a challenge you choose on purpose. In the places that used to hold you back, you come out stronger. |
+| `decade_lines.Growth.helping.lived` | You grew through challenges, and each hard test you passed raised the bar for the next one. Meeting pressure head on, you built a courage that stayed with you. |
 | `decade_lines.Growth.heavy.lived` | You met the tests before you had the lessons, one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected. |
-| `decade_lines.Growth.heavy.ahead` | You meet setbacks without warning, and you are pushed before you feel ready. You fall back on the discipline you already have and grow tougher in ways that show later. |
-| `decade_lines.Health.helping.ahead` | You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
+| `decade_lines.Growth.heavy.ahead` | You meet setbacks without warning, and you are pushed before you feel ready. Thrown back on the discipline you have, you grow tougher in ways that show later. |
+| `decade_lines.Health.helping.ahead` | You carry more pressure, and it suits your body. In demanding years you are fitter and sharper than in easy ones, as long as you keep sleeping. |
 | `decade_lines.Health.helping.lived` | You took strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them. |
-| `decade_lines.Health.heavy.lived` | You felt strain gather in your body, and you ran on less rest than you needed. You pushed through on grit, and learned in the end that stopping takes courage too. |
+| `decade_lines.Health.heavy.lived` | You felt strain gather in your body, and you ran on less rest than you needed. Pushing through on grit, you learned in the end that stopping takes courage too. |
 | `decade_lines.Health.heavy.ahead` | You pay for pressure in sleep and energy, and your short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -121,3 +121,12 @@
 | `retired_2026-12-03_beta1_batch.decade_lines.Career.heavy.ahead` | You have demands piling up at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Career.helping.lived` | Hard tasks found you, and you met pressure that would have stopped most people. You rose by handling it and learned your strength in the worst weeks. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Health.heavy.ahead` | Pressure costs you sleep and energy, and short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.ahead` | You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.lived` | You were handed the hard tasks, and you met pressure that would have stopped most people. You rose by handling it and learned your strength in the worst weeks. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.heavy.lived` | You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.heavy.ahead` | You take on demands at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go. |
+| `retired_2026-12-04_beta1_final.decade_lines.Growth.helping.ahead` | You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back. |
+| `retired_2026-12-04_beta1_final.decade_lines.Growth.helping.lived` | You grew through challenges, and each hard test you passed raised the bar for the next one. You met pressure head on and built a courage that stayed with you. |
+| `retired_2026-12-04_beta1_final.decade_lines.Growth.heavy.ahead` | You meet setbacks without warning, and you are pushed before you feel ready. You fall back on the discipline you already have and grow tougher in ways that show later. |
+| `retired_2026-12-04_beta1_final.decade_lines.Health.helping.ahead` | You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
+| `retired_2026-12-04_beta1_final.decade_lines.Health.heavy.lived` | You felt strain gather in your body, and you ran on less rest than you needed. You pushed through on grit, and learned in the end that stopping takes courage too. |

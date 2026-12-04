@@ -39,10 +39,10 @@
 | `domain_climb.Love.lived` | So far in love you have made plans early and stood by every promise. You have become known as the one who follows through, and you have learned that a promise holds best with warmth inside it. |
 | `domain_climb.Love.ahead` | From your mid-thirties you want love that is steady and plainly stated, with each of you sure where the other stands. You look for its warmth in the small rituals two people keep together, more than in the duty itself. |
 | `domain_climb.Love.lived_past` | From your mid-thirties to your late forties you made plans early in love and stood by every promise. You became known in those years as the one who followed through, and you learned that a promise held best with warmth inside it. |
-| `domain_climb.Family.headline` | Your home runs on kept promises. |
+| `domain_climb.Family.headline` | Your family relies on the promises you keep. |
 | `domain_climb.Family.recognition` | You bring clear duties and fair rules to wherever you live, and the people around you know what to expect from you. Order is how you protect the people you love, which is why a broken promise at home reaches you faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict. |
 | `domain_climb.Family.lived` | So far you have built your days on set routines and arrangements that hold. When others have forgotten, you have kept the promises made at home, and relatives have come to rely on you for it. |
-| `domain_climb.Family.ahead` | From your mid-thirties you answer for your household as the one who decides and keeps the family's word. You hold its order so firmly in these years that the warmth goes quiet before you notice, until you learn to bring it back on purpose. |
+| `domain_climb.Family.ahead` | From your mid-thirties you become the one in the family who decides and keeps its word. You hold its order so firmly in these years that the warmth goes quiet before you notice, until you learn to bring it back on purpose. |
 | `domain_climb.Family.lived_past` | Between your mid-thirties and your late forties you built your days on set routines and arrangements that held. When others forgot, you kept the promises made at home, and relatives came to rely on you for it. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -110,3 +110,5 @@
 | `retired_2026-12-04_beta1_rescore.domain_climb.Love.lived` | So far in love you have made plans early and stood by every promise. You have built a quiet standing at home as the one who follows through, and you have learned that a promise holds best with warmth inside it. |
 | `retired_2026-12-04_beta1_rescore.domain_climb.Love.lived_past` | From your mid-thirties to your late forties you made plans early in love and stood by every promise. You built a quiet standing at home in those years as the one who followed through, and you learned that a promise held best with warmth inside it. |
 | `retired_2026-12-04_beta1_rescore.relations` | You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting once a bond is settled, since for you the promise is the frame and romance keeps it warm. |
+| `retired_2026-12-04_beta1_final.domain_climb.Family.headline` | Your home runs on kept promises. |
+| `retired_2026-12-04_beta1_final.domain_climb.Family.ahead` | From your mid-thirties you answer for your household as the one who decides and keeps the family's word. You hold its order so firmly in these years that the warmth goes quiet before you notice, until you learn to bring it back on purpose. |

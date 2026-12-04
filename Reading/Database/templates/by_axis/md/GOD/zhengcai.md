@@ -32,18 +32,18 @@
 | `family_element.appetite` | value, growth, and the things worth having |
 | `family_element.notAlone` | not money alone, but everything you treat as worth acquiring and tending |
 | `ruling_domains` | Wealth · Family · Career |
-| `decade_lines.Wealth.helping.ahead` | You turn steady effort into something you own, a home or savings or a share in something lasting. You keep more of what comes in and watch it add up. |
-| `decade_lines.Wealth.helping.lived` | You earned carefully and saved steadily from regular work. You built something solid without gambles or shortcuts, trusting your own counting more than any tip. |
-| `decade_lines.Wealth.heavy.lived` | You felt every expense as a weight and counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew. |
+| `decade_lines.Wealth.helping.ahead` | You turn steady effort into something you own, a home or savings or a share in something lasting. Keeping more of what comes in, you watch it add up. |
+| `decade_lines.Wealth.helping.lived` | You earned carefully and saved steadily from regular work. Without gambles or shortcuts, you built something solid, trusting your own counting more than any tip. |
+| `decade_lines.Wealth.heavy.lived` | You felt every expense as a weight and counted money long after there was enough. On the security your careful habits built, you came through, though your pleasure shrank as your savings grew. |
 | `decade_lines.Wealth.heavy.ahead` | You grow more cautious with money, and spending on yourself feels wrong even when you have enough. Each time you check, you find more put by than you thought and relax a little. |
-| `decade_lines.Family.helping.ahead` | You keep family life in good order, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it. |
-| `decade_lines.Family.helping.lived` | You saw to chores, bills and repairs, and things at home ran smoothly because of it. You became the steady one the family counted on. |
-| `decade_lines.Family.heavy.lived` | You put careful keeping before pleasure at home, and you noticed every purchase anyone made. You kept everyone secure if a little tense, carried by the relatives who thanked you plainly. |
-| `decade_lines.Family.heavy.ahead` | You keep things in order for the people you live with, and you carry more of the load than anyone else. You lean on the routines you built until your family sees the weight and takes some of it. |
-| `decade_lines.Career.helping.ahead` | You earn a proper return on your work, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well. |
-| `decade_lines.Career.helping.lived` | You were paid fairly for steady work, and you kept most of what you earned. You became known as the person who delivers on time, and that steadiness carried you into later work. |
-| `decade_lines.Career.heavy.lived` | You stayed in one safe place too long, taking on more work than your pay covered. You carried the extra load reliably and earned a trust that later work paid for. |
-| `decade_lines.Career.heavy.ahead` | You settle deeper into routine at work, and your caution keeps you from moves that would pay more. You find a better fit when you take your steadiness to a place that values it. |
+| `decade_lines.Family.helping.ahead` | You keep family life in good order, with chores done and bills paid on time. Steady and quietly proud of it, you become the one relatives rely on. |
+| `decade_lines.Family.helping.lived` | You saw to chores, bills and repairs, and things at home ran smoothly because of it. In time you became the steady one the family counted on. |
+| `decade_lines.Family.heavy.lived` | You put careful keeping before pleasure at home, and you noticed every purchase anyone made. Carried by the thanks of a few relatives, you kept everyone secure if a little tense. |
+| `decade_lines.Family.heavy.ahead` | You keep things in order for the people around you, and you carry more of the load than anyone else. Leaning on the routines you built, you hold on until your family sees the weight and takes some of it. |
+| `decade_lines.Career.helping.ahead` | You earn a proper return on your work, steadily and in proportion to what you put in. Less eager for the next thing, you build on what you already do well. |
+| `decade_lines.Career.helping.lived` | You were paid fairly for steady work, and you kept most of what you earned. Known as the person who delivers on time, you carried that steadiness into later work. |
+| `decade_lines.Career.heavy.lived` | You stayed in one safe place too long, taking on more work than your pay covered. Carrying the extra load reliably, you earned a trust that later work paid for. |
+| `decade_lines.Career.heavy.ahead` | You settle deeper into routine at work, and your caution keeps you from moves that would pay more. Taking your steadiness where it is valued, you find a better fit. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -125,3 +125,14 @@
 | `retired_2026-12-03_beta1_batch.decade_lines.Wealth.heavy.lived` | Expenses felt heavy, and you counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Wealth.helping.lived` | Careful earning paid off, and you saved steadily from regular work. You built something solid without gambles or shortcuts, trusting your own counting more than any tip. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Family.helping.lived` | You saw to chores, bills and repairs, and the household ran smoothly because of it. You became the steady one the family counted on. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.helping.ahead` | You keep family life in good order, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.ahead` | You keep things in order for the people you live with, and you carry more of the load than anyone else. You lean on the routines you built until your family sees the weight and takes some of it. |
+| `retired_2026-12-04_beta1_final.decade_lines.Wealth.helping.ahead` | You turn steady effort into something you own, a home or savings or a share in something lasting. You keep more of what comes in and watch it add up. |
+| `retired_2026-12-04_beta1_final.decade_lines.Wealth.helping.lived` | You earned carefully and saved steadily from regular work. You built something solid without gambles or shortcuts, trusting your own counting more than any tip. |
+| `retired_2026-12-04_beta1_final.decade_lines.Wealth.heavy.lived` | You felt every expense as a weight and counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.ahead` | You earn a proper return on your work, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.lived` | You were paid fairly for steady work, and you kept most of what you earned. You became known as the person who delivers on time, and that steadiness carried you into later work. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.heavy.lived` | You stayed in one safe place too long, taking on more work than your pay covered. You carried the extra load reliably and earned a trust that later work paid for. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.heavy.ahead` | You settle deeper into routine at work, and your caution keeps you from moves that would pay more. You find a better fit when you take your steadiness to a place that values it. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.helping.lived` | You saw to chores, bills and repairs, and things at home ran smoothly because of it. You became the steady one the family counted on. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.lived` | You put careful keeping before pleasure at home, and you noticed every purchase anyone made. You kept everyone secure if a little tense, carried by the relatives who thanked you plainly. |

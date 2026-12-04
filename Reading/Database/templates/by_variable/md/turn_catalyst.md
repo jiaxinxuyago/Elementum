@@ -23,7 +23,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|---|
 | **The Twin at the Year Gate** | 比肩在年干 | You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show. |
 | **The Twin inside the Year Gate** | 比肩在年支 | Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you. |
-| **The Twin at the Month Gate** | 比肩在月干 | When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot. |
+| **The Twin at the Month Gate** | 比肩在月干 | When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion. |
 | **The Twin inside the Month Gate** | 比肩在月支 | You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month. |
 | **The Twin inside the Day Gate** | 比肩在日支 | When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal. |
 | **The Twin at the Hour Gate** | 比肩在时干 | You have the skill and leave your initiative on hold. Take up the project you postponed and give it one hour this week. |
@@ -46,21 +46,21 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work. |
 | **The Virtuoso at the Month Gate** | 伤官在月干 | If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses. |
 | **The Virtuoso inside the Month Gate** | 伤官在月支 | You see improvements and keep them to yourself until they compost into frustration. Make one fix public this month, however small. |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, since love has first claim on it. |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | If you save your wit for strangers, the people closest to you hear only your quiet side. Bring them your best material this week. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | You leave your best material in the wings, ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | If you go quiet too early, your opinions stay sharp and nobody hears them. Start the argument you have been saving, since speaking up suits you at every age. |
-| **The Horizon at the Year Gate** | 偏财在年干 | You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this season, because your chances find you on the move. |
+| **The Horizon at the Year Gate** | 偏财在年干 | You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this month and see who you meet on the way. |
 | **The Horizon inside the Year Gate** | 偏财在年支 | When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance. |
 | **The Horizon at the Month Gate** | 偏财在月干 | If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use. |
 | **The Horizon inside the Month Gate** | 偏财在月支 | A steady salary lets your instincts idle, and you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use. |
-| **The Horizon inside the Day Gate** | 偏财在日支 | If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill. |
+| **The Horizon inside the Day Gate** | 偏财在日支 | When this side of you runs low, your private life stays closed to newcomers and goes still. Accept this month's invitations and meet who they bring. |
 | **The Horizon at the Hour Gate** | 偏财在时干 | You keep putting off new ventures, and your world narrows even though your reach has not. Start one this month, small enough to enjoy. |
 | **The Horizon inside the Hour Gate** | 偏财在时支 | When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up. |
 | **The Steward at the Year Gate** | 正财在年干 | Careful keeping comes hard to you, and you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice. |
 | **The Steward inside the Year Gate** | 正财在年支 | If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns. |
 | **The Steward at the Month Gate** | 正财在月干 | If you leave the trust you have earned unclaimed, your reliable work stays invisible. Ask for the raise this quarter, because the ledger of your work supports the request. |
 | **The Steward inside the Month Gate** | 正财在月支 | You delay the slow work, and your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient. |
-| **The Steward inside the Day Gate** | 正财在日支 | When you hold back on looking after money and the house, the place feels unsteady and you worry in silence. Sort out one overdue bill this week. |
+| **The Steward inside the Day Gate** | 正财在日支 | When you hold back on looking after money and upkeep, your days feel unsteady and you worry in silence. Sort out one overdue bill this week. |
 | **The Steward at the Hour Gate** | 正财在时干 | When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month. |
 | **The Steward inside the Hour Gate** | 正财在时支 | You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend. |
 | **The General at the Year Gate** | 七杀在年干 | You have earned authority and dodge the arenas that need it, leaving your command idle. Take the demanding role this season and use your early training. |
@@ -68,7 +68,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The General at the Month Gate** | 七杀在月干 | You hold this side of yourself back and let others make the hard calls at work that you could make. Take charge of one difficult job this quarter. |
 | **The General inside the Month Gate** | 七杀在月支 | You fill your calendar with ease and leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
 | **The General inside the Day Gate** | 七杀在日支 | You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions. |
-| **The General at the Hour Gate** | 七杀在时干 | You turn down the hard jobs your authority is ready for and leave your post empty. Answer the next call for help, since steadying others is your best work. |
+| **The General at the Hour Gate** | 七杀在时干 | You hold back from the hard jobs, and your nerve goes unused. Take on the task nobody else wants this month. |
 | **The General inside the Hour Gate** | 七杀在时支 | Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine. |
 | **The Magistrate at the Year Gate** | 正官在年干 | You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |

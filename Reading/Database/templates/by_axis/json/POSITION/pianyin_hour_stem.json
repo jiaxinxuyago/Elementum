@@ -21,19 +21,19 @@
       "Career"
     ],
     "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
-    "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. As you age you teach the young people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
+    "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You teach the people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
     "teaser": "You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects.",
     "domain_readings": {
       "Mind": "You see the odd connection first and work out the explanation afterwards, which leaves people a step behind you for a while. Ordinary puzzles bore you, and one unusual problem a season keeps your mind wide awake.",
-      "Growth": "Through your Late Chapter you grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens.",
-      "Career": "In later life you move into advisory work, as the mind people consult and the expert still called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing."
+      "Growth": "You grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens.",
+      "Career": "You move toward advisory work, as the mind people consult and the expert called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing."
     },
     "life_chapter": null,
-    "relations": "Later in life you keep a few young people close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers.",
+    "relations": "You keep a few students close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers.",
     "turn_catalyst": "You answer the easy questions and leave the odd ones to others when this side of you runs low. Take on one hard problem nobody else wants this month.",
     "turn_friction": "When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose.",
     "shadow_line": "You lose yourself in your method, and people consult you while almost none of them keep you company.",
-    "health_line": "Your energy in later years burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep.",
+    "health_line": "Your energy burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep.",
     "domain_climb": {
       "Mind": {
         "headline": "You see further than you have words for.",
@@ -138,6 +138,13 @@
       "retired_2026-12-04_beta1_rescore": {
         "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You built your method alone, and the young people who seek you out learn from you what no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
         "domain_climb.Mind.headline": "You see further than you can explain."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. As you age you teach the young people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
+        "relations": "Later in life you keep a few young people close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers.",
+        "domain_readings.Growth": "Through your Late Chapter you grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens.",
+        "domain_readings.Career": "In later life you move into advisory work, as the mind people consult and the expert still called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing.",
+        "health_line": "Your energy in later years burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep."
       }
     }
   },
@@ -511,6 +518,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 8 (DRC-265)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-115)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-116)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-117)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-118)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-119)"
     }
   ]
 }

@@ -159,19 +159,19 @@
         "id": "bijian_hour_stem",
         "key": "比肩在时干",
         "canonical_name": "The Twin at the Hour Gate",
-        "value": "In later life you look after yourself and turn down help politely, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing."
+        "value": "Through your Late Chapter you look after yourself and keep your own pace, and the people around you notice. You show who you are by standing on your own, and you would rather do a thing slowly yourself than quickly with help. The cost is that fewer people think to offer, because you seem to need nothing."
       },
       {
         "id": "bijian_hour_branch",
         "key": "比肩在时支",
         "canonical_name": "The Twin inside the Hour Gate",
-        "value": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, though you lean on the few people you trust more than you admit."
+        "value": "In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be."
       },
       {
         "id": "jiecai_year_stem",
         "key": "劫财在年干",
         "canonical_name": "The Rival at the Year Gate",
-        "value": "You measure yourself against the boldest person around you, wanting to be the one who dares first. Daring won the most praise in the house you grew up in, and you came to see each dare as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone."
+        "value": "You measure yourself against the boldest person around you, wanting to be the one who goes first. Nerve won the most praise in the house you grew up in, and you came to treat each challenge as a test. The cost is that you hate being outdone and say yes to risks you would never have chosen alone."
       },
       {
         "id": "jiecai_year_branch",
@@ -207,7 +207,7 @@
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "In later life you want to be matched by the people after you, valuing that more than being obeyed. You feel respected in a good argument, which draws you to the bold ones among them, and you back them hardest. The cost is that you give them more than you promised yourself and notice only when you count it up later."
+        "value": "Through your later years you want to be matched by the people after you, valuing that more than being obeyed. You feel respected in a good argument, which draws you to the bold ones among them, and you back them hardest. The cost is that you give them more than you promised yourself and notice only when you count it up later."
       },
       {
         "id": "shishen_year_stem",
@@ -225,7 +225,7 @@
         "id": "shishen_month_stem",
         "key": "食神在月干",
         "canonical_name": "The Artisan at the Month Gate",
-        "value": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. Friends and colleagues find you easy company, and most of your openings come through them rather than through pushing. You coast through a smooth year without noticing, and you feel the cost only when it ends."
+        "value": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends."
       },
       {
         "id": "shishen_month_branch",
@@ -261,7 +261,7 @@
         "id": "shangguan_year_branch",
         "key": "伤官在年支",
         "canonical_name": "The Virtuoso inside the Year Gate",
-        "value": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out."
+        "value": "You asked why before most children do, and the habit of doubting first has stayed with you. You learned early to trust your own judgement over what you were told, growing fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you still bristle when anyone calls it that."
       },
       {
         "id": "shangguan_month_stem",
@@ -273,7 +273,7 @@
         "id": "shangguan_month_branch",
         "key": "伤官在月支",
         "canonical_name": "The Virtuoso inside the Month Gate",
-        "value": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, still turning things over at night, and that pace costs you rest. Managers find you tiring and colleagues find you useful, and you are proud of being both."
+        "value": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of."
       },
       {
         "id": "shangguan_day_branch",
@@ -285,13 +285,13 @@
         "id": "shangguan_hour_stem",
         "key": "伤官在时干",
         "canonical_name": "The Virtuoso at the Hour Gate",
-        "value": "From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. In your Late Chapter you pass your talent to the people after you, along with your dislike of being told what to do."
+        "value": "From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do."
       },
       {
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "In later life you keep saying what you think and look for younger people who will take you on. Being heard has always kept you well, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you."
+        "value": "In your Late Chapter you keep saying what you think and look for younger people who will take you on. Being heard is how you feel alive, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you."
       },
       {
         "id": "piancai_year_stem",
@@ -303,7 +303,7 @@
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you. You feel most alive in unfamiliar places and most at rest when you come back. You have always needed a fixed home to return to, however far you range from it."
+        "value": "As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work."
       },
       {
         "id": "piancai_month_stem",
@@ -321,13 +321,13 @@
         "id": "piancai_day_branch",
         "key": "偏财在日支",
         "canonical_name": "The Horizon inside the Day Gate",
-        "value": "You want a home life with somewhere to go in it. Your appetite for new chances does not switch off when you get home, and the people closest to you end up in your plans. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. You feel this most from your mid-thirties to your late forties."
+        "value": "You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties."
       },
       {
         "id": "piancai_hour_stem",
         "key": "偏财在时干",
         "canonical_name": "The Horizon at the Hour Gate",
-        "value": "In later life you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep."
+        "value": "In your Late Chapter you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep."
       },
       {
         "id": "piancai_hour_branch",
@@ -345,7 +345,7 @@
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, one you carry even in good years."
+        "value": "You picked up your family's habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt."
       },
       {
         "id": "zhengcai_month_stem",
@@ -357,7 +357,7 @@
         "id": "zhengcai_month_branch",
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
-        "value": "You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you."
+        "value": "You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you."
       },
       {
         "id": "zhengcai_day_branch",
@@ -369,19 +369,19 @@
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and you cover what they need this year without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped."
+        "value": "In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and in those years you cover what they need without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped."
       },
       {
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you pay for what the people around you need before anyone asks. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last."
+        "value": "In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you cover a need before anyone has named it. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last."
       },
       {
         "id": "qisha_year_stem",
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
-        "value": "A demanding home, a tough school or a name you had to defend kept you in public view as a child. People learned to respect you early, and authority came to you sooner than to your friends. That made you hard to push around, and you take the measure of every new group or job before you settle into it."
+        "value": "A demanding home, a tough school or a name you had to defend kept you in public view as a child. You learned early that strength earned respect, and authority came to you sooner than to your friends. That made you hard to push around. The cost is that you size up every new group before you let it near you, and warmth reaches you late."
       },
       {
         "id": "qisha_year_branch",
@@ -411,13 +411,13 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. Through your later years you set the pace for the younger people around you and for anyone you train, and they respect you more than they relax around you."
+        "value": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. You set the pace for the people you train, and they respect you more than they relax around you."
       },
       {
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. As you age you protect the people coming up after you more than you hold them close."
+        "value": "In your Late Chapter you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people after you lean on that strength and see less of your softness than they would like."
       },
       {
         "id": "zhengguan_year_stem",
@@ -435,7 +435,7 @@
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "You do what you said you would, on time, and people answer that by giving you more responsibility. Through your Rising Chapter you are seen as correct and dependable, and you are handed more each year, which you take on without complaint. The cost is that a small slip bothers you far longer than it bothers anyone else."
+        "value": "You do what you said you would, on time, and people answer that by giving you more responsibility. Keeping your word is how you know you are a good person, which is why you treat a promise to a friend as seriously as one to a boss. The cost is that a small slip bothers you far longer than it bothers anyone else."
       },
       {
         "id": "zhengguan_month_branch",
@@ -453,13 +453,13 @@
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "As you grow older you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down."
+        "value": "In your Late Chapter you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down."
       },
       {
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. As you age you turn up when you said you would for the younger people who count on you, though few of them see what that certainty costs you."
+        "value": "In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. You turn up when you said you would for the people who count on you, though few of them see what that certainty costs you."
       },
       {
         "id": "pianyin_year_stem",
@@ -489,19 +489,19 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "You want someone close and hours that belong to you alone, and at home you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. In those stretches you are thinking, and you do that in private. From your mid-thirties you settle into a rhythm of company and solitude at home, most at ease beside someone who leaves your silences alone."
+        "value": "You want someone close and hours that belong to you alone, and you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. Those stretches are your thinking time, kept private. Through your Home Chapter you keep a rhythm of company and solitude, most at ease with people who leave your silences alone."
       },
       {
         "id": "pianyin_hour_stem",
         "key": "偏印在时干",
         "canonical_name": "The Alchemist at the Hour Gate",
-        "value": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. As you age you teach the young people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows."
+        "value": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You teach the people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows."
       },
       {
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. With age you pass your thinking to the younger people around you slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it."
+        "value": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. The people after you get your thinking slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it."
       },
       {
         "id": "zhengyin_year_stem",
@@ -513,7 +513,7 @@
         "id": "zhengyin_year_branch",
         "key": "正印在年支",
         "canonical_name": "The Sage inside the Year Gate",
-        "value": "Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. After a hard season you still go back to the people who love you and come away steadier."
+        "value": "Someone in your first home gave you decent, patient care, and that ease became the way you meet the world. You learned early that kindness could be counted on, and you find the protective people in any crowd quickly. The same safety made leaving it hard, which is why you have stayed in comfortable places longer than they helped you grow. You judge a new place by how kind it is before you ask what it can teach you."
       },
       {
         "id": "zhengyin_month_stem",
@@ -543,7 +543,7 @@
         "id": "zhengyin_hour_branch",
         "key": "正印在时支",
         "canonical_name": "The Sage inside the Hour Gate",
-        "value": "As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to, and an idle week leaves you flat. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so."
+        "value": "As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to and lose the knack of the jobs you gave away. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so."
       }
     ],
     "CONDITION": [

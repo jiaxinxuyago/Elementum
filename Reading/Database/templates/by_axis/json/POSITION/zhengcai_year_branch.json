@@ -20,7 +20,7 @@
       "Wealth"
     ],
     "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
-    "reading": "You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, one you carry even in good years.",
+    "reading": "You picked up your family's habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. The cost is that pleasure bought with money arrives with a small bill of guilt.",
     "teaser": "Your thrift goes back to your first home, and you grow your savings quietly, earlier than anyone notices.",
     "domain_readings": {
       "Family": "You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech.",
@@ -104,6 +104,9 @@
         "domain_readings.Wealth": "You build wealth layer by layer from habits you formed young, and you turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge.",
         "reading": "You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years.",
         "health_line": "You come from steady stock and keep well on routine, and you wear down only through neglect that slips past you."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Thrift felt like safety when you were small, and a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, one you carry even in good years."
       }
     }
   },
@@ -361,6 +364,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-305)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-398)"
     }
   ]
 }

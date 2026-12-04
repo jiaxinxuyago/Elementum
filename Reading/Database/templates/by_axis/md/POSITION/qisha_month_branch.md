@@ -33,7 +33,7 @@
 | `turn_catalyst` | You fill your calendar with ease and leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
 | `turn_friction` | When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it. |
 | `shadow_line` | You make difficulty your drug, and you walk away from peace to get back the weight you know. |
-| `health_line` | You run at the red line without a word, pushing through strain and noticing the cost late. Your pride is what cancels the breaks your energy asks for. |
+| `health_line` | You hold each deadline in your shoulders until the work is handed in. A long walk on the evening it ends settles you faster than a lie-in. |
 | `domain_climb.Career.headline` | You do your best work under real pressure. |
 | `domain_climb.Career.recognition` | You pick the job with the highest stakes and the tightest deadlines, and you are at your sharpest when it is going badly for everyone else. Pressure is how you prove yourself to yourself, and calm work leaves you flat and restless. What you build fastest is respect, and what you lose first is rest. |
 | `domain_climb.Career.lived` | You have asked for the hard assignment since your late teens, the toughest module or the task nobody else on the team would take. You have won more trust with each one you finished, until the hardest work reaches you first. |
@@ -82,3 +82,4 @@
 | `retired_2026-12-03_beta1_batch.domain_climb.Career.lived` | You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have won more trust with each crisis, until the hardest work reaches you first. |
 | `retired_2026-12-04_beta1_rescore.domain_readings.Career` | You are wired like a fine machine, built to perform and costly to run. You do your sharpest work on tight deadlines and hard briefs, and you burn more fuel doing it than people see. You keep your edge for a long time when you give the upkeep as much attention as the output. |
 | `retired_2026-12-04_beta1_rescore.reading` | From your late teens to your mid-thirties you go looking for the demanding course, the tough job or the role others turn down. The strain you take on builds your ability faster than comfort could, and teachers and colleagues respect you more with every hard stretch you finish. You rarely rest before a job is done, and your sleep and your energy are what that pace costs you. |
+| `retired_2026-12-04_beta1_final.health_line` | You run at the red line without a word, pushing through strain and noticing the cost late. Your pride is what cancels the breaks your energy asks for. |

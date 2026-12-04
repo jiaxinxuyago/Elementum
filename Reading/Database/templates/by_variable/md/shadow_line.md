@@ -67,27 +67,27 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The General inside the Year Gate** | 七杀在年支 | You go looking for new battles once your survival instinct runs too hot, turning calm into crisis because crisis feels like home. |
 | **The General at the Month Gate** | 七杀在月干 | At your most driven you cannot switch off, and resting feels to you like deserting your post. |
 | **The General inside the Month Gate** | 七杀在月支 | You make difficulty your drug, and you walk away from peace to get back the weight you know. |
-| **The General inside the Day Gate** | 七杀在日支 | You take your appetite for a fight too far and turn home into a battlefield, winning arguments while your love loses ground. |
+| **The General inside the Day Gate** | 七杀在日支 | You take your appetite for a fight too far and turn closeness into a battlefield, winning arguments while your love loses ground. |
 | **The General at the Hour Gate** | 七杀在时干 | You cannot stand down once your commanding side runs too strong, managing times of peace instead of enjoying them. |
-| **The General inside the Hour Gate** | 七杀在时支 | You protect your family so hard that you hem them in, and the people you love end up safe but short of air. |
+| **The General inside the Hour Gate** | 七杀在时支 | You treat every disagreement as a threat to be met, and the people near you stop telling you things. |
 | **The Magistrate at the Year Gate** | 正官在年干 | You wear your family name so heavily that you arrange your whole life for an audience of ancestors. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | You guard yourself like a warden once your conscience gets too strict, punishing each small mistake long after everyone else has forgotten it. |
 | **The Magistrate at the Month Gate** | 正官在月干 | You lean so hard on your job title that it stands in for who you are, and the person behind it goes untended. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | You cling to the safety of your workplace until you are held in more than held up, and security starts to feel like confinement. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | You weigh a promise above the person you made it to, seeing to every duty and taking that person for granted. |
 | **The Magistrate at the Hour Gate** | 正官在时干 | When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length. |
-| **The Magistrate inside the Hour Gate** | 正官在时支 | You make good repair your whole later life, keeping it maintained and correct and leaving it unlived. |
+| **The Magistrate inside the Hour Gate** | 正官在时支 | You keep everything maintained and correct, and you forget to live in it. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | You make your difference into a fortress, and few people understand you while even fewer try to come near. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you. |
 | **The Alchemist at the Month Gate** | 偏印在月干 | You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere. |
 | **The Alchemist inside the Month Gate** | 偏印在月支 | You trust your insight too far, and it sours into suspicion until you see motives in what is only a passing mood. |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | You let a mood set the weather at home, and the people around you have to live under it. |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | You let a mood set the weather around you and leave anyone close guessing at the forecast. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | You lose yourself in your method, and people consult you while almost none of them keep you company. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | You go so deep into your own quiet that you become a well with no bucket, and in time people stop coming to draw from it. |
 | **The Sage at the Year Gate** | 正印在年干 | You trust in being looked after so deeply that you wait to be rescued, putting your own ability on hold until someone arrives. |
 | **The Sage inside the Year Gate** | 正印在年支 | You cling to being held until it turns into being kept, and you give up growing in exchange for feeling safe. |
 | **The Sage at the Month Gate** | 正印在月干 | Your credibility tips into caretaking, and everyone trusts you with their troubles while you trust nobody with yours. |
 | **The Sage inside the Month Gate** | 正印在月支 | You make preparation your profession and stay forever nearly ready. |
-| **The Sage inside the Day Gate** | 正印在日支 | You get so comfortable being cared for that you stop carrying your share, treating the love you are given as a service that will keep coming. |
+| **The Sage inside the Day Gate** | 正印在日支 | You take the love you are given as a service that will keep coming, and stop noticing what it costs. |
 | **The Sage at the Hour Gate** | 正印在时干 | You become the family archive, and every visit turns into a lesson while the hugs get fewer. |
 | **The Sage inside the Hour Gate** | 正印在时支 | You let others shelter you so completely that you stop facing the weather and end up protected from life itself. |

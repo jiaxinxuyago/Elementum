@@ -21,19 +21,19 @@
       "Growth"
     ],
     "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
-    "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. As you age you protect the people coming up after you more than you hold them close.",
+    "reading": "In your Late Chapter you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people after you lean on that strength and see less of your softness than they would like.",
     "teaser": "You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain.",
     "domain_readings": {
-      "Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
-      "Family": "Through your Late Chapter you build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days the household feels cherished as well as guarded.",
-      "Growth": "You grow in later life by putting your discipline to work on something new, a craft, a sport or a demanding practice you take up from scratch. You stay strong at your core because you keep that discipline in use, and each hard thing you finish leaves you steadier."
+      "Health": "Your body answers training gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
+      "Family": "You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open on purpose, and on those days they feel cherished as well as guarded.",
+      "Growth": "You grow by putting your discipline to work on something new, a craft or a sport or a demanding practice you take up from scratch. Each hard thing you finish leaves you steadier, and your core stays strong because you keep it in use."
     },
     "life_chapter": null,
-    "relations": "Your family and the people who depend on you live inside your protection, and they seldom see how much of it is your work. You guard them the way you guard yourself, with plans for the worst and early warnings.",
+    "relations": "Your people are the ones who trust you in a crisis, family and the people you train among them. They seldom see how much planning sits behind your calm, the early warnings and the plans for the worst.",
     "turn_catalyst": "Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine.",
     "turn_friction": "When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned.",
-    "shadow_line": "You protect your family so hard that you hem them in, and the people you love end up safe but short of air.",
-    "health_line": "You hold a fixed routine in later life, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together.",
+    "shadow_line": "You treat every disagreement as a threat to be met, and the people near you stop telling you things.",
+    "health_line": "You hold a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together.",
     "domain_climb": {
       "Health": {
         "headline": "Your body stays strong by being tested.",
@@ -44,7 +44,7 @@
       "Family": {
         "headline": "Your family feels your protection first.",
         "recognition": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Pressure steadies you, and you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
-        "lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on the younger ones.",
+        "lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on them.",
         "ahead": "Through your Late Chapter you are the one the people after you turn to first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there."
       },
       "Growth": {
@@ -143,6 +143,16 @@
         "domain_climb.Health.recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
         "domain_climb.Family.lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have carried the heaviest part of each one yourself. You have kept your own worries out of sight, and that calm has made you the person they reach for first.",
         "domain_readings.Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. As you age you protect the people coming up after you more than you hold them close.",
+        "relations": "Your family and the people who depend on you live inside your protection, and they seldom see how much of it is your work. You guard them the way you guard yourself, with plans for the worst and early warnings.",
+        "shadow_line": "You protect your family so hard that you hem them in, and the people you love end up safe but short of air.",
+        "health_line": "You hold a fixed routine in later life, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together.",
+        "domain_readings.Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
+        "domain_readings.Family": "Through your Late Chapter you build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days the household feels cherished as well as guarded.",
+        "domain_readings.Growth": "You grow in later life by putting your discipline to work on something new, a craft, a sport or a demanding practice you take up from scratch. You stay strong at your core because you keep that discipline in use, and each hard thing you finish leaves you steadier.",
+        "domain_climb.Family.lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have shown them how to stay firm. You have kept your own worries out of sight while your nerve rubbed off on the younger ones."
       }
     }
   },
@@ -551,6 +561,54 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-286)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-120)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-121)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-122)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-123)"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-124)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-125)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-126)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 8 (DR3-414)"
     }
   ]
 }

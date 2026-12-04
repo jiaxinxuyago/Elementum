@@ -37,3 +37,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `one` | written |   | `TEMPLATED tpl_depth · bond.none_hard` | You move from one chapter of your life to the next without a sharp break, because the four chapters of your chart sit easily beside each other. |
+| `one` | written | `nohour` | `TEMPLATED tpl_depth · bond.none_hard.nohour` | You move between the stages of your life with no sharp break, because the three chapters your chart can read fit easily together. |

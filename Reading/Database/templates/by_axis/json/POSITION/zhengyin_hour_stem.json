@@ -24,16 +24,16 @@
     "reading": "In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
     "teaser": "Later on you become the elder people consult, and you keep your knowledge warm by giving it away.",
     "domain_readings": {
-      "Family": "By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
-      "Growth": "In your later years you grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do.",
-      "Mind": "In later life your mind works like a well-kept library, warm, in order and visited more each year. You think most clearly with someone else’s question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does."
+      "Family": "You are the one who keeps the family's stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
+      "Growth": "You grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do.",
+      "Mind": "Your mind works like a well-kept library, warm, in order and well visited. You think most clearly with someone else's question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does."
     },
     "life_chapter": null,
-    "relations": "In later life you shelter the young, from your own relatives to the people you have trained and the strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Sheltering them keeps your own learning alive.",
+    "relations": "You shelter whoever comes to your door, from relatives to the people you have trained and the strays who found warmth there. They carry your teaching past the reach of your name, which is the better way for it to travel.",
     "turn_catalyst": "You teach only out loud, and people hear what you know but have nothing to keep. Write one page of notes this month and give it to someone who asks.",
     "turn_friction": "When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering.",
     "shadow_line": "You become the family archive, and every visit turns into a lesson while the hugs get fewer.",
-    "health_line": "Your energy in later life comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap.",
+    "health_line": "Your energy comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap.",
     "domain_climb": {
       "Family": {
         "headline": "Your family takes shelter with you.",
@@ -140,6 +140,13 @@
       },
       "retired_2026-12-04_beta1_rescore": {
         "reading": "In later life care and knowledge are what you have to give, and you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "relations": "In later life you shelter the young, from your own relatives to the people you have trained and the strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Sheltering them keeps your own learning alive.",
+        "domain_readings.Family": "By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
+        "domain_readings.Growth": "In your later years you grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do.",
+        "domain_readings.Mind": "In later life your mind works like a well-kept library, warm, in order and visited more each year. You think most clearly with someone else’s question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does.",
+        "health_line": "Your energy in later life comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap."
       }
     }
   },
@@ -525,6 +532,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-081)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-183)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-184)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-185)"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-186)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-187)"
     }
   ]
 }

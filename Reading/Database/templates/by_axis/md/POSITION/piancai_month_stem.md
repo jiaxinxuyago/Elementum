@@ -25,12 +25,12 @@
 | `domains` | Career · Wealth · Social |
 | `defline` | The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first. |
 | `reading` | You want to be where things are moving, at the meeting or the party where the next lead turns up. Your chances arrive through conversation, and you spend your working and studying years meeting people and saying yes to most invitations. You let money go the same way it comes, through gifts and plans that drift. |
-| `teaser` | You find work and money through people, a tip from a friend or a contact met at the right moment. You grow your circle and your income together. |
+| `teaser` | You find work and money through people, and your circle and your income grow together. |
 | `domain_readings.Career` | You earn what your instinct is worth in deals, scouting or sales, any kind of work where you chase a lead. A still, salaried job dulls you, so you keep at least one pursuit going on the side. |
 | `domain_readings.Wealth` | You control only one of your money flows, the money going out, because the windfalls arrive on their own timing. You celebrate each windfall first and look for somewhere boring to put it afterwards. Your instinct finds the money, and your discipline keeps enough to go after the next one. |
 | `domain_readings.Social` | You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. You are the friend who connects people, so each gathering ends with you at its centre. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both. |
+| `relations` | Your working circle feels like family, and underneath it you carry a lesson from your father's side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both. |
 | `turn_catalyst` | If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use. |
 | `turn_friction` | You work every angle until you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain. |
 | `shadow_line` | You keep hunting once the chase takes over, because no amount feels like enough and the next opening sounds louder than what you hold. |
@@ -95,3 +95,5 @@
 | `retired_2026-12-03_beta1_batch.turn_friction` | When you work every angle, you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain. |
 | `retired_2026-12-03_beta1_batch.domain_readings.Wealth` | You control only one of your money flows, the money going out, because the windfalls arrive on their own timing. You do best when each windfall goes into something boring before you celebrate. Your instinct finds the money, and your discipline keeps enough to go after the next one. |
 | `retired_2026-12-03_beta1_batch.domain_climb.Career.lived_past` | From sixteen to your mid-thirties your best career moves came through timing, a job heard about early or an offer made in a casual conversation. Your working life turned with each better chance, and it grew wider than any single ladder. |
+| `retired_2026-12-04_beta1_final.teaser` | You find work and money through people, a tip from a friend or a contact met at the right moment. You grow your circle and your income together. |
+| `retired_2026-12-04_beta1_final.relations` | Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both. |

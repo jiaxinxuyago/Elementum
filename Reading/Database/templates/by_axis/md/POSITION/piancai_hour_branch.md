@@ -25,11 +25,11 @@
 | `domains` | Family · Wealth |
 | `defline` | The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people. |
 | `reading` | From your late forties on you want plans on the calendar and younger people arriving from far away to see you. New places and new company keep you lively, and you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one. |
-| `teaser` | You keep your later years wide open, with travel, new ventures and younger company. You find money more easily while part of your life stays on the move. |
-| `domain_readings.Family` | In your Late Chapter you gather your family in bursts rather than every week, with trips and a full table. You pay for those gatherings without apologising, and you are the natural one to sponsor them. To you they are the best thing your money buys. |
-| `domain_readings.Wealth` | In later life you keep your money moving into ventures, trips and your family’s plans. You keep one discipline, a floor of savings that stays put while you travel. Once that floor is set you leave it alone, and the rest circulates the way your money likes to. |
+| `teaser` | In later life you keep your world wide, with a bag half packed and a reason to visit someone far away. |
+| `domain_readings.Family` | You gather your family in bursts rather than every week, with a trip or a long weekend around one full table. You pay for those gatherings without apologising, and to you they are the best thing your money buys. |
+| `domain_readings.Wealth` | Your money keeps moving, into ventures, trips and other people's plans. You keep one discipline, a floor of savings that stays put while the rest circulates. Once that floor is set you leave it alone. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | In later life the people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn. |
+| `relations` | The people after you, in the family or among those you mentor, take after your wide range and your itch to move. You hold them together by going to each of them in turn, a spare bed in one city and a long lunch in another. |
 | `turn_catalyst` | When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up. |
 | `turn_friction` | With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there. |
 | `shadow_line` | You keep making the rounds until the travel takes the place of real contact, paying many visits and truly sitting down with few people. |
@@ -98,3 +98,7 @@
 | `retired_2026-12-03_beta1_batch.shadow_line` | When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people. |
 | `retired_2026-12-03_beta1_batch.relations` | The people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn. |
 | `retired_2026-12-03_beta1_batch.domain_readings.Wealth` | In later life you keep your money moving into ventures, trips and your family’s plans. You do best with one discipline, a floor of savings that stays put while you travel. Once that floor is set you leave it alone, and the rest circulates the way your money likes to. |
+| `retired_2026-12-04_beta1_final.teaser` | You keep your later years wide open, with travel, new ventures and younger company. You find money more easily while part of your life stays on the move. |
+| `retired_2026-12-04_beta1_final.relations` | In later life the people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn. |
+| `retired_2026-12-04_beta1_final.domain_readings.Family` | In your Late Chapter you gather your family in bursts rather than every week, with trips and a full table. You pay for those gatherings without apologising, and you are the natural one to sponsor them. To you they are the best thing your money buys. |
+| `retired_2026-12-04_beta1_final.domain_readings.Wealth` | In later life you keep your money moving into ventures, trips and your family’s plans. You keep one discipline, a floor of savings that stays put while you travel. Once that floor is set you leave it alone, and the rest circulates the way your money likes to. |

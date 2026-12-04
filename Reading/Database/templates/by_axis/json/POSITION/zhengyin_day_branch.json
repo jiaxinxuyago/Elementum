@@ -29,10 +29,10 @@
       "Health": "Your health follows the mood of your home. You sleep better and wake with more energy after a peaceful dinner, and a week of quarrels shows up in your body just as fast. For you, keeping the peace at home is part of looking after yourself, and it does more for your sleep than any new routine."
     },
     "life_chapter": null,
-    "relations": "The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. You come to lean on them heavily. You notice how much they carry for you on the days they are too tired to carry it.",
+    "relations": "The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. With someone like that you lean heavily and notice how much they carry for you only on the days they are too tired to carry it.",
     "turn_catalyst": "You rarely let anyone look after you and forget how to accept care. Next time you are run down, let someone close to you take over.",
     "turn_friction": "When care at home grows too thick, you feel managed instead of loved. Ask kindly for some breathing space, because even a shelter needs windows.",
-    "shadow_line": "You get so comfortable being cared for that you stop carrying your share, treating the love you are given as a service that will keep coming.",
+    "shadow_line": "You take the love you are given as a service that will keep coming, and stop noticing what it costs.",
     "health_line": "Your body runs on home cooking and familiar routines. You get your energy back under your own roof, with a pot of tea and nothing asked of you.",
     "domain_climb": {
       "Love": {
@@ -43,18 +43,18 @@
         "lived_past": "From your mid-thirties to your late forties you loved by leaning on someone who handled the practical side without fuss. You handed whole parts of your life over to that support and lost the knack of running those parts yourself."
       },
       "Family": {
-        "headline": "Your home shelters everyone who walks into it.",
+        "headline": "Wherever you live, people come to rest.",
         "recognition": "You make any place you live gentle, with voices kept low and nobody left out. Calm is what steadies you, and you protect it before anything else, smoothing over some arguments without ever settling them. You meet the rest of your life from that safety and guard it from whatever would shake it.",
-        "lived": "Up to now you have been the one relatives turn to when things go wrong elsewhere, and you have taken them in with no fuss. You have kept the peace with steady support and with the things you chose not to say.",
+        "lived": "Up to now you have been the one relatives turn to when things go wrong elsewhere, and you have looked after them with no fuss. You have kept the peace with steady support and with the things you chose not to say.",
         "ahead": "From your mid-thirties you start giving back the shelter you were given, and the place you live becomes somewhere people come to rest. You speak up more than you used to, and you defend that calm in words as well as in care.",
-        "lived_past": "Between your mid-thirties and your late forties you were the one relatives turned to when things went wrong elsewhere, and you took them in with no fuss. You kept the peace with steady support and with the things you chose not to say."
+        "lived_past": "Between your mid-thirties and your late forties you were the one relatives turned to when things went wrong elsewhere, and you looked after them with no fuss. You kept the peace with steady support and with the things you chose not to say."
       },
       "Health": {
         "headline": "Being looked after keeps you strong.",
         "recognition": "You sleep well and eat well when someone close takes care of you, and both slip in the weeks you are left to cope alone. Being cared for is how your body settles, and you mend soonest after a rough patch with a person you trust close by. You notice the change in yourself within days of feeling looked after again.",
-        "lived": "Through the hard stretches so far, you have recovered fastest when someone checked on you and the house kept running. You have learned to accept that help without apology and to give it back in kind.",
+        "lived": "Through the hard stretches so far, you have recovered fastest when someone checked on you and the day's jobs got done. You have learned to accept that help without apology and to give it back in kind.",
         "ahead": "From your mid-thirties you let care run both ways in your closest bond, and looking after someone steadies you as surely as being looked after. In your forties you draw as much strength from the support you give as from the support you get.",
-        "lived_past": "Through the hard stretches of your late thirties and forties, the person who checked on you and kept the house running did more for your health than any plan you made. You learned to accept that care without apology and to give it back in kind."
+        "lived_past": "Through the hard stretches of your late thirties and forties, the people who checked on you did more for your health than any plan you made. You learned to accept that care without apology and to give it back in kind."
       }
     },
     "__ore": {
@@ -140,6 +140,15 @@
         "domain_climb.Health.ahead": "From your mid-thirties you let care run both ways in your closest bond, and looking after someone steadies you as surely as being looked after. You feel better in your forties than you have in years, held up by the support you give as much as the support you get.",
         "reading": "You want a home that feels safe before it feels exciting. Being cared for close up steadies you, and you carry a calm evening at home into everything else you do. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you start returning the care you are given, and you learn to look after whoever looks after you.",
         "turn_catalyst": "You rarely let anyone look after you, and you forget how to accept care. Next time you are run down, let someone close to you take over."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "relations": "The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. You come to lean on them heavily. You notice how much they carry for you on the days they are too tired to carry it.",
+        "domain_climb.Family.lived": "Up to now you have been the one relatives turn to when things go wrong elsewhere, and you have taken them in with no fuss. You have kept the peace with steady support and with the things you chose not to say.",
+        "domain_climb.Family.lived_past": "Between your mid-thirties and your late forties you were the one relatives turned to when things went wrong elsewhere, and you took them in with no fuss. You kept the peace with steady support and with the things you chose not to say.",
+        "domain_climb.Family.headline": "Your home shelters everyone who walks into it.",
+        "domain_climb.Health.lived": "Through the hard stretches so far, you have recovered fastest when someone checked on you and the house kept running. You have learned to accept that help without apology and to give it back in kind.",
+        "domain_climb.Health.lived_past": "Through the hard stretches of your late thirties and forties, the person who checked on you and kept the house running did more for your health than any plan you made. You learned to accept that care without apology and to give it back in kind.",
+        "shadow_line": "You get so comfortable being cared for that you stop carrying your share, treating the love you are given as a service that will keep coming."
       }
     }
   },
@@ -584,6 +593,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-317)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-015)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-021)"
+    },
+    {
+      "field": "domain_climb.Family.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-022)"
+    },
+    {
+      "field": "domain_climb.Family.headline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-023)"
+    },
+    {
+      "field": "domain_climb.Health.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-024)"
+    },
+    {
+      "field": "domain_climb.Health.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-025)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-408)"
     }
   ]
 }

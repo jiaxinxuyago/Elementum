@@ -31,6 +31,8 @@
 //   DOM-3  (re-score rule 4) no domain unit (a seat beat, a pattern line) closes on a "you do best / at your best / stay
 //          well / last longest when" sentence (BEST, the pattern of measure.py; a past fact and a worst-when excepted)
 //   note   the Domains notes (tpl_domains domain_note.*, kind note), person first (re-score rule 6)
+// Added 2026-12-04 with the Domains final pass (the corrective pass after the second re-score). Always on:
+//   item 4 a decade line's two sentences do not both open on "You" (measure.py's opener, "You" as a word; "Your" is not it)
 import fs from 'node:fs'; import path from 'node:path';
 const HERE = path.dirname(new URL(import.meta.url).pathname) + '/';
 const files = process.argv.slice(2).filter((a) => a.endsWith('.json')); const C = { units: [], _approved: [] };
@@ -116,6 +118,7 @@ function check(u) {
   if (/^POSITION \w+_hour_\w+ · domain_climb\./.test(key) || /domain_gaps\.\w+\.hour$/.test(key)) { const m = tt.match(/\b(affairs|arrangements?|set(s|ting)? aside for|learn(s|ed)? only later|go(es)? where you direct|papers)\b/i); if (m) F(`settling for a time after, "${m[0]}" (DOM-2)`); }
   if (kind === 'gap' && /\b(less|fewer|lost|lose|missed|miss|neglect\w*|gave up|went without|cost|thinner|drifted)\b/i.test(tt)) F('a gap line claims no loss (R11)');
   if (/· domain_climb\.Love\.ahead$/.test(key) && /\b(a|your|the|one) (shared )?home\b|\bhome together\b|\bmove in\b|\blive together\b|\bset up house\b/i.test(tt)) F('a Love ahead beat states no shared home (R12)');
+  if (kind === 'decade' && s.length === 2 && s.every((x) => /^You\b/.test(x))) F('both sentences of a decade line open on "You" (final pass, item 4)');
   if (kind === 'decade' && /\b(these|those) (ten )?years\b|\b(this|that) decade\b/i.test(tt)) F('a decade line never restates its period (R16)');
   // the re-audit rulings (owner AU-1 to AU-16 A, 2026-11-29)
   const dayHour = /^POSITION \w+_(day|hour)_\w+ · domain_climb\./.test(key) || /domain_gaps\.\w+\.(day|hour)$/.test(key) || /· bond\.\w+\.[a-z_]*(day|hour)/.test(key);

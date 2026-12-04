@@ -154,8 +154,9 @@ const PROOFS = {
   BREAKER_DETAIL: ['keys', 'content/depth.js DEPTH_UNITS, STRUCTURE <id> · status.<status>.<breaker>.<detail>', () => keyParts(DEPTH_UNITS, /^STRUCTURE \S+ · status\.[^.]+\.[^.]+\.([^.]+)/)],
   SHOWN: ['keys', 'content/depth.js DEPTH_UNITS, GOD <id> · season_need.<shown>', () => keyParts(DEPTH_UNITS, /^GOD \S+ · season_need\.([^.]+)/)],
   SEEN_KIND: ['keys', 'content/depth.js DEPTH_UNITS, GOD <id> · seen.<kind>', () => keyParts(DEPTH_UNITS, /^GOD \S+ · seen\.([^.]+)/)],
-  GATE_SET: ['keys', 'content/depth.js DEPTH_UNITS, bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.[^.]+\.([^.]+)/)],
-  BOND_GATE_SET: ['keys', 'content/depth.js DEPTH_UNITS, the distinct bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.([^.]+\.[^.]+)/)],
+  // bond.none_hard.nohour (Domains final pass, 2026-12-04) is the no-hour version of bond.none_hard, not a bond with a gate set
+  GATE_SET: ['keys', 'content/depth.js DEPTH_UNITS, bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.(?!none_hard\.)[^.]+\.([^.]+)/)],
+  BOND_GATE_SET: ['keys', 'content/depth.js DEPTH_UNITS, the distinct bond.<bond>.<gates>', () => keyParts(DEPTH_UNITS, / · bond\.(?!none_hard\.)([^.]+\.[^.]+)/)],
   YEAR_REACTION: ['list', 'engine/almanac/yearReactions.js REACTION_ID, its distinct values', () => distinct(Object.values(REACTION_ID))],
   YEAR_REACTION_FAMILY: ['keys', 'content/year.js YEAR_UNITS, the distinct react.<reaction>.<function>', () => keyParts(YEAR_UNITS, /^react\.([^.]+\.[^.]+)/)],
   MEET_KIND: ['keys', 'content/year.js YEAR_UNITS, meet.<kind>', () => keyParts(YEAR_UNITS, /^meet\.([^.]+)/)],

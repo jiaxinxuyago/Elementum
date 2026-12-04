@@ -25,9 +25,9 @@
 | `domains` | Love · Social |
 | `defline` | The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal. |
 | `reading` | With anyone close you want two people deciding and neither one in charge, and you lose patience with someone who leans on you for every choice. Equality is how you feel respected, which is why you notice at once when someone starts deciding for you, though you rarely say so. Your friendships run on the same level terms. You grow easier about being looked after once someone has proved they stand level with you. |
-| `teaser` | In love you need an equal, someone with a spine that matches yours. With a partner you work as one of two captains, and you take turns to steer. |
-| `domain_readings.Love` | A love built on leaning does not hold you, and you step back from anyone who needs you to make every call. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
-| `domain_readings.Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. When you have a partner, you treat other couples as allies rather than an audience. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |
+| `teaser` | In love you need an equal, someone with a spine that matches yours. In any bond you want two captains who take turns to steer. |
+| `domain_readings.Love` | In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
+| `domain_readings.Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. When you are with someone like that, your close friends come to see you as a pair. You are most at ease with people who expect nothing from you except a straight answer. |
 | `turn_catalyst` | When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal. |
@@ -36,7 +36,7 @@
 | `health_line` | You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. In weeks you admit it early, you recover within days. |
 | `domain_climb.Love.headline` | You love best as an equal, or not at all. |
 | `domain_climb.Love.recognition` | You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. You feel respected only when you stand level, keeping your own friends, money and plans to stay that way. You find it harder to be carried, even for a day, than to carry yourself. |
-| `domain_climb.Love.lived` | In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have learned to say early what you take on and what you leave to them. |
+| `domain_climb.Love.lived` | In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have learned to say early, in any closeness, what you take on and what you refuse. |
 | `domain_climb.Love.ahead` | From your mid-thirties you look for love between two people who each run their own lives and still choose each other. In these years you learn to lean on someone you love without feeling smaller, because you already stand on your own feet. |
 | `domain_climb.Love.lived_past` | From your mid-thirties to your late forties you loved as an equal, rescuing no one and asking no one to rescue you. You kept from those years a clear sense of what level love asks of you, and you noticed at once whenever it tipped. |
 | `domain_climb.Social.headline` | Your friends are few, level and loyal. |
@@ -104,3 +104,7 @@
 | `retired_2026-12-04_beta1_rescore.domain_readings.Love` | A love built on leaning does not hold you, and you step back from anyone who needs you to decide for two. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest. |
 | `retired_2026-12-04_beta1_rescore.turn_friction` | You turn equal footing into a contest and argue over every choice with the person closest to you. Give way on one of them this week, on purpose. |
 | `retired_2026-12-04_beta1_rescore.health_line` | You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. You mend within days in the weeks you say it early. |
+| `retired_2026-12-04_beta1_final.teaser` | In love you need an equal, someone with a spine that matches yours. With a partner you work as one of two captains, and you take turns to steer. |
+| `retired_2026-12-04_beta1_final.domain_climb.Love.lived` | In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have learned to say early what you take on and what you leave to them. |
+| `retired_2026-12-04_beta1_final.domain_readings.Love` | A love built on leaning does not hold you, and you step back from anyone who needs you to make every call. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest. |
+| `retired_2026-12-04_beta1_final.domain_readings.Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. When you have a partner, you treat other couples as allies rather than an audience. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you. |

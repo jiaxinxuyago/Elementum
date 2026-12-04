@@ -12,11 +12,11 @@
     "domain_gaps": {
       "Wealth": {
         "month": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on.",
-        "day": "From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches.",
+        "day": "From your mid-thirties you shape your money around a life of your own, deciding for yourself how far it stretches.",
         "hour": "In your Late Chapter, you measure money by what it lets you do this year, the bills met and a good week shared with the people after you."
       },
       "Family": {
-        "month": "From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others.",
+        "month": "From sixteen you carry the ways you grew up with into how you deal with your own relatives, keeping some and quietly dropping others.",
         "day": "From your mid-thirties you run family life on the habits your earlier years built, bringing them into whatever home you make.",
         "hour": "In your Late Chapter, you meet your family through the younger ones in it and gather close the people who matter most to you."
       },
@@ -37,28 +37,28 @@
       },
       "Mind": {
         "month": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions.",
-        "day": "From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn.",
+        "day": "From your mid-thirties you put your mind to the work and the life in front of you, and you study whatever those two ask of you.",
         "hour": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, following whatever holds your attention that year."
       },
       "Growth": {
         "month": "Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach.",
-        "day": "From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets.",
+        "day": "From your mid-thirties you grow through the life you already have, its work and its people, changing at the pace that life sets.",
         "hour": "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you."
       }
     },
     "domain_unruled": {
-      "Health": "You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it.",
-      "Wealth": "Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does.",
-      "Mind": "Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself.",
-      "Growth": "You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends.",
-      "Social": "Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come."
+      "Health": "You look after your body by feel more than by plan, eating when you are hungry and stopping when you are done. You see a hard week first in your sleep and mend it with a quiet one.",
+      "Wealth": "You handle money by the goal in front of you, a trip or a cushion or a gift, more than by any fixed rule. You enjoy a purchase you planned for weeks more than any bargain.",
+      "Mind": "You learn from what is in front of you, the book a friend lends or the course work sets or the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss.",
+      "Growth": "You grow by borrowing, a habit from one friend and a standard from someone you work with, until the mix is your own. Your way of talking shows who you have spent the most time with lately.",
+      "Social": "You keep friends from separate parts of your life, the old school friend, the one from work and the one you met by chance. You see each of them in their own setting and rarely mix them."
     },
     "domain_unruled_headline": {
-      "Wealth": "Your money rises and falls with the years.",
-      "Health": "Your body keeps its own calendar.",
-      "Mind": "Your thinking changes colour with the years.",
-      "Growth": "Your growth keeps its own time.",
-      "Social": "Your friendships come in seasons."
+      "Wealth": "Your money follows your goals.",
+      "Health": "Your body runs on feel more than plans.",
+      "Mind": "Your mind goes where your days point it.",
+      "Growth": "You grow through the company you keep.",
+      "Social": "Your friends come from many corners."
     },
     "__ore": {
       "domains_round1_retired_2026-10-21": {
@@ -181,35 +181,67 @@
         "domain_gaps.Mind.hour": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention.",
         "domain_gaps.Social.hour": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.",
         "domain_gaps.Social.month": "Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "domain_gaps.Wealth.day": "From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches.",
+        "domain_gaps.Family.month": "From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others.",
+        "domain_gaps.Mind.day": "From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn.",
+        "domain_gaps.Growth.day": "From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets.",
+        "domain_waiting.Wealth": "You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it.",
+        "domain_waiting_headline.Wealth": "Your money moves in step with your days.",
+        "domain_waiting.Health": "You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it.",
+        "domain_waiting_headline.Health": "Your body tells you early when things change.",
+        "domain_waiting.Career": "You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time.",
+        "domain_waiting_headline.Career": "You build your working direction as you go.",
+        "domain_waiting.Family": "You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course.",
+        "domain_waiting_headline.Family": "You stay close to family in your own way.",
+        "domain_waiting.Social": "You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change.",
+        "domain_waiting_headline.Social": "Your circle grows with your life.",
+        "domain_waiting.Mind": "You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed.",
+        "domain_waiting_headline.Mind": "Your mind follows the questions in front of you.",
+        "domain_waiting.Growth": "You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years.",
+        "domain_waiting_headline.Growth": "Your growth keeps pace with your life.",
+        "domain_unruled.Health": "You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it.",
+        "domain_unruled_headline.Health": "Your body keeps its own calendar.",
+        "domain_unruled.Wealth": "Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does.",
+        "domain_unruled_headline.Wealth": "Your money rises and falls with the years.",
+        "domain_unruled.Mind": "Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself.",
+        "domain_unruled_headline.Mind": "Your thinking changes colour with the years.",
+        "domain_unruled.Growth": "You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends.",
+        "domain_unruled_headline.Growth": "Your growth keeps its own time.",
+        "domain_unruled.Social": "Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come.",
+        "domain_unruled_headline.Social": "Your friendships come in seasons.",
+        "domain_note.ahead.Career": "From here your work goes where your own choices take it."
       }
     },
     "domain_waiting": {
-      "Wealth": "You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it.",
-      "Health": "You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it.",
-      "Career": "You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time.",
-      "Family": "You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course.",
-      "Social": "You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change.",
-      "Mind": "You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed.",
-      "Growth": "You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years."
+      "Wealth": "Your money follows your week, the rent and the round of drinks and the thing you saved three months for. What you spend on says more about this stretch of your life than any plan you have written down.",
+      "Health": "You run your body on the rhythm of your week, sleeping deeply when it is calm and lightly when it is not. You feel a late night by the next afternoon and an early one by the next morning.",
+      "Career": "You take the job in front of you and learn from it what you want next, a skill you liked or a kind of boss you never want again. You let each role point the next one in a better direction.",
+      "Family": "You keep up with your family on the terms your week allows, the birthday you never miss and the visit you keep moving. You stay close by choice more than by habit.",
+      "Social": "You make friends through whatever fills your days, the course, the job or the team. You keep the two or three who would answer your call at midnight.",
+      "Mind": "You learn what the week in front of you needs, a new tool at work or the answer to a friend's question. You drop each subject without regret once it has done its job.",
+      "Growth": "You change through what your days ask of you, a harder job or a move or a friend who expects more. You measure yourself against who you were a year ago and against nobody else."
     },
     "domain_waiting_headline": {
-      "Wealth": "Your money moves in step with your days.",
-      "Health": "Your body tells you early when things change.",
-      "Career": "You build your working direction as you go.",
-      "Family": "You stay close to family in your own way.",
-      "Social": "Your circle grows with your life.",
-      "Mind": "Your mind follows the questions in front of you.",
-      "Growth": "Your growth keeps pace with your life."
+      "Wealth": "Your spending keeps a diary of your life.",
+      "Health": "Your body keeps time with your week.",
+      "Career": "You find your direction one job at a time.",
+      "Family": "You stay close to family on your own terms.",
+      "Social": "You keep a few friends through every change.",
+      "Mind": "Your mind is practical before it is curious.",
+      "Growth": "Your growth comes from what you take on."
     },
     "domain_note": {
       "ahead": {
         "Wealth": "From here your money follows the life you are living, and you shape it with the choices you make.",
         "Family": "From here you shape your family ties by how you show up for them.",
-        "Career": "From here your work goes where your own choices take it.",
+        "Career": "From here your work moves with the rest of your life.",
         "Social": "From here your circle follows the life you lead.",
         "Mind": "From here your mind follows the questions your life puts to you.",
         "Growth": "From here you grow through the choices you make, one year at a time.",
-        "Health": "From here your body follows the habits you keep."
+        "Health": "From here your body follows the habits you keep.",
+        "Love": "From here your love life follows what you learn about yourself."
       },
       "love": {
         "before35": "What you look for in love is already part of you, and it grows clearer with the years.",
@@ -887,6 +919,186 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch-new-keys.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 6 (NK-009), a new key"
+    },
+    {
+      "field": "domain_gaps.Wealth.day",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-068)"
+    },
+    {
+      "field": "domain_gaps.Family.month",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-069)"
+    },
+    {
+      "field": "domain_gaps.Mind.day",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-070)"
+    },
+    {
+      "field": "domain_gaps.Growth.day",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-071)"
+    },
+    {
+      "field": "domain_waiting.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-188)"
+    },
+    {
+      "field": "domain_waiting_headline.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-189)"
+    },
+    {
+      "field": "domain_waiting.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-190)"
+    },
+    {
+      "field": "domain_waiting_headline.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-191)"
+    },
+    {
+      "field": "domain_waiting.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-192)"
+    },
+    {
+      "field": "domain_waiting_headline.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-193)"
+    },
+    {
+      "field": "domain_waiting.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-194)"
+    },
+    {
+      "field": "domain_waiting_headline.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-195)"
+    },
+    {
+      "field": "domain_waiting.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-196)"
+    },
+    {
+      "field": "domain_waiting_headline.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-197)"
+    },
+    {
+      "field": "domain_waiting.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-198)"
+    },
+    {
+      "field": "domain_waiting_headline.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-199)"
+    },
+    {
+      "field": "domain_waiting.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-200)"
+    },
+    {
+      "field": "domain_waiting_headline.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-201)"
+    },
+    {
+      "field": "domain_unruled.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-202)"
+    },
+    {
+      "field": "domain_unruled_headline.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-203)"
+    },
+    {
+      "field": "domain_unruled.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-204)"
+    },
+    {
+      "field": "domain_unruled_headline.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-205)"
+    },
+    {
+      "field": "domain_unruled.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-206)"
+    },
+    {
+      "field": "domain_unruled_headline.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-207)"
+    },
+    {
+      "field": "domain_unruled.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-208)"
+    },
+    {
+      "field": "domain_unruled_headline.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-209)"
+    },
+    {
+      "field": "domain_unruled.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-210)"
+    },
+    {
+      "field": "domain_unruled_headline.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 3 (DR3-211)"
+    },
+    {
+      "field": "domain_note.ahead.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 8 (DR3-413)"
+    },
+    {
+      "field": "domain_note.ahead.Love",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch-new-keys.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 7 (DR3-N1), a new key"
     }
   ]
 }

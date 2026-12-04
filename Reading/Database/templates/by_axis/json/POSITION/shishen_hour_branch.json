@@ -21,17 +21,17 @@
     ],
     "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
     "reading": "In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, which is why you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for the years of effort behind you, and it becomes your one risk when you stop making plans.",
-    "teaser": "You grow easier with age, and in later life you share the comfort you earned as freely as you enjoy it.",
+    "teaser": "You grow easier with age, sharing the comfort you earned as freely as you enjoy it.",
     "domain_readings": {
-      "Family": "As you grow older, chosen family counts as fully as blood for you. Your kitchen stays the family’s true address. You keep hosting past the point that seems sensible, and the people at your table are the ones who look after you in turn.",
-      "Health": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, recovering as soon as it returns."
+      "Family": "To you, chosen family counts as fully as blood. Your kitchen is the family's true address, and you keep hosting past the point that seems sensible. Anyone who eats at your table twice is on the guest list for good.",
+      "Health": "You run your health on rhythm more than effort, keeping regular hours for sleep and meals. You take comfort without guilt, and when the routine slips you feel it within days and recover as soon as it returns."
     },
     "life_chapter": null,
-    "relations": "Your people in later life are old friends, neighbours who drop in and the younger ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them.",
+    "relations": "Your people are old friends, neighbours who drop in and the ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them.",
     "turn_catalyst": "You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday.",
     "turn_friction": "When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes.",
     "shadow_line": "You let ease pile up until it settles on you like sediment, and you sink slowly into a cosy stillness.",
-    "health_line": "You run on warmth in later life, with gentle movement and people close by. You wear down fastest when you spend long stretches alone.",
+    "health_line": "You run on warmth, with gentle movement and people close by. You wear down fastest when you spend long stretches alone.",
     "domain_climb": {
       "Family": {
         "headline": "Your later family is the people at your table.",
@@ -120,6 +120,13 @@
         "domain_climb.Health.recognition": "You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. You rest easily, and you let a good week of it stretch into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week.",
         "domain_readings.Health": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, and you recover as soon as it returns.",
         "reading": "In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, so you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for everything before, and it becomes your one risk when you stop making plans."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "teaser": "You grow easier with age, and in later life you share the comfort you earned as freely as you enjoy it.",
+        "relations": "Your people in later life are old friends, neighbours who drop in and the younger ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them.",
+        "domain_readings.Family": "As you grow older, chosen family counts as fully as blood for you. Your kitchen stays the family’s true address. You keep hosting past the point that seems sensible, and the people at your table are the ones who look after you in turn.",
+        "domain_readings.Health": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, recovering as soon as it returns.",
+        "health_line": "You run on warmth in later life, with gentle movement and people close by. You wear down fastest when you spend long stretches alone."
       }
     }
   },
@@ -436,6 +443,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-359)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-144)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-145)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-146)"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-147)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-148)"
     }
   ]
 }

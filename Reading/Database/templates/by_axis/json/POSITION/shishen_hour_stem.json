@@ -23,19 +23,19 @@
     "reading": "In later life you cook, mend and teach for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls.",
     "teaser": "Later in life you do some of your finest making, and you pass your gifts to the people learning beside you.",
     "domain_readings": {
-      "Family": "In your Late Chapter you carry the family’s sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice. You teach them by cooking with them, and your recipes are the lessons they keep.",
-      "Career": "In your later working years you turn generous, toward mentoring and finishing the projects you set aside when life was busier. You treat your Late Chapter as a productive stretch rather than a rest. You choose work that serves people directly, from teaching a skill to making something they use every day."
+      "Family": "You carry the family's sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice, and your recipes are the lessons they keep.",
+      "Career": "At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake."
     },
     "life_chapter": null,
-    "relations": "In later life students and younger relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them.",
+    "relations": "Students and relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them.",
     "turn_catalyst": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this month and give it to someone you love.",
     "turn_friction": "You keep the kitchen open until you are worn out once hosting takes over. Let your visitors wash up, because they have been waiting to help.",
     "shadow_line": "You overdo the giving and hide behind it, handing people presents in place of your presence.",
-    "health_line": "As you age, you stay well when you eat kindly, and your appetite tells you how you are. Your body wants rhythm first, regular meals and early nights.",
+    "health_line": "You stay well when you eat kindly, and your appetite tells you how you are. Your body wants rhythm first, regular meals and early nights.",
     "domain_climb": {
       "Family": {
         "headline": "Your family gathers where you are cooking.",
-        "recognition": "In your family you remember the birthdays, cook for the holidays and never arrive empty-handed. Ease is what you want for the people you love, and you make an evening with you feel like time off. You are glad that your family takes after your kindness more than your opinions.",
+        "recognition": "In your family you remember the birthdays, cook for the holidays and never arrive empty-handed. Ease is what you want for the people you love, and you make an evening with you feel like time off. You are glad when the people after you copy your kindness more than your opinions.",
         "lived": "Through your Late Chapter you have become the relative who hosts, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping.",
         "ahead": "Once your Late Chapter opens, you make yourself the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed."
       },
@@ -118,6 +118,13 @@
       },
       "retired_2026-12-04_beta1_rescore": {
         "reading": "In later life people see you cooking, mending or teaching for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "domain_climb.Family.recognition": "In your family you remember the birthdays, cook for the holidays and never arrive empty-handed. Ease is what you want for the people you love, and you make an evening with you feel like time off. You are glad that your family takes after your kindness more than your opinions.",
+        "relations": "In later life students and younger relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them.",
+        "domain_readings.Family": "In your Late Chapter you carry the family’s sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice. You teach them by cooking with them, and your recipes are the lessons they keep.",
+        "domain_readings.Career": "In your later working years you turn generous, toward mentoring and finishing the projects you set aside when life was busier. You treat your Late Chapter as a productive stretch rather than a rest. You choose work that serves people directly, from teaching a skill to making something they use every day.",
+        "health_line": "As you age, you stay well when you eat kindly, and your appetite tells you how you are. Your body wants rhythm first, regular meals and early nights."
       }
     }
   },
@@ -423,6 +430,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-091)"
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-072)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-149)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-150)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-151)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-152)"
     }
   ]
 }

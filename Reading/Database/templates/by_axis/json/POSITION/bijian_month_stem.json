@@ -24,11 +24,11 @@
     "teaser": "At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you.",
     "domain_readings": {
       "Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit.",
-      "Social": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd small on purpose."
+      "Social": "Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance."
     },
     "life_chapter": null,
-    "relations": "You find your equals among brothers and sisters, peers who act like siblings and colleagues who become chosen family. They mirror you and sharpen you, and they expect from you the effort you expect from them. While things stay level between you, they stay your allies.",
-    "turn_catalyst": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot.",
+    "relations": "Your people at work are the peers who feel like family, colleagues and classmates who mirror you and sharpen you. They expect from you the effort you expect from them, and while things stay level between you, they stay your allies.",
+    "turn_catalyst": "When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion.",
     "turn_friction": "At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose.",
     "shadow_line": "You make equal footing a rule you never bend, and you refuse every lead but your own, even from people who know more.",
     "health_line": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining.",
@@ -104,6 +104,11 @@
         "domain_climb.Career.lived": "Since your late teens you have been handed the tasks that need one person to see them through, and you have built a record of carrying them over the line. You have learned to put your name on your work early, because shared credit sits badly with you.",
         "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you were handed the tasks that needed one person to see them through, and you built a record of carrying them over the line. You learned to put your name on your work early, because shared credit sat badly with you.",
         "domain_readings.Social": "You move in a level circle, among peers rather than patrons, and you treat friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in, and you keep the wider crowd small on purpose."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "turn_catalyst": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot.",
+        "relations": "You find your equals among brothers and sisters, peers who act like siblings and colleagues who become chosen family. They mirror you and sharpen you, and they expect from you the effort you expect from them. While things stay level between you, they stay your allies.",
+        "domain_readings.Social": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd small on purpose."
       }
     }
   },
@@ -403,6 +408,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-267)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-383)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-384)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-385)"
     }
   ]
 }

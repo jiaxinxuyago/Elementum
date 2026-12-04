@@ -273,9 +273,14 @@ const reader = (birth, hu = false) => {
   const notes = (birth, content = DOMAINS_CONTENT) => { const { chart, opts } = reader(birth); return resolveDomains(chart, resolvePositions(chart, false), content, opts).pages
     .map((p) => `${p.domain}: ${resolveDomainView(p, chart, content, opts).notes.join(' / ')}`).filter((x) => !x.endsWith(': ')).join(' | '); };
   const golden = { year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }; // aged 31
-  eq('DOM corrective golden', 'notes at 31', notes(golden), 'Career: From here your work goes where your own choices take it. | Health: From here your body follows the habits you keep. | Love: What you look for in love is already part of you, and it grows clearer with the years. | Mind: From here your mind follows the questions your life puts to you. | Growth: From here you grow through the choices you make, one year at a time.');
+  eq('DOM corrective golden', 'notes at 31', notes(golden), 'Career: From here your work moves with the rest of your life. | Health: From here your body follows the habits you keep. | Love: What you look for in love is already part of you, and it grows clearer with the years. | Mind: From here your mind follows the questions your life puts to you. | Growth: From here you grow through the choices you make, one year at a time.');
   eq('DOM corrective 1960-03-03', 'notes at 66', notes({ year: 1960, month: 3, day: 3, hour: 10, gender: 'female' }), 'Growth: From here you grow through the choices you make, one year at a time. | Love: What you look for in love holds steady through the years. | Mind: From here your mind follows the questions your life puts to you.');
   eq('DOM corrective golden', 'notes, keys missing', notes(golden, { ...DOMAINS_CONTENT, notes: {} }).split(' | ').slice(0, 1).join(''), 'Career: Nothing in your later chapters rules your work, so your decades set its course from here.');
+  // Domains final pass (2026-12-04), item 7: domain_note.ahead.Love is in the station and carried to the app. No chart reaches
+  // it today: Love is ruled by the Day branch seat alone, which is a later seat for every reader under 48, and from 48 the
+  // Love page takes love.from35 (domainsResolve.js). These pin both facts, so a change that makes the note reachable is seen.
+  eq('DOM final pass', 'ahead.Love carried', DOMAINS_CONTENT.notes?.ahead?.Love || '', 'From here your love life follows what you learn about yourself.');
+  eq('DOM final pass golden', 'Love notes at 31', notes(golden).split(' | ').filter((x) => x.startsWith('Love:')).join(''), 'Love: What you look for in love is already part of you, and it grows clearer with the years.');
 }
 { // DM-1 A step 1: below the rungs the energy page follows the amount. R = THE REMEDY, E = THE EDGE, - = held back; * = a state line shows.
   const sheet = (birth, hu) => { const { chart, m } = reader(birth, hu); const g = buildMergedModel(m, chart);

@@ -20,7 +20,7 @@
       "Mind"
     ],
     "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
-    "reading": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, still turning things over at night, and that pace costs you rest. Managers find you tiring and colleagues find you useful, and you are proud of being both.",
+    "reading": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, and you miss deadlines that a rougher version would have met. Managers find you tiring and colleagues find you useful, a double name you are proud of.",
     "teaser": "In work and study you cannot leave a flaw alone, and you earn best where people want your notes.",
     "domain_readings": {
       "Career": "Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. You aim your critique at systems more easily than at people, and the systems are the ones that thank you.",
@@ -96,6 +96,9 @@
         "domain_readings.Mind": "You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You build mastery when you take on one worthy revision at a time, and you spread yourself thin when you take on all of them at once.",
         "reading": "You spot the better version of a plan, a process or a piece of work almost at once, and the weaker version nags at you for days. An unfixed flaw weighs on you more than hard work does, and you keep improving things long after others call them finished, still thinking about them at night. Managers find you tiring and colleagues find you useful, and you are proud of being both.",
         "domain_readings.Career": "Whatever your title or course, you work as an improver. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. You aim your critique at systems more easily than at people, and the systems are the ones that thank you."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "Good enough has never felt finished to you, and at work or in class you hold every plan and process to the version it could be. You keep at it long after others have moved on, still turning things over at night, and that pace costs you rest. Managers find you tiring and colleagues find you useful, and you are proud of being both."
       }
     }
   },
@@ -340,6 +343,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 5 (DRC-147)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-365)"
     }
   ]
 }

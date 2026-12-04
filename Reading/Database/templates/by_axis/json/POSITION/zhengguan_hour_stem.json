@@ -21,19 +21,19 @@
       "Career"
     ],
     "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
-    "reading": "As you grow older you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down.",
+    "reading": "In your Late Chapter you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down.",
     "teaser": "You gain standing as you age and collect most of your honours late. You become the measure the younger people around you hold themselves to.",
     "domain_readings": {
-      "Family": "In your Late Chapter you become the one at home whose opinion settles a question, and the younger members of the family listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes.",
-      "Social": "In later life you are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood.",
-      "Career": "Later in your working life you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves."
+      "Family": "You are the one in the family whose opinion settles a question, and the others listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes.",
+      "Social": "You are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood.",
+      "Career": "At work you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves."
     },
     "life_chapter": null,
-    "relations": "In later life the young people near you, a child in the family or a junior you bring along, work quietly for your approval. It is the currency they value most from you, and its worth to them only rises with the years.",
+    "relations": "You become the approval the people after you work for, a relative starting out or a newcomer you bring along. You give it sparingly, and they value it more with every year.",
     "turn_catalyst": "You keep your good judgement to yourself and let chances to serve go by. Take on one small duty this month, the rota or the minutes, and do it properly.",
     "turn_friction": "With standards this high, you check even the youngest in the family for correctness. Let one small mistake pass this week without a word.",
     "shadow_line": "When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length.",
-    "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, though you ration them.",
+    "health_line": "You keep your appointments and your posture with the care you give a duty. Pleasures with no duty attached keep you well too, though you ration them.",
     "domain_climb": {
       "Family": {
         "headline": "Your word holds your family together.",
@@ -146,6 +146,14 @@
         "domain_readings.Family": "In your Late Chapter you become the one at home whose opinion settles a question, and the younger members of the family listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard, and you let them see you forgive your own mistakes.",
         "domain_readings.Social": "In later life you become the one your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, and you give it even when it costs you their good mood.",
         "relations": "In later life the younger people in your life, a child in the family or a junior you bring along, work quietly for your approval. It is the currency they value most from you, and its worth to them only rises with the years."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "As you grow older you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down.",
+        "relations": "In later life the young people near you, a child in the family or a junior you bring along, work quietly for your approval. It is the currency they value most from you, and its worth to them only rises with the years.",
+        "domain_readings.Family": "In your Late Chapter you become the one at home whose opinion settles a question, and the younger members of the family listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes.",
+        "domain_readings.Social": "In later life you are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood.",
+        "domain_readings.Career": "Later in your working life you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves.",
+        "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, though you ration them."
       }
     }
   },
@@ -590,6 +598,42 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-352)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-171)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-172)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-173)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-174)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-175)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-176)"
     }
   ]
 }

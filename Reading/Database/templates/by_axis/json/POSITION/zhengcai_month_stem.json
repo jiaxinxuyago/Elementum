@@ -24,7 +24,7 @@
     "teaser": "You choose steady roles with real budgets over flashier work, and you keep the value in your care safe.",
     "domain_readings": {
       "Career": "At work you are the one who checks what nobody else bothers to check. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes.",
-      "Wealth": "You build wealth along a smooth line, banking your salary and saving from each raise, while other people spike and crash. Patience rewards you and borrowed excitement costs you, so you keep to steady work and steady saving. Your line keeps rising, because for you predictability is the thing that pays."
+      "Wealth": "You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays."
     },
     "life_chapter": null,
     "relations": "At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with them. You keep close the few who notice your care, and you work hardest for them.",
@@ -106,6 +106,9 @@
         "domain_readings.Career": "At work you are the one who checks what nobody else bothers to check, and the things in your care stay straight. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes.",
         "reading": "In every place you work or study you are handed the jobs that need careful hands, the rota, the shared money or the thing that must not go wrong. Being relied on tells you that you matter, and you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says, and you rarely ask for credit.",
         "relations": "At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with them. Any trust you leave unpriced turns into furniture people stop noticing."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "domain_readings.Wealth": "You build wealth along a smooth line, banking your salary and saving from each raise, while other people spike and crash. Patience rewards you and borrowed excitement costs you, so you keep to steady work and steady saving. Your line keeps rising, because for you predictability is the thing that pays."
       }
     }
   },
@@ -398,6 +401,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-346)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-381)"
     }
   ]
 }

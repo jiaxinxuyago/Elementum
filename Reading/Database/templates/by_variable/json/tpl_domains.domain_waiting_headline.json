@@ -87,7 +87,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Career",
-          "text": "You build your working direction as you go."
+          "text": "You find your direction one job at a time."
         }
       ]
     },
@@ -97,7 +97,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Wealth",
-          "text": "Your money moves in step with your days."
+          "text": "Your spending keeps a diary of your life."
         }
       ]
     },
@@ -111,7 +111,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Family",
-          "text": "You stay close to family in your own way."
+          "text": "You stay close to family on your own terms."
         }
       ]
     },
@@ -121,7 +121,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Social",
-          "text": "Your circle grows with your life."
+          "text": "You keep a few friends through every change."
         }
       ]
     },
@@ -131,7 +131,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Health",
-          "text": "Your body tells you early when things change."
+          "text": "Your body keeps time with your week."
         }
       ]
     },
@@ -141,7 +141,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Mind",
-          "text": "Your mind follows the questions in front of you."
+          "text": "Your mind is practical before it is curious."
         }
       ]
     },
@@ -151,7 +151,7 @@
       "lines": [
         {
           "key": "domain_waiting_headline.Growth",
-          "text": "Your growth keeps pace with your life."
+          "text": "Your growth comes from what you take on."
         }
       ]
     }

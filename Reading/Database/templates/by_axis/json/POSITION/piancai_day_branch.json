@@ -21,16 +21,16 @@
       "Wealth"
     ],
     "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
-    "reading": "You want a home life with somewhere to go in it. Your appetite for new chances does not switch off when you get home, and the people closest to you end up in your plans. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. You feel this most from your mid-thirties to your late forties.",
+    "reading": "You want a home life with somewhere to go in it, and your appetite for new chances does not switch off at the front door. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. That pull is strongest in your Home Chapter, the years from your mid-thirties to your late forties.",
     "teaser": "You let new people and their plans into your private life, and they open doors you would not find alone. For you, love is also where opportunity walks in.",
     "domain_readings": {
       "Love": "In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay for someone who ranges widely, and you want them to know where home is.",
       "Social": "You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own. You set the dates and host on purpose, and your evenings work as a quiet engine that runs on invitations.",
-      "Wealth": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, until your affections and your money run together."
+      "Wealth": "Your money moves through your private life, and your windfalls come through side doors, a plan hatched on holiday or a venture begun at a kitchen table. You agree to a shared plan first and write it down later, if at all, until your affections and your money run together."
     },
     "life_chapter": null,
-    "relations": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts the people around you bring, and you check each one kindly before you rely on it.",
-    "turn_catalyst": "If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill.",
+    "relations": "A partner with reach suits you, someone with plans of their own and friends in other cities. You check each new contact kindly before you rely on it, and you keep the ones who prove themselves.",
+    "turn_catalyst": "When this side of you runs low, your private life stays closed to newcomers and goes still. Accept this month's invitations and meet who they bring.",
     "turn_friction": "You keep open house until every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans.",
     "shadow_line": "You bring your eye for openings home with you, and your charm turns into a trade that prices affection without a word said.",
     "health_line": "You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling.",
@@ -39,7 +39,7 @@
         "headline": "You fall for people who widen your life.",
         "recognition": "In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and closeness on its own soon leaves you restless. You want someone who brings the world home, and anyone who shuts it out loses you.",
         "lived": "So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them.",
-        "ahead": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who widens your life, and you give most to the one who keeps heading somewhere new with you.",
+        "ahead": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who opens doors for you, and you give most to the one who keeps heading somewhere new with you.",
         "lived_past": "From your mid-thirties to your late forties you were drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You learned in those years to tell the person from the life around them."
       },
       "Social": {
@@ -143,6 +143,13 @@
         "relations": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it.",
         "domain_climb.Love.recognition": "In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and you lose interest within months in a partner who only offers closeness. You want someone who brings the world home and grow restless with anyone who shuts it out.",
         "domain_climb.Love.ahead": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a move somewhere new. In these years you are drawn to a partner who keeps widening your life, and you give most to the one who keeps heading somewhere new with you."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "turn_catalyst": "If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill.",
+        "reading": "You want a home life with somewhere to go in it. Your appetite for new chances does not switch off when you get home, and the people closest to you end up in your plans. The cost is that love and business blur, and a quiet weekend with someone close turns into planning the next venture. You feel this most from your mid-thirties to your late forties.",
+        "relations": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts the people around you bring, and you check each one kindly before you rely on it.",
+        "domain_readings.Wealth": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, until your affections and your money run together.",
+        "domain_climb.Love.ahead": "From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a new city to explore. In these years you are drawn to a partner who widens your life, and you give most to the one who keeps heading somewhere new with you."
       }
     }
   },
@@ -596,6 +603,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-340)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-004)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-372)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-373)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-374)"
+    },
+    {
+      "field": "domain_climb.Love.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 8 (DR3-417)"
     }
   ]
 }

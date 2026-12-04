@@ -25,7 +25,7 @@
 | `domains` | Career · Growth |
 | `defline` | The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort. |
 | `reading` | Under everything you do at work and in study sits a need to own it, the skill and the result and the name on it. Depending on anyone feels like losing yourself, which is why you put your effort where nobody else can claim it. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result. |
-| `teaser` | You run on your own engine, and what you build without rescue holds. You pick the work nobody else has a hand in, and the result is plainly yours. |
+| `teaser` | You run on your own engine, and what you build without rescue holds. |
 | `domain_readings.Career` | You drive your own career and set your own standards, and you want the whole job, not a share of it. You flourish where your freedom is real and stall where it is only for show. When you weigh a job, the freedom it gives you matters more than the salary. |
 | `domain_readings.Growth` | You grow by owning your mastery outright, with skills no one can reassign and a name no one can water down. You stop improving when you go it alone past the point where you are still learning. You keep raising your ceiling whenever you pick a teacher on purpose, the way you pick a tool. |
 | `life_chapter` | *(unauthored)* |
@@ -82,3 +82,4 @@
 | `retired_2026-12-03_beta1_batch.relations` | Your best working partnerships are with colleagues and classmates who stand level with you, and they last because neither of you is junior. If your parents read your independence as distance, they misread it, because your drive is not a rejection of them. |
 | `retired_2026-12-03_beta1_batch.teaser` | You run on your own engine, and what you build without rescue holds. You settle who owns what in writing early, so the credit stays clean. |
 | `retired_2026-12-04_beta1_rescore.domain_climb.Career.lived` | You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that is yours alone, made in the jobs that gave you a free hand. |
+| `retired_2026-12-04_beta1_final.teaser` | You run on your own engine, and what you build without rescue holds. You pick the work nobody else has a hand in, and the result is plainly yours. |

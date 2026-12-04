@@ -39,7 +39,7 @@
         "id": "bijian_month_stem",
         "key": "比肩在月干",
         "canonical_name": "The Twin at the Month Gate",
-        "value": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot."
+        "value": "When you share every task, you stop trusting your own judgement at work. Make one decision this month without asking for a second opinion."
       },
       {
         "id": "bijian_month_branch",
@@ -177,7 +177,7 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, since love has first claim on it."
+        "value": "If you save your wit for strangers, the people closest to you hear only your quiet side. Bring them your best material this week."
       },
       {
         "id": "shangguan_hour_stem",
@@ -195,7 +195,7 @@
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this season, because your chances find you on the move."
+        "value": "You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this month and see who you meet on the way."
       },
       {
         "id": "piancai_year_branch",
@@ -219,7 +219,7 @@
         "id": "piancai_day_branch",
         "key": "偏财在日支",
         "canonical_name": "The Horizon inside the Day Gate",
-        "value": "If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill."
+        "value": "When this side of you runs low, your private life stays closed to newcomers and goes still. Accept this month's invitations and meet who they bring."
       },
       {
         "id": "piancai_hour_stem",
@@ -261,7 +261,7 @@
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "When you hold back on looking after money and the house, the place feels unsteady and you worry in silence. Sort out one overdue bill this week."
+        "value": "When you hold back on looking after money and upkeep, your days feel unsteady and you worry in silence. Sort out one overdue bill this week."
       },
       {
         "id": "zhengcai_hour_stem",
@@ -309,7 +309,7 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "You turn down the hard jobs your authority is ready for and leave your post empty. Answer the next call for help, since steadying others is your best work."
+        "value": "You hold back from the hard jobs, and your nerve goes unused. Take on the task nobody else wants this month."
       },
       {
         "id": "qisha_hour_branch",

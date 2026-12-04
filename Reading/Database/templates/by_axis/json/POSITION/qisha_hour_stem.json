@@ -21,19 +21,19 @@
       "Family"
     ],
     "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
-    "reading": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. Through your later years you set the pace for the younger people around you and for anyone you train, and they respect you more than they relax around you.",
+    "reading": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. You set the pace for the people you train, and they respect you more than they relax around you.",
     "teaser": "You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently.",
     "domain_readings": {
-      "Career": "In your Late Chapter you still take the hard cases, the rescue job and the crisis others step back from, still answering the midnight call. Your authority deepens under pressure instead of fading. You keep one demanding project running long after others have set theirs down, looking for the next hard test before this one ends.",
-      "Growth": "In later life you lead with the same force aimed better, used more sparingly and steered more wisely, and that refining is how you grow. You learn to win without spending soldiers. Teaching fierce young people the restraint you learned takes you furthest of all.",
-      "Family": "Through your Late Chapter you are the one in your family who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. You stay level when a plan falls apart, and you hand each person a next step."
+      "Career": "You take the hard cases, the rescue job and the crisis others step back from. Your authority grows under pressure instead of thinning. You are the one people call at midnight, and you answer with a plan before you answer with comfort.",
+      "Growth": "You grow by aiming the same force better, using it more sparingly and steering it more wisely. You learn to win without spending soldiers. Teaching fierce newcomers the restraint you learned takes you furthest of all.",
+      "Family": "You are the one in your family who holds steady, and they feel your protection more than your softness, though they lean on both. When a plan falls apart, you stay level and hand each person a next step."
     },
     "life_chapter": null,
-    "relations": "In later life your hardest words stay with the people you train longer than you meant them to. They carry your words into their own work and their own hard weeks. They remember your rare tender word long after your many instructions.",
-    "turn_catalyst": "You turn down the hard jobs your authority is ready for and leave your post empty. Answer the next call for help, since steadying others is your best work.",
+    "relations": "Your hardest words stay with the people you train longer than you meant them to, and they carry them into their own hard weeks. You find out later that your rare tender word is the one they remember.",
+    "turn_catalyst": "You hold back from the hard jobs, and your nerve goes unused. Take on the task nobody else wants this month.",
     "turn_friction": "When your authority takes over, you keep giving orders and run every meeting like a garrison. Let one decision go to someone else this month without checking it.",
     "shadow_line": "You cannot stand down once your commanding side runs too strong, managing times of peace instead of enjoying them.",
-    "health_line": "Your strength in later life is real, and you hoard tension in your body as well. You loosen up best with a small evening ritual that takes the armour off.",
+    "health_line": "Your strength is real, and you hoard tension in your body as well. A small evening ritual that takes the armour off loosens you more than a free day.",
     "domain_climb": {
       "Career": {
         "headline": "You come alive when the work gets hard.",
@@ -145,6 +145,15 @@
         "turn_catalyst": "You turn down the hard jobs your authority is ready for, and you leave your post empty. Answer the next call for help, since steadying others is your best work.",
         "shadow_line": "You cannot stand down once your commanding side runs too strong, and you manage times of peace instead of enjoying them.",
         "domain_readings.Family": "Through your Late Chapter you are the one in your family who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. When a crisis comes they call you first, because you stay calm under fire and you know what to do next."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. Through your later years you set the pace for the younger people around you and for anyone you train, and they respect you more than they relax around you.",
+        "relations": "In later life your hardest words stay with the people you train longer than you meant them to. They carry your words into their own work and their own hard weeks. They remember your rare tender word long after your many instructions.",
+        "domain_readings.Career": "In your Late Chapter you still take the hard cases, the rescue job and the crisis others step back from, still answering the midnight call. Your authority deepens under pressure instead of fading. You keep one demanding project running long after others have set theirs down, looking for the next hard test before this one ends.",
+        "turn_catalyst": "You turn down the hard jobs your authority is ready for and leave your post empty. Answer the next call for help, since steadying others is your best work.",
+        "domain_readings.Growth": "In later life you lead with the same force aimed better, used more sparingly and steered more wisely, and that refining is how you grow. You learn to win without spending soldiers. Teaching fierce young people the restraint you learned takes you furthest of all.",
+        "domain_readings.Family": "Through your Late Chapter you are the one in your family who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. You stay level when a plan falls apart, and you hand each person a next step.",
+        "health_line": "Your strength in later life is real, and you hoard tension in your body as well. You loosen up best with a small evening ritual that takes the armour off."
       }
     }
   },
@@ -565,6 +574,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-341)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-127)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-128)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-129)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-130)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-131)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-132)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-133)"
     }
   ]
 }

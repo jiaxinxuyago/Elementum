@@ -32,18 +32,18 @@
 | `family_element.appetite` | order, duty, and the structure worth answering to |
 | `family_element.notAlone` | not control alone, but everything that tests you and steadies you |
 | `ruling_domains` | Family · Social · Career |
-| `decade_lines.Family.helping.ahead` | You take a formal place in the family, the one who speaks for it and keeps its promises. You earn a standing among your relatives that holds for years to come. |
-| `decade_lines.Family.helping.lived` | You lived by order and good manners at home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them. |
-| `decade_lines.Family.heavy.lived` | You felt family duty weigh on you, with expectations that left you little say in your own life. You did what was asked of you well and earned real respect for it. |
-| `decade_lines.Family.heavy.ahead` | You shoulder more obligations at home, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone. |
-| `decade_lines.Career.helping.ahead` | You step into a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it. |
-| `decade_lines.Career.helping.lived` | You gained recognition the proper way, through good work noticed by the right people. You earned a place you could be proud of and lived up to its responsibility. |
+| `decade_lines.Family.helping.ahead` | You take a formal place in the family, the one who speaks for it and keeps its promises. Among your relatives you earn a standing that holds for years to come. |
+| `decade_lines.Family.helping.lived` | You lived by order and good manners at home, and everyone knew their place and their duties. Keeping the family's rules, you earned its respect and felt secure inside them. |
+| `decade_lines.Family.heavy.lived` | You felt family duty weigh on you, with expectations that left you little say in your own life. Doing well what was asked of you, you earned real respect for it. |
+| `decade_lines.Family.heavy.ahead` | You shoulder more obligations at home, with duties to your relatives and a family name to uphold. Faithful to them, you still guard a part of your life that belongs to you alone. |
+| `decade_lines.Career.helping.ahead` | You step into a clear role with real responsibility. Trusted with more than before, you keep that trust long after the work that earned it. |
+| `decade_lines.Career.helping.lived` | You gained recognition the proper way, through good work noticed by the right people. Proud of the place you earned, you lived up to its responsibility. |
 | `decade_lines.Career.heavy.lived` | You worked under rules and rank, and you followed procedure long after it stopped helping. Reliable to a fault, you rose to better posts later because your record spoke for you. |
-| `decade_lines.Career.heavy.ahead` | You answer to a tighter hierarchy, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself. |
-| `decade_lines.Social.helping.ahead` | You hold standing among friends, and people ask your opinion before they decide. You become the steady one they count on, a role you take seriously. |
+| `decade_lines.Career.heavy.ahead` | You answer to a tighter hierarchy, and each new duty adds to rules that are already strict. Through the work you shape yourself, you hold on and keep your good name. |
+| `decade_lines.Social.helping.ahead` | You hold standing among friends, and people ask your opinion before they decide. In time you become the steady one they count on, a role you take seriously. |
 | `decade_lines.Social.helping.lived` | You earned respect through how you carried yourself among others. Fair and dependable in their eyes, you were the one friends asked to lead. |
-| `decade_lines.Social.heavy.lived` | You let what was proper rule your social life, keeping company with people you were expected to know. You were respected and a little lonely, held up by a role that gave you standing among them. |
-| `decade_lines.Social.heavy.ahead` | You feel duty pressing on your friendships, and you go out more from obligation than for pleasure. You hold on to your good name, steadied a little more by each promise you honour. |
+| `decade_lines.Social.heavy.lived` | You let what was proper rule your social life, keeping company with people you were expected to know. Respected and a little lonely, you were held up by a role that gave you standing among them. |
+| `decade_lines.Social.heavy.ahead` | You feel duty pressing on your friendships, and you go out more from obligation than for pleasure. Steadied by each promise you honour, you hold on to your good name. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -123,3 +123,13 @@
 | `retired_2026-12-03_beta1_batch.decade_lines.Social.heavy.lived` | What was proper ruled your social life, and you kept company with people you were expected to know. You were respected and a little lonely, held up by a role that gave you standing among them. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Social.helping.lived` | Respect came to you through how you carried yourself among others. Fair and dependable in their eyes, you were the one friends asked to lead. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Family.helping.ahead` | You take a proper place in the family, as the reliable one with a role and a duty. You earn a standing among your relatives that holds for years to come. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.ahead` | You shoulder more obligations at home, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.ahead` | You step into a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.lived` | You gained recognition the proper way, through good work noticed by the right people. You earned a place you could be proud of and lived up to its responsibility. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.heavy.ahead` | You answer to a tighter hierarchy, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.helping.ahead` | You hold standing among friends, and people ask your opinion before they decide. You become the steady one they count on, a role you take seriously. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.heavy.lived` | You let what was proper rule your social life, keeping company with people you were expected to know. You were respected and a little lonely, held up by a role that gave you standing among them. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.heavy.ahead` | You feel duty pressing on your friendships, and you go out more from obligation than for pleasure. You hold on to your good name, steadied a little more by each promise you honour. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.helping.ahead` | You take a formal place in the family, the one who speaks for it and keeps its promises. You earn a standing among your relatives that holds for years to come. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.helping.lived` | You lived by order and good manners at home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.lived` | You felt family duty weigh on you, with expectations that left you little say in your own life. You did what was asked of you well and earned real respect for it. |

@@ -24,7 +24,7 @@
     "reading": "You trust what you have worked out yourself more than what you were taught, and your work and study rest on that. The real effort happens inside your head, and you look quiet from outside while people in group work take your silence for having nothing to add. Through your late teens and twenties you find your important teachers off the usual path, in books nobody assigned and mentors few others would pick.",
     "teaser": "You think best in private, on subjects few people care about. You build your study and work around that niche, and it repays you better than the mainstream would.",
     "domain_readings": {
-      "Mind": "You think things through privately and for a long time, taking ideas in from the side. When you share a conclusion it looks sudden to other people, because they did not see the months behind it. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you.",
+      "Mind": "You think things through privately and for a long time, taking ideas in from the side. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you.",
       "Growth": "Your progress goes up like a staircase, a long flat landing of quiet gathering and then a sudden step up. You look stalled on the landings beside people who climb at a steady pace, and those landings are exactly where you do the real work.",
       "Career": "Early in your working life you take the task with no manual and stay with it after others drop it. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year."
     },
@@ -118,6 +118,9 @@
       "retired_2026-12-04_beta1_rescore": {
         "domain_climb.Career.lived": "Your working life so far has run underground, in jobs that looked quiet while you were building a skill nobody asked for. You have won roles over people with better connections on the strength of something strange you knew.",
         "domain_climb.Career.lived_past": "Until your mid-thirties your working life ran underground, in jobs that looked quiet while you built a skill nobody asked for. You won roles over people with better connections on the strength of something strange you knew."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "domain_readings.Mind": "You think things through privately and for a long time, taking ideas in from the side. When you share a conclusion it looks sudden to other people, because they did not see the months behind it. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you."
       }
     }
   },
@@ -445,6 +448,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 7 (DRC-200)"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-392)"
     }
   ]
 }

@@ -38,10 +38,10 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `Career` | not written for (see to_write in the record) |   |   |   |
-| `Wealth` | written |   | `domain_unruled.Wealth` | Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does. |
+| `Wealth` | written |   | `domain_unruled.Wealth` | You handle money by the goal in front of you, a trip or a cushion or a gift, more than by any fixed rule. You enjoy a purchase you planned for weeks more than any bargain. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
 | `Family` | not written for (see to_write in the record) |   |   |   |
-| `Social` | written |   | `domain_unruled.Social` | Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come. |
-| `Health` | written |   | `domain_unruled.Health` | You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it. |
-| `Mind` | written |   | `domain_unruled.Mind` | Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself. |
-| `Growth` | written |   | `domain_unruled.Growth` | You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends. |
+| `Social` | written |   | `domain_unruled.Social` | You keep friends from separate parts of your life, the old school friend, the one from work and the one you met by chance. You see each of them in their own setting and rarely mix them. |
+| `Health` | written |   | `domain_unruled.Health` | You look after your body by feel more than by plan, eating when you are hungry and stopping when you are done. You see a hard week first in your sleep and mend it with a quiet one. |
+| `Mind` | written |   | `domain_unruled.Mind` | You learn from what is in front of you, the book a friend lends or the course work sets or the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss. |
+| `Growth` | written |   | `domain_unruled.Growth` | You grow by borrowing, a habit from one friend and a standard from someone you work with, until the mix is your own. Your way of talking shows who you have spent the most time with lately. |

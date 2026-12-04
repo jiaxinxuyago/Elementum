@@ -40,7 +40,7 @@ The rows of this family in `TEMPLATED/tpl_depth.json`, by station key. The stati
 |---|---|
 | `TEMPLATED tpl_depth · year_bond.bind.day` | You draw the people closest to you nearer this year, and the life you are building takes on a firmer shape. |
 | `TEMPLATED tpl_depth · year_bond.bind.month` | You tie yourself to a workplace or a team this year more firmly than before, by contract or by loyalty. |
-| `TEMPLATED tpl_depth · year_bond.clash.day` | You change something at home this year, an address or the way you share your days with the people closest to you. |
+| `TEMPLATED tpl_depth · year_bond.clash.day` | You change something in your private life this year, an address or the way you spend your days with the people closest to you. |
 | `TEMPLATED tpl_depth · year_bond.clash.month` | You leave a role or a team you have outgrown this year, by your own choice or by theirs. |
 | `TEMPLATED tpl_depth · year_bond.frame.day` | You make a decision about home or love this year that you have been circling for a while. |
 | `TEMPLATED tpl_depth · year_bond.frame.month` | You gather people and momentum around one idea at work this year, and it carries further than you planned. |

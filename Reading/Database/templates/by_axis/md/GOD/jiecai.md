@@ -33,17 +33,17 @@
 | `family_element.notAlone` | not pride alone, but the self the other four energies turn around |
 | `ruling_domains` | Wealth · Social · Career |
 | `decade_lines.Wealth.helping.lived` | You handled money more sharply in a contest, going after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth. |
-| `decade_lines.Wealth.helping.ahead` | You do well with shared money, because the contest with others keeps you sharp. You earn more with people at your side than alone and keep a fair cut of what you win together. |
-| `decade_lines.Wealth.heavy.lived` | You spent money on friends, through loans to them or the cost of keeping up with them. You learned what generosity costs and stayed afloat on work you could do on your own. |
-| `decade_lines.Wealth.heavy.ahead` | You lend, cover shared costs and do favours with your money, and not all of it comes back. You keep enough by setting your own share aside first and spending less on proving yourself. |
+| `decade_lines.Wealth.helping.ahead` | You do well with shared money, because the contest with others keeps you sharp. Alongside others, you earn more than alone and keep a fair cut of what you win together. |
+| `decade_lines.Wealth.heavy.lived` | You spent money on friends, through loans to them or the cost of keeping up with them. Learning what generosity costs, you stayed afloat on work you could do on your own. |
+| `decade_lines.Wealth.heavy.ahead` | You lend, cover shared costs and do favours with your money, and not all of it comes back. Setting your own share aside first, you keep enough and spend less on proving yourself. |
 | `decade_lines.Social.helping.lived` | You filled your life with lively company, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square. |
-| `decade_lines.Social.helping.ahead` | You turn rivalry into friendship, and the people who compete with you end up on your side. You keep your friendships busy and fair, sharing every win and taking every loss well. |
-| `decade_lines.Social.heavy.lived` | You mixed friendship with contest, and you watched credit you had earned go to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival. |
-| `decade_lines.Social.heavy.ahead` | You start comparing yourself with your friends, noticing who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize. |
-| `decade_lines.Career.helping.lived` | You treated work as a contest and did best when someone else wanted the same result. You were sharpest racing a rival, and that drive carried you further than skill alone. |
-| `decade_lines.Career.helping.ahead` | You do your strongest work in joint efforts, inside a group with something to win. You compete hard, share credit fairly and keep the backing of the people beside you. |
+| `decade_lines.Social.helping.ahead` | You turn rivalry into friendship, and the people who compete with you end up on your side. Sharing every win and taking every loss well, you keep your friendships busy and fair. |
+| `decade_lines.Social.heavy.lived` | You mixed friendship with contest, and you watched credit you had earned go to friends who claimed it first. In answer you competed in the open and learned to tell an ally from a rival. |
+| `decade_lines.Social.heavy.ahead` | You start comparing yourself with your friends, noticing who earns more and who wins more. Giving a share freely, you bring friends back and come to value a fair split over the prize. |
+| `decade_lines.Career.helping.lived` | You treated work as a contest and did best when someone else wanted the same result. Racing a rival, you were at your sharpest, and that drive carried you further than skill alone. |
+| `decade_lines.Career.helping.ahead` | You do your strongest work in joint efforts, inside a group with something to win. Competing hard and sharing credit fairly, you keep the backing of the people beside you. |
 | `decade_lines.Career.heavy.lived` | You saw others claim credit for your work, and the reward kept going to people who pushed harder. What you kept from the contest was a skill nobody else could claim, built on your own effort. |
-| `decade_lines.Career.heavy.ahead` | You lose energy to rivalry over shared work, and a joint effort takes more from you than it pays. You make your mark with work that is plainly yours, done where the people who matter see it. |
+| `decade_lines.Career.heavy.ahead` | You lose energy to rivalry over shared work, and a joint effort takes more from you than it pays. With work that is plainly yours, you make your mark where the people who matter see it. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -124,3 +124,12 @@
 | `retired_2026-12-03_beta1_batch.decade_lines.Social.heavy.lived` | Friendship and contest mixed, and credit you had earned kept going to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Wealth.heavy.ahead` | You have people reaching for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Wealth.helping.lived` | Contest sharpened the way you handled money, and you went after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth. |
+| `retired_2026-12-04_beta1_final.decade_lines.Wealth.helping.ahead` | You do well with shared money, because the contest with others keeps you sharp. You earn more with people at your side than alone and keep a fair cut of what you win together. |
+| `retired_2026-12-04_beta1_final.decade_lines.Wealth.heavy.lived` | You spent money on friends, through loans to them or the cost of keeping up with them. You learned what generosity costs and stayed afloat on work you could do on your own. |
+| `retired_2026-12-04_beta1_final.decade_lines.Wealth.heavy.ahead` | You lend, cover shared costs and do favours with your money, and not all of it comes back. You keep enough by setting your own share aside first and spending less on proving yourself. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.helping.ahead` | You turn rivalry into friendship, and the people who compete with you end up on your side. You keep your friendships busy and fair, sharing every win and taking every loss well. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.heavy.lived` | You mixed friendship with contest, and you watched credit you had earned go to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival. |
+| `retired_2026-12-04_beta1_final.decade_lines.Social.heavy.ahead` | You start comparing yourself with your friends, noticing who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.lived` | You treated work as a contest and did best when someone else wanted the same result. You were sharpest racing a rival, and that drive carried you further than skill alone. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.helping.ahead` | You do your strongest work in joint efforts, inside a group with something to win. You compete hard, share credit fairly and keep the backing of the people beside you. |
+| `retired_2026-12-04_beta1_final.decade_lines.Career.heavy.ahead` | You lose energy to rivalry over shared work, and a joint effort takes more from you than it pays. You make your mark with work that is plainly yours, done where the people who matter see it. |

@@ -20,18 +20,18 @@
       "Growth"
     ],
     "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
-    "reading": "In later life you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep.",
+    "reading": "In your Late Chapter you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep.",
     "teaser": "You keep a wide door open in later life, and you say yes to late ventures and late windfalls.",
     "domain_readings": {
-      "Wealth": "You find money through side doors in your Late Chapter, in new ventures and chances nobody else took. You let it go almost as freely as it arrives, and you count the trying as part of the return. You keep a small share fixed and let the rest move, because money that sits still bores you.",
-      "Growth": "You keep growing in later life by moving into fields you know nothing about yet. In each stage of your Late Chapter you take up something unfamiliar, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it."
+      "Wealth": "You find money through side doors, in new ventures and chances nobody else took. You let it go almost as freely as it arrives and count the trying as part of the return. A small share stays fixed while the rest moves, because money that sits still bores you.",
+      "Growth": "You grow by moving into fields you know nothing about yet, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it."
     },
     "life_chapter": null,
-    "relations": "From your late forties on you gather young and venturesome people around you, the promising ones you mentor and friends a generation younger. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts.",
+    "relations": "You gather venturesome people around you, the promising ones you mentor and friends who are just starting out. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts.",
     "turn_catalyst": "You keep putting off new ventures, and your world narrows even though your reach has not. Start one this month, small enough to enjoy.",
     "turn_friction": "If you fund every prospect and take every trip, your openness starts to leak money. Settle your own accounts first, then wander as freely as you like.",
     "shadow_line": "You chase the next opening so hard that you keep moving and set no date for landing anywhere.",
-    "health_line": "Your energy in later life feeds on new places, young voices and plans on the calendar. The one thing you need to dodge is a long spell of sitting still.",
+    "health_line": "Your energy feeds on new places, new voices and plans on the calendar. A long spell of sitting still drains you faster than any trip.",
     "domain_climb": {
       "Wealth": {
         "headline": "Your money comes in through side doors.",
@@ -108,6 +108,13 @@
       },
       "retired_2026-12-04_beta1_rescore": {
         "reading": "In later life you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. The cost is that the people coming up behind you get more of your time and money than you planned. You care more about what you start than about what you keep."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "In later life you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep.",
+        "relations": "From your late forties on you gather young and venturesome people around you, the promising ones you mentor and friends a generation younger. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts.",
+        "domain_readings.Wealth": "You find money through side doors in your Late Chapter, in new ventures and chances nobody else took. You let it go almost as freely as it arrives, and you count the trying as part of the return. You keep a small share fixed and let the rest move, because money that sits still bores you.",
+        "domain_readings.Growth": "You keep growing in later life by moving into fields you know nothing about yet. In each stage of your Late Chapter you take up something unfamiliar, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it.",
+        "health_line": "Your energy in later life feeds on new places, young voices and plans on the calendar. The one thing you need to dodge is a long spell of sitting still."
       }
     }
   },
@@ -382,6 +389,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 2 (DRC-087)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-105)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-106)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-107)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-108)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-109)"
     }
   ]
 }

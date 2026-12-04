@@ -32,18 +32,18 @@
 | `family_element.appetite` | learning, care, and the roots that steady you |
 | `family_element.notAlone` | not comfort alone, but everything that feeds and restores you |
 | `ruling_domains` | Family · Mind · Health |
-| `decade_lines.Family.heavy.lived` | You were sheltered by your family more than you needed, and the care came with expectations attached. You kept the peace by doing as you were asked, holding on to one thing you chose for yourself. |
-| `decade_lines.Family.heavy.ahead` | You accept family care that comes with conditions, and help arrives with a say in your choices. You hold steady by keeping a way of your own without a quarrel, and the closeness survives the distance you need. |
+| `decade_lines.Family.heavy.lived` | You were sheltered by your family more than you needed, and the care came with expectations attached. Doing as you were asked, you kept the peace and held on to one thing you chose for yourself. |
+| `decade_lines.Family.heavy.ahead` | You accept family care that comes with conditions, and help arrives with a say in your choices. Keeping a way of your own without a quarrel, you hold steady, and the closeness survives the distance you need. |
 | `decade_lines.Family.helping.lived` | You had care and support all around you, from family who put your needs first and stepped in at the earliest sign of trouble. Feeling protected, you found the confidence to take on more than before. |
-| `decade_lines.Family.helping.ahead` | You are given advice, practical help and a place where you are always expected. You receive more care than you looked for and return it in kind to the people who gave it. |
-| `decade_lines.Health.heavy.lived` | You let other people set your pace and rested only when someone insisted. You were carried by their care, and learned in time to give yourself the same without being asked. |
-| `decade_lines.Health.heavy.ahead` | You grow dull on too much rest, and sheltered days leave you flat. You find your energy again whenever someone needs looking after, because caring for them gets you up early and moving. |
-| `decade_lines.Health.helping.lived` | You stayed well under good care, with someone close who noticed when you were tired. You recovered quickly from strain and felt safe in your body. |
-| `decade_lines.Health.helping.ahead` | You draw strength from support and good rest, and strain lifts quickly. You sleep soundly, with an energy that holds because you let yourself be looked after. |
-| `decade_lines.Mind.helping.lived` | You took well to steady study, and people who knew more than you gave your learning firm ground. You absorbed knowledge patiently and laid down much of what you know best. |
-| `decade_lines.Mind.helping.ahead` | You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past. |
-| `decade_lines.Mind.heavy.lived` | You sheltered inside what you already knew, and new ideas felt like a threat to it. You read and studied more than you acted, kept going by the depth of what you had learned. |
-| `decade_lines.Mind.heavy.ahead` | You grow cautious in your thinking, and you read about things far more than you try them. You trust your own ideas again once teaching puts them to work in someone else. |
+| `decade_lines.Family.helping.ahead` | You are given advice, practical help and a place where you are always expected. Given more care than you looked for, you return it in kind to the people who gave it. |
+| `decade_lines.Health.heavy.lived` | You let other people set your pace and rested only when someone insisted. Carried by their care, you learned in time to give yourself the same without being asked. |
+| `decade_lines.Health.heavy.ahead` | You grow dull on too much rest, and sheltered days leave you flat. Whenever someone needs looking after, you find your energy again, because caring for them gets you up early and moving. |
+| `decade_lines.Health.helping.lived` | You stayed well under good care, with someone close who noticed when you were tired. Quick to recover from strain, you felt safe in your body. |
+| `decade_lines.Health.helping.ahead` | You draw strength from support and good rest, and strain lifts quickly. Letting yourself be looked after, you sleep soundly and your energy holds. |
+| `decade_lines.Mind.helping.lived` | You took well to steady study, and people who knew more than you gave your learning firm ground. Patiently absorbing what you were taught, you laid down much of what you know best. |
+| `decade_lines.Mind.helping.ahead` | You learn easily, from books, good guides or a course taken at your own pace. More calmly and more deeply, you think your way into things you once rushed past. |
+| `decade_lines.Mind.heavy.lived` | You sheltered inside what you already knew, and new ideas felt like a threat to it. Reading and studying more than you acted, you were kept going by the depth of what you had learned. |
+| `decade_lines.Mind.heavy.ahead` | You grow cautious in your thinking, and you read about things far more than you try them. Teaching them to someone else, you come to trust your own ideas again. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -121,3 +121,14 @@
 | `retired_2026-12-03_beta1_batch.decade_lines.Family.heavy.lived` | Your family sheltered you more than you needed, and the care came with expectations attached. You kept the peace by doing as you were asked, holding on to one thing you chose for yourself. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Family.helping.ahead` | Family support reaches you as advice, practical help and a home base to come back to. You receive more care than you expected and return it in kind to the people who gave it. |
 | `retired_2026-12-03_beta1_batch.decade_lines.Health.heavy.lived` | Other people set your pace, and you rested only when someone insisted. You were carried by their care, and learned in time to give yourself the same without being asked. |
+| `retired_2026-12-04_beta1_final.decade_lines.Health.heavy.lived` | You let other people set your pace and rested only when someone insisted. You were carried by their care, and learned in time to give yourself the same without being asked. |
+| `retired_2026-12-04_beta1_final.decade_lines.Health.heavy.ahead` | You grow dull on too much rest, and sheltered days leave you flat. You find your energy again whenever someone needs looking after, because caring for them gets you up early and moving. |
+| `retired_2026-12-04_beta1_final.decade_lines.Health.helping.lived` | You stayed well under good care, with someone close who noticed when you were tired. You recovered quickly from strain and felt safe in your body. |
+| `retired_2026-12-04_beta1_final.decade_lines.Health.helping.ahead` | You draw strength from support and good rest, and strain lifts quickly. You sleep soundly, with an energy that holds because you let yourself be looked after. |
+| `retired_2026-12-04_beta1_final.decade_lines.Mind.helping.lived` | You took well to steady study, and people who knew more than you gave your learning firm ground. You absorbed knowledge patiently and laid down much of what you know best. |
+| `retired_2026-12-04_beta1_final.decade_lines.Mind.helping.ahead` | You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past. |
+| `retired_2026-12-04_beta1_final.decade_lines.Mind.heavy.lived` | You sheltered inside what you already knew, and new ideas felt like a threat to it. You read and studied more than you acted, kept going by the depth of what you had learned. |
+| `retired_2026-12-04_beta1_final.decade_lines.Mind.heavy.ahead` | You grow cautious in your thinking, and you read about things far more than you try them. You trust your own ideas again once teaching puts them to work in someone else. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.lived` | You were sheltered by your family more than you needed, and the care came with expectations attached. You kept the peace by doing as you were asked, holding on to one thing you chose for yourself. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.heavy.ahead` | You accept family care that comes with conditions, and help arrives with a say in your choices. You hold steady by keeping a way of your own without a quarrel, and the closeness survives the distance you need. |
+| `retired_2026-12-04_beta1_final.decade_lines.Family.helping.ahead` | You are given advice, practical help and a place where you are always expected. You receive more care than you looked for and return it in kind to the people who gave it. |

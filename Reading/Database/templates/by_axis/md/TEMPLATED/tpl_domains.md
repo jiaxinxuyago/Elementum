@@ -17,9 +17,9 @@
 | Variable | Value |
 |---|---|
 | `domain_gaps.Wealth.month` | Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on. |
-| `domain_gaps.Wealth.day` | From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches. |
+| `domain_gaps.Wealth.day` | From your mid-thirties you shape your money around a life of your own, deciding for yourself how far it stretches. |
 | `domain_gaps.Wealth.hour` | In your Late Chapter, you measure money by what it lets you do this year, the bills met and a good week shared with the people after you. |
-| `domain_gaps.Family.month` | From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others. |
+| `domain_gaps.Family.month` | From sixteen you carry the ways you grew up with into how you deal with your own relatives, keeping some and quietly dropping others. |
 | `domain_gaps.Family.day` | From your mid-thirties you run family life on the habits your earlier years built, bringing them into whatever home you make. |
 | `domain_gaps.Family.hour` | In your Late Chapter, you meet your family through the younger ones in it and gather close the people who matter most to you. |
 | `domain_gaps.Health.month` | From sixteen you run your body on the reserve your childhood gave you, because work and study come first. |
@@ -32,42 +32,43 @@
 | `domain_gaps.Social.day` | From your mid-thirties you see your friends by plan more than by chance, guarding the evenings you set aside for them. |
 | `domain_gaps.Social.hour` | In your Late Chapter, you keep company with the younger ones around you and the friends who have lasted, adding new faces as your life changes. |
 | `domain_gaps.Mind.month` | Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions. |
-| `domain_gaps.Mind.day` | From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn. |
+| `domain_gaps.Mind.day` | From your mid-thirties you put your mind to the work and the life in front of you, and you study whatever those two ask of you. |
 | `domain_gaps.Mind.hour` | In your Late Chapter, you turn your curiosity to practical things and to the people after you, following whatever holds your attention that year. |
 | `domain_gaps.Growth.month` | Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach. |
-| `domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets. |
+| `domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, its work and its people, changing at the pace that life sets. |
 | `domain_gaps.Growth.hour` | In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you. |
-| `domain_unruled.Health` | You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it. |
-| `domain_unruled.Wealth` | Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does. |
-| `domain_unruled.Mind` | Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself. |
-| `domain_unruled.Growth` | You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends. |
-| `domain_unruled.Social` | Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come. |
-| `domain_unruled_headline.Wealth` | Your money rises and falls with the years. |
-| `domain_unruled_headline.Health` | Your body keeps its own calendar. |
-| `domain_unruled_headline.Mind` | Your thinking changes colour with the years. |
-| `domain_unruled_headline.Growth` | Your growth keeps its own time. |
-| `domain_unruled_headline.Social` | Your friendships come in seasons. |
-| `domain_waiting.Wealth` | You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it. |
-| `domain_waiting.Health` | You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it. |
-| `domain_waiting.Career` | You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time. |
-| `domain_waiting.Family` | You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course. |
-| `domain_waiting.Social` | You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change. |
-| `domain_waiting.Mind` | You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed. |
-| `domain_waiting.Growth` | You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years. |
-| `domain_waiting_headline.Wealth` | Your money moves in step with your days. |
-| `domain_waiting_headline.Health` | Your body tells you early when things change. |
-| `domain_waiting_headline.Career` | You build your working direction as you go. |
-| `domain_waiting_headline.Family` | You stay close to family in your own way. |
-| `domain_waiting_headline.Social` | Your circle grows with your life. |
-| `domain_waiting_headline.Mind` | Your mind follows the questions in front of you. |
-| `domain_waiting_headline.Growth` | Your growth keeps pace with your life. |
+| `domain_unruled.Health` | You look after your body by feel more than by plan, eating when you are hungry and stopping when you are done. You see a hard week first in your sleep and mend it with a quiet one. |
+| `domain_unruled.Wealth` | You handle money by the goal in front of you, a trip or a cushion or a gift, more than by any fixed rule. You enjoy a purchase you planned for weeks more than any bargain. |
+| `domain_unruled.Mind` | You learn from what is in front of you, the book a friend lends or the course work sets or the question that keeps you up. You follow a subject as far as your days allow and pick up the next without fuss. |
+| `domain_unruled.Growth` | You grow by borrowing, a habit from one friend and a standard from someone you work with, until the mix is your own. Your way of talking shows who you have spent the most time with lately. |
+| `domain_unruled.Social` | You keep friends from separate parts of your life, the old school friend, the one from work and the one you met by chance. You see each of them in their own setting and rarely mix them. |
+| `domain_unruled_headline.Wealth` | Your money follows your goals. |
+| `domain_unruled_headline.Health` | Your body runs on feel more than plans. |
+| `domain_unruled_headline.Mind` | Your mind goes where your days point it. |
+| `domain_unruled_headline.Growth` | You grow through the company you keep. |
+| `domain_unruled_headline.Social` | Your friends come from many corners. |
+| `domain_waiting.Wealth` | Your money follows your week, the rent and the round of drinks and the thing you saved three months for. What you spend on says more about this stretch of your life than any plan you have written down. |
+| `domain_waiting.Health` | You run your body on the rhythm of your week, sleeping deeply when it is calm and lightly when it is not. You feel a late night by the next afternoon and an early one by the next morning. |
+| `domain_waiting.Career` | You take the job in front of you and learn from it what you want next, a skill you liked or a kind of boss you never want again. You let each role point the next one in a better direction. |
+| `domain_waiting.Family` | You keep up with your family on the terms your week allows, the birthday you never miss and the visit you keep moving. You stay close by choice more than by habit. |
+| `domain_waiting.Social` | You make friends through whatever fills your days, the course, the job or the team. You keep the two or three who would answer your call at midnight. |
+| `domain_waiting.Mind` | You learn what the week in front of you needs, a new tool at work or the answer to a friend's question. You drop each subject without regret once it has done its job. |
+| `domain_waiting.Growth` | You change through what your days ask of you, a harder job or a move or a friend who expects more. You measure yourself against who you were a year ago and against nobody else. |
+| `domain_waiting_headline.Wealth` | Your spending keeps a diary of your life. |
+| `domain_waiting_headline.Health` | Your body keeps time with your week. |
+| `domain_waiting_headline.Career` | You find your direction one job at a time. |
+| `domain_waiting_headline.Family` | You stay close to family on your own terms. |
+| `domain_waiting_headline.Social` | You keep a few friends through every change. |
+| `domain_waiting_headline.Mind` | Your mind is practical before it is curious. |
+| `domain_waiting_headline.Growth` | Your growth comes from what you take on. |
 | `domain_note.ahead.Wealth` | From here your money follows the life you are living, and you shape it with the choices you make. |
 | `domain_note.ahead.Family` | From here you shape your family ties by how you show up for them. |
-| `domain_note.ahead.Career` | From here your work goes where your own choices take it. |
+| `domain_note.ahead.Career` | From here your work moves with the rest of your life. |
 | `domain_note.ahead.Social` | From here your circle follows the life you lead. |
 | `domain_note.ahead.Mind` | From here your mind follows the questions your life puts to you. |
 | `domain_note.ahead.Growth` | From here you grow through the choices you make, one year at a time. |
 | `domain_note.ahead.Health` | From here your body follows the habits you keep. |
+| `domain_note.ahead.Love` | From here your love life follows what you learn about yourself. |
 | `domain_note.love.before35` | What you look for in love is already part of you, and it grows clearer with the years. |
 | `domain_note.love.from35` | What you look for in love holds steady through the years. |
 
@@ -178,3 +179,32 @@
 | `retired_2026-12-04_beta1_rescore.domain_gaps.Mind.hour` | In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention. |
 | `retired_2026-12-04_beta1_rescore.domain_gaps.Social.hour` | In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle. |
 | `retired_2026-12-04_beta1_rescore.domain_gaps.Social.month` | Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free. |
+| `retired_2026-12-04_beta1_final.domain_gaps.Wealth.day` | From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches. |
+| `retired_2026-12-04_beta1_final.domain_gaps.Family.month` | From sixteen you take the family ways you grew up with into how you deal with your parents and siblings, keeping some and quietly dropping others. |
+| `retired_2026-12-04_beta1_final.domain_gaps.Mind.day` | From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn. |
+| `retired_2026-12-04_beta1_final.domain_gaps.Growth.day` | From your mid-thirties you grow through the life you already have, the work and the home, changing at the pace that life sets. |
+| `retired_2026-12-04_beta1_final.domain_waiting.Wealth` | You earn and spend in step with the life you are living, and your habits with money change when your days do. You notice a new pattern in your spending before you have a word for it. |
+| `retired_2026-12-04_beta1_final.domain_waiting_headline.Wealth` | Your money moves in step with your days. |
+| `retired_2026-12-04_beta1_final.domain_waiting.Health` | You take your strength from the life you are living, and you read your energy one season at a time. You notice a change in your sleep or your appetite before anyone mentions it. |
+| `retired_2026-12-04_beta1_final.domain_waiting_headline.Health` | Your body tells you early when things change. |
+| `retired_2026-12-04_beta1_final.domain_waiting.Career` | You take the work in front of you as it comes, and you learn from each job what you want from the next. You keep your options open and build a direction one stretch of years at a time. |
+| `retired_2026-12-04_beta1_final.domain_waiting_headline.Career` | You build your working direction as you go. |
+| `retired_2026-12-04_beta1_final.domain_waiting.Family` | You show up for your family in the ways your life allows, closer in some years and freer in others. You keep the ties that matter warm without letting them set your course. |
+| `retired_2026-12-04_beta1_final.domain_waiting_headline.Family` | You stay close to family in your own way. |
+| `retired_2026-12-04_beta1_final.domain_waiting.Social` | You make friends through whatever fills your days, adding to your circle as your life changes. You know which few of those friends stay through every change. |
+| `retired_2026-12-04_beta1_final.domain_waiting_headline.Social` | Your circle grows with your life. |
+| `retired_2026-12-04_beta1_final.domain_waiting.Mind` | You follow the questions your present life raises, one subject at a time. What you read changes before you notice that you have changed. |
+| `retired_2026-12-04_beta1_final.domain_waiting_headline.Mind` | Your mind follows the questions in front of you. |
+| `retired_2026-12-04_beta1_final.domain_waiting.Growth` | You grow in step with the life you are living, changing when it asks you to. You notice how far you have come only when you look back a few years. |
+| `retired_2026-12-04_beta1_final.domain_waiting_headline.Growth` | Your growth keeps pace with your life. |
+| `retired_2026-12-04_beta1_final.domain_unruled.Health` | You feel the years in your body sooner than most people do. You notice the change in your sleep and your energy first and adjust before anyone else sees it. |
+| `retired_2026-12-04_beta1_final.domain_unruled_headline.Health` | Your body keeps its own calendar. |
+| `retired_2026-12-04_beta1_final.domain_unruled.Wealth` | Your income has good years and lean ones, and you trust one good year less than most people do. You read the turn before anyone around you does. |
+| `retired_2026-12-04_beta1_final.domain_unruled_headline.Wealth` | Your money rises and falls with the years. |
+| `retired_2026-12-04_beta1_final.domain_unruled.Mind` | Your thinking takes its colour from the years you are in, studious in some and restless or practical in others. You notice the change in what you read before you notice it in yourself. |
+| `retired_2026-12-04_beta1_final.domain_unruled_headline.Mind` | Your thinking changes colour with the years. |
+| `retired_2026-12-04_beta1_final.domain_unruled.Growth` | You grow at your own pace, fast in some years and still in others. You see which kind of year it was only once it ends. |
+| `retired_2026-12-04_beta1_final.domain_unruled_headline.Growth` | Your growth keeps its own time. |
+| `retired_2026-12-04_beta1_final.domain_unruled.Social` | Your friendships follow no fixed pattern, and your circle widens and thins with the life you lead. You take the crowded years and the quiet ones as they come. |
+| `retired_2026-12-04_beta1_final.domain_unruled_headline.Social` | Your friendships come in seasons. |
+| `retired_2026-12-04_beta1_final.domain_note.ahead.Career` | From here your work goes where your own choices take it. |

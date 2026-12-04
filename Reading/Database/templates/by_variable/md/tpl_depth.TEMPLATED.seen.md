@@ -35,4 +35,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_depth.js
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `one` | written | `close` | `TEMPLATED tpl_depth · seen.close` | You save what sits inside for the few people who know you best. |
+| `one` | written | `close` | `TEMPLATED tpl_depth · seen.close` | What sits inside you save for the few people who know you best. |

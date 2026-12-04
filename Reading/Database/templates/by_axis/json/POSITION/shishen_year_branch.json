@@ -27,11 +27,11 @@
       "Health": "You have a friendly constitution and digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget."
     },
     "life_chapter": null,
-    "relations": "The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others. Hosting is how you thank them, though they never asked for thanks.",
+    "relations": "The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others, and the people you feed taste where you come from.",
     "turn_catalyst": "If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first.",
     "turn_friction": "You slide into indulgence once ease takes over, reaching for comfort past what does you good. Keep your pleasures, and spend the quiet days between them making something.",
     "shadow_line": "You drift when ease runs too strong, using small comforts to dull yourself until whole seasons pass without a plan.",
-    "health_line": "You carry strain in your appetite, eating too little or too much when a week goes wrong. A full night’s sleep puts you right faster than anything else does.",
+    "health_line": "A hard week shows first in your appetite, and your meals stop keeping their hours. A full night's sleep puts you right faster than anything else does.",
     "domain_climb": {
       "Family": {
         "headline": "Fed well as a child, you now feed everyone else.",
@@ -100,6 +100,10 @@
         "domain_readings.Family": "The family you grew up in carried a sweetness, because someone in its older generations cared for others generously. You feel that care now as an instinct for kinship, and you gather relatives the way a hearth gathers chairs. You are the one who keeps the family rituals going, from birthdays to the long holiday visits.",
         "reading": "Ease came to you early, before you had to earn it, and you trust simple pleasures and take them without apology. Whatever else your first home held, you took a store of warmth from the people who raised you and drew on it in every hard season since. You feel the cost when a task offers no comfort at all, and you put such work off longer than you mean to.",
         "domain_readings.Health": "You have a friendly constitution, and you digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You follow a full weekend with a few lighter days when you remember to, and you feel the weeks you forget."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "health_line": "You carry strain in your appetite, eating too little or too much when a week goes wrong. A full night’s sleep puts you right faster than anything else does.",
+        "relations": "The older people who raised you showed love through the table, and their sayings come back to you when you cook. You carry their recipes into every meal you make for others. Hosting is how you thank them, though they never asked for thanks."
       }
     }
   },
@@ -363,6 +367,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-299)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-363)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-379)"
     }
   ]
 }

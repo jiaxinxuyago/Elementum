@@ -32,6 +32,10 @@
 //   rule 9 a seat card has at most three ", and you" (the defline excepted) and a field at most one
 //   DOM-3  (re-score rule 4) a domain paragraph never closes on measure.py's wider best-when shape ("you do best", "at
 //          your best", "stay well", "last longest when" …)
+// Added 2026-12-04 with the Domains final pass (the corrective pass after the second re-score, owner option A, 2026-12-01):
+//   item 2 on an Hour seat card the era is named (ERA, the phrases DOM-1 already recognises) in at most two of the gated
+//          fields (the defline is not gated here), so the other fields are true at any age from 18; and no Hour seat field
+//          holds "this year"
 // ===================================================================
 import fs from 'node:fs';
 import path from 'node:path';
@@ -130,6 +134,7 @@ for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json')).sort()) {
       const ab = t.match(AGE_BOUND); if (ab && !era) F(`an Hour-seat field with "${ab[0]}" and no era in its first sentence (DOM-1)`);
       const lh = ['turn_catalyst', 'turn_friction'].includes(u.kind) && t.match(LONG_HORIZON); if (lh) F(`an Hour turn line asks for more than this month (DOM-1) "${lh[0]}"`);
       const af = t.match(AFFAIRS); if (af) F(`settling for a time after, "${af[0]}" (DOM-2)`);
+      if (/\bthis year\b/i.test(t)) F('"this year" in an Hour seat field (final pass, item 2)');
     }
     if (u.kind === 'reading' && s.some((x) => BECAUSE_OPEN.test(x))) F('a sentence of a seat reading opens on Because or Since (P-4)');
     if (u.kind === 'domain_readings' && bestWhen(s[s.length - 1] || '')) F('a domain paragraph closes on a best-when sentence (DOM-3)');
@@ -143,6 +148,8 @@ for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json')).sort()) {
   if (bw.length > 1) card(`${bw.length} best-when sentences on one card (${bw.join(', ')}; at most one, DOM-3)`);
   const jn = units.reduce((a, u) => a + ((u.text || '').match(JOINT) || []).length, 0);
   if (jn > 3) card(`${jn} ", and you" on one card (at most three, re-score rule 9)`);
+  // final pass, item 2: the era is named in at most two fields of an Hour card
+  if (seat.includes('_hour_')) { const ef = units.filter((u) => ERA.test(u.text || '')).map((u) => u.key.split(' · ')[1]); if (ef.length > 2) card(`the era named in ${ef.length} fields of an Hour card (${ef.join(', ')}; at most two, final pass item 2)`); }
   const wo = units.filter((u) => ['shadow_line', 'turn_catalyst', 'turn_friction'].includes(u.kind) && WHEN_OPEN.test((u.text || '').trim())).map((u) => u.kind);
   if (wo.length > 1) card(`${wo.length} of the shadow and the two turn lines open on When, If or Once (${wo.join(', ')}; at most one, P-4)`);
   for (let i = 0; i < units.length; i++) for (let j = i + 1; j < units.length; j++) {

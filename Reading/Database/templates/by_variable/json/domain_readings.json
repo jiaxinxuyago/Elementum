@@ -47,7 +47,7 @@
         "canonical_name": "The Twin at the Month Gate",
         "value": {
           "Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. On a project run by committee you lose interest within weeks and start looking for the exit.",
-          "Social": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd small on purpose."
+          "Social": "Outside work you keep a small circle you chose yourself. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in and keep the wider crowd at a friendly distance."
         }
       },
       {
@@ -64,8 +64,8 @@
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
         "value": {
-          "Love": "A love built on leaning does not hold you, and you step back from anyone who needs you to make every call. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest.",
-          "Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. When you have a partner, you treat other couples as allies rather than an audience. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you."
+          "Love": "In love you want someone who meets you at your own height. You trust a person more once they have told you no and held to it. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest.",
+          "Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you."
         }
       },
       {
@@ -73,8 +73,8 @@
         "key": "比肩在时干",
         "canonical_name": "The Twin at the Hour Gate",
         "value": {
-          "Growth": "You do not retire from growing, and through your Late Chapter you learn new skills and raise your standards with no one watching. You keep an apprenticeship going in some form, as the teacher or as the learner. In those years you grow more fully into who you are.",
-          "Family": "In your Late Chapter you are the one in your family who needs little and misses little. They see your strength every day and hear it from you far less. You steady them by what you show, and you comfort them on the days you say it out loud."
+          "Growth": "You keep learning new skills and raising your standards with no one watching. Some apprenticeship is always running in your life, with you as the teacher or the learner. Each skill you add makes you more fully yourself.",
+          "Family": "In your family you sort out your own problems before anyone hears of them, and the others learn to do the same by watching you. You steady them by what you do more than by what you say."
         }
       },
       {
@@ -82,8 +82,8 @@
         "key": "比肩在时支",
         "canonical_name": "The Twin inside the Hour Gate",
         "value": {
-          "Family": "In later life anyone who meets you level becomes kin to you, whatever the family tree says. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers and enjoy being argued with as an equal.",
-          "Growth": "You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving."
+          "Family": "You treat anyone who meets you level as kin, whatever the family tree says. At your table you put respect ahead of ceremony. You would rather the people after you argue with you as an equal than defer to you.",
+          "Growth": "You keep growing through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving."
         }
       },
       {
@@ -92,7 +92,7 @@
         "canonical_name": "The Rival at the Year Gate",
         "value": {
           "Wealth": "When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round and to back their plans before your own. Splitting fairly still matters more to you than keeping more, and you speak up first when a shared bill arrives.",
-          "Social": "You draw people quickly, warmly and in numbers. You win a crowd of allies with only a handful who hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches."
+          "Social": "You draw people quickly, warmly and in numbers. You win a crowd of allies, and only a handful of them hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches."
         }
       },
       {
@@ -100,7 +100,7 @@
         "key": "劫财在年支",
         "canonical_name": "The Rival inside the Year Gate",
         "value": {
-          "Family": "You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives when the terms between you are spoken out loud, and you pay for it when they are left loose.",
+          "Family": "You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives once the terms between you are clear, and you pay for it whenever they are left loose.",
           "Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You set yourself the limits your first home lacked, and you set them late. You give gladly when some of it is yours alone and resent giving when all of it is open to a claim."
         }
       },
@@ -120,7 +120,7 @@
         "value": {
           "Career": "You suit sales, competitive teams, new businesses and any work scored in public. In your first jobs you pick up a skill within weeks of a target going up for everyone to see. Paired with one patient operator, you turn your daring into a business instead of a story.",
           "Wealth": "Through your working years your money follows your rivals and teammates, into matched bets, joint plans and rounds you will not let anyone else pay for. You lose more by keeping pace than by any one mistake. You keep what you win once every bet you share has its terms agreed before it starts.",
-          "Social": "At work your friends double as the people you share your bets with. You turn friends into teammates and teammates into costs, and your warmth stays real throughout. You keep those friendships through every risky plan by putting each split in writing."
+          "Social": "Your friendships run hot, quick to start and loud while they last. You turn friends into teammates and teammates into friends again, and your warmth stays real throughout. You keep the ones who stay calm when a plan goes wrong."
         }
       },
       {
@@ -129,7 +129,7 @@
         "canonical_name": "The Rival inside the Day Gate",
         "value": {
           "Love": "You get restless when the stakes go out of a relationship, and you know it. You stay for someone who is vivid and fully alive, wanting to be chosen again at the end of a loud evening.",
-          "Wealth": "When you share money with someone close, it is where your two strong wills meet head on. You let joint spending blur out of fondness and pay for it later. You see the muddle clearly each time and argue about the money before you sort it out."
+          "Wealth": "You meet another strong-willed person head on whenever money is shared with someone close. In those weeks you let the split blur out of fondness and pay for it later. You see the muddle clearly each time and argue about the money before you sort it out."
         }
       },
       {
@@ -137,8 +137,8 @@
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
         "value": {
-          "Wealth": "In later life you keep your old money habits, backing bold people, matching what your friends put in and sharing out what you win. Your giving brings you real joy, and it also draws people who only come for it. You learn to tell the two apart by who stays when the money stops.",
-          "Growth": "In your Late Chapter you grow through young and daring people, putting your judgement to work on their bets. When you mentor bold people, you keep your own boldness fed. You pick the people you coach the way you once picked your risks, carefully at first and then completely."
+          "Wealth": "You back bold people with your money, match what your friends put in and share out what you win. Your giving brings you real joy, and it also draws people who only come for it. You learn to tell the two apart by who stays when the money stops.",
+          "Growth": "You grow by putting your judgement to work on other people's bets, which sharpens it faster than your own risks did. You pick the people you coach the way you pick a risk, carefully at first and then completely."
         }
       },
       {
@@ -146,8 +146,8 @@
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
         "value": {
-          "Family": "In your Late Chapter you keep a lively family around you, and the people after you have your boldness and their own direction. You know they argue because they care, and they show love by pushing back rather than keeping away. You set the table anyway, referee lightly and find that the noise is the warmth.",
-          "Wealth": "In later life you guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. When you give from a safe base, people thank you for it. When you give past your own limit, they come to expect it."
+          "Family": "You keep a lively family around you and love it loudest when it argues. To you, pushing back is how people show they care, and keeping away is the only thing you mind. You set the table anyway, referee lightly and find that the noise is the warmth.",
+          "Wealth": "You guard your own money and decide about it on your clearest days. Requests reach you in the name of family, fairness and honour. Help given from a safe base earns you thanks, and help given past your limit becomes expected."
         }
       },
       {
@@ -173,7 +173,7 @@
         "key": "食神在月干",
         "canonical_name": "The Artisan at the Month Gate",
         "value": {
-          "Career": "At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design, a lesson or an event people enjoy.",
+          "Career": "Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in.",
           "Social": "Tension leaves a meeting when you walk in, and that ease is a real asset in your working life. Plans get made over the lunches you suggested. As the one who brings people together, you quietly end up with everyone’s number."
         }
       },
@@ -191,7 +191,7 @@
         "key": "食神在日支",
         "canonical_name": "The Artisan inside the Day Gate",
         "value": {
-          "Love": "You show love through ease, the small daily comforts that make someone’s ordinary evening softer. A partner who suits you gives warmth back without keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
+          "Love": "In love you show care through small daily comforts, the meal kept warm and the evening cleared, wanting warmth given back without anyone keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
           "Family": "You turn wherever you live into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds your people together through busy years. You keep your table warm enough to outlast any argument held around it.",
           "Health": "Your health follows how loved you feel in plain, everyday ways, and it dips in a tense season with someone close. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your daily routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside."
         }
@@ -201,8 +201,8 @@
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
         "value": {
-          "Family": "In your Late Chapter you carry the family’s sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice. You teach them by cooking with them, and your recipes are the lessons they keep.",
-          "Career": "In your later working years you turn generous, toward mentoring and finishing the projects you set aside when life was busier. You treat your Late Chapter as a productive stretch rather than a rest. You choose work that serves people directly, from teaching a skill to making something they use every day."
+          "Family": "You carry the family's sweetness, as the one who hosts, gives and marks birthdays with actual presents. Those who come after you learn more from your kitchen than from your advice, and your recipes are the lessons they keep.",
+          "Career": "At work you lean toward mentoring and finishing what you started, choosing jobs that serve people directly. You would rather teach a skill or make something people use every day than climb for its own sake."
         }
       },
       {
@@ -210,8 +210,8 @@
         "key": "食神在时支",
         "canonical_name": "The Artisan inside the Hour Gate",
         "value": {
-          "Family": "As you grow older, chosen family counts as fully as blood for you. Your kitchen stays the family’s true address. You keep hosting past the point that seems sensible, and the people at your table are the ones who look after you in turn.",
-          "Health": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, recovering as soon as it returns."
+          "Family": "To you, chosen family counts as fully as blood. Your kitchen is the family's true address, and you keep hosting past the point that seems sensible. Anyone who eats at your table twice is on the guest list for good.",
+          "Health": "You run your health on rhythm more than effort, keeping regular hours for sleep and meals. You take comfort without guilt, and when the routine slips you feel it within days and recover as soon as it returns."
         }
       },
       {
@@ -255,7 +255,7 @@
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
         "value": {
-          "Love": "You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening at home feels like a writers’ table. When you lead with the notes, the person across from you stops joking and starts defending.",
+          "Love": "You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening together feels like a writers’ table. When you lead with the notes, the one listening stops joking and starts defending.",
           "Mind": "You keep your mind lit at close range, and the person closest to you hears your roughest drafts along with your finished ones. For you, closeness means thinking aloud with someone who is unafraid. The play in it is what keeps you sharp, and once you treat home as one more place to win, your brilliance starts to cost you."
         }
       },
@@ -264,8 +264,8 @@
         "key": "伤官在时干",
         "canonical_name": "The Virtuoso at the Hour Gate",
         "value": {
-          "Career": "In your Late Chapter your filters thin out just as your craft peaks, and that mix makes your work dangerous and wonderful at once. You have no wish to retire into rest. You treat your later working years as a fresh start and put your sharpest ideas into them.",
-          "Growth": "You keep growing with an edge through your Late Chapter, as long as you keep changing what you work on and who you do it for. You look for new formats, new audiences and new fights worth having. Sameness dulls you, and each unfamiliar setting turns more of your candour into wisdom."
+          "Career": "Your filters thin out just as your craft matures, and that mix makes your work dangerous and wonderful at once. You treat each new stretch of work as a fresh start and put your sharpest ideas into it.",
+          "Growth": "You keep growing with an edge as long as you keep changing what you work on and who you do it for. You look for new formats, new audiences and new fights worth having. Sameness dulls you, and each unfamiliar setting turns more of your candour into wisdom."
         }
       },
       {
@@ -273,8 +273,8 @@
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
         "value": {
-          "Family": "In your Late Chapter you keep your family loud with ideas. You make debate the house language around your table, and your affection arrives as banter. The younger ones come back for the conversation, and you keep it going, since a family that thinks together stays entertained together.",
-          "Mind": "Your mind stays quick in later life because you keep finding something to question, including ideas you held for years. You think best out loud and in company. You keep a project and an argument on the go, and in an idle month your mind makes trouble instead of resting."
+          "Family": "You keep your family loud with ideas, and debate is the house language around your table. Your affection arrives as banter, and the people after you come back for the conversation. A family that thinks together stays entertained together, and you keep it thinking.",
+          "Mind": "Your mind stays quick because you keep finding something to question, including ideas you held for years. You think out loud and in company. You keep a project and an argument on the go, and in an idle month your mind makes trouble instead of resting."
         }
       },
       {
@@ -282,7 +282,7 @@
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
         "value": {
-          "Wealth": "Your money comes through open doors rather than vaults, much as your family’s money did when you were young. Each contact leads to the next, and you spend on the next chance before the last one has paid. You keep less than you make and count the contacts as part of the return.",
+          "Wealth": "Your money comes through open doors rather than vaults, much as your family's money did when you were young. You spend on the next chance before the last one has paid, and you count the people you meet along the way as part of the return.",
           "Family": "You grew up in a household that spent on visitors and new plans, and it taught you what a wide door is worth and what it costs. You still treat relatives to the trip or the outing first and look at what is left afterwards."
         }
       },
@@ -292,7 +292,7 @@
         "canonical_name": "The Horizon inside the Year Gate",
         "value": {
           "Family": "As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt.",
-          "Wealth": "Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you earn abroad back to save near home, and you close that loop every time."
+          "Wealth": "Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one."
         }
       },
       {
@@ -321,7 +321,7 @@
         "value": {
           "Love": "In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay for someone who ranges widely, and you want them to know where home is.",
           "Social": "You build your social life around your own table. The friends you have to dinner turn into collaborators, and the circles of the people nearest you join your own. You set the dates and host on purpose, and your evenings work as a quiet engine that runs on invitations.",
-          "Wealth": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, until your affections and your money run together."
+          "Wealth": "Your money moves through your private life, and your windfalls come through side doors, a plan hatched on holiday or a venture begun at a kitchen table. You agree to a shared plan first and write it down later, if at all, until your affections and your money run together."
         }
       },
       {
@@ -329,8 +329,8 @@
         "key": "偏财在时干",
         "canonical_name": "The Horizon at the Hour Gate",
         "value": {
-          "Wealth": "You find money through side doors in your Late Chapter, in new ventures and chances nobody else took. You let it go almost as freely as it arrives, and you count the trying as part of the return. You keep a small share fixed and let the rest move, because money that sits still bores you.",
-          "Growth": "You keep growing in later life by moving into fields you know nothing about yet. In each stage of your Late Chapter you take up something unfamiliar, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it."
+          "Wealth": "You find money through side doors, in new ventures and chances nobody else took. You let it go almost as freely as it arrives and count the trying as part of the return. A small share stays fixed while the rest moves, because money that sits still bores you.",
+          "Growth": "You grow by moving into fields you know nothing about yet, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it."
         }
       },
       {
@@ -338,8 +338,8 @@
         "key": "偏财在时支",
         "canonical_name": "The Horizon inside the Hour Gate",
         "value": {
-          "Family": "In your Late Chapter you gather your family in bursts rather than every week, with trips and a full table. You pay for those gatherings without apologising, and you are the natural one to sponsor them. To you they are the best thing your money buys.",
-          "Wealth": "In later life you keep your money moving into ventures, trips and your family’s plans. You keep one discipline, a floor of savings that stays put while you travel. Once that floor is set you leave it alone, and the rest circulates the way your money likes to."
+          "Family": "You gather your family in bursts rather than every week, with a trip or a long weekend around one full table. You pay for those gatherings without apologising, and to you they are the best thing your money buys.",
+          "Wealth": "Your money keeps moving, into ventures, trips and other people's plans. You keep one discipline, a floor of savings that stays put while the rest circulates. Once that floor is set you leave it alone."
         }
       },
       {
@@ -366,7 +366,7 @@
         "canonical_name": "The Steward at the Month Gate",
         "value": {
           "Career": "At work you are the one who checks what nobody else bothers to check. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes.",
-          "Wealth": "You build wealth along a smooth line, banking your salary and saving from each raise, while other people spike and crash. Patience rewards you and borrowed excitement costs you, so you keep to steady work and steady saving. Your line keeps rising, because for you predictability is the thing that pays."
+          "Wealth": "You build wealth along a smooth line while other people spike and crash. Borrowed excitement costs you more than it costs most people, which is why you leave the trends to others and keep your savings plain. Your line keeps rising, because for you predictability is the thing that pays."
         }
       },
       {
@@ -374,8 +374,8 @@
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
         "value": {
-          "Career": "At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. You grow in your career the way a farmer’s field grows, season by season and a little more each year. Your character is the business model, and you trust it over any shortcut.",
-          "Wealth": "You grow your money on purpose, a fixed amount put by from every pay and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you."
+          "Career": "At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. Your career grows season by season, a little more each year. You trust your own character over any shortcut, and colleagues learn they can build on it.",
+          "Wealth": "You grow your money on purpose, a fixed amount put by from every pay packet and left alone. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you."
         }
       },
       {
@@ -392,8 +392,8 @@
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
         "value": {
-          "Wealth": "In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt.",
-          "Family": "In your family you are the one who plans, and the people after you feel safer for it. You show them how you budget, save and wait, and you answer their questions about money plainly. You also spend on good days with them now, which teaches them what the saving is for."
+          "Wealth": "You always know where your money stands, while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt. Your accounts stay calm because you check them before you need to.",
+          "Family": "In your family you are the one who plans the spending, and the others learn by watching. You show them how you budget and wait for what you want. You also spend on good days with them, which teaches them what the saving is for."
         }
       },
       {
@@ -401,9 +401,9 @@
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
         "value": {
-          "Family": "In your Late Chapter you hold your family up with what you provide, the bills met and the table full this month. You spend on the people after you now, on days you share with them, and you count a good week together as money well used.",
-          "Health": "As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have now.",
-          "Wealth": "In your Late Chapter your money is steady, with savings you add to each month and a floor under you that holds through hard times. You built it with years of patient saving, and you spend part of it now on comfort you have earned twice over."
+          "Family": "You hold your family up with what you provide, the rent helped and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought.",
+          "Health": "You bring the patience of your accounts to your body, keeping your rest like appointments and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have.",
+          "Wealth": "Your money is steady, with savings you add to each month and a floor under you that holds through hard times. You built it with patient saving, and you spend part of it on comfort you have earned twice over."
         }
       },
       {
@@ -411,8 +411,8 @@
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
         "value": {
-          "Social": "You sort the people in your life by respect, and they either match your intensity or orbit around it. You walked into each group as a force and learned diplomacy later, if you learned it at all. You stay honest with friends who push back, because unopposed you forget how heavy your authority is.",
-          "Career": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick and choose one worth wearing it for."
+          "Social": "You sort the people in your life by respect, and they either match your intensity or orbit around it. You stay honest with friends who push back, because unopposed you forget how heavy your authority is.",
+          "Career": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for."
         }
       },
       {
@@ -457,9 +457,9 @@
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
         "value": {
-          "Career": "In your Late Chapter you still take the hard cases, the rescue job and the crisis others step back from, still answering the midnight call. Your authority deepens under pressure instead of fading. You keep one demanding project running long after others have set theirs down, looking for the next hard test before this one ends.",
-          "Growth": "In later life you lead with the same force aimed better, used more sparingly and steered more wisely, and that refining is how you grow. You learn to win without spending soldiers. Teaching fierce young people the restraint you learned takes you furthest of all.",
-          "Family": "Through your Late Chapter you are the one in your family who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. You stay level when a plan falls apart, and you hand each person a next step."
+          "Career": "You take the hard cases, the rescue job and the crisis others step back from. Your authority grows under pressure instead of thinning. You are the one people call at midnight, and you answer with a plan before you answer with comfort.",
+          "Growth": "You grow by aiming the same force better, using it more sparingly and steering it more wisely. You learn to win without spending soldiers. Teaching fierce newcomers the restraint you learned takes you furthest of all.",
+          "Family": "You are the one in your family who holds steady, and they feel your protection more than your softness, though they lean on both. When a plan falls apart, you stay level and hand each person a next step."
         }
       },
       {
@@ -467,9 +467,9 @@
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
         "value": {
-          "Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
-          "Family": "Through your Late Chapter you build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days the household feels cherished as well as guarded.",
-          "Growth": "You grow in later life by putting your discipline to work on something new, a craft, a sport or a demanding practice you take up from scratch. You stay strong at your core because you keep that discipline in use, and each hard thing you finish leaves you steadier."
+          "Health": "Your body answers training gratefully and fast. You get your strength back when you ask for it and stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
+          "Family": "You build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open on purpose, and on those days they feel cherished as well as guarded.",
+          "Growth": "You grow by putting your discipline to work on something new, a craft or a sport or a demanding practice you take up from scratch. Each hard thing you finish leaves you steadier, and your core stays strong because you keep it in use."
         }
       },
       {
@@ -487,7 +487,7 @@
         "canonical_name": "The Magistrate inside the Year Gate",
         "value": {
           "Family": "Your family ran on expectations that each of you kept, and you learned early to show care by doing your part. Whether you hold that order out of love or out of fear decides how it ages in you.",
-          "Growth": "You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for and leave the ones that give nothing back."
+          "Growth": "You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give each programme everything it asks for and leave any that gives nothing back."
         }
       },
       {
@@ -523,9 +523,9 @@
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
         "value": {
-          "Family": "In your Late Chapter you become the one at home whose opinion settles a question, and the younger members of the family listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes.",
-          "Social": "In later life you are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood.",
-          "Career": "Later in your working life you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves."
+          "Family": "You are the one in the family whose opinion settles a question, and the others listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard while letting them see you forgive your own mistakes.",
+          "Social": "You are the person your circles trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, which you give even when it costs you their good mood.",
+          "Career": "At work you move toward governing, drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves."
         }
       },
       {
@@ -533,8 +533,8 @@
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
         "value": {
-          "Family": "As you age you give your family order, and every duty you take on gets done. Reliability is what the younger ones learn from you without being told. The order you keep protects them, and the stories you tell are what make them feel like family, which is the part that comes to you less easily.",
-          "Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows."
+          "Family": "You give your family order, and every duty you take on gets done. The order you keep protects them, and reliability is what they learn from you without being told. The stories you tell are what make them feel like family, and those come to you less easily.",
+          "Growth": "You grow by refining rather than reinventing, holding the values you have always held to a higher polish. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows."
         }
       },
       {
@@ -542,7 +542,7 @@
         "key": "偏印在年干",
         "canonical_name": "The Alchemist at the Year Gate",
         "value": {
-          "Mind": "Your mind stood out from the start, and you reached answers by routes your teachers had not shown you. People still know you by that way of thinking. Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week.",
+          "Mind": "Ordinary input starves your mind, which is why you go looking for something unusual to feed it every week. You read the footnote before the chapter and the forum before the manual. You trust an answer more when you found it by a road nobody showed you.",
           "Social": "You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You grew into the adult people confide in, precisely because you are not everywhere. You treat your friendships as savings you hold rather than cash you spend."
         }
       },
@@ -570,7 +570,7 @@
         "key": "偏印在月支",
         "canonical_name": "The Alchemist inside the Month Gate",
         "value": {
-          "Mind": "You think things through privately and for a long time, taking ideas in from the side. When you share a conclusion it looks sudden to other people, because they did not see the months behind it. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you.",
+          "Mind": "You think things through privately and for a long time, taking ideas in from the side. You feed your thinking with odd books and quiet hours, and you lose the thread when someone rushes you.",
           "Growth": "Your progress goes up like a staircase, a long flat landing of quiet gathering and then a sudden step up. You look stalled on the landings beside people who climb at a steady pace, and those landings are exactly where you do the real work.",
           "Career": "Early in your working life you take the task with no manual and stay with it after others drop it. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year."
         }
@@ -590,8 +590,8 @@
         "canonical_name": "The Alchemist at the Hour Gate",
         "value": {
           "Mind": "You see the odd connection first and work out the explanation afterwards, which leaves people a step behind you for a while. Ordinary puzzles bore you, and one unusual problem a season keeps your mind wide awake.",
-          "Growth": "Through your Late Chapter you grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens.",
-          "Career": "In later life you move into advisory work, as the mind people consult and the expert still called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing."
+          "Growth": "You grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens.",
+          "Career": "You move toward advisory work, as the mind people consult and the expert called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing."
         }
       },
       {
@@ -599,9 +599,9 @@
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
         "value": {
-          "Family": "In your later years you keep a home where a shut door is respected, and your ties there stay quiet and lasting. You come out of your study for meals and conversation, and the people at home know you by those returns.",
+          "Family": "You keep a home where a shut door is respected, and your ties there stay calm and lasting. You come out of your study for meals and conversation, and the people around you know you by those returns.",
           "Mind": "Your mind works best on one hard question at a time, turned over in private for months. You keep one habit that takes your thinking outward, such as writing letters, and it keeps your ideas from going stale.",
-          "Growth": "In later years you grow by boiling down what you have learned until only what mattered is left. You refine more than you collect, and you share what comes out clear with the people who ask."
+          "Growth": "You grow by boiling down what you have learned until only what mattered is left. You refine more than you collect, and you share what comes out clear with the people who ask for it."
         }
       },
       {
@@ -620,7 +620,7 @@
         "value": {
           "Family": "You had a caretaker at home whose steadiness became your own. You grew up believing the best of your relatives and still find it hard to think badly of any of them. For you that steady start is worth more than any talent.",
           "Growth": "You grow from safety, trying hardest from a sheltered place and learning best when you feel held. You set up a secure base before each big move and go further for having it. Needing that base is simply how you are made, and what you build from it succeeds sooner.",
-          "Health": "Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. In the weeks you let someone look after you, you pick up fast, because your body remembers being loved."
+          "Health": "Your constitution is kind and forgiving, and you bounce back well from tiring weeks. You give care more easily than you take it, and that is where your energy leaks. You feel it most in the weeks you look after everyone and nobody looks after you."
         }
       },
       {
@@ -639,8 +639,8 @@
         "canonical_name": "The Sage inside the Month Gate",
         "value": {
           "Mind": "You learn by going deep, one subject at a time, understanding a thing only when you could teach it. You check your thinking against the books before you trust it. A half-learned idea makes you uneasy, and you keep it to yourself until you know it from the ground up.",
-          "Career": "At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise. What you study out of sight is what gets you noticed in daylight, on its own slow schedule.",
-          "Growth": "You grow in sheltered steps, with a teacher or a senior close by each time you move. A deadline set by someone else moves you further than months of preparing alone. The steps you take this way hold, and you rarely have to take one back."
+          "Career": "At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise and get trusted with the questions that need a careful answer.",
+          "Growth": "You grow in sheltered steps, with a teacher or a senior close by each time you move. You take a step once someone you trust has seen you ready for it. The steps you take this way hold, and you rarely have to take one back."
         }
       },
       {
@@ -658,9 +658,9 @@
         "key": "正印在时干",
         "canonical_name": "The Sage at the Hour Gate",
         "value": {
-          "Family": "By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
-          "Growth": "In your later years you grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do.",
-          "Mind": "In later life your mind works like a well-kept library, warm, in order and visited more each year. You think most clearly with someone else’s question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does."
+          "Family": "You are the one who keeps the family's stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
+          "Growth": "You grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do.",
+          "Mind": "Your mind works like a well-kept library, warm, in order and well visited. You think most clearly with someone else's question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does."
         }
       },
       {
@@ -668,9 +668,9 @@
         "key": "正印在时支",
         "canonical_name": "The Sage inside the Hour Gate",
         "value": {
-          "Family": "In your Late Chapter you take your family’s help and want to return every favour the same day. You count what they do for you, and they would rather you did not. You thank them plainly on your better days and let the favour stand.",
-          "Health": "Through your later years you stay healthy on visits and shared meals more than on routines. You look after your health alongside the people close to you, and they look after it with you. You get more energy from an afternoon visit than from a whole quiet day of rest.",
-          "Mind": "You keep your mind clear into later life the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table."
+          "Family": "You take your family's help and want to return every favour the same day. You count what they do for you, and they would rather you did not. On your better days you thank them plainly and let the favour stand.",
+          "Health": "You stay healthy on company more than on discipline. You get more energy from an afternoon visit than from a whole quiet day of rest, and you notice the difference by evening in your step and your mood.",
+          "Mind": "You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table."
         }
       }
     ]

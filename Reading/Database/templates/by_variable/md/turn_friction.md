@@ -29,10 +29,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Twin at the Hour Gate** | 比肩在时干 | You keep such tight command of yourself that you turn down help even when it costs nothing to take. Accept one standing offer of help this month. |
 | **The Twin inside the Hour Gate** | 比肩在时支 | You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down. |
 | **The Rival at the Year Gate** | 劫财在年干 | Your boldness gets loud and you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it. |
-| **The Rival inside the Year Gate** | 劫财在年支 | You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly. |
+| **The Rival inside the Year Gate** | 劫财在年支 | You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Say no to one request this month and keep it kind. |
 | **The Rival at the Month Gate** | 劫财在月干 | You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay. |
 | **The Rival inside the Month Gate** | 劫财在月支 | You raise every stake to stay ahead of the people beside you once risk takes over. Name your limit before the next bet and stop when you reach it. |
-| **The Rival inside the Day Gate** | 劫财在日支 | You run your closest bond as a contest and keep score over love and money. Let one disagreement end this week without deciding who won. |
+| **The Rival inside the Day Gate** | 劫财在日支 | You run closeness as a contest and keep score over love and money. Let one disagreement end this week without deciding who won. |
 | **The Rival at the Hour Gate** | 劫财在时干 | Your yes outruns your budget, and you answer every request with money. Set a sum for this month and let that number answer the next one. |
 | **The Rival inside the Hour Gate** | 劫财在时支 | Your purse leaks once sharing takes over, because you treat each request as family. Sleep on each request for a night before you answer it. |
 | **The Artisan at the Year Gate** | 食神在年干 | You please the whole table once your charm takes over, and nobody remembers what you think. Save your real warmth for the people who have earned it. |
@@ -46,7 +46,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | You hear the old house rule in every exchange, treating bosses as parents and feedback as control. Sort the past from the present before you reply. |
 | **The Virtuoso at the Month Gate** | 伤官在月干 | You turn every gathering into a stage, with your colleagues as the audience and your meetings as reviews. Do one thing anonymously this month. |
 | **The Virtuoso inside the Month Gate** | 伤官在月支 | If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure. |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | You cross-examine whoever is closest to you once your wit takes over at home. Call off the questioning, because your affection needs no proof. |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | You cross-examine whoever is closest to you once your wit takes over. Call off the questioning, because your affection needs no proof. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | You put correcting before connecting and edit your family more than you embrace them. Give the hug first and save your revisions for later. |
 | **The Horizon at the Year Gate** | 偏财在年干 | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |

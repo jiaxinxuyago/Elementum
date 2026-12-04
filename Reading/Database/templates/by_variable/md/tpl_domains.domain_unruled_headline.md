@@ -39,10 +39,10 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_domains.
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
 | `Career` | not written for (see to_write in the record) |   |   |   |
-| `Wealth` | written |   | `domain_unruled_headline.Wealth` | Your money rises and falls with the years. |
+| `Wealth` | written |   | `domain_unruled_headline.Wealth` | Your money follows your goals. |
 | `Love` | not written for (see to_write in the record) |   |   |   |
 | `Family` | not written for (see to_write in the record) |   |   |   |
-| `Social` | written |   | `domain_unruled_headline.Social` | Your friendships come in seasons. |
-| `Health` | written |   | `domain_unruled_headline.Health` | Your body keeps its own calendar. |
-| `Mind` | written |   | `domain_unruled_headline.Mind` | Your thinking changes colour with the years. |
-| `Growth` | written |   | `domain_unruled_headline.Growth` | Your growth keeps its own time. |
+| `Social` | written |   | `domain_unruled_headline.Social` | Your friends come from many corners. |
+| `Health` | written |   | `domain_unruled_headline.Health` | Your body runs on feel more than plans. |
+| `Mind` | written |   | `domain_unruled_headline.Mind` | Your mind goes where your days point it. |
+| `Growth` | written |   | `domain_unruled_headline.Growth` | You grow through the company you keep. |

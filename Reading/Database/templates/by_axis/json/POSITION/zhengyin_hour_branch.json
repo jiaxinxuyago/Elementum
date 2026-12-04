@@ -21,25 +21,25 @@
       "Mind"
     ],
     "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
-    "reading": "As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to, and an idle week leaves you flat. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
+    "reading": "As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to and lose the knack of the jobs you gave away. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
     "teaser": "In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called.",
     "domain_readings": {
-      "Family": "In your Late Chapter you take your family’s help and want to return every favour the same day. You count what they do for you, and they would rather you did not. You thank them plainly on your better days and let the favour stand.",
-      "Health": "Through your later years you stay healthy on visits and shared meals more than on routines. You look after your health alongside the people close to you, and they look after it with you. You get more energy from an afternoon visit than from a whole quiet day of rest.",
-      "Mind": "You keep your mind clear into later life the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table."
+      "Family": "You take your family's help and want to return every favour the same day. You count what they do for you, and they would rather you did not. On your better days you thank them plainly and let the favour stand.",
+      "Health": "You stay healthy on company more than on discipline. You get more energy from an afternoon visit than from a whole quiet day of rest, and you notice the difference by evening in your step and your mood.",
+      "Mind": "You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table."
     },
     "life_chapter": null,
-    "relations": "Later on you are looked after by the younger ones in your family, your old students and the neighbours you were kind to years ago. They turn up with news and stay for your stories, and you value the staying more than the news.",
+    "relations": "Your people are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news.",
     "turn_catalyst": "You wave help away and leave goodwill sitting unused. Accept the next three offers outright, because you earned them.",
     "turn_friction": "Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours.",
     "shadow_line": "You let others shelter you so completely that you stop facing the weather and end up protected from life itself.",
-    "health_line": "In later life your body runs on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush.",
+    "health_line": "You keep your body on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush.",
     "domain_climb": {
       "Family": {
         "headline": "Your family looks after you, and you let it.",
         "recognition": "Younger people look after you more than you expected, with visits and help and small kindnesses. Being cared for is what lets you rest, and you settle into their care and stop running everything yourself. What you want from your family now is company as much as help.",
         "lived": "In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years.",
-        "ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year."
+        "ahead": "Through your Late Chapter you let the people after you give back some of the care you once gave, a lift or a hot dinner or an afternoon of help. You become the calm centre they gather round, and you take their help a little more easily each year."
       },
       "Health": {
         "headline": "Your health in later life rests on gentle rhythm.",
@@ -143,6 +143,15 @@
         "domain_climb.Health.lived": "In your Late Chapter you have settled into a gentler daily rhythm, one shaped by the relatives and friends who look in on you. With that support behind you, you have bounced back from each tired spell sooner than you once did.",
         "domain_climb.Mind.recognition": "You keep your thinking clear with reading, routine and conversation with people who are kind to you. Your mind learns best in calm, and you avoid arguments and noise while a year with nothing new to study leaves you restless. You think best with one good question in front of you and a patient hour to answer it.",
         "domain_readings.Mind": "You keep your mind clear into later life the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "domain_climb.Family.ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year.",
+        "reading": "As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to, and an idle week leaves you flat. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
+        "relations": "Later on you are looked after by the younger ones in your family, your old students and the neighbours you were kind to years ago. They turn up with news and stay for your stories, and you value the staying more than the news.",
+        "domain_readings.Family": "In your Late Chapter you take your family’s help and want to return every favour the same day. You count what they do for you, and they would rather you did not. You thank them plainly on your better days and let the favour stand.",
+        "domain_readings.Health": "Through your later years you stay healthy on visits and shared meals more than on routines. You look after your health alongside the people close to you, and they look after it with you. You get more energy from an afternoon visit than from a whole quiet day of rest.",
+        "health_line": "In later life your body runs on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush.",
+        "domain_readings.Mind": "You keep your mind clear into later life the way a gardener keeps a garden green, with daily reading and weekly conversation. Your sharp thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table."
       }
     }
   },
@@ -551,6 +560,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 10 (DRC-357)"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-075)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-177)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 + 6 (DR3-178)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-179)"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-180)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-181)"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 2 (DR3-182)"
     }
   ]
 }

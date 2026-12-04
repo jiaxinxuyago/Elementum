@@ -24,12 +24,12 @@
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
 | `defline` | The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family. |
-| `reading` | As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you. You feel most alive in unfamiliar places and most at rest when you come back. You have always needed a fixed home to return to, however far you range from it. |
+| `reading` | As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you, and a plan with a ticket in it wakes you up. You feel most alive in unfamiliar places. The cost is that an ordinary week at home bores you before it has had a chance to work. |
 | `teaser` | You find more of your openings far from home, farther than feels comfortable, and you go after them anyway. |
 | `domain_readings.Family` | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter and leave again without guilt. |
-| `domain_readings.Wealth` | Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you earn abroad back to save near home, and you close that loop every time. |
+| `domain_readings.Wealth` | Your money carries a passport. You earn most freely in unfamiliar markets and at tables where you are the newcomer. Every trip counts as part of the work to you, and you plan your spending around the next one. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | Your father, or whoever played that part, showed you how far a family’s ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do. |
+| `relations` | Whoever raised you showed you how far a family's ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do. |
 | `turn_catalyst` | When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance. |
 | `turn_friction` | You wander so long that you lose the map home, moving on to avoid what you would rather not face. Return on purpose, and bring the stories with you. |
 | `shadow_line` | You mistake restlessness for purpose, leaving again and again and rarely letting yourself arrive. |
@@ -85,3 +85,6 @@
 | `retired_2026-12-04_beta1_rescore.shadow_line` | You mistake restlessness for purpose, and you keep leaving and rarely let yourself arrive. |
 | `retired_2026-12-04_beta1_rescore.domain_readings.Family` | As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter, and you leave again without guilt. |
 | `retired_2026-12-04_beta1_rescore.domain_readings.Wealth` | Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you make far away back to bank near home, and you close that loop every time. |
+| `retired_2026-12-04_beta1_final.reading` | As a child you were drawn to anywhere beyond your own street, and talk of elsewhere at home held you longest. Distance feels like possibility to you. You feel most alive in unfamiliar places and most at rest when you come back. You have always needed a fixed home to return to, however far you range from it. |
+| `retired_2026-12-04_beta1_final.domain_readings.Wealth` | Your money carries a passport. You earn best in unfamiliar markets and at tables where you are the newcomer. You bring what you earn abroad back to save near home, and you close that loop every time. |
+| `retired_2026-12-04_beta1_final.relations` | Your father, or whoever played that part, showed you how far a family’s ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do. |

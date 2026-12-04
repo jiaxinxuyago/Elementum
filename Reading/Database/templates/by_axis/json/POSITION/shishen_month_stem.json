@@ -20,10 +20,10 @@
       "Social"
     ],
     "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
-    "reading": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. Friends and colleagues find you easy company, and most of your openings come through them rather than through pushing. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
+    "reading": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
     "teaser": "You follow your appetite more than your ambition, and you earn the most from the work you would gladly do for its own sake.",
     "domain_readings": {
-      "Career": "At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design, a lesson or an event people enjoy.",
+      "Career": "Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in.",
       "Social": "Tension leaves a meeting when you walk in, and that ease is a real asset in your working life. Plans get made over the lunches you suggested. As the one who brings people together, you quietly end up with everyone’s number."
     },
     "life_chapter": null,
@@ -98,6 +98,10 @@
       },
       "retired_2026-12-04_beta1_rescore": {
         "domain_climb.Career.recognition": "Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "reading": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Enjoyment is what drives you, and a job you only endure stalls in your hands. Friends and colleagues find you easy company, and most of your openings come through them rather than through pushing. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
+        "domain_readings.Career": "At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design, a lesson or an event people enjoy."
       }
     }
   },
@@ -367,6 +371,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 4 (DRC-130)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-395)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-412)"
     }
   ]
 }

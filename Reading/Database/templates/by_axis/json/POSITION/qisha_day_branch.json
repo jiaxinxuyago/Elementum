@@ -30,8 +30,8 @@
     "relations": "A partner who suits you brings force of their own, an authority that is unimpressed by yours. With someone like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole.",
     "turn_catalyst": "You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions.",
     "turn_friction": "When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move.",
-    "shadow_line": "You take your appetite for a fight too far and turn home into a battlefield, winning arguments while your love loses ground.",
-    "health_line": "You hold tension in your body long after a fight is over, and it shortens your sleep. A week with nothing to brace against restores you fully.",
+    "shadow_line": "You take your appetite for a fight too far and turn closeness into a battlefield, winning arguments while your love loses ground.",
+    "health_line": "You brace your body for every contest and stay braced after it ends. A week with nothing to push against restores you fully.",
     "domain_climb": {
       "Love": {
         "headline": "You love hardest when something is at stake.",
@@ -120,6 +120,10 @@
         "relations": "A partner who suits you brings force of their own, an authority that is unimpressed by yours. With a partner like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole.",
         "domain_climb.Health.ahead": "From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. You are at your strongest in these years when the person closest to you pulls in your direction.",
         "domain_readings.Love": "In love you respect a partner who says no to you, and you lose interest in one who gives way every time. When you argue with someone you love, you argue to win, and you stay restless until it is settled."
+      },
+      "retired_2026-12-04_beta1_final": {
+        "shadow_line": "You take your appetite for a fight too far and turn home into a battlefield, winning arguments while your love loses ground.",
+        "health_line": "You hold tension in your body long after a fight is over, and it shortens your sleep. A week with nothing to brace against restores you fully."
       }
     }
   },
@@ -484,6 +488,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore/batch.json",
       "date": "2026-12-04",
       "ruling": "Beta 1 content audit, re-score corrective, rule 9 (DRC-285)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 1 (DR3-008)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/rescore3/batch.json",
+      "date": "2026-12-04",
+      "ruling": "Beta 1 content audit, final pass, item 6 (DR3-407)"
     }
   ]
 }
