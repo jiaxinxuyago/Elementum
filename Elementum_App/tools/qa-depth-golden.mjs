@@ -225,6 +225,33 @@ const reader = (birth, hu = false) => {
   eq('LC corrective 1953-05-18', 'decade from 66', late(page({ year: 1953, month: 5, day: 18, hour: 9, gender: 'female' })).split(' | ')[1], '66:Wealth'); // read Career,Wealth
   eq('LC corrective 1962-01-04', 'Late Chapter at 64 keeps Career', late(page({ year: 1962, month: 1, day: 4, hour: 9, gender: 'female' })).split(' | ')[0], '64 Family,Social,Career');
 }
+{ // The Life Chapters final pass (2026-12-04, second re-score Q1-001, Q1-002, Q4-001): one case per resolver change, each
+  // with the fallback when its key is not written (the keys taken out of the content for one call)
+  const page = (birth, hu = false) => { const { chart, opts } = reader(birth, hu); return resolveEnergyChapters(chart, resolvePositions(chart, false), opts); };
+  const sk = (u) => (u ? u.key.replace(/^(ENERGY |TEMPLATED tpl_\w+ · )/, '') : '-');
+  const without = (re, fn) => { const held = Object.entries(ENERGY_CHAPTER_UNITS).filter(([k]) => re.test(k)); for (const [k] of held) delete ENERGY_CHAPTER_UNITS[k]; try { return fn(); } finally { for (const [k, v] of held) ENERGY_CHAPTER_UNITS[k] = v; } };
+  // Q4-001: from the reader's 65th year the current decade shows no Career chip, even when it began before 65
+  const chips = (L) => { const d = L.chapters.flatMap((c) => c.decades).find((x) => x.tense === 'now'); return `${L.age} ${d.startAge}:${(d.favours || []).map((f) => f.domain).join(',')}`; };
+  eq('LC final 1959-11-09', 'decade from 59 at 67', chips(page({ year: 1959, month: 11, day: 9, hour: 21, gender: 'female' })), '67 59:Growth,Social'); // read Career,Growth,Social (L056)
+  eq('LC final 1960-11-16', 'decade from 63 at 66', chips(page({ year: 1960, month: 11, day: 16, hour: 21, gender: 'female' })), '66 63:Health,Growth'); // read Career,Health,Growth (L060)
+  eq('LC final 1960-02-07', 'decade from 59 at 66, no birth hour', chips(page({ year: 1960, month: 2, day: 7, hour: 3, gender: 'male' }, true)), '66 59:Social,Wealth,Family'); // read Career,Social,Wealth (L057)
+  eq('LC final 1962-09-18', 'at 64 the current decade keeps Career', chips(page({ year: 1962, month: 9, day: 18, hour: 9, gender: 'female' })), '64 63:Career,Wealth');
+  // Q1-001: ground uses counted in page order (each chapter, then its current decade, then the later chapters); the second
+  // use reads .b, the third .c, and the base line where neither is written
+  const grounds = (L) => L.chapters.flatMap((c) => [c.groundU ? `${c.key}:${sk(c.groundU).replace('ground.', '')}` : null, ...c.decades.map((d) => (d.ground ? `decade:${sk(d.ground).replace('ground.', '')}` : null))]).filter(Boolean).join(' ');
+  const l021 = { year: 1996, month: 5, day: 19, hour: 9, gender: 'female' }; // aged 30, the Rising Chapter now (L021)
+  eq('LC final 1996-05-19', 'ground lines', grounds(page(l021)), 'year:resists.release.lived month:presses.grow decade:presses.grow.b hour:presses.grow.c'); // read month:presses.grow decade:presses.grow hour:presses.grow.b (L021)
+  eq('LC final 1996-05-19', 'ground lines, .c missing', without(/ground\..*\.c$/, () => grounds(page(l021))), 'year:resists.release.lived month:presses.grow decade:presses.grow.b hour:presses.grow');
+  eq('LC final 1996-05-19', 'ground lines, .b and .c missing', without(/ground\..*\.[bc]$/, () => grounds(page(l021))), 'year:resists.release.lived month:presses.grow decade:presses.grow hour:presses.grow');
+  for (const [b, id, want] of [[{ year: 1998, month: 5, day: 6, hour: 9, gender: 'female' }, 'L029', 'year:resists.release.lived month:matches.release decade:matches.release.b hour:matches.release.c'],
+    [{ year: 2014, month: 2, day: 7, hour: 3, gender: 'male' }, 'L101', 'year:drains.grow decade:feeds.release month:feeds.release.b hour:feeds.release.c']]) // L101 read the decade's line again under the Rising Chapter, word for word
+    eq(`LC final ${b.year}-${b.month}-${b.day}`, `ground lines (${id})`, grounds(page(b)), want);
+  // Q1-001: the second year card that reads the child frame landing reads its .b (L105 printed it for 2027 and 2031)
+  const lands = (L) => L.years.map((y) => (y.land ? `${y.year}:${sk(y.land).replace('land.year.', '')}` : `${y.year}:-`)).join(' ');
+  const l105 = { year: 2015, month: 11, day: 23, hour: 21, gender: 'female' }; // aged 11
+  eq('LC final 2015-11-23', 'landings', lands(page(l105)), '2026:bind.year.early 2027:frame.year.early 2028:harm.month.early 2029:clash.day.early 2030:punish.year.early 2031:frame.year.early.b');
+  eq('LC final 2015-11-23', 'landings, .early.b missing', without(/land\.year\..*\.early\.b$/, () => lands(page(l105))), '2026:bind.year.early 2027:frame.year.early 2028:harm.month.early 2029:clash.day.early 2030:punish.year.early 2031:frame.year.early');
+}
 { // The Domains rewrite batch (2026-12-03). DOM-6 A: a bond line reads its past version once the reader has left the bond's
   // later gate (after 34 for a Month Gate bond, after 47 for a Day Gate bond), and the line read before when none is written.
   const bonds = (birth) => { const { chart, opts } = reader(birth); return resolveBlueprint(chart, resolvePositions(chart, false), opts).pairs.bonds.map((b) => b.key.split('· bond.')[1]).join(' '); };

@@ -1,0 +1,29 @@
+{
+ "units": [
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.grow.c",
+   "kind": "ground",
+   "text": "You meet that help halfway, as the {e} gives part of its strength to holding down the {g} underneath."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.release.c",
+   "kind": "ground",
+   "text": "You take the strain without a break here, since the {g} underneath matches the {e} and adds its weight."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.grow.c",
+   "kind": "ground",
+   "text": "You earn that help a step at a time, because the {g} underneath keeps pushing back at the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.release.c",
+   "kind": "ground",
+   "text": "You find the strain rising again whenever you set it down, as the {g} underneath feeds the {e} without a pause."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.year.early.b",
+   "kind": "land",
+   "text": "You see your family gather round one shared plan this year, then pick a way to help that suits you."
+  }
+ ]
+}

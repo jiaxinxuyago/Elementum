@@ -58,6 +58,7 @@ const sentencesOf = (t) => (t.match(/[^.!?]+[.!?]+/g) || []);
 // no element name after "on" at all, with or without an article and one word between, ground lines ({g}) included;
 // "draw on" and "lean on" are no longer excepted
 const LC4 = /\bon (the |a |an )?(\w+ )?\{(el|e|g)\}|\bunder \{(el|e)\}|\b(bring|brings|bringing|brought)( you| me| us)? \{(el|e)\}|\bshaped by \{(el|e)\}|\bwhole of the \{(el|e)\}/i;
+const COMING_OPEN = /^(In that decade you|By then you|When that decade opens, you|Once that decade starts, you|Through those ten years you|Later on, you)\b/;
 function polish(u, F) {
   const t = u.text; const k = u.key; const fnm = (k.match(/^ENERGY (\w+)/) || [])[1];
   const rel = /\.(release|heavy|core_over)\b/.test(k);
@@ -108,6 +109,8 @@ for (const u of units) {
   if (past && /\bwill\b/i.test(u.text)) F('"will" in a lived unit');
   { const m = u.text.match(LC4); if (m) F(`LC-4: "${m[0]}" reads as a place or a thing once an element name fills the slot`); }
   if (u.kind === 'year_energy' && !/^You\b/.test(last.trim())) F('P-2: the last sentence of a year line opens on "You"');
+  // Life Chapters final pass (2026-12-04, Q4-002): a coming decade opens on a time phrase from the bank, the reader the subject
+  if (/· decade\.(grow|release)\.(late\.)?coming\.[ab]$/.test(u.key) && !COMING_OPEN.test(u.text)) F('a coming decade opens on a time phrase from the bank ("In that decade you", "By then you", "When that decade opens, you", "Once that decade starts, you", "Through those ten years you", "Later on, you")');
   if (tense === 'coming' && /\bsince your\b/i.test(u.text)) F('"since your" in a coming unit');
   if (tense === 'now' && u.kind === 'chapter_energy' && !/\bSince your\b/.test(u.text)) F('a chapter now says since when ("Since your late teens", "Since your mid-thirties", "Since your late forties")');
   if (tense === 'coming' && u.kind === 'chapter_energy' && !/\bFrom your\b/.test(u.text)) F('a coming chapter says from when ("From your mid-thirties", "From your late forties")');

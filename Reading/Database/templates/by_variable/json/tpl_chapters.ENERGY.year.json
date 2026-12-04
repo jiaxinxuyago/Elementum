@@ -109,7 +109,7 @@
     },
     {
       "key": "ENERGY action · year.heavy",
-      "text": "Month after month this year you meet {el}, the energy of Action, in more to chase than suits you. You face more tasks than days to give them, then keep your week in hand with a short list and a plain no."
+      "text": "Month after month this year you meet {el}, the energy of Action, in more to chase than suits you. You face more tasks than days to give them, then keep your week in hand with a short list and a firm no."
     },
     {
       "key": "ENERGY action · year.heavy.b",
@@ -117,7 +117,7 @@
     },
     {
       "key": "ENERGY action · year.need",
-      "text": "This whole year you take in {el}, the energy of Action, a reach your chart runs short of. You put your effort into offers and practical plans, and each one asks you to follow it up the same week."
+      "text": "This whole year you take in {el}, the energy of Action, the reach your chart needs. You put your effort into offers and practical plans, and each one asks you to follow it up the same week."
     },
     {
       "key": "ENERGY action · year.need.b",
@@ -125,7 +125,7 @@
     },
     {
       "key": "ENERGY body · year.core_even",
-      "text": "Through the year you have {el} as the energy of Body, enough to stand level with anyone. You meet equals on level terms, noticing which arguments you no longer need to win."
+      "text": "Through the year you have {el} as the energy of Body, enough to stand level with anyone. You meet equals as one of them, noticing which arguments you no longer need to win."
     },
     {
       "key": "ENERGY body · year.core_even.b",
@@ -157,7 +157,7 @@
     },
     {
       "key": "ENERGY expression · year.grow",
-      "text": "From the start of this year you have {el}, the energy of Expression, as a voice you enjoy using. You say and make what you mean, enjoying the making as much as the result."
+      "text": "From the start of this year you have {el}, the energy of Expression, as a voice you like using. You say and make what you mean, enjoying the making as much as the result."
     },
     {
       "key": "ENERGY expression · year.grow.b",
@@ -173,7 +173,7 @@
     },
     {
       "key": "ENERGY expression · year.need",
-      "text": "This year you meet {el}, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out, then show what you make beyond your own circle."
+      "text": "This year you meet {el}, the energy of Expression, as the outlet your chart needs. You let words you held back find their way out, then show what you make beyond your own circle."
     },
     {
       "key": "ENERGY expression · year.need.b",
@@ -205,7 +205,7 @@
     },
     {
       "key": "ENERGY mind · year.need",
-      "text": "All through this year you live with {el}, the energy of Mind, a support your chart runs short of. You take your questions to people who know the answers and stay until you understand them."
+      "text": "All through this year you live with {el}, the energy of Mind, the support your chart needs. You take your questions to people who know the answers and stay until you understand them."
     },
     {
       "key": "ENERGY mind · year.need.b",
@@ -225,7 +225,7 @@
     },
     {
       "key": "ENERGY order · year.grow.b",
-      "text": "Into one more year with {el}, you find the frame still holding. You let last year's duties settle into habit, then give the newer ones your full attention."
+      "text": "Into one more year with {el}, you keep the frame you built. You let last year's duties settle into habit, then give the newer ones your full attention."
     },
     {
       "key": "ENERGY order · year.heavy",
@@ -237,7 +237,7 @@
     },
     {
       "key": "ENERGY order · year.need",
-      "text": "All year you meet {el}, the energy of Order and a frame your chart runs short of. You give your strength a shape inside clear tasks and fair rules, keeping your word in the small things."
+      "text": "All year you meet {el}, the energy of Order and the frame your chart needs. You give your strength a shape inside clear tasks and fair rules, keeping your word in the small things."
     },
     {
       "key": "ENERGY order · year.need.b",
@@ -261,7 +261,7 @@
     },
     {
       "key": "ENERGY action · year.need.early",
-      "text": "This year you get going with {el}, the energy of Action, a push you could use more of. You start the things you keep talking about, following each one up the same week."
+      "text": "From the first weeks of this year you get going with {el}, the energy of Action, a push you could use more of. You start the things you keep talking about, following each one up the same week."
     },
     {
       "key": "ENERGY action · year.need.b.early",
@@ -285,11 +285,11 @@
     },
     {
       "key": "ENERGY body · year.core_over.early",
-      "text": "This year you meet {el}, your own energy, as extra fight your chart does not need. You want to win each game and each argument, then find it goes better when you let someone else choose first."
+      "text": "Over this year you meet {el}, your own energy, as extra fight your chart does not need. You want to win each game and each argument, then find it goes better when you let someone else choose first."
     },
     {
       "key": "ENERGY body · year.core_over.b.early",
-      "text": "You start a second year with more fight in you than your chart needs, from {el}. You cool old squabbles with friends by giving way first and taking some time on your own."
+      "text": "You start a second year of {el} with more fight in you than your chart needs. You cool old squabbles with friends by giving way first and taking some time on your own."
     },
     {
       "key": "ENERGY body · year.core_under.early",
@@ -317,7 +317,7 @@
     },
     {
       "key": "ENERGY expression · year.heavy.early",
-      "text": "All year you live with {el}, the energy of Expression, and speak before you think. You catch yourself answering back before you have thought, then hear your friend out before you reply."
+      "text": "Day after day this year you live with {el}, the energy of Expression, and speak before you think. You catch yourself answering back before you have thought, then hear your friend out before you reply."
     },
     {
       "key": "ENERGY expression · year.heavy.b.early",
@@ -325,7 +325,7 @@
     },
     {
       "key": "ENERGY expression · year.need.early",
-      "text": "This year you reach for {el}, the energy of Expression, an outlet you could use more of. You share the drawings, songs or stories you kept to yourself and let friends see them."
+      "text": "Term by term you reach for {el}, the energy of Expression, an outlet you could use more of. You share the drawings, songs or stories you kept to yourself and let friends see them."
     },
     {
       "key": "ENERGY expression · year.need.b.early",
@@ -349,7 +349,7 @@
     },
     {
       "key": "ENERGY mind · year.heavy.early",
-      "text": "This year you meet {el}, the energy of Mind, as worry that slows you down. You think a plan over for days, then start once you make one small part of it."
+      "text": "Through the school year you meet {el}, the energy of Mind, as worry that slows you down. You think a plan over for days, then start once you make one small part of it."
     },
     {
       "key": "ENERGY mind · year.heavy.b.early",
@@ -357,7 +357,7 @@
     },
     {
       "key": "ENERGY mind · year.need.early",
-      "text": "This year you look to {el}, the energy of Mind, for help you could use more of. You bring your questions to a teacher or someone at home and keep asking until it makes sense."
+      "text": "Day to day this year you look to {el}, the energy of Mind, for help you could use more of. You bring your questions to a teacher or someone at home and keep asking until it makes sense."
     },
     {
       "key": "ENERGY mind · year.need.b.early",
@@ -381,7 +381,7 @@
     },
     {
       "key": "ENERGY order · year.heavy.early",
-      "text": "This year you work under strict rules and high marks with {el}, the energy of Order. You do your best to get things right, then let go of it with a friend who makes you laugh."
+      "text": "At school this year you work with {el}, the energy of Order, under strict rules and a push for high marks. You do your best to get things right, then let go of it with a friend who makes you laugh."
     },
     {
       "key": "ENERGY order · year.heavy.b.early",
@@ -389,7 +389,7 @@
     },
     {
       "key": "ENERGY order · year.need.early",
-      "text": "This year you look for {el}, the energy of Order, a shape you could use more of. You give your week a shape with a set time for homework, sticking to what you promise."
+      "text": "This year you look for {el}, the energy of Order, a routine you could use more of. You give your week a shape with a set time for homework, sticking to what you promise."
     },
     {
       "key": "ENERGY order · year.need.b.early",

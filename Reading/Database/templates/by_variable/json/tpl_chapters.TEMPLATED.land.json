@@ -106,7 +106,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.year",
           "form": "year",
-          "text": "All this year, you meet strong pressure to change an old family arrangement and talk it through one conversation after another."
+          "text": "All this year, you meet pressure from your family to change an old arrangement and talk it through one conversation after another."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.year.late",
@@ -132,7 +132,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.month.late",
           "form": "year.late",
-          "text": "Pressed this year to change the part you play, you decide step by step which work to keep."
+          "text": "Pressed this year to change the part you play, you decide step by step which tasks to keep."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.month.early",
@@ -211,7 +211,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.month.late",
           "form": "year.late",
-          "text": "You protect your goodwill this year by taking your time, as those you work beside look more closely at what you do."
+          "text": "You protect your goodwill this year by taking your time, as the people you share a task with look more closely at what you do."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.month.early",
@@ -226,7 +226,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.month.late.b",
           "form": "year.late.b",
-          "text": "You notice the people who share your work looking harder at it this year, and answer each question without hurry."
+          "text": "You notice the people beside you in a shared task looking harder at it this year, and answer each question without hurry."
         }
       ]
     },
@@ -369,7 +369,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.month.late",
           "form": "year.late",
-          "text": "Through this year you are pulled deeper into the work you choose and weigh how much to promise the people beside you."
+          "text": "Through this year you are pulled deeper into a shared task you chose and weigh how much to promise the people beside you."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.month.early",
@@ -422,7 +422,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.year.early",
           "form": "year.early",
-          "text": "You get pulled into a plan your whole family shares this year, then choose a part in it you want to do."
+          "text": "You get pulled into a plan your whole family shares this year, then choose the part you want to play."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.year.b",
@@ -433,6 +433,11 @@
           "key": "TEMPLATED tpl_almanac · land.year.frame.year.late.b",
           "form": "year.late.b",
           "text": "You are asked into a plan that gathers your wider family this year, and give it the time you choose."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.year.frame.year.early.b",
+          "form": "year.early.b",
+          "text": "You see your family gather round one shared plan this year, then pick a way to help that suits you."
         }
       ]
     },
@@ -448,7 +453,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month.late",
           "form": "year.late",
-          "text": "You see friends and younger hands gather this year around work you care about, then choose how much of it to hand on."
+          "text": "You see friends and younger hands gather this year around a cause you care about, then choose how much of it to hand on."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month.early",
@@ -463,7 +468,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month.late.b",
           "form": "year.late.b",
-          "text": "You find others rallying to work you care about this year, and pass part of it to those who want to learn."
+          "text": "You find others rallying to a project you hold dear this year, and pass part of it to those who want to learn."
         }
       ]
     },
@@ -537,7 +542,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.month.late",
           "form": "year.late",
-          "text": "Once more this year, you take up a piece of unfinished business in your work and give it short spells that leave your rest alone."
+          "text": "Once more this year, you take up a piece of unfinished business and give it short spells, keeping your rest whole."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.month.early",

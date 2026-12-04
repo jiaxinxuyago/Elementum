@@ -1,0 +1,47 @@
+[
+ {
+  "id": "LC-FPN001",
+  "item": "3",
+  "key": "TEMPLATED tpl_chapters · ground.presses.grow.c",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You meet that help halfway, as the {e} gives part of its strength to holding down the {g} underneath.",
+  "note": "Q4-013 (the auditor's \"keeping in check\" written as the locked \"holding down\"). Read on the third use of its key on one page, counting ground uses in page order (each chapter, then its current decade, then the later chapters); falls back to the base line when missing (chaptersResolve.js). No .lived.c: the third use is never a lived key on the rescore2 pages (tools/ground-third.py)."
+ },
+ {
+  "id": "LC-FPN002",
+  "item": "3",
+  "key": "TEMPLATED tpl_chapters · ground.matches.release.c",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You take the strain without a break here, since the {g} underneath matches the {e} and adds its weight.",
+  "note": "Read on the third use of its key on one page, counting ground uses in page order (each chapter, then its current decade, then the later chapters); falls back to the base line when missing (chaptersResolve.js). No .lived.c: the third use is never a lived key on the rescore2 pages (tools/ground-third.py)."
+ },
+ {
+  "id": "LC-FPN003",
+  "item": "3",
+  "key": "TEMPLATED tpl_chapters · ground.resists.grow.c",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You earn that help a step at a time, because the {g} underneath keeps pushing back at the {e}.",
+  "note": "Read on the third use of its key on one page, counting ground uses in page order (each chapter, then its current decade, then the later chapters); falls back to the base line when missing (chaptersResolve.js). No .lived.c: the third use is never a lived key on the rescore2 pages (tools/ground-third.py)."
+ },
+ {
+  "id": "LC-FPN004",
+  "item": "3",
+  "key": "TEMPLATED tpl_chapters · ground.feeds.release.c",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find the strain rising again whenever you set it down, as the {g} underneath feeds the {e} without a pause.",
+  "note": "Read on the third use of its key on one page, counting ground uses in page order (each chapter, then its current decade, then the later chapters); falls back to the base line when missing (chaptersResolve.js). No .lived.c: the third use is never a lived key on the rescore2 pages (tools/ground-third.py)."
+ },
+ {
+  "id": "LC-FPN005",
+  "item": "3",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.year.early.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You see your family gather round one shared plan this year, then pick a way to help that suits you.",
+  "note": "Q1-001 (L105 printed land.year.frame.year.early for 2027 and 2031). Read on the second year card that reads land.year.frame.year.early (the existing .b step in chaptersResolve.js, no code change); falls back to the .early line when missing. Shared with Your Almanac's Year page."
+ }
+]

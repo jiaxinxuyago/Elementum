@@ -142,8 +142,9 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
         d.ground = l.ground ? unit(groundKeys(l.ground.rel, l.dir, false), dGround('now'), { el: l.el, g: l.ground.el }) : null;
         // the favours skip the domains the chapter has already read (audit M6 A)
         const shown = new Set(lines.map((x) => x.domain));
-        // a decade from sixty-five shows no Career chip; the next domain by the ranking fills in (re-score rule 5, 2026-12-04)
-        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm) && !(l.startAge >= 65 && dm === 'Career')).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`, `What ${l.fn} brings|the rest`) }));
+        // a decade from sixty-five shows no Career chip; the next domain by the ranking fills in (re-score rule 5, 2026-12-04).
+        // From the reader's sixty-fifth year no current decade shows one either, whenever it began (final pass, Q4-001)
+        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm) && !((l.startAge >= 65 || age >= 65) && dm === 'Career')).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`, `What ${l.fn} brings|the rest`) }));
       }
       return d;
     });
@@ -163,11 +164,15 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     }
     return out;
   });
-  // LC-2 A (2026-12-03): a ground key read a second time on the page (the chapters in order, then the current decade)
-  // reads its .b line where one is written; a third use reads the base line again
-  { const seen = {}; const second = (u, fill) => { if (!u || u.draft) return u; seen[u.key] = (seen[u.key] || 0) + 1; return seen[u.key] === 2 && CHAPTER_UNITS[`${u.key}.b`] != null ? unit(`${u.key}.b`, '', fill) : u; };
-    for (const c of chapters) if (c.groundU) c.groundU = second(c.groundU, { el: c.energy.el, g: c.energy.ground.el });
-    for (const c of chapters) for (const d of c.decades) if (d.ground) d.ground = second(d.ground, { el: d.el, g: d.groundEl }); }
+  // LC-2 A (2026-12-03): a ground key read a second time on the page reads its .b line where one is written. Final pass
+  // (2026-12-04, Q1-001): the uses are counted in page order (each chapter, then its current decade, then the later
+  // chapters), and a third use reads its .c line where one is written; otherwise the base line, as before
+  { const seen = {}; const nth = (u, fill) => { if (!u || u.draft) return u; const n = (seen[u.key] = (seen[u.key] || 0) + 1); const v = n === 2 ? 'b' : n === 3 ? 'c' : null;
+      return v && CHAPTER_UNITS[`${u.key}.${v}`] != null ? unit(`${u.key}.${v}`, '', fill) : u; };
+    for (const c of chapters) {
+      if (c.groundU) c.groundU = nth(c.groundU, { el: c.energy.el, g: c.energy.ground.el });
+      for (const d of c.decades) if (d.ground) d.ground = nth(d.ground, { el: d.el, g: d.groundEl });
+    } }
 
   // the years: this year and the next five, across the decade's end (R1 A); lived years of the decade as chips
   const nextDec = cur ? luck.find((l) => l.startYear === cur.endYear + 1) : null;

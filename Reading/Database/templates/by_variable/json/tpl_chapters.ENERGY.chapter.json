@@ -110,7 +110,7 @@
         {
           "key": "ENERGY body · chapter.year.grow.lived",
           "form": "lived",
-          "text": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You came out of those years steadier on your own feet than you began."
+          "text": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You ended those years steadier on your own feet than when you started."
         },
         {
           "key": "ENERGY body · chapter.year.grow.now",
@@ -199,7 +199,7 @@
         {
           "key": "ENERGY body · chapter.day.grow.coming.early",
           "form": "coming.early",
-          "text": "From your mid-thirties you build a home of your own with {el}, your own energy, and your chart grows stronger for it. You run things your own way there and say what you want for the place. You meet those years surer of what is yours."
+          "text": "From your mid-thirties you build a home of your own with {el}, your own energy, and your chart grows stronger for it. You run things the way you like there and say what you want for the place. You meet those years surer of what is yours."
         }
       ]
     },
@@ -357,7 +357,7 @@
         {
           "key": "ENERGY mind · chapter.day.grow.coming.early",
           "form": "coming.early",
-          "text": "From your mid-thirties you settle into a home of your own with {el}, the energy of Mind, and your chart welcomes it. You find a quiet place there to rest, read and think. You come home from a full day and get your strength back there."
+          "text": "From your mid-thirties you settle into a home of your own with {el}, the energy of Mind, and your chart welcomes it. You find a quiet place there to rest, read and think. You come home from a full day and get your strength back."
         }
       ]
     },
@@ -489,7 +489,7 @@
         {
           "key": "ENERGY expression · chapter.month.release.now",
           "form": "now",
-          "text": "Since your late teens you have lived with {el}, the energy of Expression, while your chart wants less of it. Your voice has outrun your position, and some of the people in charge have bristled at it. You are learning to ask what they want before you object, and that a day of silence keeps your place."
+          "text": "Since your late teens you have lived with {el}, the energy of Expression, while your chart wants less of it. Your voice has outrun your position, and some of the people in charge have bristled at it. You are learning to ask what they want before you object, and to let a day of silence keep your place."
         }
       ]
     },
@@ -647,7 +647,7 @@
         {
           "key": "ENERGY action · chapter.month.release.now",
           "form": "now",
-          "text": "Since your late teens you have had more to chase than you catch with {el}, the energy of Action, which works against your chart. Offers and side plans come at you, along with people who want your time. You get through by finishing what you started before you take on the next thing."
+          "text": "Since your late teens you have lived with {el}, the energy of Action, which works against your chart. Offers and side plans come at you, along with people who want your time. You stay on top of it by finishing what you started before you take on the next thing."
         }
       ]
     },
@@ -747,7 +747,7 @@
         {
           "key": "ENERGY order · chapter.year.grow.now",
           "form": "now",
-          "text": "Since your first years home and school have given you {el}, the energy of Order, which steadies your chart. You keep set hours and have a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to."
+          "text": "Since your first years you have had {el}, the energy of Order, which steadies your chart at home and at school. You keep set hours and have a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to."
         }
       ]
     },
@@ -758,7 +758,7 @@
         {
           "key": "ENERGY order · chapter.year.release.lived",
           "form": "lived",
-          "text": "In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict hours and an older relative who expected more than you could give. You found your ease in hours that were your own, and keeping them became a quiet strength."
+          "text": "In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict routines and an older relative who expected more than you could give. You found your ease in hours that were your own, and keeping them became a quiet strength."
         },
         {
           "key": "ENERGY order · chapter.year.release.now",
@@ -826,7 +826,7 @@
         {
           "key": "ENERGY order · chapter.day.grow.now",
           "form": "now",
-          "text": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart welcomes. You hold a clear place there, with duties that are plainly yours and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it."
+          "text": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart welcomes. You hold a clear place there, with duties that are plainly yours and habits that keep the household steady. Each morning you know what the day asks of you, and the week stands straighter for it."
         },
         {
           "key": "ENERGY order · chapter.day.grow.coming.early",
@@ -857,7 +857,7 @@
         {
           "key": "ENERGY order · chapter.day.release.coming.early",
           "form": "coming.early",
-          "text": "From your mid-thirties you run a busy home with {el}, the energy of Order, more of it than your chart wants. The home asks a lot of you, with a full calendar and plenty of rules to keep. You stay calm by keeping a day each week that nobody else plans."
+          "text": "From your mid-thirties you run a busy home with {el}, the energy of Order, more of it than your chart wants. The household asks a lot of you, with a full calendar and plenty of rules to keep. You stay calm by keeping a day each week that nobody else plans."
         }
       ]
     },

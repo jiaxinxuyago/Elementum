@@ -94,7 +94,7 @@ One row a member. The map holds the rule of this class (80 members: FAMILY × DO
 | `action_Love_grow` | written | `decade` | `ENERGY action · favours.decade.Love.grow` | New plans as a pair\|the usual weekend |
 | `action_Love_release` | written | `decade` | `ENERGY action · favours.decade.Love.release` | An evening with no plans\|another shared project |
 | `action_Family_grow` | written | `decade` | `ENERGY action · favours.decade.Family.grow` | Doing up the house together\|each keeping to their own corner |
-| `action_Family_release` | written | `decade` | `ENERGY action · favours.decade.Family.release` | Turning up to help\|paying someone to |
+| `action_Family_release` | written | `decade` | `ENERGY action · favours.decade.Family.release` | Turning up to help\|paying for help |
 | `action_Social_grow` | written | `decade` | `ENERGY action · favours.decade.Social.grow` | Friends who do business\|friends who just chat |
 | `action_Social_release` | written | `decade` | `ENERGY action · favours.decade.Social.release` | A walk with a friend\|a full diary |
 | `action_Health_grow` | written | `decade` | `ENERGY action · favours.decade.Health.grow` | A day on your feet\|a morning in bed |

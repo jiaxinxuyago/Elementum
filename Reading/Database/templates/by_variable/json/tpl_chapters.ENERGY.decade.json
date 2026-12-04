@@ -118,12 +118,12 @@
         {
           "key": "ENERGY body · decade.grow.coming.a",
           "form": "coming.a",
-          "text": "You take in {el} and find a sturdier sense of yourself. You stand by your own judgement wherever you are, and approval matters less to you."
+          "text": "Later on, you take in {el} and find a sturdier sense of yourself. You stand by your own judgement wherever you are, and approval matters less to you."
         },
         {
           "key": "ENERGY body · decade.grow.coming.b",
           "form": "coming.b",
-          "text": "You sharpen up with {el} among friends and rivals who keep you on your toes. You compete in the open and enjoy the contest whichever way it goes."
+          "text": "Once that decade starts, you sharpen up with {el} among friends and rivals who keep you on your toes. You compete in the open and enjoy the contest whichever way it goes."
         },
         {
           "key": "ENERGY body · decade.grow.early.a",
@@ -138,12 +138,12 @@
         {
           "key": "ENERGY body · decade.grow.late.coming.a",
           "form": "late.coming.a",
-          "text": "You gain {el} in a firmer will and a say in your own affairs. You keep your position in an argument and choose company that treats you as an equal."
+          "text": "Later on, you gain {el} in a firmer will and a say in your own affairs. You keep your position in an argument and choose company that treats you as an equal."
         },
         {
           "key": "ENERGY body · decade.grow.late.coming.b",
           "form": "late.coming.b",
-          "text": "You find {el} in old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece."
+          "text": "When that decade opens, you find {el} in old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece."
         },
         {
           "key": "ENERGY body · decade.grow.late.lived.a",
@@ -194,12 +194,12 @@
         {
           "key": "ENERGY body · decade.release.coming.a",
           "form": "coming.a",
-          "text": "You get more {el} than your chart needs, a grip that holds harder than the moment asks. You loosen it by giving way on the first small point before you decide the matter."
+          "text": "Later on, you get more {el} than your chart needs, a grip that holds harder than the moment asks. You loosen it by giving way on the first small point before you decide the matter."
         },
         {
           "key": "ENERGY body · decade.release.coming.b",
           "form": "coming.b",
-          "text": "You show {el} in a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win."
+          "text": "In that decade you show {el} in a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win."
         },
         {
           "key": "ENERGY body · decade.release.early.a",
@@ -214,12 +214,12 @@
         {
           "key": "ENERGY body · decade.release.late.coming.a",
           "form": "late.coming.a",
-          "text": "You get the urge from {el} to carry every load and win every point. You hand the heavier jobs to whoever offers and save your strength for the tasks you choose."
+          "text": "Through those ten years you get the urge from {el} to carry every load and win every point. You hand the heavier jobs to whoever offers and save your strength for the tasks you choose."
         },
         {
           "key": "ENERGY body · decade.release.late.coming.b",
           "form": "late.coming.b",
-          "text": "You dig in with {el}, a stubborn streak that friends and the people after you notice. You let more quarrels go once you give way on the small things and step back for a day."
+          "text": "Later on, you dig in with {el}, a stubborn streak that friends and the people after you notice. You let more quarrels go once you give way on the small things and step back for a day."
         },
         {
           "key": "ENERGY body · decade.release.late.lived.a",
@@ -249,7 +249,7 @@
         {
           "key": "ENERGY body · decade.release.now",
           "form": "now",
-          "text": "This decade you live with {el} as a surplus of your own energy, and it makes you stubborn with equals. People at work want the same ground you do, and every meeting turns into a test of will. You do better when you let a colleague's plan stand and put your weight behind it."
+          "text": "This decade you live with {el}, your own energy, though your chart leans away from it. It makes you stubborn with equals, and every meeting at work turns into a test of will. You do better when you let a colleague's plan stand and put your weight behind it."
         },
         {
           "key": "ENERGY body · decade.release.early.now",
@@ -270,12 +270,12 @@
         {
           "key": "ENERGY mind · decade.grow.coming.a",
           "form": "coming.a",
-          "text": "You get the chance with {el} to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you."
+          "text": "By then you get the chance with {el} to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you."
         },
         {
           "key": "ENERGY mind · decade.grow.coming.b",
           "form": "coming.b",
-          "text": "You take {el} as help offered freely by people further along than you. You accept support without keeping score and rest when you are tired."
+          "text": "Once that decade starts, you take {el} as help offered freely by people further along than you. You accept support without keeping score and rest when you are tired."
         },
         {
           "key": "ENERGY mind · decade.grow.early.a",
@@ -290,7 +290,7 @@
         {
           "key": "ENERGY mind · decade.grow.late.coming.a",
           "form": "late.coming.a",
-          "text": "You find {el} in unhurried time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger."
+          "text": "Through those ten years you find {el} in unhurried time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger."
         },
         {
           "key": "ENERGY mind · decade.grow.late.coming.b",
@@ -346,12 +346,12 @@
         {
           "key": "ENERGY mind · decade.release.coming.a",
           "form": "coming.a",
-          "text": "You hear {el} as advice you did not ask for, from people who mean well. You trust your own reading of things once you have built or repaired something that day."
+          "text": "Later on, you hear {el} as advice you did not ask for, from people who mean well. You trust your own reading of things once you have built or repaired something that day."
         },
         {
           "key": "ENERGY mind · decade.release.coming.b",
           "form": "coming.b",
-          "text": "You meet {el} as full shelves of reading and plans that stall before they start. You get unstuck by making or mending one small thing before you plan another."
+          "text": "By then you meet {el} as full shelves of reading and plans that stall before they start. You get unstuck by making or mending one small thing before you plan another."
         },
         {
           "key": "ENERGY mind · decade.release.early.a",
@@ -366,12 +366,12 @@
         {
           "key": "ENERGY mind · decade.release.late.coming.a",
           "form": "late.coming.a",
-          "text": "You spend long afternoons with {el}, turning the past over and over. You keep the thinking in its place with one job a day, a loaf baked or a border weeded."
+          "text": "By then you spend long afternoons with {el}, turning the past over and over. You keep the thinking in its place with one job a day, a loaf baked or a border weeded."
         },
         {
           "key": "ENERGY mind · decade.release.late.coming.b",
           "form": "late.coming.b",
-          "text": "You watch plans for the house and the garden stay on paper, with {el} behind the delay. You get them moving by doing the first plain step yourself, a post set or a cupboard cleared."
+          "text": "In that decade you watch plans for the house and the garden stay on paper, with {el} behind the delay. You get them moving by doing the first plain step yourself, a post set or a cupboard cleared."
         },
         {
           "key": "ENERGY mind · decade.release.late.lived.a",
@@ -422,12 +422,12 @@
         {
           "key": "ENERGY expression · decade.grow.coming.a",
           "form": "coming.a",
-          "text": "You find an outlet in {el}, one your chart takes to. You say what you think the moment you think it, and the words come out whole."
+          "text": "Once that decade starts, you find an outlet in {el}, one your chart takes to. You say what you think the moment you think it, and the words come out whole."
         },
         {
           "key": "ENERGY expression · decade.grow.coming.b",
           "form": "coming.b",
-          "text": "You have a skill ready to show with {el}, and people keen to learn it. You teach, make or perform for them and say yes when they ask to see more."
+          "text": "In that decade you have a skill ready to show with {el}, and people keen to learn it. You teach, make or perform for them and say yes when they ask to see more."
         },
         {
           "key": "ENERGY expression · decade.grow.early.a",
@@ -442,12 +442,12 @@
         {
           "key": "ENERGY expression · decade.grow.late.coming.a",
           "form": "late.coming.a",
-          "text": "You take pleasure in {el} by showing someone younger how a thing is made. You teach by doing as much as by telling and take your time over each step."
+          "text": "In that decade you take pleasure in {el} by showing someone younger how a thing is made. You teach by doing as much as by telling and take your time over each step."
         },
         {
           "key": "ENERGY expression · decade.grow.late.coming.b",
           "form": "late.coming.b",
-          "text": "You get an appetite from {el} for new tastes, new places and an evening out for no reason. You go when you are asked and come home with a story to tell."
+          "text": "By then you get an appetite from {el} for new tastes, new places and an evening out for no reason. You go when you are asked and come home with a story to tell."
         },
         {
           "key": "ENERGY expression · decade.grow.late.lived.a",
@@ -498,12 +498,12 @@
         {
           "key": "ENERGY expression · decade.release.coming.a",
           "form": "coming.a",
-          "text": "You speak with {el} in a voice that runs faster than your patience. You keep your standing by hearing the other person out and sending the shorter reply."
+          "text": "In that decade you find a voice in {el} that runs faster than your patience. You keep your standing by hearing the other person out and sending the shorter reply."
         },
         {
           "key": "ENERGY expression · decade.release.coming.b",
           "form": "coming.b",
-          "text": "You have ideas from {el} that you want to say aloud before they are ready. You try each one on a single listener first and wait for what comes back."
+          "text": "By then you have ideas from {el} that you want to say aloud before they are ready. You try each one on a single listener first and wait for what comes back."
         },
         {
           "key": "ENERGY expression · decade.release.early.a",
@@ -518,12 +518,12 @@
         {
           "key": "ENERGY expression · decade.release.late.coming.a",
           "form": "late.coming.a",
-          "text": "You live with {el} as a restless wish to say what you have kept to yourself. You ask first how the other person is, then choose your moment and say it kindly."
+          "text": "When that decade opens, you live with {el} as a restless wish to say what you have kept to yourself. You ask first how the other person is, then choose your moment and say it kindly."
         },
         {
           "key": "ENERGY expression · decade.release.late.coming.b",
           "form": "late.coming.b",
-          "text": "You get more to say and more to make from {el} than your days hold. You check with a friend before you start, then let half of it go and enjoy the rest for longer."
+          "text": "In that decade you get more to say and more to make from {el} than your days hold. You check with a friend before you start, then let half of it go and enjoy the rest for longer."
         },
         {
           "key": "ENERGY expression · decade.release.late.lived.a",
@@ -574,12 +574,12 @@
         {
           "key": "ENERGY action · decade.grow.coming.a",
           "form": "coming.a",
-          "text": "You find {el} through practical work that asks for steady care, a trade, a household or savings you tend. You give it that care week by week and keep your own accounts."
+          "text": "By then you find {el} through practical work that asks for steady care, a trade, a household or savings you tend. You give it that care week by week and keep your own accounts."
         },
         {
           "key": "ENERGY action · decade.grow.coming.b",
           "form": "coming.b",
-          "text": "You come across {el} in chances that open sideways, a neighbour's idea or a skill someone asks you for. You follow up the ones that suit you and look in places you had passed over."
+          "text": "Later on, you come across {el} in chances that open sideways, a neighbour's idea or a skill someone asks you for. You follow up the ones that suit you and look in places you had passed over."
         },
         {
           "key": "ENERGY action · decade.grow.early.a",
@@ -594,12 +594,12 @@
         {
           "key": "ENERGY action · decade.grow.late.coming.a",
           "form": "late.coming.a",
-          "text": "You keep up what you have built with {el}, a house, a plot or a set of accounts. You spend with a clear head and choose where to be generous."
+          "text": "By then you keep up what you have built with {el}, a house, a plot or a set of accounts. You spend with a clear head and choose where to be generous."
         },
         {
           "key": "ENERGY action · decade.grow.late.coming.b",
           "form": "late.coming.b",
-          "text": "You take up {el} in practical chances, a plan with friends or a use for something you own. You say yes to the ones you have the time and strength to finish."
+          "text": "Through those ten years you take up {el} in practical chances, a plan with friends or a use for something you own. You say yes to the ones you have the time and strength to finish."
         },
         {
           "key": "ENERGY action · decade.grow.late.lived.a",
@@ -650,12 +650,12 @@
         {
           "key": "ENERGY action · decade.release.coming.a",
           "form": "coming.a",
-          "text": "You are pulled in several directions at once by {el}, with demands from every side. You keep your footing by taking one task, finishing it and only then picking up the next."
+          "text": "Once that decade starts, you are pulled in several directions at once by {el}, with demands from every side. You keep your footing by taking one task, finishing it and only then picking up the next."
         },
         {
           "key": "ENERGY action · decade.release.coming.b",
           "form": "coming.b",
-          "text": "You have more to earn and more to spend with {el}, and every gain costs you an afternoon. You take on less and turn down the offers that cost more than they give."
+          "text": "Later on, you have more to earn and more to spend with {el}, and every gain costs you an afternoon. You take on less and turn down the offers that cost more than they give."
         },
         {
           "key": "ENERGY action · decade.release.early.a",
@@ -670,12 +670,12 @@
         {
           "key": "ENERGY action · decade.release.late.coming.a",
           "form": "late.coming.a",
-          "text": "You find {el} in offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want."
+          "text": "Later on, you meet {el} in offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want."
         },
         {
           "key": "ENERGY action · decade.release.late.coming.b",
           "form": "late.coming.b",
-          "text": "You meet {el} in the busy running of a house, with things to fix and move and pay for at once. You do the one that matters most each day and leave the others for another week."
+          "text": "In that decade you meet {el} in the busy running of a house, with things to fix and move and pay for at once. You do the one that matters most each day and let the rest wait."
         },
         {
           "key": "ENERGY action · decade.release.late.lived.a",
@@ -726,12 +726,12 @@
         {
           "key": "ENERGY order · decade.grow.coming.a",
           "form": "coming.a",
-          "text": "You put {el} to use as pressure, a hard deadline or a role with stakes. You think more clearly with the clock running."
+          "text": "Through those ten years you put {el} to use as pressure, a hard deadline or a role with stakes. You think more clearly with the clock running."
         },
         {
           "key": "ENERGY order · decade.grow.coming.b",
           "form": "coming.b",
-          "text": "You earn a name with {el}, one that arrives before you do, among people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience."
+          "text": "In that decade you earn a name with {el}, one that arrives before you do, among people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience."
         },
         {
           "key": "ENERGY order · decade.grow.early.a",
@@ -746,12 +746,12 @@
         {
           "key": "ENERGY order · decade.grow.late.coming.a",
           "form": "late.coming.a",
-          "text": "You settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you."
+          "text": "Once that decade starts, you settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you."
         },
         {
           "key": "ENERGY order · decade.grow.late.coming.b",
           "form": "late.coming.b",
-          "text": "You come by {el} through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel."
+          "text": "In that decade you come by {el} through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel."
         },
         {
           "key": "ENERGY order · decade.grow.late.lived.a",
@@ -807,7 +807,7 @@
         {
           "key": "ENERGY order · decade.release.coming.b",
           "form": "coming.b",
-          "text": "You find your name on more things as {el} turns a brighter spotlight on you. You get through by working to your own clock and keeping a free day each week for yourself."
+          "text": "By then you find your name on more things as {el} turns a brighter spotlight on you. You get through by working to your own clock and keeping a free day each week for yourself."
         },
         {
           "key": "ENERGY order · decade.release.early.a",
@@ -822,12 +822,12 @@
         {
           "key": "ENERGY order · decade.release.late.coming.a",
           "form": "late.coming.a",
-          "text": "You shoulder {el} in a role you did not ask for, keeping everyone else's plans in order. You do it in your own time and turn down whatever belongs to someone else."
+          "text": "By then you shoulder {el} in a role you did not ask for, keeping everyone else's plans in order. You do it in your own time and turn down whatever belongs to someone else."
         },
         {
           "key": "ENERGY order · decade.release.late.coming.b",
           "form": "late.coming.b",
-          "text": "You carry {el} as a name to live up to, with eyes on how you hold it. You set it down each evening with someone close who wants you and not your name."
+          "text": "In that decade you carry {el} as a name to live up to, with eyes on how you hold it. You set it down each evening with someone close who wants you and not your name."
         },
         {
           "key": "ENERGY order · decade.release.late.lived.a",

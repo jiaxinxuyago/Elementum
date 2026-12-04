@@ -1,0 +1,389 @@
+{
+ "units": [
+  {
+   "key": "ENERGY action · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "By then you find {el} through practical work that asks for steady care, a trade, a household or savings you tend. You give it that care week by week and keep your own accounts."
+  },
+  {
+   "key": "ENERGY action · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "Later on, you come across {el} in chances that open sideways, a neighbour's idea or a skill someone asks you for. You follow up the ones that suit you and look in places you had passed over."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "By then you keep up what you have built with {el}, a house, a plot or a set of accounts. You spend with a clear head and choose where to be generous."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "Through those ten years you take up {el} in practical chances, a plan with friends or a use for something you own. You say yes to the ones you have the time and strength to finish."
+  },
+  {
+   "key": "ENERGY action · decade.release.coming.a",
+   "kind": "decade_energy",
+   "text": "Once that decade starts, you are pulled in several directions at once by {el}, with demands from every side. You keep your footing by taking one task, finishing it and only then picking up the next."
+  },
+  {
+   "key": "ENERGY action · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "Later on, you have more to earn and more to spend with {el}, and every gain costs you an afternoon. You take on less and turn down the offers that cost more than they give."
+  },
+  {
+   "key": "ENERGY action · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "Later on, you meet {el} in offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want."
+  },
+  {
+   "key": "ENERGY action · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you meet {el} in the busy running of a house, with things to fix and move and pay for at once. You do the one that matters most each day and let the rest wait."
+  },
+  {
+   "key": "ENERGY body · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "Later on, you take in {el} and find a sturdier sense of yourself. You stand by your own judgement wherever you are, and approval matters less to you."
+  },
+  {
+   "key": "ENERGY body · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "Once that decade starts, you sharpen up with {el} among friends and rivals who keep you on your toes. You compete in the open and enjoy the contest whichever way it goes."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "Later on, you gain {el} in a firmer will and a say in your own affairs. You keep your position in an argument and choose company that treats you as an equal."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "When that decade opens, you find {el} in old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece."
+  },
+  {
+   "key": "ENERGY body · decade.release.coming.a",
+   "kind": "decade_energy",
+   "text": "Later on, you get more {el} than your chart needs, a grip that holds harder than the moment asks. You loosen it by giving way on the first small point before you decide the matter."
+  },
+  {
+   "key": "ENERGY body · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you show {el} in a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win."
+  },
+  {
+   "key": "ENERGY body · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "Through those ten years you get the urge from {el} to carry every load and win every point. You hand the heavier jobs to whoever offers and save your strength for the tasks you choose."
+  },
+  {
+   "key": "ENERGY body · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "Later on, you dig in with {el}, a stubborn streak that friends and the people after you notice. You let more quarrels go once you give way on the small things and step back for a day."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "Once that decade starts, you find an outlet in {el}, one your chart takes to. You say what you think the moment you think it, and the words come out whole."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you have a skill ready to show with {el}, and people keen to learn it. You teach, make or perform for them and say yes when they ask to see more."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "In that decade you take pleasure in {el} by showing someone younger how a thing is made. You teach by doing as much as by telling and take your time over each step."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "By then you get an appetite from {el} for new tastes, new places and an evening out for no reason. You go when you are asked and come home with a story to tell."
+  },
+  {
+   "key": "ENERGY expression · decade.release.coming.a",
+   "kind": "decade_energy",
+   "text": "In that decade you find a voice in {el} that runs faster than your patience. You keep your standing by hearing the other person out and sending the shorter reply."
+  },
+  {
+   "key": "ENERGY expression · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "By then you have ideas from {el} that you want to say aloud before they are ready. You try each one on a single listener first and wait for what comes back."
+  },
+  {
+   "key": "ENERGY expression · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "When that decade opens, you live with {el} as a restless wish to say what you have kept to yourself. You ask first how the other person is, then choose your moment and say it kindly."
+  },
+  {
+   "key": "ENERGY expression · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you get more to say and more to make from {el} than your days hold. You check with a friend before you start, then let half of it go and enjoy the rest for longer."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "By then you get the chance with {el} to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "Once that decade starts, you take {el} as help offered freely by people further along than you. You accept support without keeping score and rest when you are tired."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "Through those ten years you find {el} in unhurried time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger."
+  },
+  {
+   "key": "ENERGY mind · decade.release.coming.a",
+   "kind": "decade_energy",
+   "text": "Later on, you hear {el} as advice you did not ask for, from people who mean well. You trust your own reading of things once you have built or repaired something that day."
+  },
+  {
+   "key": "ENERGY mind · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "By then you meet {el} as full shelves of reading and plans that stall before they start. You get unstuck by making or mending one small thing before you plan another."
+  },
+  {
+   "key": "ENERGY mind · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "By then you spend long afternoons with {el}, turning the past over and over. You keep the thinking in its place with one job a day, a loaf baked or a border weeded."
+  },
+  {
+   "key": "ENERGY mind · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you watch plans for the house and the garden stay on paper, with {el} behind the delay. You get them moving by doing the first plain step yourself, a post set or a cupboard cleared."
+  },
+  {
+   "key": "ENERGY order · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "Through those ten years you put {el} to use as pressure, a hard deadline or a role with stakes. You think more clearly with the clock running."
+  },
+  {
+   "key": "ENERGY order · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you earn a name with {el}, one that arrives before you do, among people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience."
+  },
+  {
+   "key": "ENERGY order · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "Once that decade starts, you settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you."
+  },
+  {
+   "key": "ENERGY order · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you come by {el} through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel."
+  },
+  {
+   "key": "ENERGY order · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "By then you find your name on more things as {el} turns a brighter spotlight on you. You get through by working to your own clock and keeping a free day each week for yourself."
+  },
+  {
+   "key": "ENERGY order · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "By then you shoulder {el} in a role you did not ask for, keeping everyone else's plans in order. You do it in your own time and turn down whatever belongs to someone else."
+  },
+  {
+   "key": "ENERGY order · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "In that decade you carry {el} as a name to live up to, with eyes on how you hold it. You set it down each evening with someone close who wants you and not your name."
+  },
+  {
+   "key": "ENERGY body · decade.release.now",
+   "kind": "decade_now",
+   "text": "This decade you live with {el}, your own energy, though your chart leans away from it. It makes you stubborn with equals, and every meeting at work turns into a test of will. You do better when you let a colleague's plan stand and put your weight behind it."
+  },
+  {
+   "key": "ENERGY action · year.need",
+   "kind": "year_energy",
+   "text": "This whole year you take in {el}, the energy of Action, the reach your chart needs. You put your effort into offers and practical plans, and each one asks you to follow it up the same week."
+  },
+  {
+   "key": "ENERGY expression · year.need",
+   "kind": "year_energy",
+   "text": "This year you meet {el}, the energy of Expression, as the outlet your chart needs. You let words you held back find their way out, then show what you make beyond your own circle."
+  },
+  {
+   "key": "ENERGY mind · year.need",
+   "kind": "year_energy",
+   "text": "All through this year you live with {el}, the energy of Mind, the support your chart needs. You take your questions to people who know the answers and stay until you understand them."
+  },
+  {
+   "key": "ENERGY order · year.need",
+   "kind": "year_energy",
+   "text": "All year you meet {el}, the energy of Order and the frame your chart needs. You give your strength a shape inside clear tasks and fair rules, keeping your word in the small things."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month.late",
+   "kind": "land",
+   "text": "You protect your goodwill this year by taking your time, as the people you share a task with look more closely at what you do."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month.late.b",
+   "kind": "land",
+   "text": "You notice the people beside you in a shared task looking harder at it this year, and answer each question without hurry."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.month.late",
+   "kind": "land",
+   "text": "Pressed this year to change the part you play, you decide step by step which tasks to keep."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.month.late",
+   "kind": "land",
+   "text": "Through this year you are pulled deeper into a shared task you chose and weigh how much to promise the people beside you."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.month.late",
+   "kind": "land",
+   "text": "You see friends and younger hands gather this year around a cause you care about, then choose how much of it to hand on."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.month.late.b",
+   "kind": "land",
+   "text": "You find others rallying to a project you hold dear this year, and pass part of it to those who want to learn."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.month.late",
+   "kind": "land",
+   "text": "Once more this year, you take up a piece of unfinished business and give it short spells, keeping your rest whole."
+  },
+  {
+   "key": "ENERGY action · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have lived with {el}, the energy of Action, which works against your chart. Offers and side plans come at you, along with people who want your time. You stay on top of it by finishing what you started before you take on the next thing."
+  },
+  {
+   "key": "ENERGY action · year.need.early",
+   "kind": "year_energy",
+   "text": "From the first weeks of this year you get going with {el}, the energy of Action, a push you could use more of. You start the things you keep talking about, following each one up the same week."
+  },
+  {
+   "key": "ENERGY body · year.core_over.early",
+   "kind": "year_energy",
+   "text": "Over this year you meet {el}, your own energy, as extra fight your chart does not need. You want to win each game and each argument, then find it goes better when you let someone else choose first."
+  },
+  {
+   "key": "ENERGY expression · year.need.early",
+   "kind": "year_energy",
+   "text": "Term by term you reach for {el}, the energy of Expression, an outlet you could use more of. You share the drawings, songs or stories you kept to yourself and let friends see them."
+  },
+  {
+   "key": "ENERGY mind · year.heavy.early",
+   "kind": "year_energy",
+   "text": "Through the school year you meet {el}, the energy of Mind, as worry that slows you down. You think a plan over for days, then start once you make one small part of it."
+  },
+  {
+   "key": "ENERGY mind · year.need.early",
+   "kind": "year_energy",
+   "text": "Day to day this year you look to {el}, the energy of Mind, for help you could use more of. You bring your questions to a teacher or someone at home and keep asking until it makes sense."
+  },
+  {
+   "key": "ENERGY expression · year.heavy.early",
+   "kind": "year_energy",
+   "text": "Day after day this year you live with {el}, the energy of Expression, and speak before you think. You catch yourself answering back before you have thought, then hear your friend out before you reply."
+  },
+  {
+   "key": "ENERGY order · year.heavy.early",
+   "kind": "year_energy",
+   "text": "At school this year you work with {el}, the energy of Order, under strict rules and a push for high marks. You do your best to get things right, then let go of it with a friend who makes you laugh."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have lived with {el}, the energy of Expression, while your chart wants less of it. Your voice has outrun your position, and some of the people in charge have bristled at it. You are learning to ask what they want before you object, and to let a day of silence keep your place."
+  },
+  {
+   "key": "ENERGY order · chapter.year.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your first years you have had {el}, the energy of Order, which steadies your chart at home and at school. You keep set hours and have a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to."
+  },
+  {
+   "key": "ENERGY body · year.core_over.b.early",
+   "kind": "year_energy",
+   "text": "You start a second year of {el} with more fight in you than your chart needs. You cool old squabbles with friends by giving way first and taking some time on your own."
+  },
+  {
+   "key": "ENERGY order · year.need.early",
+   "kind": "year_energy",
+   "text": "This year you look for {el}, the energy of Order, a routine you could use more of. You give your week a shape with a set time for homework, sticking to what you promise."
+  },
+  {
+   "key": "ENERGY expression · year.grow",
+   "kind": "year_energy",
+   "text": "From the start of this year you have {el}, the energy of Expression, as a voice you like using. You say and make what you mean, enjoying the making as much as the result."
+  },
+  {
+   "key": "ENERGY body · year.core_even",
+   "kind": "year_energy",
+   "text": "Through the year you have {el} as the energy of Body, enough to stand level with anyone. You meet equals as one of them, noticing which arguments you no longer need to win."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.release.b",
+   "kind": "ground",
+   "text": "You meet the strain here with nothing to soften it, since the {g} underneath matches the {e} above it."
+  },
+  {
+   "key": "ENERGY action · favours.decade.Family.release",
+   "kind": "favours",
+   "text": "Turning up to help|paying for help"
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.year.early",
+   "kind": "land",
+   "text": "You get pulled into a plan your whole family shares this year, then choose the part you want to play."
+  },
+  {
+   "key": "ENERGY order · chapter.year.release.lived",
+   "kind": "chapter_energy",
+   "text": "In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict routines and an older relative who expected more than you could give. You found your ease in hours that were your own, and keeping them became a quiet strength."
+  },
+  {
+   "key": "ENERGY order · chapter.day.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart welcomes. You hold a clear place there, with duties that are plainly yours and habits that keep the household steady. Each morning you know what the day asks of you, and the week stands straighter for it."
+  },
+  {
+   "key": "ENERGY order · chapter.day.release.coming.early",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you run a busy home with {el}, the energy of Order, more of it than your chart wants. The household asks a lot of you, with a full calendar and plenty of rules to keep. You stay calm by keeping a day each week that nobody else plans."
+  },
+  {
+   "key": "ENERGY body · chapter.day.grow.coming.early",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you build a home of your own with {el}, your own energy, and your chart grows stronger for it. You run things the way you like there and say what you want for the place. You meet those years surer of what is yours."
+  },
+  {
+   "key": "ENERGY mind · chapter.day.grow.coming.early",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you settle into a home of your own with {el}, the energy of Mind, and your chart welcomes it. You find a quiet place there to rest, read and think. You come home from a full day and get your strength back."
+  },
+  {
+   "key": "ENERGY order · year.grow.b",
+   "kind": "year_energy",
+   "text": "Into one more year with {el}, you keep the frame you built. You let last year's duties settle into habit, then give the newer ones your full attention."
+  },
+  {
+   "key": "ENERGY body · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "text": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You ended those years steadier on your own feet than when you started."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.year",
+   "kind": "land",
+   "text": "All this year, you meet pressure from your family to change an old arrangement and talk it through one conversation after another."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Health.release",
+   "kind": "chapter_domain",
+   "text": "In Health, you have more energy once the list stops growing and you let one errand wait a day."
+  },
+  {
+   "key": "ENERGY action · year.heavy",
+   "kind": "year_energy",
+   "text": "Month after month this year you meet {el}, the energy of Action, in more to chase than suits you. You face more tasks than days to give them, then keep your week in hand with a short list and a firm no."
+  }
+ ]
+}

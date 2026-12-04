@@ -161,6 +161,11 @@
           "key": "TEMPLATED tpl_chapters · ground.feeds.release.lived.b",
           "form": "lived.b",
           "text": "You put the strain down and found it waiting, while the {g} underneath fed the {e} again and again."
+        },
+        {
+          "key": "TEMPLATED tpl_chapters · ground.feeds.release.c",
+          "form": "c",
+          "text": "You find the strain rising again whenever you set it down, as the {g} underneath feeds the {e} without a pause."
         }
       ]
     },
@@ -236,6 +241,11 @@
           "key": "TEMPLATED tpl_chapters · ground.presses.grow.lived.b",
           "form": "lived.b",
           "text": "You topped up that help with work of your own then, since holding down the {g} underneath took some of the {e}."
+        },
+        {
+          "key": "TEMPLATED tpl_chapters · ground.presses.grow.c",
+          "form": "c",
+          "text": "You meet that help halfway, as the {e} gives part of its strength to holding down the {g} underneath."
         }
       ]
     },
@@ -286,6 +296,11 @@
           "key": "TEMPLATED tpl_chapters · ground.resists.grow.lived.b",
           "form": "lived.b",
           "text": "You pushed for that help then as well, with the {g} underneath set against the {e} and pushing back."
+        },
+        {
+          "key": "TEMPLATED tpl_chapters · ground.resists.grow.c",
+          "form": "c",
+          "text": "You earn that help a step at a time, because the {g} underneath keeps pushing back at the {e}."
         }
       ]
     },
@@ -355,12 +370,17 @@
         {
           "key": "TEMPLATED tpl_chapters · ground.matches.release.b",
           "form": "b",
-          "text": "You meet the strain here with nothing to soften it, since the {g} underneath pulls the same way as the {e}."
+          "text": "You meet the strain here with nothing to soften it, since the {g} underneath matches the {e} above it."
         },
         {
           "key": "TEMPLATED tpl_chapters · ground.matches.release.lived.b",
           "form": "lived.b",
           "text": "You took the strain undivided then, since the {e} was matched all the way down by the {g} underneath."
+        },
+        {
+          "key": "TEMPLATED tpl_chapters · ground.matches.release.c",
+          "form": "c",
+          "text": "You take the strain without a break here, since the {g} underneath matches the {e} and adds its weight."
         }
       ]
     }

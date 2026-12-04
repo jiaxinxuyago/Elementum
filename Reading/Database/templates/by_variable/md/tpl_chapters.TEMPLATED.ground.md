@@ -47,6 +47,7 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_chapters
 | `feeds_release` | written | `lived` | `TEMPLATED tpl_chapters · ground.feeds.release.lived` | You saw the strain return after every break you took, because the {g} underneath went on feeding the {e}. |
 | `feeds_release` | written | `b` | `TEMPLATED tpl_chapters · ground.feeds.release.b` | You find the strain refilled here as fast as you ease it, with the {g} underneath feeding the {e} all the while. |
 | `feeds_release` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.feeds.release.lived.b` | You put the strain down and found it waiting, while the {g} underneath fed the {e} again and again. |
+| `feeds_release` | written | `c` | `TEMPLATED tpl_chapters · ground.feeds.release.c` | You find the strain rising again whenever you set it down, as the {g} underneath feeds the {e} without a pause. |
 | `drains_grow` | written |   | `TEMPLATED tpl_chapters · ground.drains.grow` | You get a little less of that help than you count on, because the {g} underneath draws some of the {e} off. |
 | `drains_grow` | written | `lived` | `TEMPLATED tpl_chapters · ground.drains.grow.lived` | You made do with a smaller share of that help back then, because the {g} underneath drew part of the {e} off. |
 | `drains_grow` | written | `b` | `TEMPLATED tpl_chapters · ground.drains.grow.b` | You have that help in a slightly smaller measure here, since some of the {e} is drawn off by the {g} underneath. |
@@ -59,6 +60,7 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_chapters
 | `presses_grow` | written | `lived` | `TEMPLATED tpl_chapters · ground.presses.grow.lived` | You worked a little harder for that help in those years, because the {e} spent some of its strength holding down the {g} underneath. |
 | `presses_grow` | written | `b` | `TEMPLATED tpl_chapters · ground.presses.grow.b` | You do part of the work yourself here before that help arrives, because holding down the {g} underneath keeps the {e} occupied. |
 | `presses_grow` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.presses.grow.lived.b` | You topped up that help with work of your own then, since holding down the {g} underneath took some of the {e}. |
+| `presses_grow` | written | `c` | `TEMPLATED tpl_chapters · ground.presses.grow.c` | You meet that help halfway, as the {e} gives part of its strength to holding down the {g} underneath. |
 | `presses_release` | written |   | `TEMPLATED tpl_chapters · ground.presses.release` | You carry a lighter strain than you would otherwise, because the {e} uses up force holding down the {g} underneath. |
 | `presses_release` | written | `lived` | `TEMPLATED tpl_chapters · ground.presses.release.lived` | You met a lighter strain in those years, since the {e} spent force keeping the {g} underneath held down. |
 | `presses_release` | written | `b` | `TEMPLATED tpl_chapters · ground.presses.release.b` | You have less of the strain to answer here, with the {e} kept busy by the {g} underneath that it holds down. |
@@ -67,6 +69,7 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_chapters
 | `resists_grow` | written | `lived` | `TEMPLATED tpl_chapters · ground.resists.grow.lived` | In those years you earned that help piece by piece, because the {g} underneath pushed back against the {e}. |
 | `resists_grow` | written | `b` | `TEMPLATED tpl_chapters · ground.resists.grow.b` | You push a little for that help here too, since the {e} meets the {g} underneath pushing back. |
 | `resists_grow` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.resists.grow.lived.b` | You pushed for that help then as well, with the {g} underneath set against the {e} and pushing back. |
+| `resists_grow` | written | `c` | `TEMPLATED tpl_chapters · ground.resists.grow.c` | You earn that help a step at a time, because the {g} underneath keeps pushing back at the {e}. |
 | `resists_release` | written |   | `TEMPLATED tpl_chapters · ground.resists.release` | You find the strain has less grip on you than it could, since the {e} has the {g} underneath pushing back against it. |
 | `resists_release` | written | `lived` | `TEMPLATED tpl_chapters · ground.resists.release.lived` | You faced the strain back then with some of its force gone, because the {g} underneath kept pushing back against the {e}. |
 | `resists_release` | written | `b` | `TEMPLATED tpl_chapters · ground.resists.release.b` | You get some relief from the strain here, as the {g} underneath pushes back and takes the edge off the {e}. |
@@ -77,5 +80,6 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_chapters
 | `matches_grow` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.matches.grow.lived.b` | You had that help in full then, with the {e} and the {g} underneath made of one energy. |
 | `matches_release` | written |   | `TEMPLATED tpl_chapters · ground.matches.release` | You get no let-up in the strain, because the {g} underneath matches the {e} over it and pulls the same way. |
 | `matches_release` | written | `lived` | `TEMPLATED tpl_chapters · ground.matches.release.lived` | You met the strain at full strength through that time, since the {g} underneath matched the {e} above it. |
-| `matches_release` | written | `b` | `TEMPLATED tpl_chapters · ground.matches.release.b` | You meet the strain here with nothing to soften it, since the {g} underneath pulls the same way as the {e}. |
+| `matches_release` | written | `b` | `TEMPLATED tpl_chapters · ground.matches.release.b` | You meet the strain here with nothing to soften it, since the {g} underneath matches the {e} above it. |
 | `matches_release` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.matches.release.lived.b` | You took the strain undivided then, since the {e} was matched all the way down by the {g} underneath. |
+| `matches_release` | written | `c` | `TEMPLATED tpl_chapters · ground.matches.release.c` | You take the strain without a break here, since the {g} underneath matches the {e} and adds its weight. |
