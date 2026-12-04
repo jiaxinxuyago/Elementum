@@ -99,15 +99,23 @@ for ax in sorted(os.listdir(J)):
                     L=max(len(x) for x in parts); pos=[]
                     for i in range(L):
                         vals=sorted({x[i] for x in parts if len(x)>i}); pos.append(dict(n=len(vals),vals=vals if len(vals)<=12 else vals[:6]+['…']))
-                    gram,bad=KG.family_grammar(f[:-5],fk,g['rows'])
-                    t['templates'].append(dict(name=fk,units=g['units'],words=g['words'],slots=sorted(g['slots']),key_len=sorted({len(x) for x in parts}),key_positions=pos,grammar=gram,unplaced_tokens=bad,example_key=g['keys'][0]))
+                    gram,bad=KG.family_grammar(f[:-5],fk,g['rows']); shp=KG.family_grammar.last_shapes
+                    t['templates'].append(dict(name=fk,shapes=shp,cells_possible=sum(x['cells'] for x in shp),cells_absent=sum(x['absent'] for x in shp),units=g['units'],words=g['words'],slots=sorted(g['slots']),key_len=sorted({len(x) for x in parts}),key_positions=pos,grammar=gram,unplaced_tokens=bad,example_key=g['keys'][0]))
             else:
                 for k,v in cand.items():
                     if k=='__ore': continue
                     strs=[s for _,s in leaves(v)]
                     slots=sorted({sl for s in strs for sl in SLOT.findall(s)})
                     sh=shape_of(v)
-                    t['templates'].append(dict(name=k,strings=len(strs),words=sum(wc(s) for s in strs),slots=slots,value_kind=type(v).__name__,first_level=(list(v.keys())[:14] if isinstance(v,dict) else None),first_level_n=(len(v) if isinstance(v,(dict,list)) else None),leaf_paths=len(sh)))
+                    lv=levels(v); lvl=[dict(depth=d,members=sorted(ks)) for d,ks in sorted(lv.items())]
+                    def dleaves(x):
+                        if isinstance(x,dict): return sum(dleaves(y) for y in x.values())
+                        return 1 if (isinstance(x,str) and x.strip()) or (isinstance(x,list) and x) else 0
+                    def paths(x,pp=()):
+                        if isinstance(x,dict):
+                            for kk,y in x.items(): yield from paths(y,pp+(kk,))
+                        elif (isinstance(x,str) and x.strip()) or (isinstance(x,list) and x): yield pp
+                    t['templates'].append(dict(name=k,levels=lvl,dict_leaves=dleaves(v),leaf_paths_list=[list(q) for q in paths(v)][:400],strings=len(strs),words=sum(wc(s) for s in strs),slots=slots,value_kind=type(v).__name__,first_level=(list(v.keys())[:14] if isinstance(v,dict) else None),first_level_n=(len(v) if isinstance(v,(dict,list)) else None),leaf_paths=len(sh)))
             templated.append(t)
             continue
         for k,v in cand.items():
