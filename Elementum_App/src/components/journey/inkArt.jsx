@@ -70,7 +70,7 @@ export function ArtTodo({ path, className = '' }) {
 // step, guidance practice and year element. `shape` is how it sits: a band
 // that heads a card, a leaf beside text, or the head of a grid tile.
 export const sectionArt = (kind, name) => (name ? `/concept-arts/sections/${kind}_${String(name).toLowerCase().replace(/[^a-z_]+/g, '')}.png` : null);
-// the 19 star guests by painting family (ComparativeAnalysis/Handoffs/2026-10-19-stars-content/GUEST_FAMILIES.md)
+// the 19 star guests by painting family (Memory/handoffs/2026-10-19-stars-content/GUEST_FAMILIES.md)
 export const STAR_FAMILY = { tianyi: 'protectors', tiande: 'protectors', yuede: 'protectors', wenchang: 'learned', huagai: 'learned', lu: 'providers', jinyu: 'providers', hongluan: 'heart', tianxi: 'heart', taohua: 'heart', jiangxing: 'movers', yima: 'movers', yangren: 'fierce', jiesha: 'fierce', kuigang: 'fierce', wangshen: 'solitary', guchen: 'solitary', guasu: 'solitary', kongwang: 'empty' };
 // the five steps of the generating cycle, the reason two signs feed each other
 const FEEDS = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' };

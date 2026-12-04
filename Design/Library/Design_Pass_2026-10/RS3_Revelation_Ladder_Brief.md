@@ -1,7 +1,7 @@
 # RS3 · The revelation on the explanation ladder: build brief
 
 > **For:** the design director session (imagery, layout, UI). **From:** the Day Master session (words, rulings).
-> **Ruled by the owner:** EV1–EV5 A (2026-11-06), the Blade's script V0–V9 A and all shared and stem lines S1–S7, P-* A (2026-11-13). Record: `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
+> **Ruled by the owner:** EV1–EV5 A (2026-11-06), the Blade's script V0–V9 A and all shared and stem lines S1–S7, P-* A (2026-11-13). Record: `Memory/handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
 > **Why:** the first pass scored 37/100 against the four pillars (`ComparativeAnalysis/Evaluations/revelation-2026-11-05/EVAL.md`). Readers could not say what Blade, Earth or Mind energy means (CG1).
 > **Replaces:** the words and order of RS2 (`RS2_Revelation_Painted_Brief.md`). RS2's paintings, slots and layout law carry over.
 > **The words are final.** Don't rewrite a line. If a line doesn't fit a layout, ask the Day Master session.

@@ -1,7 +1,7 @@
 Design the event signature system for the Today tab: it should know what is happening in the reader's chart each day, month and year, lead the Day, Month and Year pages with it, and drive reminders and fresh reading content by the calendar. This is a new system: proposal first, then the owner's rulings, then the build.
 
 STEP 0. Catch up first. Run `git fetch origin main && git checkout main && git pull origin main`. Then read, in this order:
-1. ComparativeAnalysis/Handoffs/2026-10-19-event-signature/01_TASK_BRIEF.md: the owner's words, what exists today (the Today tab, temporal.js, dailyGuidance, the push worker), the reusable pieces from the in-depth engine, what to design and what to deliver.
+1. Memory/handoffs/2026-10-19-event-signature/01_TASK_BRIEF.md: the owner's words, what exists today (the Today tab, temporal.js, dailyGuidance, the push worker), the reusable pieces from the in-depth engine, what to design and what to deliver.
 2. ComparativeAnalysis/Handoffs/2026-10-17-domains/04_DEPTH_STATE_2026-10-19.md: the in-depth sections now on the dev site, the rulings in force, who owns which files across the parallel sessions, the standing laws and how the owner works.
 3. Design/Documents/DES_04_App_Design.md §10 (Today Screen) and the "Dynamic Energy Blueprint" spec near the end. Its name now clashes with the in-depth Energy Blueprint section, so this system needs its own name.
 4. Reading/Database/Prompts/backlog/2026-10-17_domains-domain-first.md: the prediction law the new content should follow.

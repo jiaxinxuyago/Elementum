@@ -1,6 +1,6 @@
 # Life Chapters: note to the coordinator (2026-11-29)
 
-This replaces "no note yet" on the tracker. The first note, dated 2026-11-14, is in `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/FROM_LIFE_CHAPTERS_2026-11-14.md`.
+This replaces "no note yet" on the tracker. The first note, dated 2026-11-14, is in `Memory/handoffs/2026-10-17-day-master-diagnosis/FROM_LIFE_CHAPTERS_2026-11-14.md`.
 
 ## Written
 

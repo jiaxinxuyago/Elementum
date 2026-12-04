@@ -2,7 +2,7 @@
 // ELEMENTUM · build-chapters-content — Life Chapters, energy first
 // ===================================================================
 // Owner direction 2026-10-21 and rulings L1–L10, R1–R4 all A (record:
-// ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/03_RULINGS.md).
+// Memory/handoffs/2026-10-19-life-chapters-content/03_RULINGS.md).
 // The corpus lives in the station:
 //   TEMPLATED/tpl_chapters.json   candidates.units { "<app key>": text }
 // keyed as the app reads them (chaptersResolve.js):

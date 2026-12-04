@@ -1,6 +1,6 @@
 # N1 — The illustration commission: the 25 energy-sheet pair paintings and the 30 Day Master page images
 
-> **Ruled:** N1 A (owner, 2026-10-21): commission all 25 pair paintings to this spec. A1 A, A3 A (owner, 2026-10-27): 55 images in all; the 30 Day Master page images (Part B) use this house spec and were drafted by the Day Master session, folded in here 2026-10-27. Backlog: PM_02 GO-2. Records: DES_15; `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
+> **Ruled:** N1 A (owner, 2026-10-21): commission all 25 pair paintings to this spec. A1 A, A3 A (owner, 2026-10-27): 55 images in all; the 30 Day Master page images (Part B) use this house spec and were drafted by the Day Master session, folded in here 2026-10-27. Backlog: PM_02 GO-2. Records: DES_15; `Memory/handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
 > **Who paints:** the owner's image pipeline (ChatGPT/DALL-E, per DES_14 §6 step 5), using the vault's `_Curated/ChatGPT_Backgrounds_v1/references/ref-*.jpg` as style anchors. A session cannot reach the vault from the cloud.
 
 # Part A · The 25 energy-sheet pair paintings (ruled N1 A)

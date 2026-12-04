@@ -3,7 +3,7 @@
 // ===================================================================
 // Owner direction 2026-10-21 ("keep the energy as the subject for each life
 // chapter … then dive into each domain's, energy manual's advise") and
-// rulings L1–L10, R1–R4 all A (record: ComparativeAnalysis/Handoffs/
+// rulings L1–L10, R1–R4 all A (record: Memory/handoffs/
 // 2026-10-19-life-chapters-content/03_RULINGS.md). Each chapter is the
 // energy its gate carries, read in Your Almanac's words and measures
 // (engine/almanac): the energy and its function, grow or release, the lift,

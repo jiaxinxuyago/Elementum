@@ -34,7 +34,7 @@ Record: `Operations/Business/BIZ_05_Launch_Strategy.md`; report with the rulings
   2. One real test purchase with the 100%-off coupon on a monthly link: checkout → webhook → unlock → portal.
   3. The test sign-up: confirmation email from `hello@mail.elementum.life`; check Supabase Auth → URL Configuration (Site URL `https://elementum.life`).
   4. Part C: duplicate the $9 Founding link with a 300 limit, swap the URL in `src/infra/links.js`, deactivate the old link (`INF_02` §1.8).
-  5. The upgrade sheet offers the four subscription links (design director; note in `ComparativeAnalysis/Handoffs/2026-10-22-engine-accuracy/NOTICE.md`).
+  5. The upgrade sheet offers the four subscription links (design director; note in `Memory/handoffs/2026-10-22-engine-accuracy/NOTICE.md`).
   6. Optional: Gmail "Send mail as" support@ (`INF_02` §1.1); the analyst routine's Cloudflare read token (`INF_02` §1.9 step 3); Sentry for the Workers (§1.10 step 3).
   7. Soon: Stripe Managed Payments application, the CPA hour, Google brand verification (`INF_02` §1.5–1.7).
   8. Before the first public post: Supabase Pro, the backup revival (HK-10), a delete-account button.
@@ -83,7 +83,7 @@ Cell = `k2_overview` (40–70w) + `k2_functional` ×1 (the god's family function
 ## DOM — the Domain reading, a new pricing tier (owner 2026-10-17)
 
 ### EVT-1 · The event signature system (the Today tab) ✅ LIVE ON elementum.life 2026-10-21; POLISHED 2026-11-14; AR1 A AND YR2 A LANDED 2026-11-29; REMINDERS OFF (P4 C)
-**Status 2026-10-21:** round 1 ruled (N1–F1, all A except D1 B); the owner asked for an energy-first reading, rounds 2 and 3 ruled (all A); built on the dev site 2026-10-21 (engine, pages, 58 golden templates); round 4 (templates K1–K13, P4 reminders, L1 going live) on https://claude.ai/artifact/Rtixt7at5a6gTSre7ZhEhs. Record: `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/03_RULINGS.md`. Owner session: session_01CtFpHCUsMdTUYosYF5mHoy (owns `TodayScreen`, `DayPage`, `MonthPage`, `YearPage`, `engine/temporal.js`, `content/dailyGuidance.js`, `infra/push.js`, `workers/push`).
+**Status 2026-10-21:** round 1 ruled (N1–F1, all A except D1 B); the owner asked for an energy-first reading, rounds 2 and 3 ruled (all A); built on the dev site 2026-10-21 (engine, pages, 58 golden templates); round 4 (templates K1–K13, P4 reminders, L1 going live) on https://claude.ai/artifact/Rtixt7at5a6gTSre7ZhEhs. Record: `Memory/handoffs/2026-10-19-event-signature/03_RULINGS.md`. Owner session: session_01CtFpHCUsMdTUYosYF5mHoy (owns `TodayScreen`, `DayPage`, `MonthPage`, `YearPage`, `engine/temporal.js`, `content/dailyGuidance.js`, `infra/push.js`, `workers/push`).
 - **Done 2026-10-21:** templates ruled (K1–K13 A); the batch of 320 units written by sealed writers, gated, read and landed through the station (`TEMPLATED/tpl_almanac.json`); every Almanac key covered. Reminders built and switched off (P4 A). Back on the dev site only (L1 A, confirmed).
 - **Live 2026-10-21** (owner: "Make it live"): `ALMANAC_LIVE = true`, verified on elementum.life. The Year page reads Life Chapters' shared year lines (L9 A).
 - **Section audit and polish, 2026-11-14** (record `03_RULINGS.md`; side by side https://claude.ai/artifact/MtrhGUmVrZMs96xpJYqa3b):
@@ -128,7 +128,7 @@ Cell = `k2_overview` (40–70w) + `k2_functional` ×1 (the god's family function
 The owner's framing (2026-10-17): "Who runs it layer is a major Domain reading task, which is related to ten-god positioning and a new reading section to a new pricing tier, we will move on to that in a new session after five energy function readings in free tier are sorted out." Starting point: the WHO RUNS IT accordion on the element page (persona, defline, "Runs your …" line, three god-flavoured domain chips from `GOD_DOMAINS`, and 150 `K2_CELLS[*].domain_readings` behind the Seeker tier) predates the canonical ruling domains of 2026-10-15 (`GOD_RULING_DOMAINS`, used by THE EDGE) and the v0.7 voice. Open rulings: re-key the readings to the canonical domains, retire them for the seat readings, or rebuild the layer as the new tier's Domain reading with ten-god positioning. Gate: the final content audit of the function pages closed (`ComparativeAnalysis/Evaluations/final-audit-2026-10-17/`). Pointers: `Reading/Database/Prompts/backlog/2026-10-15_god-ruling-domains.md`, `Elementum_App/src/content/k2.js` (GOD_DOMAINS, domain_readings), `JourneyStage.jsx` (the WHO RUNS IT block).
 
 ### STAR-1 · Stars (神煞) reading content ✅ LANDED 2026-11-14, LIVE ON elementum.life; THE SECTION AUDIT IS NEXT (session_01MspmFFbcsCTE5ZhyTBhyBN)
-- **Ruled:** round 9 v5, every row A (owner 2026-11-14, 08:26 UTC; PM_04 STAR-* ruled A; record `ComparativeAnalysis/Handoffs/2026-10-19-stars-content/03_RULINGS.md`).
+- **Ruled:** round 9 v5, every row A (owner 2026-11-14, 08:26 UTC; PM_04 STAR-* ruled A; record `Memory/handoffs/2026-10-19-stars-content/03_RULINGS.md`).
 - **Landed:** L1 (hide unwritten lines live, then off once the batch landed), S5 (Virtues on the day stem; 586 of 4,488 sampled charts move; golden check updated), the two-word guest names and page rules (G0, C0, S3, S4, S6), and the full corpus: 283 units in `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json` (5 sealed writers, `ComparativeAnalysis/Prompts/out/handoff/2026-11-14-stars-batch/gate.mjs --all` PASS; 50 earlier texts in `__ore`), generated into `src/content/depthStars.js` by `tools/build-stars-content.mjs`.
 - **Coverage:** `qa-reading-coverage` Stars 0 of 30,025 lines (0.00%); `--from 2010 --to 2026` 0 of 29,705 (0.00%).
 - **Humanized pass (owner H1 A, H2 A; HS1–HS3, HP1, T1–T24 A, 2026-11-29):** landed. 182 texts rewritten (24 approved, 158 by sealed writers), 101 kept; old wording in `__ore`; coverage 0.00%.
@@ -142,7 +142,7 @@ The owner's framing (2026-10-17): "Who runs it layer is a major Domain reading t
   6. `STAR * · reading.hour.lived` is written for readers past 120 (birth dates from 1900); rare by design, audited with the rest.
 
 ### LC-1 · Life Chapters, energy first ✅ LIVE ON elementum.life (2026-10-21, owner: "Switch it on elementum.life")
-Session "Elementum Life Chapters reading content" (session_01LKbtNcH4nTofFBwRv1HdHf). Record: `ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/03_RULINGS.md` (round 1 Q1–Q11 A, round 2 L1–L10 A, R1–R4 A, S1–S2 A).
+Session "Elementum Life Chapters reading content" (session_01LKbtNcH4nTofFBwRv1HdHf). Record: `Memory/handoffs/2026-10-19-life-chapters-content/03_RULINGS.md` (round 1 Q1–Q11 A, round 2 L1–L10 A, R1–R4 A, S1–S2 A).
 - **The reading:** every chapter, decade and year opens on the energy it carries, in Your Almanac's words and measures. It reads the energy, underneath, where it lands (the domain board and three domain lines), working with it (the current chapter), the decades, then the years (this year and the next five).
 - **Content:** 484 units, gated, in the station (`TEMPLATED/tpl_chapters.json`). `tools/build-chapters-content.mjs` builds them into `src/content/depthChaptersEnergy.js`. Handoff: `ComparativeAnalysis/Prompts/out/handoff/2026-10-21-chapters-energy/`. The 20 keys for readers under 16 (Early now, Rising coming) were written on 2026-11-14: `qa-reading-coverage` reads Life Chapters at 0.00% at `--n 600 --from 2010 --to 2026` and at `--n 2000`.
 - **Code:** `src/components/reading/chaptersResolve.js` and `src/components/journey/ChaptersViews.jsx` with `chapters.css`. The switch is `CHAPTERS_ENERGY = true`, on both sites since 2026-10-21. The seat sheet's chapter line (W5) swapped with it. The old `DecadePage.jsx` route is retired (A4, 2026-11-14): the decade tile opens Life Chapters and an old `#app-decade` link lands on Your reading.
@@ -151,7 +151,7 @@ Session "Elementum Life Chapters reading content" (session_01LKbtNcH4nTofFBwRv1H
 - **Ruled 2026-11-29 (all A):** N3 applied (27 grow lines, welcome words); M1R applied in the calculator (the luck start counts from the birth instant, ENGINE_VERSION 5); P1 keeps the age frames; N1, N2, N4, N6 and F are rules for the language pass; N5 keeps every line and hands the view to the design director.
 - **The language pass (H1 A): landed 2026-11-29.** The owner ruled the sample S1 A, S2 A and S3 A. 404 lines were rewritten by six sealed writers on the sample's model, and the 80 favours chips were kept. The gate now checks the energy and the reader in the first sentence instead of fixed openings. Records: `ComparativeAnalysis/Evaluations/humanized-2026-11-29/life-chapters/`.
 - **Your Almanac's Year page** reads the shared year and landing lines from `depthChaptersEnergy.js` (L9 A, done).
-- **Open items for Beta 1:** `ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/04_OPEN_ITEMS.md`. Nothing waits on the owner.
+- **Open items for Beta 1:** `Memory/handoffs/2026-10-19-life-chapters-content/04_OPEN_ITEMS.md`. Nothing waits on the owner.
 
 ## DM — the Day Master diagnosis and the merged "Your reading" (owner 2026-10-17 →)
 
@@ -164,20 +164,20 @@ The catalogue and the Day Master page are one page, "Your reading" (option 1, 20
 - "How am I running?" as a full page: the stem × band paragraph, the condition reading (ruled Q1–Q10), the Codex tests and the Blueprint door;
 - the depth beats as built.
 
-The Day Master routes land on Your reading. Record: `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
+The Day Master routes land on Your reading. Record: `Memory/handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
 
 **2026-11-14 · the Elementum Type is live** (owner R1 A, R2 A, R3 A; `TYPE_LIVE = true`): the album's type line and chips, the Day Master page on the explanation ladder (`src/content/ladder.js`), the type share card. The revelation on the ladder went live the same day on `RS_LIVE` (design session).
 
 Open:
 - **Day Master content is complete for all ten stems** (owner CC1–CC6 A, 2026-11-29): the energy sheet pairs, the run lines and templates, the 30 band paragraphs, the energy pages on the five rungs;
 - **the humanized-language pass** (owner H1 A, H2 A): all reading content in every section, benchmarked on The Pattern and 16Personalities; starts once the other sections' open rulings land;
-- the content round's compile (C1 A): `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/TRACKER.md`;
+- the content round's compile (C1 A): `Memory/handoffs/2026-11-14-content-compile/TRACKER.md`;
 - polish each page.
 
 ## GO-LIVE — dev-only on purpose; each goes live on elementum.life the day it is done (owner 2026-10-21: "backlog these items and build them into official link until they are completed")
 
 ### GO-1 · Almanac reminders ⏳ WAITS ON THE OWNER'S P4 STEPS
-`ALMANAC_PUSH = false` in `src/liveFlags.js`. The code is built (`infra/push.js`, `workers/push`). The Supabase migration and the push keys in `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/P4_STEPS.md` need to be run by the owner. When they are done: set `ALMANAC_PUSH = true`, push, and check on elementum.life. Owner session: session_01CtFpHCUsMdTUYosYF5mHoy.
+`ALMANAC_PUSH = false` in `src/liveFlags.js`. The code is built (`infra/push.js`, `workers/push`). The Supabase migration and the push keys in `Memory/handoffs/2026-10-19-event-signature/P4_STEPS.md` need to be run by the owner. When they are done: set `ALMANAC_PUSH = true`, push, and check on elementum.life. Owner session: session_01CtFpHCUsMdTUYosYF5mHoy.
 
 ### GO-2 · Energy-sheet illustrations ⏳ ART NOT MADE
 The energy sheet keeps an illustration slot (`art={IS_DEV_TOOLS}` in `JourneyStage.jsx`). Only the dev site shows the placeholder. It needs 25 pair illustrations (5 cores × 5 energies) in the house ink-wash style. **Proposed and ruled (DES_15 N1 A, 2026-10-21):** the commission brief with size, style and all 25 subjects is `Design/Library/Design_Pass_2026-10/N1_Pair_Illustrations_Brief.md`. Since V5 (2026-10-21) the slot is live and shows the existing element plate (`art={V5_LIVE ? elementArt(...) : IS_DEV_TOOLS}` in `JourneyStage.jsx`). When the 25 paintings land, drop them in at `public/concept-arts/pairs/pair_{core}_{el}.png`: the energy page's relation box already renders that path and falls back to the plate (the energy journey, 2026-10-22); the sheet still shows the plate. When the art is in: drop the `IS_DEV_TOOLS` gate, push, and check on elementum.life.
@@ -265,7 +265,7 @@ Record: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md` (what was deleted and move
 | i | The older evaluation records (batches 1 to 5, the domains audit, the September evaluation) | 9 MB | All cited as records. Move to an archive, or leave. |
 | j | The Design Library pages kept twice (`Design/Library/` and `Elementum_App/public/Library/`) | 15 MB | The two copies have drifted apart. Name the source side. |
 | k | `Design/Library/Library_Screens/Reading_Journey.html` | 4.6 MB | Captures of the app from 2026-07-28. Re-capture or remove. |
-| l | The stale citations left by round 1 | 125 lines | One documentation sweep: `ComparativeAnalysis/Handoffs/<name>` to `Memory/handoffs/<name>` for the nine moved folders. The list is in the record. |
+| l | ✅ DONE 2026-12-04: the citations of the nine moved folders now read `Memory/handoffs/<name>` in 31 files (documents and code comments). Left as they were: evaluation records, the station files and the data map, and the `sources` label that three build tools write into generated files (`build-almanac-content.mjs` line 40, `build-chapters-content.mjs` line 88, `build-stars-content.mjs` line 51). Changing those three rewrites station files, so it goes with the next content build | 3 lines | |
 | m | The three handoff folders that were in use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`) | | The design pass session moves them to `Memory/handoffs/` when its task ends. |
 | n | A citation that was already broken | | DES_15 and this file (STORE-3) cite `2026-10-22-capacitor-shell/STEPS.md`, which exists only on the branch `capacitor-shell`. |
 

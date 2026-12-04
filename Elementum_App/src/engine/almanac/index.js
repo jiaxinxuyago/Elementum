@@ -2,7 +2,7 @@
 // ELEMENTUM · almanac — the event signature engine (Your Almanac, EVT-1)
 // ===================================================================
 // Owner rulings 2026-10-20/21 (round 1 N1–F1, round 2 E1–E7, round 3
-// G1–G9, all A except D1 B; record ComparativeAnalysis/Handoffs/
+// G1–G9, all A except D1 B; record Memory/handoffs/
 // 2026-10-19-event-signature/03_RULINGS.md). Pure functions over an engine
 // chart: what each day, solar month and year carries, read energy first.
 //   periodOf(kind, date)        the day, the 节 month or the 立春 year that

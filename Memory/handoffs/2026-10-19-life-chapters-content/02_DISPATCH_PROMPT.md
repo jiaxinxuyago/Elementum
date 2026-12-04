@@ -2,7 +2,7 @@ Rule and write the Life Chapters reading content with the owner, then land it. T
 
 STEP 0. Catch up first. Run `git fetch origin main && git checkout main && git pull origin main`. Then read, in this order:
 1. ComparativeAnalysis/Handoffs/2026-10-17-domains/04_DEPTH_STATE_2026-10-19.md: what is built, the rulings in force, who owns which files across the parallel sessions, the standing laws and how the owner works.
-2. ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/01_TASK_BRIEF.md: your task, the units, the open questions and what to deliver.
+2. Memory/handoffs/2026-10-19-life-chapters-content/01_TASK_BRIEF.md: your task, the units, the open questions and what to deliver.
 3. ComparativeAnalysis/Handoffs/2026-10-17-domains/03_RULINGS.md: the full rulings record, A1 to W15 and B1 to B4.
 4. Reading/Database/Prompts/backlog/2026-10-17_domains-domain-first.md: the prediction law, which applies to Life Chapters (G1).
 5. Memory/2026-10-17_cross-llm-reading-content-generation-and-comparative-eval-elementum.md: the voice laws, the content pipeline and the tools. The Memory README explains that the newest file is the live one.

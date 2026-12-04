@@ -23,7 +23,7 @@
 
 **What it means in the product.**
 - **The sign is the Day Master (PL3 A).** Ten of them (The Oak, The Vine, The Sun, The Candle, The Mountain, The Field, The Blade, The Jewel, The Ocean, The Rain). A birth date is enough to know it. It is the unit on every first touch: the hook, the reveal, the share card, the comment section.
-- **The depth is the Elementum Type.** Ten Day Masters by five modes, fifty types (ruled 2026-10-27, `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`). The type carries a name a person can say in one breath.
+- **The depth is the Elementum Type.** Ten Day Masters by five modes, fifty types (ruled 2026-10-27, `Memory/handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`). The type carries a name a person can say in one breath.
 - **Compatibility is a first-class feature.** The five-element cycle explains a match (Wood feeds Fire, Water checks Fire) where the zodiac only asserts one. Pairs and groups ("your friend group has no Water") are the second thing people share.
 
 **Our edge.** Co-Star, The Pattern and CHANI all run on the Western zodiac. MBTI is self-reported. A birth-date identity cannot be faked and has never had a Pattern-grade English product.
@@ -130,7 +130,7 @@ A new feature, section, design or piece of content states which pillar it serves
 | PL3 | The public identity unit | A | The Day Master is the sign (10). The fifty types are the depth layer with a sayable name. |
 | PL4 | Research scope | A | The BaZi apps and the identity benchmarks above, by hand, with sources. |
 | PL5 | The priority list | A | One ranked list the owner rules; the strategy session folds it into the `BIZ_05` freeze list; the design director and section sessions take their rows. |
-| PR1 | The priority list in §7 | A (2026-11-05) | Adopted as ranked. The strategy session folds P0 and P1 into the `BIZ_05` freeze list; each owner takes its rows (handoff: `ComparativeAnalysis/Handoffs/2026-11-05-priority-list/NOTICE.md`). |
+| PR1 | The priority list in §7 | A (2026-11-05) | Adopted as ranked. The strategy session folds P0 and P1 into the `BIZ_05` freeze list; each owner takes its rows (handoff: `Memory/handoffs/2026-11-05-priority-list/NOTICE.md`). |
 
 ## 7 · The production priority list (next dev cycle, PL5 A)
 

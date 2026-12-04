@@ -21,7 +21,7 @@ export const DEPTH_LIVE = true;
 export const ALMANAC_LIVE = true;
 // Your Almanac's personal reminders (P4 A): the app posts its schedule only
 // when this is on. Turn on after the owner applies migration 0004 and deploys
-// the push worker with ALMANAC_PUSH = '1' (steps: ComparativeAnalysis/Handoffs/
+// the push worker with ALMANAC_PUSH = '1' (steps: Memory/handoffs/
 // 2026-10-19-event-signature/P4_STEPS.md).
 export const ALMANAC_PUSH = false;
 // V5 "The Combination" (owner rulings 2026-10-21, DES_15 R1–R11 A; owner: "Build

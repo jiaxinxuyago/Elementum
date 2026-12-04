@@ -40,7 +40,7 @@ Risks
 
 Strengths
 - Lean, cheap architecture: a Vite PWA on Cloudflare Workers, Supabase for accounts and entitlements, a server-verified Stripe webhook (`workers/stripe-webhook`). Runtime is about $2.50 a month (`BIZ_01` §2).
-- Privacy by design: chart computed on device, birth data never stored on the server, the AI consultant is opt-in with consent (`public/legal.html` §AI Consultant), the push schedule stores codes only, never birth data (`ComparativeAnalysis/Handoffs/2026-10-19-event-signature/P4_STEPS.md`).
+- Privacy by design: chart computed on device, birth data never stored on the server, the AI consultant is opt-in with consent (`public/legal.html` §AI Consultant), the push schedule stores codes only, never birth data (`Memory/handoffs/2026-10-19-event-signature/P4_STEPS.md`).
 - Cost guards on the LLM: owner-only gate, a $50 monthly kill-switch, a per-user daily cap, usage counters (`INF_01` §4.3).
 - A large QA toolbox: engine regression, golden fixtures, route and journey sweeps, coverage checks (`Elementum_App/tools/qa-*`), and the eslint config exists (`npm run lint`).
 
@@ -294,7 +294,7 @@ Round 1, in the owner's words: "S1 B, S2 A, S3 A, S4 A, S5 A, S6 A, S7 A, S8 A, 
 | Item | State |
 |---|---|
 | Rulings recorded | done 2026-10-22 |
-| E1, E2, E3 | done 2026-10-22, live: record in `DEV_04` run log 2026-10-22; notice to the content sessions in `ComparativeAnalysis/Handoffs/2026-10-22-engine-accuracy/NOTICE.md` |
+| E1, E2, E3 | done 2026-10-22, live: record in `DEV_04` run log 2026-10-22; notice to the content sessions in `Memory/handoffs/2026-10-22-engine-accuracy/NOTICE.md` |
 | B1, B2 billing (S5 A, S6 A) | code done 2026-10-22; **switched on 2026-10-23** by the owner (`INF_02` §1.8 A, B, D–G): migration 0005, both workers deployed, subscription events, products, four Payment Links and the portal. Left: the 300 cap (C, before the first public post), the upgrade sheet offering the plans (design director), one end-to-end test purchase |
 | I1 analytics, I2 monitoring (app) | analytics **live 2026-10-23** (worker deployed, `ANALYTICS_URL` set, free plan); monitoring **live 2026-10-23** for the app (Sentry free plan, errors only); /legal updated and snapshotted (`Operations/Legal_Admin/Elementum_Legal_Terms_Snapshot_2026-10-22.html`) |
 | D1, D2, D3 | done 2026-10-22: `Operations/Project_Management/PM_04_Ruling_Queue.md` |

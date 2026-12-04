@@ -12,7 +12,7 @@ Life Chapters is content-complete. There are 484 units in the station (`TEMPLATE
    - other decades as labels with the lift meter;
    - lived chapters keep their energy line.
 
-   Detail: `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/FROM_LIFE_CHAPTERS.md`.
+   Detail: `Memory/handoffs/2026-11-14-content-compile/FROM_LIFE_CHAPTERS.md`.
 2. **No audit since the humanized batch.** The last sealed audit was the re-audit of 2026-11-14, before the polish and language rounds. Run `node ComparativeAnalysis/Prompts/audit/pages.mjs --surface chapters --out <dir>` and the auditor brief `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/life-chapters/AUDITOR_BRIEF.md`.
 3. **A ground or landing line repeated on one page** reads word for word the second time. It needs a `.b` variant in `chaptersResolve.js` and 56 new lines (re-audit G1-014, G2-013, G3-018).
 4. **Favours can repeat a coming chapter's domains (re-audit G3-027).** The current decade's favours skip only the current chapter's domains. Extend M6 to the domains a coming chapter of the same function and direction reads.

@@ -2,7 +2,7 @@ Rule and write the Stars (神煞) reading content with the owner, then land it. 
 
 STEP 0. Catch up first. Run `git fetch origin main && git checkout main && git pull origin main`. Then read, in this order:
 1. ComparativeAnalysis/Handoffs/2026-10-17-domains/04_DEPTH_STATE_2026-10-19.md: what is built, the rulings in force, who owns which files across the parallel sessions, the standing laws and how the owner works.
-2. ComparativeAnalysis/Handoffs/2026-10-19-stars-content/01_TASK_BRIEF.md: your task, the 19 stars and their working names, the units, the open questions and what to deliver.
+2. Memory/handoffs/2026-10-19-stars-content/01_TASK_BRIEF.md: your task, the 19 stars and their working names, the units, the open questions and what to deliver.
 3. ComparativeAnalysis/Handoffs/2026-10-17-domains/research/shensha-rules.md (and its .json): the sourced rules, meanings and the twelve school differences.
 4. ComparativeAnalysis/Handoffs/2026-10-17-domains/03_RULINGS.md: the full rulings record, D1 to D6, W6 to W8, W13 and B1 to B4.
 5. Reading/Database/Prompts/backlog/2026-10-17_domains-domain-first.md: the prediction law, which applies to Stars (G1). Readings are gender-neutral (G2).

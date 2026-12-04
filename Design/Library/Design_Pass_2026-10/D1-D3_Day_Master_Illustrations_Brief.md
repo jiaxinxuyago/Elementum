@@ -1,6 +1,6 @@
 # D1–D3 — The 30 Day Master page illustrations: draft subjects
 
-> **Ruled:** A1 A, A3 A (owner, 2026-10-27): 55 images in all, these 30 plus the N1 25. The Day Master session drafts the subjects from the stations; the design session folds them into its N1 commission. Record: `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
+> **Ruled:** A1 A, A3 A (owner, 2026-10-27): 55 images in all, these 30 plus the N1 25. The Day Master session drafts the subjects from the stations; the design session folds them into its N1 commission. Record: `Memory/handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
 > **Status:** DRAFT subjects, for the owner to rule row by row (codes D-{stem}-{n}).
 > **Who paints:** the owner's image pipeline, to the N1 house spec, with the same style anchors.
 

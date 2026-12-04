@@ -1,7 +1,7 @@
 // ===================================================================
 // ELEMENTUM · AlmanacViews — Your Almanac, the Today tab (EVT-1)
 // ===================================================================
-// Rounds 1–3, all ruled (record: ComparativeAnalysis/Handoffs/
+// Rounds 1–3, all ruled (record: Memory/handoffs/
 // 2026-10-19-event-signature/03_RULINGS.md). Energy first, drawn: every
 // card shows one measured thing and the words explain it in a line.
 // Tiers (T1 A): free reads the hub, each day's energy and its landing;

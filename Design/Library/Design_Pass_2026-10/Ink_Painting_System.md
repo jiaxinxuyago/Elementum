@@ -1,7 +1,7 @@
 # The ink painting system: Day Master page and five-energy journey
 
 > **Owner of record:** the Day Master session (handed off 2026-11-05 to the design director session).
-> **Rulings:** `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
+> **Rulings:** `Memory/handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md`.
 > **Machine-readable prompts:** `Ink_Painting_Prompts.json` (beside this file).
 > **Code:** `Elementum_App/src/components/journey/inkArt.jsx`, which holds every slot path, the fallback hook and the dev markers.
 > **Pipeline:** `Elementum_App/tools/build-ink-art.mjs`, which rebuilds the app copies from the masters.

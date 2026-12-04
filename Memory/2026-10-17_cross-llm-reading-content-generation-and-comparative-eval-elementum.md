@@ -102,7 +102,7 @@ Written 2026-10-17 by the session "Cross-LLM reading-content generation and comp
 ## 4. Next workstreams: the Day Master page, then THE DOMAINS
 
 Started 2026-10-17 in the session "Elementum day master reading" (session_018G2UubTGzVjLkSgBzGXtjX).
-- The task brief and catch-up: `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/`.
+- The task brief and catch-up: `Memory/handoffs/2026-10-17-day-master-diagnosis/`.
 - Earlier Day Master laws: the 2026-09-11, 2026-09-15 (P4, door-tagged pools) and 2026-09-20 handoffs in this folder.
 
 **THE DOMAINS, domain first, then the ten-god positions** (DOM-1). Started 2026-10-17 in the session "Elementum Domains reading", the owner's "most important next section".

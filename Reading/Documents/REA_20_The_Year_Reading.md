@@ -83,7 +83,7 @@ A domain is read when one of layers 1, 4, 5, 6 or 7 points at it: the year's fun
 
 The owner, 2026-12-02: "A year can be measured in: Career, Health, Finance, Family, Love, etc. Year should also include 2-3 keywords that echos with what we have for each energy readings, for example, for a fire year for me (1995/04/29 18:00 Beijing), the year could mean leadership, motivation to me."
 
-- **Keywords.** Three chips under the year's name: the energy-page bar names of the two characters the year brings (its stem, and its branch's main hidden stem, which are layers 1 and 3 above), then the name of the function. The Fire Horse year for a Yang Metal reader gives Leadership, Responsibility, Order. Rule and code: `periodKeywords` in `Elementum_App/src/engine/functionMetrics.js`, specified in `ComparativeAnalysis/Handoffs/2026-12-02-metrics/METRICS_SPEC.md`. They belong to the design director's session. The reading's paragraphs do not repeat them.
+- **Keywords.** Three chips under the year's name: the energy-page bar names of the two characters the year brings (its stem, and its branch's main hidden stem, which are layers 1 and 3 above), then the name of the function. The Fire Horse year for a Yang Metal reader gives Leadership, Responsibility, Order. Rule and code: `periodKeywords` in `Elementum_App/src/engine/functionMetrics.js`, specified in `Memory/handoffs/2026-12-02-metrics/METRICS_SPEC.md`. They belong to the design director's session. The reading's paragraphs do not repeat them.
 - **Bars.** The eight domains as bars read `readPeriod(...).domains` (`lvl`, `dir`). The year reading gives the year no levels of its own. It takes its domain paragraphs from the same sources (§3b), so a bar and a paragraph agree.
 
 ## §4 · The 卦象

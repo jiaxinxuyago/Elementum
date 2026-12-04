@@ -2,7 +2,7 @@
 // ELEMENTUM · build-stars-content — the Stars (神煞) corpus
 // ===================================================================
 // Owner round 9 v5, all A (2026-11-14; record:
-// ComparativeAnalysis/Handoffs/2026-10-19-stars-content/03_RULINGS.md).
+// Memory/handoffs/2026-10-19-stars-content/03_RULINGS.md).
 // The corpus lives in the station:
 //   TEMPLATED/tpl_stars.json   candidates.units { "<app key>": text }
 // keyed as the app reads them (depthResolve.js resolveStars):

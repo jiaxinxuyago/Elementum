@@ -436,7 +436,7 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 - **FW1 A · fate words, batch 1:** 12 station lines (`ELEMENT_GOD` ×10 files, `TG_PATTERN/shang_guan_pei_yin`) and 2 lines in `CompatScreen.jsx` rewritten. Old text in each file's `__ore.retired_2026-11-14_fw1`.
 - **FW2 A · the rest:** batch 2 is drafted and shown before it ships. `positions.js` is the Domains session's.
 - **EF1 A:** the abstract five-energies reading (S1–S3, T Body…T Order) and `STEM.energy_faces` are retired. The 庚 draft cells are in `candidates.__ore.energy_faces_retired_2026-11-14_ef1`; the field is null for all ten stems.
-- **C1 A:** this session coordinates the content round and compiles it with the design session. Tracker: `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/TRACKER.md`.
+- **C1 A:** this session coordinates the content round and compiles it with the design session. Tracker: `Memory/handoffs/2026-11-14-content-compile/TRACKER.md`.
 
 **Ruled 2026-11-29 · FW3 A, with a new instruction.** The eighteen batch 2 lines are in (verdict, meant to be, lucky; code and the four station files that hold them, old text in `__ore.retired_2026-11-29_fw3`).
 - **The owner on the wording:** "the example lines do not read humanized to me, make sure we need to do a humanized language check pass on the reading content using The pattern and MBTI language as the benchmark."
@@ -445,7 +445,7 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 **Ruled 2026-11-29 · H1 A, H2 A, and the order of work.**
 - **H1 A:** the humanized-language pass covers all reading content in every section. This session writes the checklist from The Pattern and 16Personalities; each section's session rewrites its own text and shows the owner a sample before its batch ships.
 - **H2 A:** each line keeps its meaning and its one best image; the sentence is rewritten around what the reader does.
-- **Order (owner):** "let's make sure all the reading content for all sections are written, ruled, and generated for all the archetypes before we proceed to language polishing." The remaining-content list is in `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/TRACKER.md`.
+- **Order (owner):** "let's make sure all the reading content for all sections are written, ruled, and generated for all the archetypes before we proceed to language polishing." The remaining-content list is in `Memory/handoffs/2026-11-14-content-compile/TRACKER.md`.
 
 **Ruled 2026-11-29 · CC1 A, CC2 A, CC3 A, CC4 A, CC5 A, CC6 A** (page https://claude.ai/artifact/TP2t3ynKSDJRatzMH4Y11r; drafts in `ComparativeAnalysis/Evaluations/content-completion-2026-11-29/`).
 - **CC1:** the energy sheet's headline and story for all ten stems, 50 cells (`PAIR_HEAD`, `PAIR_STORY` and their `_YIN` maps). Yin stems now show their own.

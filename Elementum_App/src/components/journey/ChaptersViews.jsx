@@ -3,7 +3,7 @@ import { useState } from 'react';
 // ELEMENTUM · ChaptersViews — Life Chapters, energy first
 // ===================================================================
 // Owner direction 2026-10-21 and rulings L1–L10, R1–R4 all A (record:
-// ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/
+// Memory/handoffs/2026-10-19-life-chapters-content/
 // 03_RULINGS.md). Every chapter opens on the energy it carries, drawn in
 // Your Almanac's language (L10 A): the element mark with its grow or
 // release arrow, the lift meter, the eight-domain board. Then the words:

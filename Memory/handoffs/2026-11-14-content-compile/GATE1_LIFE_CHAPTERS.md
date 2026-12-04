@@ -32,7 +32,7 @@ The Almanac reads the shared lines from `src/content/depthChaptersEnergy.js`, so
 
 ## Open items for the Beta 1 kickoff
 
-The detail for every item is in `ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/04_OPEN_ITEMS.md`.
+The detail for every item is in `Memory/handoffs/2026-10-19-life-chapters-content/04_OPEN_ITEMS.md`.
 
 1. The shorter page (N5 A), a view change for the design director.
 2. No sealed audit has run since the humanized batch.
