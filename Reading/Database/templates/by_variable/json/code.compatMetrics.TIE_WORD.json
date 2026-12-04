@@ -1,0 +1,135 @@
+{
+  "$variable": "code.compatMetrics.TIE_WORD",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.compatMetrics.TIE_WORD",
+    "type": "text.vocab",
+    "name": "The word of a tie between two branches",
+    "axis": "TIE",
+    "count": 7,
+    "shown_as": "TIE × 7",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 7,
+    "written": 7,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/compatMetrics.js",
+      "key": "TIE_WORD",
+      "also": [
+        "engine/dayMetrics.js:65 (the same seven ties as verbs: binds, joins, clashes, punishes, harms, repeats, matches. The day facts read this one)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "TIE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "TIE: Its home is two charts at once.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "The seven ties are typed in two tables.",
+    "pages": [
+      "almanac.day.cond.why.1",
+      "almanac.day.cond.why.2",
+      "compat.meas.behind"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.cond.why.1",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.why.2",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.meas.behind",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "when": "slot: the tie between two branches",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TIE",
+    "display": "TIE",
+    "name": "How two branches stand",
+    "kind": "pair",
+    "count": 7,
+    "members": [
+      "bind",
+      "join",
+      "clash",
+      "punish",
+      "harm",
+      "repeat",
+      "same"
+    ]
+  },
+  "members": [
+    {
+      "member": "bind",
+      "state": "written"
+    },
+    {
+      "member": "join",
+      "state": "written"
+    },
+    {
+      "member": "clash",
+      "state": "written"
+    },
+    {
+      "member": "punish",
+      "state": "written"
+    },
+    {
+      "member": "harm",
+      "state": "written"
+    },
+    {
+      "member": "repeat",
+      "state": "written"
+    },
+    {
+      "member": "same",
+      "state": "written"
+    }
+  ]
+}

@@ -1,6 +1,26 @@
 {
   "$variable": "shadow_noun",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "FAMILY.shadow_noun",
+        "kind": "obsolete",
+        "id": "FAMILY.shadow_noun",
+        "status": "written_no_page",
+        "type": "text.vocab",
+        "axis": "FAMILY",
+        "count": 5,
+        "units": 5,
+        "why": "Written, and no page of the new design draws it (ruling 11). settled from the code: no reader: SHADOW_NOUN (journeyData.js:46) has no importer. The label match was the domain measure named Weight (QA S3)",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "FAMILY": [
       {

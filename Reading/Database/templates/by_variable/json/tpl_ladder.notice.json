@@ -1,0 +1,238 @@
+{
+  "$variable": "tpl_ladder · notice",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · notice",
+    "type": "text.reading",
+    "name": "You might notice",
+    "axis": "FAMILY_LEVEL_BAND",
+    "count": 15,
+    "shown_as": "FAMILY·LEVEL_BAND × 15",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 15,
+    "written": 15,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.notice"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_LEVEL_BAND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "FAMILY_LEVEL_BAND: One of its parts is a computed outcome (LEVEL_BAND)."
+    },
+    "notes": "",
+    "pages": [
+      "reading.daymaster.five",
+      "reading.energy.own.hold"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: You might notice",
+      "shown": "Energy row: You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.energy.own.hold",
+      "field": "You might notice",
+      "shown": "You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_LEVEL_BAND",
+    "display": "FAMILY·LEVEL_BAND",
+    "name": "Function by low, middle, high",
+    "kind": "compound",
+    "count": 15,
+    "members": [
+      "body_low",
+      "body_mid",
+      "body_high",
+      "mind_low",
+      "mind_mid",
+      "mind_high",
+      "expression_low",
+      "expression_mid",
+      "expression_high",
+      "action_low",
+      "action_mid",
+      "action_high",
+      "order_low",
+      "order_mid",
+      "order_high"
+    ]
+  },
+  "members": [
+    {
+      "member": "body_low",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Body.low",
+          "text": "you agree first and wonder later what you wanted."
+        }
+      ]
+    },
+    {
+      "member": "body_mid",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Body.mid",
+          "text": "you speak up for yourself when it counts, then let the rest go."
+        }
+      ]
+    },
+    {
+      "member": "body_high",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Body.high",
+          "text": "you finish alone what two people would finish faster."
+        }
+      ]
+    },
+    {
+      "member": "mind_low",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Mind.low",
+          "text": "you start a task before you have read the instructions."
+        }
+      ]
+    },
+    {
+      "member": "mind_mid",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Mind.mid",
+          "text": "you rest when you are tired, without guilt."
+        }
+      ]
+    },
+    {
+      "member": "mind_high",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Mind.high",
+          "text": "you keep researching a decision long after you could have made it."
+        }
+      ]
+    },
+    {
+      "member": "expression_low",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Expression.low",
+          "text": "people only learn what you think once you've already decided."
+        }
+      ]
+    },
+    {
+      "member": "expression_mid",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Expression.mid",
+          "text": "you share an idea once it has a shape."
+        }
+      ]
+    },
+    {
+      "member": "expression_high",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Expression.high",
+          "text": "you have said it before you meant to."
+        }
+      ]
+    },
+    {
+      "member": "action_low",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Action.low",
+          "text": "the plan is clear in your head, and the first step waits."
+        }
+      ]
+    },
+    {
+      "member": "action_mid",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Action.mid",
+          "text": "you finish what you start, most of the time."
+        }
+      ]
+    },
+    {
+      "member": "action_high",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Action.high",
+          "text": "a day without one thing done leaves you restless."
+        }
+      ]
+    },
+    {
+      "member": "order_low",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Order.low",
+          "text": "a deadline you set yourself slips, while one from someone else holds."
+        }
+      ]
+    },
+    {
+      "member": "order_mid",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Order.mid",
+          "text": "you keep your word, and you expect others to keep theirs."
+        }
+      ]
+    },
+    {
+      "member": "order_high",
+      "state": "written",
+      "lines": [
+        {
+          "key": "notice.Order.high",
+          "text": "you check a rule twice before you bend it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,24 @@
 {
   "$variable": "energy_faces",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.energy_faces",
+        "kind": "obsolete",
+        "id": "STEM.energy_faces",
+        "status": "held_empty",
+        "type": "text.reading",
+        "axis": "STEM",
+        "count": 10,
+        "units": 0,
+        "why": "The field is held in the station and holds no text in any file. No page of the new design reads it.",
+        "replaced_by": null,
+        "flags": []
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

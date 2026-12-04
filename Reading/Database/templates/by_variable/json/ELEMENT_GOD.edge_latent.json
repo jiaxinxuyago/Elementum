@@ -1,0 +1,57 @@
+{
+  "$variable": "ELEMENT_GOD.edge_latent",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "ELEMENT_GOD.edge_latent",
+    "type": "text.reading",
+    "name": "Edge lead for an energy to grow that the chart holds thin or absent",
+    "axis": "ELEMENT_GOD",
+    "count": 50,
+    "shown_as": "ELEMENT·GOD × 50",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 50,
+    "written": 0,
+    "missing": 50,
+    "status": "planned",
+    "ruling": "CBR-3 A",
+    "source": {
+      "kind": "station",
+      "path": "ELEMENT_GOD/*.json",
+      "key": "candidates.edge (a new key, to be written)"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "CBR-3 A: 50 leads. Today the edge block is held back for such an energy.",
+    "pages": [
+      "reading.energy.fn.where"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Where it runs: lead line",
+      "shown": "Where it runs: lead line - ELEMENT_GOD.edge_latent - ELEMENT·GOD × 50",
+      "type": "text.reading",
+      "from": "free",
+      "when": "planned: an energy to grow that the chart holds thin or absent. Today a thin energy shows the written lead and an absent one shows nothing",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT_GOD",
+    "display": "ELEMENT·GOD",
+    "name": "God by the Day Master's element",
+    "kind": "compound",
+    "count": 50,
+    "members_rule": "50 members: ELEMENT × GOD",
+    "members_sample": [
+      "木_比肩",
+      "木_劫财",
+      "木_食神",
+      "水_正印"
+    ]
+  }
+}

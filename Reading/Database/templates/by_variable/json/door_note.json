@@ -1,6 +1,19 @@
 {
   "$variable": "door_note",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.door_note",
+        "kind": "key",
+        "id": "STEM.door_note",
+        "status": "key",
+        "axis": "STEM",
+        "steers": "a note on the element behind each door of the gift pool. No file prints it: journeyData.js:1052 to 1056 reads gifts and shadows only (QA2 B5)"
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

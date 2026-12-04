@@ -1,0 +1,104 @@
+{
+  "$variable": "icon.cm",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.cm",
+    "type": "icon",
+    "name": "Pair measure mark",
+    "axis": "PAIR_MEASURE",
+    "count": 7,
+    "shown_as": "PAIR_MEASURE × 7",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 7,
+    "written": 7,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "the pair measure",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "cm-chemistry, cm-comfort, cm-gives, cm-growth, cm-lasting, cm-leads, cm-trust"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
+    },
+    "notes": "",
+    "pages": [
+      "compat.meas.measure"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.meas.measure",
+      "field": "Measure: icon",
+      "shown": "Measure: icon - icon.cm - PAIR_MEASURE × 7",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "kind": "pair",
+    "count": 7,
+    "members": [
+      "chemistry",
+      "comfort",
+      "trust",
+      "growth",
+      "lasting",
+      "gives",
+      "leads"
+    ]
+  },
+  "members": [
+    {
+      "member": "chemistry",
+      "name": "Chemistry",
+      "state": "drawn"
+    },
+    {
+      "member": "comfort",
+      "name": "Comfort",
+      "state": "drawn"
+    },
+    {
+      "member": "trust",
+      "name": "Trust",
+      "state": "drawn"
+    },
+    {
+      "member": "growth",
+      "name": "Growth",
+      "state": "drawn"
+    },
+    {
+      "member": "lasting",
+      "name": "Lasting",
+      "state": "drawn"
+    },
+    {
+      "member": "gives",
+      "name": "Who gives",
+      "state": "drawn"
+    },
+    {
+      "member": "leads",
+      "name": "Who leads",
+      "state": "drawn"
+    }
+  ]
+}

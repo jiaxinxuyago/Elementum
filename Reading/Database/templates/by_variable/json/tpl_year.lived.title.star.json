@@ -1,0 +1,227 @@
+{
+  "$variable": "tpl_year · lived.title.star",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · lived.title.star",
+    "type": "text.vocab",
+    "name": "Title of a star section, lived form",
+    "axis": "STAR",
+    "count": 19,
+    "shown_as": "STAR × 19 (8 to write)",
+    "to_write": 8,
+    "to_write_note": "A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 8,
+    "units_reason": "A sparse override: 9 titles have a lived form of their own, 魁罡 among them, which never arrives.",
+    "written": 8,
+    "missing": 0,
+    "written_unreachable": 1,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.title.star.hongluan\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "A sparse override: 9 titles have a lived form of their own, 魁罡 among them, which never arrives. To write: 8 of 19. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress.",
+    "pages": [
+      "almanac.year.zodiac.open",
+      "almanac.year.zodiac.stars"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Contents: section titles under each part",
+      "shown": "Contents: section titles under each part - tpl_year · lived.title.star - STAR × 19 (8 to write)",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.stars",
+      "field": "Star heading",
+      "shown": "Star heading - tpl_year · lived.title.star - STAR × 19 (8 to write)",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "kind": "primitive",
+    "count": 19,
+    "members": [
+      "tianyi",
+      "wenchang",
+      "tiande",
+      "yuede",
+      "lu",
+      "jinyu",
+      "jiangxing",
+      "hongluan",
+      "tianxi",
+      "huagai",
+      "yima",
+      "taohua",
+      "yangren",
+      "jiesha",
+      "wangshen",
+      "guchen",
+      "guasu",
+      "kuigang",
+      "kongwang"
+    ]
+  },
+  "members": [
+    {
+      "member": "tianyi",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "wenchang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.wenchang",
+          "text": "A mind that took things in"
+        }
+      ]
+    },
+    {
+      "member": "tiande",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.tiande",
+          "text": "Trouble arrived softened"
+        }
+      ]
+    },
+    {
+      "member": "yuede",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.yuede",
+          "text": "What broke got mended better"
+        }
+      ]
+    },
+    {
+      "member": "lu",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "jinyu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.jinyu",
+          "text": "Ease that came through others"
+        }
+      ]
+    },
+    {
+      "member": "jiangxing",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.jiangxing",
+          "text": "People wanted you in front"
+        }
+      ]
+    },
+    {
+      "member": "hongluan",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.hongluan",
+          "text": "A warmth that drew love"
+        }
+      ]
+    },
+    {
+      "member": "tianxi",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "huagai",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "yima",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "taohua",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "yangren",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "jiesha",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "wangshen",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.wangshen",
+          "text": "What stayed hidden"
+        }
+      ]
+    },
+    {
+      "member": "guchen",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "guasu",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "kuigang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.kuigang",
+          "text": "A will that did not bend"
+        }
+      ]
+    },
+    {
+      "member": "kongwang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.title.star.kongwang",
+          "text": "The thing that came up empty"
+        }
+      ]
+    }
+  ]
+}

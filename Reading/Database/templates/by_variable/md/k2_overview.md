@@ -4,6 +4,19 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `ELEMENT_GOD.k2_overview` | obsolete: written_no_page (NO_DOOR). Row `ELEMENT_GOD.k2_overview` of `datamap/obsolete.json` | Written, and no page of the new design draws it (ruling 11). settled from the code: no reader: journeyData.js reads fnReading, adj, edge, functional and domain_readings of a cell, never overview |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_GOD (×50)
 
 | Archetype | Key | Value |

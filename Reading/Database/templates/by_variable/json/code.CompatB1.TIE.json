@@ -1,0 +1,102 @@
+{
+  "$variable": "code.CompatB1.TIE",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.CompatB1.TIE",
+    "type": "text.vocab",
+    "name": "The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比)",
+    "axis": "PAIR_RELATION",
+    "count": 5,
+    "shown_as": "PAIR_RELATION × 5",
+    "forms": 2,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 10,
+    "written": 10,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/tabs/CompatB1.jsx",
+      "key": "TIE"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8).",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Two forms a relation: the sentence and the sign.",
+    "pages": [
+      "compat.fit.open",
+      "compat.reveal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.fit.open",
+      "field": "Tie mark: caption (the sign and the sentence)",
+      "shown": "Tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Tile \"How you two fit\": tie mark: caption (the sign and the sentence)",
+      "shown": "Tile \"How you two fit\": tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR_RELATION",
+    "display": "PAIR_RELATION",
+    "name": "How one element stands to the other",
+    "kind": "pair",
+    "count": 5,
+    "members": [
+      "same",
+      "you-generate",
+      "they-generate",
+      "you-control",
+      "they-control"
+    ]
+  },
+  "members": [
+    {
+      "member": "same",
+      "state": "written"
+    },
+    {
+      "member": "you-generate",
+      "state": "written"
+    },
+    {
+      "member": "they-generate",
+      "state": "written"
+    },
+    {
+      "member": "you-control",
+      "state": "written"
+    },
+    {
+      "member": "they-control",
+      "state": "written"
+    }
+  ]
+}

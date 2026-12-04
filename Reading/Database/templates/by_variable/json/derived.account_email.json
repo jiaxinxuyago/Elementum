@@ -1,0 +1,66 @@
+{
+  "$variable": "derived.account_email",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.account_email",
+    "type": "derived",
+    "name": "The email of the account, or the one just typed into the sign-in sheet",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "store/authContext.jsx",
+      "key": "user.email"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "A free value. Never written.",
+    "pages": [
+      "profile",
+      "profile.auth",
+      "upgrade.sheet"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "profile",
+      "field": "Signed in line: the account email",
+      "shown": "Signed in line: the account email - derived.account_email - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "profile.auth",
+      "field": "Email in the confirm and reset lines",
+      "shown": "Email in the confirm and reset lines - derived.account_email - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "upgrade.sheet",
+      "field": "Resume card: the account email",
+      "shown": "Resume card: the account email - derived.account_email - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

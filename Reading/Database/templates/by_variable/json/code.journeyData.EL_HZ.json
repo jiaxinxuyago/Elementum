@@ -1,0 +1,102 @@
+{
+  "$variable": "code.journeyData.EL_HZ",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.journeyData.EL_HZ",
+    "type": "text.vocab",
+    "name": "Element character (木, 火, 土, 金, 水)",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/journeyData.js",
+      "key": "EL_HZ",
+      "also": [
+        "components/journey/EnergyJourney.jsx:25 HAN",
+        "components/journey/RunSequence.jsx:52 HAN"
+      ]
+    },
+    "flags": [
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+    },
+    "notes": "One id for the character of an element wherever a page prints it. The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table.",
+    "pages": [
+      "reading.dm.core",
+      "reading.energy"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.core",
+      "field": "Core energy: element name and character",
+      "shown": "Core energy: element name and character - code.journeyData.EL_HZ - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "the character beside the name",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: element name and character",
+      "shown": "Energy tile: element name and character - code.journeyData.EL_HZ - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "the character beside the name",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "written"
+    },
+    {
+      "member": "fire",
+      "state": "written"
+    },
+    {
+      "member": "earth",
+      "state": "written"
+    },
+    {
+      "member": "metal",
+      "state": "written"
+    },
+    {
+      "member": "water",
+      "state": "written"
+    }
+  ]
+}

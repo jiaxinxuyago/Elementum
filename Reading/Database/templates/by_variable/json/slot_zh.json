@@ -1,6 +1,62 @@
 {
   "$variable": "slot_zh",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "POSITION.slot_zh",
+        "kind": "variable",
+        "id": "POSITION.slot_zh",
+        "type": "text.vocab",
+        "name": "Seat in Chinese (年干 and the like)",
+        "axis": "POSITION",
+        "count": 7,
+        "shown_as": "POSITION × 7",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 7,
+        "written": 7,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "code",
+          "path": "content/positions.js",
+          "key": "SLOTS (line 37)",
+          "twin": {
+            "kind": "station",
+            "path": "POSITION/*.json",
+            "key": "candidates.slot_zh"
+          }
+        },
+        "flags": [
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "NOT_IN_STATION": "Read from the code list SLOTS. The station key POSITION · slot_zh holds the same seven names and no code reads it (rulings 21 and 33)."
+        },
+        "notes": "Seven distinct values, stored once in each of the 70 seat files. Read from the code list SLOTS. The station twin is not obsolete.",
+        "pages": [
+          "profile.chart"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "profile.chart",
+            "field": "Seat row: seat in Chinese",
+            "shown": "Seat row: seat in Chinese - POSITION.slot_zh - POSITION × 7",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "POSITION": [
       {

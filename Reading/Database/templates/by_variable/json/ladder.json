@@ -1,6 +1,226 @@
 {
   "$variable": "ladder",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.ladder",
+        "kind": "variable",
+        "id": "STEM.ladder",
+        "type": "text.reading",
+        "name": "The Day Master's own rows of the explanation ladder",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 6,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 63,
+        "units_reason": "Units as counted: 63. Six lines a Day Master (element line, recognition, as line, behaviour, contrast, self nature) and three override lines written for one Day Master.",
+        "written": 63,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.ladder"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Units as counted: 63. Six lines a Day Master (element line, recognition, as line, behaviour, contrast, self nature) and three override lines written for one Day Master.",
+        "pages": [
+          "revelation.naming",
+          "revelation.story.rx",
+          "revelation.story.who",
+          "reading.daymaster.claims",
+          "reading.daymaster.five",
+          "reading.daymaster.head",
+          "reading.daymaster.type",
+          "reading.dm.core",
+          "reading.energy",
+          "reading.energy.own.hold",
+          "reading.energy.own.nature"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "revelation.naming",
+            "field": "Element line under the name",
+            "shown": "Element line under the name - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "revelation.naming",
+            "field": "Recognition line",
+            "shown": "Recognition line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "revelation.story.rx",
+            "field": "Need line",
+            "shown": "Need line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "fills {phrase} where the stem has its own row (overrides need_phrase.<function>)",
+            "flags": []
+          },
+          {
+            "page": "revelation.story.who",
+            "field": "As line",
+            "shown": "As line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "revelation.story.who",
+            "field": "You might notice: three lines",
+            "shown": "You might notice: three lines - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the first line, the row behaviour",
+            "flags": []
+          },
+          {
+            "page": "revelation.story.who",
+            "field": "Contrast line",
+            "shown": "Contrast line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.claims",
+            "field": "As line and contrast line",
+            "shown": "As line and contrast line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.claims",
+            "field": "You might notice: three lines",
+            "shown": "You might notice: three lines - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the first line, the row behaviour",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.five",
+            "field": "Energy row: nature line",
+            "shown": "Energy row: nature line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the core's own row, self_nature",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.five",
+            "field": "Energy row: In you",
+            "shown": "Energy row: In you - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "where the stem has its own row (overrides in_you.<function>.<amount>)",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.five",
+            "field": "Energy row: You might notice",
+            "shown": "Energy row: You might notice - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "where the stem has its own row (overrides notice.<function>.<band>)",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.head",
+            "field": "Element line",
+            "shown": "Element line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.head",
+            "field": "Recognition line",
+            "shown": "Recognition line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.type",
+            "field": "Need line",
+            "shown": "Need line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "fills {phrase} where the stem has its own row",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.core",
+            "field": "Core energy: nature and story",
+            "shown": "Core energy: nature and story - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the first sentence, the row self_nature",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.core",
+            "field": "Its character",
+            "shown": "Its character - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "else a list: the rows recognition and behaviour",
+            "flags": []
+          },
+          {
+            "page": "reading.energy",
+            "field": "Energy tile: nature line",
+            "shown": "Energy tile: nature line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the core's own row, self_nature",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.hold",
+            "field": "In you",
+            "shown": "In you - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "where the stem has its own row (overrides in_you.<function>.<amount>)",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.hold",
+            "field": "You might notice",
+            "shown": "You might notice - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "where the stem has its own row (overrides notice.<function>.<band>)",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.nature",
+            "field": "Nature line",
+            "shown": "Nature line - STEM.ladder - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the core's own row, self_nature",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

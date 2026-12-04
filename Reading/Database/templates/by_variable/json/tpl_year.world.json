@@ -1,0 +1,215 @@
+{
+  "$variable": "tpl_year · world",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · world",
+    "type": "text.reading",
+    "name": "The world's sign for the year, in ten parts",
+    "axis": "WORLD_YEAR",
+    "count": 9,
+    "shown_as": "WORLD_YEAR × 9",
+    "forms": 10,
+    "form_axis": "WORLD_PART",
+    "alternates": 1,
+    "units": 90,
+    "written": 20,
+    "missing": 70,
+    "status": "partial",
+    "ruling": "ruling 24",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"world.丁未.asks\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 5 variables wait for content a ruling asks for (ruling 24).",
+      "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
+    },
+    "notes": "Written for 2026 and 2027. Keyed by the calendar class alone: one is due a year (ruling 26).",
+    "pages": [
+      "almanac.year.energy.signs"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "World’s sign: part paragraph",
+      "shown": "World’s sign: part paragraph - tpl_year · world - WORLD_YEAR × 9",
+      "type": "text.reading",
+      "from": "advisor",
+      "locked_for": [
+        "seeker"
+      ],
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "WORLD_YEAR",
+    "display": "WORLD_YEAR",
+    "name": "The years with a world hexagram",
+    "kind": "calendar",
+    "count": 9,
+    "members": [
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2032"
+    ]
+  },
+  "members": [
+    {
+      "member": "2024",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2025",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2026",
+      "state": "written",
+      "lines": [
+        {
+          "key": "world.丙午.asks",
+          "form": "asks",
+          "text": "For you, and for everyone, the question of the year is who you stand with. Choose in daylight. Speak plainly, keep your door open, and let the year burn off whatever you were holding only out of habit."
+        },
+        {
+          "key": "world.丙午.body",
+          "form": "body",
+          "text": "A world on fire forgets to sleep. Tiredness is everywhere, in the friend who snaps at you, in the crowd that flares over nothing. The old masters gave one instruction for a year like this. Take care of the heart. Slow the urgent things down. There is rain hidden inside this fire for anyone who stops long enough to feel it."
+        },
+        {
+          "key": "world.丙午.ends",
+          "form": "ends",
+          "text": "Fire takes the driest wood first. Institutions and habits that have been hollow for years go quickly now, some within a single season. From outside it looks sudden. From inside, people knew. The old books marked this year and the next as a pair, a narrow gate the world walks through about once in a lifetime. They also said how the crossing goes depends on how people carry themselves."
+        },
+        {
+          "key": "world.丙午.gathers",
+          "form": "gathers",
+          "text": "Here is the hopeful part. People are finished with facing all this alone. Across the world they regroup, in neighbourhoods, in causes, in halls full of strangers who turn out to think alike. The sign's oldest advice is to meet in the open field and stay out of the walled camp. Circles that welcome outsiders grow strong. Circles that close around their own turn hard and small."
+        },
+        {
+          "key": "world.丙午.heard",
+          "form": "heard",
+          "text": "Everyone is handed a microphone this year. Voices that were kept at the edge move to the centre, women's most of all. So much speaking makes a great deal of noise, and telling the true from the dazzling becomes a daily skill. Believe slowly. Pass things on with care."
+        },
+        {
+          "key": "world.丙午.light",
+          "form": "light",
+          "text": "Fire leaves nowhere to hide. This is a year of things being seen. What was decided behind doors, what was promised and never done, what families left unsaid. Names that rested on show wear thin, and quiet people who simply did the work are noticed at last. In a year like this, trust goes to whoever delivers."
+        },
+        {
+          "key": "world.丙午.mood",
+          "form": "mood",
+          "text": "The whole world runs hot this year. Tempers are shorter, the news is louder, and everything arrives faster than anyone can take it in. You feel it even on quiet days, a hum under ordinary life, as if someone pressed fast-forward. Everyone you pass is carrying the same heat."
+        },
+        {
+          "key": "world.丙午.sign",
+          "form": "sign",
+          "text": "Fellowship is people leaving their separate houses and meeting in the open, under one sky. After years of pulling apart, the pull this year runs the other way. People go looking for their own kind, and they find them in places they did not expect."
+        },
+        {
+          "key": "world.丙午.turns",
+          "form": "turns",
+          "text": "The sign carries a promise. Tears first, then laughter. The year opens in friction, with people shouting across their differences, and it bends toward meeting. By its end the blaze settles into embers, and the work of the year after is tending what is still warm."
+        },
+        {
+          "key": "world.丙午.work",
+          "form": "work",
+          "text": "The ground moves under work. New tools take over old tasks, and whole trades are asked to become something else. Money moves fast and in both directions, toward what is bright and new and away from what is heavy and slow. The year rewards people who prepared. It is hard on people who decide in the heat of a moment."
+        }
+      ]
+    },
+    {
+      "member": "2027",
+      "state": "written",
+      "lines": [
+        {
+          "key": "world.丁未.asks",
+          "form": "asks",
+          "text": "For you, and for everyone, the question of the year is who you look after, and who you let look after you. Come closer. Teach what you know without tiring, and keep a wide roof over the people in your care."
+        },
+        {
+          "key": "world.丁未.body",
+          "form": "body",
+          "text": "The body of the world is asking to be fed and rested. Last year burned through reserves and this year sends the bill. Tiredness sits in the stomach and in the chest. Warm food, early nights and unhurried company do more than any effort of will. Let yourself be tended."
+        },
+        {
+          "key": "world.丁未.ends",
+          "form": "ends",
+          "text": "Things end softly this year, by being set down. Arrangements that were kept alive by pressure simply stop when the pressure does. The old books paired this year with the last as one narrow gate. Last year tested what people own. This one tests what they are able to carry in body and heart."
+        },
+        {
+          "key": "world.丁未.gathers",
+          "form": "gathers",
+          "text": "People gather small. The crowd breaks up into kitchens and back gardens, into herds of a dozen who know each other by name. Looking after someone becomes the common coin. The groups that thrive are the ones that feed their own and still leave a place at the fire for a stranger."
+        },
+        {
+          "key": "world.丁未.heard",
+          "form": "heard",
+          "text": "The loud voices of last year run hoarse. The ones people turn to now speak low and stay near, teachers, nurses, elders, the friend who sits with you. Tenderness has standing this year. Sweet words with nothing behind them are found out quickly, so say only what you are ready to do."
+        },
+        {
+          "key": "world.丁未.light",
+          "form": "light",
+          "text": "What last year exposed, this year has to live with. The bright shock is over and the long work of looking at it begins. Small lights count for more now. A candle shows one face at a time, and people learn more from a single honest talk than from all of last year's noise."
+        },
+        {
+          "key": "world.丁未.mood",
+          "form": "mood",
+          "text": "The world is tired, and it shows. Last year's blaze has sunk into the ground and the heat stays there, slow and close. People are quieter and more tender, quicker to cry and slower to fight. You feel it as a wish to stay in, to cook, to be near the ones you trust."
+        },
+        {
+          "key": "world.丁未.sign",
+          "form": "sign",
+          "text": "Approach is the powerful drawing near to the ordinary, and care arriving where there was distance. After a year when everyone shouted across a gap, this year people step closer. Those who lead come down to listen. Those who were overlooked find someone standing beside them at last."
+        },
+        {
+          "key": "world.丁未.turns",
+          "form": "turns",
+          "text": "The year opens with relief and a slow drawing together. Its heaviest weeks come in high summer, when the stored heat is at its thickest and patience runs thin. This sign carries an old caution, that what is rising now turns later, so the wise use the good months to lay things by. It closes in deep winter with a clean break and a lighter house."
+        },
+        {
+          "key": "world.丁未.work",
+          "form": "work",
+          "text": "Speed stops paying. The rewards go to whoever tends, mends and finishes, to the careful hand and the long view. Money grows cautious and looks for what is real, for land, food, craft, things that hold their worth. Saving is in fashion again, and so is repairing what was nearly thrown out."
+        }
+      ]
+    },
+    {
+      "member": "2028",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2029",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2030",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2031",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2032",
+      "state": "missing: to be written"
+    }
+  ]
+}

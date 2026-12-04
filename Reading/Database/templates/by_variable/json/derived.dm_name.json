@@ -1,0 +1,234 @@
+{
+  "$variable": "derived.dm_name",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.dm_name",
+    "type": "derived",
+    "name": "The Day Master's stem, as its character or as polarity and element (庚, Yang Metal)",
+    "axis": "STEM",
+    "count": 10,
+    "shown_as": "STEM × 10",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/journeyData.js",
+      "key": "buildJourneyModel · stem, stemLit"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "Worked from the chart, never written. Ten values, one a stem.",
+    "pages": [
+      "revelation.story.model",
+      "reading.daymaster.head",
+      "reading.dm.who",
+      "reading.share",
+      "compat.add.current",
+      "compat.add.date",
+      "compat.add.gender",
+      "compat.add.hour",
+      "compat.add.hourwindow",
+      "compat.add.name",
+      "compat.door",
+      "compat.meas.behind",
+      "compat.reveal"
+    ],
+    "new_since_beta1": false
+  },
+  "fields": [
+    {
+      "page": "revelation.story.model",
+      "field": "Day Master name and stem sign",
+      "shown": "Day Master name and stem sign - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "the stem character after the dot",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.head",
+      "field": "Element line",
+      "shown": "Element line - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "when": "when the stem has no element line: the stem, its polarity and element in capitals",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.who",
+      "field": "Stem character, polarity and element",
+      "shown": "Stem character, polarity and element - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.share",
+      "field": "Card: stem line",
+      "shown": "Card: stem line - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.current",
+      "field": "Your seat: sign in words",
+      "shown": "Your seat: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.date",
+      "field": "Your seat: sign in words",
+      "shown": "Your seat: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.gender",
+      "field": "Your seat: sign in words",
+      "shown": "Your seat: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.hour",
+      "field": "Your seat: sign in words",
+      "shown": "Your seat: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.hourwindow",
+      "field": "Your seat: sign in words",
+      "shown": "Your seat: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.name",
+      "field": "Your seat: sign in words",
+      "shown": "Your seat: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.door",
+      "field": "Person tile: eyebrow (their name, their sign, their seat in the circle)",
+      "shown": "Person tile: eyebrow (their name, their sign, their seat in the circle) - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "when": "their Day Master as polarity and element (Yang Fire)",
+      "flags": []
+    },
+    {
+      "page": "compat.meas.behind",
+      "field": "Eyebrow of the facts: the two Day Master stems",
+      "shown": "Eyebrow of the facts: the two Day Master stems - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": []
+    },
+    {
+      "page": "compat.reveal",
+      "field": "You: sign in words",
+      "shown": "You: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Them: sign in words",
+      "shown": "Them: sign in words - derived.dm_name - STEM × 10",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "STEM",
+    "display": "STEM",
+    "name": "The ten Day Masters",
+    "kind": "primitive",
+    "count": 10,
+    "members": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ]
+  },
+  "members": [
+    {
+      "member": "甲",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "乙",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丙",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丁",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "戊",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "己",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "庚",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "辛",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "壬",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "癸",
+      "state": "worked out from the chart, never written"
+    }
+  ]
+}

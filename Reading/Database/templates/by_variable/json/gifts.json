@@ -1,6 +1,60 @@
 {
   "$variable": "gifts",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.gifts",
+        "kind": "variable",
+        "id": "STEM.gifts",
+        "type": "text.reading",
+        "name": "Gift pool of the Day Master (seven gifts, a phrase and a description each)",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 14,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 140,
+        "written": 140,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.gifts"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Seven gifts a Day Master, each tagged with the function it opens through (two Body, two Mind, one each of Expression, Action, Order).",
+        "pages": [
+          "reading.dm.energies"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.dm.energies",
+            "field": "Energy row: face chip",
+            "shown": "Energy row: face chip - STEM.gifts - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the phrase of a gift, through an energy to grow or keep",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.energies",
+            "field": "Energy row: face text",
+            "shown": "Energy row: face text - STEM.gifts - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the text of the gift",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

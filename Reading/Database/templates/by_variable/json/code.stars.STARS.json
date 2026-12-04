@@ -1,0 +1,235 @@
+{
+  "$variable": "code.stars.STARS",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.stars.STARS",
+    "type": "text.vocab",
+    "name": "Name of a star (Chinese and English)",
+    "axis": "STAR",
+    "count": 19,
+    "shown_as": "STAR × 19",
+    "forms": 2,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 38,
+    "written": 38,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/depth/stars.js",
+      "key": "STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "",
+    "pages": [
+      "guidance.chapters.decade",
+      "guidance.chapters.years",
+      "guidance.hub",
+      "guidance.stars.guests",
+      "guidance.stars.open",
+      "guidance.stars.years",
+      "almanac.year.zodiac.stars"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: arriving stars",
+      "shown": "Year card: arriving stars - code.stars.STARS - STAR × 19",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: arriving stars",
+      "shown": "Year card: arriving stars - code.stars.STARS - STAR × 19",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Stars scene: first guests and how many more",
+      "shown": "Stars scene: first guests and how many more - code.stars.STARS - STAR × 19",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.stars.guests",
+      "field": "Guest: name and Chinese name",
+      "shown": "Guest: name and Chinese name - code.stars.STARS - STAR × 19",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.stars.open",
+      "field": "Who is here: star names",
+      "shown": "Who is here: star names - code.stars.STARS - STAR × 19",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.stars.years",
+      "field": "Year guest: name and Chinese name",
+      "shown": "Year guest: name and Chinese name - code.stars.STARS - STAR × 19",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.stars",
+      "field": "Star heading: Chinese name",
+      "shown": "Star heading: Chinese name - code.stars.STARS - STAR × 19",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "kind": "primitive",
+    "count": 19,
+    "members": [
+      "tianyi",
+      "wenchang",
+      "tiande",
+      "yuede",
+      "lu",
+      "jinyu",
+      "jiangxing",
+      "hongluan",
+      "tianxi",
+      "huagai",
+      "yima",
+      "taohua",
+      "yangren",
+      "jiesha",
+      "wangshen",
+      "guchen",
+      "guasu",
+      "kuigang",
+      "kongwang"
+    ]
+  },
+  "members": [
+    {
+      "member": "tianyi",
+      "state": "written"
+    },
+    {
+      "member": "wenchang",
+      "state": "written"
+    },
+    {
+      "member": "tiande",
+      "state": "written"
+    },
+    {
+      "member": "yuede",
+      "state": "written"
+    },
+    {
+      "member": "lu",
+      "state": "written"
+    },
+    {
+      "member": "jinyu",
+      "state": "written"
+    },
+    {
+      "member": "jiangxing",
+      "state": "written"
+    },
+    {
+      "member": "hongluan",
+      "state": "written"
+    },
+    {
+      "member": "tianxi",
+      "state": "written"
+    },
+    {
+      "member": "huagai",
+      "state": "written"
+    },
+    {
+      "member": "yima",
+      "state": "written"
+    },
+    {
+      "member": "taohua",
+      "state": "written"
+    },
+    {
+      "member": "yangren",
+      "state": "written"
+    },
+    {
+      "member": "jiesha",
+      "state": "written"
+    },
+    {
+      "member": "wangshen",
+      "state": "written"
+    },
+    {
+      "member": "guchen",
+      "state": "written"
+    },
+    {
+      "member": "guasu",
+      "state": "written"
+    },
+    {
+      "member": "kuigang",
+      "state": "written"
+    },
+    {
+      "member": "kongwang",
+      "state": "written"
+    }
+  ]
+}

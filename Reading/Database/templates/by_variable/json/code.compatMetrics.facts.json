@@ -1,0 +1,129 @@
+{
+  "$variable": "code.compatMetrics.facts",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.compatMetrics.facts",
+    "type": "text.template",
+    "name": "The facts behind a pair measure",
+    "axis": "PAIR_MEASURE",
+    "count": 7,
+    "shown_as": "PAIR_MEASURE × 7",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 53,
+    "units_reason": "53 sentences counted by the audit of 2026-12-03 over 1,797 pairs. Not recounted: COUNT_UNPROVEN.",
+    "written": 53,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/compatMetrics.js",
+      "key": "compatMetrics · bars[].facts"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "COUNT_UNPROVEN",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once.",
+      "COUNT_UNPROVEN": "The 53 sentences are the audit's count, not recounted.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Units 53: the audit of 2026-12-03 counted 53 distinct sentences over 1,797 pairs. Not recounted here.",
+    "pages": [
+      "compat.meas.behind",
+      "compat.meas.measure"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.meas.behind",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.compatMetrics.facts - PAIR_MEASURE × 7",
+      "type": "text.template",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "COUNT_UNPROVEN",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.meas.measure",
+      "field": "Measure: its line",
+      "shown": "Measure: its line - code.compatMetrics.facts - PAIR_MEASURE × 7",
+      "type": "text.reading",
+      "from": "free",
+      "when": "today: the first fact of the measure that speaks of the two lives and not of the system (plainFact, CompatB1.jsx:90). A level only",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "COUNT_UNPROVEN",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "kind": "pair",
+    "count": 7,
+    "members": [
+      "chemistry",
+      "comfort",
+      "trust",
+      "growth",
+      "lasting",
+      "gives",
+      "leads"
+    ]
+  },
+  "members": [
+    {
+      "member": "chemistry",
+      "name": "Chemistry",
+      "state": "written"
+    },
+    {
+      "member": "comfort",
+      "name": "Comfort",
+      "state": "written"
+    },
+    {
+      "member": "trust",
+      "name": "Trust",
+      "state": "written"
+    },
+    {
+      "member": "growth",
+      "name": "Growth",
+      "state": "written"
+    },
+    {
+      "member": "lasting",
+      "name": "Lasting",
+      "state": "written"
+    },
+    {
+      "member": "gives",
+      "name": "Who gives",
+      "state": "written"
+    },
+    {
+      "member": "leads",
+      "name": "Who leads",
+      "state": "written"
+    }
+  ]
+}

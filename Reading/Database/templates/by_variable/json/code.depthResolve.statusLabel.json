@@ -1,0 +1,76 @@
+{
+  "$variable": "code.depthResolve.statusLabel",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.depthResolve.statusLabel",
+    "type": "text.vocab",
+    "name": "Status word of a structure (Formed. Formed, under strain. Broken.)",
+    "axis": "STRUCTURE_STATUS",
+    "count": 3,
+    "shown_as": "STRUCTURE_STATUS × 3",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 3,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "resolveBlueprint · statusLabel"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STRUCTURE_STATUS: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "",
+    "pages": [
+      "guidance.blueprint.structure"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Structure state",
+      "shown": "Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STRUCTURE_STATUS",
+    "display": "STRUCTURE_STATUS",
+    "name": "Formed, strained, broken",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "formed",
+      "strained",
+      "broken"
+    ]
+  },
+  "members": [
+    {
+      "member": "formed",
+      "state": "written"
+    },
+    {
+      "member": "strained",
+      "state": "written"
+    },
+    {
+      "member": "broken",
+      "state": "written"
+    }
+  ]
+}

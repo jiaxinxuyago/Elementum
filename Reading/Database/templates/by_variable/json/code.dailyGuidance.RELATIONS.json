@@ -1,0 +1,86 @@
+{
+  "$variable": "code.dailyGuidance.RELATIONS",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.dailyGuidance.RELATIONS",
+    "type": "text.reading",
+    "name": "Daily guidance lines sent to the Mentor",
+    "axis": "FAMILY",
+    "count": 5,
+    "shown_as": "FAMILY × 5",
+    "forms": 8,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 40,
+    "written": 40,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "content/dailyGuidance.js",
+      "key": "RELATIONS"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Units as counted by work/1b: 35 lines and 5 labels (label, tone, narrative, do this, avoid, for each of five relations of the day stem to the Day Master). Sent to the Mentor by consultantPayload.js:102 and never drawn (ruling 16).",
+    "pages": [
+      "guidance.mentor"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.mentor",
+      "field": "Mentor context (sent to the model, never drawn)",
+      "shown": "Mentor context (sent to the model, never drawn) - code.dailyGuidance.RELATIONS - FAMILY × 5",
+      "type": "text.reading",
+      "from": "advisor",
+      "when": "today's guidance: label, tone, narrative, do and avoid, by what today's stem is to the Day Master",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "body",
+      "mind",
+      "expression",
+      "action",
+      "order"
+    ]
+  },
+  "members": [
+    {
+      "member": "body",
+      "state": "written"
+    },
+    {
+      "member": "mind",
+      "state": "written"
+    },
+    {
+      "member": "expression",
+      "state": "written"
+    },
+    {
+      "member": "action",
+      "state": "written"
+    },
+    {
+      "member": "order",
+      "state": "written"
+    }
+  ]
+}

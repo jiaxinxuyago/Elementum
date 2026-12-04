@@ -1,6 +1,26 @@
 {
   "$variable": "pole_catalyst",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "GOD.pole_catalyst",
+        "kind": "obsolete",
+        "id": "GOD.pole_catalyst",
+        "status": "old_design_only",
+        "type": "text.vocab",
+        "axis": "GOD",
+        "count": 10,
+        "units": 10,
+        "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). short labels only: 7 of 10 seen with the switch off, 5 with it on",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "GOD": [
       {

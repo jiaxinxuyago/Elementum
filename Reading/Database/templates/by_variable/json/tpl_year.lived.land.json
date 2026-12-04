@@ -1,0 +1,326 @@
+{
+  "$variable": "tpl_year · lived.land",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · lived.land",
+    "type": "text.reading",
+    "name": "Year landing reading, lived form",
+    "axis": "EVENT_KIND_GATE",
+    "count": 24,
+    "shown_as": "EVENT_KIND·GATE × 24",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 24,
+    "written": 24,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.land.bind.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
+    },
+    "notes": "The lived form of tpl_year · land. In 2025 the Snake year met 12 of the 24. The others are met in other years.",
+    "pages": [
+      "almanac.year.measures.domain"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.measures.domain",
+      "field": "Landing: paragraph",
+      "shown": "Landing: paragraph - tpl_year · lived.land - EVENT_KIND·GATE × 24",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "for the year before, read in the past tense (Seeker and Advisor)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "kind": "computed",
+    "count": 24,
+    "members": [
+      "clash_year",
+      "clash_month",
+      "clash_day",
+      "clash_hour",
+      "punish_year",
+      "punish_month",
+      "punish_day",
+      "punish_hour",
+      "harm_year",
+      "harm_month",
+      "harm_day",
+      "harm_hour",
+      "bind_year",
+      "bind_month",
+      "bind_day",
+      "bind_hour",
+      "frame_year",
+      "frame_month",
+      "frame_day",
+      "frame_hour",
+      "repeat_year",
+      "repeat_month",
+      "repeat_day",
+      "repeat_hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "clash_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.clash.year",
+          "text": "The ground you grew up on shifted that year. An old family arrangement was turned over, someone changed their mind about a thing you thought was settled, and the home you knew looked different by the time the year was done. The first weeks were the hardest. Your sleep showed it. After that, the change freed up something that had been stuck for a long time. You stayed in touch with the ones who mattered, and letting the old order go got easier."
+        }
+      ]
+    },
+    {
+      "member": "clash_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.clash.month",
+          "text": "Your working life was shaken that year. A role, a team or a way of doing things that looked fixed was overturned with little warning, and for a while you did not know where your desk was going to be or who you answered to. It was unsettling and it was also an opening. By the later months the new shape was clearer than the old one ever was. Current skills and good terms with everyone carried you, and you moved when the gap appeared."
+        }
+      ]
+    },
+    {
+      "member": "clash_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.clash.day",
+          "text": "Home was where that year landed hardest. A routine you shared with the people you lived with or loved was broken open, and old agreements about who did what, who decided and where you all belonged were suddenly up for talk. There were raised voices and long silences. There was also honesty that was overdue. What held was deciding nothing large in the heat of an argument, sleeping on it, then saying what you truly wanted."
+        }
+      ]
+    },
+    {
+      "member": "clash_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.clash.hour",
+          "text": "The ones who came after you surprised you that year. A child, a student or someone you were bringing along changed direction without asking, and a plan you had made for what you leave behind was upended almost overnight. Being left out of the choice hurt. Over the months you saw that they were becoming their own person, which was what you wanted all along. Holding the door open and keeping your advice short is the lesson you kept."
+        }
+      ]
+    },
+    {
+      "member": "punish_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.punish.year",
+          "text": "An old family friction came back that year. It was the same argument you had had for years, dressed in new details, and it ground on through calls and visits until you felt it in your jaw each time the phone lit up. Nobody won it. Over the months you learned that the fight was a habit more than a real dispute. Once you refused your usual line, the whole pattern loosened, and you know that now."
+        }
+      ]
+    },
+    {
+      "member": "punish_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.punish.month",
+          "text": "A friction at work that you thought was behind you returned that year. The same rule, the same person or the same flaw in how things were done rubbed against you week after week, and the wear built slowly until small things made you angrier than they should have. It cost you patience and sleep. It also showed you exactly what needed fixing. Writing the problem down, raising it once with a calm voice, and starving it in the corridor is what settled you."
+        }
+      ]
+    },
+    {
+      "member": "punish_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.punish.day",
+          "text": "Something between you and the people you lived with or loved ground that year. It was an old sore point, about chores, time or who gave more, and it came round again and again until you each knew the other's lines by heart. The repeating was the cost. It tired you more than any single quarrel. What eased it was changing your own part first, in one small visible way, and saying thank you out loud more often than felt natural."
+        }
+      ]
+    },
+    {
+      "member": "punish_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.punish.hour",
+          "text": "An old strain with someone who came after you returned that year. A child, a student or a person you were bringing along pushed on the very spot where you were least patient, and you heard yourself saying things that were once said to you. That was the hard part. It was also your chance to end something that had been handed down for too long. The pause before you corrected them, and one honest question asked first, is yours to keep."
+        }
+      ]
+    },
+    {
+      "member": "harm_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.harm.year",
+          "text": "A quiet hurt sat between you and the family you grew up in that year. Nobody shouted. A remark went unanswered, a visit was put off, and a small coolness spread over the months because each side was waiting for the other to speak first. It wore you thin in a way a loud quarrel never did. The cure was plain and it took nerve. Naming the thing gently, to one person, before the silence hardens is a skill you still have."
+        }
+      ]
+    },
+    {
+      "member": "harm_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.harm.month",
+          "text": "Something at work hurt you quietly that year. You were passed over in a small way, a favour was forgotten, or a colleague said one thing to your face and another when you had left, and you carried it home on the commute without telling anyone. Left unspoken, it soured your mornings. It did not have to. You found your footing by checking the facts, speaking to the person directly and calmly, and dropping the extra work that nobody thanked you for."
+        }
+      ]
+    },
+    {
+      "member": "harm_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.harm.day",
+          "text": "The hurt that year was close to home and almost silent. With the people you lived with or loved, small slights piled up, a thank you that never came, a question that never got asked, until you found yourself keeping score in your head while smiling across the table. It thinned the warmth between you month by month. One honest evening mended a great deal. Saying what you had been swallowing, and listening as long as you spoke, is what brought the warmth back."
+        }
+      ]
+    },
+    {
+      "member": "harm_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.harm.hour",
+          "text": "A soft ache ran between you and the ones who came after you that year. A child, a student or someone you were bringing along drifted a little, told you less, and you felt the distance most in the short answers and the closed door at the end of the day. You had done nothing wrong. Pushing made it worse. What helped was staying near without pressing, showing up for the ordinary things, and letting them come back in their own time."
+        }
+      ]
+    },
+    {
+      "member": "bind_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.bind.year",
+          "text": "The family you grew up in drew you close that year. You were called more, asked back more, and folded into old habits at the old table as if you had never left. At first it felt warm, and over the months it started to ask for your weekends, your opinions and your loyalty. It was a comfort. It was also a weight. You carry forward the habit of deciding what you give gladly and saying so early, so that closeness stays a choice."
+        }
+      ]
+    },
+    {
+      "member": "bind_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.bind.month",
+          "text": "Work tied itself tighter around you that year. A project, a partner or a promise held you in place, and as the months passed you noticed that leaving had become harder than staying, even on the days you wanted to be elsewhere. The tie brought trust and steady ground. It also took your evenings. Reading what you agreed to with care held you steady, and so did one hour of the day that work never got."
+        }
+      ]
+    },
+    {
+      "member": "bind_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.bind.day",
+          "text": "The people you lived with or loved moved closer that year. Plans that used to be yours alone became shared, a bond deepened or a new one formed, and by the middle of the year you were making fewer decisions by yourself. It was tender. It also cost you some of your old freedom, and you felt that on the days you wanted to be alone. What steadied you was saying what you still needed for yourself while you leaned in."
+        }
+      ]
+    },
+    {
+      "member": "bind_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.bind.hour",
+          "text": "Someone who came after you held on to you that year. A child, a student or a person you were bringing along wanted more of your time, and what you were building for later began to feel like a real duty that waited for you each morning. Being needed was sweet and it was heavy. Your own plans waited longer. You learned to give your attention fully in short stretches, and to teach them one thing they can do without you."
+        }
+      ]
+    },
+    {
+      "member": "frame_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.frame.year",
+          "text": "Your family pulled together that year. Relatives who rarely agreed found a common cause, and the home you grew up in became a team again, with you counted in whether you asked for a place or not. Over the months that shared strength opened doors that none of you had opened alone. The price was that the group's wishes got louder than your own. What you keep from it is joining in with a whole heart while speaking your own view aloud."
+        }
+      ]
+    },
+    {
+      "member": "frame_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.frame.month",
+          "text": "At work, people gathered around the same goal as you that year. Allies appeared, a group formed, and what you had struggled to move by yourself began to move because several hands were on it at once. As the months went by the group grew stronger and the credit got harder to divide. That part stung a little. Sharing the praise freely and doing your piece well let the team carry you further than you had ever gone alone."
+        }
+      ]
+    },
+    {
+      "member": "frame_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.frame.day",
+          "text": "Your home became a meeting place that year. The people you lived with or loved joined forces with you, friends and family gathered around your table, and plans that once belonged to one person were now held up by many. You felt stronger for it and also more crowded. Privacy got thin. The full house was yours to enjoy, and one evening a week that belonged only to those who lived there kept it sweet."
+        }
+      ]
+    },
+    {
+      "member": "frame_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.frame.hour",
+          "text": "The ones who came after you found their people that year. A child, a student or someone you were bringing along joined a group that lifted them, and the thing you hoped to leave behind gathered helpers you did not have to recruit. Watching it grow was a joy. It also meant your voice was one among several now. You learned to step back half a pace, praise the ones who help, and stay close enough to be asked."
+        }
+      ]
+    },
+    {
+      "member": "repeat_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.repeat.year",
+          "text": "The year struck a note your family already knew. Whatever had always been true of the home you grew up in, its warmth, its worry or its stubborn pride, was turned up, and you saw where you came from more clearly than you had in years. That was comforting on some days and heavy on others. Old roles slipped back on like a coat. You took what still fitted you, and you are free to leave the rest at the door."
+        }
+      ]
+    },
+    {
+      "member": "repeat_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.repeat.month",
+          "text": "Work gave you more of what it already gave you that year. If you were busy you got busier, if you were known for one thing you were asked for it again, and the months started to look alike until you wondered whether you had moved at all. Doing the same thing often made you very good at it. It also made you stale. Mastering the thing in front of you, and adding one new task that nobody asked for, kept you fresh."
+        }
+      ]
+    },
+    {
+      "member": "repeat_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.repeat.day",
+          "text": "Your home life echoed itself that year. The habits you shared with the people you lived with or loved grew deeper, the good ones and the tiresome ones alike, and whatever mood already filled the house was the mood you got more of as the months went on. That made it a strong year for building on what worked. It was a poor one for ignoring what did not. Picking one habit to keep and one to change served you well."
+        }
+      ]
+    },
+    {
+      "member": "repeat_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.land.repeat.hour",
+          "text": "What you saw in the ones who came after you that year was yourself. A child, a student or someone you were bringing along repeated your phrases, your gifts and your worst habit, and what you were leaving behind took on your shape more plainly with each month. It was flattering and it was sobering. They copied what you did far more than what you said. Living the thing you most wanted them to keep was your best teaching."
+        }
+      ]
+    }
+  ]
+}

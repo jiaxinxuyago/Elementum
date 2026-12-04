@@ -1,0 +1,108 @@
+{
+  "$variable": "derived.element_colour",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.element_colour",
+    "type": "derived",
+    "name": "The colour of an element, used as a wash or a tick colour",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/UpgradeModal.jsx",
+      "key": "FLOOD_COLOR, and pigments in styles/tokens"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "A style token picked by the Day Master element. Never written.",
+    "pages": [
+      "guidance.domains",
+      "upgrade.ceremony",
+      "upgrade.sheet",
+      "upgrade.welcome"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domains",
+      "field": "Scroll: seat pips",
+      "shown": "Scroll: seat pips - derived.element_colour - ELEMENT × 5",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "each pip in its seat's element colour",
+      "flags": []
+    },
+    {
+      "page": "upgrade.ceremony",
+      "field": "Screen wash: colour of the Day Master element",
+      "shown": "Screen wash: colour of the Day Master element - derived.element_colour - ELEMENT × 5",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "upgrade.sheet",
+      "field": "Feature ticks: colour of the Day Master element",
+      "shown": "Feature ticks: colour of the Day Master element - derived.element_colour - ELEMENT × 5",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "upgrade.welcome",
+      "field": "Screen wash: colour of the Day Master element",
+      "shown": "Screen wash: colour of the Day Master element - derived.element_colour - ELEMENT × 5",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "fire",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "earth",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "metal",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "water",
+      "state": "worked out from the chart, never written"
+    }
+  ]
+}

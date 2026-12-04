@@ -4,6 +4,23 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `TG_PATTERN.fused_line` | `TG_PATTERN.fused_line` | text.reading | TG_PAIRING × 9 | 1 | 1 | 9 | 9 | 0 | live | AXIS_CHANGED |
+
+Fields that draw `TG_PATTERN.fused_line`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `guidance.domain.how`: How you are: pairing line - TG_PATTERN.fused_line - TG_PAIRING × 9 (text.reading, from free). When: both gods of the pairing sit in one gate: added after the line
+
+<!-- GENERATED:datamap:variable END -->
+
 ## TG_PATTERN (×9)
 
 | Archetype | Key | Value |

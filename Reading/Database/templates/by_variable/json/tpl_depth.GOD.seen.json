@@ -1,0 +1,289 @@
+{
+  "$variable": "tpl_depth · GOD · seen",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · GOD · seen",
+    "type": "text.reading",
+    "name": "Seen and unseen line of a god",
+    "axis": "GOD_SEEN_KIND",
+    "count": 20,
+    "shown_as": "GOD·SEEN_KIND × 20",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 20,
+    "written": 20,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"GOD bijian · seen.inside\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GOD_SEEN_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "guidance.blueprint.seen",
+      "guidance.blueprint.unseen"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.seen",
+      "field": "Seen: line",
+      "shown": "Seen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.blueprint.unseen",
+      "field": "Unseen: line",
+      "shown": "Unseen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "GOD_SEEN_KIND",
+    "display": "GOD·SEEN_KIND",
+    "name": "God seen plainly or carried inside",
+    "kind": "compound",
+    "count": 20,
+    "members": [
+      "比肩_inside",
+      "比肩_plain",
+      "劫财_inside",
+      "劫财_plain",
+      "食神_inside",
+      "食神_plain",
+      "伤官_inside",
+      "伤官_plain",
+      "偏财_inside",
+      "偏财_plain",
+      "正财_inside",
+      "正财_plain",
+      "七杀_inside",
+      "七杀_plain",
+      "正官_inside",
+      "正官_plain",
+      "偏印_inside",
+      "偏印_plain",
+      "正印_inside",
+      "正印_plain"
+    ]
+  },
+  "members": [
+    {
+      "member": "比肩_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD bijian · seen.inside",
+          "text": "In private you want to answer to nobody and would rather finish a job alone than wait for a hand."
+        }
+      ]
+    },
+    {
+      "member": "比肩_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD bijian · seen.plain",
+          "text": "You come across as someone who carries their own weight and asks for little help."
+        }
+      ]
+    },
+    {
+      "member": "劫财_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD jiecai · seen.inside",
+          "text": "You keep score with the people closest to you, and you want to win more than you let on."
+        }
+      ]
+    },
+    {
+      "member": "劫财_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD jiecai · seen.plain",
+          "text": "To most people you look bold and openhanded, quick to share what you have and quicker to race for more."
+        }
+      ]
+    },
+    {
+      "member": "食神_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD shishen · seen.inside",
+          "text": "You want comfort more than you show, good food and an evening with nothing planned."
+        }
+      ]
+    },
+    {
+      "member": "食神_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD shishen · seen.plain",
+          "text": "You seem easygoing and warm, the friend who cooks for everyone and makes hard work look light."
+        }
+      ]
+    },
+    {
+      "member": "伤官_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD shangguan · seen.inside",
+          "text": "You rewrite other people's work in your head and want your talent noticed without having to point to it."
+        }
+      ]
+    },
+    {
+      "member": "伤官_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD shangguan · seen.plain",
+          "text": "You strike people as quick and outspoken, the one who says what the rest of the meeting was thinking."
+        }
+      ]
+    },
+    {
+      "member": "偏财_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD piancai · seen.inside",
+          "text": "You have a second plan that nobody has heard about and want more open roads than you admit."
+        }
+      ]
+    },
+    {
+      "member": "偏财_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD piancai · seen.plain",
+          "text": "In company you are easy with newcomers and quick with an offer, the one who always knows someone useful."
+        }
+      ]
+    },
+    {
+      "member": "正财_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengcai · seen.inside",
+          "text": "You keep a private tally of what things cost and sleep better with something put aside."
+        }
+      ]
+    },
+    {
+      "member": "正财_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengcai · seen.plain",
+          "text": "You give the impression of a careful provider, the one who pays on time and keeps count."
+        }
+      ]
+    },
+    {
+      "member": "七杀_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD qisha · seen.inside",
+          "text": "You want a harder test than anyone sets you and push yourself to meet it where nobody sees."
+        }
+      ]
+    },
+    {
+      "member": "七杀_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD qisha · seen.plain",
+          "text": "You read as tough and hard to rattle, the person people send in when the stakes are high."
+        }
+      ]
+    },
+    {
+      "member": "正官_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengguan · seen.inside",
+          "text": "You hold yourself to rules nobody wrote down and want a clear title that is yours alone."
+        }
+      ]
+    },
+    {
+      "member": "正官_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengguan · seen.plain",
+          "text": "You present as reliable and correct, the person others trust to follow the rules and keep their word."
+        }
+      ]
+    },
+    {
+      "member": "偏印_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD pianyin · seen.inside",
+          "text": "You think in strange directions and keep most of those thoughts to yourself."
+        }
+      ]
+    },
+    {
+      "member": "偏印_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD pianyin · seen.plain",
+          "text": "From the outside you look unusual and hard to read, with a specialist interest nobody saw coming."
+        }
+      ]
+    },
+    {
+      "member": "正印_inside",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengyin · seen.inside",
+          "text": "Privately you want to be looked after and stay close to the people who once taught you."
+        }
+      ]
+    },
+    {
+      "member": "正印_plain",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengyin · seen.plain",
+          "text": "You look calm and well taught, someone a teacher or an older friend has clearly looked after."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,81 @@
 {
   "$variable": "head",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_PAIR.head",
+        "kind": "variable",
+        "id": "ELEMENT_PAIR.head",
+        "type": "text.reading",
+        "name": "Energy headline",
+        "axis": "ELEMENT_PAIR",
+        "count": 25,
+        "shown_as": "ELEMENT·PAIR × 25",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 25,
+        "written": 25,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_PAIR/*.json",
+          "key": "candidates.head"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "The yang Day Master's wording. The yin one reads ELEMENT_PAIR.head_yin.",
+        "pages": [
+          "reading.dm.core",
+          "reading.energy",
+          "reading.energy.own.nature",
+          "reading.sheet"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.dm.core",
+            "field": "Core energy: headline",
+            "shown": "Core energy: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a yang Day Master",
+            "flags": []
+          },
+          {
+            "page": "reading.energy",
+            "field": "Energy tile: headline",
+            "shown": "Energy tile: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25",
+            "type": "text.teaser",
+            "from": "free",
+            "when": "a yang Day Master",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.nature",
+            "field": "Nature card: headline",
+            "shown": "Nature card: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a yang Day Master",
+            "flags": []
+          },
+          {
+            "page": "reading.sheet",
+            "field": "Sheet head: headline",
+            "shown": "Sheet head: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25",
+            "type": "text.teaser",
+            "from": "free",
+            "when": "a yang Day Master",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_PAIR": [
       {

@@ -1,0 +1,239 @@
+{
+  "$variable": "tpl_year · feel",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · feel",
+    "type": "text.reading",
+    "name": "How the year feels",
+    "axis": "FAMILY_ENERGY_STATE",
+    "count": 17,
+    "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+    "per": "JIAZI",
+    "per_count": 60,
+    "per_written": 2,
+    "per_signs_written": [
+      "丙午",
+      "丁未"
+    ],
+    "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 17,
+    "written": 34,
+    "written_unreachable": 4,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"feel.丁未.action.even\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "Written for 丙午 and 丁未: 17 lines a sign the engine can reach, and 2 a sign that are written and never met (mind.even, order.even).",
+    "pages": [
+      "almanac.year.energy.portrait"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.portrait",
+      "field": "How the year feels: paragraph",
+      "shown": "How the year feels: paragraph - tpl_year · feel - FAMILY·ENERGY_STATE × 17, each year sign",
+      "type": "text.reading",
+      "from": "free",
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_ENERGY_STATE",
+    "display": "FAMILY·ENERGY_STATE",
+    "name": "Function by the state of its energy",
+    "kind": "computed",
+    "count": 17,
+    "members": [
+      "body.core_over",
+      "body.core_under",
+      "body.core_even",
+      "mind.grow",
+      "mind.need",
+      "mind.heavy",
+      "expression.grow",
+      "expression.need",
+      "expression.heavy",
+      "expression.even",
+      "action.grow",
+      "action.need",
+      "action.heavy",
+      "action.even",
+      "order.grow",
+      "order.need",
+      "order.heavy"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "feel.丁未.action.even",
+      "text": "Work and reward keep an honest pace in the Fire Goat year. What you put in comes back in fair measure, with no windfall and no drought, and your days fill with the plain business of managing what you have, paying what is due, and wanting things at a size you can carry. Now and then you itch for more. A walk after supper settles it, and you come home glad of what is yours."
+    },
+    {
+      "key": "feel.丁未.action.grow",
+      "text": "Slow, real chances line your path in the Fire Goat year, the way a dry hillside offers one good patch of grass after another. You have the appetite for them and the strength to work, so each small effort you make comes back to you as something you can hold, and you start to trust your own reach. The climb is steep in places. You take it one step at a time and your legs learn it."
+    },
+    {
+      "key": "feel.丁未.action.heavy",
+      "text": "There is already too much on your plate, and the Fire Goat year keeps passing you more. Each offer looks small and warm, a little extra work here, one more thing to manage there, and you say yes at the table because wanting has become a habit and your phone never stops lighting up. Your chest tells you first. You pick the two things that feed you, let the others cool, and breathe easier."
+    },
+    {
+      "key": "feel.丁未.action.need",
+      "text": "Something worth tending lands in your hands in the Fire Goat year. You have lived a long time without much to manage, with few chances asking for your effort, and now there is a small thing that pays you back when you look after it, like bread that rises because you stayed in the kitchen. It makes you restless at night. The part of you that wants to earn its own keep wakes up, and it likes the work."
+    },
+    {
+      "key": "feel.丁未.body.core_even",
+      "text": "You are fully yourself in the Fire Goat year, and it shows in how you walk into the day. Your own judgment is enough, your friends are the kind who match your pace, and you move through work and home with a steady warmth that people gather around the way they gather at a hearth when the evening turns cool. Being that sure makes you deaf now and then. You ask one honest person what they see, and you listen."
+    },
+    {
+      "key": "feel.丁未.body.core_over",
+      "text": "You already burn hot, and the Fire Goat year sets a second flame beside yours. People as stubborn as you turn up at work and at the table, each one sure of the way, and you dig your heels in over small ground until your shoulders ache and sleep comes late and thin. Winning costs too much here. You give way on one thing a week, share the hill, and find you have strength left by evening."
+    },
+    {
+      "key": "feel.丁未.body.core_under",
+      "text": "The Fire Goat year gives you back to yourself. You have run low for a long while, doubting your own word and going along with louder people, and now friends of your own kind pull their chairs close, share their bread, and remind you by plain company what you sound like when you are sure. It is a shock to feel that strong. You stop apologising at the door, and your step on the stairs gets firmer."
+    },
+    {
+      "key": "feel.丁未.expression.even",
+      "text": "What you make and what you say come easily in the Fire Goat year, at the pace of a kettle coming to the boil. You speak when you have something to say, you finish what you start with your hands, and the people near you get used to the steady pleasure of your company at supper and on the walk home. Some days nothing comes. You rest your voice, and by morning it is back."
+    },
+    {
+      "key": "feel.丁未.expression.grow",
+      "text": "The Fire Goat year hands you a kitchen and tells you to cook. Making things suits you and you have more in you than you have used, so the days fill with small work of your hands and your mouth, a thing said well, a thing built slowly, a meal that people stay late for. Some of it comes out wrong. You laugh, try it again tomorrow, and your appetite for your own life grows."
+    },
+    {
+      "key": "feel.丁未.expression.heavy",
+      "text": "You give out more than you take in, and the Fire Goat year keeps asking for another song. People like what you make and want it at the table, on the phone, late in the evening, and you keep talking and pouring and performing until your throat is dry and the day has nothing left in it for you. Quiet mends it. You let a few things go unsaid, keep one evening a week for yourself, and the well fills."
+    },
+    {
+      "key": "feel.丁未.expression.need",
+      "text": "Your voice warms up in the Fire Goat year. For a long time you have kept what you make and what you think to yourself, swallowing the sentence at the table and leaving the unfinished thing in a drawer, and now a small flame under your ribs wants to be seen by somebody. Your face goes hot the first few times. Then one person leans in to listen, and the part of you that loves to make things answers."
+    },
+    {
+      "key": "feel.丁未.mind.even",
+      "text": "Quiet is easy to find in the Fire Goat year, and you take the amount you need. Help comes when you ask for it, your own thoughts keep good company on the commute, and you move between resting and doing the way a late summer evening moves from light to dark, with no hard edge anywhere. A worry circles now and then. You write it down, close the notebook, and it lets you sleep."
+    },
+    {
+      "key": "feel.丁未.mind.grow",
+      "text": "Rest and learning feed you well in the Fire Goat year. You read by lamplight, you ask the older ones your questions, and the slow hours you spend thinking in the shade come back as a clear head and a steadier hand when the working day begins again. The world calls you lazy for it once or twice. You keep your book open anyway, and what you take in holds you up for a long time."
+    },
+    {
+      "key": "feel.丁未.mind.heavy",
+      "text": "You think more than you move, and the Fire Goat year gives you one more warm corner to hide in. Advice comes from every side, people fuss over you, the bed is soft and the book is long, and week by week the thing you meant to do stays in your head where it is safe and gets no air. Your legs go heavy from it. You stand up, walk to the door, and do one small thing before noon."
+    },
+    {
+      "key": "feel.丁未.mind.need",
+      "text": "Somebody looks after you in the Fire Goat year, and at first you do not know what to do with it. You are the one who works things out alone, short on rest and short on anyone wiser to lean on, and now a shawl lands on your shoulders, a seat is kept for you, and a patient voice offers to teach you. It makes your eyes sting. You sit down, and the tired part of you finally sleeps."
+    },
+    {
+      "key": "feel.丁未.order.even",
+      "text": "Duty keeps a steady flame for you in the Fire Goat year. The rules you live by stay where they are, the people who check your work stay fair, and the days ask you to show up on time, do the plain task in front of you, and bank the embers before bed. Some weeks that feels dull. You find a small pride in the kept promise, and it holds you."
+    },
+    {
+      "key": "feel.丁未.order.grow",
+      "text": "Under the Fire Goat a quiet duty finds you, and it fits your hands. People pass you the keys, the rota, the thing that has to be right, and you find that being held to a standard warms you the way a hearth warms a tired back at the end of the day. Some evenings the list runs long. You close the door, finish one thing properly, and sleep well on it."
+    },
+    {
+      "key": "feel.丁未.order.heavy",
+      "text": "You already carry more rules than one pair of shoulders needs, and the Fire Goat year sets a few more by the door. Nobody shouts, the asks come softly, one small favour and one more standard to meet, and they stack up through the week until your jaw is tight on the commute home. That is the sign. You put one thing down each evening, say no once a week, and your sleep comes back."
+    },
+    {
+      "key": "feel.丁未.order.need",
+      "text": "The Fire Goat year sets a small lamp on your desk and someone starts to count on you. You have gone a long while answering to no one, picking your own hours and your own standard, and now a quiet duty sits in your days and waits to be done well. It feels odd in the chest at first. Then your back straightens at the table, and the part of you that wanted to be needed says yes."
+    },
+    {
+      "key": "feel.丙午.action.even",
+      "text": "Work and reward stay close together all through the Fire Horse year. You put in a fair day, you see a fair return, and the things you look after grow at a pace you can follow without losing your breath. It is a good rhythm. The midsummer stretch pushes harder and you feel the want for a bigger prize pulling at your sleeve. A cold drink in the shade reminds you that enough is already on the table."
+    },
+    {
+      "key": "feel.丙午.action.grow",
+      "text": "Effort turns into something you can hold this year. The Fire Horse year runs beside you, and each hour you put in comes back as an open door, a yes, a little extra space in your days that was never there before. You feel quick. There are weeks when you take on too much and your feet ache by Friday, and one slow morning puts you right. Go after what you want with a clear head."
+    },
+    {
+      "key": "feel.丙午.action.heavy",
+      "text": "There is already so much on your plate, and the Fire Horse year keeps serving. Offers pile up, there is always one thing left to look after, and the wanting comes at a gallop from every side while your shoulders climb toward your ears. You are stretched. The ease is in letting a good thing pass you by and watching someone else pick it up. What you keep gets your whole attention, and your evenings come back to you."
+    },
+    {
+      "key": "feel.丙午.action.need",
+      "text": "Something you never chased starts showing up at your door. The Fire Horse year puts real chances in front of you, things to win and manage and want, and wanting is a muscle you have barely used. It makes your heart run fast. You lie awake some nights counting what there is to do, and the counting settles once you pick one thing and work it with both hands. You are hungrier than you knew, and it feels good."
+    },
+    {
+      "key": "feel.丙午.body.core_even",
+      "text": "This is a year of being fully yourself, in plain daylight. The Fire Horse year matches your own stride, and you trust your gut, hold your ground, and find friends who move at your speed and want what you want. It feels like home. Sometimes those friends reach for the same thing you do, and the old urge to win stiffens your back. Splitting the prize keeps the friendship warm, and you sleep easy on what you gave."
+    },
+    {
+      "key": "feel.丙午.body.core_over",
+      "text": "You burn hot by nature, and the Fire Horse year pours heat on heat. Your will hardens, everyone around you wants the same prize, and you catch yourself arguing past the point of caring who is right, long after the meal has gone cold. You are tired underneath it. Giving way once, on something small, cools the whole house. Find shade in the middle of the day and let someone else lead for an hour."
+    },
+    {
+      "key": "feel.丙午.body.core_under",
+      "text": "You have been running on too little for years. The Fire Horse year feeds you, and your own warmth comes back the way feeling comes back into cold hands, with a sting first and then a slow glow that reaches your chest. You know yourself again. People of your own kind turn up beside you, and sharing the road with them is new and a little crowded. Their company holds you up on the days your old tiredness returns."
+    },
+    {
+      "key": "feel.丙午.expression.even",
+      "text": "Making things is a plain pleasure in the Fire Horse year. You cook, you talk, you build, you show a little of what you can do, and people answer warmly without you having to shout over anyone. That feels easy. In the hot middle of the year you push for a bigger stage and wear your throat thin, and an evening with nothing to prove cools you down. The joy is in the doing, and you have plenty of it."
+    },
+    {
+      "key": "feel.丙午.expression.grow",
+      "text": "What you make this year finds its people. The Fire Horse year lights up your appetite for work and for play, and ideas arrive in the shower, on the commute, over a meal, faster than you can write them down. You feel bright. Some days you give so much that your voice goes hoarse and the crowd empties you out, and a quiet hour alone fills you again. Keep showing what you can do while the light is on you."
+    },
+    {
+      "key": "feel.丙午.expression.heavy",
+      "text": "You already pour out a great deal, and the Fire Horse year turns the tap wider. Words rush to your mouth, plans multiply on the page, every appetite asks to be fed tonight, and by the end of the week you are running on fumes with ten things half made. You feel scattered. Finishing one small thing before starting the next brings you back to yourself. Your best work this year comes after a full night of sleep."
+    },
+    {
+      "key": "feel.丙午.expression.need",
+      "text": "Your voice has been quiet for years, and now it wants out. The Fire Horse year warms something in your throat and your hands, an urge to make a thing and show it, to say what you think at the table while everyone is listening. It scares you a little. Your face goes hot at first, and then someone laughs in the right place and the fear drops away. You are good company when you let yourself be seen."
+    },
+    {
+      "key": "feel.丙午.mind.even",
+      "text": "Quiet support runs under the Fire Horse year like shade under a tree. You read, you rest, you ring someone wise when you are stuck on a choice, and their answer is the thing you half knew already. It is a calm way to live. Around midsummer the comfort gets thick and you drift, letting days slide past while the phone sits face down. A small plan for the morning wakes you up again, and the calm feels earned."
+    },
+    {
+      "key": "feel.丙午.mind.grow",
+      "text": "You are in good hands this year, and you feel it early. The Fire Horse year brings teachers, long talks, a warm kitchen where older people tell you what they know, and your mind takes it in like dry ground takes rain. You think clearly. There are days when all that advice crowds your head and you doubt your own view, and a walk alone sorts out which parts are yours. Ask the question you have been holding back."
+    },
+    {
+      "key": "feel.丙午.mind.heavy",
+      "text": "Your head is already full, and the Fire Horse year keeps handing you things to think about. Advice comes from every side, people hover and fuss over you, and you turn each choice over so many times that the afternoon is gone and nothing has moved. It is like walking through wet sand. The cure is in your feet. One finished errand, one call made, and the fog lifts enough for you to breathe and enjoy the long evening."
+    },
+    {
+      "key": "feel.丙午.mind.need",
+      "text": "Help arrives this year, and you are slow to believe it. The Fire Horse year sends you someone older and kinder, a book that explains what you had to guess at, a chair by the window where no one needs you. Your guard stays up. It feels odd to be cared for when you have always done the caring, and the oddness fades each time you say thank you and mean it. Something in you that was braced lets go."
+    },
+    {
+      "key": "feel.丙午.order.even",
+      "text": "Duty keeps a steady beat through the Fire Horse year. You know what is expected of you, you show up at the hour you said you would, and the people above you notice without making a fuss about it. The heat is real. There are long afternoons when the rules feel tight around your collar, and a walk outside loosens them. By evening you are tired in the honest way, and you sleep well."
+    },
+    {
+      "key": "feel.丙午.order.grow",
+      "text": "This year you get taken seriously, and it suits you. The Fire Horse year brings a bigger name on the door, a longer list to answer for, people who look to you before they decide, and you find you can hold all of it. The work steadies you. Some mornings your jaw is tight on the commute, and it loosens once you start. Each promise you keep makes the next one easier to carry."
+    },
+    {
+      "key": "feel.丙午.order.heavy",
+      "text": "You already live under a lot of rules, and the Fire Horse year adds to the pile. Everyone wants an answer from you, the phone keeps lighting up past dinner, and the standard you hold yourself to climbs higher every week until your sleep gets thin. You feel it. The relief comes each time you say no to one request and the sky stays where it is. Your good name survives a closed door and an early night."
+    },
+    {
+      "key": "feel.丙午.order.need",
+      "text": "The Fire Horse year walks in and calls your name out loud. For a long time you have done things your own way, at your own hour, with no one checking the work, and now there is a title, a set of rules, and eyes that follow what you do. It feels strange. Your shoulders tighten, and they ease once you see you are up to it. You stand straighter, and you like the view from there."
+    }
+  ]
+}

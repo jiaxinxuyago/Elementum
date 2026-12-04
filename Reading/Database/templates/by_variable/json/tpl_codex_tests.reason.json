@@ -1,0 +1,106 @@
+{
+  "$variable": "tpl_codex_tests · reason",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_codex_tests · reason",
+    "type": "text.template",
+    "name": "Strength score reason",
+    "axis": "STRENGTH_TEST_OUTCOME",
+    "count": 4,
+    "shown_as": "STRENGTH_TEST_OUTCOME × 4",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_codex_tests.json",
+      "key": "candidates.reason"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STRENGTH_TEST_OUTCOME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "STRENGTH_TEST_OUTCOME: A computed outcome (ruling 23)."
+    },
+    "notes": "Slots: Core.",
+    "pages": [
+      "reading.dm.run"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.run",
+      "field": "Codex: score line",
+      "shown": "Codex: score line - tpl_codex_tests · reason - STRENGTH_TEST_OUTCOME × 4",
+      "type": "text.template",
+      "from": "free",
+      "when": "fills {reason}, by which of season and root hold",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STRENGTH_TEST_OUTCOME",
+    "display": "STRENGTH_TEST_OUTCOME",
+    "name": "The outcomes of the strength score",
+    "kind": "computed",
+    "count": 4,
+    "members": [
+      "season_and_root",
+      "neither",
+      "season_only",
+      "root_only"
+    ]
+  },
+  "members": [
+    {
+      "member": "season_and_root",
+      "state": "written",
+      "lines": [
+        {
+          "key": "reason.season_and_root",
+          "text": "Your season and your root both feed your {Core}, and they are the two heaviest tests."
+        }
+      ]
+    },
+    {
+      "member": "neither",
+      "state": "written",
+      "lines": [
+        {
+          "key": "reason.neither",
+          "text": "Neither your season nor your root feeds your {Core}, and they are the two heaviest tests."
+        }
+      ]
+    },
+    {
+      "member": "season_only",
+      "state": "written",
+      "lines": [
+        {
+          "key": "reason.season_only",
+          "text": "Your season feeds your {Core} and your root does not. They are the two heaviest tests, and you pass one."
+        }
+      ]
+    },
+    {
+      "member": "root_only",
+      "state": "written",
+      "lines": [
+        {
+          "key": "reason.root_only",
+          "text": "Your root holds up your {Core} and your season does not. They are the two heaviest tests, and you pass one."
+        }
+      ]
+    }
+  ]
+}

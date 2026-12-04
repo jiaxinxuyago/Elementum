@@ -1,0 +1,124 @@
+{
+  "$variable": "tpl_year · lived.title.react",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · lived.title.react",
+    "type": "text.vocab",
+    "name": "Title of a reaction section, lived form",
+    "axis": "YEAR_REACTION_FAMILY",
+    "count": 22,
+    "shown_as": "YEAR_REACTION·FAMILY × 22 (11 to write)",
+    "to_write": 11,
+    "to_write_note": "A sparse override: 11 titles have a lived form of their own. The other 11 share the title of the year in progress.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 11,
+    "units_reason": "A sparse override: 11 titles have a lived form of their own, and the others share the title of the year in progress (yearResolve.js:32).",
+    "written": 11,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.title.react.bijie_bang.self\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart."
+    },
+    "notes": "A sparse override: 11 titles have a lived form of their own, and the others share the title of the year in progress (yearResolve.js:32). To write: 11 of 22. A sparse override: 11 titles have a lived form of their own. The other 11 share the title of the year in progress.",
+    "pages": [
+      "almanac.year.energy.open",
+      "almanac.year.energy.reactions"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Contents: section titles under each part",
+      "shown": "Contents: section titles under each part - tpl_year · lived.title.react - YEAR_REACTION·FAMILY × 22 (11 to write)",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "for the year before, read in the past tense (Seeker and Advisor)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.reactions",
+      "field": "Reaction heading",
+      "shown": "Reaction heading - tpl_year · lived.title.react - YEAR_REACTION·FAMILY × 22 (11 to write)",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "YEAR_REACTION_FAMILY",
+    "display": "YEAR_REACTION·FAMILY",
+    "name": "Reaction by the function of the year's god",
+    "kind": "computed",
+    "count": 22,
+    "members_rule": "YEAR_REACTION × FAMILY, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "lived.title.react.bijie_bang.self",
+      "text": "Your own kind arrived"
+    },
+    {
+      "key": "lived.title.react.bijie_cai.wealth",
+      "text": "Who shared the winnings"
+    },
+    {
+      "key": "lived.title.react.cai_guansha.officer",
+      "text": "What the standard cost you"
+    },
+    {
+      "key": "lived.title.react.guan_yin.seal",
+      "text": "A door opened from above"
+    },
+    {
+      "key": "lived.title.react.sha_yin.officer",
+      "text": "Someone stood behind you"
+    },
+    {
+      "key": "lived.title.react.sha_yin.seal",
+      "text": "The hard thing taught you"
+    },
+    {
+      "key": "lived.title.react.shangguan_guan.output",
+      "text": "The rule you had outgrown"
+    },
+    {
+      "key": "lived.title.react.shangguan_yin.output",
+      "text": "Your voice found its form"
+    },
+    {
+      "key": "lived.title.react.shishang_cai.output",
+      "text": "Your gift found its buyers"
+    },
+    {
+      "key": "lived.title.react.shishen_qisha.officer",
+      "text": "The part that cooled it"
+    },
+    {
+      "key": "lived.title.react.shishen_qisha.output",
+      "text": "The old pressure loosened"
+    }
+  ]
+}

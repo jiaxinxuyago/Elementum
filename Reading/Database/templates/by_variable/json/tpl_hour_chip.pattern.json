@@ -1,0 +1,70 @@
+{
+  "$variable": "tpl_hour_chip · pattern",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_hour_chip · pattern",
+    "type": "text.template",
+    "name": "Hour chip line (cast without your hour)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/ReadingPillarChartCard.jsx",
+      "key": "line 116: \"Cast without your hour. Close, not exact.\"",
+      "twin": {
+        "kind": "station",
+        "path": "TEMPLATED/tpl_hour_chip.json",
+        "key": "candidates.pattern"
+      }
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The page writes the sentence in JSX and reads no station text."
+    },
+    "notes": "Ruling 21: the sentence is drawn from JSX. The station twin TEMPLATED/tpl_hour_chip.json holds it in older words that no code reads, and it is the home the code must come to read. The twin is not obsolete.",
+    "pages": [
+      "profile.chart"
+    ],
+    "new_since_beta1": false
+  },
+  "fields": [
+    {
+      "page": "profile.chart",
+      "field": "Hour chip",
+      "shown": "Hour chip - tpl_hour_chip · pattern - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

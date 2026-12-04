@@ -4,6 +4,24 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_PAIR.cta_verdict` | `ELEMENT_PAIR.cta_verdict` | text.teaser | ELEMENT·PAIR × 25 | 1 | 1 | 25 | 25 | 0 | live | none |
+
+Fields that draw `ELEMENT_PAIR.cta_verdict`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `revelation.story.energy`: Teaser line - ELEMENT_PAIR.cta_verdict - ELEMENT·PAIR × 25 (text.teaser, from free)
+- `reading.dm.energies`: Energy row: face text - ELEMENT_PAIR.cta_verdict - ELEMENT·PAIR × 25 (text.teaser, from free). When: when the pool has no face at that door
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_PAIR (×25)
 
 | Archetype | Key | Value |

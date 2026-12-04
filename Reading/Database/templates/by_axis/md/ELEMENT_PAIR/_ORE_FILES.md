@@ -1,0 +1,20 @@
+# ELEMENT_PAIR: the station files that hold each retired set
+
+> GENERATED from the data variable map (`Reading/Database/datamap/`). Do not hand-edit. Change the four JSON files of the map, then run `node tools/build-template-twins.mjs` in `Elementum_App`.
+
+This list is read from the station, so the map check does not compare it. It is written again on every run of the twin tool.
+
+A retired row of `datamap/obsolete.json` names a set of retired lines, kept under `__ore` in a station file or in its `candidates`. It does not name the files. This list does, for the 10 retired sets of the folder `ELEMENT_PAIR`. Nothing here is deleted or edited.
+
+| Obsolete row | Set | Units | Files in the map | Files found | The files |
+|---|---|---|---|---|---|
+| `ore.ELEMENT_PAIR.retired_fn_body` | `__ore.retired_fn_body` | 25 | 25 | 25 | `土_土.json`, `土_木.json`, `土_水.json`, `土_火.json`, `土_金.json`, `木_土.json`, `木_木.json`, `木_水.json`, `木_火.json`, `木_金.json`, `水_土.json`, `水_木.json`, `水_水.json`, `水_火.json`, `水_金.json`, `火_土.json`, `火_木.json`, `火_水.json`, `火_火.json`, `火_金.json`, `金_土.json`, `金_木.json`, `金_水.json`, `金_火.json`, `金_金.json` |
+| `ore.ELEMENT_PAIR.retired_base_personal` | `__ore.retired_base_personal` | 25 | 25 | 25 | `土_土.json`, `土_木.json`, `土_水.json`, `土_火.json`, `土_金.json`, `木_土.json`, `木_木.json`, `木_水.json`, `木_火.json`, `木_金.json`, `水_土.json`, `水_木.json`, `水_水.json`, `水_火.json`, `水_金.json`, `火_土.json`, `火_木.json`, `火_水.json`, `火_火.json`, `火_金.json`, `金_土.json`, `金_木.json`, `金_水.json`, `金_火.json`, `金_金.json` |
+| `ore.ELEMENT_PAIR.backlog_dips_tg_pattern` | `__ore.backlog_dips_tg_pattern` | 30 | 25 | 25 | `土_土.json`, `土_木.json`, `土_水.json`, `土_火.json`, `土_金.json`, `木_土.json`, `木_木.json`, `木_水.json`, `木_火.json`, `木_金.json`, `水_土.json`, `水_木.json`, `水_水.json`, `水_火.json`, `水_金.json`, `火_土.json`, `火_木.json`, `火_水.json`, `火_火.json`, `火_金.json`, `金_土.json`, `金_木.json`, `金_水.json`, `金_火.json`, `金_金.json` |
+| `ore.ELEMENT_PAIR.retired_v3_definition_catalyst` | `__ore.retired_v3_definition_catalyst` | 25 | 25 | 25 | `土_土.json`, `土_木.json`, `土_水.json`, `土_火.json`, `土_金.json`, `木_土.json`, `木_木.json`, `木_水.json`, `木_火.json`, `木_金.json`, `水_土.json`, `水_木.json`, `水_水.json`, `水_火.json`, `水_金.json`, `火_土.json`, `火_木.json`, `火_水.json`, `火_火.json`, `火_金.json`, `金_土.json`, `金_木.json`, `金_水.json`, `金_火.json`, `金_金.json` |
+| `ore.ELEMENT_PAIR.retired_v3_definition_friction` | `__ore.retired_v3_definition_friction` | 25 | 25 | 25 | `土_土.json`, `土_木.json`, `土_水.json`, `土_火.json`, `土_金.json`, `木_土.json`, `木_木.json`, `木_水.json`, `木_火.json`, `木_金.json`, `水_土.json`, `水_木.json`, `水_水.json`, `水_火.json`, `水_金.json`, `火_土.json`, `火_木.json`, `火_水.json`, `火_火.json`, `火_金.json`, `金_土.json`, `金_木.json`, `金_水.json`, `金_火.json`, `金_金.json` |
+| `ore.ELEMENT_PAIR.retired_2026-11-29_humanized` | `__ore.retired_2026-11-29_humanized` | 252 | 25 | 25 | `土_土.json`, `土_木.json`, `土_水.json`, `土_火.json`, `土_金.json`, `木_土.json`, `木_木.json`, `木_水.json`, `木_火.json`, `木_金.json`, `水_土.json`, `水_木.json`, `水_水.json`, `水_火.json`, `水_金.json`, `火_土.json`, `火_木.json`, `火_水.json`, `火_火.json`, `火_金.json`, `金_土.json`, `金_木.json`, `金_水.json`, `金_火.json`, `金_金.json` |
+| `ore.ELEMENT_PAIR.retired_2026-12-01_beta1_audit` | `__ore.retired_2026-12-01_beta1_audit` | 32 | 22 | 22 | `土_土.json`, `土_木.json`, `土_水.json`, `土_火.json`, `土_金.json`, `木_土.json`, `木_木.json`, `木_水.json`, `木_火.json`, `木_金.json`, `水_水.json`, `水_火.json`, `火_土.json`, `火_木.json`, `火_水.json`, `火_火.json`, `火_金.json`, `金_土.json`, `金_木.json`, `金_水.json`, `金_火.json`, `金_金.json` |
+| `ore.ELEMENT_PAIR.retired_2026-09-21_overlaps.in_candidates` | `__ore.retired_2026-09-21_overlaps` | 5 | 3 | 3 | `土_木.json`, `木_火.json`, `水_木.json` |
+| `ore.ELEMENT_PAIR.retired_bonds_dip` | `__ore.retired_bonds_dip` | 10 | 10 | 10 | `土_水.json`, `土_金.json`, `木_土.json`, `木_火.json`, `水_木.json`, `水_火.json`, `火_土.json`, `火_金.json`, `金_木.json`, `金_水.json` |
+| `ore.ELEMENT_PAIR.retired_2026-09-20_evaluation_rulings.in_candidates` | `__ore.retired_2026-09-20_evaluation_rulings` | 12 | 2 | 2 | `水_火.json`, `火_木.json` |

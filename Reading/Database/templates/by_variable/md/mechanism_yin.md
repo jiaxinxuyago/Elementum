@@ -4,6 +4,27 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_PAIR.mechanism_yin` | `ELEMENT_PAIR.mechanism_yin` | text.reading | ELEMENT·PAIR × 25 (19 to write) | 3 | 1 | 46 | 46 | 0 | live | none |
+
+Fields that draw `ELEMENT_PAIR.mechanism_yin`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.energy.fn.remedy`: State line - ELEMENT_PAIR.mechanism_yin - ELEMENT·PAIR × 25 (19 to write) (text.reading, from free). When: a yin Day Master, where the pair holds its own turn
+- `reading.energy.own.why`: Mechanism: classical line - ELEMENT_PAIR.mechanism_yin - ELEMENT·PAIR × 25 (19 to write) (text.reading, from free). When: a yin Day Master, where the pair holds its own line
+- `reading.energy.own.why`: Mechanism: how the energy acts on you - ELEMENT_PAIR.mechanism_yin - ELEMENT·PAIR × 25 (19 to write) (text.reading, from free). When: a yin Day Master, where the pair holds its own line
+
+Note: A sparse override of the base line and the two turns, written in 19 of 25 files where the yin Day Master reads differently (ruling 4). Units as counted: 46. To write: 19 of 25. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_PAIR (×19)
 
 ### Wood core × Wood — the Core · 木_木

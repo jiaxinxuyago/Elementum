@@ -1,0 +1,214 @@
+{
+  "$variable": "derived.age",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.age",
+    "type": "derived",
+    "name": "An age: the reader's age today, and the ages a decade covers",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/domainsResolve.js",
+      "key": "readerAge"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "A free number. The four chapters have fixed ages (birth to 15, 16 to 34, 35 to 47, from 48).",
+    "pages": [
+      "reading.energy.own.why",
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.open",
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.seats",
+      "guidance.mentor",
+      "codex.entry",
+      "codex.hub",
+      "almanac.day.sits.work.land",
+      "almanac.month.sits.work.land",
+      "almanac.year.zodiac.months"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.energy.own.why",
+      "field": "When it comes: start age of each decade",
+      "shown": "When it comes: start age of each decade - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "When it comes and when it returns: note line",
+      "shown": "When it comes and when it returns: note line - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "fills the start ages",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Decade label",
+      "shown": "Decade label - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the ages of the decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Decade label",
+      "shown": "Decade label - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the ages of the decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade label",
+      "shown": "Decade label - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the ages of the decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Decade label",
+      "shown": "Decade label - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the ages of the decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Life line: your age on the four chapters",
+      "shown": "Life line: your age on the four chapters - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Age line: ages of each decade",
+      "shown": "Age line: ages of each decade - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Age line: now mark",
+      "shown": "Age line: now mark - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Life line: your age on the four chapters",
+      "shown": "Life line: your age on the four chapters - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Life line: your age on the four chapters",
+      "shown": "Life line: your age on the four chapters - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Life line: your age on the four chapters",
+      "shown": "Life line: your age on the four chapters - derived.age - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.mentor",
+      "field": "Mentor context (sent to the model, never drawn)",
+      "shown": "Mentor context (sent to the model, never drawn) - derived.age - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "when": "the decade the reader is in, the one before and the one after",
+      "flags": []
+    },
+    {
+      "page": "codex.entry",
+      "field": "In your chart line",
+      "shown": "In your chart line - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "Life Chapters: the ages of the current decade",
+      "flags": []
+    },
+    {
+      "page": "codex.hub",
+      "field": "In your chart line",
+      "shown": "In your chart line - derived.age - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "Life Chapters: the ages of the current decade",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing map: the reader's age on the gate they live in",
+      "shown": "Landing map: the reader's age on the gate they live in - derived.age - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing map: the reader's age on the gate they live in",
+      "shown": "Landing map: the reader's age on the gate they live in - derived.age - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "What lies ahead: line",
+      "shown": "What lies ahead: line - derived.age - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

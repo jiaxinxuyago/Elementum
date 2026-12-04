@@ -1,0 +1,97 @@
+{
+  "$variable": "metric.period_landing.gates",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.period_landing.gates",
+    "type": "metric",
+    "name": "Where a period lands on the four gates (a line and a sign to each gate it touches)",
+    "axis": "GATE",
+    "count": 4,
+    "shown_as": "GATE × 4",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "written": 0,
+    "status": "live",
+    "outcomes": {
+      "axis": "EVENT_KIND",
+      "count": 6,
+      "note": "for each gate: not touched, or one of the six landing kinds"
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/almanac/index.js",
+      "key": "readPeriod · bonds"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "One mark a gate. A chart with no hour has three gates.",
+    "pages": [
+      "almanac.day.sits.work.land",
+      "almanac.month.sits.work.land"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing map: the lines to the gates the day touches",
+      "shown": "Landing map: the lines to the gates the day touches - metric.period_landing.gates - GATE × 4",
+      "type": "metric",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing map: the lines to the gates the month touches",
+      "shown": "Landing map: the lines to the gates the month touches - metric.period_landing.gates - GATE × 4",
+      "type": "metric",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "GATE",
+    "display": "GATE",
+    "name": "The four gates (life chapters)",
+    "kind": "primitive",
+    "count": 4,
+    "members": [
+      "year",
+      "month",
+      "day",
+      "hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "year",
+      "name": "Year Gate · The Early Chapter",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "month",
+      "name": "Month Gate · The Rising Chapter",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "day",
+      "name": "Day Gate · The Home Chapter",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "hour",
+      "name": "Hour Gate · The Late Chapter",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

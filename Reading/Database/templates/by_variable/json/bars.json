@@ -1,6 +1,189 @@
 {
   "$variable": "bars",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "FUNCTION_METRICS.bars",
+        "kind": "variable",
+        "id": "FUNCTION_METRICS.bars",
+        "type": "text.vocab",
+        "name": "The measures of a function (name, ask line, persona, ends)",
+        "axis": "FUNCTION_MEASURE",
+        "count": 15,
+        "shown_as": "FUNCTION_MEASURE × 15",
+        "forms": 4,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 50,
+        "units_reason": "Units as counted in the station: 50. Each measure has a name and an ask line.",
+        "written": 50,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "FUNCTION_METRICS/*.json",
+          "key": "candidates.bars"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Units as counted in the station: 50. Each measure has a name and an ask line. A trait also names its god and persona, a thread its two ends. The 50 units are 15 names, 15 ask lines, 10 persona names and 10 thread ends. The station files hold 75 strings with the keys and the Chinese god names.",
+        "pages": [
+          "revelation.story.energy",
+          "reading.energy",
+          "reading.energy.fn.measures",
+          "almanac.day",
+          "almanac.day.cond.why.1",
+          "almanac.day.cond.why.2",
+          "almanac.hub",
+          "almanac.month",
+          "almanac.year",
+          "almanac.year.energy.open"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "revelation.story.energy",
+            "field": "Measure row: name",
+            "shown": "Measure row: name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "revelation.story.energy",
+            "field": "Measure row: the two ends of the thread",
+            "shown": "Measure row: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy",
+            "field": "Function tile: measure name",
+            "shown": "Function tile: measure name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy",
+            "field": "Function tile: the two ends of the thread",
+            "shown": "Function tile: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.measures",
+            "field": "Measure: name",
+            "shown": "Measure: name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.measures",
+            "field": "Measure: ask line",
+            "shown": "Measure: ask line - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.measures",
+            "field": "Measure: the two ends of the thread",
+            "shown": "Measure: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "almanac.day",
+            "field": "Header: three keywords",
+            "shown": "Header: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)",
+            "flags": []
+          },
+          {
+            "page": "almanac.day.cond.why.1",
+            "field": "Facts each measure was read from",
+            "shown": "Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "slot: the persona of the day's god (bars[].persona, through GOD_EN)",
+            "flags": []
+          },
+          {
+            "page": "almanac.day.cond.why.2",
+            "field": "Facts each measure was read from",
+            "shown": "Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "slot: the persona of the day's god (bars[].persona, through GOD_EN)",
+            "flags": []
+          },
+          {
+            "page": "almanac.hub",
+            "field": "Day tile: three keywords",
+            "shown": "Day tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)",
+            "flags": []
+          },
+          {
+            "page": "almanac.hub",
+            "field": "Month tile: three keywords",
+            "shown": "Month tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)",
+            "flags": []
+          },
+          {
+            "page": "almanac.hub",
+            "field": "Year tile: three keywords",
+            "shown": "Year tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)",
+            "flags": []
+          },
+          {
+            "page": "almanac.month",
+            "field": "Header: three keywords",
+            "shown": "Header: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)",
+            "flags": []
+          },
+          {
+            "page": "almanac.year",
+            "field": "Energy tile: three keywords",
+            "shown": "Energy tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch",
+            "flags": []
+          },
+          {
+            "page": "almanac.year.energy.open",
+            "field": "Three keywords",
+            "shown": "Three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "FUNCTION_METRICS": [
       {

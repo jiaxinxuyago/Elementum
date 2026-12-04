@@ -1,6 +1,58 @@
 {
   "$variable": "edge",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_GOD.edge",
+        "kind": "variable",
+        "id": "ELEMENT_GOD.edge",
+        "type": "text.reading",
+        "name": "The edge of a god (lead, three parts of life, measure)",
+        "axis": "ELEMENT_GOD",
+        "count": 50,
+        "shown_as": "ELEMENT·GOD × 50",
+        "forms": 5,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 250,
+        "written": 250,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_GOD/*.json",
+          "key": "candidates.edge"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Five lines a cell: the lead, three part-of-life lines, the measure line.",
+        "pages": [
+          "reading.energy.fn.where"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.energy.fn.where",
+            "field": "Where it runs: lead line",
+            "shown": "Where it runs: lead line - ELEMENT_GOD.edge - ELEMENT·GOD × 50",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.where",
+            "field": "Where it runs: three doors, the part of life",
+            "shown": "Where it runs: three doors, the part of life - ELEMENT_GOD.edge - ELEMENT·GOD × 50",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_GOD": [
       {

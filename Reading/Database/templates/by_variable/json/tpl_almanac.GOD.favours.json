@@ -1,0 +1,631 @@
+{
+  "$variable": "tpl_almanac · GOD · favours",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · GOD · favours",
+    "type": "text.reading",
+    "name": "Part-of-life pair for a day and a month (lean into, ease over)",
+    "axis": "GOD_DOMAIN_PERIOD_SIDE",
+    "count": 60,
+    "shown_as": "GOD·DOMAIN·PERIOD_SIDE × 60",
+    "forms": 2,
+    "form_axis": "PERIOD",
+    "alternates": 1,
+    "units": 120,
+    "written": 120,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"GOD bijian · favours.day.Family.heavy\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A).",
+      "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE)."
+    },
+    "notes": "Written for a day and for a month. main run: 120 of 120 met.",
+    "pages": [
+      "almanac.day.cond.measures",
+      "almanac.day.sits.lands",
+      "almanac.month.lands.domains"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect)",
+      "shown": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - tpl_almanac · GOD · favours - GOD·DOMAIN·PERIOD_SIDE × 60",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "today: the pair of the part of life the measure borrows (Health, Love, Mind) when the day's energy marks that part",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Top two parts of life: what the day favours",
+      "shown": "Top two parts of life: what the day favours - tpl_almanac · GOD · favours - GOD·DOMAIN·PERIOD_SIDE × 60",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "the part reads as the day's energy alone marks it (favours.day.{part}.{helping or heavy} of the day's god)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "Part of life: what the month favours",
+      "shown": "Part of life: what the month favours - tpl_almanac · GOD · favours - GOD·DOMAIN·PERIOD_SIDE × 60",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "the part reads as the month's energy alone marks it (favours.month.{part}.{helping or heavy} of the month's god)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "GOD_DOMAIN_PERIOD_SIDE",
+    "display": "GOD·DOMAIN·PERIOD_SIDE",
+    "name": "God by part of life, helping or heavy",
+    "kind": "compound",
+    "count": 60,
+    "members": [
+      "比肩.Family.helping",
+      "比肩.Family.heavy",
+      "比肩.Social.helping",
+      "比肩.Social.heavy",
+      "比肩.Growth.helping",
+      "比肩.Growth.heavy",
+      "劫财.Career.helping",
+      "劫财.Career.heavy",
+      "劫财.Wealth.helping",
+      "劫财.Wealth.heavy",
+      "劫财.Social.helping",
+      "劫财.Social.heavy",
+      "食神.Career.helping",
+      "食神.Career.heavy",
+      "食神.Family.helping",
+      "食神.Family.heavy",
+      "食神.Health.helping",
+      "食神.Health.heavy",
+      "伤官.Career.helping",
+      "伤官.Career.heavy",
+      "伤官.Social.helping",
+      "伤官.Social.heavy",
+      "伤官.Mind.helping",
+      "伤官.Mind.heavy",
+      "偏财.Wealth.helping",
+      "偏财.Wealth.heavy",
+      "偏财.Family.helping",
+      "偏财.Family.heavy",
+      "偏财.Social.helping",
+      "偏财.Social.heavy",
+      "正财.Career.helping",
+      "正财.Career.heavy",
+      "正财.Wealth.helping",
+      "正财.Wealth.heavy",
+      "正财.Family.helping",
+      "正财.Family.heavy",
+      "七杀.Career.helping",
+      "七杀.Career.heavy",
+      "七杀.Health.helping",
+      "七杀.Health.heavy",
+      "七杀.Growth.helping",
+      "七杀.Growth.heavy",
+      "正官.Career.helping",
+      "正官.Career.heavy",
+      "正官.Family.helping",
+      "正官.Family.heavy",
+      "正官.Social.helping",
+      "正官.Social.heavy",
+      "偏印.Career.helping",
+      "偏印.Career.heavy",
+      "偏印.Mind.helping",
+      "偏印.Mind.heavy",
+      "偏印.Growth.helping",
+      "偏印.Growth.heavy",
+      "正印.Family.helping",
+      "正印.Family.heavy",
+      "正印.Health.helping",
+      "正印.Health.heavy",
+      "正印.Mind.helping",
+      "正印.Mind.heavy"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "GOD bijian · favours.day.Family.heavy",
+      "text": "Asking for a hand|carrying it alone"
+    },
+    {
+      "key": "GOD bijian · favours.day.Family.helping",
+      "text": "Doing your share|waiting to be asked"
+    },
+    {
+      "key": "GOD bijian · favours.day.Growth.heavy",
+      "text": "A study partner|a solo push"
+    },
+    {
+      "key": "GOD bijian · favours.day.Growth.helping",
+      "text": "A self-made plan|a borrowed one"
+    },
+    {
+      "key": "GOD bijian · favours.day.Social.heavy",
+      "text": "One close friend|a busy party"
+    },
+    {
+      "key": "GOD bijian · favours.day.Social.helping",
+      "text": "A get-together with peers|a night in by yourself"
+    },
+    {
+      "key": "GOD bijian · favours.month.Family.heavy",
+      "text": "Letting someone close help|going it alone"
+    },
+    {
+      "key": "GOD bijian · favours.month.Family.helping",
+      "text": "Carrying your own load|waiting for a hand"
+    },
+    {
+      "key": "GOD bijian · favours.month.Growth.heavy",
+      "text": "Learning alongside others|pushing on unaided"
+    },
+    {
+      "key": "GOD bijian · favours.month.Growth.helping",
+      "text": "A path you set yourself|a course everyone takes"
+    },
+    {
+      "key": "GOD bijian · favours.month.Social.heavy",
+      "text": "Fewer, closer friends|a crowded calendar"
+    },
+    {
+      "key": "GOD bijian · favours.month.Social.helping",
+      "text": "Friends on equal footing|people above you"
+    },
+    {
+      "key": "GOD jiecai · favours.day.Career.heavy",
+      "text": "Steady work in your lane|the race for credit"
+    },
+    {
+      "key": "GOD jiecai · favours.day.Career.helping",
+      "text": "Stepping forward|holding back"
+    },
+    {
+      "key": "GOD jiecai · favours.day.Social.heavy",
+      "text": "Letting a rival win|proving a point"
+    },
+    {
+      "key": "GOD jiecai · favours.day.Social.helping",
+      "text": "A friendly contest|polite silence"
+    },
+    {
+      "key": "GOD jiecai · favours.day.Wealth.heavy",
+      "text": "A separate purse|a shared pot"
+    },
+    {
+      "key": "GOD jiecai · favours.day.Wealth.helping",
+      "text": "A bold offer|a safe wait"
+    },
+    {
+      "key": "GOD jiecai · favours.month.Career.heavy",
+      "text": "Credit that is shared|outdoing colleagues"
+    },
+    {
+      "key": "GOD jiecai · favours.month.Career.helping",
+      "text": "Competing for the lead|waiting your turn"
+    },
+    {
+      "key": "GOD jiecai · favours.month.Social.heavy",
+      "text": "Yielding with good grace|a contest of pride"
+    },
+    {
+      "key": "GOD jiecai · favours.month.Social.helping",
+      "text": "Good-natured sparring|staying on the sidelines"
+    },
+    {
+      "key": "GOD jiecai · favours.month.Wealth.heavy",
+      "text": "Funds kept in your name|lending to friends"
+    },
+    {
+      "key": "GOD jiecai · favours.month.Wealth.helping",
+      "text": "A shared venture you trust|a small private saving"
+    },
+    {
+      "key": "GOD piancai · favours.day.Family.heavy",
+      "text": "Evenings at home|gifts for everyone"
+    },
+    {
+      "key": "GOD piancai · favours.day.Family.helping",
+      "text": "Practical help|good intentions"
+    },
+    {
+      "key": "GOD piancai · favours.day.Social.heavy",
+      "text": "A short guest list|every invitation"
+    },
+    {
+      "key": "GOD piancai · favours.day.Social.helping",
+      "text": "Fresh introductions|your regular circle"
+    },
+    {
+      "key": "GOD piancai · favours.day.Wealth.heavy",
+      "text": "A firm budget|an easy bargain"
+    },
+    {
+      "key": "GOD piancai · favours.day.Wealth.helping",
+      "text": "Chasing an untried lead|sitting on savings"
+    },
+    {
+      "key": "GOD piancai · favours.month.Family.heavy",
+      "text": "Time given freely|presents bought to please"
+    },
+    {
+      "key": "GOD piancai · favours.month.Family.helping",
+      "text": "Gifts to relatives|strict household budgets"
+    },
+    {
+      "key": "GOD piancai · favours.month.Social.heavy",
+      "text": "A few trusted contacts|a full social diary"
+    },
+    {
+      "key": "GOD piancai · favours.month.Social.helping",
+      "text": "Meeting friends of friends|the usual crowd"
+    },
+    {
+      "key": "GOD piancai · favours.month.Wealth.heavy",
+      "text": "Tracking where money goes|generous rounds for all"
+    },
+    {
+      "key": "GOD piancai · favours.month.Wealth.helping",
+      "text": "Side projects with reach|one income stream"
+    },
+    {
+      "key": "GOD pianyin · favours.day.Career.heavy",
+      "text": "A simple checklist|a flood of new ideas"
+    },
+    {
+      "key": "GOD pianyin · favours.day.Career.helping",
+      "text": "A desk to yourself|an open office"
+    },
+    {
+      "key": "GOD pianyin · favours.day.Growth.heavy",
+      "text": "A known path|a strange detour"
+    },
+    {
+      "key": "GOD pianyin · favours.day.Growth.helping",
+      "text": "An odd subject|the set reading"
+    },
+    {
+      "key": "GOD pianyin · favours.day.Mind.heavy",
+      "text": "Company and daylight|brooding indoors"
+    },
+    {
+      "key": "GOD pianyin · favours.day.Mind.helping",
+      "text": "Your gut feeling|a long list of reasons"
+    },
+    {
+      "key": "GOD pianyin · favours.month.Career.heavy",
+      "text": "Finishing|starting"
+    },
+    {
+      "key": "GOD pianyin · favours.month.Career.helping",
+      "text": "Trusting your hunch|the committee view"
+    },
+    {
+      "key": "GOD pianyin · favours.month.Growth.heavy",
+      "text": "One subject|many"
+    },
+    {
+      "key": "GOD pianyin · favours.month.Growth.helping",
+      "text": "An unusual craft|what everyone learns"
+    },
+    {
+      "key": "GOD pianyin · favours.month.Mind.heavy",
+      "text": "A decision made on time|endless review"
+    },
+    {
+      "key": "GOD pianyin · favours.month.Mind.helping",
+      "text": "Reading off the beaten track|popular opinion"
+    },
+    {
+      "key": "GOD qisha · favours.day.Career.heavy",
+      "text": "Calm under orders|open defiance"
+    },
+    {
+      "key": "GOD qisha · favours.day.Career.helping",
+      "text": "The hardest task first|easy wins"
+    },
+    {
+      "key": "GOD qisha · favours.day.Growth.heavy",
+      "text": "Slow steps|a big leap"
+    },
+    {
+      "key": "GOD qisha · favours.day.Growth.helping",
+      "text": "A real test|more practice runs"
+    },
+    {
+      "key": "GOD qisha · favours.day.Health.heavy",
+      "text": "An early night|one more push"
+    },
+    {
+      "key": "GOD qisha · favours.day.Health.helping",
+      "text": "A hard workout|a gentle stroll"
+    },
+    {
+      "key": "GOD qisha · favours.month.Career.heavy",
+      "text": "Firm limits on hours|silent overtime"
+    },
+    {
+      "key": "GOD qisha · favours.month.Career.helping",
+      "text": "A stretch assignment|a comfortable job"
+    },
+    {
+      "key": "GOD qisha · favours.month.Growth.heavy",
+      "text": "Small steady lessons|a crash course"
+    },
+    {
+      "key": "GOD qisha · favours.month.Growth.helping",
+      "text": "A demanding exam|self-paced reading"
+    },
+    {
+      "key": "GOD qisha · favours.month.Health.heavy",
+      "text": "Protected sleep|pushing through tiredness"
+    },
+    {
+      "key": "GOD qisha · favours.month.Health.helping",
+      "text": "Strength training|light stretching"
+    },
+    {
+      "key": "GOD shangguan · favours.day.Career.heavy",
+      "text": "Tact with those in charge|open challenge"
+    },
+    {
+      "key": "GOD shangguan · favours.day.Career.helping",
+      "text": "Your best pitch|a cautious suggestion"
+    },
+    {
+      "key": "GOD shangguan · favours.day.Mind.heavy",
+      "text": "A cooler head|a sharp retort"
+    },
+    {
+      "key": "GOD shangguan · favours.day.Mind.helping",
+      "text": "A fresh angle|the usual answer"
+    },
+    {
+      "key": "GOD shangguan · favours.day.Social.heavy",
+      "text": "Listening more|having the last word"
+    },
+    {
+      "key": "GOD shangguan · favours.day.Social.helping",
+      "text": "A lively story|small talk"
+    },
+    {
+      "key": "GOD shangguan · favours.month.Career.heavy",
+      "text": "Quiet words with seniors|open criticism"
+    },
+    {
+      "key": "GOD shangguan · favours.month.Career.helping",
+      "text": "Pitching an idea of yours|the agreed script"
+    },
+    {
+      "key": "GOD shangguan · favours.month.Mind.heavy",
+      "text": "Writing it down first|arguing it out"
+    },
+    {
+      "key": "GOD shangguan · favours.month.Mind.helping",
+      "text": "Questioning the standard answer|following the textbook"
+    },
+    {
+      "key": "GOD shangguan · favours.month.Social.heavy",
+      "text": "Hearing others out|scoring points"
+    },
+    {
+      "key": "GOD shangguan · favours.month.Social.helping",
+      "text": "Speaking up in a group|the back row"
+    },
+    {
+      "key": "GOD shishen · favours.day.Career.heavy",
+      "text": "Finishing the dull part|only the fun bits"
+    },
+    {
+      "key": "GOD shishen · favours.day.Career.helping",
+      "text": "Making something by hand|another meeting"
+    },
+    {
+      "key": "GOD shishen · favours.day.Family.heavy",
+      "text": "Letting others talk|holding the floor"
+    },
+    {
+      "key": "GOD shishen · favours.day.Family.helping",
+      "text": "Cooking together|eating apart"
+    },
+    {
+      "key": "GOD shishen · favours.day.Health.heavy",
+      "text": "A light supper|a second helping"
+    },
+    {
+      "key": "GOD shishen · favours.day.Health.helping",
+      "text": "A good meal|a skipped lunch"
+    },
+    {
+      "key": "GOD shishen · favours.month.Career.heavy",
+      "text": "A clear weekly target|drifting at ease"
+    },
+    {
+      "key": "GOD shishen · favours.month.Career.helping",
+      "text": "Work you enjoy making|tasks done for show"
+    },
+    {
+      "key": "GOD shishen · favours.month.Family.heavy",
+      "text": "Quiet shared hobbies|big family outings"
+    },
+    {
+      "key": "GOD shishen · favours.month.Family.helping",
+      "text": "A homemade feast|ordering in"
+    },
+    {
+      "key": "GOD shishen · favours.month.Health.heavy",
+      "text": "Plain food at set times|comfort snacks"
+    },
+    {
+      "key": "GOD shishen · favours.month.Health.helping",
+      "text": "Unhurried meals at the table|eating on the run"
+    },
+    {
+      "key": "GOD zhengcai · favours.day.Career.heavy",
+      "text": "A clear finish time|unpaid extra hours"
+    },
+    {
+      "key": "GOD zhengcai · favours.day.Career.helping",
+      "text": "The routine task|a side project"
+    },
+    {
+      "key": "GOD zhengcai · favours.day.Family.heavy",
+      "text": "Sharing the chores|doing them all"
+    },
+    {
+      "key": "GOD zhengcai · favours.day.Family.helping",
+      "text": "Settling the household list|putting it off"
+    },
+    {
+      "key": "GOD zhengcai · favours.day.Wealth.heavy",
+      "text": "A small treat|strict thrift"
+    },
+    {
+      "key": "GOD zhengcai · favours.day.Wealth.helping",
+      "text": "Steady saving|chasing a windfall"
+    },
+    {
+      "key": "GOD zhengcai · favours.month.Career.heavy",
+      "text": "Your core tasks only|volunteering for more"
+    },
+    {
+      "key": "GOD zhengcai · favours.month.Career.helping",
+      "text": "Reliable daily work|a flashy distraction"
+    },
+    {
+      "key": "GOD zhengcai · favours.month.Family.heavy",
+      "text": "Splitting the housework|doing it all"
+    },
+    {
+      "key": "GOD zhengcai · favours.month.Family.helping",
+      "text": "Running the home well|leaving it to others"
+    },
+    {
+      "key": "GOD zhengcai · favours.month.Wealth.heavy",
+      "text": "Paying what is due|hunting for more income"
+    },
+    {
+      "key": "GOD zhengcai · favours.month.Wealth.helping",
+      "text": "A set monthly deposit|a gamble on a tip"
+    },
+    {
+      "key": "GOD zhengguan · favours.day.Career.heavy",
+      "text": "One duty seen through|every duty at once"
+    },
+    {
+      "key": "GOD zhengguan · favours.day.Career.helping",
+      "text": "Keeping a promise|starting a new one"
+    },
+    {
+      "key": "GOD zhengguan · favours.day.Family.heavy",
+      "text": "Going with the flow|sticking to the rules"
+    },
+    {
+      "key": "GOD zhengguan · favours.day.Family.helping",
+      "text": "Your word at home|winning a point"
+    },
+    {
+      "key": "GOD zhengguan · favours.day.Social.heavy",
+      "text": "An easy hour with friends|a duty visit"
+    },
+    {
+      "key": "GOD zhengguan · favours.day.Social.helping",
+      "text": "A formal setting|a loose one"
+    },
+    {
+      "key": "GOD zhengguan · favours.month.Career.heavy",
+      "text": "Fewer roles handled properly|a stack of new ones"
+    },
+    {
+      "key": "GOD zhengguan · favours.month.Career.helping",
+      "text": "A formal promotion bid|quiet waiting"
+    },
+    {
+      "key": "GOD zhengguan · favours.month.Family.heavy",
+      "text": "A relaxed household|strict standards"
+    },
+    {
+      "key": "GOD zhengguan · favours.month.Family.helping",
+      "text": "Keeping family traditions|skipping the gathering"
+    },
+    {
+      "key": "GOD zhengguan · favours.month.Social.heavy",
+      "text": "Honest refusals|a yes to all"
+    },
+    {
+      "key": "GOD zhengguan · favours.month.Social.helping",
+      "text": "Showing up as promised|late cancellations"
+    },
+    {
+      "key": "GOD zhengyin · favours.day.Family.heavy",
+      "text": "Doing a little yourself|being looked after"
+    },
+    {
+      "key": "GOD zhengyin · favours.day.Family.helping",
+      "text": "Advice from an elder|guessing your way"
+    },
+    {
+      "key": "GOD zhengyin · favours.day.Health.heavy",
+      "text": "A brisk walk|another nap"
+    },
+    {
+      "key": "GOD zhengyin · favours.day.Health.helping",
+      "text": "A proper lie-in|an early alarm"
+    },
+    {
+      "key": "GOD zhengyin · favours.day.Mind.heavy",
+      "text": "One book finished|a pile begun"
+    },
+    {
+      "key": "GOD zhengyin · favours.day.Mind.helping",
+      "text": "A good teacher|a hasty search"
+    },
+    {
+      "key": "GOD zhengyin · favours.month.Family.heavy",
+      "text": "Fending for yourself|being waited on"
+    },
+    {
+      "key": "GOD zhengyin · favours.month.Family.helping",
+      "text": "Time with older relatives|busy errands"
+    },
+    {
+      "key": "GOD zhengyin · favours.month.Health.heavy",
+      "text": "Gentle movement each day|lying in"
+    },
+    {
+      "key": "GOD zhengyin · favours.month.Health.helping",
+      "text": "Unhurried rest days|a packed schedule"
+    },
+    {
+      "key": "GOD zhengyin · favours.month.Mind.heavy",
+      "text": "Using what you know|another book"
+    },
+    {
+      "key": "GOD zhengyin · favours.month.Mind.helping",
+      "text": "A patient mentor|scattered videos"
+    }
+  ]
+}

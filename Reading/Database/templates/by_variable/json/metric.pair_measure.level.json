@@ -1,0 +1,172 @@
+{
+  "$variable": "metric.pair_measure.level",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.pair_measure.level",
+    "type": "metric",
+    "name": "Pair measure: the level mark and the thread mark",
+    "axis": "PAIR_MEASURE",
+    "count": 7,
+    "shown_as": "PAIR_MEASURE × 7",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 7,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": [
+      {
+        "axis": "LEVEL",
+        "count": 5,
+        "of": "Chemistry, Comfort, Trust, Growth, Lasting"
+      },
+      {
+        "axis": "THREAD_STAND",
+        "count": 5,
+        "of": "Who gives, Who leads"
+      }
+    ],
+    "source": {
+      "kind": "engine",
+      "path": "engine/compatMetrics.js",
+      "key": "compatMetrics"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
+    },
+    "notes": "The rule is a draft and waits for a BaZi reader's check (MMR-2 A). Engine, main run: 35 of 35 measure by level cells met.",
+    "pages": [
+      "compat.meas.measure",
+      "compat.meas.open",
+      "compat.reveal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.meas.measure",
+      "field": "Measure: level stroke",
+      "shown": "Measure: level stroke - metric.pair_measure.level - PAIR_MEASURE × 7",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.meas.measure",
+      "field": "Measure: bead on the thread between You and Them",
+      "shown": "Measure: bead on the thread between You and Them - metric.pair_measure.level - PAIR_MEASURE × 7",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.meas.open",
+      "field": "Panel: level stroke of each of the five measures",
+      "shown": "Panel: level stroke of each of the five measures - metric.pair_measure.level - PAIR_MEASURE × 7",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.meas.open",
+      "field": "Panel: bead on each of the two threads",
+      "shown": "Panel: bead on each of the two threads - metric.pair_measure.level - PAIR_MEASURE × 7",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Tile \"How you two measure\": level stroke of each of the five measures",
+      "shown": "Tile \"How you two measure\": level stroke of each of the five measures - metric.pair_measure.level - PAIR_MEASURE × 7",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Tile \"How you two measure\": bead on each of the two threads",
+      "shown": "Tile \"How you two measure\": bead on each of the two threads - metric.pair_measure.level - PAIR_MEASURE × 7",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "kind": "pair",
+    "count": 7,
+    "members": [
+      "chemistry",
+      "comfort",
+      "trust",
+      "growth",
+      "lasting",
+      "gives",
+      "leads"
+    ]
+  },
+  "members": [
+    {
+      "member": "chemistry",
+      "name": "Chemistry",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "comfort",
+      "name": "Comfort",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "trust",
+      "name": "Trust",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "growth",
+      "name": "Growth",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "lasting",
+      "name": "Lasting",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "gives",
+      "name": "Who gives",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "leads",
+      "name": "Who leads",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

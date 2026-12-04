@@ -1,0 +1,95 @@
+{
+  "$variable": "code.almanac.BOND_KIND",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.almanac.BOND_KIND",
+    "type": "text.vocab",
+    "name": "Classical name of a landing, printed small beside its heading (六冲, 半合)",
+    "axis": "EVENT_KIND",
+    "count": 6,
+    "shown_as": "EVENT_KIND × 6",
+    "forms": 2,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 8,
+    "units_reason": "8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name.",
+    "written": 8,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/almanac/index.js",
+      "key": "BOND_KIND keys, and 伏吟 at line 196"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "EVENT_KIND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
+      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+    },
+    "notes": "Units 8 over 6 kinds: frame holds 半合 and 三合, punish holds 刑 and 伏吟. The others are 六合, 六冲, 六害, 自刑.",
+    "pages": [
+      "almanac.year.measures.domain"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.measures.domain",
+      "field": "Landing heading: classical name",
+      "shown": "Landing heading: classical name - code.almanac.BOND_KIND - EVENT_KIND × 6",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "EVENT_KIND",
+    "display": "EVENT_KIND",
+    "name": "The six landings",
+    "kind": "computed",
+    "count": 6,
+    "members": [
+      "clash",
+      "punish",
+      "harm",
+      "bind",
+      "frame",
+      "repeat"
+    ]
+  },
+  "members": [
+    {
+      "member": "clash",
+      "state": "written"
+    },
+    {
+      "member": "punish",
+      "state": "written"
+    },
+    {
+      "member": "harm",
+      "state": "written"
+    },
+    {
+      "member": "bind",
+      "state": "written"
+    },
+    {
+      "member": "frame",
+      "state": "written"
+    },
+    {
+      "member": "repeat",
+      "state": "written"
+    }
+  ]
+}

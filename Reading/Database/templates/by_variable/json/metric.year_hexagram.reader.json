@@ -1,0 +1,328 @@
+{
+  "$variable": "metric.year_hexagram.reader",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.year_hexagram.reader",
+    "type": "metric",
+    "name": "The reader's own sign of the year: a hexagram with one line marked",
+    "axis": "HEXAGRAM",
+    "count": 64,
+    "shown_as": "HEXAGRAM × 64",
+    "forms": 6,
+    "form_axis": "HEXAGRAM_LINE",
+    "alternates": 1,
+    "units": 384,
+    "written": 0,
+    "status": "live",
+    "outcomes": {
+      "axis": "HEXAGRAM_LINE",
+      "count": 6,
+      "note": "one of six lines marked on one of 64 figures"
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/almanac/heluo.js",
+      "key": "yearHexagram"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
+    },
+    "notes": "Worked from the chart and the year. It needs the birth hour: a reader with none sees no figure. Engine: 384 of 384 figure and line cells met.",
+    "pages": [
+      "almanac.year.energy.signs"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "Sign box: hexagram figure",
+      "shown": "Sign box: hexagram figure - metric.year_hexagram.reader - HEXAGRAM × 64",
+      "type": "metric",
+      "from": "free",
+      "when": "the reader's own sign (needs the birth hour)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "HEXAGRAM",
+    "display": "HEXAGRAM",
+    "name": "The sixty-four hexagrams",
+    "kind": "computed",
+    "count": 64,
+    "members_rule": "64 members: HEXAGRAM",
+    "members_sample": [
+      "1",
+      "2",
+      "3",
+      "64"
+    ],
+    "members_listed_by": "the run 1 to n"
+  },
+  "members": [
+    {
+      "member": "1",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "3",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "4",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "5",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "6",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "7",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "8",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "9",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "10",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "11",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "12",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "13",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "14",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "15",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "16",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "17",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "18",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "19",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "20",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "21",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "22",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "23",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "24",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "25",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "26",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "27",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "28",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "29",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "30",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "31",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "32",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "33",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "34",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "35",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "36",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "37",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "38",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "39",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "40",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "41",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "42",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "43",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "44",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "45",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "46",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "47",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "48",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "49",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "50",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "51",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "52",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "53",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "54",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "55",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "56",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "57",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "58",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "59",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "60",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "61",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "62",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "63",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "64",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

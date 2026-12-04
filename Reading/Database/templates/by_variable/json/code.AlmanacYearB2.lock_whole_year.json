@@ -1,0 +1,87 @@
+{
+  "$variable": "code.AlmanacYearB2.lock_whole_year",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.AlmanacYearB2.lock_whole_year",
+    "type": "text.template",
+    "name": "Lock line with the year name (the whole year opens with Advisor)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/almanac/AlmanacYearB2.jsx",
+      "key": "line 140"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+    },
+    "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data.",
+    "pages": [
+      "almanac.year.energy.reactions",
+      "almanac.year.measures.open",
+      "almanac.year.zodiac.stars"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.reactions",
+      "field": "Lock line: the whole year opens with Advisor",
+      "shown": "Lock line: the whole year opens with Advisor - code.AlmanacYearB2.lock_whole_year - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Lock line: the whole year opens with Advisor",
+      "shown": "Lock line: the whole year opens with Advisor - code.AlmanacYearB2.lock_whole_year - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.stars",
+      "field": "Lock line: the whole year opens with Advisor",
+      "shown": "Lock line: the whole year opens with Advisor - code.AlmanacYearB2.lock_whole_year - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

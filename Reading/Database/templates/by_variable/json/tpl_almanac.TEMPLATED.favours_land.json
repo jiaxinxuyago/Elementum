@@ -1,0 +1,355 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · favours_land",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · favours_land",
+    "type": "text.reading",
+    "name": "Part-of-life pair turned by a landing",
+    "axis": "EVENT_KIND_GATE",
+    "count": 24,
+    "shown_as": "EVENT_KIND·GATE × 24",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 24,
+    "written": 24,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · favours_land.bind.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
+    },
+    "notes": "",
+    "pages": [
+      "almanac.day.cond.measures",
+      "almanac.day.sits.lands",
+      "almanac.month.lands.domains"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect)",
+      "shown": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "today: the same, when a landing turned that part of life",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Top two parts of life: what the day favours",
+      "shown": "Top two parts of life: what the day favours - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "a landing turned the part (favours_land.{kind}.{gate})",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "Part of life: what the month favours",
+      "shown": "Part of life: what the month favours - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "a landing turned the part (favours_land.{kind}.{gate})",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "kind": "computed",
+    "count": 24,
+    "members": [
+      "clash_year",
+      "clash_month",
+      "clash_day",
+      "clash_hour",
+      "punish_year",
+      "punish_month",
+      "punish_day",
+      "punish_hour",
+      "harm_year",
+      "harm_month",
+      "harm_day",
+      "harm_hour",
+      "bind_year",
+      "bind_month",
+      "bind_day",
+      "bind_hour",
+      "frame_year",
+      "frame_month",
+      "frame_day",
+      "frame_hour",
+      "repeat_year",
+      "repeat_month",
+      "repeat_day",
+      "repeat_hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "clash_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.clash.year",
+          "text": "A steady word with family|reacting to the news"
+        }
+      ]
+    },
+    {
+      "member": "clash_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.clash.month",
+          "text": "One clear reason|three defences"
+        }
+      ]
+    },
+    {
+      "member": "clash_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.clash.day",
+          "text": "Slow talks with a partner|a snap reply"
+        }
+      ]
+    },
+    {
+      "member": "clash_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.clash.hour",
+          "text": "Patience with the young|a fixed date"
+        }
+      ]
+    },
+    {
+      "member": "punish_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.punish.year",
+          "text": "Letting an old quarrel rest|reopening the file"
+        }
+      ]
+    },
+    {
+      "member": "punish_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.punish.month",
+          "text": "A better process at work|a patched-up fix"
+        }
+      ]
+    },
+    {
+      "member": "punish_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.punish.day",
+          "text": "A new household habit|the familiar complaint"
+        }
+      ]
+    },
+    {
+      "member": "punish_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.punish.hour",
+          "text": "A different tack with youngsters|a well-worn argument"
+        }
+      ]
+    },
+    {
+      "member": "harm_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.harm.year",
+          "text": "An early word with relatives|silent hurt"
+        }
+      ]
+    },
+    {
+      "member": "harm_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.harm.month",
+          "text": "Checking what was meant|guessing at motives"
+        }
+      ]
+    },
+    {
+      "member": "harm_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.harm.day",
+          "text": "A small kind gesture|keeping score"
+        }
+      ]
+    },
+    {
+      "member": "harm_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.harm.hour",
+          "text": "A ready ear|a talking-to"
+        }
+      ]
+    },
+    {
+      "member": "bind_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.bind.year",
+          "text": "Visits to your first home|distance from relatives"
+        }
+      ]
+    },
+    {
+      "member": "bind_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.bind.month",
+          "text": "Closer ties with the team|working apart"
+        }
+      ]
+    },
+    {
+      "member": "bind_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.bind.day",
+          "text": "Settling in together|keeping options open"
+        }
+      ]
+    },
+    {
+      "member": "bind_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.bind.hour",
+          "text": "Hours given to younger people|a private to-do list"
+        }
+      ]
+    },
+    {
+      "member": "frame_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.frame.year",
+          "text": "A family gathering|private visits"
+        }
+      ]
+    },
+    {
+      "member": "frame_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.frame.month",
+          "text": "Joining a strong team effort|a solo project"
+        }
+      ]
+    },
+    {
+      "member": "frame_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.frame.day",
+          "text": "A shared home project|separate weekends"
+        }
+      ]
+    },
+    {
+      "member": "frame_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.frame.hour",
+          "text": "Group plans for the future|private dreams"
+        }
+      ]
+    },
+    {
+      "member": "repeat_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.repeat.year",
+          "text": "Fresh topics with family|the old stories"
+        }
+      ]
+    },
+    {
+      "member": "repeat_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.repeat.month",
+          "text": "Clearing a backlog|a fresh brief"
+        }
+      ]
+    },
+    {
+      "member": "repeat_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.repeat.day",
+          "text": "Breaking a home routine|the same evenings"
+        }
+      ]
+    },
+    {
+      "member": "repeat_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · favours_land.repeat.hour",
+          "text": "A revised plan for later|the original draft"
+        }
+      ]
+    }
+  ]
+}

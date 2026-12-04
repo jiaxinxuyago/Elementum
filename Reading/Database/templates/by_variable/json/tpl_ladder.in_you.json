@@ -1,0 +1,344 @@
+{
+  "$variable": "tpl_ladder · in_you",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · in_you",
+    "type": "text.reading",
+    "name": "In you (a function at an amount)",
+    "axis": "FAMILY_VOLUME",
+    "count": 25,
+    "shown_as": "FAMILY·VOLUME × 25",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 25,
+    "written": 25,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.in_you"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_VOLUME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "dense run: 25 of 25 met.",
+    "pages": [
+      "reading.daymaster.five",
+      "reading.energy.own.hold"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: In you",
+      "shown": "Energy row: In you - tpl_ladder · in_you - FAMILY·VOLUME × 25",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.own.hold",
+      "field": "In you",
+      "shown": "In you - tpl_ladder · in_you - FAMILY·VOLUME × 25",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_VOLUME",
+    "display": "FAMILY·VOLUME",
+    "name": "Function by amount",
+    "kind": "compound",
+    "count": 25,
+    "members": [
+      "body_absent",
+      "body_thin",
+      "body_present",
+      "body_abundant",
+      "body_dominant",
+      "mind_absent",
+      "mind_thin",
+      "mind_present",
+      "mind_abundant",
+      "mind_dominant",
+      "expression_absent",
+      "expression_thin",
+      "expression_present",
+      "expression_abundant",
+      "expression_dominant",
+      "action_absent",
+      "action_thin",
+      "action_present",
+      "action_abundant",
+      "action_dominant",
+      "order_absent",
+      "order_thin",
+      "order_present",
+      "order_abundant",
+      "order_dominant"
+    ]
+  },
+  "members": [
+    {
+      "member": "body_absent",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Body.absent",
+          "text": "You have none of it in your chart. You lean on others to steady you, and your own wants come last."
+        }
+      ]
+    },
+    {
+      "member": "body_thin",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Body.thin",
+          "text": "You have very little. You doubt your own footing and give way before you mean to."
+        }
+      ]
+    },
+    {
+      "member": "body_present",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Body.present",
+          "text": "You have a fair amount. You know what you want and hold to it, without forcing it."
+        }
+      ]
+    },
+    {
+      "member": "body_abundant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Body.abundant",
+          "text": "You have more than enough. You rely on yourself past the point it helps."
+        }
+      ]
+    },
+    {
+      "member": "body_dominant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Body.dominant",
+          "text": "You have a great deal. You trust yourself first, and other people's help feels like the slower way."
+        }
+      ]
+    },
+    {
+      "member": "mind_absent",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Mind.absent",
+          "text": "You have none of it in your chart. You learn by doing, and rest feels like lost time."
+        }
+      ]
+    },
+    {
+      "member": "mind_thin",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Mind.thin",
+          "text": "You have very little. You run on what you already know, and you rarely stop to refill."
+        }
+      ]
+    },
+    {
+      "member": "mind_present",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Mind.present",
+          "text": "You have a fair amount. You take things in at a steady pace and know when to rest."
+        }
+      ]
+    },
+    {
+      "member": "mind_abundant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Mind.abundant",
+          "text": "You have a lot of it. You gather and prepare more than most, and you feel safest when you know enough."
+        }
+      ]
+    },
+    {
+      "member": "mind_dominant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Mind.dominant",
+          "text": "You have a great deal. You think, read and plan far more than you act, and you wait to feel ready."
+        }
+      ]
+    },
+    {
+      "member": "expression_absent",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Expression.absent",
+          "text": "You have none of it in your chart. What you feel and think stays inside, and others have to guess."
+        }
+      ]
+    },
+    {
+      "member": "expression_thin",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Expression.thin",
+          "text": "You have very little. Your thoughts stay in until they are finished."
+        }
+      ]
+    },
+    {
+      "member": "expression_present",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Expression.present",
+          "text": "You have a fair amount. You say what you mean when it matters, and what you make carries you."
+        }
+      ]
+    },
+    {
+      "member": "expression_abundant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Expression.abundant",
+          "text": "You have a lot of it. Ideas and words come out easily, and you show what you feel."
+        }
+      ]
+    },
+    {
+      "member": "expression_dominant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Expression.dominant",
+          "text": "You have a great deal. You pour yourself out, talking, making and giving, faster than you refill."
+        }
+      ]
+    },
+    {
+      "member": "action_absent",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Action.absent",
+          "text": "You have none of it in your chart. Chasing results feels foreign, and you work for meaning before money."
+        }
+      ]
+    },
+    {
+      "member": "action_thin",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Action.thin",
+          "text": "You have very little. You know what you want and put off going after it."
+        }
+      ]
+    },
+    {
+      "member": "action_present",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Action.present",
+          "text": "You have a fair amount. You go after what you want and finish most of what you start."
+        }
+      ]
+    },
+    {
+      "member": "action_abundant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Action.abundant",
+          "text": "You have plenty. You build steadily, and a finished task settles you."
+        }
+      ]
+    },
+    {
+      "member": "action_dominant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Action.dominant",
+          "text": "You have a great deal. You chase results and take on more than one person carries well."
+        }
+      ]
+    },
+    {
+      "member": "order_absent",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Order.absent",
+          "text": "You have none of it in your chart. You set your own rules, and outside pressure slides off you."
+        }
+      ]
+    },
+    {
+      "member": "order_thin",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Order.thin",
+          "text": "You have very little. Outside rules sit lightly on you, and you answer mostly to yourself."
+        }
+      ]
+    },
+    {
+      "member": "order_present",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Order.present",
+          "text": "You have a fair amount. You respect structure and carry responsibility without being crushed by it."
+        }
+      ]
+    },
+    {
+      "member": "order_abundant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Order.abundant",
+          "text": "You have a lot of it. You feel the weight of rules, deadlines and other people's expectations."
+        }
+      ]
+    },
+    {
+      "member": "order_dominant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "in_you.Order.dominant",
+          "text": "You have a great deal. Pressure from outside sits on you most days, and you hold yourself to every standard."
+        }
+      ]
+    }
+  ]
+}

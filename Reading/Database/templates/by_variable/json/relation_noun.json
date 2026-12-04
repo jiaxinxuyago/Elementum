@@ -1,6 +1,26 @@
 {
   "$variable": "relation_noun",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "FAMILY.relation_noun",
+        "kind": "obsolete",
+        "id": "FAMILY.relation_noun",
+        "status": "written_no_page",
+        "type": "text.vocab",
+        "axis": "FAMILY",
+        "count": 5,
+        "units": 5,
+        "why": "Written, and no page of the new design draws it (ruling 11). no reader in code: its table (journeyData.js · RELATION_NOUN, reading/surfaceContent.js · ROLE_CFG) is used by no screen, resolver or engine file",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "FAMILY": [
       {

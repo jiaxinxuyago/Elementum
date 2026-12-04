@@ -1,0 +1,88 @@
+{
+  "$variable": "code.CodexScreen.ref",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.CodexScreen.ref",
+    "type": "text.template",
+    "name": "Codex entry: the line \"In your chart\"",
+    "axis": "CODEX_ENTRY",
+    "count": 8,
+    "shown_as": "CODEX_ENTRY × 8 (7 to write)",
+    "to_write": 7,
+    "to_write_note": "Left out: the Void entry, which has no line.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 7,
+    "units_reason": "Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches.",
+    "written": 7,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/CodexScreen.jsx",
+      "key": "ENTRIES[].ref"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches. To write: 7 of 8. Left out: the Void entry, which has no line.",
+    "pages": [
+      "codex.entry",
+      "codex.hub"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "codex.entry",
+      "field": "In your chart line",
+      "shown": "In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write)",
+      "type": "text.template",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.hub",
+      "field": "In your chart line",
+      "shown": "In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write)",
+      "type": "text.template",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "CODEX_ENTRY",
+    "display": "CODEX_ENTRY",
+    "name": "The entries of the Codex",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "What is BaZi?",
+      "Day Master",
+      "The Five Elements",
+      "The Council",
+      "Life Chapters",
+      "Clashes & Combinations",
+      "Void & Empty Branch",
+      "Yin / Yang Polarity"
+    ]
+  }
+}

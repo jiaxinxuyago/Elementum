@@ -1,0 +1,84 @@
+{
+  "$variable": "tpl_year · lunar",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · lunar",
+    "type": "text.template",
+    "name": "Lunar year line (立春 and the Lunar New Year)",
+    "axis": "LUNAR_SIDE",
+    "count": 2,
+    "shown_as": "LUNAR_SIDE × 2",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 2,
+    "written": 2,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lunar.after\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "LUNAR_SIDE: A calendar fact of the year."
+    },
+    "notes": "Both sides are met over 2024 to 2035. 2026 and 2027 read one side each.",
+    "pages": [
+      "almanac.year.zodiac.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Lunar year line",
+      "shown": "Lunar year line - tpl_year · lunar - LUNAR_SIDE × 2",
+      "type": "text.template",
+      "from": "free",
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "LUNAR_SIDE",
+    "display": "LUNAR_SIDE",
+    "name": "Lunar New Year before or after 立春",
+    "kind": "calendar",
+    "count": 2,
+    "members": [
+      "after",
+      "before"
+    ]
+  },
+  "members": [
+    {
+      "member": "after",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lunar.after",
+          "text": "{name} begins at the start of spring, {start}. Lunar New Year follows on {lny}."
+        }
+      ]
+    },
+    {
+      "member": "before",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lunar.before",
+          "text": "{name} begins at the start of spring, {start}. Lunar New Year comes first, on {lny}."
+        }
+      ]
+    }
+  ]
+}

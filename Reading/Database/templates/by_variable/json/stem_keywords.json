@@ -1,6 +1,50 @@
 {
   "$variable": "stem_keywords",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.stem_keywords",
+        "kind": "variable",
+        "id": "STEM.stem_keywords",
+        "type": "text.vocab",
+        "name": "Three keywords of the Day Master",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 3,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 30,
+        "written": 30,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.stem_keywords"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "",
+        "pages": [
+          "reading.dm.who"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.dm.who",
+            "field": "Three keywords",
+            "shown": "Three keywords - STEM.stem_keywords - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

@@ -4,6 +4,44 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `STEM.ladder` | `STEM.ladder` | text.reading | STEM × 10 | 6 | 1 | 63 | 63 | 0 | live | none |
+
+Fields that draw `STEM.ladder`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `revelation.naming`: Element line under the name - STEM.ladder - STEM × 10 (text.reading, from free)
+- `revelation.naming`: Recognition line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `revelation.story.rx`: Need line - STEM.ladder - STEM × 10 (text.reading, from free). When: fills {phrase} where the stem has its own row (overrides need_phrase.<function>)
+- `revelation.story.who`: As line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `revelation.story.who`: You might notice: three lines - STEM.ladder - STEM × 10 (text.reading, from free). When: the first line, the row behaviour
+- `revelation.story.who`: Contrast line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.daymaster.claims`: As line and contrast line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.daymaster.claims`: You might notice: three lines - STEM.ladder - STEM × 10 (text.reading, from free). When: the first line, the row behaviour
+- `reading.daymaster.five`: Energy row: nature line - STEM.ladder - STEM × 10 (text.reading, from free). When: the core's own row, self_nature
+- `reading.daymaster.five`: Energy row: In you - STEM.ladder - STEM × 10 (text.reading, from free). When: where the stem has its own row (overrides in_you.<function>.<amount>)
+- `reading.daymaster.five`: Energy row: You might notice - STEM.ladder - STEM × 10 (text.reading, from free). When: where the stem has its own row (overrides notice.<function>.<band>)
+- `reading.daymaster.head`: Element line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.daymaster.head`: Recognition line - STEM.ladder - STEM × 10 (text.reading, from free)
+- `reading.daymaster.type`: Need line - STEM.ladder - STEM × 10 (text.reading, from free). When: fills {phrase} where the stem has its own row
+- `reading.dm.core`: Core energy: nature and story - STEM.ladder - STEM × 10 (text.reading, from free). When: the first sentence, the row self_nature
+- `reading.dm.core`: Its character - STEM.ladder - STEM × 10 (text.reading, from free). When: else a list: the rows recognition and behaviour
+- `reading.energy`: Energy tile: nature line - STEM.ladder - STEM × 10 (text.reading, from free). When: the core's own row, self_nature
+- `reading.energy.own.hold`: In you - STEM.ladder - STEM × 10 (text.reading, from free). When: where the stem has its own row (overrides in_you.<function>.<amount>)
+- `reading.energy.own.hold`: You might notice - STEM.ladder - STEM × 10 (text.reading, from free). When: where the stem has its own row (overrides notice.<function>.<band>)
+- `reading.energy.own.nature`: Nature line - STEM.ladder - STEM × 10 (text.reading, from free). When: the core's own row, self_nature
+
+Note: Units as counted: 63. Six lines a Day Master (element line, recognition, as line, behaviour, contrast, self nature) and three override lines written for one Day Master.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## STEM (×10)
 
 ### The Oak · 甲

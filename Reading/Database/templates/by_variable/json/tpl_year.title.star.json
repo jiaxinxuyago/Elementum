@@ -1,0 +1,287 @@
+{
+  "$variable": "tpl_year · title.star",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · title.star",
+    "type": "text.vocab",
+    "name": "Title of a star section",
+    "axis": "STAR",
+    "count": 19,
+    "shown_as": "STAR × 19 (18 to write)",
+    "to_write": 18,
+    "to_write_note": "Left out: 魁罡, which never arrives with a year.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 18,
+    "units_reason": "18 of 19: 魁罡 is read from the day pillar and never arrives with a year.",
+    "written": 18,
+    "missing": 0,
+    "written_unreachable": 1,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"title.star.guasu\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "魁罡 never arrives. To write: 18 of 19. Left out: 魁罡, which never arrives with a year.",
+    "pages": [
+      "almanac.year.zodiac.open",
+      "almanac.year.zodiac.stars"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Contents: section titles under each part",
+      "shown": "Contents: section titles under each part - tpl_year · title.star - STAR × 19 (18 to write)",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "Seeker and up",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.stars",
+      "field": "Star heading",
+      "shown": "Star heading - tpl_year · title.star - STAR × 19 (18 to write)",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "kind": "primitive",
+    "count": 19,
+    "members": [
+      "tianyi",
+      "wenchang",
+      "tiande",
+      "yuede",
+      "lu",
+      "jinyu",
+      "jiangxing",
+      "hongluan",
+      "tianxi",
+      "huagai",
+      "yima",
+      "taohua",
+      "yangren",
+      "jiesha",
+      "wangshen",
+      "guchen",
+      "guasu",
+      "kuigang",
+      "kongwang"
+    ]
+  },
+  "members": [
+    {
+      "member": "tianyi",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.tianyi",
+          "text": "Help from someone with standing"
+        }
+      ]
+    },
+    {
+      "member": "wenchang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.wenchang",
+          "text": "A mind that takes things in"
+        }
+      ]
+    },
+    {
+      "member": "tiande",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.tiande",
+          "text": "Trouble arrives softened"
+        }
+      ]
+    },
+    {
+      "member": "yuede",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.yuede",
+          "text": "What breaks gets mended better"
+        }
+      ]
+    },
+    {
+      "member": "lu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.lu",
+          "text": "Fed by your own work"
+        }
+      ]
+    },
+    {
+      "member": "jinyu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.jinyu",
+          "text": "Ease that comes through others"
+        }
+      ]
+    },
+    {
+      "member": "jiangxing",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.jiangxing",
+          "text": "People want you in front"
+        }
+      ]
+    },
+    {
+      "member": "hongluan",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.hongluan",
+          "text": "A warmth that draws love"
+        }
+      ]
+    },
+    {
+      "member": "tianxi",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.tianxi",
+          "text": "Reasons to gather"
+        }
+      ]
+    },
+    {
+      "member": "huagai",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.huagai",
+          "text": "Rich time alone"
+        }
+      ]
+    },
+    {
+      "member": "yima",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.yima",
+          "text": "A year on the move"
+        }
+      ]
+    },
+    {
+      "member": "taohua",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.taohua",
+          "text": "Being noticed and wanted"
+        }
+      ]
+    },
+    {
+      "member": "yangren",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.yangren",
+          "text": "A fierce edge"
+        }
+      ]
+    },
+    {
+      "member": "jiesha",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.jiesha",
+          "text": "Quick gains and quick losses"
+        }
+      ]
+    },
+    {
+      "member": "wangshen",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.wangshen",
+          "text": "What stays hidden"
+        }
+      ]
+    },
+    {
+      "member": "guchen",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.guchen",
+          "text": "Standing on your own"
+        }
+      ]
+    },
+    {
+      "member": "guasu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.guasu",
+          "text": "A need for quiet"
+        }
+      ]
+    },
+    {
+      "member": "kuigang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.kuigang",
+          "text": "A will that does not bend"
+        }
+      ]
+    },
+    {
+      "member": "kongwang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "title.star.kongwang",
+          "text": "The thing that comes up empty"
+        }
+      ]
+    }
+  ]
+}

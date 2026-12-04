@@ -1,0 +1,241 @@
+{
+  "$variable": "tpl_year · react",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · react",
+    "type": "text.reading",
+    "name": "Year reaction reading",
+    "axis": "YEAR_REACTION_FAMILY_STRENGTH",
+    "count": 42,
+    "shown_as": "YEAR_REACTION·FAMILY·STRENGTH × 42",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 42,
+    "written": 42,
+    "missing": 0,
+    "written_unreachable": 2,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"react.bijie_bang.self.strong\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart."
+    },
+    "notes": "The station writes 44. 羊刃驾杀 for a weak Day Master and 比劫帮身 for a strong one cannot occur. Key shapes: YEAR_REACTION×13.FAMILY_KEY×5.STRENGTH×2 42, YEAR_REACTION.LITERAL.STRENGTH×2 2.",
+    "pages": [
+      "almanac.year.energy.reactions"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.reactions",
+      "field": "Reaction paragraph",
+      "shown": "Reaction paragraph - tpl_year · react - YEAR_REACTION·FAMILY·STRENGTH × 42",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "YEAR_REACTION_FAMILY_STRENGTH",
+    "display": "YEAR_REACTION·FAMILY·STRENGTH",
+    "name": "Reaction by function and strength",
+    "kind": "computed",
+    "count": 42,
+    "members_rule": "YEAR_REACTION_FAMILY × STRENGTH, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "react.bijie_bang.self.strong",
+      "text": "You have stood alone with a heavy load for a long while, and you are lower than you admit. This year brings your own kind, peers and equals who understand the work without having it explained. Their company puts the ground back under your feet, and it also crowds you a little, because you are used to deciding everything yourself. Share the load anyway. Give each ally a real piece of it, and keep one corner of your week that is only yours."
+    },
+    {
+      "key": "react.bijie_bang.self.weak",
+      "text": "Help comes this year in the shape of people like you. You have been holding everything by yourself with very little left, and when equals and friends step in beside you, the relief reaches your chest before you find words for it. Letting them in feels like owing something. You owe nothing. Say yes to the hand that is offered, tell one person the truth about how tired you are, and stand with them until your footing returns."
+    },
+    {
+      "key": "react.bijie_cai.self.strong",
+      "text": "Your own kind gather around you this year, friends, equals and people who want the same prize you want. Some come to stand beside you and some come with a hand out, and you give easily because you trust yourself to earn it back. That trust gets tested when the asking does not stop. Give gladly up to a line. Name the line early, and stay friends on the far side of it."
+    },
+    {
+      "key": "react.bijie_cai.self.weak",
+      "text": "Company finds you this year, and it is warm to be among people like you. It is also costly, since the same friends who cheer you want a loan of your time, your contacts or your savings, and a rival is reaching for what you hoped to win. What you hold is thinner than theirs. Share what you can spare. Keep the rest back quietly, and feel no guilt about the closed drawer."
+    },
+    {
+      "key": "react.bijie_cai.wealth.strong",
+      "text": "Gains come in this year, and the people who stand level with you notice. A friend, a sibling, a partner or a rival turns up wanting a share, a loan or a say, and because you look like someone who can afford it, you are asked first. You can carry a lot. Decide the amount before anyone asks. Write down what belongs to you and what you are glad to give, and keep to the page."
+    },
+    {
+      "key": "react.bijie_cai.wealth.weak",
+      "text": "Something you worked for arrives, and almost at once there are hands near it. People you care about ask for help, and saying no at the door or over the phone leaves you shaky for days, so you give and then lie awake counting. Your share is smaller than you think once it is split. Settle your limit early. Let one fair sentence do the refusing for you."
+    },
+    {
+      "key": "react.cai_guansha.officer.strong",
+      "text": "The demands of this year have an appetite, and they eat what you have built and saved. Your time, your money and your effort go into meeting the standard, and because you can afford a lot, you give more than you meant to before you notice the total. The work is worth doing. The open hand is the problem. Set a ceiling on what this year is allowed to take, write it down, and stop when you reach it."
+    },
+    {
+      "key": "react.cai_guansha.officer.weak",
+      "text": "Meeting what is asked of you this year is expensive. Hours you meant to rest, savings you meant to keep and care you meant for the people you love all drift toward one demanding standard, and you feel the thinness in your wallet and in your patience by evening. You have little to spare, and the year does not know it. Name a limit before the next request arrives. When you reach it, say that you have given what you have."
+    },
+    {
+      "key": "react.cai_yin.seal.strong",
+      "text": "This is a year built for rest and learning, and your own task list keeps barging in. Bills, errands and the wish for more all call you away from the book or the bed, and because you are able to handle them, you get up and handle them every time. That habit costs you the whole gift. Leave the phone in the hall. Give the practical things one set hour a day and let the others queue."
+    },
+    {
+      "key": "react.cai_yin.seal.weak",
+      "text": "The year is trying to look after you, and daily life keeps knocking. Each small demand, a payment due, a chore, a thing you want to buy, pulls you up from the rest you badly need, and you never quite sink back to where you were. Your reserves are too thin to answer all of it. Most of it keeps. Choose the one task that truly matters today, and go back to your chair."
+    },
+    {
+      "key": "react.cai_yin.wealth.strong",
+      "text": "Chances to earn and win keep arriving, and you want every one of them. You have the stamina to chase them, so you do, and the first things to go are the book by the bed, the long walk and the early night that keep your thinking clear. You will not feel the loss for months. Then it shows in your judgment. Block two evenings a week that no deal is allowed to touch."
+    },
+    {
+      "key": "react.cai_yin.wealth.weak",
+      "text": "Wanting more is honest this year, and it pulls hard against your need for rest. Each new task lands in the hours you use to recover, and you run thin quickly, with tight shoulders, short sleep and a mind that keeps counting in the dark. The quiet is what pays for everything else. Protect it first. Take the smaller version of the chance, and keep your mornings slow."
+    },
+    {
+      "key": "react.feeds_heavy.any.strong",
+      "text": "One part of you is already overfull, and this year pours more into it. For you it is the part that overthinks, or overworks, or gives too much, and it has always passed for drive. After a hard day you replay every exchange on the commute and again with the phone in your hand, long after anything useful is left in it. You have the energy to keep going. That is the danger. Pick an hour each evening after which you stop, and keep it."
+    },
+    {
+      "key": "react.feeds_heavy.any.weak",
+      "text": "The year keeps handing you more of the one thing you already have too much of. You overthink, or you overwork, or you give until you are empty, and at night the hard day plays again behind your eyes while your shoulders stay up near your ears. This drains you faster than the day itself did. You need a limit. Choose a closing hour, leave the phone in the kitchen, and let the unfinished thought wait until morning."
+    },
+    {
+      "key": "react.guan_yin.officer.strong",
+      "text": "Doing things properly pays you back this year. You keep your word, you learn what the role asks, and the people above you answer with trust, a title, a place at the table that is yours by right. It comes slower than you like, and you are tempted to skip a step because you know you are able. Take every step. The patient way is the one that gets written down in your name, so finish each duty fully and let it be seen."
+    },
+    {
+      "key": "react.guan_yin.officer.weak",
+      "text": "Good backing gathers around you this year. When you do the careful, correct thing, someone senior notices, and their trust arrives as a kind word, a recommendation, a place held open for you. You are used to doubting that you belong, and that doubt is the only thing standing in your way. You have been chosen fairly. Accept the help that is offered, keep learning from the people who offer it, and let yourself be thanked."
+    },
+    {
+      "key": "react.guan_yin.seal.strong",
+      "text": "Someone above you is ready to back you this year. It arrives as a senior who vouches for you, a place that takes you in or a formal stamp on work you have been doing alone, and it asks you to follow steps you would rather skip. You are used to doing it your own way. Bend a little here. Meet the standard they set, and walk through the door they hold."
+    },
+    {
+      "key": "react.guan_yin.seal.weak",
+      "text": "Help comes down to you from people with more standing than you have. For once you do not have to push, because a mentor, an office or an older hand notices your care and offers shelter, and your shoulders drop when you let them. The price is doing things by the book. That suits you. Ask plainly for what you need, and say thank you by doing the work properly."
+    },
+    {
+      "key": "react.guansha.officer.strong",
+      "text": "Two kinds of authority press on you at once this year. One is patient and wants the rules kept, and the other is fierce and wants results by the end of the week. You have enough drive to serve both for a while, and that is the trap, because you end up answering to a person and a mission that pull in different directions. Choose early. Put your best hours behind the one you believe in, and hand the other a fair day's work."
+    },
+    {
+      "key": "react.guansha.officer.weak",
+      "text": "You are being asked for two different things by two different powers. One wants you careful and correct, the other wants you bold and fast, and trying to please both leaves you lying awake going over what each of them said. You do not have enough hours to satisfy everyone. That is a relief once you accept it. Decide which one truly holds your loyalty, tell them plainly what you can deliver, and let the smaller claim wait its turn."
+    },
+    {
+      "key": "react.sha_yin.officer.strong",
+      "text": "A hard test comes at you this year, and you have something most people facing it do without. You know how to learn, and there are older hands near you, a teacher, an elder, someone who has done this before. Each hard demand turns into a lesson you keep and a little more standing in the eyes of the people watching. Your pride wants to do it alone. Ask the question anyway, and write down what you are told."
+    },
+    {
+      "key": "react.sha_yin.officer.weak",
+      "text": "The pressure this year is heavier than you would choose, and you do not have to meet it by yourself. Someone older stands behind you, and so do books, rest and the plain habit of studying a thing until it stops frightening you. When you lean on them, the hard demand slowly becomes knowledge and then a place of your own that nobody questions. Leaning is allowed. Call the person who steadies you before the week gets loud."
+    },
+    {
+      "key": "react.sha_yin.seal.strong",
+      "text": "You have lived under a certain pressure so long that you stopped calling it pressure. This year someone finally understands what you have been carrying, and their help reaches you at the exact place where you used to grit your teeth and push through alone. Accepting it is the hard part for you. Take it anyway. Ask what the struggle was training you for, and use the answer."
+    },
+    {
+      "key": "react.sha_yin.seal.weak",
+      "text": "Something that has frightened or worn you down for years begins to soften. Kind people arrive with patience and good advice, and as you lean on them the old fear stops being a wall and starts showing you what you are able to bear. You are still tired from the long stretch behind you. Go gently. Let yourself be helped all the way, and write down what the hard years taught you."
+    },
+    {
+      "key": "react.shangguan_guan.officer.strong",
+      "text": "You see what is wrong with the rule before anyone else does, and this year the rules are everywhere. The urge rises to say what everyone is thinking, out loud, to the very person who has the power to hurt you. You are right more often than is comfortable, and being right in the wrong moment still costs you the thing you wanted. Hold the sentence overnight. Then choose your hour, choose your words, and say it once where it counts."
+    },
+    {
+      "key": "react.shangguan_guan.officer.weak",
+      "text": "A year of proper conduct presses against the sharp, honest streak in you. In a meeting or at a family table, the true thing climbs up your throat, aimed at someone who holds your place in their hands, and the price of saying it badly is one you feel for months. Your honesty is worth keeping. It needs a safer door. Write it down first, show it to a friend, and speak only when you are rested and the moment is quiet."
+    },
+    {
+      "key": "react.shangguan_guan.output.strong",
+      "text": "A rule has held you for years, and this year you see straight through it. Your tongue is quick and your ideas are quicker, so the urge is to say it all at the table in front of everyone and let the pieces fall. You can survive that, and it still costs you allies you will want later. Pick the one rule that matters. Break it once, in the open, with your reasons ready."
+    },
+    {
+      "key": "react.shangguan_guan.output.weak",
+      "text": "You feel sharper than the people who set your limits, and biting your tongue has started to hurt. The trouble is that a loud break with authority takes more out of you than out of them, and you are the one left awake at night replaying it. So choose your moment with care. Bring one person onto your side first. Then say your piece once, calmly, and leave it said."
+    },
+    {
+      "key": "react.shangguan_yin.output.strong",
+      "text": "You have a restless, clever voice that says what others only think. This year it meets the patient part of you, the part that studies, keeps notes and remembers what a good teacher once showed you, and the two begin to work as one. The friction is boredom. Practice feels slow when you already know you are good. Stay with the drills anyway, and people start to treat your talent as something they can build on."
+    },
+    {
+      "key": "react.shangguan_yin.output.weak",
+      "text": "The habit of care you already have becomes your best friend this year. Your ideas come fast and a little wild, and on your own they wear you out, scattering across the desk and the phone until nothing is finished. A routine holds them for you. One teacher, one book or one fixed hour gives the talent a shape. Lean on that structure daily, and let it carry what you cannot."
+    },
+    {
+      "key": "react.shishang_cai.output.strong",
+      "text": "What you make and say starts landing with people who will pay for it, praise it or ask for more. You have the energy to answer every one of them, and that is the trap, because a full calendar of small favours leaves your best work underpriced and your evenings gone. Set your terms before the phone rings. Say them plainly. Then give your full effort to the few who meet them."
+    },
+    {
+      "key": "react.shishang_cai.output.weak",
+      "text": "Someone finally sees what you are good at and wants it enough to reward you. It feels wonderful, and it also drains you fast, since each request, however kindly made, takes a piece of you that sleeps poorly and refills slowly. Giving it away cheap is the real cost here. Take on fewer. Ask a trusted friend to help you name a fair price, and hold to it even when your voice shakes."
+    },
+    {
+      "key": "react.shishang_cai.wealth.strong",
+      "text": "The thing you are good at becomes the thing that pays. Work that used to be a side interest now brings real reward, and since you rarely tire, you take every order, answer every message and forget what a day off feels like. Your skill is the source, and it dulls when it is never rested. Stop while you still want more. Put one empty day in every week and defend it."
+    },
+    {
+      "key": "react.shishang_cai.wealth.weak",
+      "text": "Your effort finally turns into income, and it comes from your own hands and your own ideas. That is a deep relief, and it is also heavy, because each piece of good work takes a lot from you and the requests do not slow down to let you catch up. Raise your price before you raise your hours. Work in short stretches. Close the laptop at the same time each evening and let tomorrow wait."
+    },
+    {
+      "key": "react.shishen_qisha.officer.strong",
+      "text": "The pressure this year is real, and you are able to carry it. What keeps it from hardening you is a quieter part of you, the one that cooks, plays, makes things and says what it thinks for the plain pleasure of it. When you give that part an hour, the hard demand shrinks back to its true size and you answer it with a clear head. It is your steadying hand. Guard that hour the way you guard a deadline."
+    },
+    {
+      "key": "react.shishen_qisha.officer.weak",
+      "text": "Hard demands press on you this year, and they take more out of you than you let people see. There is a small maker in you, a part that hums in the kitchen, plays, draws, talks freely with a friend, and each time you let it work, the knot in your chest loosens and the day stops feeling like a test. That part is your shelter. Go to it before you are worn out. Keep one small thing made for joy every day."
+    },
+    {
+      "key": "react.shishen_qisha.output.strong",
+      "text": "Something has leaned on you for a long time, a hard voice above you, a rival, a fear you carry on the commute. This year your own skill gets the better of it, and you feel the grip go slack the first time you answer calmly and the answer holds. You have force to spare, so aim it. Let your work do the arguing. Keep your temper out of the win."
+    },
+    {
+      "key": "react.shishen_qisha.output.weak",
+      "text": "A weight you have carried in your shoulders for years starts to lift. It lifts slowly, through small moments where you say the true thing in a steady voice and the person who used to frighten you has nothing to add. Each of those moments tires you. Rest after every one. Keep practising the thing you do well, because it is your shield now."
+    },
+    {
+      "key": "react.xiao_shi.output.strong",
+      "text": "You start something with real pleasure, and halfway through a careful voice in you begins to mark it. It asks whether the thing is good enough before the thing even exists, and you end up with drawers of unfinished work and a head full of reasons. You have plenty of drive to spare. Point it at endings. Finish something small by the end of each week, and judge it only once it is done."
+    },
+    {
+      "key": "react.xiao_shi.output.weak",
+      "text": "The joy of making comes to you this year, and your own caution arrives right behind it. You sit down at the table to write, cook or play, and within minutes you are alone with your doubts, picking the thing apart while it is still soft. That costs you sleep and heart. Keep the pieces tiny. Show one finished thing to someone kind before you let yourself grade it."
+    },
+    {
+      "key": "react.xiao_shi.seal.strong",
+      "text": "You are learning a great deal this year, and somewhere along the way you stopped making things. You read about the craft, watch others do it and plan the perfect start, while your own appetite sits untouched like a meal going cold on the table. You have more than enough force to break the spell. Skip the next lesson. Make one small thing each day and let it be rough."
+    },
+    {
+      "key": "react.xiao_shi.seal.weak",
+      "text": "A careful, thoughtful mood settles over you, and it is comforting at first. Then you notice that you speak up less, want less and spend whole evenings on the phone or at the desk studying what you once simply did. Too much thinking tires you faster than doing ever did. Start very small. One sketch, one page or one dish a day brings your own voice back into the house."
+    },
+    {
+      "key": "react.yangren_qisha.officer.strong",
+      "text": "Something hard walks up to you this year, a rival, a demand, a mess nobody else wants to touch. You already carry a fighter's edge, and when the two meet, the edge finds its purpose and people start waiting for your word before they move. Power is handed to you looking like a problem. The cost is a short temper at the table at home. Take the front, and put the edge down at the door each night."
+    },
+    {
+      "key": "react.yangren_qisha.officer.weak",
+      "text": "A fierce demand finds you this year, and it wakes an edge in you that you usually keep put away. You hold the line better than you expected, and others notice and start leaning on you to lead, which leaves your shoulders tight and your sleep thin by the end of the week. Command costs you more than it shows. Take one piece of ground and hold only that. Let someone you trust carry what is left."
+    }
+  ]
+}

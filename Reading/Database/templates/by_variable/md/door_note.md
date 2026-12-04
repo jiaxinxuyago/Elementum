@@ -4,6 +4,19 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `STEM.door_note` | a key, not content: nobody writes for it | It steers a lookup: a note on the element behind each door of the gift pool. No file prints it: journeyData.js:1052 to 1056 reads gifts and shadows only (QA2 B5) |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## STEM (×10)
 
 ### The Oak · 甲

@@ -1,6 +1,55 @@
 {
   "$variable": "run_short",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "CONDITION.run_short",
+        "kind": "variable",
+        "id": "CONDITION.run_short",
+        "type": "text.reading",
+        "name": "Run line, short",
+        "axis": "CONDITION",
+        "count": 3,
+        "shown_as": "CONDITION × 3",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 3,
+        "written": 3,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "CONDITION/*.json",
+          "key": "candidates.run_short"
+        },
+        "flags": [
+          "AXIS_CHANGED"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
+        },
+        "notes": "",
+        "pages": [
+          "reading.dm.run"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.dm.run",
+            "field": "Codex: score line",
+            "shown": "Codex: score line - CONDITION.run_short - CONDITION × 3",
+            "type": "text.reading",
+            "from": "free",
+            "when": "fills {run}, in small letters",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "CONDITION": [
       {

@@ -1,6 +1,107 @@
 {
   "$variable": "domain_climb",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "POSITION.domain_climb",
+        "kind": "variable",
+        "id": "POSITION.domain_climb",
+        "type": "text.reading",
+        "name": "Seat reading for a part of life (headline, recognition, lived, ahead, past)",
+        "axis": "GOD_POSITION_DOMAIN",
+        "count": 160,
+        "shown_as": "GOD·POSITION·DOMAIN × 160",
+        "forms": 5,
+        "form_axis": "TENSE",
+        "alternates": 1,
+        "units": 620,
+        "units_reason": "Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (headline, recognition, lived), a Month Gate seat adds the past form, a Day Gate seat holds all five, an Hour Gate seat adds the ahead form.",
+        "written": 620,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "POSITION/*.json",
+          "key": "candidates.domain_climb"
+        },
+        "flags": [
+          "NEW_AXIS"
+        ],
+        "flag_note": {
+          "NEW_AXIS": "GOD_POSITION_DOMAIN: No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+        },
+        "notes": "Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (headline, recognition, lived), a Month Gate seat adds the past form, a Day Gate seat holds all five, an Hour Gate seat adds the ahead form.",
+        "pages": [
+          "guidance.domain.how",
+          "guidance.domain.open",
+          "guidance.domain.seats",
+          "guidance.domains"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "guidance.domain.how",
+            "field": "How you are: recognition",
+            "shown": "How you are: recognition - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a seat leads the domain: its recognition",
+            "flags": [
+              "NEW_AXIS"
+            ]
+          },
+          {
+            "page": "guidance.domain.how",
+            "field": "Seat: reading",
+            "shown": "Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160",
+            "type": "text.reading",
+            "from": "seeker",
+            "locked_for": [
+              "free"
+            ],
+            "flags": [
+              "NEW_AXIS"
+            ]
+          },
+          {
+            "page": "guidance.domain.open",
+            "field": "Headline",
+            "shown": "Headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a seat leads the domain: its headline",
+            "flags": [
+              "NEW_AXIS"
+            ]
+          },
+          {
+            "page": "guidance.domain.seats",
+            "field": "Seat: reading",
+            "shown": "Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160",
+            "type": "text.reading",
+            "from": "seeker",
+            "flags": [
+              "NEW_AXIS"
+            ]
+          },
+          {
+            "page": "guidance.domains",
+            "field": "Scroll: headline",
+            "shown": "Scroll: headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160",
+            "type": "text.teaser",
+            "from": "free",
+            "singleton": true,
+            "when": "a seat leads the domain: its headline",
+            "flags": [
+              "NEW_AXIS"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "POSITION": [
       {

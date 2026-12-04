@@ -1,0 +1,210 @@
+{
+  "$variable": "derived.percent_of_chart",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.percent_of_chart",
+    "type": "derived",
+    "name": "An element's share of the chart, written as a percent",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "engine",
+      "path": "engine/buildEnergyChart.js",
+      "key": "buildEnergyChart · energies[].presence"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "The number in words or figures. The mark of the same number is metric.element_share.percent.",
+    "pages": [
+      "revelation.story.energy",
+      "revelation.story.model",
+      "reading.catalogue",
+      "reading.daymaster.five",
+      "reading.dm.core",
+      "reading.dm.energies",
+      "reading.dm.run",
+      "reading.energy",
+      "reading.energy.own.hold",
+      "reading.share",
+      "reading.sheet",
+      "guidance.blueprint.runs",
+      "almanac.day.sits.work.five",
+      "almanac.month.sits.work.five",
+      "compat.meas.behind",
+      "profile.chart"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.energy",
+      "field": "In you: share of the chart",
+      "shown": "In you: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "revelation.story.model",
+      "field": "Energy row: share of the chart",
+      "shown": "Energy row: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Wheel node: share of the chart",
+      "shown": "Wheel node: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: share of the chart",
+      "shown": "Energy row: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.core",
+      "field": "Core energy: share of the chart",
+      "shown": "Core energy: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.dm.energies",
+      "field": "Energy row: share of the chart",
+      "shown": "Energy row: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Gauge: takes in and spends, the two percents",
+      "shown": "Gauge: takes in and spends, the two percents - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: share of the chart",
+      "shown": "Energy tile: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.hold",
+      "field": "Share box: share of the chart",
+      "shown": "Share box: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.share",
+      "field": "Five energies: share of the chart",
+      "shown": "Five energies: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Raised wheel: share of each node",
+      "shown": "Raised wheel: share of each node - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Sheet head: share of the chart",
+      "shown": "Sheet head: share of the chart - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.runs",
+      "field": "Share figure: percent of each element",
+      "shown": "Share figure: percent of each element - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.five",
+      "field": "Five energies: share of each element (dot size and percent)",
+      "shown": "Five energies: share of each element (dot size and percent) - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "when": "the percent under each dot",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.five",
+      "field": "Five energies: share of each element (dot size and percent)",
+      "shown": "Five energies: share of each element (dot size and percent) - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "when": "the percent under each dot",
+      "flags": []
+    },
+    {
+      "page": "compat.meas.behind",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "when": "slot: the shares in the Who leads fact",
+      "flags": []
+    },
+    {
+      "page": "profile.chart",
+      "field": "Energy map: five shares",
+      "shown": "Energy map: five shares - derived.percent_of_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

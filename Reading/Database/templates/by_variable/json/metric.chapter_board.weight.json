@@ -1,0 +1,104 @@
+{
+  "$variable": "metric.chapter_board.weight",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.chapter_board.weight",
+    "type": "metric",
+    "name": "Where a chapter lands: the weight of each part of life",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 8,
+    "written": 0,
+    "status": "live",
+    "outcomes": {
+      "range": "0 to 4 beads",
+      "count": 5
+    },
+    "source": {
+      "kind": "code",
+      "path": "components/reading/chaptersResolve.js",
+      "key": "readEnergy · weights"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+    },
+    "notes": "The rule stays in code. A reader under sixteen has no Career, Wealth or Love cell.",
+    "pages": [
+      "guidance.chapters.board"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.board",
+      "field": "Where it lands board: beads",
+      "shown": "Where it lands board: beads - metric.chapter_board.weight - DOMAIN × 8",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Wealth",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Love",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Family",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Social",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Health",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Mind",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Growth",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

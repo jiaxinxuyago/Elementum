@@ -4,6 +4,19 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `GOD.definition_line` | obsolete: old_design_only (NO_DOOR). Row `GOD.definition_line` of `datamap/obsolete.json` | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: its two readers are off the new design: journey/DomainsViews.jsx:190 sits in DomainPage, rendered only when DOMAINS_V2 is true (JourneyStage.jsx:120 sets it false), and journeyData.js:765 feeds the older seats list (JourneyStage.jsx:1581). The one string a walk matched is a run a decade line also holds (QA2 B5) |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## GOD (×10)
 
 | Archetype | Key | Value |

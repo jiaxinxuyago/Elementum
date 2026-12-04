@@ -1,0 +1,78 @@
+{
+  "$variable": "MEASURES.day_ask",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "MEASURES.day_ask",
+    "type": "text.reading",
+    "name": "Day measure ask line (what the measure measures)",
+    "axis": "DAY_MEASURE",
+    "count": 5,
+    "shown_as": "DAY_MEASURE × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 0,
+    "missing": 5,
+    "status": "planned",
+    "ruling": "CBR-1 A",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
+    },
+    "notes": "CBR-1 A: 5 ask lines. No slot is built on the day condition pages. It has no page until one is.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "DAY_MEASURE",
+    "display": "DAY_MEASURE",
+    "name": "The five day measures",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "drive",
+      "mood",
+      "stamina",
+      "closeness",
+      "mind"
+    ]
+  },
+  "members": [
+    {
+      "member": "drive",
+      "name": "Drive",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mood",
+      "name": "Mood",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "stamina",
+      "name": "Stamina",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "closeness",
+      "name": "Intimacy",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mind",
+      "name": "Instinct vs Intellect",
+      "state": "missing: to be written"
+    }
+  ]
+}

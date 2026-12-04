@@ -1,6 +1,95 @@
 {
   "$variable": "function",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_PAIR.function",
+        "kind": "variable",
+        "id": "ELEMENT_PAIR.function",
+        "type": "text.reading",
+        "name": "What the energy is for (function definition and advice)",
+        "axis": "ELEMENT_PAIR",
+        "count": 25,
+        "shown_as": "ELEMENT·PAIR × 25",
+        "forms": 7,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 175,
+        "written": 175,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_PAIR/*.json",
+          "key": "candidates.function"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Seven lines a pair: the function name, and a definition and an advice line for grow, release and keep.",
+        "pages": [
+          "reading.energy",
+          "reading.energy.fn.open",
+          "reading.energy.fn.remedy"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.energy",
+            "field": "Function tile: teaser line",
+            "shown": "Function tile: teaser line - ELEMENT_PAIR.function - ELEMENT·PAIR × 25",
+            "type": "text.teaser",
+            "from": "free",
+            "when": "an energy to release that the chart holds enough of: the opening beat of its advice, \"Seek {Element}, the {Function} energy.\"",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.open",
+            "field": "Definition: lead sentence",
+            "shown": "Definition: lead sentence - ELEMENT_PAIR.function - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "when": "definition_catalyst, definition_friction or definition_balanced, by the role of the energy and the condition of the chart",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.open",
+            "field": "Definition: the rest",
+            "shown": "Definition: the rest - ELEMENT_PAIR.function - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the second sentence of the pair's definition, and the whole text on a Balanced chart or when two gods share the energy",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.remedy",
+            "field": "Remedy door: the energy to seek",
+            "shown": "Remedy door: the energy to seek - ELEMENT_PAIR.function - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.fn.remedy",
+            "field": "Advice",
+            "shown": "Advice - ELEMENT_PAIR.function - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      },
+      {
+        "station_key": "FUNCTION_METRICS.function",
+        "kind": "key",
+        "id": "FUNCTION_METRICS.function",
+        "status": "key",
+        "axis": "FAMILY",
+        "steers": "the function a measure file belongs to"
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_PAIR": [
       {

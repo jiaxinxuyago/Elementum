@@ -1,0 +1,94 @@
+{
+  "$variable": "tpl_almanac · PUSH · punish",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · PUSH · punish",
+    "type": "text.template",
+    "name": "Push line, a punish day",
+    "axis": "GATE",
+    "count": 4,
+    "shown_as": "GATE × 4",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "surface": "push",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"PUSH · punish.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "GATE",
+    "display": "GATE",
+    "name": "The four gates (life chapters)",
+    "kind": "primitive",
+    "count": 4,
+    "members": [
+      "year",
+      "month",
+      "day",
+      "hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "year",
+      "name": "Year Gate · The Early Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · punish.year",
+          "text": "An old family argument resurfaces today. Read your day."
+        }
+      ]
+    },
+    {
+      "member": "month",
+      "name": "Month Gate · The Rising Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · punish.month",
+          "text": "The same complaint at work returns today. Read your day."
+        }
+      ]
+    },
+    {
+      "member": "day",
+      "name": "Day Gate · The Home Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · punish.day",
+          "text": "An old friction at home returns today. Read your day."
+        }
+      ]
+    },
+    {
+      "member": "hour",
+      "name": "Hour Gate · The Late Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · punish.hour",
+          "text": "An old sticking point with someone younger returns. Read your day."
+        }
+      ]
+    }
+  ]
+}

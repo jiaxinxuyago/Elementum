@@ -1,0 +1,160 @@
+{
+  "$variable": "tpl_depth · TEMPLATED · structure_rule",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · TEMPLATED · structure_rule",
+    "type": "text.template",
+    "name": "Why this structure (the rule that named it)",
+    "axis": "STRUCTURE_RULE",
+    "count": 9,
+    "shown_as": "STRUCTURE_RULE × 9",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 9,
+    "written": 9,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · structure_rule.jie\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STRUCTURE_RULE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "STRUCTURE_RULE: A computed outcome of the structure rule."
+    },
+    "notes": "",
+    "pages": [
+      "guidance.blueprint.structure"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Why this structure",
+      "shown": "Why this structure - tpl_depth · TEMPLATED · structure_rule - STRUCTURE_RULE × 9",
+      "type": "text.template",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STRUCTURE_RULE",
+    "display": "STRUCTURE_RULE",
+    "name": "The rule that named the structure",
+    "kind": "computed",
+    "count": 9,
+    "members": [
+      "jie",
+      "lu",
+      "main",
+      "middle",
+      "none",
+      "own",
+      "passed",
+      "ren",
+      "residual"
+    ]
+  },
+  "members": [
+    {
+      "member": "jie",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.jie",
+          "text": "Your strongest seat holds a rival of your own element. Your chart is built around what you win against your equals, and you answer first to the contest."
+        }
+      ]
+    },
+    {
+      "member": "lu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.lu",
+          "text": "Your strongest seat holds your own element at full strength. Your chart is built around what you make of yourself, and you answer first to your own effort."
+        }
+      ]
+    },
+    {
+      "member": "main",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.main",
+          "text": "The {god} who holds your strongest seat also shows on {count} of your stems. That makes it the organising force of your life, and you answer to it before anything else."
+        }
+      ]
+    },
+    {
+      "member": "middle",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.middle",
+          "text": "The {element} held midway down your strongest seat shows on {count} of your stems. That gives the {god} the lead in your life, and you answer to it more than to the {holder} who holds the seat."
+        }
+      ]
+    },
+    {
+      "member": "none",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.none",
+          "text": "Nothing hidden in your strongest seat shows on your stems. The {god} who holds it is the organising force of your life, and you answer to it first."
+        }
+      ]
+    },
+    {
+      "member": "own",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.own",
+          "text": "Your strongest seat holds your own element, and nothing else inside it shows on your stems. Your chart is built around what you make of yourself, and you answer first to your own effort."
+        }
+      ]
+    },
+    {
+      "member": "passed",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.passed",
+          "text": "Only your own element shows from your strongest seat, and an equal cannot lead your chart. The {god} who holds the seat leads it instead, and you answer to it first."
+        }
+      ]
+    },
+    {
+      "member": "ren",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.ren",
+          "text": "Your strongest seat holds your own element at its sharpest. Your chart is built around your own will, and you answer first to what you decide."
+        }
+      ]
+    },
+    {
+      "member": "residual",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · structure_rule.residual",
+          "text": "A trace of {element} deep in your strongest seat shows on {count} of your stems. That makes the {god} the organising force of your life, and you answer to it more than to the {holder} who holds the seat."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "$variable": "tpl_domains · domain_waiting",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_domains · domain_waiting",
+    "type": "text.reading",
+    "name": "Part of life still waiting",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8 (7 to write)",
+    "to_write": 7,
+    "to_write_note": "Left out: Love. Seven are written.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 7,
+    "units_reason": "Units 7, not 8: seven parts of life are written.",
+    "written": 7,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.domain_waiting"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+    },
+    "notes": "Units 7, not 8: seven parts of life are written. To write: 7 of 8. Left out: Love. Seven are written.",
+    "pages": [
+      "guidance.domain.how"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.how",
+      "field": "How you are: recognition",
+      "shown": "How you are: recognition - tpl_domains · domain_waiting - DOMAIN × 8 (7 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "its seats all lie in chapters still ahead",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_waiting.Career",
+          "text": "Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time."
+        }
+      ]
+    },
+    {
+      "member": "Wealth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_waiting.Wealth",
+          "text": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course."
+        }
+      ]
+    },
+    {
+      "member": "Love",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "Family",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_waiting.Family",
+          "text": "The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others."
+        }
+      ]
+    },
+    {
+      "member": "Social",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_waiting.Social",
+          "text": "Your friendships get their own character later in life, and for now each decade sets the course. You make friends by the decade, adding to your circle as each one turns."
+        }
+      ]
+    },
+    {
+      "member": "Health",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_waiting.Health",
+          "text": "Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time."
+        }
+      ]
+    },
+    {
+      "member": "Mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_waiting.Mind",
+          "text": "Your mind has its own character still to come, and for now each decade sets what you think about. You follow the questions your present years raise, one subject at a time."
+        }
+      ]
+    },
+    {
+      "member": "Growth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_waiting.Growth",
+          "text": "Your growth meets its own character later, and for now each decade sets the pace. You grow in step with the years you are in, changing when they ask it of you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "$variable": "code.positions.GATES",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.positions.GATES",
+    "type": "text.vocab",
+    "name": "Name of a gate, of its chapter, and its part of life",
+    "axis": "GATE",
+    "count": 4,
+    "shown_as": "GATE × 4",
+    "forms": 4,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 16,
+    "written": 16,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "content/positions.js",
+      "key": "GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js",
+      "also": [
+        "components/journey/DepthViews.jsx:26 (the short chapter word)",
+        "components/journey/GuidanceHub.jsx:47 (the short chapter word)",
+        "components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span)",
+        "components/reading/domainsResolve.js:43 GATE_SPAN (the age span)",
+        "components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span)",
+        "components/reading/chaptersResolve.js:26 (the chapter name)",
+        "components/reading/depthResolve.js:34 (the chapter name)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files.",
+    "pages": [
+      "guidance.blueprint.pairings",
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.open",
+      "guidance.chapters.sections",
+      "guidance.chapters.years",
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.open",
+      "guidance.domain.seats",
+      "guidance.domains",
+      "guidance.hub",
+      "guidance.stars.guests",
+      "almanac.day.sits.work.land",
+      "almanac.month.sits.work.land",
+      "almanac.year.zodiac.months",
+      "profile.chart"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.pairings",
+      "field": "Bond: label",
+      "shown": "Bond: label - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Chapter name and age span (running head)",
+      "shown": "Chapter name and age span (running head) - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the age span of the chapter",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter name",
+      "shown": "Chapter name - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter age span and status",
+      "shown": "Chapter age span and status - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the age span of the chapter",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Chapter name and age span (running head)",
+      "shown": "Chapter name and age span (running head) - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the age span of the chapter",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: landing label",
+      "shown": "Year card: landing label - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "when": "the gate name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Chapter name",
+      "shown": "Chapter name - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Chapter age span and status",
+      "shown": "Chapter age span and status - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the age span of the chapter",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Claim headline",
+      "shown": "Claim headline - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "the chapter name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Chapter name and age span (running head)",
+      "shown": "Chapter name and age span (running head) - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "the age span of the chapter",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Chapter name and age span (running head)",
+      "shown": "Chapter name and age span (running head) - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "the age span of the chapter",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: landing label",
+      "shown": "Year card: landing label - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "the gate name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Seat: name",
+      "shown": "Seat: name - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "two seats in one gate: the gate name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Seat: chapter, ages and tense",
+      "shown": "Seat: chapter, ages and tense - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "the chapter name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Seat list: name",
+      "shown": "Seat list: name - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "two seats in one gate: the gate name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Seat list: chapter, ages and tense",
+      "shown": "Seat list: chapter, ages and tense - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the chapter name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Intro: how many seats rule it and where",
+      "shown": "Intro: how many seats rule it and where - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the chapter names",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Seat: name",
+      "shown": "Seat: name - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "two seats in one gate: the gate name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Seat: chapter, ages and tense",
+      "shown": "Seat: chapter, ages and tense - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "the chapter name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Next card: headline of Your life chapters",
+      "shown": "Next card: headline of Your life chapters - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the chapter name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Life Chapters scene: the chapter you are in",
+      "shown": "Life Chapters scene: the chapter you are in - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Scene headline",
+      "shown": "Scene headline - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "Life Chapters: the chapter name",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.stars.guests",
+      "field": "Guest: where it sits or when it comes",
+      "shown": "Guest: where it sits or when it comes - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "the gate and chapter names",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.stars.guests",
+      "field": "Guest reading: gate label",
+      "shown": "Guest reading: gate label - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "the gate and chapter names",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing clause",
+      "shown": "Landing clause - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots: the gate name and what the gate stands for",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing clause",
+      "shown": "Landing clause - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots: the gate name and what the gate stands for",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "What lies ahead: line",
+      "shown": "What lies ahead: line - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "profile.chart",
+      "field": "Seat row: seat name",
+      "shown": "Seat row: seat name - code.positions.GATES - GATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "the gate name the code joins in",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "GATE",
+    "display": "GATE",
+    "name": "The four gates (life chapters)",
+    "kind": "primitive",
+    "count": 4,
+    "members": [
+      "year",
+      "month",
+      "day",
+      "hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "year",
+      "name": "Year Gate · The Early Chapter",
+      "state": "written"
+    },
+    {
+      "member": "month",
+      "name": "Month Gate · The Rising Chapter",
+      "state": "written"
+    },
+    {
+      "member": "day",
+      "name": "Day Gate · The Home Chapter",
+      "state": "written"
+    },
+    {
+      "member": "hour",
+      "name": "Hour Gate · The Late Chapter",
+      "state": "written"
+    }
+  ]
+}

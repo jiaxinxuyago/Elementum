@@ -4,6 +4,19 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `POSITION.shadow_line` | obsolete: written_no_page (NO_DOOR). Row `POSITION.shadow_line` of `datamap/obsolete.json` | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## POSITION (×70)
 
 | Archetype | Key | Value |

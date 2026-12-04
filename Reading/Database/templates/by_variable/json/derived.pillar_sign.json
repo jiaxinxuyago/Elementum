@@ -1,0 +1,360 @@
+{
+  "$variable": "derived.pillar_sign",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.pillar_sign",
+    "type": "derived",
+    "name": "The sign of a pillar, of the chart or of a date (its stem and branch)",
+    "axis": "JIAZI",
+    "count": 60,
+    "shown_as": "JIAZI × 60",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "engine",
+      "path": "engine/almanac/index.js",
+      "key": "periodOf"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "One of the sixty stem and branch signs. Worked out, never written.",
+    "pages": [
+      "almanac.day.cond.why.1"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.cond.why.1",
+      "field": "Eyebrow: the sign of the day",
+      "shown": "Eyebrow: the sign of the day - derived.pillar_sign - JIAZI × 60",
+      "type": "derived",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "JIAZI",
+    "display": "JIAZI",
+    "name": "The sixty signs",
+    "kind": "calendar",
+    "count": 60,
+    "members": [
+      "甲子",
+      "乙丑",
+      "丙寅",
+      "丁卯",
+      "戊辰",
+      "己巳",
+      "庚午",
+      "辛未",
+      "壬申",
+      "癸酉",
+      "甲戌",
+      "乙亥",
+      "丙子",
+      "丁丑",
+      "戊寅",
+      "己卯",
+      "庚辰",
+      "辛巳",
+      "壬午",
+      "癸未",
+      "甲申",
+      "乙酉",
+      "丙戌",
+      "丁亥",
+      "戊子",
+      "己丑",
+      "庚寅",
+      "辛卯",
+      "壬辰",
+      "癸巳",
+      "甲午",
+      "乙未",
+      "丙申",
+      "丁酉",
+      "戊戌",
+      "己亥",
+      "庚子",
+      "辛丑",
+      "壬寅",
+      "癸卯",
+      "甲辰",
+      "乙巳",
+      "丙午",
+      "丁未",
+      "戊申",
+      "己酉",
+      "庚戌",
+      "辛亥",
+      "壬子",
+      "癸丑",
+      "甲寅",
+      "乙卯",
+      "丙辰",
+      "丁巳",
+      "戊午",
+      "己未",
+      "庚申",
+      "辛酉",
+      "壬戌",
+      "癸亥"
+    ]
+  },
+  "members": [
+    {
+      "member": "甲子",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "乙丑",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丙寅",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丁卯",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "戊辰",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "己巳",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "庚午",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "辛未",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "壬申",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "癸酉",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "甲戌",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "乙亥",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丙子",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丁丑",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "戊寅",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "己卯",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "庚辰",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "辛巳",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "壬午",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "癸未",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "甲申",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "乙酉",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丙戌",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丁亥",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "戊子",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "己丑",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "庚寅",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "辛卯",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "壬辰",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "癸巳",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "甲午",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "乙未",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丙申",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丁酉",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "戊戌",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "己亥",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "庚子",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "辛丑",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "壬寅",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "癸卯",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "甲辰",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "乙巳",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丙午",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丁未",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "戊申",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "己酉",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "庚戌",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "辛亥",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "壬子",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "癸丑",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "甲寅",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "乙卯",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丙辰",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "丁巳",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "戊午",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "己未",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "庚申",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "辛酉",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "壬戌",
+      "state": "worked out from the chart, never written"
+    },
+    {
+      "member": "癸亥",
+      "state": "worked out from the chart, never written"
+    }
+  ]
+}

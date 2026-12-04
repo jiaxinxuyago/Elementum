@@ -1,0 +1,92 @@
+{
+  "$variable": "code.BlueprintFigures.TIE_ZH",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.BlueprintFigures.TIE_ZH",
+    "type": "text.vocab",
+    "name": "Sign of a tie on the gates figure (合, 冲, 刑, 害)",
+    "axis": "BOND",
+    "count": 6,
+    "shown_as": "BOND × 6",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "units_reason": "4 signs over 6 kinds: bind and frame share 合, punish and selfpunish share 刑.",
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/BlueprintFigures.jsx",
+      "key": "TIE_ZH"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "BOND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "Six kinds, four signs.",
+    "pages": [
+      "guidance.blueprint.pairings"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.pairings",
+      "field": "Ties figure: sign of each tie",
+      "shown": "Ties figure: sign of each tie - code.BlueprintFigures.TIE_ZH - BOND × 6",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "BOND",
+    "display": "BOND",
+    "name": "The bonds between branches",
+    "kind": "primitive",
+    "count": 6,
+    "members": [
+      "bind",
+      "clash",
+      "punish",
+      "harm",
+      "frame",
+      "selfpunish"
+    ]
+  },
+  "members": [
+    {
+      "member": "bind",
+      "state": "written"
+    },
+    {
+      "member": "clash",
+      "state": "written"
+    },
+    {
+      "member": "punish",
+      "state": "written"
+    },
+    {
+      "member": "harm",
+      "state": "written"
+    },
+    {
+      "member": "frame",
+      "state": "written"
+    },
+    {
+      "member": "selfpunish",
+      "state": "written"
+    }
+  ]
+}

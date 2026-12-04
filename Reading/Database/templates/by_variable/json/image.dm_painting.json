@@ -1,0 +1,176 @@
+{
+  "$variable": "image.dm_painting",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.dm_painting",
+    "type": "image",
+    "name": "Day Master painting (three a Day Master)",
+    "axis": "STEM",
+    "count": 10,
+    "shown_as": "STEM × 10",
+    "forms": 3,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 30,
+    "written": 30,
+    "missing": 0,
+    "status": "live",
+    "fallback": "dev marker ArtTodo, else nothing",
+    "files_on_disk": 30,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/stems/dm/{py}-d{1,2,3}.png",
+      "key": "dmArt(stem, n) · journey/inkArt.jsx"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "",
+    "pages": [
+      "revelation.story.cond",
+      "revelation.story.who",
+      "reading.daymaster.claims",
+      "reading.daymaster.edge",
+      "reading.daymaster.sign",
+      "reading.dm.who",
+      "guidance.blueprint.open",
+      "guidance.hub"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.cond",
+      "field": "Day Master painting behind the card",
+      "shown": "Day Master painting behind the card - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "revelation.story.who",
+      "field": "Day Master painting behind the card",
+      "shown": "Day Master painting behind the card - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.claims",
+      "field": "Nature painting",
+      "shown": "Nature painting - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.edge",
+      "field": "Edge painting",
+      "shown": "Edge painting - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.sign",
+      "field": "Sign painting",
+      "shown": "Sign painting - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.dm.who",
+      "field": "Day Master painting",
+      "shown": "Day Master painting - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.open",
+      "field": "Opening painting",
+      "shown": "Opening painting - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Scene painting",
+      "shown": "Scene painting - image.dm_painting - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "when": "Blueprint: the Day Master's first painting",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "STEM",
+    "display": "STEM",
+    "name": "The ten Day Masters",
+    "kind": "primitive",
+    "count": 10,
+    "members": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ]
+  },
+  "members": [
+    {
+      "member": "甲",
+      "state": "painted"
+    },
+    {
+      "member": "乙",
+      "state": "painted"
+    },
+    {
+      "member": "丙",
+      "state": "painted"
+    },
+    {
+      "member": "丁",
+      "state": "painted"
+    },
+    {
+      "member": "戊",
+      "state": "painted"
+    },
+    {
+      "member": "己",
+      "state": "painted"
+    },
+    {
+      "member": "庚",
+      "state": "painted"
+    },
+    {
+      "member": "辛",
+      "state": "painted"
+    },
+    {
+      "member": "壬",
+      "state": "painted"
+    },
+    {
+      "member": "癸",
+      "state": "painted"
+    }
+  ]
+}

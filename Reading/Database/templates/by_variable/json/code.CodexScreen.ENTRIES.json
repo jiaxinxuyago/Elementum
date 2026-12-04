@@ -1,0 +1,173 @@
+{
+  "$variable": "code.CodexScreen.ENTRIES",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.CodexScreen.ENTRIES",
+    "type": "text.reading",
+    "name": "Codex entry (title, sign, body)",
+    "axis": "CODEX_ENTRY",
+    "count": 8,
+    "shown_as": "CODEX_ENTRY × 8",
+    "forms": 5,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 40,
+    "written": 40,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/CodexScreen.jsx",
+      "key": "ENTRIES"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Eight teaching entries, each with a title, a Chinese sign and a body. Fixed text: the Five Elements entry lists the five elements. Five parts an entry: title, sign, definition and two paragraphs (components/dashboard/CodexScreen.jsx:29 to 127). The line In your chart is the variable code.CodexScreen.ref.",
+    "pages": [
+      "codex.entry",
+      "codex.hub"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "codex.entry",
+      "field": "Entry title and sign",
+      "shown": "Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+      "type": "text.reading",
+      "from": "free",
+      "all_shown": true,
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.entry",
+      "field": "Entry definition",
+      "shown": "Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.entry",
+      "field": "Entry explanation",
+      "shown": "Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+      "type": "text.reading",
+      "from": "free",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.hub",
+      "field": "Entry title and sign",
+      "shown": "Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+      "type": "text.reading",
+      "from": "free",
+      "all_shown": true,
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.hub",
+      "field": "Entry definition",
+      "shown": "Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.hub",
+      "field": "Entry explanation",
+      "shown": "Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+      "type": "text.reading",
+      "from": "free",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "CODEX_ENTRY",
+    "display": "CODEX_ENTRY",
+    "name": "The entries of the Codex",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "What is BaZi?",
+      "Day Master",
+      "The Five Elements",
+      "The Council",
+      "Life Chapters",
+      "Clashes & Combinations",
+      "Void & Empty Branch",
+      "Yin / Yang Polarity"
+    ]
+  },
+  "members": [
+    {
+      "member": "What is BaZi?",
+      "state": "written"
+    },
+    {
+      "member": "Day Master",
+      "state": "written"
+    },
+    {
+      "member": "The Five Elements",
+      "state": "written"
+    },
+    {
+      "member": "The Council",
+      "state": "written"
+    },
+    {
+      "member": "Life Chapters",
+      "state": "written"
+    },
+    {
+      "member": "Clashes & Combinations",
+      "state": "written"
+    },
+    {
+      "member": "Void & Empty Branch",
+      "state": "written"
+    },
+    {
+      "member": "Yin / Yang Polarity",
+      "state": "written"
+    }
+  ]
+}

@@ -4,6 +4,30 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `CONDITION.defline` | `CONDITION.defline` | text.reading | CONDITION × 3 | 1 | 1 | 3 | 3 | 0 | live | AXIS_CHANGED |
+
+Fields that draw `CONDITION.defline`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.wordsheet`: Body: the condition word - CONDITION.defline - CONDITION × 3 (text.reading, from free)
+
+Note: The folder also holds the two remedy definition lines under the same key. They are the variable REMEDY.defline (ruling 2).
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `POSITION.defline` | obsolete: written_no_page (NO_DOOR). Row `POSITION.defline` of `datamap/obsolete.json` | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1138 and :1549, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1) |
+| `CONDITION.defline` | obsolete: written_no_page (NO_DOOR). Row `REMEDY.defline` of `datamap/obsolete.json` | Written, and no code reads it. journeyData.js:127 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail. |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## POSITION (×70)
 
 | Archetype | Key | Value |

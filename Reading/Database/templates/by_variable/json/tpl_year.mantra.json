@@ -1,0 +1,239 @@
+{
+  "$variable": "tpl_year · mantra",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · mantra",
+    "type": "text.reading",
+    "name": "Year mantra",
+    "axis": "FAMILY_ENERGY_STATE",
+    "count": 17,
+    "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+    "per": "JIAZI",
+    "per_count": 60,
+    "per_written": 2,
+    "per_signs_written": [
+      "丙午",
+      "丁未"
+    ],
+    "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 17,
+    "written": 34,
+    "written_unreachable": 4,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"mantra.丁未.action.even\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "Written for 丙午 and 丁未, as tpl_year · feel.",
+    "pages": [
+      "almanac.year.energy.portrait"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.portrait",
+      "field": "Line to keep",
+      "shown": "Line to keep - tpl_year · mantra - FAMILY·ENERGY_STATE × 17, each year sign",
+      "type": "text.reading",
+      "from": "free",
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_ENERGY_STATE",
+    "display": "FAMILY·ENERGY_STATE",
+    "name": "Function by the state of its energy",
+    "kind": "computed",
+    "count": 17,
+    "members": [
+      "body.core_over",
+      "body.core_under",
+      "body.core_even",
+      "mind.grow",
+      "mind.need",
+      "mind.heavy",
+      "expression.grow",
+      "expression.need",
+      "expression.heavy",
+      "expression.even",
+      "action.grow",
+      "action.need",
+      "action.heavy",
+      "action.even",
+      "order.grow",
+      "order.need",
+      "order.heavy"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "mantra.丁未.action.even",
+      "text": "Enough is on the table. Sit down to it."
+    },
+    {
+      "key": "mantra.丁未.action.grow",
+      "text": "Climb slowly. Every step this year pays you."
+    },
+    {
+      "key": "mantra.丁未.action.heavy",
+      "text": "You do not have to want everything. Choose two."
+    },
+    {
+      "key": "mantra.丁未.action.need",
+      "text": "A small chance is in your hands. Tend it daily."
+    },
+    {
+      "key": "mantra.丁未.body.core_even",
+      "text": "Trust your own flame. Keep the door open."
+    },
+    {
+      "key": "mantra.丁未.body.core_over",
+      "text": "Share the hill. You keep more by yielding once."
+    },
+    {
+      "key": "mantra.丁未.body.core_under",
+      "text": "Your own kind is near. Warm yourself and stand."
+    },
+    {
+      "key": "mantra.丁未.expression.even",
+      "text": "Say it plainly. Make it slowly."
+    },
+    {
+      "key": "mantra.丁未.expression.grow",
+      "text": "Make something small each day. It feeds you."
+    },
+    {
+      "key": "mantra.丁未.expression.heavy",
+      "text": "Bank the embers. You have said enough for today."
+    },
+    {
+      "key": "mantra.丁未.expression.need",
+      "text": "Light one candle and let someone see it."
+    },
+    {
+      "key": "mantra.丁未.mind.even",
+      "text": "Rest when tired. Think when the house is still."
+    },
+    {
+      "key": "mantra.丁未.mind.grow",
+      "text": "Read by the lamp. What you learn stays."
+    },
+    {
+      "key": "mantra.丁未.mind.heavy",
+      "text": "Enough thinking. Stand up and open the door."
+    },
+    {
+      "key": "mantra.丁未.mind.need",
+      "text": "Let yourself be looked after. You have earned the chair."
+    },
+    {
+      "key": "mantra.丁未.order.even",
+      "text": "Keep the small promise. It keeps you."
+    },
+    {
+      "key": "mantra.丁未.order.grow",
+      "text": "Take the keys. You carry this well."
+    },
+    {
+      "key": "mantra.丁未.order.heavy",
+      "text": "Put one thing down tonight. The fire still burns."
+    },
+    {
+      "key": "mantra.丁未.order.need",
+      "text": "Someone is counting on you now. Let it steady you."
+    },
+    {
+      "key": "mantra.丙午.action.even",
+      "text": "Steady work, steady reward. Trust the plain rhythm of it."
+    },
+    {
+      "key": "mantra.丙午.action.grow",
+      "text": "Your effort pays this year. Spend it gladly."
+    },
+    {
+      "key": "mantra.丙午.action.heavy",
+      "text": "You do not have to catch everything. Choose what is yours."
+    },
+    {
+      "key": "mantra.丙午.action.need",
+      "text": "Reach for it. The year is holding something out to you."
+    },
+    {
+      "key": "mantra.丙午.body.core_even",
+      "text": "Be all of who you are. Share the fire with others."
+    },
+    {
+      "key": "mantra.丙午.body.core_over",
+      "text": "Burn slower. You have nothing left to prove this year."
+    },
+    {
+      "key": "mantra.丙午.body.core_under",
+      "text": "You are coming back to yourself. Others are coming with you."
+    },
+    {
+      "key": "mantra.丙午.expression.even",
+      "text": "Enjoy what your hands make. Let that be reason enough."
+    },
+    {
+      "key": "mantra.丙午.expression.grow",
+      "text": "Make it and show it. The year loves what you bring."
+    },
+    {
+      "key": "mantra.丙午.expression.heavy",
+      "text": "Leave some things unsaid. Silence is rest for you this year."
+    },
+    {
+      "key": "mantra.丙午.expression.need",
+      "text": "Say it out loud. Your voice has waited long enough."
+    },
+    {
+      "key": "mantra.丙午.mind.even",
+      "text": "Rest when you are tired. Learn when you are curious."
+    },
+    {
+      "key": "mantra.丙午.mind.grow",
+      "text": "Learn it slowly. This year teaches you well."
+    },
+    {
+      "key": "mantra.丙午.mind.heavy",
+      "text": "Close the book. Get up and do one small thing."
+    },
+    {
+      "key": "mantra.丙午.mind.need",
+      "text": "Let yourself be looked after. You have gone without it too long."
+    },
+    {
+      "key": "mantra.丙午.order.even",
+      "text": "Keep your word and keep your pace. The rest follows."
+    },
+    {
+      "key": "mantra.丙午.order.grow",
+      "text": "Step up. The weight of this year fits your hands."
+    },
+    {
+      "key": "mantra.丙午.order.heavy",
+      "text": "You have carried enough. Put one thing down today."
+    },
+    {
+      "key": "mantra.丙午.order.need",
+      "text": "Someone is counting on you now. Stand where they can see you."
+    }
+  ]
+}

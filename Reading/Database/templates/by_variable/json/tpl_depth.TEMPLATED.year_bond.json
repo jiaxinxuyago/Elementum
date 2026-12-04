@@ -1,0 +1,97 @@
+{
+  "$variable": "tpl_depth · TEMPLATED · year_bond",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · TEMPLATED · year_bond",
+    "type": "text.reading",
+    "name": "Year landing line (Blueprint copy)",
+    "axis": "EVENT_KIND_GATE",
+    "count": 24,
+    "shown_as": "EVENT_KIND·GATE × 24",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 6,
+    "units_reason": "Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24.",
+    "written": 6,
+    "missing": 0,
+    "status": "dormant",
+    "waits_behind": "tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · year_bond.bind.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
+    },
+    "notes": "reader_exists_not_drawn: almanacResolve.js landing reads it only where Life Chapters has no line for the landing, and Life Chapters has all 24. main and young runs: 0 of 51,000 year pages drew it. Units 6: three kinds on two gates are written. Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "kind": "computed",
+    "count": 24,
+    "members": [
+      "clash_year",
+      "clash_month",
+      "clash_day",
+      "clash_hour",
+      "punish_year",
+      "punish_month",
+      "punish_day",
+      "punish_hour",
+      "harm_year",
+      "harm_month",
+      "harm_day",
+      "harm_hour",
+      "bind_year",
+      "bind_month",
+      "bind_day",
+      "bind_hour",
+      "frame_year",
+      "frame_month",
+      "frame_day",
+      "frame_hour",
+      "repeat_year",
+      "repeat_month",
+      "repeat_day",
+      "repeat_hour"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "TEMPLATED tpl_depth · year_bond.bind.day",
+      "text": "You draw a partner or a household closer this year, and the life you share takes on a firmer shape."
+    },
+    {
+      "key": "TEMPLATED tpl_depth · year_bond.bind.month",
+      "text": "You tie yourself to a workplace or a team this year more firmly than before, by contract or by loyalty."
+    },
+    {
+      "key": "TEMPLATED tpl_depth · year_bond.clash.day",
+      "text": "You change something at home this year, an address or the way you share your life with a partner."
+    },
+    {
+      "key": "TEMPLATED tpl_depth · year_bond.clash.month",
+      "text": "You leave a role or a team you have outgrown this year, by your own choice or by theirs."
+    },
+    {
+      "key": "TEMPLATED tpl_depth · year_bond.frame.day",
+      "text": "You make a decision about home or partnership this year that you have been circling for a while."
+    },
+    {
+      "key": "TEMPLATED tpl_depth · year_bond.frame.month",
+      "text": "You gather people and momentum around one idea at work this year, and it carries further than you planned."
+    }
+  ]
+}

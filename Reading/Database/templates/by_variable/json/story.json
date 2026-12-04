@@ -1,6 +1,51 @@
 {
   "$variable": "story",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_PAIR.story",
+        "kind": "variable",
+        "id": "ELEMENT_PAIR.story",
+        "type": "text.reading",
+        "name": "Energy story",
+        "axis": "ELEMENT_PAIR",
+        "count": 25,
+        "shown_as": "ELEMENT·PAIR × 25",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 25,
+        "written": 25,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_PAIR/*.json",
+          "key": "candidates.story"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "The yang Day Master's wording. The yin one reads ELEMENT_PAIR.story_yin.",
+        "pages": [
+          "reading.dm.core"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.dm.core",
+            "field": "Core energy: nature and story",
+            "shown": "Core energy: nature and story - ELEMENT_PAIR.story - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the second sentence, a yang Day Master",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_PAIR": [
       {

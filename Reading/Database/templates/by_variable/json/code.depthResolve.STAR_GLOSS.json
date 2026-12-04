@@ -1,0 +1,143 @@
+{
+  "$variable": "code.depthResolve.STAR_GLOSS",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.depthResolve.STAR_GLOSS",
+    "type": "text.vocab",
+    "name": "Short gloss of a star, used in draft lines",
+    "axis": "STAR",
+    "count": 19,
+    "shown_as": "STAR × 19",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 19,
+    "written": 19,
+    "missing": 0,
+    "status": "dormant",
+    "waits_behind": "tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "STAR_GLOSS (line 44)"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)."
+    },
+    "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "kind": "primitive",
+    "count": 19,
+    "members": [
+      "tianyi",
+      "wenchang",
+      "tiande",
+      "yuede",
+      "lu",
+      "jinyu",
+      "jiangxing",
+      "hongluan",
+      "tianxi",
+      "huagai",
+      "yima",
+      "taohua",
+      "yangren",
+      "jiesha",
+      "wangshen",
+      "guchen",
+      "guasu",
+      "kuigang",
+      "kongwang"
+    ]
+  },
+  "members": [
+    {
+      "member": "tianyi",
+      "state": "written"
+    },
+    {
+      "member": "wenchang",
+      "state": "written"
+    },
+    {
+      "member": "tiande",
+      "state": "written"
+    },
+    {
+      "member": "yuede",
+      "state": "written"
+    },
+    {
+      "member": "lu",
+      "state": "written"
+    },
+    {
+      "member": "jinyu",
+      "state": "written"
+    },
+    {
+      "member": "jiangxing",
+      "state": "written"
+    },
+    {
+      "member": "hongluan",
+      "state": "written"
+    },
+    {
+      "member": "tianxi",
+      "state": "written"
+    },
+    {
+      "member": "huagai",
+      "state": "written"
+    },
+    {
+      "member": "yima",
+      "state": "written"
+    },
+    {
+      "member": "taohua",
+      "state": "written"
+    },
+    {
+      "member": "yangren",
+      "state": "written"
+    },
+    {
+      "member": "jiesha",
+      "state": "written"
+    },
+    {
+      "member": "wangshen",
+      "state": "written"
+    },
+    {
+      "member": "guchen",
+      "state": "written"
+    },
+    {
+      "member": "guasu",
+      "state": "written"
+    },
+    {
+      "member": "kuigang",
+      "state": "written"
+    },
+    {
+      "member": "kongwang",
+      "state": "written"
+    }
+  ]
+}

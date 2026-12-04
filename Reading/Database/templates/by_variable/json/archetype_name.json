@@ -1,6 +1,449 @@
 {
   "$variable": "archetype_name",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.archetype_name",
+        "kind": "variable",
+        "id": "STEM.archetype_name",
+        "type": "text.vocab",
+        "name": "Day Master archetype name",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 10,
+        "written": 10,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.archetype_name",
+          "also": [
+            "components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads)",
+            "components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads)"
+          ]
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Two code copies of the ten names exist. A name changed in the station does not reach the welcome screen or the upgrade welcome.",
+        "pages": [
+          "firstrun.welcome",
+          "revelation.naming",
+          "revelation.story.model",
+          "revelation.story.rx",
+          "revelation.story.who",
+          "reading.catalogue",
+          "reading.daymaster.head",
+          "reading.daymaster.type",
+          "reading.dm.condition",
+          "reading.dm.core",
+          "reading.dm.energies",
+          "reading.dm.run",
+          "reading.dm.who",
+          "reading.energy",
+          "reading.energy.own.nature",
+          "reading.share",
+          "reading.sheet",
+          "guidance.hub",
+          "guidance.mentor",
+          "compat.add.current",
+          "compat.add.date",
+          "compat.add.gender",
+          "compat.add.hour",
+          "compat.add.hourwindow",
+          "compat.add.name",
+          "compat.door",
+          "compat.reveal",
+          "upgrade.welcome"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "firstrun.welcome",
+            "field": "Day Master name under the plate",
+            "shown": "Day Master name under the plate - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "all_shown": true,
+            "flags": []
+          },
+          {
+            "page": "revelation.naming",
+            "field": "Day Master name",
+            "shown": "Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "revelation.story.model",
+            "field": "Day Master name and stem sign",
+            "shown": "Day Master name and stem sign - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "revelation.story.rx",
+            "field": "Type name",
+            "shown": "Type name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "fills {Archetype}",
+            "flags": []
+          },
+          {
+            "page": "revelation.story.rx",
+            "field": "Circle line",
+            "shown": "Circle line - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {Fuel} and {Bond}, in the plural for {Fuel}",
+            "flags": []
+          },
+          {
+            "page": "revelation.story.who",
+            "field": "Day Master name kicker",
+            "shown": "Day Master name kicker - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "reading.catalogue",
+            "field": "Identity: Day Master name",
+            "shown": "Identity: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "reading.catalogue",
+            "field": "Circle tile: headline",
+            "shown": "Circle tile: headline - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {Fuel} in the plural, or {Bond}",
+            "flags": []
+          },
+          {
+            "page": "reading.catalogue",
+            "field": "Circle tile: names under the plates",
+            "shown": "Circle tile: names under the plates - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.head",
+            "field": "Day Master name",
+            "shown": "Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.type",
+            "field": "Type label",
+            "shown": "Type label - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "fills {Archetype}",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.type",
+            "field": "Circle line",
+            "shown": "Circle line - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {Fuel} in the plural",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.condition",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.core",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.core",
+            "field": "Eyebrow: Day Master name",
+            "shown": "Eyebrow: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.core",
+            "field": "Core energy: headline",
+            "shown": "Core energy: headline - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {the archetype}",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.energies",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.run",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.who",
+            "field": "Back row: Day Master name",
+            "shown": "Back row: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.who",
+            "field": "Day Master name",
+            "shown": "Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "reading.energy",
+            "field": "Energy tile: headline",
+            "shown": "Energy tile: headline - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {the archetype}",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.nature",
+            "field": "Nature card: headline",
+            "shown": "Nature card: headline - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {the archetype}",
+            "flags": []
+          },
+          {
+            "page": "reading.share",
+            "field": "Card: Day Master name",
+            "shown": "Card: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "reading.share",
+            "field": "Circle: names under the plates",
+            "shown": "Circle: names under the plates - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.sheet",
+            "field": "Sheet head: headline",
+            "shown": "Sheet head: headline - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "fills {the archetype}",
+            "flags": []
+          },
+          {
+            "page": "guidance.hub",
+            "field": "Day Master archetype name",
+            "shown": "Day Master archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "guidance.mentor",
+            "field": "Mentor context (sent to the model, never drawn)",
+            "shown": "Mentor context (sent to the model, never drawn) - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "the archetype name of the Day Master and of each pillar's stem",
+            "flags": []
+          },
+          {
+            "page": "compat.add.current",
+            "field": "Your seat: archetype name",
+            "shown": "Your seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.add.current",
+            "field": "Their seat: archetype name",
+            "shown": "Their seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "compat.add.date",
+            "field": "Your seat: archetype name",
+            "shown": "Your seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.add.gender",
+            "field": "Your seat: archetype name",
+            "shown": "Your seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.add.gender",
+            "field": "Their seat: archetype name",
+            "shown": "Their seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "compat.add.hour",
+            "field": "Your seat: archetype name",
+            "shown": "Your seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.add.hour",
+            "field": "Their seat: archetype name",
+            "shown": "Their seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "compat.add.hourwindow",
+            "field": "Your seat: archetype name",
+            "shown": "Your seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.add.hourwindow",
+            "field": "Their seat: archetype name",
+            "shown": "Their seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "compat.add.name",
+            "field": "Your seat: archetype name",
+            "shown": "Your seat: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.door",
+            "field": "Person tile: their archetype name",
+            "shown": "Person tile: their archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "compat.door",
+            "field": "Add tile: who the reader's chart looks for",
+            "shown": "Add tile: who the reader's chart looks for - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "slots {Fuel} and {Bond}",
+            "flags": []
+          },
+          {
+            "page": "compat.door",
+            "field": "Circle seats: the archetype names",
+            "shown": "Circle seats: the archetype names - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.reveal",
+            "field": "You: archetype name",
+            "shown": "You: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          },
+          {
+            "page": "compat.reveal",
+            "field": "Them: archetype name",
+            "shown": "Them: archetype name - STEM.archetype_name - STEM × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "upgrade.welcome",
+            "field": "Welcome line: Day Master name",
+            "shown": "Welcome line: Day Master name - STEM.archetype_name - STEM × 10",
+            "type": "text.template",
+            "from": "free",
+            "singleton": true,
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

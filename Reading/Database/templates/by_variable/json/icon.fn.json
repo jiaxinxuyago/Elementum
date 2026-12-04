@@ -1,0 +1,226 @@
+{
+  "$variable": "icon.fn",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.fn",
+    "type": "icon",
+    "name": "Function mark",
+    "axis": "FAMILY",
+    "count": 5,
+    "shown_as": "FAMILY × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "the function (ten-god family) of the energy",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "fn-action, fn-body, fn-expression, fn-mind, fn-order"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+    },
+    "notes": "",
+    "pages": [
+      "reading.dm.energies",
+      "reading.dm.run",
+      "reading.energy",
+      "reading.energy.fn.keywords",
+      "reading.energy.fn.measures",
+      "reading.energy.fn.open",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where",
+      "reading.energy.own.why",
+      "reading.sheet",
+      "guidance.chapters.chapter",
+      "almanac.day.sits.work.energy",
+      "almanac.month.sits.work.energy"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.energies",
+      "field": "Heading: function marks",
+      "shown": "Heading: function marks - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.energies",
+      "field": "Energy row: function mark in the headline",
+      "shown": "Energy row: function mark in the headline - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Gauge: function marks of each side",
+      "shown": "Gauge: function marks of each side - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: function emblem",
+      "shown": "Function tile: function emblem - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: function mark inside the teaser",
+      "shown": "Function tile: function mark inside the teaser - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.keywords",
+      "field": "Eyebrow: function mark",
+      "shown": "Eyebrow: function mark - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.measures",
+      "field": "Heading: function mark",
+      "shown": "Heading: function mark - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.open",
+      "field": "Function emblem",
+      "shown": "Function emblem - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Head: function mark",
+      "shown": "Head: function mark - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Remedy door: function badge",
+      "shown": "Remedy door: function badge - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Head: function mark",
+      "shown": "Head: function mark - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "Mechanism: function emblem",
+      "shown": "Mechanism: function emblem - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Sheet head: function mark in the line",
+      "shown": "Sheet head: function mark in the line - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: function mark",
+      "shown": "Card: function mark - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy: function mark",
+      "shown": "Chapter energy: function mark - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Energy rows: function icon",
+      "shown": "Energy rows: function icon - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Energy rows: function icon",
+      "shown": "Energy rows: function icon - icon.fn - FAMILY × 5",
+      "type": "icon",
+      "from": "advisor",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "body",
+      "mind",
+      "expression",
+      "action",
+      "order"
+    ]
+  },
+  "members": [
+    {
+      "member": "body",
+      "state": "drawn"
+    },
+    {
+      "member": "mind",
+      "state": "drawn"
+    },
+    {
+      "member": "expression",
+      "state": "drawn"
+    },
+    {
+      "member": "action",
+      "state": "drawn"
+    },
+    {
+      "member": "order",
+      "state": "drawn"
+    }
+  ]
+}

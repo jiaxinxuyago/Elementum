@@ -1,0 +1,116 @@
+{
+  "$variable": "tpl_compat · teaser",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_compat · teaser",
+    "type": "text.teaser",
+    "name": "Pair teaser",
+    "axis": "PAIR_RELATION",
+    "count": 5,
+    "shown_as": "PAIR_RELATION × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_compat.json",
+      "key": "candidates.teaser"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
+    },
+    "notes": "Slots: They, You.",
+    "pages": [
+      "compat.fit.reading"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.fit.reading",
+      "field": "Teaser of the pair (Free)",
+      "shown": "Teaser of the pair (Free) - tpl_compat · teaser - PAIR_RELATION × 5",
+      "type": "text.teaser",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR_RELATION",
+    "display": "PAIR_RELATION",
+    "name": "How one element stands to the other",
+    "kind": "pair",
+    "count": 5,
+    "members": [
+      "same",
+      "you-generate",
+      "they-generate",
+      "you-control",
+      "they-control"
+    ]
+  },
+  "members": [
+    {
+      "member": "same",
+      "state": "written",
+      "lines": [
+        {
+          "key": "teaser.same",
+          "text": "{You} meets {They} — kindred energies that recognise each other."
+        }
+      ]
+    },
+    {
+      "member": "you-generate",
+      "state": "written",
+      "lines": [
+        {
+          "key": "teaser.you-generate",
+          "text": "Your {You} feeds their {They} — you naturally give them momentum."
+        }
+      ]
+    },
+    {
+      "member": "they-generate",
+      "state": "written",
+      "lines": [
+        {
+          "key": "teaser.they-generate",
+          "text": "Their {They} feeds your {You} — they replenish what you spend."
+        }
+      ]
+    },
+    {
+      "member": "you-control",
+      "state": "written",
+      "lines": [
+        {
+          "key": "teaser.you-control",
+          "text": "Your {You} shapes their {They} — productive tension, if handled with care."
+        }
+      ]
+    },
+    {
+      "member": "they-control",
+      "state": "written",
+      "lines": [
+        {
+          "key": "teaser.they-control",
+          "text": "Their {They} shapes your {You} — they press on you in ways that can sharpen or strain."
+        }
+      ]
+    }
+  ]
+}

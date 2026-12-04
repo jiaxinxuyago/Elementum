@@ -1,6 +1,59 @@
 {
   "$variable": "dm_overview",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.dm_overview",
+        "kind": "variable",
+        "id": "STEM.dm_overview",
+        "type": "text.reading",
+        "name": "Day Master overview (the sign)",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 10,
+        "written": 10,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.dm_overview"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "",
+        "pages": [
+          "reading.daymaster.sign",
+          "reading.dm.who"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.daymaster.sign",
+            "field": "The sign: overview",
+            "shown": "The sign: overview - STEM.dm_overview - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.who",
+            "field": "Overview",
+            "shown": "Overview - STEM.dm_overview - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

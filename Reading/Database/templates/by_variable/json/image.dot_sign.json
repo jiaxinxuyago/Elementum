@@ -1,0 +1,653 @@
+{
+  "$variable": "image.dot_sign",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.dot_sign",
+    "type": "image",
+    "name": "Ink dot of an element",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "fallback": "nothing",
+    "files_on_disk": 5,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/dots/dotf-{el}.png",
+      "key": "InkDot · journey/inkDot.jsx",
+      "also": [
+        "components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes)"
+      ]
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "The wheel reads a copy of the five dots embedded in the stylesheet. If the dots are painted again the copy must be made again.",
+    "pages": [
+      "revelation.naming",
+      "revelation.story.energy",
+      "revelation.story.model",
+      "revelation.story.who",
+      "reading.catalogue",
+      "reading.daymaster.five",
+      "reading.daymaster.sign",
+      "reading.dm.core",
+      "reading.dm.energies",
+      "reading.energy",
+      "reading.energy.fn.remedy",
+      "reading.energy.own.hold",
+      "reading.energy.own.nature",
+      "reading.energy.own.why",
+      "reading.share",
+      "reading.sheet",
+      "guidance.blueprint.pairings",
+      "guidance.blueprint.runs",
+      "guidance.blueprint.season",
+      "guidance.blueprint.seen",
+      "guidance.blueprint.structure",
+      "guidance.blueprint.unseen",
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.open",
+      "guidance.chapters.sections",
+      "guidance.chapters.years",
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.seats",
+      "almanac.day",
+      "almanac.day.sits.week",
+      "almanac.day.sits.work.energy",
+      "almanac.day.sits.work.land",
+      "almanac.hub",
+      "almanac.month",
+      "almanac.month.sits.behind",
+      "almanac.month.sits.work.energy",
+      "almanac.month.sits.work.land",
+      "almanac.year",
+      "almanac.year.energy.open",
+      "almanac.year.zodiac.months"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.naming",
+      "field": "Five energies: ink dot",
+      "shown": "Five energies: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "revelation.story.energy",
+      "field": "Energy: ink dot",
+      "shown": "Energy: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "revelation.story.model",
+      "field": "Energy row: ink dot",
+      "shown": "Energy row: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "revelation.story.who",
+      "field": "Core energy: ink dot",
+      "shown": "Core energy: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Wheel node: painted dot",
+      "shown": "Wheel node: painted dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Chart asks: energy ink dot",
+      "shown": "Chart asks: energy ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: ink dot",
+      "shown": "Energy row: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.sign",
+      "field": "Core energy: ink dot",
+      "shown": "Core energy: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.dm.core",
+      "field": "Core energy: ink dot",
+      "shown": "Core energy: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.dm.energies",
+      "field": "Energy row: ink dot",
+      "shown": "Energy row: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: ink dot",
+      "shown": "Energy tile: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: the energy's ink dot in the mark",
+      "shown": "Energy tile: the energy's ink dot in the mark - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Remedy door: ink dot of the energy to seek",
+      "shown": "Remedy door: ink dot of the energy to seek - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.hold",
+      "field": "Share box: ink dot",
+      "shown": "Share box: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: the energy's ink dot in the mark",
+      "shown": "Nature card: the energy's ink dot in the mark - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "When it comes: ink dot of each decade",
+      "shown": "When it comes: ink dot of each decade - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.share",
+      "field": "Five energies: ink dot",
+      "shown": "Five energies: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Raised wheel: painted dot of each node",
+      "shown": "Raised wheel: painted dot of each node - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: the energy's ink dot in the mark",
+      "shown": "Card: the energy's ink dot in the mark - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.pairings",
+      "field": "Ties figure: element ink dots",
+      "shown": "Ties figure: element ink dots - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.runs",
+      "field": "Share figure: five ink dots sized by share",
+      "shown": "Share figure: five ink dots sized by share - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season figure: birth month ink dot",
+      "shown": "Season figure: birth month ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Seek and Ease: ink dots",
+      "shown": "Seek and Ease: ink dots - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.seen",
+      "field": "Gates figure: element ink dots",
+      "shown": "Gates figure: element ink dots - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Gates figure: element ink dots",
+      "shown": "Gates figure: element ink dots - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Hidden stems of the strongest seat",
+      "shown": "Hidden stems of the strongest seat - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.unseen",
+      "field": "Gates figure: element ink dots",
+      "shown": "Gates figure: element ink dots - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Years of this decade: ink dot",
+      "shown": "Years of this decade: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Decade ink dot",
+      "shown": "Decade ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy: ink dot",
+      "shown": "Chapter energy: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Decade ink dot",
+      "shown": "Decade ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: ink dot",
+      "shown": "Year card: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Years of this decade: ink dot",
+      "shown": "Years of this decade: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade ink dot",
+      "shown": "Decade ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Decade ink dot",
+      "shown": "Decade ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Life line: seat dots of each gate",
+      "shown": "Life line: seat dots of each gate - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Age line: ink dot of each decade",
+      "shown": "Age line: ink dot of each decade - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Years of this decade: ink dot",
+      "shown": "Years of this decade: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: ink dot",
+      "shown": "Year card: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Years of this decade: ink dot",
+      "shown": "Years of this decade: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Life line: seat dots, lit for this domain",
+      "shown": "Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Life line: seat dots, lit for this domain",
+      "shown": "Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Life line: seat dots, lit for this domain",
+      "shown": "Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "seeker",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "almanac.day",
+      "field": "Header: element ink dot",
+      "shown": "Header: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Week: element ink dot of each day",
+      "shown": "Week: element ink dot of each day - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Days to plan around: element ink dot",
+      "shown": "Days to plan around: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "locked_for": [
+        "seeker"
+      ],
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Energy rows: element ink dots",
+      "shown": "Energy rows: element ink dots - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing map: ink dot of the day's branch element",
+      "shown": "Landing map: ink dot of the day's branch element - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing map: ink dot of each gate",
+      "shown": "Landing map: ink dot of each gate - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Day tile: element ink dot",
+      "shown": "Day tile: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Month tile: element ink dot",
+      "shown": "Month tile: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: element ink dot",
+      "shown": "Year tile: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Decade tile: element ink dot",
+      "shown": "Decade tile: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: element ink dot",
+      "shown": "Header: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Days to plan around this month: element ink dot",
+      "shown": "Days to plan around this month: element ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Energy rows: element ink dots",
+      "shown": "Energy rows: element ink dots - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing map: ink dot of the month's branch element",
+      "shown": "Landing map: ink dot of the month's branch element - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing map: ink dot of each gate",
+      "shown": "Landing map: ink dot of each gate - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "almanac.year",
+      "field": "Energy tile: ink dot of the year element",
+      "shown": "Energy tile: ink dot of the year element - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Ink dot of the year element",
+      "shown": "Ink dot of the year element - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "Month strip: ink dot of each month",
+      "shown": "Month strip: ink dot of each month - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "What lies ahead: ink dot",
+      "shown": "What lies ahead: ink dot - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "painted"
+    },
+    {
+      "member": "fire",
+      "state": "painted"
+    },
+    {
+      "member": "earth",
+      "state": "painted"
+    },
+    {
+      "member": "metal",
+      "state": "painted"
+    },
+    {
+      "member": "water",
+      "state": "painted"
+    }
+  ]
+}

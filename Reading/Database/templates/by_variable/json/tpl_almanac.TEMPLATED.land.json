@@ -1,0 +1,493 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · land",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · land",
+    "type": "text.reading",
+    "name": "Landing line for a day and a month",
+    "axis": "EVENT_KIND_GATE",
+    "count": 24,
+    "shown_as": "EVENT_KIND·GATE × 24",
+    "forms": 2,
+    "form_axis": "PERIOD",
+    "alternates": 1,
+    "units": 44,
+    "units_reason": "44 of 48: a repeat never leads a month, so 4 landing lines do not exist.",
+    "written": 44,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · land.day.bind.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
+    },
+    "notes": "Units 44, not 48: a repeat never leads a month, so 4 of the 48 landing lines do not exist. The lines for a Void day and a quiet period are variables of their own (ruling 44).",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.open",
+      "almanac.month",
+      "almanac.month.sits.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "a landing leads the period",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Day reading: what leads the day",
+      "shown": "Day reading: what leads the day - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24",
+      "type": "text.reading",
+      "from": "free",
+      "when": "a landing leads the period",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24",
+      "type": "text.teaser",
+      "from": "seeker",
+      "when": "a landing leads the period",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.open",
+      "field": "Month reading: what leads the month",
+      "shown": "Month reading: what leads the month - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "a landing leads the period",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "kind": "computed",
+    "count": 24,
+    "members": [
+      "clash_year",
+      "clash_month",
+      "clash_day",
+      "clash_hour",
+      "punish_year",
+      "punish_month",
+      "punish_day",
+      "punish_hour",
+      "harm_year",
+      "harm_month",
+      "harm_day",
+      "harm_hour",
+      "bind_year",
+      "bind_month",
+      "bind_day",
+      "bind_hour",
+      "frame_year",
+      "frame_month",
+      "frame_day",
+      "frame_hour",
+      "repeat_year",
+      "repeat_month",
+      "repeat_day",
+      "repeat_hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "clash_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.clash.year",
+          "form": "day",
+          "text": "News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you a slice of your time."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.clash.year",
+          "form": "month",
+          "text": "Something settled in the family you grew up in shifts this month, a role among siblings or who looks after whom. You lose your old place in it, while the new one is not yet clear."
+        }
+      ]
+    },
+    {
+      "member": "clash_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.clash.month",
+          "form": "day",
+          "text": "A plan you settled at work comes loose, and someone asks you to defend it. You spend time and patience on the case that you had meant for other tasks."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.clash.month",
+          "form": "month",
+          "text": "A role or a routine at work gives way this month. You rebuild it in a new shape, at the cost of weeks of steady footing."
+        }
+      ]
+    },
+    {
+      "member": "clash_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.clash.day",
+          "form": "day",
+          "text": "A plan at home changes at short notice, with a partner or whoever you live with. You give up the evening you had set aside."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.clash.day",
+          "form": "month",
+          "text": "Your home life is shaken up this month, in the furniture, the plans or the shape of a shared week. You watch old habits at home stop working, while new ones cost you effort to build."
+        }
+      ]
+    },
+    {
+      "member": "clash_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.clash.hour",
+          "form": "day",
+          "text": "Something you promised for later gets pushed back, a visit with someone younger or a step in a long project. The delay costs you a piece of their trust and your own timetable."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.clash.hour",
+          "form": "month",
+          "text": "Long projects come apart and take new shapes this month, while the young people around you change course. Some hopes you counted on fall away, while you keep track of the rest with close attention."
+        }
+      ]
+    },
+    {
+      "member": "punish_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.punish.year",
+          "form": "day",
+          "text": "You go over an old disagreement from your first home again, on the same small point as before. It wears down patience you had saved for other things."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.punish.year",
+          "form": "month",
+          "text": "A family grievance from years back stays alive through this month, raised at each visit or call. You carry its weight in between, as every mention reopens it."
+        }
+      ]
+    },
+    {
+      "member": "punish_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.punish.month",
+          "form": "day",
+          "text": "Friction at work comes back, the same complaint from the same quarter as before. You put hours you had set aside for something fresh into the old answer."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.punish.month",
+          "form": "month",
+          "text": "The same friction at work keeps coming back all month, a process that jams or a rule few people like. Week after week, you put your effort into the way round it."
+        }
+      ]
+    },
+    {
+      "member": "punish_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.punish.day",
+          "form": "day",
+          "text": "You have the usual argument again with whoever you live with, or a chore refuses to stay done. Another evening goes to it, along with some of your patience."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.punish.day",
+          "form": "month",
+          "text": "An old sore point at home keeps coming back this month, usually over who does what. You lose some patience each round, and the weeks give you little rest between them."
+        }
+      ]
+    },
+    {
+      "member": "punish_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.punish.hour",
+          "form": "day",
+          "text": "A younger person breaks the same rule again, or a plan for later sticks at its usual snag. You have to find your calm twice over."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.punish.hour",
+          "form": "month",
+          "text": "A long plan keeps catching on the same problem this month, while someone younger pushes against your rules. You lose some calm each time you hold your line."
+        }
+      ]
+    },
+    {
+      "member": "harm_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.harm.year",
+          "form": "day",
+          "text": "A family remark lands wrong, though it was not meant unkindly. You carry the hurt longer than the words deserve, and the day gives you no quick way to put it down."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.harm.year",
+          "form": "month",
+          "text": "This month you run into a coolness in the family you grew up in, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them."
+        }
+      ]
+    },
+    {
+      "member": "harm_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.harm.month",
+          "form": "day",
+          "text": "A colleague hears a word of yours as a slight, and the air at work cools a little. You clear it with a plain conversation you would rather skip, and it costs you some nerve."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.harm.month",
+          "form": "month",
+          "text": "Small slights pile up at work this month, a credit not given or a message left unread. You keep your own record straight through each one, and it costs you some calm."
+        }
+      ]
+    },
+    {
+      "member": "harm_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.harm.day",
+          "form": "day",
+          "text": "A partner or whoever you live with takes a look or a tone of yours the wrong way. The evening loses some of its ease, while you carry the doubt into the night."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.harm.day",
+          "form": "month",
+          "text": "You and a partner or the people you live with misread each other in small ways this month. Each slip is slight, though together they wear down your evenings."
+        }
+      ]
+    },
+    {
+      "member": "harm_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.harm.hour",
+          "form": "day",
+          "text": "You spend time with a young person who goes quiet, or a plan for later loses a little of its shine. The shift is easy to miss, and catching it costs you time you meant for yourself."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.harm.hour",
+          "form": "month",
+          "text": "You notice a quiet gap opening this month between you and someone you teach or look after. Words do little to close it, and it costs you time instead."
+        }
+      ]
+    },
+    {
+      "member": "bind_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.bind.year",
+          "form": "day",
+          "text": "You hear from someone in the home you grew up in, by message, a visit or an old family joke. An hour of your day goes to the reply, along with a little of your guard."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.bind.year",
+          "form": "month",
+          "text": "You spend more of this month with the family you grew up in, over visits, old recipes or a shared decision. Their claims on your time grow along with the closeness."
+        }
+      ]
+    },
+    {
+      "member": "bind_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.bind.month",
+          "form": "day",
+          "text": "You team up with a colleague on a task today, as work pulls together. By afternoon a stalled job moves again, at a pace you have to match."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.bind.month",
+          "form": "month",
+          "text": "You tie your work closer to a colleague or a client this month through an agreement. Its terms take your care week by week."
+        }
+      ]
+    },
+    {
+      "member": "bind_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.bind.day",
+          "form": "day",
+          "text": "You make a small plan today with a partner or the people you live with. Your evening at home goes to it, before the errands you had lined up."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.bind.day",
+          "form": "month",
+          "text": "You tie yourself more closely to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care."
+        }
+      ]
+    },
+    {
+      "member": "bind_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.bind.hour",
+          "form": "day",
+          "text": "A young person seeks you out today, for help or simply for company. You also give your word on a plan for later, and keeping that word takes some of your time."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.bind.hour",
+          "form": "month",
+          "text": "You grow nearer this month to the people after you, a child, a younger relative or someone you train. Small gestures of care pass between you, and they take your time in return."
+        }
+      ]
+    },
+    {
+      "member": "frame_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.frame.year",
+          "form": "day",
+          "text": "Relatives from your first home come together in person or by message, as old ties pull tight again. You take on much of their planning, with a share of the work attached."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.frame.year",
+          "form": "month",
+          "text": "You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes again and again, while answering it fills your weekends."
+        }
+      ]
+    },
+    {
+      "member": "frame_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.frame.month",
+          "form": "day",
+          "text": "Momentum builds at work, and people line up behind a task you care about. Out in front, you give it more hours than you meant to."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.frame.month",
+          "form": "month",
+          "text": "You work with new people this month as tasks fall into place and work builds speed. The momentum adds to your load, beyond what you had planned for the month."
+        }
+      ]
+    },
+    {
+      "member": "frame_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.frame.day",
+          "form": "day",
+          "text": "Home gathers strength, with a partner or the people you live with pulling the same way. Shared chores call for every pair of hands, your own included."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.frame.day",
+          "form": "month",
+          "text": "You back a shared plan this month with a partner or the people you live with, and it gains strength. Over the weeks, your part of the work behind it grows."
+        }
+      ]
+    },
+    {
+      "member": "frame_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.frame.hour",
+          "form": "day",
+          "text": "Younger people take up your ideas, and an aim for the years to come picks up speed. You steer something you set going earlier, and it claims more of your hours than you expected."
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.month.frame.hour",
+          "form": "month",
+          "text": "Things you mean to build gather support this month, as young people around you bring fresh energy to them. You give more of your time as a long project takes on weight."
+        }
+      ]
+    },
+    {
+      "member": "repeat_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.repeat.year",
+          "form": "day",
+          "text": "You hear your family tell a familiar tale once more, in its usual way. This time one part of it points at you, which costs you some of your calm."
+        }
+      ]
+    },
+    {
+      "member": "repeat_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.repeat.month",
+          "form": "day",
+          "text": "You pick up a task you thought was finished, or sit through a meeting on familiar points. The same steps take fresh hours, while your newer work waits behind them."
+        }
+      ]
+    },
+    {
+      "member": "repeat_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.repeat.day",
+          "form": "day",
+          "text": "The same talk over dinner turns up again, or a small habit at home that never changes. You spend an evening on the rerun, and the choice of what to keep falls to you."
+        }
+      ]
+    },
+    {
+      "member": "repeat_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.day.repeat.hour",
+          "form": "day",
+          "text": "Something meant for later returns in nearly its first form, or a young person puts the same question twice. You answer a second time, more clearly than the first, which costs you time."
+        }
+      ]
+    }
+  ]
+}

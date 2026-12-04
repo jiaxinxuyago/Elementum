@@ -1,0 +1,127 @@
+{
+  "$variable": "code.yearSign.YEAR_ANIMAL",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.yearSign.YEAR_ANIMAL",
+    "type": "text.vocab",
+    "name": "Name of the year animal (Rat to Pig)",
+    "axis": "ANIMAL",
+    "count": 12,
+    "shown_as": "ANIMAL × 12",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 12,
+    "written": 12,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/almanac/yearSign.js",
+      "key": "YEAR_ANIMAL",
+      "also": [
+        "components/dashboard/almanac/AlmanacViews.jsx:299 (a second copy of the twelve names)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "ANIMAL: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "ANIMAL: A calendar sign of the year, not of the chart.",
+      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+    },
+    "notes": "The animal is the sign of the year, never of the reader (BIZ_07 pillar 1). The hour finder holds its own copy of the twelve names for the twelve hours (code.ChartResonanceScreen.HOURS). The twelve names are held in two tables.",
+    "pages": [
+      "almanac.year"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year",
+      "field": "Zodiac tile: the animal of the year",
+      "shown": "Zodiac tile: the animal of the year - code.yearSign.YEAR_ANIMAL - ANIMAL × 12",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "ANIMAL",
+    "display": "ANIMAL",
+    "name": "The twelve animals",
+    "kind": "calendar",
+    "count": 12,
+    "members": [
+      "Rat",
+      "Ox",
+      "Tiger",
+      "Rabbit",
+      "Dragon",
+      "Snake",
+      "Horse",
+      "Goat",
+      "Monkey",
+      "Rooster",
+      "Dog",
+      "Pig"
+    ]
+  },
+  "members": [
+    {
+      "member": "Rat",
+      "state": "written"
+    },
+    {
+      "member": "Ox",
+      "state": "written"
+    },
+    {
+      "member": "Tiger",
+      "state": "written"
+    },
+    {
+      "member": "Rabbit",
+      "state": "written"
+    },
+    {
+      "member": "Dragon",
+      "state": "written"
+    },
+    {
+      "member": "Snake",
+      "state": "written"
+    },
+    {
+      "member": "Horse",
+      "state": "written"
+    },
+    {
+      "member": "Goat",
+      "state": "written"
+    },
+    {
+      "member": "Monkey",
+      "state": "written"
+    },
+    {
+      "member": "Rooster",
+      "state": "written"
+    },
+    {
+      "member": "Dog",
+      "state": "written"
+    },
+    {
+      "member": "Pig",
+      "state": "written"
+    }
+  ]
+}

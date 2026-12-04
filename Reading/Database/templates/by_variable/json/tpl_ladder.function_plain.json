@@ -1,0 +1,111 @@
+{
+  "$variable": "tpl_ladder · function_plain",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · function_plain",
+    "type": "text.vocab",
+    "name": "Function in plain words",
+    "axis": "FAMILY",
+    "count": 5,
+    "shown_as": "FAMILY × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.function_plain"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+    },
+    "notes": "",
+    "pages": [
+      "reading.daymaster.five"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: the function in plain words",
+      "shown": "Energy row: the function in plain words - tpl_ladder · function_plain - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "body",
+      "mind",
+      "expression",
+      "action",
+      "order"
+    ]
+  },
+  "members": [
+    {
+      "member": "body",
+      "state": "written",
+      "lines": [
+        {
+          "key": "function_plain.Body",
+          "text": "Body is you yourself: confidence, limits, standing your ground."
+        }
+      ]
+    },
+    {
+      "member": "mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "function_plain.Mind",
+          "text": "Mind is how you take things in: learning, thinking, rest, the people you lean on."
+        }
+      ]
+    },
+    {
+      "member": "expression",
+      "state": "written",
+      "lines": [
+        {
+          "key": "function_plain.Expression",
+          "text": "Expression is how you put yourself out: speaking, making, showing what you feel."
+        }
+      ]
+    },
+    {
+      "member": "action",
+      "state": "written",
+      "lines": [
+        {
+          "key": "function_plain.Action",
+          "text": "Action is what you go after: work, money, results you can point to."
+        }
+      ]
+    },
+    {
+      "member": "order",
+      "state": "written",
+      "lines": [
+        {
+          "key": "function_plain.Order",
+          "text": "Order is the rules, deadlines and people you answer to."
+        }
+      ]
+    }
+  ]
+}

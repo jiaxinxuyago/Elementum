@@ -1,0 +1,182 @@
+{
+  "$variable": "tpl_chapters · ENERGY · chapter_manual",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_chapters · ENERGY · chapter_manual",
+    "type": "text.reading",
+    "name": "Life chapter manual line (the chapter you are in)",
+    "axis": "FAMILY_DIRECTION",
+    "count": 10,
+    "shown_as": "FAMILY·DIRECTION × 10",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 10,
+    "written": 10,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_chapters.json",
+      "key": "candidates.units[\"ENERGY action · chapter_manual.grow\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "guidance.chapters.decade",
+      "guidance.chapters.sections"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Working with it line",
+      "shown": "Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Working with it line",
+      "shown": "Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10",
+      "type": "text.reading",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_DIRECTION",
+    "display": "FAMILY·DIRECTION",
+    "name": "Function by grow or release",
+    "kind": "compound",
+    "count": 10,
+    "members": [
+      "body_grow",
+      "body_release",
+      "mind_grow",
+      "mind_release",
+      "expression_grow",
+      "expression_release",
+      "action_grow",
+      "action_release",
+      "order_grow",
+      "order_release"
+    ]
+  },
+  "members": [
+    {
+      "member": "body_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · chapter_manual.grow",
+          "text": "You have more of your own energy to draw on this chapter, which suits your chart. You get the most from it among equals, with people who meet you level and say what they think."
+        }
+      ]
+    },
+    {
+      "member": "body_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · chapter_manual.release",
+          "text": "You bring more of your own energy to this chapter than your chart needs, and it shows as stubbornness. You settle it when you give way to someone first on a small point."
+        }
+      ]
+    },
+    {
+      "member": "mind_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · chapter_manual.grow",
+          "text": "You have Mind in good supply this chapter, the learning, help and rest your chart thrives on. You get the most from it when you study slowly and stay close to the people who back you."
+        }
+      ]
+    },
+    {
+      "member": "mind_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · chapter_manual.release",
+          "text": "You have more Mind around you this chapter than your chart has use for, as thought and shelter. You are lighter on the days you settle one question and make one plain thing."
+        }
+      ]
+    },
+    {
+      "member": "expression_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · chapter_manual.grow",
+          "text": "You find Expression easy to reach this chapter, the outlet your chart enjoys. You feed it by finishing what you start and letting other people see it."
+        }
+      ]
+    },
+    {
+      "member": "expression_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · chapter_manual.release",
+          "text": "You find your tongue and your appetite looser this chapter than your chart can use. You keep your standing when you use fewer words, since each one lands harder."
+        }
+      ]
+    },
+    {
+      "member": "action_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · chapter_manual.grow",
+          "text": "You have Action on your side this chapter, the reach your chart welcomes. You use it best when you take up an offer the week it comes and do the first piece of work yourself."
+        }
+      ]
+    },
+    {
+      "member": "action_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · chapter_manual.release",
+          "text": "You have more Action to chase this chapter than your chart has use for, and it spreads you thin. You hold your ground when you finish one thing and say a plain no to the next."
+        }
+      ]
+    },
+    {
+      "member": "order_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · chapter_manual.grow",
+          "text": "You have Order to work inside this chapter, a frame your chart is glad of. You do your hardest and best work when you take a clear role and hold to firm dates."
+        }
+      ]
+    },
+    {
+      "member": "order_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · chapter_manual.release",
+          "text": "You answer to more Order this chapter than your chart can use, set mostly by others. You hold up best when you slow to your own pace and refuse one claim that is not yours."
+        }
+      ]
+    }
+  ]
+}

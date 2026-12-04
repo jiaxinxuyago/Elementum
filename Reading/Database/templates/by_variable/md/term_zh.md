@@ -4,6 +4,25 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `POSITION.term_zh` | `POSITION.term_zh` | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | AXIS_CHANGED, NOT_IN_STATION |
+
+Fields that draw `POSITION.term_zh`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `profile.chart`: Seat row: seat name in Chinese - POSITION.term_zh - GOD·POSITION × 70 (text.vocab, from free)
+
+Note: Built in code from the god and the seat. The station twin is not obsolete.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## POSITION (×70)
 
 | Archetype | Key | Value |

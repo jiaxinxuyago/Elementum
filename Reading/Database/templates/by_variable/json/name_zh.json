@@ -1,6 +1,54 @@
 {
   "$variable": "name_zh",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "TG_PATTERN.name_zh",
+        "kind": "variable",
+        "id": "TG_PATTERN.name_zh",
+        "type": "text.vocab",
+        "name": "Pairing name in Chinese",
+        "axis": "TG_PAIRING",
+        "count": 9,
+        "shown_as": "TG_PAIRING × 9",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 9,
+        "written": 9,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "TG_PATTERN/*.json",
+          "key": "candidates.name_zh"
+        },
+        "flags": [
+          "AXIS_CHANGED"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "TG_PAIRING: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D)."
+        },
+        "notes": "",
+        "pages": [
+          "guidance.blueprint.pairings"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "guidance.blueprint.pairings",
+            "field": "Pairing: name",
+            "shown": "Pairing: name - TG_PATTERN.name_zh - TG_PAIRING × 9",
+            "type": "text.vocab",
+            "from": "advisor",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "TG_PATTERN": [
       {

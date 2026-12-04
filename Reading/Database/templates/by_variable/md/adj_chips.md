@@ -4,6 +4,25 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_GOD.adj_chips` | `ELEMENT_GOD.adj_chips` | text.vocab | ELEMENT·GOD·DIRECTION × 100 | 3 | 1 | 300 | 300 | 0 | dormant | NEW_AXIS |
+
+Fields that draw `ELEMENT_GOD.adj_chips`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- none today: dormant, it waits behind ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step
+
+Note: Three chips for the energy to grow and three for the energy to release, in each of the 50 files. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_GOD (×50)
 
 ### The Twin · 金_比肩

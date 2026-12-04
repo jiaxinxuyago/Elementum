@@ -1,6 +1,60 @@
 {
   "$variable": "shadows",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.shadows",
+        "kind": "variable",
+        "id": "STEM.shadows",
+        "type": "text.reading",
+        "name": "Shadow pool of the Day Master (seven shadows, a phrase and a description each)",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 14,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 140,
+        "written": 140,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.shadows"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Seven shadows a Day Master, tagged by function as the gifts are.",
+        "pages": [
+          "reading.dm.energies"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.dm.energies",
+            "field": "Energy row: face chip",
+            "shown": "Energy row: face chip - STEM.shadows - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the phrase of a shadow, through an energy to release",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.energies",
+            "field": "Energy row: face text",
+            "shown": "Energy row: face text - STEM.shadows - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the text of the shadow",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

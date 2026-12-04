@@ -4,6 +4,25 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `GOD.decade_lines` | `GOD.decade_lines` | text.reading | GOD·DOMAIN·PERIOD_SIDE × 60 | 2 | 1 | 120 | 120 | 0 | live | NEW_AXIS, SPECIAL_FAMILY |
+
+Fields that draw `GOD.decade_lines`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `guidance.domain.decade`: Decade line - GOD.decade_lines - GOD·DOMAIN·PERIOD_SIDE × 60 (text.reading, from advisor)
+
+Note: Each god holds its three parts of life, each for a helping and a heavy decade, each lived and ahead (ruling F).
+
+<!-- GENERATED:datamap:variable END -->
+
 ## GOD (×10)
 
 ### The Twin · 比肩

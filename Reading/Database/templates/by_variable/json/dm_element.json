@@ -1,6 +1,19 @@
 {
   "$variable": "dm_element",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_GOD.dm_element",
+        "kind": "key",
+        "id": "ELEMENT_GOD.dm_element",
+        "status": "key",
+        "axis": "ELEMENT_GOD",
+        "steers": "the Day Master element a cell belongs to (a derivation aid, K2 lookup)"
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_GOD": [
       {

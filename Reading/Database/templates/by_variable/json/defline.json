@@ -1,6 +1,84 @@
 {
   "$variable": "defline",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "POSITION.defline",
+        "kind": "obsolete",
+        "id": "POSITION.defline",
+        "status": "written_no_page",
+        "type": "text.reading",
+        "axis": "GOD_POSITION",
+        "count": 70,
+        "units": 70,
+        "why": "Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). settled from the code: static: its readers are JourneyStage.jsx:1138 and :1549, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1)",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      },
+      {
+        "station_key": "CONDITION.defline",
+        "kind": "variable",
+        "id": "CONDITION.defline",
+        "type": "text.reading",
+        "name": "Condition definition line",
+        "axis": "CONDITION",
+        "count": 3,
+        "shown_as": "CONDITION × 3",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 3,
+        "written": 3,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "CONDITION/*.json",
+          "key": "candidates.defline"
+        },
+        "flags": [
+          "AXIS_CHANGED"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
+        },
+        "notes": "The folder also holds the two remedy definition lines under the same key. They are the variable REMEDY.defline (ruling 2).",
+        "pages": [
+          "reading.wordsheet"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.wordsheet",
+            "field": "Body: the condition word",
+            "shown": "Body: the condition word - CONDITION.defline - CONDITION × 3",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      },
+      {
+        "station_key": "CONDITION.defline",
+        "kind": "obsolete",
+        "id": "REMEDY.defline",
+        "status": "written_no_page",
+        "type": "text.reading",
+        "axis": "REMEDY",
+        "count": 2,
+        "units": 2,
+        "why": "Written, and no code reads it. journeyData.js:127 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail.",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "POSITION": [
       {

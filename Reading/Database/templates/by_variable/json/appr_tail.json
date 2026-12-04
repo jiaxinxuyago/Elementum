@@ -1,6 +1,55 @@
 {
   "$variable": "appr_tail",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "CONDITION.appr_tail",
+        "kind": "variable",
+        "id": "CONDITION.appr_tail",
+        "type": "text.reading",
+        "name": "Remedy tail line",
+        "axis": "REMEDY",
+        "count": 2,
+        "shown_as": "REMEDY × 2",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 2,
+        "written": 2,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "CONDITION/*.json",
+          "key": "candidates.appr_tail"
+        },
+        "flags": [
+          "AXIS_CHANGED"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "REMEDY: REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2)."
+        },
+        "notes": "",
+        "pages": [
+          "reading.wordsheet"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.wordsheet",
+            "field": "Body: the condition word",
+            "shown": "Body: the condition word - CONDITION.appr_tail - REMEDY × 2",
+            "type": "text.reading",
+            "from": "free",
+            "when": "Overfueled and Underfueled: the tail of the remedy, after \"So channel it:\" or \"So refill it:\"",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "CONDITION": [
       {

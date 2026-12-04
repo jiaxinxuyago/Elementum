@@ -1,0 +1,136 @@
+{
+  "$variable": "tpl_ladder · bridge",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · bridge",
+    "type": "text.reading",
+    "name": "Bridging line",
+    "axis": "BRIDGE",
+    "count": 2,
+    "shown_as": "BRIDGE × 2",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 2,
+    "written": 2,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.bridge"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "BRIDGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "BRIDGE: A computed case (ruling 23)."
+    },
+    "notes": "",
+    "pages": [
+      "revelation.story.rx",
+      "reading.daymaster.five",
+      "reading.daymaster.type",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.rx",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · bridge - BRIDGE × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the bridging line that comes before a bridged step",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: try line",
+      "shown": "Energy row: try line - tpl_ladder · bridge - BRIDGE × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the bridging line before a bridged step",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · bridge - BRIDGE × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the bridging line before a bridged step",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "To try",
+      "shown": "To try - tpl_ladder · bridge - BRIDGE × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the bridging line before a bridged step",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "To try",
+      "shown": "To try - tpl_ladder · bridge - BRIDGE × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the bridging line before a bridged step",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "BRIDGE",
+    "display": "BRIDGE",
+    "name": "The two bridging cases",
+    "kind": "computed",
+    "count": 2,
+    "members": [
+      "low_release",
+      "high_grow"
+    ]
+  },
+  "members": [
+    {
+      "member": "low_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "bridge.low_release",
+          "text": "There is little here, and your chart runs easier with it small. Leave it that way."
+        }
+      ]
+    },
+    {
+      "member": "high_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "bridge.high_grow",
+          "text": "You hold plenty, and your chart does well on it. Put it to use."
+        }
+      ]
+    }
+  ]
+}

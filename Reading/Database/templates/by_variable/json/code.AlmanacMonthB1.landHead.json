@@ -1,0 +1,76 @@
+{
+  "$variable": "code.AlmanacMonthB1.landHead",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.AlmanacMonthB1.landHead",
+    "type": "text.template",
+    "name": "Headline of where the month lands (the one or two parts of life that carry the most weight)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 3,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 3,
+    "written": 3,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/almanac/AlmanacMonthB1.jsx",
+      "key": "landHead"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39).",
+    "pages": [
+      "almanac.month",
+      "almanac.month.lands.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.month",
+      "field": "Tile \"Where it lands\": headline",
+      "shown": "Tile \"Where it lands\": headline - code.AlmanacMonthB1.landHead - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Headline of where the month lands",
+      "shown": "Headline of where the month lands - code.AlmanacMonthB1.landHead - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

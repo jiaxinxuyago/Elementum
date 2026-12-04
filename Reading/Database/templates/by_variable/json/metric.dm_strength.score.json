@@ -1,0 +1,91 @@
+{
+  "$variable": "metric.dm_strength.score",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.dm_strength.score",
+    "type": "metric",
+    "name": "The Day Master's strength score",
+    "axis": "CHART",
+    "count": 1,
+    "shown_as": "CHART × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": {
+      "range": "0 to 7",
+      "count": 8
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/calculator.js",
+      "key": "computeDMStrength"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Three tests (得令 4, 得地 2, 得势 1). Engine, main run: scores 0, 1, 2, 3, 4, 5, 6, 7 met.",
+    "pages": [
+      "revelation.story.cond",
+      "reading.dm.run"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.cond",
+      "field": "Run dial",
+      "shown": "Run dial - metric.dm_strength.score - CHART × 1",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Gauge: run dial",
+      "shown": "Gauge: run dial - metric.dm_strength.score - CHART × 1",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Codex: score line",
+      "shown": "Codex: score line - metric.dm_strength.score - CHART × 1",
+      "type": "metric",
+      "from": "free",
+      "when": "fills {score}",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "CHART",
+    "display": "CHART",
+    "name": "The whole chart",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "chart"
+    ]
+  },
+  "members": [
+    {
+      "member": "chart",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

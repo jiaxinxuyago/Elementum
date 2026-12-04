@@ -1,0 +1,305 @@
+{
+  "$variable": "icon.dom",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.dom",
+    "type": "icon",
+    "name": "Part-of-life mark",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 8,
+    "written": 8,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "the part of life a seat or a period rules",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "dom-career, dom-family, dom-growth, dom-health, dom-love, dom-mind, dom-social, dom-wealth"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+    },
+    "notes": "The family also holds dom-rel, which no page draws.",
+    "pages": [
+      "reading.energy.fn.where",
+      "guidance.chapters.board",
+      "guidance.chapters.decade",
+      "guidance.chapters.sections",
+      "guidance.chapters.years",
+      "guidance.domain.open",
+      "guidance.domains",
+      "guidance.hub",
+      "almanac.day.sits.lands",
+      "almanac.month",
+      "almanac.month.lands.domains",
+      "almanac.month.lands.open",
+      "almanac.year",
+      "almanac.year.measures.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Where it runs: three doors, the mark",
+      "shown": "Where it runs: three doors, the mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Where it lands board: part-of-life marks",
+      "shown": "Where it lands board: part-of-life marks - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "all_shown": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Part-of-life line: mark",
+      "shown": "Part-of-life line: mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Part-of-life line: mark",
+      "shown": "Part-of-life line: mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "This decade favours: part-of-life mark",
+      "shown": "This decade favours: part-of-life mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "This decade favours: part-of-life mark",
+      "shown": "This decade favours: part-of-life mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Part-of-life line: mark",
+      "shown": "Part-of-life line: mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "This decade favours: part-of-life mark",
+      "shown": "This decade favours: part-of-life mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Domain mark",
+      "shown": "Domain mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Scroll: domain mark",
+      "shown": "Scroll: domain mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Index of the eight domains",
+      "shown": "Index of the eight domains - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Domains scene: marks of the heaviest domains",
+      "shown": "Domains scene: marks of the heaviest domains - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Top two parts of life: icon",
+      "shown": "Top two parts of life: icon - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"Where it lands\": icon of each part of life",
+      "shown": "Tile \"Where it lands\": icon of each part of life - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "Part of life: icon",
+      "shown": "Part of life: icon - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Six parts of life: icon of each part of life",
+      "shown": "Six parts of life: icon of each part of life - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Measures tile: part of life mark",
+      "shown": "Measures tile: part of life mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Six strokes: part of life mark",
+      "shown": "Six strokes: part of life mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Other parts list: part of life mark",
+      "shown": "Other parts list: part of life mark - icon.dom - DOMAIN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "drawn"
+    },
+    {
+      "member": "Wealth",
+      "state": "drawn"
+    },
+    {
+      "member": "Love",
+      "state": "drawn"
+    },
+    {
+      "member": "Family",
+      "state": "drawn"
+    },
+    {
+      "member": "Social",
+      "state": "drawn"
+    },
+    {
+      "member": "Health",
+      "state": "drawn"
+    },
+    {
+      "member": "Mind",
+      "state": "drawn"
+    },
+    {
+      "member": "Growth",
+      "state": "drawn"
+    }
+  ]
+}

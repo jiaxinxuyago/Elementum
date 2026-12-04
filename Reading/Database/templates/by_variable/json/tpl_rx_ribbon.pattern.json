@@ -1,0 +1,67 @@
+{
+  "$variable": "tpl_rx_ribbon · pattern",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_rx_ribbon · pattern",
+    "type": "text.template",
+    "name": "rx ribbon: pattern",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_rx_ribbon.json",
+      "key": "candidates.pattern"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "Slots: ease, seek.",
+    "pages": [
+      "reading.dm.energies"
+    ],
+    "new_since_beta1": false
+  },
+  "fields": [
+    {
+      "page": "reading.dm.energies",
+      "field": "Release and grow line",
+      "shown": "Release and grow line - tpl_rx_ribbon · pattern - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pattern",
+          "text": "Release {ease}. Grow {seek}."
+        }
+      ]
+    }
+  ]
+}

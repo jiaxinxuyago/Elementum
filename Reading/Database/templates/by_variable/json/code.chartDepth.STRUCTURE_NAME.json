@@ -1,0 +1,178 @@
+{
+  "$variable": "code.chartDepth.STRUCTURE_NAME",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.chartDepth.STRUCTURE_NAME",
+    "type": "text.vocab",
+    "name": "Name of a structure (Chinese and English)",
+    "axis": "STRUCTURE",
+    "count": 11,
+    "shown_as": "STRUCTURE × 11",
+    "forms": 2,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 22,
+    "written": 22,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/depth/chartDepth.js",
+      "key": "STRUCTURE_NAME"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Two of the eleven share the English name Rival structure.",
+    "pages": [
+      "guidance.blueprint.open",
+      "guidance.hub",
+      "guidance.stars.close",
+      "guidance.stars.years"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.open",
+      "field": "Structure name",
+      "shown": "Structure name - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Blueprint scene: structure name in Chinese",
+      "shown": "Blueprint scene: structure name in Chinese - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Scene headline",
+      "shown": "Scene headline - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "Blueprint: \"A {name} structure\"",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.stars.close",
+      "field": "Next card: headline of Your energy blueprint",
+      "shown": "Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.stars.years",
+      "field": "Next card: headline of Your energy blueprint",
+      "shown": "Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STRUCTURE",
+    "display": "STRUCTURE",
+    "name": "The eleven structures",
+    "kind": "primitive",
+    "count": 11,
+    "members": [
+      "正官",
+      "七杀",
+      "正财",
+      "偏财",
+      "正印",
+      "偏印",
+      "食神",
+      "伤官",
+      "建禄",
+      "月刃",
+      "月劫"
+    ]
+  },
+  "members": [
+    {
+      "member": "正官",
+      "name": "Magistrate structure",
+      "state": "written"
+    },
+    {
+      "member": "七杀",
+      "name": "General structure",
+      "state": "written"
+    },
+    {
+      "member": "正财",
+      "name": "Steward structure",
+      "state": "written"
+    },
+    {
+      "member": "偏财",
+      "name": "Horizon structure",
+      "state": "written"
+    },
+    {
+      "member": "正印",
+      "name": "Sage structure",
+      "state": "written"
+    },
+    {
+      "member": "偏印",
+      "name": "Alchemist structure",
+      "state": "written"
+    },
+    {
+      "member": "食神",
+      "name": "Artisan structure",
+      "state": "written"
+    },
+    {
+      "member": "伤官",
+      "name": "Virtuoso structure",
+      "state": "written"
+    },
+    {
+      "member": "建禄",
+      "name": "Self-made structure",
+      "state": "written"
+    },
+    {
+      "member": "月刃",
+      "name": "Rival structure",
+      "state": "written"
+    },
+    {
+      "member": "月劫",
+      "name": "Rival structure",
+      "state": "written"
+    }
+  ]
+}

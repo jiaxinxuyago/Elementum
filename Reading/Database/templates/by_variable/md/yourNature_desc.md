@@ -4,6 +4,30 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `STEM.yourNature_desc` | `STEM.yourNature_desc` | text.reading | STEM × 10 | 1 | 1 | 10 | 10 | 0 | live | none |
+| `STEM_BAND.yourNature_desc` | `STEM_BAND.yourNature_desc` | text.reading | STEM·BAND × 30 | 1 | 1 | 30 | 30 | 0 | live | none |
+
+Fields that draw `STEM.yourNature_desc`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.daymaster.claims`: Your nature - STEM.yourNature_desc - STEM × 10 (text.reading, from free)
+- `reading.dm.condition`: Your nature under this condition - STEM.yourNature_desc - STEM × 10 (text.reading, from free). When: when the stem has no line for the condition
+- `reading.dm.core`: Its character - STEM.yourNature_desc - STEM × 10 (text.reading, from free). When: when the baseline differs from the line by condition, which page 4 shows
+
+Fields that draw `STEM_BAND.yourNature_desc`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.dm.condition`: Your nature under this condition - STEM_BAND.yourNature_desc - STEM·BAND × 30 (text.reading, from free)
+
+<!-- GENERATED:datamap:variable END -->
+
 ## STEM (×10)
 
 | Archetype | Key | Value |

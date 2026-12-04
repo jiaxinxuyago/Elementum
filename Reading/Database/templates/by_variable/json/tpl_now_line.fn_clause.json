@@ -1,0 +1,106 @@
+{
+  "$variable": "tpl_now_line · fn_clause",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_now_line · fn_clause",
+    "type": "text.reading",
+    "name": "Now line clause (what a function does for this condition)",
+    "axis": "CONDITION_FAMILY",
+    "count": 12,
+    "shown_as": "CONDITION·FAMILY × 12",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 12,
+    "written": 12,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_now_line.json",
+      "key": "candidates.fn_clause"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "CONDITION_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "reading.dm.energies"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.energies",
+      "field": "Energy row: why line",
+      "shown": "Energy row: why line - tpl_now_line · fn_clause - CONDITION·FAMILY × 12",
+      "type": "text.reading",
+      "from": "free",
+      "when": "another row: by condition and function",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "CONDITION_FAMILY",
+    "display": "CONDITION·FAMILY",
+    "name": "Condition by function (not the core)",
+    "kind": "compound",
+    "count": 12,
+    "members_rule": "CONDITION × FAMILY, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "fn_clause.Overfueled.mind",
+      "text": "It adds to a core that is already full"
+    },
+    {
+      "key": "fn_clause.Overfueled.order",
+      "text": "It gives your surplus a shape and a use"
+    },
+    {
+      "key": "fn_clause.Overfueled.action",
+      "text": "It puts your surplus to work"
+    },
+    {
+      "key": "fn_clause.Overfueled.expression",
+      "text": "It drains off your surplus"
+    },
+    {
+      "key": "fn_clause.Underfueled.mind",
+      "text": "It refills a core that runs low"
+    },
+    {
+      "key": "fn_clause.Underfueled.order",
+      "text": "It asks more of a core that is already stretched"
+    },
+    {
+      "key": "fn_clause.Underfueled.action",
+      "text": "It spends strength you are short of"
+    },
+    {
+      "key": "fn_clause.Underfueled.expression",
+      "text": "It lets out energy you need to keep"
+    },
+    {
+      "key": "fn_clause.Balanced.mind",
+      "text": "It keeps your core topped up"
+    },
+    {
+      "key": "fn_clause.Balanced.order",
+      "text": "It gives your steady strength a shape"
+    },
+    {
+      "key": "fn_clause.Balanced.action",
+      "text": "It gives your steady strength a job"
+    },
+    {
+      "key": "fn_clause.Balanced.expression",
+      "text": "It lets your steady strength out"
+    }
+  ]
+}

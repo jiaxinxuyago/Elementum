@@ -1,0 +1,148 @@
+{
+  "$variable": "tpl_depth · TEMPLATED · rescue",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · TEMPLATED · rescue",
+    "type": "text.template",
+    "name": "What protects the structure",
+    "axis": "FAMILY",
+    "count": 5,
+    "shown_as": "FAMILY × 5 (4 to write)",
+    "to_write": 4,
+    "to_write_note": "Left out: Body. Four functions can protect a structure (officer, output, seal, wealth).",
+    "forms": 3,
+    "form_axis": "TENSE",
+    "alternates": 1,
+    "units": 12,
+    "units_reason": "Units 12, not 15: four functions can protect a structure (officer, output, seal, wealth) and Body never does. Three forms: a decade ahead brings it, the decades that brought it are lived, no decade brings it.",
+    "written": 12,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · rescue.officer\"] and its family"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+    },
+    "notes": "Units 12, not 15: four functions can protect a structure (officer, output, seal, wealth) and Body never does. Three forms: a decade ahead brings it, the decades that brought it are lived, no decade brings it. Settled by the engine: all 12 were drawn in the main run. Key shapes: FAMILY_KEY×4 4, FAMILY_KEY×4.TENSE 4, FAMILY_KEY×4.LITERAL 4. To write: 4 of 5. Left out: Body. Four functions can protect a structure (officer, output, seal, wealth).",
+    "pages": [
+      "guidance.blueprint.structure"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "What protects it",
+      "shown": "What protects it - tpl_depth · TEMPLATED · rescue - FAMILY × 5 (4 to write)",
+      "type": "text.template",
+      "from": "advisor",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "body",
+      "mind",
+      "expression",
+      "action",
+      "order"
+    ]
+  },
+  "members": [
+    {
+      "member": "body",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · rescue.seal",
+          "text": "Support protects it, a teacher or a backer or a home base, and you find that support in {when}."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.seal.lived",
+          "form": "lived",
+          "text": "Support protects it, a teacher or a backer or a home base, and you found that support in years now behind you."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.seal.none",
+          "form": "none",
+          "text": "Support protects it, a teacher or a backer or a home base, and you build that support yourself because no decade of yours brings it."
+        }
+      ]
+    },
+    {
+      "member": "expression",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · rescue.output",
+          "text": "What you make protects it, work you finish and show, and you find the time for that work in {when}."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.output.lived",
+          "form": "lived",
+          "text": "What you make protects it, work you finish and show, and you found the time for it in years now behind you."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.output.none",
+          "form": "none",
+          "text": "What you make protects it, work you finish and show, and you make the time for it yourself because no decade of yours brings it."
+        }
+      ]
+    },
+    {
+      "member": "action",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · rescue.wealth",
+          "text": "Money protects it, a steady income or a shared venture, and that money reaches you in {when}."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.wealth.lived",
+          "form": "lived",
+          "text": "Money protects it, a steady income or a shared venture, and that money reached you in years now behind you."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.wealth.none",
+          "form": "none",
+          "text": "Money protects it, a steady income or a shared venture, and you earn it yourself because no decade of yours brings it."
+        }
+      ]
+    },
+    {
+      "member": "order",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · rescue.officer",
+          "text": "Outside pressure protects it, a boss or a rule or a deadline, and you meet that pressure in {when}."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.officer.lived",
+          "form": "lived",
+          "text": "Outside pressure protects it, a boss or a rule or a deadline, and you met that pressure in years now behind you."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · rescue.officer.none",
+          "form": "none",
+          "text": "Outside pressure protects it, a boss or a rule or a deadline, and you supply that pressure yourself because no decade of yours brings it."
+        }
+      ]
+    }
+  ]
+}

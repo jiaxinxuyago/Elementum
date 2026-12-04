@@ -1,6 +1,26 @@
 {
   "$variable": "turn_catalyst",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "POSITION.turn_catalyst",
+        "kind": "obsolete",
+        "id": "POSITION.turn_catalyst",
+        "status": "written_no_page",
+        "type": "text.reading",
+        "axis": "GOD_POSITION",
+        "count": 70,
+        "units": 70,
+        "why": "Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "POSITION": [
       {

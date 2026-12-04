@@ -1,0 +1,167 @@
+{
+  "$variable": "icon.ic-condition",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.ic-condition",
+    "type": "icon",
+    "name": "Condition mark",
+    "axis": "CONDITION",
+    "count": 3,
+    "shown_as": "CONDITION × 3",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 3,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "the condition: ic-charged Overfueled, ic-balanced Balanced, ic-receptive Underfueled",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "ic-balanced, ic-charged, ic-receptive"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
+    },
+    "notes": "",
+    "pages": [
+      "reading.catalogue",
+      "reading.daymaster.five",
+      "reading.dm.run",
+      "reading.energy",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where",
+      "reading.share",
+      "reading.sheet",
+      "reading.wordsheet"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Words note: condition mark",
+      "shown": "Words note: condition mark - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: role pill",
+      "shown": "Energy row: role pill - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the Keep pill of a Balanced chart draws ic-balanced",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Condition pill: mark",
+      "shown": "Condition pill: mark - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: role pill",
+      "shown": "Function tile: role pill - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the Keep pill of a Balanced chart draws ic-balanced",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Head: role pill",
+      "shown": "Head: role pill - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the Keep pill of a Balanced chart draws ic-balanced",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Head: role pill",
+      "shown": "Head: role pill - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the Keep pill of a Balanced chart draws ic-balanced",
+      "flags": []
+    },
+    {
+      "page": "reading.share",
+      "field": "Card: condition pill, mark",
+      "shown": "Card: condition pill, mark - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Sheet head: role pill",
+      "shown": "Sheet head: role pill - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the Keep pill of a Balanced chart draws ic-balanced",
+      "flags": []
+    },
+    {
+      "page": "reading.wordsheet",
+      "field": "Watermark sign",
+      "shown": "Watermark sign - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "when": "the condition word",
+      "flags": []
+    },
+    {
+      "page": "reading.wordsheet",
+      "field": "Chip: condition mark",
+      "shown": "Chip: condition mark - icon.ic-condition - CONDITION × 3",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "CONDITION",
+    "display": "CONDITION",
+    "name": "The condition of the Day Master",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "Overfueled",
+      "Balanced",
+      "Underfueled"
+    ]
+  },
+  "members": [
+    {
+      "member": "Overfueled",
+      "state": "drawn"
+    },
+    {
+      "member": "Balanced",
+      "state": "drawn"
+    },
+    {
+      "member": "Underfueled",
+      "state": "drawn"
+    }
+  ]
+}

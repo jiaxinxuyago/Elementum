@@ -1,0 +1,120 @@
+{
+  "$variable": "tpl_year · closing",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · closing",
+    "type": "text.reading",
+    "name": "Year closing line",
+    "axis": "POLE",
+    "count": 3,
+    "shown_as": "POLE × 3, each year sign",
+    "per": "JIAZI",
+    "per_count": 60,
+    "per_written": 2,
+    "per_signs_written": [
+      "丙午",
+      "丁未"
+    ],
+    "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 6,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"closing.丁未.even\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "Written for 丙午 and 丁未.",
+    "pages": [
+      "almanac.year.energy.close"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.close",
+      "field": "Closing line",
+      "shown": "Closing line - tpl_year · closing - POLE × 3, each year sign",
+      "type": "text.reading",
+      "from": "free",
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "POLE",
+    "display": "POLE",
+    "name": "Grow, release, keep",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "grow",
+      "release",
+      "keep"
+    ]
+  },
+  "members": [
+    {
+      "member": "grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "closing.丁未.grow",
+          "sign": "丁未",
+          "text": "I will tend what warms me and let it grow slowly."
+        },
+        {
+          "key": "closing.丙午.grow",
+          "sign": "丙午",
+          "text": "You are allowed to take all the warmth this year offers you."
+        }
+      ]
+    },
+    {
+      "member": "release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "closing.丁未.release",
+          "sign": "丁未",
+          "text": "You are allowed to bank the embers and go to bed."
+        },
+        {
+          "key": "closing.丙午.release",
+          "sign": "丙午",
+          "text": "I will set down what burns me and keep what warms me."
+        }
+      ]
+    },
+    {
+      "member": "keep",
+      "state": "written",
+      "lines": [
+        {
+          "key": "closing.丁未.even",
+          "sign": "丁未",
+          "text": "You are allowed to keep an ordinary flame and call it enough."
+        },
+        {
+          "key": "closing.丙午.even",
+          "sign": "丙午",
+          "text": "You are allowed to enjoy a steady year without earning it twice."
+        }
+      ]
+    }
+  ]
+}

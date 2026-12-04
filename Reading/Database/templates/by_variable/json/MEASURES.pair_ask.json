@@ -1,0 +1,90 @@
+{
+  "$variable": "MEASURES.pair_ask",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "MEASURES.pair_ask",
+    "type": "text.reading",
+    "name": "Pair measure ask line (what the measure measures)",
+    "axis": "PAIR_MEASURE",
+    "count": 7,
+    "shown_as": "PAIR_MEASURE × 7",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 7,
+    "written": 0,
+    "missing": 7,
+    "status": "planned",
+    "ruling": "CBR-1 A",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
+    },
+    "notes": "CBR-1 A: 7 ask lines. No slot is built on the pair measure pages. It has no page until one is.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "kind": "pair",
+    "count": 7,
+    "members": [
+      "chemistry",
+      "comfort",
+      "trust",
+      "growth",
+      "lasting",
+      "gives",
+      "leads"
+    ]
+  },
+  "members": [
+    {
+      "member": "chemistry",
+      "name": "Chemistry",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "comfort",
+      "name": "Comfort",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "trust",
+      "name": "Trust",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "growth",
+      "name": "Growth",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "lasting",
+      "name": "Lasting",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "gives",
+      "name": "Who gives",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "leads",
+      "name": "Who leads",
+      "state": "missing: to be written"
+    }
+  ]
+}

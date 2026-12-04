@@ -1,0 +1,79 @@
+{
+  "$variable": "icon.inline-el",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.inline-el",
+    "type": "icon",
+    "name": "First run element sign (drawn inline)",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "the element, on the first run wheel",
+    "source": {
+      "kind": "icon",
+      "path": "drawn inside a component",
+      "key": "inline:1c030e, inline:3795b0, inline:6aee29, inline:939fb3, inline:b06062"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "",
+    "pages": [
+      "firstrun.step4a"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "firstrun.step4a",
+      "field": "Hour window tile: element sign",
+      "shown": "Hour window tile: element sign - icon.inline-el - ELEMENT × 5",
+      "type": "icon",
+      "from": "free",
+      "all_shown": true,
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "drawn"
+    },
+    {
+      "member": "fire",
+      "state": "drawn"
+    },
+    {
+      "member": "earth",
+      "state": "drawn"
+    },
+    {
+      "member": "metal",
+      "state": "drawn"
+    },
+    {
+      "member": "water",
+      "state": "drawn"
+    }
+  ]
+}

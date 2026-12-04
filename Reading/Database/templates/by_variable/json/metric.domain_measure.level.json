@@ -1,0 +1,118 @@
+{
+  "$variable": "metric.domain_measure.level",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.domain_measure.level",
+    "type": "metric",
+    "name": "Domain measure: weight, this year, how it comes",
+    "axis": "DOMAIN_MEASURE",
+    "count": 3,
+    "shown_as": "DOMAIN_MEASURE × 3",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": [
+      {
+        "axis": "LEVEL",
+        "count": 5,
+        "of": "Weight"
+      },
+      {
+        "axis": "LEVEL",
+        "count": 4,
+        "of": "This year: level 0 to 3, with a direction (open, tested, mixed, quiet)"
+      },
+      {
+        "axis": "THREAD_STAND",
+        "count": 5,
+        "of": "How it comes, or not shown"
+      }
+    ],
+    "source": {
+      "kind": "code",
+      "path": "components/journey/JourneyStage.jsx",
+      "key": "domMeasure"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
+    },
+    "notes": "Read inside the component, from numbers the engine holds. Engine, main run: weight met at 1, 2, 3, 4, 5. How it comes met at 1 to 5 and not shown.",
+    "pages": [
+      "guidance.domain.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.open",
+      "field": "Measures: Weight and This year level marks",
+      "shown": "Measures: Weight and This year level marks - metric.domain_measure.level - DOMAIN_MEASURE × 3",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Measures: Weight cue",
+      "shown": "Measures: Weight cue - metric.domain_measure.level - DOMAIN_MEASURE × 3",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Measures: How it comes thread",
+      "shown": "Measures: How it comes thread - metric.domain_measure.level - DOMAIN_MEASURE × 3",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN_MEASURE",
+    "display": "DOMAIN_MEASURE",
+    "name": "The three measures of a part of life",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "weight",
+      "year",
+      "effort"
+    ]
+  },
+  "members": [
+    {
+      "member": "weight",
+      "name": "Weight",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "year",
+      "name": "This year",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "effort",
+      "name": "How it comes",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

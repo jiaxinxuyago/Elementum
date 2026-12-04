@@ -1,6 +1,26 @@
 {
   "$variable": "pinyin_display",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.pinyin_display",
+        "kind": "obsolete",
+        "id": "STEM.pinyin_display",
+        "status": "written_no_page",
+        "type": "text.reading",
+        "axis": "STEM",
+        "count": 10,
+        "units": 10,
+        "why": "Written, and no page of the new design draws it (ruling 11). settled from the code: its one reader, share/ShareIdentityCard.jsx:37, sits under ShareCardOverlay, which nothing imports",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

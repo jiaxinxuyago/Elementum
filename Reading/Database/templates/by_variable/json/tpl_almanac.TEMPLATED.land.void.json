@@ -1,0 +1,78 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · land.void",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · land.void",
+    "type": "text.reading",
+    "name": "Reading of a Void day",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · land.void\"]"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "One line, read when the day falls on the reader's Empty Seat (空亡). almanacResolve.js landing:82.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · TEMPLATED · land.void - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "free",
+      "when": "a Void day",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Day reading: what leads the day",
+      "shown": "Day reading: what leads the day - tpl_almanac · TEMPLATED · land.void - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "free",
+      "when": "a Void day",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.void",
+          "text": "Today falls in a gap in your chart that opens two days in every twelve. Check twice anything you start today, because it stands on thin ground."
+        }
+      ]
+    }
+  ]
+}

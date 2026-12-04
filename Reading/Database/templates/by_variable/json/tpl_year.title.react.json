@@ -1,0 +1,165 @@
+{
+  "$variable": "tpl_year · title.react",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · title.react",
+    "type": "text.vocab",
+    "name": "Title of a reaction section",
+    "axis": "YEAR_REACTION_FAMILY",
+    "count": 22,
+    "shown_as": "YEAR_REACTION·FAMILY × 22",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 22,
+    "written": 22,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"title.react.bijie_bang.self\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart."
+    },
+    "notes": "Key shapes: YEAR_REACTION×13.FAMILY_KEY×5 21, YEAR_REACTION.LITERAL 1.",
+    "pages": [
+      "almanac.year.energy.open",
+      "almanac.year.energy.reactions"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Contents: section titles under each part",
+      "shown": "Contents: section titles under each part - tpl_year · title.react - YEAR_REACTION·FAMILY × 22",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "Seeker and up",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.reactions",
+      "field": "Reaction heading",
+      "shown": "Reaction heading - tpl_year · title.react - YEAR_REACTION·FAMILY × 22",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "YEAR_REACTION_FAMILY",
+    "display": "YEAR_REACTION·FAMILY",
+    "name": "Reaction by the function of the year's god",
+    "kind": "computed",
+    "count": 22,
+    "members_rule": "YEAR_REACTION × FAMILY, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "title.react.bijie_bang.self",
+      "text": "Your own kind arrives"
+    },
+    {
+      "key": "title.react.bijie_cai.self",
+      "text": "Generous with a limit"
+    },
+    {
+      "key": "title.react.bijie_cai.wealth",
+      "text": "Who shares the winnings"
+    },
+    {
+      "key": "title.react.cai_guansha.officer",
+      "text": "What the standard costs you"
+    },
+    {
+      "key": "title.react.cai_yin.seal",
+      "text": "Let some of it wait"
+    },
+    {
+      "key": "title.react.cai_yin.wealth",
+      "text": "Guard the quiet hours"
+    },
+    {
+      "key": "title.react.feeds_heavy.any",
+      "text": "More of what is already full"
+    },
+    {
+      "key": "title.react.guan_yin.officer",
+      "text": "Trust earned the proper way"
+    },
+    {
+      "key": "title.react.guan_yin.seal",
+      "text": "A door opens from above"
+    },
+    {
+      "key": "title.react.guansha.officer",
+      "text": "Two masters at once"
+    },
+    {
+      "key": "title.react.sha_yin.officer",
+      "text": "Someone stands behind you"
+    },
+    {
+      "key": "title.react.sha_yin.seal",
+      "text": "The hard thing teaches"
+    },
+    {
+      "key": "title.react.shangguan_guan.officer",
+      "text": "The sentence on your tongue"
+    },
+    {
+      "key": "title.react.shangguan_guan.output",
+      "text": "The rule you have outgrown"
+    },
+    {
+      "key": "title.react.shangguan_yin.output",
+      "text": "Your voice finds its form"
+    },
+    {
+      "key": "title.react.shishang_cai.output",
+      "text": "Your gift finds its buyers"
+    },
+    {
+      "key": "title.react.shishang_cai.wealth",
+      "text": "Paid for what you do best"
+    },
+    {
+      "key": "title.react.shishen_qisha.officer",
+      "text": "The part that cools it"
+    },
+    {
+      "key": "title.react.shishen_qisha.output",
+      "text": "The old pressure loosens"
+    },
+    {
+      "key": "title.react.xiao_shi.output",
+      "text": "The critic at your elbow"
+    },
+    {
+      "key": "title.react.xiao_shi.seal",
+      "text": "Reading in place of doing"
+    },
+    {
+      "key": "title.react.yangren_qisha.officer",
+      "text": "Power dressed as a problem"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "$variable": "tpl_ladder · condition",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · condition",
+    "type": "text.reading",
+    "name": "Condition block of the ladder (heading, body, step)",
+    "axis": "CONDITION",
+    "count": 3,
+    "shown_as": "CONDITION × 3",
+    "forms": 3,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 9,
+    "written": 9,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.condition"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
+    },
+    "notes": "",
+    "pages": [
+      "revelation.story.cond",
+      "reading.daymaster.run"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.cond",
+      "field": "Headline: how you run",
+      "shown": "Headline: how you run - tpl_ladder · condition - CONDITION × 3",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "revelation.story.cond",
+      "field": "Body",
+      "shown": "Body - tpl_ladder · condition - CONDITION × 3",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "revelation.story.cond",
+      "field": "Try line",
+      "shown": "Try line - tpl_ladder · condition - CONDITION × 3",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.run",
+      "field": "Headline: how you run",
+      "shown": "Headline: how you run - tpl_ladder · condition - CONDITION × 3",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.run",
+      "field": "Body",
+      "shown": "Body - tpl_ladder · condition - CONDITION × 3",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.run",
+      "field": "Try line",
+      "shown": "Try line - tpl_ladder · condition - CONDITION × 3",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "CONDITION",
+    "display": "CONDITION",
+    "name": "The condition of the Day Master",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "Overfueled",
+      "Balanced",
+      "Underfueled"
+    ]
+  },
+  "members": [
+    {
+      "member": "Overfueled",
+      "state": "written",
+      "lines": [
+        {
+          "key": "condition.Overfueled.heading",
+          "form": "heading",
+          "text": "You run Overfueled: more comes into you than goes out."
+        },
+        {
+          "key": "condition.Overfueled.body",
+          "form": "body",
+          "text": "You take in, prepare and carry more than you let out. It makes you steady under pressure. It also means energy builds up with nowhere to go, and it comes out as impatience."
+        },
+        {
+          "key": "condition.Overfueled.try",
+          "form": "try",
+          "text": "Let one thing out each day: a decision, a sentence, a finished draft."
+        }
+      ]
+    },
+    {
+      "member": "Balanced",
+      "state": "written",
+      "lines": [
+        {
+          "key": "condition.Balanced.heading",
+          "form": "heading",
+          "text": "You run Balanced: what comes in roughly matches what goes out."
+        },
+        {
+          "key": "condition.Balanced.body",
+          "form": "body",
+          "text": "You take in about as much as you give. It makes you steady and hard to tip over. The work is keeping it that way when a hard season pushes you off centre."
+        },
+        {
+          "key": "condition.Balanced.try",
+          "form": "try",
+          "text": "Notice which energy a hard week pulls on, and feed it back that weekend."
+        }
+      ]
+    },
+    {
+      "member": "Underfueled",
+      "state": "written",
+      "lines": [
+        {
+          "key": "condition.Underfueled.heading",
+          "form": "heading",
+          "text": "You run Underfueled: more goes out of you than comes in."
+        },
+        {
+          "key": "condition.Underfueled.body",
+          "form": "body",
+          "text": "You give, spend and adapt more than you take in. It makes you flexible and generous. It also means you run low, and you feel it as a tiredness that is hard to explain."
+        },
+        {
+          "key": "condition.Underfueled.try",
+          "form": "try",
+          "text": "Take one thing in each day: a slow meal, an hour of rest, a word of help."
+        }
+      ]
+    }
+  ]
+}

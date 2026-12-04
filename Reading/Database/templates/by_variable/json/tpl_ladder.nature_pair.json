@@ -1,0 +1,162 @@
+{
+  "$variable": "tpl_ladder · nature_pair",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · nature_pair",
+    "type": "text.reading",
+    "name": "Nature of a pair of elements",
+    "axis": "ELEMENT_PAIR_OTHER",
+    "count": 20,
+    "shown_as": "ELEMENT_PAIR_OTHER × 20",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 20,
+    "written": 20,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.nature_pair"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "ELEMENT_PAIR_OTHER: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "reading.daymaster.five",
+      "reading.energy",
+      "reading.energy.own.nature"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: nature line",
+      "shown": "Energy row: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20",
+      "type": "text.reading",
+      "from": "free",
+      "when": "an energy that is not the core, by the core element and this element",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: nature line",
+      "shown": "Energy tile: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "an energy that is not the core, by the core element and this element",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature line",
+      "shown": "Nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20",
+      "type": "text.reading",
+      "from": "free",
+      "when": "an energy that is not the core, by the core element and this element",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT_PAIR_OTHER",
+    "display": "ELEMENT_PAIR_OTHER",
+    "name": "Two different elements, in order",
+    "kind": "compound",
+    "count": 20,
+    "members_rule": "ELEMENT × ELEMENT, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "nature_pair.Wood.Water",
+      "text": "Water is rain and river: it soaks the roots that feed a tree."
+    },
+    {
+      "key": "nature_pair.Wood.Fire",
+      "text": "Fire is heat and light: the flame that a tree's wood becomes."
+    },
+    {
+      "key": "nature_pair.Wood.Earth",
+      "text": "Earth is the ground: the soil a tree's roots break open."
+    },
+    {
+      "key": "nature_pair.Wood.Metal",
+      "text": "Metal is the blade: the pruning edge that shapes a tree."
+    },
+    {
+      "key": "nature_pair.Fire.Wood",
+      "text": "Wood is fuel: the kindling a fire lives on."
+    },
+    {
+      "key": "nature_pair.Fire.Earth",
+      "text": "Earth is the ground: the hearth where a fire leaves its warmth."
+    },
+    {
+      "key": "nature_pair.Fire.Metal",
+      "text": "Metal is ore and steel: what a fire softens and shapes."
+    },
+    {
+      "key": "nature_pair.Fire.Water",
+      "text": "Water is rain and river: what keeps a fire in bounds."
+    },
+    {
+      "key": "nature_pair.Earth.Fire",
+      "text": "Fire is heat and light: the sun that warms the ground."
+    },
+    {
+      "key": "nature_pair.Earth.Metal",
+      "text": "Metal is ore: what the ground brings up from inside it."
+    },
+    {
+      "key": "nature_pair.Earth.Water",
+      "text": "Water is rain and river: what the ground holds and channels."
+    },
+    {
+      "key": "nature_pair.Earth.Wood",
+      "text": "Wood is a tree: the roots that hold a hillside in place."
+    },
+    {
+      "key": "nature_pair.Metal.Earth",
+      "text": "Earth is the ground: it holds and it absorbs."
+    },
+    {
+      "key": "nature_pair.Metal.Wood",
+      "text": "Wood is a tree that keeps reaching."
+    },
+    {
+      "key": "nature_pair.Metal.Water",
+      "text": "Water is flow: the river that carries things out."
+    },
+    {
+      "key": "nature_pair.Metal.Fire",
+      "text": "Fire is heat and light: the forge that shapes metal."
+    },
+    {
+      "key": "nature_pair.Water.Metal",
+      "text": "Metal is stone and ore: the rock a spring rises from."
+    },
+    {
+      "key": "nature_pair.Water.Wood",
+      "text": "Wood is a tree: what grows wherever water goes."
+    },
+    {
+      "key": "nature_pair.Water.Fire",
+      "text": "Fire is heat and light: what water cools and puts out."
+    },
+    {
+      "key": "nature_pair.Water.Earth",
+      "text": "Earth is the ground: the banks that give a river its course."
+    }
+  ]
+}

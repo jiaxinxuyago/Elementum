@@ -1,0 +1,80 @@
+{
+  "$variable": "MEASURES.domain_ask",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "MEASURES.domain_ask",
+    "type": "text.reading",
+    "name": "Domain measure ask line (what the measure measures)",
+    "axis": "DOMAIN_MEASURE",
+    "count": 3,
+    "shown_as": "DOMAIN_MEASURE × 3",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 0,
+    "missing": 3,
+    "status": "planned",
+    "ruling": "CBR-1 A",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
+    },
+    "notes": "CBR-1 A: 3 ask lines.",
+    "pages": [
+      "guidance.domain.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.open",
+      "field": "Measure ask line (planned)",
+      "shown": "Measure ask line (planned) - MEASURES.domain_ask - DOMAIN_MEASURE × 3",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN_MEASURE",
+    "display": "DOMAIN_MEASURE",
+    "name": "The three measures of a part of life",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "weight",
+      "year",
+      "effort"
+    ]
+  },
+  "members": [
+    {
+      "member": "weight",
+      "name": "Weight",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "year",
+      "name": "This year",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "effort",
+      "name": "How it comes",
+      "state": "missing: to be written"
+    }
+  ]
+}

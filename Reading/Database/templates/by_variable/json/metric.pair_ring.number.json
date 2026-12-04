@@ -1,0 +1,82 @@
+{
+  "$variable": "metric.pair_ring.number",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.pair_ring.number",
+    "type": "metric",
+    "name": "The pair's number in the ring",
+    "axis": "PAIR",
+    "count": 1,
+    "shown_as": "PAIR × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": {
+      "range": "50 to 90 in steps of 2",
+      "count": 21
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/compatMetrics.js",
+      "key": "ringNumber"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "PAIR: Its home is two charts at once (rulings 8 and 46)."
+    },
+    "notes": "One number a pair, worked from the five level measures (MMR-3 A, engine/compatMetrics.js ringNumber:172). Engine, main run: 17 of 21 values met, 54 to 86. The older table of 15 pairs stays as the fallback.",
+    "pages": [
+      "compat.door",
+      "compat.reveal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.door",
+      "field": "Person tile: the pair's number in the ring",
+      "shown": "Person tile: the pair's number in the ring - metric.pair_ring.number - PAIR × 1",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "The pair's number in the ring",
+      "shown": "The pair's number in the ring - metric.pair_ring.number - PAIR × 1",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR",
+    "display": "PAIR",
+    "name": "The pair of charts",
+    "kind": "pair",
+    "count": 1,
+    "members": [
+      "pair"
+    ]
+  },
+  "members": [
+    {
+      "member": "pair",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

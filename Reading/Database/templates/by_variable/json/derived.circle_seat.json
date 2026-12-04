@@ -1,0 +1,127 @@
+{
+  "$variable": "derived.circle_seat",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.circle_seat",
+    "type": "derived",
+    "name": "The reader's circle: the stems that fuel, bond with and mirror the Day Master, and the seat another person takes in it",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/journeyData.js",
+      "key": "buildMergedModel · type.circle"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "Fuel is the stems of the element the chart needs (none for a Balanced chart), Bond the classical stem pair (天干五合), Mirror the reader's own stem. Each stem is one of STEM 10.",
+    "pages": [
+      "revelation.story.rx",
+      "reading.catalogue",
+      "reading.daymaster.type",
+      "reading.share",
+      "compat.door"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.rx",
+      "field": "Circle: plates of the Day Masters who carry the needed energy",
+      "shown": "Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "which stems stand in the circle: Fuel, Bond, Mirror",
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Circle tile: plates",
+      "shown": "Circle tile: plates - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "which stems stand in the circle: Fuel, Bond, Mirror",
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Circle tile: names under the plates",
+      "shown": "Circle tile: names under the plates - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "which stems stand in the circle: Fuel, Bond, Mirror",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Circle: plates of the Day Masters who carry the needed energy",
+      "shown": "Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "which stems stand in the circle: Fuel, Bond, Mirror",
+      "flags": []
+    },
+    {
+      "page": "reading.share",
+      "field": "Circle: plates",
+      "shown": "Circle: plates - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "which stems stand in the circle: Fuel, Bond, Mirror",
+      "flags": []
+    },
+    {
+      "page": "reading.share",
+      "field": "Circle: names under the plates",
+      "shown": "Circle: names under the plates - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "which stems stand in the circle: Fuel, Bond, Mirror",
+      "flags": []
+    },
+    {
+      "page": "compat.door",
+      "field": "Person tile: eyebrow (their name, their sign, their seat in the circle)",
+      "shown": "Person tile: eyebrow (their name, their sign, their seat in the circle) - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the ending \"your Fuel\", \"your Bond\" or \"your Mirror\", when their stem sits in the reader's circle",
+      "flags": []
+    },
+    {
+      "page": "compat.door",
+      "field": "Circle seats: the Day Master seals",
+      "shown": "Circle seats: the Day Master seals - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "which stems sit in the Fuel, Bond and Mirror seats",
+      "flags": []
+    },
+    {
+      "page": "compat.door",
+      "field": "Circle seats: the archetype names",
+      "shown": "Circle seats: the archetype names - derived.circle_seat - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "which stems",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "$variable": "tpl_year · star",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · star",
+    "type": "text.reading",
+    "name": "Arriving star reading for the year",
+    "axis": "STAR",
+    "count": 19,
+    "shown_as": "STAR × 19 (18 to write)",
+    "to_write": 18,
+    "to_write_note": "Left out: 魁罡, which never arrives with a year.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 18,
+    "units_reason": "Units 18, not 19: 魁罡 is read from the day pillar and never arrives with a year (calendar run: 18 stars met over sixty years).",
+    "written": 18,
+    "missing": 0,
+    "written_unreachable": 1,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"star.guasu\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Units 18, not 19: 魁罡 is read from the day pillar and never arrives with a year (calendar run: 18 stars met over sixty years). To write: 18 of 19. Left out: 魁罡, which never arrives with a year.",
+    "pages": [
+      "almanac.year.zodiac.stars"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.zodiac.stars",
+      "field": "Star paragraph",
+      "shown": "Star paragraph - tpl_year · star - STAR × 19 (18 to write)",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "kind": "primitive",
+    "count": 19,
+    "members": [
+      "tianyi",
+      "wenchang",
+      "tiande",
+      "yuede",
+      "lu",
+      "jinyu",
+      "jiangxing",
+      "hongluan",
+      "tianxi",
+      "huagai",
+      "yima",
+      "taohua",
+      "yangren",
+      "jiesha",
+      "wangshen",
+      "guchen",
+      "guasu",
+      "kuigang",
+      "kongwang"
+    ]
+  },
+  "members": [
+    {
+      "member": "tianyi",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.tianyi",
+          "text": "Someone with standing steps in for you this year, and they do it when it counts. Often it is a person who owes you nothing, who hears your name at the right table and speaks up before you even know there is trouble. The worst moment turns because of them. You still have to let yourself be seen struggling. Tell one person the truth about where you are stuck."
+        }
+      ]
+    },
+    {
+      "member": "wenchang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.wenchang",
+          "text": "Your mind is quick this year. Pages that used to slide off you now stay, and whatever you study, write or sit a test in comes more easily than the effort you put in would explain. The catch is that a clear head gets bored and wanders to the phone. Give it one real subject and a fixed hour at the same desk. What you learn in these months stays with you for years."
+        }
+      ]
+    },
+    {
+      "member": "tiande",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.tiande",
+          "text": "Something watches over you this year. The hard letter comes with a kind note attached, the sharp word is taken back by evening, and the thing you braced your shoulders for lands far more gently than it had any right to. This cover holds as long as you stay kind yourself. It thins when you turn mean. Be gentle with the people who cannot do anything for you."
+        }
+      ]
+    },
+    {
+      "member": "yuede",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.yuede",
+          "text": "Things still go wrong for you this year. What changes is what you find inside them, because every setback that reaches you carries something you can use, a lesson, a better plan, or a person who shows up to help. The plan that falls apart gets rebuilt stronger. The waiting is the hard part. When something breaks, look twice before you throw any of it away."
+        }
+      ]
+    },
+    {
+      "member": "lu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.lu",
+          "text": "Your own hands feed you this year. The pay arrives when it is due, the cupboard stays full, and there is a plain, solid pleasure in knowing that what is on your table was earned by you and nobody else. None of it comes fast. It comes because you turn up on the dull days too. Keep your routine, and let yourself feel proud of an ordinary week."
+        }
+      ]
+    },
+    {
+      "member": "jinyu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.jinyu",
+          "text": "You are carried a little this year. Good things reach you through a partner, a patron or someone who simply likes having you near, and you find yourself with a softer seat, a nicer meal and a lift home on nights when you expected to walk. Comfort can make you slow. Enjoy it without leaning your whole weight on it. Thank the person who opens the door for you, and keep your own skills sharp."
+        }
+      ]
+    },
+    {
+      "member": "jiangxing",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.jiangxing",
+          "text": "People turn their heads toward you this year. In the meeting, at the family table, in any group that has lost its way, there comes a pause where everyone waits for somebody to decide, and more and more often that somebody is you. Leading is tiring. You carry the blame along with the credit. Decide early, say it plainly, and keep one person close who tells you when you are wrong."
+        }
+      ]
+    },
+    {
+      "member": "hongluan",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.hongluan",
+          "text": "There is a warmth around you this year that people feel before you speak. Someone lingers at the door, a message comes late at night, and if you already share your life with a person, the early sweetness between you comes back in small ways you had stopped expecting. Being wanted can rush you. Go slowly enough to see who is really there. Say yes to the invitation you would usually turn down."
+        }
+      ]
+    },
+    {
+      "member": "tianxi",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.tianxi",
+          "text": "Good news finds your household this year. Someone close to you has something to celebrate, the phone rings with a happy voice on the other end, and your table fills with people who are glad to be in the same place for once. Hosting takes work and old tensions sit down with the guests. Let the dishes wait. Take the photograph, stay for the last song, and let the joy be as large as it is."
+        }
+      ]
+    },
+    {
+      "member": "huagai",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.huagai",
+          "text": "A deep, private current runs through your year. You want books, music, prayer, long walks, something made slowly with your own hands, and the hours you spend alone come out fuller than most of the hours you spend in company. This sets you a little apart. Friends notice you leaving early. Guard the quiet hours and still answer the people who miss you, even with one line."
+        }
+      ]
+    },
+    {
+      "member": "yima",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.yima",
+          "text": "You do not sit still this year. A bag stays half packed by the door, the commute changes, and the question of where you live or where you work keeps coming back until you finally give it a real answer. All that motion wears on your sleep. It also shows you places and people you would never have met at home. Keep one small habit that travels with you, and go."
+        }
+      ]
+    },
+    {
+      "member": "taohua",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.taohua",
+          "text": "Eyes follow you this year. You are charming without trying, people remember your name after one meeting, and some of the attention that comes your way is welcome while some of it arrives unasked and stays longer than you would like. It is flattering and it is tiring. You get to choose who comes close. Enjoy the glow, and keep your no ready for the ones who take a smile as a promise."
+        }
+      ]
+    },
+    {
+      "member": "yangren",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.yangren",
+          "text": "You carry an edge this year. It gives you the courage to end what has dragged on, to say the hard thing at the table, and to push through a wall that has stopped you for longer than you care to admit. The same edge cuts the people standing nearest. Your temper comes up fast. Before you speak in anger, breathe out once, then aim your force at the problem and never at the person."
+        }
+      ]
+    },
+    {
+      "member": "jiesha",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.jiesha",
+          "text": "Things move fast around you this year. Something you wanted for a long while is suddenly within reach and has to be grabbed in a day, and something you thought was safely yours is tested by a hand quicker than your own. You win some and you lose some. What matters is knowing ahead of time which things you refuse to lose. Lock the door, back up your work, and read before you sign."
+        }
+      ]
+    },
+    {
+      "member": "wangshen",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.wangshen",
+          "text": "Much of this year happens out of sight. Somebody near you shows one face and keeps another, a plan is made without your name on it, and you yourself hold your cards closer than usual, telling people only as much as they need to know. Keeping quiet protects you. It also leaves you alone with too much. Trust slowly, check what you are told, and pick one person who gets the whole story."
+        }
+      ]
+    },
+    {
+      "member": "guchen",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.guchen",
+          "text": "You stand somewhat alone this year. The people you usually lean on are busy or far away, and you learn to carry the bags, make the call and eat dinner without waiting for anyone to join you. You get strong at it. You also miss company more than you say. Reach out first, once a week, even when it feels like their turn."
+        }
+      ]
+    },
+    {
+      "member": "guasu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.guasu",
+          "text": "You pull back this year. Home feels cooler than it did, the talk at dinner gets shorter, and what you want most at the end of the day is a closed door and an hour that nobody else has a claim on. The people who love you take it personally. They read your silence as anger. Tell them plainly that you need quiet and that it has nothing to do with them, then come back out."
+        }
+      ]
+    },
+    {
+      "member": "kuigang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.kuigang",
+          "text": "Your will is fierce this year. When you walk in, people straighten up, and once you have made up your mind there is very little that anyone can say across a desk or a kitchen table to move you an inch. That gets big things done. It also breaks things that only needed a softer hand. Choose the one thing worth your full force and bend on the rest."
+        }
+      ]
+    },
+    {
+      "member": "kongwang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "star.kongwang",
+          "text": "One thing you reach for this year is missing when your hand closes. A promise runs late, a door you counted on stays shut, and the more you chase that single prize, the more of the year's real gifts pass by behind your back. It stings. It was never what these months came to give you. Loosen your grip on it, look at what has arrived unasked, and put your effort there."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "$variable": "tpl_ladder · element_heading",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · element_heading",
+    "type": "text.vocab",
+    "name": "Element heading",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.element_heading"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "",
+    "pages": [
+      "revelation.story.who",
+      "reading.daymaster.sign"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.who",
+      "field": "Headline: what the core element is",
+      "shown": "Headline: what the core element is - tpl_ladder · element_heading - ELEMENT × 5",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.sign",
+      "field": "Headline: what the core element is",
+      "shown": "Headline: what the core element is - tpl_ladder · element_heading - ELEMENT × 5",
+      "type": "text.reading",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "element_heading.Wood",
+          "text": "Wood is the element of growth. It reaches, builds and keeps going."
+        }
+      ]
+    },
+    {
+      "member": "fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "element_heading.Fire",
+          "text": "Fire is the element of warmth. It lights, warms and draws people in."
+        }
+      ]
+    },
+    {
+      "member": "earth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "element_heading.Earth",
+          "text": "Earth is the element of ground. It holds, steadies and supports."
+        }
+      ]
+    },
+    {
+      "member": "metal",
+      "state": "written",
+      "lines": [
+        {
+          "key": "element_heading.Metal",
+          "text": "Metal is the element of clarity. It sorts, cuts and decides."
+        }
+      ]
+    },
+    {
+      "member": "water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "element_heading.Water",
+          "text": "Water is the element of flow. It moves, senses and finds a way."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$variable": "code.archetypeSource.STEM_CARD_DATA.elementIntro",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.archetypeSource.STEM_CARD_DATA.elementIntro",
+    "type": "text.reading",
+    "name": "Element intro of the Day Master sent to the Mentor",
+    "axis": "STEM",
+    "count": 10,
+    "shown_as": "STEM × 10",
+    "forms": 2,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 20,
+    "written": 20,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "content/archetypeSource.js",
+      "key": "STEM_CARD_DATA[stem].identity.elementIntro"
+    },
+    "flags": [
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "A punch line and an expand line for each Day Master. Sent to the Mentor in authoredVoice by consultantPayload.js:148 and never drawn (ruling F). The station holds it only as retired content (STEM/*.json __ore.elementIntro). The other legacy fields of the table are in the obsolete list.",
+    "pages": [
+      "guidance.mentor"
+    ],
+    "new_since_beta1": false
+  },
+  "fields": [
+    {
+      "page": "guidance.mentor",
+      "field": "Mentor context (sent to the model, never drawn)",
+      "shown": "Mentor context (sent to the model, never drawn) - code.archetypeSource.STEM_CARD_DATA.elementIntro - STEM × 10",
+      "type": "text.reading",
+      "from": "advisor",
+      "when": "the Day Master's element intro",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STEM",
+    "display": "STEM",
+    "name": "The ten Day Masters",
+    "kind": "primitive",
+    "count": 10,
+    "members": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ]
+  },
+  "members": [
+    {
+      "member": "甲",
+      "state": "written"
+    },
+    {
+      "member": "乙",
+      "state": "written"
+    },
+    {
+      "member": "丙",
+      "state": "written"
+    },
+    {
+      "member": "丁",
+      "state": "written"
+    },
+    {
+      "member": "戊",
+      "state": "written"
+    },
+    {
+      "member": "己",
+      "state": "written"
+    },
+    {
+      "member": "庚",
+      "state": "written"
+    },
+    {
+      "member": "辛",
+      "state": "written"
+    },
+    {
+      "member": "壬",
+      "state": "written"
+    },
+    {
+      "member": "癸",
+      "state": "written"
+    }
+  ]
+}

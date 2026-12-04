@@ -1,0 +1,349 @@
+{
+  "$variable": "image.stem_seal",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.stem_seal",
+    "type": "image",
+    "name": "Stem seal",
+    "axis": "STEM",
+    "count": 10,
+    "shown_as": "STEM × 10",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 10,
+    "written": 10,
+    "missing": 0,
+    "status": "live",
+    "fallback": "nothing",
+    "files_on_disk": 10,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/stems/{py}.png",
+      "key": "stemSealSrc(stem) · shared/StemSeal.jsx"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "Drawn for any stem: the Day Master, the other person of a pair, and each stem the birth season asks for (components/journey/BlueprintFigures.jsx:147).",
+    "pages": [
+      "reading.catalogue",
+      "reading.dm.run",
+      "reading.energy",
+      "reading.energy.own.nature",
+      "reading.sheet",
+      "guidance.blueprint.season",
+      "guidance.hub",
+      "compat.add.current",
+      "compat.add.date",
+      "compat.add.gender",
+      "compat.add.hour",
+      "compat.add.hourwindow",
+      "compat.add.name",
+      "compat.door",
+      "compat.fit.open",
+      "compat.reveal",
+      "upgrade.ceremony",
+      "upgrade.welcome"
+    ],
+    "new_since_beta1": false
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Identity: Day Master seal",
+      "shown": "Identity: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Wheel centre: Day Master seal",
+      "shown": "Wheel centre: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "when": "庚, the one stem with a seal chip",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Gauge: Day Master seal over the dial",
+      "shown": "Gauge: Day Master seal over the dial - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: Day Master seal in the mark",
+      "shown": "Energy tile: Day Master seal in the mark - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: Day Master seal in the mark",
+      "shown": "Nature card: Day Master seal in the mark - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Raised wheel: Day Master seal at the centre",
+      "shown": "Raised wheel: Day Master seal at the centre - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "when": "庚",
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: Day Master seal in the mark",
+      "shown": "Card: Day Master seal in the mark - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season figure: seals of the stems asked for",
+      "shown": "Season figure: seals of the stems asked for - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Day Master seal",
+      "shown": "Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.current",
+      "field": "Your seat: Day Master seal",
+      "shown": "Your seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.current",
+      "field": "Their seat: Day Master seal",
+      "shown": "Their seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.add.date",
+      "field": "Your seat: Day Master seal",
+      "shown": "Your seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.gender",
+      "field": "Your seat: Day Master seal",
+      "shown": "Your seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.gender",
+      "field": "Their seat: Day Master seal",
+      "shown": "Their seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.add.hour",
+      "field": "Your seat: Day Master seal",
+      "shown": "Your seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.hour",
+      "field": "Their seat: Day Master seal",
+      "shown": "Their seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.add.hourwindow",
+      "field": "Your seat: Day Master seal",
+      "shown": "Your seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.add.hourwindow",
+      "field": "Their seat: Day Master seal",
+      "shown": "Their seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.add.name",
+      "field": "Your seat: Day Master seal",
+      "shown": "Your seat: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.door",
+      "field": "Person tile: their Day Master seal",
+      "shown": "Person tile: their Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.door",
+      "field": "Circle seats: the Day Master seals",
+      "shown": "Circle seats: the Day Master seals - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.fit.open",
+      "field": "Tie mark: the two Day Master seals",
+      "shown": "Tie mark: the two Day Master seals - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.reveal",
+      "field": "You: Day Master seal",
+      "shown": "You: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Them: Day Master seal",
+      "shown": "Them: Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Tile \"How you two fit\": tie mark: the two Day Master seals",
+      "shown": "Tile \"How you two fit\": tie mark: the two Day Master seals - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "upgrade.ceremony",
+      "field": "Day Master seal",
+      "shown": "Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "upgrade.welcome",
+      "field": "Day Master seal",
+      "shown": "Day Master seal - image.stem_seal - STEM × 10",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "STEM",
+    "display": "STEM",
+    "name": "The ten Day Masters",
+    "kind": "primitive",
+    "count": 10,
+    "members": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ]
+  },
+  "members": [
+    {
+      "member": "甲",
+      "state": "painted"
+    },
+    {
+      "member": "乙",
+      "state": "painted"
+    },
+    {
+      "member": "丙",
+      "state": "painted"
+    },
+    {
+      "member": "丁",
+      "state": "painted"
+    },
+    {
+      "member": "戊",
+      "state": "painted"
+    },
+    {
+      "member": "己",
+      "state": "painted"
+    },
+    {
+      "member": "庚",
+      "state": "painted"
+    },
+    {
+      "member": "辛",
+      "state": "painted"
+    },
+    {
+      "member": "壬",
+      "state": "painted"
+    },
+    {
+      "member": "癸",
+      "state": "painted"
+    }
+  ]
+}

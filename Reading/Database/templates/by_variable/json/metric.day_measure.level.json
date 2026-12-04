@@ -1,0 +1,160 @@
+{
+  "$variable": "metric.day_measure.level",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.day_measure.level",
+    "type": "metric",
+    "name": "Day measure: the level mark and the thread mark",
+    "axis": "DAY_MEASURE",
+    "count": 5,
+    "shown_as": "DAY_MEASURE × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": [
+      {
+        "axis": "LEVEL",
+        "count": 5,
+        "of": "Drive, Mood, Stamina, Intimacy"
+      },
+      {
+        "axis": "THREAD_STAND",
+        "count": 5,
+        "of": "Instinct against Intellect"
+      }
+    ],
+    "source": {
+      "kind": "engine",
+      "path": "engine/dayMetrics.js",
+      "key": "dayMetrics"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
+    },
+    "notes": "The rule is a draft and waits for a BaZi reader's check (MMR-2 A). Engine, main run: 25 of 25 measure by level cells met.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.cond.measures",
+      "almanac.day.cond.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"Your condition\": level stroke of each measure",
+      "shown": "Tile \"Your condition\": level stroke of each measure - metric.day_measure.level - DAY_MEASURE × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day",
+      "field": "Tile \"Your condition\": bead on the Instinct to Intellect thread",
+      "shown": "Tile \"Your condition\": bead on the Instinct to Intellect thread - metric.day_measure.level - DAY_MEASURE × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: level stroke",
+      "shown": "Measure: level stroke - metric.day_measure.level - DAY_MEASURE × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: bead on the Instinct to Intellect thread",
+      "shown": "Measure: bead on the Instinct to Intellect thread - metric.day_measure.level - DAY_MEASURE × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.open",
+      "field": "Panel: level stroke of each measure",
+      "shown": "Panel: level stroke of each measure - metric.day_measure.level - DAY_MEASURE × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.open",
+      "field": "Panel: bead on the Instinct to Intellect thread",
+      "shown": "Panel: bead on the Instinct to Intellect thread - metric.day_measure.level - DAY_MEASURE × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DAY_MEASURE",
+    "display": "DAY_MEASURE",
+    "name": "The five day measures",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "drive",
+      "mood",
+      "stamina",
+      "closeness",
+      "mind"
+    ]
+  },
+  "members": [
+    {
+      "member": "drive",
+      "name": "Drive",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "mood",
+      "name": "Mood",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "stamina",
+      "name": "Stamina",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "closeness",
+      "name": "Intimacy",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "mind",
+      "name": "Instinct vs Intellect",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

@@ -1,6 +1,55 @@
 {
   "$variable": "fused_line",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "TG_PATTERN.fused_line",
+        "kind": "variable",
+        "id": "TG_PATTERN.fused_line",
+        "type": "text.reading",
+        "name": "Pairing line, fused with a seat reading",
+        "axis": "TG_PAIRING",
+        "count": 9,
+        "shown_as": "TG_PAIRING × 9",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 9,
+        "written": 9,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "TG_PATTERN/*.json",
+          "key": "candidates.fused_line"
+        },
+        "flags": [
+          "AXIS_CHANGED"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "TG_PAIRING: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D)."
+        },
+        "notes": "",
+        "pages": [
+          "guidance.domain.how"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "guidance.domain.how",
+            "field": "How you are: pairing line",
+            "shown": "How you are: pairing line - TG_PATTERN.fused_line - TG_PAIRING × 9",
+            "type": "text.reading",
+            "from": "free",
+            "when": "both gods of the pairing sit in one gate: added after the line",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "TG_PATTERN": [
       {

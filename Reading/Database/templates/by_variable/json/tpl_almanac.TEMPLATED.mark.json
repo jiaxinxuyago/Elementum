@@ -1,0 +1,134 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · mark",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · mark",
+    "type": "text.reading",
+    "name": "Mark line (a new month, year, birthday, gate)",
+    "axis": "MARK",
+    "count": 5,
+    "shown_as": "MARK × 5 (4 to write)",
+    "to_write": 4,
+    "to_write_note": "Left out: decade. A new decade falls on the birthday and the birthday mark leads.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "units_reason": "Units 4, not 5: a new decade falls on the birthday and the birthday mark leads, so mark.decade is written and never met.",
+    "written": 4,
+    "missing": 0,
+    "written_unreachable": 1,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · mark.birthday\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "MARK: A calendar event of one reader."
+    },
+    "notes": "Units 4, not 5: a new decade falls on the birthday and the birthday mark leads, so mark.decade is written and never met. To write: 4 of 5. Left out: decade. A new decade falls on the birthday and the birthday mark leads.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "a calendar mark leads: a new month, a new year, the birthday, a new gate",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Day reading: what leads the day",
+      "shown": "Day reading: what leads the day - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "a calendar mark leads: a new month, a new year, the birthday, a new gate",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "MARK",
+    "display": "MARK",
+    "name": "The marks of a reader's calendar",
+    "kind": "computed",
+    "count": 5,
+    "members": [
+      "year",
+      "month",
+      "birthday",
+      "gate",
+      "decade"
+    ]
+  },
+  "members": [
+    {
+      "member": "year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · mark.year",
+          "text": "A new year in your chart begins today, and its energy runs until next February. You notice the change in pace before you put a name to it."
+        }
+      ]
+    },
+    {
+      "member": "month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · mark.month",
+          "text": "A new month in your chart starts today, under a different energy. In the first days you notice which of your habits still fit."
+        }
+      ]
+    },
+    {
+      "member": "birthday",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · mark.birthday",
+          "text": "Today starts your next year of age. You carry the last one into it, what it taught you and what it cost."
+        }
+      ]
+    },
+    {
+      "member": "gate",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · mark.gate",
+          "text": "One stretch of your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward."
+        }
+      ]
+    },
+    {
+      "member": "decade",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · mark.decade",
+          "text": "Around this part of the year you enter a new ten-year cycle of your life. You see each year inside it against this new backdrop."
+        }
+      ]
+    }
+  ]
+}

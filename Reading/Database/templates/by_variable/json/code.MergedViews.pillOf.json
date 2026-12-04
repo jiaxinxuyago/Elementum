@@ -1,0 +1,146 @@
+{
+  "$variable": "code.MergedViews.pillOf",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.MergedViews.pillOf",
+    "type": "text.vocab",
+    "name": "Role word of an energy (Grow, Release, Keep)",
+    "axis": "POLE",
+    "count": 3,
+    "shown_as": "POLE × 3",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 3,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/MergedViews.jsx",
+      "key": "pillOf",
+      "also": [
+        "components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel)",
+        "components/journey/JourneyStage.jsx:515 to 518 (the result pill)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+    },
+    "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole. The three words are typed in three files.",
+    "pages": [
+      "reading.catalogue",
+      "reading.daymaster.five",
+      "reading.energy",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where",
+      "reading.sheet"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Wheel node: role word",
+      "shown": "Wheel node: role word - code.MergedViews.pillOf - POLE × 3",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: role pill",
+      "shown": "Energy row: role pill - code.MergedViews.pillOf - POLE × 3",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: role pill",
+      "shown": "Function tile: role pill - code.MergedViews.pillOf - POLE × 3",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Head: role pill",
+      "shown": "Head: role pill - code.MergedViews.pillOf - POLE × 3",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Head: role pill",
+      "shown": "Head: role pill - code.MergedViews.pillOf - POLE × 3",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Sheet head: role pill",
+      "shown": "Sheet head: role pill - code.MergedViews.pillOf - POLE × 3",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "POLE",
+    "display": "POLE",
+    "name": "Grow, release, keep",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "grow",
+      "release",
+      "keep"
+    ]
+  },
+  "members": [
+    {
+      "member": "grow",
+      "state": "written"
+    },
+    {
+      "member": "release",
+      "state": "written"
+    },
+    {
+      "member": "keep",
+      "state": "written"
+    }
+  ]
+}

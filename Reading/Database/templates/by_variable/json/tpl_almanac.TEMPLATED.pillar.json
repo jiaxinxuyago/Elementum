@@ -1,0 +1,99 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · pillar",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · pillar",
+    "type": "text.reading",
+    "name": "Pillar day line (your day returns, your day turns over)",
+    "axis": "PILLAR_ECHO",
+    "count": 2,
+    "shown_as": "PILLAR_ECHO × 2",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 2,
+    "written": 2,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · pillar.return\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PILLAR_ECHO: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "PILLAR_ECHO: Computed from a day against the chart."
+    },
+    "notes": "The two pillar days: return (伏吟) and turned (反吟). The other ten leads of a day read other variables (land, mark, STAR · day).",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the reader's own day returns or turns over",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Day reading: what leads the day",
+      "shown": "Day reading: what leads the day - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the reader's own day returns or turns over",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PILLAR_ECHO",
+    "display": "PILLAR_ECHO",
+    "name": "The reader's own day comes back",
+    "kind": "computed",
+    "count": 2,
+    "members": [
+      "return",
+      "turned"
+    ]
+  },
+  "members": [
+    {
+      "member": "return",
+      "name": "伏吟, the day pillar returns",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · pillar.return",
+          "text": "Today repeats the day you were born on in a sixty-day cycle, which happens six times a year. You take a second look at what you began two months back."
+        }
+      ]
+    },
+    {
+      "member": "turned",
+      "name": "反吟, the day pillar turned over",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · pillar.turned",
+          "text": "Today mirrors the day you were born on, turned against it. Something settled at home gets questioned, while you are the one who answers for it."
+        }
+      ]
+    }
+  ]
+}

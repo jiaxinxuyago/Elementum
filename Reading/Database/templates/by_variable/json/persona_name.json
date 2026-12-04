@@ -1,6 +1,211 @@
 {
   "$variable": "persona_name",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "GOD.persona_name",
+        "kind": "variable",
+        "id": "GOD.persona_name",
+        "type": "text.vocab",
+        "name": "Persona name of a god",
+        "axis": "GOD",
+        "count": 10,
+        "shown_as": "GOD × 10",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 10,
+        "written": 10,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "GOD/*.json",
+          "key": "candidates.persona_name"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "",
+        "pages": [
+          "guidance.blueprint.runs",
+          "guidance.blueprint.season",
+          "guidance.blueprint.seen",
+          "guidance.blueprint.structure",
+          "guidance.blueprint.unseen",
+          "guidance.domain.decade",
+          "guidance.domain.how",
+          "guidance.domain.locked",
+          "guidance.domain.seats",
+          "guidance.domain.year",
+          "guidance.mentor",
+          "guidance.stars.guests",
+          "codex.entry",
+          "codex.hub",
+          "profile.chart"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "guidance.blueprint.runs",
+            "field": "Missing god: label",
+            "shown": "Missing god: label - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "fills the slot for a persona",
+            "flags": []
+          },
+          {
+            "page": "guidance.blueprint.season",
+            "field": "Season need: label",
+            "shown": "Season need: label - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "fills the slot for a persona",
+            "flags": []
+          },
+          {
+            "page": "guidance.blueprint.seen",
+            "field": "Seen: persona label",
+            "shown": "Seen: persona label - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "flags": []
+          },
+          {
+            "page": "guidance.blueprint.structure",
+            "field": "Why this structure",
+            "shown": "Why this structure - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "fills the slot for a persona",
+            "flags": []
+          },
+          {
+            "page": "guidance.blueprint.structure",
+            "field": "Structure state",
+            "shown": "Structure state - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "fills the slots {breakers} and {gods} where a note has them",
+            "flags": []
+          },
+          {
+            "page": "guidance.blueprint.structure",
+            "field": "What protects it",
+            "shown": "What protects it - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "fills the slot for a persona",
+            "flags": []
+          },
+          {
+            "page": "guidance.blueprint.unseen",
+            "field": "Unseen: persona label",
+            "shown": "Unseen: persona label - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "flags": []
+          },
+          {
+            "page": "guidance.domain.decade",
+            "field": "Decade heading",
+            "shown": "Decade heading - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "fills the slot for the decade's persona",
+            "flags": []
+          },
+          {
+            "page": "guidance.domain.how",
+            "field": "Seat: name",
+            "shown": "Seat: name - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "seeker",
+            "when": "two seats in one gate: both personas named",
+            "flags": []
+          },
+          {
+            "page": "guidance.domain.locked",
+            "field": "Seat list: name",
+            "shown": "Seat list: name - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "two seats in one gate",
+            "flags": []
+          },
+          {
+            "page": "guidance.domain.seats",
+            "field": "Seat: name",
+            "shown": "Seat: name - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "seeker",
+            "when": "two seats in one gate: both personas named",
+            "flags": []
+          },
+          {
+            "page": "guidance.domain.year",
+            "field": "Year heading",
+            "shown": "Year heading - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "fills the slot for the year's persona",
+            "flags": []
+          },
+          {
+            "page": "guidance.mentor",
+            "field": "Mentor context (sent to the model, never drawn)",
+            "shown": "Mentor context (sent to the model, never drawn) - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "advisor",
+            "when": "every god is sent by its persona name",
+            "flags": []
+          },
+          {
+            "page": "guidance.stars.guests",
+            "field": "Guest: where it sits or when it comes",
+            "shown": "Guest: where it sits or when it comes - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "the persona of the decade it comes with",
+            "flags": []
+          },
+          {
+            "page": "codex.entry",
+            "field": "In your chart line",
+            "shown": "In your chart line - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "The Council: the personas on the three stems",
+            "flags": []
+          },
+          {
+            "page": "codex.hub",
+            "field": "In your chart line",
+            "shown": "In your chart line - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "The Council: the personas on the three stems",
+            "flags": []
+          },
+          {
+            "page": "profile.chart",
+            "field": "Seat row: seat name",
+            "shown": "Seat row: seat name - GOD.persona_name - GOD × 10",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "when": "the persona name the code joins in",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "GOD": [
       {

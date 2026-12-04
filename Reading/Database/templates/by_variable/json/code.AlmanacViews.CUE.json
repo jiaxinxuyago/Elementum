@@ -1,0 +1,178 @@
+{
+  "$variable": "code.AlmanacViews.CUE",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.AlmanacViews.CUE",
+    "type": "text.vocab",
+    "name": "Word of a part of life in a period (Quiet, Open, Tested, Mixed)",
+    "axis": "DOMAIN_STATE",
+    "count": 4,
+    "shown_as": "DOMAIN_STATE × 4",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/almanac/AlmanacViews.jsx",
+      "key": "CUE",
+      "also": [
+        "components/journey/DepthViews.jsx:218 (its own copy of Quiet, Open, Tested, Mixed, read by a domain page)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "DOMAIN_STATE: Computed from a period against the chart.",
+      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+    },
+    "notes": "Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages. The four words are typed in two files.",
+    "pages": [
+      "guidance.domain.open",
+      "almanac.day.sits.lands",
+      "almanac.month",
+      "almanac.month.lands.domains",
+      "almanac.month.lands.open",
+      "almanac.year",
+      "almanac.year.measures.domain",
+      "almanac.year.measures.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.open",
+      "field": "Measures: This year cue",
+      "shown": "Measures: This year cue - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Top two parts of life: cue word",
+      "shown": "Top two parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"Where it lands\": cue word",
+      "shown": "Tile \"Where it lands\": cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "Part of life: cue word",
+      "shown": "Part of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Six parts of life: cue word",
+      "shown": "Six parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Measures tile: state word",
+      "shown": "Measures tile: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.domain",
+      "field": "State word of the part",
+      "shown": "State word of the part - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Six strokes: state word",
+      "shown": "Six strokes: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN_STATE",
+    "display": "DOMAIN_STATE",
+    "name": "How a period touches a part of life",
+    "kind": "computed",
+    "count": 4,
+    "members": [
+      "quiet",
+      "open",
+      "tested",
+      "mixed"
+    ]
+  },
+  "members": [
+    {
+      "member": "quiet",
+      "state": "written"
+    },
+    {
+      "member": "open",
+      "state": "written"
+    },
+    {
+      "member": "tested",
+      "state": "written"
+    },
+    {
+      "member": "mixed",
+      "state": "written"
+    }
+  ]
+}

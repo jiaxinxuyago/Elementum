@@ -1,0 +1,103 @@
+{
+  "$variable": "tpl_almanac · PUSH · mark",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · PUSH · mark",
+    "type": "text.template",
+    "name": "Push line, a mark day",
+    "axis": "MARK",
+    "count": 5,
+    "shown_as": "MARK × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "surface": "push",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"PUSH · mark.birthday\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "MARK: A calendar event of one reader."
+    },
+    "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "MARK",
+    "display": "MARK",
+    "name": "The marks of a reader's calendar",
+    "kind": "computed",
+    "count": 5,
+    "members": [
+      "year",
+      "month",
+      "birthday",
+      "gate",
+      "decade"
+    ]
+  },
+  "members": [
+    {
+      "member": "year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · mark.year",
+          "text": "The new year opens today. Read your year."
+        }
+      ]
+    },
+    {
+      "member": "month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · mark.month",
+          "text": "The month changes today. Read your month."
+        }
+      ]
+    },
+    {
+      "member": "birthday",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · mark.birthday",
+          "text": "Your birthday opens a new year today. Read your year."
+        }
+      ]
+    },
+    {
+      "member": "gate",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · mark.gate",
+          "text": "A different season of your life begins this year. Read your year."
+        }
+      ]
+    },
+    {
+      "member": "decade",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · mark.decade",
+          "text": "The next ten years of your life take shape this year. Read your year."
+        }
+      ]
+    }
+  ]
+}

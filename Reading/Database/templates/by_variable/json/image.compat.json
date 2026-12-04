@@ -1,0 +1,154 @@
+{
+  "$variable": "image.compat",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.compat",
+    "type": "image",
+    "name": "Pair painting of the compatibility reading",
+    "axis": "COMPAT_ART",
+    "count": 11,
+    "shown_as": "COMPAT_ART × 11",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 11,
+    "written": 11,
+    "missing": 0,
+    "status": "live",
+    "fallback": "nothing",
+    "files_on_disk": 11,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/sections/compat_{a}_{b}.png",
+      "key": "compatArt(a, b) · journey/inkArt.jsx"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "COMPAT_ART: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "COMPAT_ART: Its home is two charts at once (ruling 8)."
+    },
+    "notes": "Engine: compatArt over all 25 ordered pairs gives 11 pictures, and 11 are on disk.",
+    "pages": [
+      "compat.fit.open",
+      "compat.fit.reading",
+      "compat.meas.behind",
+      "compat.reveal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.fit.open",
+      "field": "Painting of the pair",
+      "shown": "Painting of the pair - image.compat - COMPAT_ART × 11",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.fit.reading",
+      "field": "Painting of the pair, at the foot",
+      "shown": "Painting of the pair, at the foot - image.compat - COMPAT_ART × 11",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.meas.behind",
+      "field": "Painting of the pair, at the foot",
+      "shown": "Painting of the pair, at the foot - image.compat - COMPAT_ART × 11",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Tile \"How you two fit\": painting of the pair",
+      "shown": "Tile \"How you two fit\": painting of the pair - image.compat - COMPAT_ART × 11",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "COMPAT_ART",
+    "display": "COMPAT_ART",
+    "name": "The picture class of a pair",
+    "kind": "pair",
+    "count": 11,
+    "members": [
+      "same",
+      "water_wood",
+      "wood_fire",
+      "fire_earth",
+      "earth_metal",
+      "metal_water",
+      "fire_metal",
+      "metal_wood",
+      "wood_earth",
+      "earth_water",
+      "water_fire"
+    ]
+  },
+  "members": [
+    {
+      "member": "same",
+      "state": "painted"
+    },
+    {
+      "member": "water_wood",
+      "state": "painted"
+    },
+    {
+      "member": "wood_fire",
+      "state": "painted"
+    },
+    {
+      "member": "fire_earth",
+      "state": "painted"
+    },
+    {
+      "member": "earth_metal",
+      "state": "painted"
+    },
+    {
+      "member": "metal_water",
+      "state": "painted"
+    },
+    {
+      "member": "fire_metal",
+      "state": "painted"
+    },
+    {
+      "member": "metal_wood",
+      "state": "painted"
+    },
+    {
+      "member": "wood_earth",
+      "state": "painted"
+    },
+    {
+      "member": "earth_water",
+      "state": "painted"
+    },
+    {
+      "member": "water_fire",
+      "state": "painted"
+    }
+  ]
+}

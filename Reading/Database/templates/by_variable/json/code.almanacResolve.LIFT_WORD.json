@@ -1,0 +1,171 @@
+{
+  "$variable": "code.almanacResolve.LIFT_WORD",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.almanacResolve.LIFT_WORD",
+    "type": "text.vocab",
+    "name": "The word of a lift step (Weighs on you to Lifts you)",
+    "axis": "LIFT",
+    "count": 5,
+    "shown_as": "LIFT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/almanac/almanacResolve.js",
+      "key": "LIFT_WORD",
+      "also": [
+        "components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "LIFT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "chaptersResolve.js holds the same five words. The five words are typed in two files.",
+    "pages": [
+      "guidance.chapters.chapter",
+      "almanac.day",
+      "almanac.day.sits.open",
+      "almanac.month",
+      "almanac.month.sits.open",
+      "almanac.year",
+      "almanac.year.energy.portrait"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter lift: arrows and word",
+      "shown": "Chapter lift: arrows and word - code.almanacResolve.LIFT_WORD - LIFT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day",
+      "field": "Tile \"How it sits with you\": the lift in words",
+      "shown": "Tile \"How it sits with you\": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Weighs to lifts thread: the lift in words",
+      "shown": "Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"How it sits with you\": the lift in words",
+      "shown": "Tile \"How it sits with you\": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.open",
+      "field": "Weighs to lifts thread: the lift in words",
+      "shown": "Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Energy tile: lift word",
+      "shown": "Energy tile: lift word - code.almanacResolve.LIFT_WORD - LIFT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.portrait",
+      "field": "Lift word",
+      "shown": "Lift word - code.almanacResolve.LIFT_WORD - LIFT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "LIFT",
+    "display": "LIFT",
+    "name": "The lift of a period",
+    "kind": "computed",
+    "count": 5,
+    "members": [
+      "Weighs on you",
+      "Leans against you",
+      "Even",
+      "Leans with you",
+      "Lifts you"
+    ]
+  },
+  "members": [
+    {
+      "member": "Weighs on you",
+      "state": "written"
+    },
+    {
+      "member": "Leans against you",
+      "state": "written"
+    },
+    {
+      "member": "Even",
+      "state": "written"
+    },
+    {
+      "member": "Leans with you",
+      "state": "written"
+    },
+    {
+      "member": "Lifts you",
+      "state": "written"
+    }
+  ]
+}

@@ -1,6 +1,128 @@
 {
   "$variable": "reading",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "POSITION.reading",
+        "kind": "obsolete",
+        "id": "POSITION.reading",
+        "status": "written_no_page",
+        "type": "text.reading",
+        "axis": "GOD_POSITION",
+        "count": 70,
+        "units": 70,
+        "why": "Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: 16 variants drawn only with the switch off. 3 seen with it on in the first walk, never in the deep walk",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      },
+      {
+        "station_key": "CONDITION.reading",
+        "kind": "variable",
+        "id": "CONDITION.reading",
+        "type": "text.reading",
+        "name": "Condition reading (how the Day Master runs)",
+        "axis": "CONDITION",
+        "count": 3,
+        "shown_as": "CONDITION × 3",
+        "forms": 19,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 55,
+        "units_reason": "Units as counted in the station: 55, not 3 × 19. Nine parts (status, mech, gifts, costs, scenes, verb, helps, grow, release) hold 17 to 19 lines a condition, and Balanced has no grow or release line.",
+        "written": 55,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "CONDITION/*.json",
+          "key": "candidates.reading"
+        },
+        "flags": [
+          "AXIS_CHANGED"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
+        },
+        "notes": "Units as counted in the station: 55, not 3 × 19. Nine parts (status, mech, gifts, costs, scenes, verb, helps, grow, release) hold 17 to 19 lines a condition, and Balanced has no grow or release line.",
+        "pages": [
+          "reading.dm.condition",
+          "reading.dm.energies",
+          "reading.dm.run"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.dm.condition",
+            "field": "Gifts and costs",
+            "shown": "Gifts and costs - CONDITION.reading - CONDITION × 3",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.condition",
+            "field": "What helps: the verb",
+            "shown": "What helps: the verb - CONDITION.reading - CONDITION × 3",
+            "type": "text.vocab",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.condition",
+            "field": "What helps: the line",
+            "shown": "What helps: the line - CONDITION.reading - CONDITION × 3",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.energies",
+            "field": "Heading: the functions to grow or to release",
+            "shown": "Heading: the functions to grow or to release - CONDITION.reading - CONDITION × 3",
+            "type": "text.vocab",
+            "from": "free",
+            "when": "the parts grow and release",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.run",
+            "field": "You will recognise it: scenes",
+            "shown": "You will recognise it: scenes - CONDITION.reading - CONDITION × 3",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.run",
+            "field": "Codex: how the condition works",
+            "shown": "Codex: how the condition works - CONDITION.reading - CONDITION × 3",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      },
+      {
+        "station_key": "TG_PATTERN.reading",
+        "kind": "obsolete",
+        "id": "TG_PATTERN.reading",
+        "status": "old_design_only",
+        "type": "text.reading",
+        "axis": "TG_PAIRING",
+        "count": 9,
+        "units": 9,
+        "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). text walk: drawn with the switch off, never with it on",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "POSITION": [
       {

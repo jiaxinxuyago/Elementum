@@ -39,6 +39,12 @@ function pruneDevAssets() {
         const target = path.join(outDir, rel);
         if (fs.existsSync(target)) fs.rmSync(target, { recursive: true });
       }
+      // The data variable map's slim copy is read by the dev bar's Schema tab only. A build without the
+      // dev tools (elementum.life) carries no dev bar, so the file is taken out of it (2026-12-04).
+      if (process.env.VITE_DEVTOOLS !== '1') {
+        const assets = path.join(outDir, 'assets');
+        if (fs.existsSync(assets)) for (const f of fs.readdirSync(assets)) if (/^dataVarMap\.generated-.*\.json$/.test(f)) fs.rmSync(path.join(assets, f));
+      }
       console.log(`\n[prune] removed ${DEV_ONLY_PUBLIC.length} dev-only public entries from ${outDir}`);
     },
   };
@@ -147,6 +153,9 @@ export default defineConfig({
         // Precache the app shell only (code + vector assets). The painted
         // art library is far too large to precache — it runtime-caches below.
         globPatterns: ['**/*.{js,css,html,svg}'],
+        // The dev bar is dev tooling: its chunk loads on demand when the dev tools are on and is never
+        // precached for readers (2026-12-04, with the Schema tab of the data variable map).
+        globIgnores: ['**/DevBar-*.js'],
         // The main chunk passed workbox's 2 MiB default (2.10 MB, 2026-11-14,
         // with the Domains content); 3 MiB keeps it precached for offline use.
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,

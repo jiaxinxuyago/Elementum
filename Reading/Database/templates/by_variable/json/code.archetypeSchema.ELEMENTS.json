@@ -1,0 +1,1608 @@
+{
+  "$variable": "code.archetypeSchema.ELEMENTS",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.archetypeSchema.ELEMENTS",
+    "type": "text.vocab",
+    "name": "Name of an element (Wood, Fire, Earth, Metal, Water)",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "contract/archetypeSchema.js",
+      "key": "ELEMENTS",
+      "also": [
+        "components/journey/journeyData.js:28 EL_NAME (what the reading pages print)",
+        "engine/calculator.js:30 STEM_ELEM (what the Almanac reads)"
+      ]
+    },
+    "flags": [
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL). The five names are held in three tables.",
+    "pages": [
+      "revelation.naming",
+      "revelation.story.energy",
+      "revelation.story.model",
+      "revelation.story.rx",
+      "revelation.story.who",
+      "reading.catalogue",
+      "reading.daymaster.five",
+      "reading.daymaster.sign",
+      "reading.daymaster.type",
+      "reading.dm.core",
+      "reading.dm.energies",
+      "reading.dm.run",
+      "reading.energy",
+      "reading.energy.fn.keywords",
+      "reading.energy.fn.measures",
+      "reading.energy.fn.open",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where",
+      "reading.energy.own.hold",
+      "reading.energy.own.nature",
+      "reading.energy.own.why",
+      "reading.share",
+      "reading.sheet",
+      "guidance.blueprint.runs",
+      "guidance.blueprint.season",
+      "guidance.blueprint.structure",
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.open",
+      "guidance.chapters.sections",
+      "guidance.chapters.years",
+      "codex.entry",
+      "codex.hub",
+      "almanac.day",
+      "almanac.day.cond.open",
+      "almanac.day.cond.why.1",
+      "almanac.day.cond.why.2",
+      "almanac.day.sits.lands",
+      "almanac.day.sits.open",
+      "almanac.day.sits.week",
+      "almanac.day.sits.work.energy",
+      "almanac.day.sits.work.land",
+      "almanac.hub",
+      "almanac.month",
+      "almanac.month.lands.open",
+      "almanac.month.sits.behind",
+      "almanac.month.sits.open",
+      "almanac.month.sits.work.energy",
+      "almanac.month.sits.work.five",
+      "almanac.month.sits.work.land",
+      "almanac.year",
+      "almanac.year.energy.open",
+      "almanac.year.energy.portrait",
+      "almanac.year.zodiac.months",
+      "compat.door",
+      "compat.fit.open",
+      "compat.fit.reading",
+      "compat.meas.open",
+      "compat.reveal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.naming",
+      "field": "Five energies: element name",
+      "shown": "Five energies: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "revelation.story.energy",
+      "field": "Energy kicker: element and its function",
+      "shown": "Energy kicker: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "revelation.story.energy",
+      "field": "Function line",
+      "shown": "Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot for the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "revelation.story.model",
+      "field": "Energy row: element and its function",
+      "shown": "Energy row: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "revelation.story.rx",
+      "field": "Need line",
+      "shown": "Need line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}, the energy to grow first",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "revelation.story.rx",
+      "field": "Circle line",
+      "shown": "Circle line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "revelation.story.who",
+      "field": "Core energy kicker",
+      "shown": "Core energy kicker - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Type line",
+      "shown": "Type line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "fills {El} inside the needs clause",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Circle tile: headline",
+      "shown": "Circle tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: element and its function",
+      "shown": "Energy row: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.daymaster.sign",
+      "field": "Core energy kicker",
+      "shown": "Core energy kicker - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Need line",
+      "shown": "Need line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Circle line",
+      "shown": "Circle line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.core",
+      "field": "Core energy: element name and character",
+      "shown": "Core energy: element name and character - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.core",
+      "field": "Core energy: headline",
+      "shown": "Core energy: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.energies",
+      "field": "Start line",
+      "shown": "Start line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.energies",
+      "field": "Release and grow line",
+      "shown": "Release and grow line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {ease} and {seek}, lists of element names",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.energies",
+      "field": "Energy row: headline",
+      "shown": "Energy row: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Run headline",
+      "shown": "Run headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {Core}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Codex: which element is Body and which is Mind",
+      "shown": "Codex: which element is Body and which is Mind - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills both slots",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Codex: score line",
+      "shown": "Codex: score line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {Core} inside the reason",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Codex: test row, the line",
+      "shown": "Codex: test row, the line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {MonthEl} and {Core}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Pager: the energy before and the energy after",
+      "shown": "Pager: the energy before and the energy after - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: element name and character",
+      "shown": "Energy tile: element name and character - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: headline",
+      "shown": "Energy tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: caption of the mark",
+      "shown": "Energy tile: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: function line",
+      "shown": "Function tile: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.keywords",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.measures",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.open",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.open",
+      "field": "Title",
+      "shown": "Title - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.hold",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: eyebrow",
+      "shown": "Nature card: eyebrow - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: headline",
+      "shown": "Nature card: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: caption of the mark",
+      "shown": "Nature card: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "Back row: element name",
+      "shown": "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "Mechanism: heading",
+      "shown": "Mechanism: heading - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "Across your chart: heading",
+      "shown": "Across your chart: heading - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "When it comes and when it returns: note line",
+      "shown": "When it comes and when it returns: note line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.share",
+      "field": "Five energies: element name",
+      "shown": "Five energies: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Sheet head: headline",
+      "shown": "Sheet head: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {El}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Sheet head: function line",
+      "shown": "Sheet head: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: caption of the mark",
+      "shown": "Card: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.blueprint.runs",
+      "field": "Share figure: element names",
+      "shown": "Share figure: element names - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "all_shown": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.blueprint.runs",
+      "field": "Strongest energies line",
+      "shown": "Strongest energies line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slots {a} and {b}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season and structure bridge line",
+      "shown": "Season and structure bridge line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot {element}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Why this structure",
+      "shown": "Why this structure - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot {element}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Underneath heading of the chapter",
+      "shown": "Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Chapter energy reading",
+      "shown": "Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Chapter ground line",
+      "shown": "Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el} and {g}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Part-of-life line of the chapter",
+      "shown": "Part-of-life line of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Decade label",
+      "shown": "Decade label - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot for the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Decade line",
+      "shown": "Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Lock line of the years",
+      "shown": "Lock line of the years - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot for the year's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy: element name over its ground",
+      "shown": "Chapter energy: element name over its ground - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Underneath heading of the chapter",
+      "shown": "Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy reading",
+      "shown": "Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter ground line",
+      "shown": "Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el} and {g}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Decade line",
+      "shown": "Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Decade label",
+      "shown": "Decade label - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot for the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: head",
+      "shown": "Year card: head - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "when": "fills the slot for the year's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: new decade line",
+      "shown": "Year card: new decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "when": "fills the slot for the new decade's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Chapter energy reading",
+      "shown": "Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Working with it line",
+      "shown": "Working with it line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Part-of-life line of the chapter",
+      "shown": "Part-of-life line of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Lock line of the years",
+      "shown": "Lock line of the years - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot for the year's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: energy line",
+      "shown": "Year card: energy line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Seek: element and function",
+      "shown": "Seek: element and function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "singleton": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Seek: which decade brings it",
+      "shown": "Seek: which decade brings it - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade label",
+      "shown": "Decade label - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot for the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade line",
+      "shown": "Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade ground line",
+      "shown": "Decade ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el} and {g}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Underneath heading of the decade",
+      "shown": "Underneath heading of the decade - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Decade label",
+      "shown": "Decade label - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot for the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Decade line",
+      "shown": "Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Claim headline",
+      "shown": "Claim headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "fills the slot for the chapter's and the decade's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Age line: element name of each decade",
+      "shown": "Age line: element name of each decade - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Part-of-life line of the chapter",
+      "shown": "Part-of-life line of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Lock line of the years",
+      "shown": "Lock line of the years - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot for the year's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Working with it line",
+      "shown": "Working with it line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Seek: element and function",
+      "shown": "Seek: element and function - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "singleton": true,
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Seek: which decade brings it",
+      "shown": "Seek: which decade brings it - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot for the element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: head",
+      "shown": "Year card: head - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot for the year's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: new decade line",
+      "shown": "Year card: new decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot for the new decade's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: energy line",
+      "shown": "Year card: energy line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.entry",
+      "field": "In your chart line",
+      "shown": "In your chart line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "the element names",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "codex.hub",
+      "field": "In your chart line",
+      "shown": "In your chart line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "the element names",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day",
+      "field": "Header: eyebrow (the date and the element of the day)",
+      "shown": "Header: eyebrow (the date and the element of the day) - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the day's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day",
+      "field": "Header: headline",
+      "shown": "Header: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slot {el}: the element of the period",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.open",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the day's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.why.1",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slot: the Day Master's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.why.2",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slot: the Day Master's element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "the element of the day's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the day's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "the element of the day's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Days to plan around: headline of the day",
+      "shown": "Days to plan around: headline of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "seeker"
+      ],
+      "when": "slot {el}: the element of the period",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Energy rows: element names",
+      "shown": "Energy rows: element names - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots: the element of the stem and of the branch",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Energy line of the day",
+      "shown": "Energy line of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slot {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Ground line (the energy under it)",
+      "shown": "Ground line (the energy under it) - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots {g} and {e}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing clause",
+      "shown": "Landing clause - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots: the two elements",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Day tile: eyebrow (the date and the element of the day)",
+      "shown": "Day tile: eyebrow (the date and the element of the day) - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the day's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Day tile: headline",
+      "shown": "Day tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slot {el}: the element of the period",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Month tile: headline",
+      "shown": "Month tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slot {el}: the element of the period",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: eyebrow (the element of the year)",
+      "shown": "Year tile: eyebrow (the element of the year) - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the year's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: headline",
+      "shown": "Year tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slot {el}: the element of the period",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: eyebrow (the date and the element of the month)",
+      "shown": "Header: eyebrow (the date and the element of the month) - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the month's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: headline",
+      "shown": "Header: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slot {el}: the element of the period",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Eyebrow: the date and the element of the month",
+      "shown": "Eyebrow: the date and the element of the month - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the month's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Eyebrow: the date and the element of the month",
+      "shown": "Eyebrow: the date and the element of the month - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "the element of the month's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Days to plan around this month: headline of the day",
+      "shown": "Days to plan around this month: headline of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "slot {el}: the element of the period",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.open",
+      "field": "Eyebrow: the date and the element of the month",
+      "shown": "Eyebrow: the date and the element of the month - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the element of the month's stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Energy rows: element names",
+      "shown": "Energy rows: element names - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots: the element of the stem and of the branch",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Energy line of the month",
+      "shown": "Energy line of the month - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slot {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Ground line (the energy under it)",
+      "shown": "Ground line (the energy under it) - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots {g} and {e}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.five",
+      "field": "Birth season line",
+      "shown": "Birth season line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots: the elements asked for",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing clause",
+      "shown": "Landing clause - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "slots: the two elements",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Energy tile: function line",
+      "shown": "Energy tile: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Function line",
+      "shown": "Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.portrait",
+      "field": "What you are made of: paragraph",
+      "shown": "What you are made of: paragraph - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the slots {dm} and {top}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "What lies ahead: line",
+      "shown": "What lies ahead: line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.door",
+      "field": "Add tile: who the reader's chart looks for",
+      "shown": "Add tile: who the reader's chart looks for - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "slot {El}: the element the chart needs",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.fit.open",
+      "field": "Eyebrow: the two of you and the two elements",
+      "shown": "Eyebrow: the two of you and the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.template",
+      "from": "free",
+      "when": "the elements of the two Day Masters",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.fit.reading",
+      "field": "Teaser of the pair (Free)",
+      "shown": "Teaser of the pair (Free) - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slots {You} and {They}: the two elements",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.meas.open",
+      "field": "Eyebrow: the two of you and the two elements",
+      "shown": "Eyebrow: the two of you and the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.template",
+      "from": "free",
+      "when": "the elements of the two Day Masters",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Bond: the two elements",
+      "shown": "Bond: the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.template",
+      "from": "free",
+      "when": "the elements of the two Day Masters",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "written"
+    },
+    {
+      "member": "fire",
+      "state": "written"
+    },
+    {
+      "member": "earth",
+      "state": "written"
+    },
+    {
+      "member": "metal",
+      "state": "written"
+    },
+    {
+      "member": "water",
+      "state": "written"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "$variable": "metric.relation.family",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.relation.family",
+    "type": "metric",
+    "name": "Relation mark: how an energy stands to the Day Master (own, feeds you, shapes you, you feed, you shape)",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 0,
+    "status": "live",
+    "outcomes": {
+      "axis": "FAMILY",
+      "count": 5
+    },
+    "source": {
+      "kind": "code",
+      "path": "components/journey/journeyData.js",
+      "key": "buildElementScreen · edge (lines 603 to 607)"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "A measure family the inventory missed. One mark an energy. Its outcome is the energy's relation to the Day Master, the same class as FAMILY seen from the Day Master (ruling 3).",
+    "pages": [
+      "reading.energy",
+      "reading.energy.own.nature",
+      "reading.sheet"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: relation mark",
+      "shown": "Energy tile: relation mark - metric.relation.family - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: relation mark",
+      "shown": "Nature card: relation mark - metric.relation.family - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: relation mark",
+      "shown": "Card: relation mark - metric.relation.family - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "fire",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "earth",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "metal",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "water",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

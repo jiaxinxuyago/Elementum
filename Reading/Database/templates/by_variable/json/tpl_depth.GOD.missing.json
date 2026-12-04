@@ -1,0 +1,162 @@
+{
+  "$variable": "tpl_depth · GOD · missing",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · GOD · missing",
+    "type": "text.reading",
+    "name": "Missing god line",
+    "axis": "GOD",
+    "count": 10,
+    "shown_as": "GOD × 10",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 10,
+    "written": 10,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"GOD bijian · missing\"] and its family"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "",
+    "pages": [
+      "guidance.blueprint.runs"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.runs",
+      "field": "Missing god: line",
+      "shown": "Missing god: line - tpl_depth · GOD · missing - GOD × 10",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "GOD",
+    "display": "GOD",
+    "name": "The ten gods",
+    "kind": "primitive",
+    "count": 10,
+    "members": [
+      "比肩",
+      "劫财",
+      "食神",
+      "伤官",
+      "偏财",
+      "正财",
+      "七杀",
+      "正官",
+      "偏印",
+      "正印"
+    ]
+  },
+  "members": [
+    {
+      "member": "比肩",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD bijian · missing",
+          "text": "Going it alone is never your first move. With a team or a close friend beside you, you find your footing faster and hold it longer."
+        }
+      ]
+    },
+    {
+      "member": "劫财",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD jiecai · missing",
+          "text": "Winning for its own sake leaves you cold, and you rarely line yourself up against friends. When a colleague wants the same post, you find out how much you want it."
+        }
+      ]
+    },
+    {
+      "member": "食神",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD shishen · missing",
+          "text": "A free afternoon needs a reason before you let yourself have it. You plan your pleasures like tasks, a booked dinner or a day off on the calendar, and relax best when someone else sets the table."
+        }
+      ]
+    },
+    {
+      "member": "伤官",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD shangguan · missing",
+          "text": "Arguing back is not your first reflex when a plan looks wrong. You follow the brief as written and raise objections late and politely, after the decision is made."
+        }
+      ]
+    },
+    {
+      "member": "偏财",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD piancai · missing",
+          "text": "Offers you did not chase seldom find you, and side doors stay shut until you knock. You earn by the front route, one job at a time, trusting what you worked for over a windfall."
+        }
+      ]
+    },
+    {
+      "member": "正财",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengcai · missing",
+          "text": "You do the books when you must and not a day sooner. You handle money in bursts and forget it for months, leaning on a reminder or a spreadsheet to keep track."
+        }
+      ]
+    },
+    {
+      "member": "七杀",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD qisha · missing",
+          "text": "You do not go looking for a fight to prove yourself. You find out how strong you are only when someone pushes you hard, and the answer surprises you."
+        }
+      ]
+    },
+    {
+      "member": "正官",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengguan · missing",
+          "text": "No rulebook comes built into you. You find where the lines are by crossing one, and you take a rule seriously once someone shows you what it protects."
+        }
+      ]
+    },
+    {
+      "member": "偏印",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD pianyin · missing",
+          "text": "Odd subjects and second thoughts rarely pull at you. You take knowledge as it is taught and act on a straight answer before you think to question it."
+        }
+      ]
+    },
+    {
+      "member": "正印",
+      "state": "written",
+      "lines": [
+        {
+          "key": "GOD zhengyin · missing",
+          "text": "You learned early to reassure yourself and to praise your own effort. You trust help more when you did not have to ask for it."
+        }
+      ]
+    }
+  ]
+}

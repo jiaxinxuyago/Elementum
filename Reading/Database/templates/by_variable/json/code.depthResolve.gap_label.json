@@ -1,0 +1,77 @@
+{
+  "$variable": "code.depthResolve.gap_label",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.depthResolve.gap_label",
+    "type": "text.template",
+    "name": "Label of a gap row: the reader's chapter holds no seat for this domain",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "resolveDomainView · gap label"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "Slots: the chapter name, its start age, the domain name.",
+    "pages": [
+      "guidance.domain.locked",
+      "guidance.domain.seats"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.locked",
+      "field": "Seat list: name",
+      "shown": "Seat list: name - code.depthResolve.gap_label - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "when": "a gap row: its label only",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Gap row",
+      "shown": "Gap row - code.depthResolve.gap_label - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

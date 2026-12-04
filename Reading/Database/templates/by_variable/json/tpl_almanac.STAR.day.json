@@ -1,0 +1,148 @@
+{
+  "$variable": "tpl_almanac · STAR · day",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · STAR · day",
+    "type": "text.reading",
+    "name": "Star day line",
+    "axis": "STAR_DAY",
+    "count": 8,
+    "shown_as": "STAR_DAY × 8 (5 to write)",
+    "to_write": 5,
+    "to_write_note": "Left out: 空亡 (it reads the Void line, tpl_almanac · TEMPLATED · land.void), and 文昌 and 红鸾, which score under the lead line and never lead a day.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "units_reason": "Units 5, not 8: five stars can lead a day. 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line.",
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"STAR taohua · day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STAR_DAY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "STAR_DAY: Computed from a day against the chart."
+    },
+    "notes": "Units 5, not 8: five stars can lead a day. 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line. To write: 5 of 8. Left out: 空亡 (it reads the Void line, tpl_almanac · TEMPLATED · land.void), and 文昌 and 红鸾, which score under the lead line and never lead a day.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "a star day leads",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Day reading: what leads the day",
+      "shown": "Day reading: what leads the day - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "a star day leads",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STAR_DAY",
+    "display": "STAR_DAY",
+    "name": "The stars of a passing day",
+    "kind": "computed",
+    "count": 8,
+    "members": [
+      "tianyi",
+      "kongwang",
+      "taohua",
+      "yima",
+      "tiande",
+      "yuede",
+      "wenchang",
+      "hongluan"
+    ]
+  },
+  "members": [
+    {
+      "member": "tianyi",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR tianyi · day",
+          "text": "You get help from someone with standing, an elder or a near stranger who owes you no favour. You pay for it with a little pride."
+        }
+      ]
+    },
+    {
+      "member": "kongwang",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "taohua",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR taohua · day",
+          "text": "People notice you more than usual today, with glances and easy talk. You draw attention you did not seek, and some of it wants your reply."
+        }
+      ]
+    },
+    {
+      "member": "yima",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR yima · day",
+          "text": "You spend the day on the move, with a trip, an errand across town or a change of place. Your plans stretch to fit the distance."
+        }
+      ]
+    },
+    {
+      "member": "tiande",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR tiande · day",
+          "text": "Tense moments today arrive with less weight, and harsh words land more gently. That lasts only while you keep your own tone mild."
+        }
+      ]
+    },
+    {
+      "member": "yuede",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR yuede · day",
+          "text": "You hit a setback today that carries something useful inside it. The gain in it comes out only through your own work."
+        }
+      ]
+    },
+    {
+      "member": "wenchang",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "hongluan",
+      "state": "not written for (see to_write in the record)"
+    }
+  ]
+}

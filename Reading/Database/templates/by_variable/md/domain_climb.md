@@ -4,6 +4,29 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `POSITION.domain_climb` | `POSITION.domain_climb` | text.reading | GOD·POSITION·DOMAIN × 160 | 5 | 1 | 620 | 620 | 0 | live | NEW_AXIS |
+
+Fields that draw `POSITION.domain_climb`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `guidance.domain.how`: How you are: recognition - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 (text.reading, from free). When: a seat leads the domain: its recognition
+- `guidance.domain.how`: Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 (text.reading, from seeker)
+- `guidance.domain.open`: Headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 (text.reading, from free). When: a seat leads the domain: its headline
+- `guidance.domain.seats`: Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 (text.reading, from seeker)
+- `guidance.domains`: Scroll: headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 (text.teaser, from free). When: a seat leads the domain: its headline
+
+Note: Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (headline, recognition, lived), a Month Gate seat adds the past form, a Day Gate seat holds all five, an Hour Gate seat adds the ahead form.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## POSITION (×70)
 
 ### The Twin at the Year Gate · 比肩在年干

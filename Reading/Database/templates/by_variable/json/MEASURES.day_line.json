@@ -1,0 +1,153 @@
+{
+  "$variable": "MEASURES.day_line",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "MEASURES.day_line",
+    "type": "text.reading",
+    "name": "Day measure line (a line for each band, in two alternates)",
+    "axis": "DAY_MEASURE_BAND",
+    "count": 15,
+    "shown_as": "DAY_MEASURE·BAND × 15",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 2,
+    "units": 30,
+    "written": 0,
+    "missing": 30,
+    "status": "planned",
+    "ruling": "CBR-1 A",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DAY_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DAY_MEASURE_BAND: Keyed by a computed outcome of a day (ruling 9)."
+    },
+    "notes": "CBR-1 A: 30 new lines. They wait for the methods tests and the BaZi reader's check of the day rules (MMR-2 A).",
+    "pages": [
+      "almanac.day.cond.measures"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: its line (Drive)",
+      "shown": "Measure: its line (Drive) - MEASURES.day_line - DAY_MEASURE·BAND × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "planned (CBR-1 A): a line of its own for each band of each measure. Not written",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect)",
+      "shown": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - MEASURES.day_line - DAY_MEASURE·BAND × 15",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "planned (CBR-1 A): a line of its own for each band of each measure. Not written",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DAY_MEASURE_BAND",
+    "display": "DAY_MEASURE·BAND",
+    "name": "Day measure by band",
+    "kind": "computed",
+    "count": 15,
+    "members": [
+      "drive=Drive_low",
+      "drive=Drive_mid",
+      "drive=Drive_high",
+      "mood=Mood_low",
+      "mood=Mood_mid",
+      "mood=Mood_high",
+      "stamina=Stamina_low",
+      "stamina=Stamina_mid",
+      "stamina=Stamina_high",
+      "closeness=Intimacy_low",
+      "closeness=Intimacy_mid",
+      "closeness=Intimacy_high",
+      "mind=Instinct vs Intellect_low",
+      "mind=Instinct vs Intellect_mid",
+      "mind=Instinct vs Intellect_high"
+    ]
+  },
+  "members": [
+    {
+      "member": "drive=Drive_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "drive=Drive_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "drive=Drive_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mood=Mood_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mood=Mood_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mood=Mood_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "stamina=Stamina_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "stamina=Stamina_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "stamina=Stamina_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "closeness=Intimacy_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "closeness=Intimacy_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "closeness=Intimacy_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mind=Instinct vs Intellect_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mind=Instinct vs Intellect_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "mind=Instinct vs Intellect_high",
+      "state": "missing: to be written"
+    }
+  ]
+}

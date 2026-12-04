@@ -1,6 +1,61 @@
 {
   "$variable": "carry",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_PAIR.carry",
+        "kind": "variable",
+        "id": "ELEMENT_PAIR.carry",
+        "type": "text.reading",
+        "name": "Carry line (the state of an energy and its step)",
+        "axis": "ELEMENT_PAIR_CARRY_STATE",
+        "count": 115,
+        "shown_as": "ELEMENT·PAIR·CARRY_STATE × 115",
+        "forms": 2,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 230,
+        "written": 230,
+        "missing": 0,
+        "written_unreachable": 100,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_PAIR/*.json",
+          "key": "candidates.carry"
+        },
+        "flags": [
+          "NEW_AXIS",
+          "SPECIAL_FAMILY"
+        ],
+        "flag_note": {
+          "NEW_AXIS": "ELEMENT_PAIR_CARRY_STATE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+          "SPECIAL_FAMILY": "ELEMENT_PAIR_CARRY_STATE: One of its parts is a computed state (CARRY_STATE)."
+        },
+        "notes": "Two lines a cell: the clause and the remedy. The station also holds 50 catalyst and friction cells (100 lines) that no code reads: journeyData.js stateTurn reads six states.",
+        "pages": [
+          "reading.energy.fn.remedy"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.energy.fn.remedy",
+            "field": "State line",
+            "shown": "State line - ELEMENT_PAIR.carry - ELEMENT·PAIR·CARRY_STATE × 115",
+            "type": "text.reading",
+            "from": "free",
+            "when": "when the amount speaks: missing, wide, spared, thin, excess or unrooted. Its clause and its remedy joined",
+            "flags": [
+              "NEW_AXIS",
+              "SPECIAL_FAMILY"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_PAIR": [
       {

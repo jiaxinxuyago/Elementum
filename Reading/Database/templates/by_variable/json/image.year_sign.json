@@ -1,0 +1,149 @@
+{
+  "$variable": "image.year_sign",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.year_sign",
+    "type": "image",
+    "name": "Year sign painting",
+    "axis": "JIAZI",
+    "count": 60,
+    "shown_as": "JIAZI × 60",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 60,
+    "written": 1,
+    "missing": 59,
+    "status": "partial",
+    "ruling": "ASR-3 A",
+    "fallback": "the year element painting",
+    "files_on_disk": 1,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/sections/yearsign_{el}_{animal}.png",
+      "key": "sectionArt('yearsign')"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "ASR-3 A: one painting a year sign. The Year page shows three years (2025, 2026, 2027), and one of the three is painted (the Fire Horse). The Fire Goat is due before 4 February 2027. The full class is 60 and grows one a year. Keyed by the calendar class alone: one is due a year (ruling 26).",
+    "pages": [
+      "almanac.hub",
+      "almanac.year",
+      "almanac.year.zodiac.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: painting",
+      "shown": "Year tile: painting - image.year_sign - JIAZI × 60",
+      "type": "image",
+      "from": "free",
+      "when": "the year's animal is painted (yearsign_{element}_{animal})",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Zodiac tile: painting of the year",
+      "shown": "Zodiac tile: painting of the year - image.year_sign - JIAZI × 60",
+      "type": "image",
+      "from": "free",
+      "when": "when the year sign is painted",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Painting of the year",
+      "shown": "Painting of the year - image.year_sign - JIAZI × 60",
+      "type": "image",
+      "from": "free",
+      "when": "when the year sign is painted",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "JIAZI",
+    "display": "JIAZI",
+    "name": "The sixty signs",
+    "kind": "calendar",
+    "count": 60,
+    "members": [
+      "甲子",
+      "乙丑",
+      "丙寅",
+      "丁卯",
+      "戊辰",
+      "己巳",
+      "庚午",
+      "辛未",
+      "壬申",
+      "癸酉",
+      "甲戌",
+      "乙亥",
+      "丙子",
+      "丁丑",
+      "戊寅",
+      "己卯",
+      "庚辰",
+      "辛巳",
+      "壬午",
+      "癸未",
+      "甲申",
+      "乙酉",
+      "丙戌",
+      "丁亥",
+      "戊子",
+      "己丑",
+      "庚寅",
+      "辛卯",
+      "壬辰",
+      "癸巳",
+      "甲午",
+      "乙未",
+      "丙申",
+      "丁酉",
+      "戊戌",
+      "己亥",
+      "庚子",
+      "辛丑",
+      "壬寅",
+      "癸卯",
+      "甲辰",
+      "乙巳",
+      "丙午",
+      "丁未",
+      "戊申",
+      "己酉",
+      "庚戌",
+      "辛亥",
+      "壬子",
+      "癸丑",
+      "甲寅",
+      "乙卯",
+      "丙辰",
+      "丁巳",
+      "戊午",
+      "己未",
+      "庚申",
+      "辛酉",
+      "壬戌",
+      "癸亥"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "$variable": "MEASURES.domain_line",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "MEASURES.domain_line",
+    "type": "text.reading",
+    "name": "Domain measure line (a line for each band)",
+    "axis": "DOMAIN_MEASURE_BAND",
+    "count": 9,
+    "shown_as": "DOMAIN_MEASURE·BAND × 9",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 9,
+    "written": 0,
+    "missing": 9,
+    "status": "planned",
+    "ruling": "CBR-1 A",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DOMAIN_MEASURE_BAND: Keyed by a computed outcome (ruling 9)."
+    },
+    "notes": "CBR-1 A: 9 new lines. Today the page shows a cue word built in code.",
+    "pages": [
+      "guidance.domain.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.open",
+      "field": "Measure line (planned)",
+      "shown": "Measure line (planned) - MEASURES.domain_line - DOMAIN_MEASURE·BAND × 9",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN_MEASURE_BAND",
+    "display": "DOMAIN_MEASURE·BAND",
+    "name": "Domain measure by band",
+    "kind": "computed",
+    "count": 9,
+    "members": [
+      "weight=Weight_low",
+      "weight=Weight_mid",
+      "weight=Weight_high",
+      "year=This year_low",
+      "year=This year_mid",
+      "year=This year_high",
+      "effort=How it comes_low",
+      "effort=How it comes_mid",
+      "effort=How it comes_high"
+    ]
+  },
+  "members": [
+    {
+      "member": "weight=Weight_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "weight=Weight_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "weight=Weight_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "year=This year_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "year=This year_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "year=This year_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "effort=How it comes_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "effort=How it comes_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "effort=How it comes_high",
+      "state": "missing: to be written"
+    }
+  ]
+}

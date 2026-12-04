@@ -1,6 +1,109 @@
 {
   "$variable": "yourNature_desc",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.yourNature_desc",
+        "kind": "variable",
+        "id": "STEM.yourNature_desc",
+        "type": "text.reading",
+        "name": "Your nature, the Day Master baseline",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 10,
+        "written": 10,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.yourNature_desc"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "",
+        "pages": [
+          "reading.daymaster.claims",
+          "reading.dm.condition",
+          "reading.dm.core"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.daymaster.claims",
+            "field": "Your nature",
+            "shown": "Your nature - STEM.yourNature_desc - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.condition",
+            "field": "Your nature under this condition",
+            "shown": "Your nature under this condition - STEM.yourNature_desc - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "when the stem has no line for the condition",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.core",
+            "field": "Its character",
+            "shown": "Its character - STEM.yourNature_desc - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "when the baseline differs from the line by condition, which page 4 shows",
+            "flags": []
+          }
+        ]
+      },
+      {
+        "station_key": "STEM_BAND.yourNature_desc",
+        "kind": "variable",
+        "id": "STEM_BAND.yourNature_desc",
+        "type": "text.reading",
+        "name": "Your nature, by condition",
+        "axis": "STEM_BAND",
+        "count": 30,
+        "shown_as": "STEM·BAND × 30",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 30,
+        "written": 30,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM_BAND/*.json",
+          "key": "candidates.yourNature_desc"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "",
+        "pages": [
+          "reading.dm.condition"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.dm.condition",
+            "field": "Your nature under this condition",
+            "shown": "Your nature under this condition - STEM_BAND.yourNature_desc - STEM·BAND × 30",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

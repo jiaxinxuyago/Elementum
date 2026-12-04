@@ -1,6 +1,68 @@
 {
   "$variable": "mechanism",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_PAIR.mechanism",
+        "kind": "variable",
+        "id": "ELEMENT_PAIR.mechanism",
+        "type": "text.reading",
+        "name": "How the energy acts on the Day Master (mechanism)",
+        "axis": "ELEMENT_PAIR",
+        "count": 25,
+        "shown_as": "ELEMENT·PAIR × 25",
+        "forms": 4,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 100,
+        "written": 100,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_PAIR/*.json",
+          "key": "candidates.mechanism"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "Four lines a pair: the classical line in Chinese, the base line, the turn for an energy to grow, the turn for an energy to release.",
+        "pages": [
+          "reading.energy.fn.remedy",
+          "reading.energy.own.why"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.energy.fn.remedy",
+            "field": "State line",
+            "shown": "State line - ELEMENT_PAIR.mechanism - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "when": "else the turn of the mechanism: friction_turn for an energy to release, catalyst_turn for one to grow",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.why",
+            "field": "Mechanism: classical line",
+            "shown": "Mechanism: classical line - ELEMENT_PAIR.mechanism - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.why",
+            "field": "Mechanism: how the energy acts on you",
+            "shown": "Mechanism: how the energy acts on you - ELEMENT_PAIR.mechanism - ELEMENT·PAIR × 25",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_PAIR": [
       {

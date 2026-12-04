@@ -84,3 +84,46 @@ Born 1995-04-29 at 18:00 in Beijing → pillars 乙亥 / 庚辰 / 庚寅 / 乙�
 | **Version** | 2.2 · 2026-09-21 (Construct column refreshed to the ruled state per axis; 2.1 · 2026-07-30 taxonomy finalized) |
 | **Status** | OWNS the axis taxonomy normatively (owner-finalized 2026-07-30); the prose sections are orientation |
 | **Audience** | Anyone entering the reading library cold |
+
+## Addendum 2026-12-04 · The axes of the data variable map
+
+The data variable map (REA_03, rebuilt 2026-12-04 for the Beta 1 design) traced every field of the UI to its variable and its axis family. It found classes of archetypes this document does not name, and classes it names that the code no longer keys content by. The list below is written by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/axes.json`. The full catalogue, with the basis, the proof and the members of every axis, is REA_03 M3. The taxonomy above is left as it was finalized: the owner rules which of these classes join it.
+
+<!-- GENERATED:datamap:rea01 START -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a2d67a70e8a4). Do not edit between the marks. -->
+
+The map of 2026-12-04 holds 133 axes: 122 live and 11 obsolete. 101 of the live ones had no folder of their own in the station and no name in this document.
+
+**Axes with content still to write (11).**
+
+| Axis | Count | Name | Variables |
+|---|---|---|---|
+| `GOD·DOMAIN·PERIOD_SIDE` | 60 | God by part of life, helping or heavy | 3 |
+| `FAMILY·ENERGY_STATE` | 17 | Function by the state of its energy | 12 |
+| `DAY_MEASURE` | 5 | The five day measures | 5 |
+| `PAIR_MEASURE` | 7 | The seven pair measures | 5 |
+| `DOMAIN_MEASURE` | 3 | The three measures of a part of life | 2 |
+| `FUNCTION_MEASURE·BAND` | 75 | Function measure by band (and side, for a trait) | 1 |
+| `DAY_MEASURE·BAND` | 15 | Day measure by band | 1 |
+| `PAIR_MEASURE·BAND` | 21 | Pair measure by band | 1 |
+| `DOMAIN_MEASURE·BAND` | 9 | Domain measure by band | 1 |
+| `JIAZI` | 60 | The sixty signs | 17 |
+| `WORLD_YEAR` | 9 | The years with a world hexagram | 5 |
+
+**Axes that are written and need only a name and a home (76).** `POLARITY` 2, `BRANCH` 12, `POLE` 3, `DIRECTION` 2, `VOLUME` 5, `GATE` 4, `DOMAIN` 8, `STAR` 19, `STAR_KIND` 2, `STAR_FAMILY` 8, `STRUCTURE` 11, `STRUCTURE_STATUS` 3, `BOND` 6, `LIFE_STAGE` 12, `HEXAGRAM` 64, `ELEMENT_PAIR_OTHER` 20, `ELEMENT·GOD·DIRECTION` 100, `ELEMENT·PAIR·CARRY_STATE` 115, `STEM·ELEMENT` 50, `ELEMENT·POLARITY` 10, `STEM·MONTH` 120, `GOD·DOMAIN` 30, `GOD·POSITION·DOMAIN` 160, `TG_PAIRING·DOMAIN` 18, `STAR·GATE` 68, `GOD·SHOWN` 30, `GOD·SEEN_KIND` 20, `DOMAIN·GATE` 21, `FAMILY·VOLUME` 25, `FAMILY·LEVEL_BAND` 15, `FAMILY·POLE` 15, `FAMILY·BRIDGE` 10, `FAMILY·DIRECTION` 10, `FAMILY·GATE·DIRECTION` 40, `FAMILY·DOMAIN·DIRECTION` 80, `CONDITION·FAMILY` 12, `LEVEL` 5, `THREAD_STAND` 5, `LIFT` 5, `FAMILY·PERIOD·POLE` 13, `GROUND` 5, `GROUND·DIRECTION` 10, `NEED_STATE` 7, `BRIDGE` 2, `STRENGTH_TEST_OUTCOME` 4, `TEST_RESULT` 3, `STRUCTURE_RULE` 9, `STRUCTURE_STATE` 87, `SHOWN` 3, `BOND·GATE_SET` 41, `YEAR_REACTION` 14, `YEAR_REACTION·FAMILY` 22, `YEAR_REACTION·FAMILY·STRENGTH` 42, `MEET_KIND` 4, `TURN_KIND·POLE` 9, `DOMAIN_STATE` 4, `EVENT_KIND` 6, `EVENT_KIND·GATE` 24, `LANDING` 25, `LEAD_KIND` 12, `PILLAR_ECHO` 2, `PERIOD_LEAD` 37, `MARK` 5, `STAR_DAY` 8, `DAY_SIGN` 8, `TIE` 7, `ANIMAL` 12, `PERIOD` 3, `TIME_SPAN` 5, `LUNAR_SIDE` 2, `ELEMENT_PAIR_UNORDERED` 15, `PAIR_RELATION` 5, `COMPAT_ART` 11, `CHART` 1, `PAIR` 1, `CODEX_ENTRY` 8.
+
+**Parts and sets of outcomes (14).** `STRENGTH` 2, `ROLE` 5, `TRIGRAM` 8, `LEVEL_BAND` 3, `ENERGY_STATE` 7, `PERIOD_SIDE` 2, `CARRY_STATE` 8, `BREAKER` 16, `BREAKER_DETAIL` 12, `SEEN_KIND` 2, `GATE_SET` 11, `TURN_KIND` 3, `SOLAR_TERM` 12, `STAR_ARRIVAL_PERIOD` 2.
+
+**Axes this document names that the code now holds differently (7).**
+
+- `FAMILY` × 5: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.
+- `CONDITION` × 3: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2).
+- `REMEDY` × 2: REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2).
+- `DOMAIN` × 8: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).
+- `TG_PAIRING` × 9: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D).
+- `GOD·POSITION` × 70: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1).
+- `TEMPLATED` × 1: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.
+
+**Axes the map retires (11).** No content of the new design is keyed by them. `STEM·BAND·PATTERN` 150, `CHART_PATTERN` 5, `SCHEMA_LIFE_DOMAIN` 4, `SELF_REPORT_CHAPTER` 5, `SELF_REPORT_DOMAIN` 5, `SELF_REPORT_CHAPTER·ELEMENT` 25, `SELF_REPORT_DOMAIN·ELEMENT` 25, `DRAW_DECK` 5, `ROLE_STATE` 8, `PRESENCE` 4, `SEASON_JOB` 6.
+
+<!-- GENERATED:datamap:rea01 END -->

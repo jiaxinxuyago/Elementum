@@ -1,0 +1,721 @@
+{
+  "$variable": "tpl_year · hexname",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · hexname",
+    "type": "text.vocab",
+    "name": "Name of your own sign",
+    "axis": "HEXAGRAM",
+    "count": 64,
+    "shown_as": "HEXAGRAM × 64",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 64,
+    "written": 64,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"hexname.1\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
+    },
+    "notes": "",
+    "pages": [
+      "almanac.year.energy.open",
+      "almanac.year.energy.signs"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Contents: section titles under each part",
+      "shown": "Contents: section titles under each part - tpl_year · hexname - HEXAGRAM × 64",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "a reader with a birth hour",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "Sign box: sign name",
+      "shown": "Sign box: sign name - tpl_year · hexname - HEXAGRAM × 64",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the reader’s own sign",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "HEXAGRAM",
+    "display": "HEXAGRAM",
+    "name": "The sixty-four hexagrams",
+    "kind": "computed",
+    "count": 64,
+    "members_rule": "64 members: HEXAGRAM",
+    "members_sample": [
+      "1",
+      "2",
+      "3",
+      "64"
+    ],
+    "members_listed_by": "the run 1 to n"
+  },
+  "members": [
+    {
+      "member": "1",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.1",
+          "text": "The Creative"
+        }
+      ]
+    },
+    {
+      "member": "2",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.2",
+          "text": "The Receptive"
+        }
+      ]
+    },
+    {
+      "member": "3",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.3",
+          "text": "First Sprout"
+        }
+      ]
+    },
+    {
+      "member": "4",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.4",
+          "text": "Young Learning"
+        }
+      ]
+    },
+    {
+      "member": "5",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.5",
+          "text": "Waiting"
+        }
+      ]
+    },
+    {
+      "member": "6",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.6",
+          "text": "Conflict"
+        }
+      ]
+    },
+    {
+      "member": "7",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.7",
+          "text": "The Army"
+        }
+      ]
+    },
+    {
+      "member": "8",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.8",
+          "text": "Holding Together"
+        }
+      ]
+    },
+    {
+      "member": "9",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.9",
+          "text": "Gathering Clouds"
+        }
+      ]
+    },
+    {
+      "member": "10",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.10",
+          "text": "Treading Carefully"
+        }
+      ]
+    },
+    {
+      "member": "11",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.11",
+          "text": "Peace"
+        }
+      ]
+    },
+    {
+      "member": "12",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.12",
+          "text": "Standstill"
+        }
+      ]
+    },
+    {
+      "member": "13",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.13",
+          "text": "Fellowship"
+        }
+      ]
+    },
+    {
+      "member": "14",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.14",
+          "text": "Great Possession"
+        }
+      ]
+    },
+    {
+      "member": "15",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.15",
+          "text": "Modesty"
+        }
+      ]
+    },
+    {
+      "member": "16",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.16",
+          "text": "Enthusiasm"
+        }
+      ]
+    },
+    {
+      "member": "17",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.17",
+          "text": "Following"
+        }
+      ]
+    },
+    {
+      "member": "18",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.18",
+          "text": "Mending"
+        }
+      ]
+    },
+    {
+      "member": "19",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.19",
+          "text": "Approach"
+        }
+      ]
+    },
+    {
+      "member": "20",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.20",
+          "text": "Watching"
+        }
+      ]
+    },
+    {
+      "member": "21",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.21",
+          "text": "Biting Through"
+        }
+      ]
+    },
+    {
+      "member": "22",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.22",
+          "text": "Grace"
+        }
+      ]
+    },
+    {
+      "member": "23",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.23",
+          "text": "Stripping Away"
+        }
+      ]
+    },
+    {
+      "member": "24",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.24",
+          "text": "Return"
+        }
+      ]
+    },
+    {
+      "member": "25",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.25",
+          "text": "Innocence"
+        }
+      ]
+    },
+    {
+      "member": "26",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.26",
+          "text": "Stored Strength"
+        }
+      ]
+    },
+    {
+      "member": "27",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.27",
+          "text": "Nourishment"
+        }
+      ]
+    },
+    {
+      "member": "28",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.28",
+          "text": "The Sagging Beam"
+        }
+      ]
+    },
+    {
+      "member": "29",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.29",
+          "text": "Deep Water"
+        }
+      ]
+    },
+    {
+      "member": "30",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.30",
+          "text": "Bright Fire"
+        }
+      ]
+    },
+    {
+      "member": "31",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.31",
+          "text": "Attraction"
+        }
+      ]
+    },
+    {
+      "member": "32",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.32",
+          "text": "Lasting"
+        }
+      ]
+    },
+    {
+      "member": "33",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.33",
+          "text": "Retreat"
+        }
+      ]
+    },
+    {
+      "member": "34",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.34",
+          "text": "Great Strength"
+        }
+      ]
+    },
+    {
+      "member": "35",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.35",
+          "text": "Rising Sun"
+        }
+      ]
+    },
+    {
+      "member": "36",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.36",
+          "text": "Hidden Light"
+        }
+      ]
+    },
+    {
+      "member": "37",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.37",
+          "text": "The Family"
+        }
+      ]
+    },
+    {
+      "member": "38",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.38",
+          "text": "Opposition"
+        }
+      ]
+    },
+    {
+      "member": "39",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.39",
+          "text": "The Blocked Road"
+        }
+      ]
+    },
+    {
+      "member": "40",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.40",
+          "text": "Release"
+        }
+      ]
+    },
+    {
+      "member": "41",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.41",
+          "text": "Paring Back"
+        }
+      ]
+    },
+    {
+      "member": "42",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.42",
+          "text": "Gain"
+        }
+      ]
+    },
+    {
+      "member": "43",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.43",
+          "text": "Breakthrough"
+        }
+      ]
+    },
+    {
+      "member": "44",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.44",
+          "text": "The Encounter"
+        }
+      ]
+    },
+    {
+      "member": "45",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.45",
+          "text": "Gathering"
+        }
+      ]
+    },
+    {
+      "member": "46",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.46",
+          "text": "Rising"
+        }
+      ]
+    },
+    {
+      "member": "47",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.47",
+          "text": "Hemmed In"
+        }
+      ]
+    },
+    {
+      "member": "48",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.48",
+          "text": "The Well"
+        }
+      ]
+    },
+    {
+      "member": "49",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.49",
+          "text": "Revolution"
+        }
+      ]
+    },
+    {
+      "member": "50",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.50",
+          "text": "The Cauldron"
+        }
+      ]
+    },
+    {
+      "member": "51",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.51",
+          "text": "Thunder"
+        }
+      ]
+    },
+    {
+      "member": "52",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.52",
+          "text": "Keeping Still"
+        }
+      ]
+    },
+    {
+      "member": "53",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.53",
+          "text": "Gradual Progress"
+        }
+      ]
+    },
+    {
+      "member": "54",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.54",
+          "text": "The Younger Bride"
+        }
+      ]
+    },
+    {
+      "member": "55",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.55",
+          "text": "Abundance"
+        }
+      ]
+    },
+    {
+      "member": "56",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.56",
+          "text": "The Wanderer"
+        }
+      ]
+    },
+    {
+      "member": "57",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.57",
+          "text": "Gentle Wind"
+        }
+      ]
+    },
+    {
+      "member": "58",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.58",
+          "text": "Joy"
+        }
+      ]
+    },
+    {
+      "member": "59",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.59",
+          "text": "Dissolving"
+        }
+      ]
+    },
+    {
+      "member": "60",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.60",
+          "text": "Limits"
+        }
+      ]
+    },
+    {
+      "member": "61",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.61",
+          "text": "Inner Truth"
+        }
+      ]
+    },
+    {
+      "member": "62",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.62",
+          "text": "Small Things"
+        }
+      ]
+    },
+    {
+      "member": "63",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.63",
+          "text": "Already Across"
+        }
+      ]
+    },
+    {
+      "member": "64",
+      "state": "written",
+      "lines": [
+        {
+          "key": "hexname.64",
+          "text": "Not Yet Across"
+        }
+      ]
+    }
+  ]
+}

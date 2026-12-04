@@ -1,0 +1,181 @@
+{
+  "$variable": "metric.function_measure.level",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.function_measure.level",
+    "type": "metric",
+    "name": "Function measure: the level mark of a trait and the thread mark of a style",
+    "axis": "FUNCTION_MEASURE",
+    "count": 15,
+    "shown_as": "FUNCTION_MEASURE × 15",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 15,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": [
+      {
+        "axis": "LEVEL",
+        "count": 5,
+        "of": "the ten trait measures"
+      },
+      {
+        "axis": "THREAD_STAND",
+        "count": 5,
+        "of": "the five style threads"
+      }
+    ],
+    "source": {
+      "kind": "engine",
+      "path": "engine/functionMetrics.js",
+      "key": "functionMetrics"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "The rule stays in code (MMR-1 A). Engine, dense run: 73 of 75 measure by level cells met. Not met: Body.solo_team at level 1, Body.solo_team at level 4 (the Body style thread reads the core, which takes 2, 3 or 5: audit defect D1).",
+    "pages": [
+      "revelation.story.energy",
+      "reading.energy",
+      "reading.energy.fn.measures"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.energy",
+      "field": "Measure row: level mark",
+      "shown": "Measure row: level mark - metric.function_measure.level - FUNCTION_MEASURE × 15",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "revelation.story.energy",
+      "field": "Measure row: thread and bead",
+      "shown": "Measure row: thread and bead - metric.function_measure.level - FUNCTION_MEASURE × 15",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: level mark",
+      "shown": "Function tile: level mark - metric.function_measure.level - FUNCTION_MEASURE × 15",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: thread and bead",
+      "shown": "Function tile: thread and bead - metric.function_measure.level - FUNCTION_MEASURE × 15",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.measures",
+      "field": "Measure: level mark",
+      "shown": "Measure: level mark - metric.function_measure.level - FUNCTION_MEASURE × 15",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.measures",
+      "field": "Measure: thread and bead",
+      "shown": "Measure: thread and bead - metric.function_measure.level - FUNCTION_MEASURE × 15",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "FUNCTION_MEASURE",
+    "display": "FUNCTION_MEASURE",
+    "name": "The fifteen function measures",
+    "kind": "primitive",
+    "count": 15,
+    "members": [
+      "Body.independence",
+      "Body.competitiveness",
+      "Body.solo_team",
+      "Mind.intuition",
+      "Mind.stability",
+      "Mind.instinct_research",
+      "Expression.warmth",
+      "Expression.creativity",
+      "Expression.reserved_expressive",
+      "Action.ambition",
+      "Action.discipline",
+      "Action.focused_multitasking",
+      "Order.leadership",
+      "Order.responsibility",
+      "Order.flexible_structured"
+    ]
+  },
+  "members": [
+    {
+      "member": "Body.independence",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Body.competitiveness",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Body.solo_team",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Mind.intuition",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Mind.stability",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Mind.instinct_research",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Expression.warmth",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Expression.creativity",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Expression.reserved_expressive",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Action.ambition",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Action.discipline",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Action.focused_multitasking",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Order.leadership",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Order.responsibility",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Order.flexible_structured",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

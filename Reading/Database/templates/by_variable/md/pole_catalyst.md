@@ -4,6 +4,19 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `GOD.pole_catalyst` | obsolete: old_design_only (NO_DOOR). Row `GOD.pole_catalyst` of `datamap/obsolete.json` | Drawn only where the design switch is off. To be deleted on release (ruling 11). short labels only: 7 of 10 seen with the switch off, 5 with it on |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## GOD (×10)
 
 | Archetype | Key | Value |

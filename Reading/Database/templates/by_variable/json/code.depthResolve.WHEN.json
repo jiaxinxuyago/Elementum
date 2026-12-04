@@ -1,0 +1,66 @@
+{
+  "$variable": "code.depthResolve.WHEN",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.depthResolve.WHEN",
+    "type": "text.vocab",
+    "name": "When the decades bring what protects a structure (this decade, your next decade, a later decade, ...)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 7,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 7,
+    "written": 7,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "WHEN"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "Seven phrases. The base holds no axis for this set, so it is one variable in seven forms.",
+    "pages": [
+      "guidance.blueprint.structure"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "What protects it",
+      "shown": "What protects it - code.depthResolve.WHEN - TEMPLATED × 1",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot {when}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

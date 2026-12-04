@@ -1,6 +1,60 @@
 {
   "$variable": "manifesto",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.manifesto",
+        "kind": "variable",
+        "id": "STEM.manifesto",
+        "type": "text.reading",
+        "name": "Day Master manifesto",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 10,
+        "written": 10,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.manifesto"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "",
+        "pages": [
+          "reading.daymaster.head",
+          "guidance.mentor"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.daymaster.head",
+            "field": "Manifesto",
+            "shown": "Manifesto - STEM.manifesto - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "guidance.mentor",
+            "field": "Mentor context (sent to the model, never drawn)",
+            "shown": "Mentor context (sent to the model, never drawn) - STEM.manifesto - STEM × 10",
+            "type": "text.reading",
+            "from": "advisor",
+            "when": "the Day Master's manifesto",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

@@ -1,0 +1,358 @@
+{
+  "$variable": "tpl_stars · STAR · line",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_stars · STAR · line",
+    "type": "text.reading",
+    "name": "Star line (in the chart, and arriving)",
+    "axis": "STAR",
+    "count": 19,
+    "shown_as": "STAR × 19",
+    "forms": 2,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 37,
+    "units_reason": "Units 37, not 38: 魁罡 has no arriving line. Key shapes: STAR×19 19, STAR×18.PART 18.",
+    "written": 37,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_stars.json",
+      "key": "candidates.units[\"STAR guasu · line\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Units 37, not 38: 魁罡 has no arriving line. Key shapes: STAR×19 19, STAR×18.PART 18.",
+    "pages": [
+      "guidance.stars.guests"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.stars.guests",
+      "field": "Guest: one line",
+      "shown": "Guest: one line - tpl_stars · STAR · line - STAR × 19",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "kind": "primitive",
+    "count": 19,
+    "members": [
+      "tianyi",
+      "wenchang",
+      "tiande",
+      "yuede",
+      "lu",
+      "jinyu",
+      "jiangxing",
+      "hongluan",
+      "tianxi",
+      "huagai",
+      "yima",
+      "taohua",
+      "yangren",
+      "jiesha",
+      "wangshen",
+      "guchen",
+      "guasu",
+      "kuigang",
+      "kongwang"
+    ]
+  },
+  "members": [
+    {
+      "member": "tianyi",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR tianyi · line",
+          "text": "Help from people of standing reaches you before you have proved yourself."
+        },
+        {
+          "key": "STAR tianyi · line.arriving",
+          "form": "arriving",
+          "text": "You ask people of standing for help, plainly and without fuss."
+        }
+      ]
+    },
+    {
+      "member": "wenchang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR wenchang · line",
+          "text": "You have a quick, lettered mind that works best in words."
+        },
+        {
+          "key": "STAR wenchang · line.arriving",
+          "form": "arriving",
+          "text": "You read, write and argue with a sharper command of language."
+        }
+      ]
+    },
+    {
+      "member": "tiande",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR tiande · line",
+          "text": "Trouble reaches you, and passes over lightly."
+        },
+        {
+          "key": "STAR tiande · line.arriving",
+          "form": "arriving",
+          "text": "You take the hard turns lightly and recover fast."
+        }
+      ]
+    },
+    {
+      "member": "yuede",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR yuede · line",
+          "text": "You make something useful out of a bad turn, quietly."
+        },
+        {
+          "key": "STAR yuede · line.arriving",
+          "form": "arriving",
+          "text": "You mend what breaks and keep the gain."
+        }
+      ]
+    },
+    {
+      "member": "lu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR lu · line",
+          "text": "You earn your living from a skill that is yours."
+        },
+        {
+          "key": "STAR lu · line.arriving",
+          "form": "arriving",
+          "text": "You rely on your own skill and add to it with every task."
+        }
+      ]
+    },
+    {
+      "member": "jinyu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR jinyu · line",
+          "text": "You carry good taste and a gentle, easy manner."
+        },
+        {
+          "key": "STAR jinyu · line.arriving",
+          "form": "arriving",
+          "text": "You grow more polished, with a surer eye and an easier manner."
+        }
+      ]
+    },
+    {
+      "member": "jiangxing",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR jiangxing · line",
+          "text": "People rally to your lead and stay."
+        },
+        {
+          "key": "STAR jiangxing · line.arriving",
+          "form": "arriving",
+          "text": "You take the lead, and a group forms behind you."
+        }
+      ]
+    },
+    {
+      "member": "hongluan",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR hongluan · line",
+          "text": "You draw romance and feel attraction strongly."
+        },
+        {
+          "key": "STAR hongluan · line.arriving",
+          "form": "arriving",
+          "text": "You love one person warmly and say less than you feel."
+        }
+      ]
+    },
+    {
+      "member": "tianxi",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR tianxi · line",
+          "text": "A gift for marking occasions, with good news that finds you."
+        },
+        {
+          "key": "STAR tianxi · line.arriving",
+          "form": "arriving",
+          "text": "You mark every piece of good news and gather people for it."
+        }
+      ]
+    },
+    {
+      "member": "huagai",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR huagai · line",
+          "text": "You have a deep inner life that feeds art, faith and quiet work."
+        },
+        {
+          "key": "STAR huagai · line.arriving",
+          "form": "arriving",
+          "text": "You turn your attention inward, to art and solitary thought."
+        }
+      ]
+    },
+    {
+      "member": "yima",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR yima · line",
+          "text": "You carry a restless gift for new ground and movement."
+        },
+        {
+          "key": "STAR yima · line.arriving",
+          "form": "arriving",
+          "text": "You move toward new ground and settle a little less."
+        }
+      ]
+    },
+    {
+      "member": "taohua",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR taohua · line",
+          "text": "You draw people in with an easy, warm charm."
+        },
+        {
+          "key": "STAR taohua · line.arriving",
+          "form": "arriving",
+          "text": "You charm people without trying, and you choose whose notice to answer."
+        }
+      ]
+    },
+    {
+      "member": "yangren",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR yangren · line",
+          "text": "You guard what is yours and refuse to bend."
+        },
+        {
+          "key": "STAR yangren · line.arriving",
+          "form": "arriving",
+          "text": "You harden your will around the things you protect."
+        }
+      ]
+    },
+    {
+      "member": "jiesha",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR jiesha · line",
+          "text": "You take the chance before anyone else has decided."
+        },
+        {
+          "key": "STAR jiesha · line.arriving",
+          "form": "arriving",
+          "text": "You are quick to take each chance that passes."
+        }
+      ]
+    },
+    {
+      "member": "wangshen",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR wangshen · line",
+          "text": "You think several moves further than you show."
+        },
+        {
+          "key": "STAR wangshen · line.arriving",
+          "form": "arriving",
+          "text": "You plan further and keep the plan behind a calm face."
+        }
+      ]
+    },
+    {
+      "member": "guchen",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR guchen · line",
+          "text": "You keep an observer's eye and need quiet even inside closeness."
+        },
+        {
+          "key": "STAR guchen · line.arriving",
+          "form": "arriving",
+          "text": "You watch more than you join, and you need your quiet."
+        }
+      ]
+    },
+    {
+      "member": "guasu",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR guasu · line",
+          "text": "Long seasons in your own company leave you steady and self-possessed."
+        },
+        {
+          "key": "STAR guasu · line.arriving",
+          "form": "arriving",
+          "text": "You keep long quiet spells and get a firmer hold on yourself."
+        }
+      ]
+    },
+    {
+      "member": "kuigang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR kuigang · line",
+          "text": "You decide fast and all the way, with no middle ground."
+        }
+      ]
+    },
+    {
+      "member": "kongwang",
+      "state": "written",
+      "lines": [
+        {
+          "key": "STAR kongwang · line",
+          "text": "What you push for here arrives late, or lighter than you hope."
+        },
+        {
+          "key": "STAR kongwang · line.arriving",
+          "form": "arriving",
+          "text": "You work beside an empty seat, and gains and hardships both land lighter."
+        }
+      ]
+    }
+  ]
+}

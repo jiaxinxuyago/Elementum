@@ -1,6 +1,26 @@
 {
   "$variable": "k2_domain_readings",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_GOD.k2_domain_readings",
+        "kind": "obsolete",
+        "id": "ELEMENT_GOD.k2_domain_readings",
+        "status": "old_design_only",
+        "type": "text.reading",
+        "axis": "ELEMENT_GOD",
+        "count": 50,
+        "units": 150,
+        "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). text walk: 39 variants drawn only with the switch off. 1 seen with it on in the first walk, never in the deep walk",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_GOD": [
       {

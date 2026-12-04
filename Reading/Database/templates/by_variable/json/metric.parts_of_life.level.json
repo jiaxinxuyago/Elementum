@@ -1,0 +1,182 @@
+{
+  "$variable": "metric.parts_of_life.level",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.parts_of_life.level",
+    "type": "metric",
+    "name": "The eight parts of life of a period",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 8,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": {
+      "range": "level 0 to 3 with a direction: open, tested, mixed, quiet",
+      "count": 10
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/almanac/index.js",
+      "key": "readPeriod"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+    },
+    "notes": "One mark a part of life. Engine, main run: 10 level and direction pairs met for a day. The direction of a part of life is DOMAIN_STATE (quiet, open, tested, mixed). Its word is code.AlmanacViews.CUE.",
+    "pages": [
+      "guidance.domain.open",
+      "almanac.day.sits.lands",
+      "almanac.month",
+      "almanac.month.lands.domains",
+      "almanac.month.lands.open",
+      "almanac.year",
+      "almanac.year.measures.domain",
+      "almanac.year.measures.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.open",
+      "field": "Measures: This year cue",
+      "shown": "Measures: This year cue - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "free",
+      "when": "the outcome the word names",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Top two parts of life: weight stroke",
+      "shown": "Top two parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"Where it lands\": weight stroke",
+      "shown": "Tile \"Where it lands\": weight stroke - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "Part of life: weight stroke",
+      "shown": "Part of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Six parts of life: weight stroke",
+      "shown": "Six parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Measures tile: weight stroke",
+      "shown": "Measures tile: weight stroke - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.domain",
+      "field": "Weight stroke of the part",
+      "shown": "Weight stroke of the part - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Six strokes: weight stroke",
+      "shown": "Six strokes: weight stroke - metric.parts_of_life.level - DOMAIN × 8",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Wealth",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Love",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Family",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Social",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Health",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Mind",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "Growth",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

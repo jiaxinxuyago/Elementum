@@ -1,0 +1,326 @@
+{
+  "$variable": "tpl_year · land",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · land",
+    "type": "text.reading",
+    "name": "Year landing reading",
+    "axis": "EVENT_KIND_GATE",
+    "count": 24,
+    "shown_as": "EVENT_KIND·GATE × 24",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 24,
+    "written": 24,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"land.bind.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
+    },
+    "notes": "calendar run: all 24 landings met over the sixty years (a repeat lands, though it never leads).",
+    "pages": [
+      "almanac.year.measures.domain"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.measures.domain",
+      "field": "Landing: paragraph",
+      "shown": "Landing: paragraph - tpl_year · land - EVENT_KIND·GATE × 24",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "kind": "computed",
+    "count": 24,
+    "members": [
+      "clash_year",
+      "clash_month",
+      "clash_day",
+      "clash_hour",
+      "punish_year",
+      "punish_month",
+      "punish_day",
+      "punish_hour",
+      "harm_year",
+      "harm_month",
+      "harm_day",
+      "harm_hour",
+      "bind_year",
+      "bind_month",
+      "bind_day",
+      "bind_hour",
+      "frame_year",
+      "frame_month",
+      "frame_day",
+      "frame_hour",
+      "repeat_year",
+      "repeat_month",
+      "repeat_day",
+      "repeat_hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "clash_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.clash.year",
+          "text": "The ground you grew up on shifts this year. An old family arrangement is turned over, someone changes their mind about a thing you thought was settled, and the home you knew looks different by the time the year is done. The first weeks are the hardest. Your sleep shows it. After that, the change frees up something that was stuck for a long time. Stay in touch with the ones who matter and let the old order go."
+        }
+      ]
+    },
+    {
+      "member": "clash_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.clash.month",
+          "text": "Your working life is shaken this year. A role, a team or a way of doing things that looked fixed is overturned with little warning, and for a while you do not know where your desk will be or who you answer to. It is unsettling and it is also an opening. By the later months the new shape is clearer than the old one ever was. Keep your skills current, stay on good terms with everyone, and move when the gap appears."
+        }
+      ]
+    },
+    {
+      "member": "clash_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.clash.day",
+          "text": "Home is where this year lands hardest. A routine you shared with the people you live with or love is broken open, and old agreements about who does what, who decides and where you all belong are suddenly up for talk. There are raised voices and long silences. There is also honesty that was overdue. Decide nothing large in the heat of an argument. Sleep on it, then say what you truly want."
+        }
+      ]
+    },
+    {
+      "member": "clash_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.clash.hour",
+          "text": "The ones who come after you surprise you this year. A child, a student or someone you are bringing along changes direction without asking, and a plan you made for what you leave behind is upended almost overnight. Being left out of the choice hurts. Over the months you see that they are becoming their own person, which is what you wanted all along. Hold the door open and keep your advice short."
+        }
+      ]
+    },
+    {
+      "member": "punish_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.punish.year",
+          "text": "An old family friction comes back this year. It is the same argument you have had for years, dressed in new details, and it grinds on through calls and visits until you feel it in your jaw each time the phone lights up. Nobody wins it. Over the months you learn that the fight is a habit more than a real dispute. Refuse your usual line once, and watch how the whole pattern loosens."
+        }
+      ]
+    },
+    {
+      "member": "punish_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.punish.month",
+          "text": "A friction at work that you thought was behind you returns this year. The same rule, the same person or the same flaw in how things are done rubs against you week after week, and the wear builds slowly until small things make you angrier than they should. It costs you patience and sleep. It also shows you exactly what needs fixing. Write the problem down, raise it once with a calm voice, and stop feeding it in the corridor."
+        }
+      ]
+    },
+    {
+      "member": "punish_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.punish.day",
+          "text": "Something between you and the people you live with or love grinds this year. It is an old sore point, about chores, time or who gives more, and it comes round again and again until you can each recite the other's lines by heart. The repeating is the cost. It tires you more than any single quarrel. Change your own part first, in one small visible way, and say thank you out loud more often than feels natural."
+        }
+      ]
+    },
+    {
+      "member": "punish_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.punish.hour",
+          "text": "An old strain with someone who comes after you returns this year. A child, a student or a person you are bringing along pushes on the very spot where you are least patient, and you hear yourself saying things that were once said to you. That is the hard part. It is also your chance to end something that has been handed down for too long. Pause before you correct them, and ask one honest question first."
+        }
+      ]
+    },
+    {
+      "member": "harm_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.harm.year",
+          "text": "A quiet hurt sits between you and the family you grew up in this year. Nobody shouts. A remark goes unanswered, a visit is put off, and a small coolness spreads over the months because each side is waiting for the other to speak first. It wears you thin in a way a loud quarrel never does. The cure is plain and it takes nerve. Name the thing gently, to one person, before the silence hardens."
+        }
+      ]
+    },
+    {
+      "member": "harm_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.harm.month",
+          "text": "Something at work hurts you quietly this year. You are passed over in a small way, a favour is forgotten, or a colleague says one thing to your face and another when you have left, and you carry it home on the commute without telling anyone. Left unspoken, it sours your mornings. It does not have to. Check the facts, speak to the person directly and calmly, and stop doing the extra work that nobody thanks you for."
+        }
+      ]
+    },
+    {
+      "member": "harm_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.harm.day",
+          "text": "The hurt this year is close to home and almost silent. With the people you live with or love, small slights pile up, a thank you that never comes, a question that never gets asked, until you find yourself keeping score in your head while smiling across the table. It thins the warmth between you month by month. One honest evening mends a great deal. Say what you have been swallowing, and listen as long as you speak."
+        }
+      ]
+    },
+    {
+      "member": "harm_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.harm.hour",
+          "text": "A soft ache runs between you and the ones who come after you this year. A child, a student or someone you are bringing along drifts a little, tells you less, and you feel the distance most in the short answers and the closed door at the end of the day. You did nothing wrong. Pushing makes it worse. Stay near without pressing, keep showing up for the ordinary things, and let them come back in their own time."
+        }
+      ]
+    },
+    {
+      "member": "bind_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.bind.year",
+          "text": "The family you grew up in draws you close this year. You are called more, asked back more, and folded into old habits at the old table as if you had never left. At first it feels warm, and over the months it starts to ask for your weekends, your opinions and your loyalty. It is a comfort. It is also a weight. Decide what you give gladly and say so early, so that closeness stays a choice."
+        }
+      ]
+    },
+    {
+      "member": "bind_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.bind.month",
+          "text": "Work ties itself tighter around you this year. A project, a partner or a promise holds you in place, and as the months pass you notice that leaving has become harder than staying, even on the days you would rather be elsewhere. The tie brings trust and steady ground. It also takes your evenings. Read what you agree to with care, and keep one hour of the day that work cannot have."
+        }
+      ]
+    },
+    {
+      "member": "bind_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.bind.day",
+          "text": "The people you live with or love move closer this year. Plans that used to be yours alone become shared, a bond deepens or a new one forms, and by the middle of the year you are making fewer decisions by yourself. It is tender. It also costs you some of your old freedom, and you feel that on the days you want to be alone. Say what you still need for yourself while you lean in."
+        }
+      ]
+    },
+    {
+      "member": "bind_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.bind.hour",
+          "text": "Someone who comes after you holds on to you this year. A child, a student or a person you are bringing along wants more of your time, and what you are building for later begins to feel like a real duty that waits for you each morning. Being needed is sweet and it is heavy. Your own plans wait longer. Give your attention fully in short stretches, and teach them one thing they can do without you."
+        }
+      ]
+    },
+    {
+      "member": "frame_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.frame.year",
+          "text": "Your family pulls together this year. Relatives who rarely agree find a common cause, and the home you grew up in becomes a team again, with you counted in whether you asked for a place or not. Over the months that shared strength opens doors that none of you would have opened alone. The price is that the group's wishes get louder than your own. Join in with a whole heart, and keep your own view spoken aloud."
+        }
+      ]
+    },
+    {
+      "member": "frame_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.frame.month",
+          "text": "At work, people gather around the same goal as you this year. Allies appear, a group forms, and what you struggled to move by yourself begins to move because several hands are on it at once. As the months go by the group grows stronger and the credit gets harder to divide. That part stings a little. Share the praise freely, do your piece well, and let the team carry you further than you would go alone."
+        }
+      ]
+    },
+    {
+      "member": "frame_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.frame.day",
+          "text": "Your home becomes a meeting place this year. The people you live with or love join forces with you, friends and family gather around your table, and plans that once belonged to one person are now held up by many. You feel stronger for it and also more crowded. Privacy gets thin. Enjoy the full house, and agree on one evening a week that belongs only to those who live there."
+        }
+      ]
+    },
+    {
+      "member": "frame_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.frame.hour",
+          "text": "The ones who come after you find their people this year. A child, a student or someone you are bringing along joins a group that lifts them, and the thing you hope to leave behind gathers helpers you did not have to recruit. Watching it grow is a joy. It also means your voice is one among several now. Step back half a pace, praise the ones who help, and stay close enough to be asked."
+        }
+      ]
+    },
+    {
+      "member": "repeat_year",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.repeat.year",
+          "text": "The year strikes a note your family already knows. Whatever has always been true of the home you grew up in, its warmth, its worry or its stubborn pride, is turned up, and you see where you come from more clearly than you have in years. That is comforting on some days and heavy on others. Old roles slip back on like a coat. Take what still fits you, and leave the rest at the door when you go."
+        }
+      ]
+    },
+    {
+      "member": "repeat_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.repeat.month",
+          "text": "Work gives you more of what it already gives you this year. If you are busy you get busier, if you are known for one thing you are asked for it again, and the months start to look alike until you wonder whether you have moved at all. Doing the same thing often makes you very good at it. It also makes you stale. Master the thing in front of you, and add one new task that nobody asked for."
+        }
+      ]
+    },
+    {
+      "member": "repeat_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.repeat.day",
+          "text": "Your home life echoes itself this year. The habits you share with the people you live with or love grow deeper, the good ones and the tiresome ones alike, and whatever mood already fills the house is the mood you get more of as the months go on. That makes this a strong year for building on what works. It is a poor one for ignoring what does not. Pick one habit to keep and one to change."
+        }
+      ]
+    },
+    {
+      "member": "repeat_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "land.repeat.hour",
+          "text": "What you see in the ones who come after you this year is yourself. A child, a student or someone you are bringing along repeats your phrases, your gifts and your worst habit, and what you are leaving behind takes on your shape more plainly with each month. It is flattering and it is sobering. They copy what you do far more than what you say. Live the thing you most want them to keep."
+        }
+      ]
+    }
+  ]
+}

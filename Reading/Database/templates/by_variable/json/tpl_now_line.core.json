@@ -1,0 +1,90 @@
+{
+  "$variable": "tpl_now_line · core",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_now_line · core",
+    "type": "text.reading",
+    "name": "Now line of the core",
+    "axis": "CONDITION",
+    "count": 3,
+    "shown_as": "CONDITION × 3",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 3,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_now_line.json",
+      "key": "candidates.core"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
+    },
+    "notes": "Reader: RunSequence.jsx:74 (N5). The line MergedViews.jsx:409 named before sits in a branch the sheet switches off.",
+    "pages": [
+      "reading.dm.energies"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.energies",
+      "field": "Energy row: why line",
+      "shown": "Energy row: why line - tpl_now_line · core - CONDITION × 3",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the core's row, by condition",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "CONDITION",
+    "display": "CONDITION",
+    "name": "The condition of the Day Master",
+    "kind": "primitive",
+    "count": 3,
+    "members": [
+      "Overfueled",
+      "Balanced",
+      "Underfueled"
+    ]
+  },
+  "members": [
+    {
+      "member": "Overfueled",
+      "state": "written",
+      "lines": [
+        {
+          "key": "core.Overfueled",
+          "text": "A full core needs outlets, and this only adds more of the same weight."
+        }
+      ]
+    },
+    {
+      "member": "Balanced",
+      "state": "written",
+      "lines": [
+        {
+          "key": "core.Balanced",
+          "text": "Your core holds steady, and this keeps it that way."
+        }
+      ]
+    },
+    {
+      "member": "Underfueled",
+      "state": "written",
+      "lines": [
+        {
+          "key": "core.Underfueled",
+          "text": "A core that runs low needs backing, and this is more of your own strength."
+        }
+      ]
+    }
+  ]
+}

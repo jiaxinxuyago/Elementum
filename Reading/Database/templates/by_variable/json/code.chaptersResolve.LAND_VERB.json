@@ -1,0 +1,142 @@
+{
+  "$variable": "code.chaptersResolve.LAND_VERB",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.chaptersResolve.LAND_VERB",
+    "type": "text.vocab",
+    "name": "Verb of a year's landing on a gate (Strikes, Grinds against, Wears at, Ties into, Joins, Repeats)",
+    "axis": "EVENT_KIND",
+    "count": 6,
+    "shown_as": "EVENT_KIND × 6",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 6,
+    "written": 6,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/chaptersResolve.js",
+      "key": "LAND_VERB",
+      "also": [
+        "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs in lower case, set into the landing clause)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "EVENT_KIND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "Slot: the gate name (code.positions.GATES). The six verbs are typed in two tables, one with a capital and one without.",
+    "pages": [
+      "guidance.chapters.decade",
+      "guidance.chapters.years",
+      "almanac.day.sits.work.land",
+      "almanac.month.sits.work.land"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: landing label",
+      "shown": "Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6",
+      "type": "text.vocab",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: landing label",
+      "shown": "Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing clause",
+      "shown": "Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "the verb of the landing kind",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing clause",
+      "shown": "Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "the verb of the landing kind",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "EVENT_KIND",
+    "display": "EVENT_KIND",
+    "name": "The six landings",
+    "kind": "computed",
+    "count": 6,
+    "members": [
+      "clash",
+      "punish",
+      "harm",
+      "bind",
+      "frame",
+      "repeat"
+    ]
+  },
+  "members": [
+    {
+      "member": "clash",
+      "state": "written"
+    },
+    {
+      "member": "punish",
+      "state": "written"
+    },
+    {
+      "member": "harm",
+      "state": "written"
+    },
+    {
+      "member": "bind",
+      "state": "written"
+    },
+    {
+      "member": "frame",
+      "state": "written"
+    },
+    {
+      "member": "repeat",
+      "state": "written"
+    }
+  ]
+}

@@ -1,6 +1,84 @@
 {
   "$variable": "dm_claims",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.dm_claims",
+        "kind": "variable",
+        "id": "STEM.dm_claims",
+        "type": "text.reading",
+        "name": "Two claims of the Day Master",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 2,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 20,
+        "written": 20,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.dm_claims",
+          "also": [
+            "content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149)"
+          ]
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "The Mentor reads a code copy of this text (DM_READING).",
+        "pages": [
+          "revelation.story.who",
+          "reading.daymaster.claims",
+          "reading.dm.core",
+          "guidance.mentor"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "revelation.story.who",
+            "field": "You might notice: three lines",
+            "shown": "You might notice: three lines - STEM.dm_claims - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the second and third lines, the two claims",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.claims",
+            "field": "You might notice: three lines",
+            "shown": "You might notice: three lines - STEM.dm_claims - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "the second and third lines, the two claims",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.core",
+            "field": "Its character",
+            "shown": "Its character - STEM.dm_claims - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "when": "else a list: the two claims",
+            "flags": []
+          },
+          {
+            "page": "guidance.mentor",
+            "field": "Mentor context (sent to the model, never drawn)",
+            "shown": "Mentor context (sent to the model, never drawn) - STEM.dm_claims - STEM × 10",
+            "type": "text.reading",
+            "from": "advisor",
+            "when": "the Day Master's two claims",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

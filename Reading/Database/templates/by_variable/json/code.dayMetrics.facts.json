@@ -1,0 +1,112 @@
+{
+  "$variable": "code.dayMetrics.facts",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.dayMetrics.facts",
+    "type": "text.template",
+    "name": "The facts behind a day measure (Advisor)",
+    "axis": "DAY_MEASURE",
+    "count": 5,
+    "shown_as": "DAY_MEASURE × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 142,
+    "units_reason": "142 sentences counted by the audit of 2026-12-03 over 2,000 days. Not recounted: COUNT_UNPROVEN.",
+    "written": 142,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/dayMetrics.js",
+      "key": "dayMetrics · bars[].facts"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "COUNT_UNPROVEN",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart.",
+      "COUNT_UNPROVEN": "The 142 sentences are the audit's count, not recounted.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Units 142: the audit of 2026-12-03 counted 142 distinct sentences over 2,000 days. Sentence frames filled from the day and the chart. Not recounted here.",
+    "pages": [
+      "almanac.day.cond.why.1",
+      "almanac.day.cond.why.2"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.cond.why.1",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5",
+      "type": "text.template",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "COUNT_UNPROVEN",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.why.2",
+      "field": "Facts each measure was read from",
+      "shown": "Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5",
+      "type": "text.template",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "COUNT_UNPROVEN",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DAY_MEASURE",
+    "display": "DAY_MEASURE",
+    "name": "The five day measures",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "drive",
+      "mood",
+      "stamina",
+      "closeness",
+      "mind"
+    ]
+  },
+  "members": [
+    {
+      "member": "drive",
+      "name": "Drive",
+      "state": "written"
+    },
+    {
+      "member": "mood",
+      "name": "Mood",
+      "state": "written"
+    },
+    {
+      "member": "stamina",
+      "name": "Stamina",
+      "state": "written"
+    },
+    {
+      "member": "closeness",
+      "name": "Intimacy",
+      "state": "written"
+    },
+    {
+      "member": "mind",
+      "name": "Instinct vs Intellect",
+      "state": "written"
+    }
+  ]
+}

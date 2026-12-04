@@ -1,0 +1,170 @@
+{
+  "$variable": "tpl_year · lived.animal",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · lived.animal",
+    "type": "text.reading",
+    "name": "Year animal reading, lived form",
+    "axis": "LANDING",
+    "count": 25,
+    "shown_as": "LANDING × 25 (13 to write), each year sign",
+    "to_write": 13,
+    "to_write_note": "The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads.",
+    "per": "JIAZI",
+    "per_count": 60,
+    "per_written": 1,
+    "per_signs_written": [
+      "乙巳"
+    ],
+    "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 25,
+    "written": 13,
+    "written_unreachable": 12,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.animal.乙巳.bind.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "LANDING: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "The lived form of tpl_year · animal. Written for 乙巳: 13 lines the engine can reach and 12 it cannot (in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads). Key shapes: JIAZI.EVENT_KIND×6.GATE×4 24, JIAZI.LITERAL 1. 13 of 25 is not a gap: the other 12 cannot be reached in a Snake year. To write: 13 of 25. The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads.",
+    "pages": [
+      "almanac.year.zodiac.animal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.zodiac.animal",
+      "field": "What the animal brings: paragraph",
+      "shown": "What the animal brings: paragraph - tpl_year · lived.animal - LANDING × 25 (13 to write), each year sign",
+      "type": "text.reading",
+      "from": "free",
+      "when": "for the year before, read in the past tense (Seeker and Advisor)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "LANDING",
+    "display": "LANDING",
+    "name": "The lead landing of a period, or none",
+    "kind": "computed",
+    "count": 25,
+    "members_rule": "the 24 cells of EVENT_KIND_GATE, and none"
+  },
+  "station_rows": [
+    {
+      "key": "lived.animal.乙巳.bind.day",
+      "text": "The Snake moved without noise, and what it tied that year it tied gently. It wound you closer to the people you live with or love, in small ways that added up over the months, a habit shared, a quiet meal, a hand on your back in the hallway. Closeness that tight left you short of air some weeks. A walk alone gave it back. You came out of the year more held than you went in."
+    },
+    {
+      "key": "lived.animal.乙巳.bind.hour",
+      "text": "The Snake had one method, patience, and it used it to bring someone nearer to you. The ones who come after you, a child, a student, someone you are bringing along, leaned on you more that year and asked for more of your evenings, your answers and your steady voice. It tired you. It also showed you how much you had to give. You let them try things alone, and the weight lifted. What you taught that year keeps growing."
+    },
+    {
+      "key": "lived.animal.乙巳.bind.month",
+      "text": "A snake waits on a warm stone until the moment is right. The Snake waited with you at work, and the work pulled you in closer, through tasks that fit your hands, people who asked for you by name, and evenings when the phone stayed lit on the table. Being wanted felt good and it cost you sleep. Closing the door at a set hour gave you both. You carry out a place in the work that is yours."
+    },
+    {
+      "key": "lived.animal.乙巳.bind.year",
+      "text": "The Snake kept its own counsel and drew close to what it trusted. It drew you back toward the family you grew up in, or what remains of it, through a call you returned, a kitchen you sat in again, a name that came up at the table. Some of that closeness sat heavy on your shoulders. It eased when you chose how long to stay. You left the year knowing where you come from still holds you."
+    },
+    {
+      "key": "lived.animal.乙巳.clash.day",
+      "text": "The Snake shed its skin in one go, and it was never tidy. Your own home took that kind of shaking, and the way you and the people you live with or love had arranged your days came loose, so that plain things like who did what had to be worked out again. It was tiring and sometimes sharp. Saying the true thing kindly brought you back to each other. You keep an arrangement you chose on purpose."
+    },
+    {
+      "key": "lived.animal.乙巳.clash.hour",
+      "text": "A snake in tall grass is still until the moment it is gone. The Snake moved like that among the ones who come after you, a child, a student, someone you are bringing along, and a plan you had made for them was turned over by a sudden change of their own. You felt left behind. Asking what they wanted, and listening to the whole answer, closed the gap. You learned to hold them with an open hand."
+    },
+    {
+      "key": "lived.animal.乙巳.clash.month",
+      "text": "Nothing moved for a long time, and then everything moved at once. The Snake behaved that way at your work, where the set order of your days was pulled up and laid down differently, and the desk, the hours and the faces around you stopped being what you had counted on. Your stomach was tight on the commute. Doing one plain task well each morning loosened it. You carry out the knowledge that you can start again."
+    },
+    {
+      "key": "lived.animal.乙巳.clash.year",
+      "text": "The Snake struck once and fast, after a long stillness. For you it struck at the ground you grew up on, and the family you grew up in, or what remains of it, changed its arrangement in a way that left old habits with nowhere to sit. You felt unsteady, the way you do on a step that is lower than you expected. Small routines of your own steadied you. You came out standing on your own feet."
+    },
+    {
+      "key": "lived.animal.乙巳.frame.day",
+      "text": "The Snake built nothing loud, and yet things joined under its gaze. At home, you and the people you live with or love pulled toward one plan, and the talk at the table turned from what each of you wanted to what you were making together. Pulling together meant giving up some of your own way. That stung on tired nights. Then the shared plan began to hold weight. You keep a home that learned to act as one."
+    },
+    {
+      "key": "lived.animal.乙巳.frame.hour",
+      "text": "A vine climbs by finding other vines. The Snake let that happen around the ones who come after you, a child, a student, someone you are bringing along, and they found their own circle that year and drew you into it, so you were one of several hands holding them up. Sharing that place felt odd at first. Your shoulders dropped once you saw the help was real. You carry less alone now."
+    },
+    {
+      "key": "lived.animal.乙巳.frame.month",
+      "text": "Grass grows best in a field of grass. The Snake grew your work the same way, and people gathered around a shared aim until you found yourself inside a group that got stronger each season, with your part clear and your name among those who counted. Groups asked for patience, and some meetings wore you down. Speaking plainly once did more than complaining twice. You left with allies who know what you can do."
+    },
+    {
+      "key": "lived.animal.乙巳.frame.year",
+      "text": "The Snake coiled, and a coil is many turns gathered into one strength. That year the family you grew up in, or what remains of it, gathered in the same way, with old sides standing together over one shared matter and voices on the phone that had been quiet for a long while. Standing together stirred old roles you had outgrown. You held your grown shape and it worked. You carry the proof that your people can pull one way."
+    },
+    {
+      "key": "lived.animal.乙巳.harm.day",
+      "text": "The Snake kept things to itself, and that year you did too. A small hurt sat between you and the people you live with or love, never loud enough to argue over, and it showed in shorter answers, in eyes on the phone, in the far side of the bed. It made the house feel cooler. Asking one kind question at the table warmed it again. You keep the lesson that silence has a cost."
+    },
+    {
+      "key": "lived.animal.乙巳.harm.hour",
+      "text": "Some skins come off in pieces, slowly, and it stings a little each time. The Snake brought that kind of sting with the ones who come after you, a child, a student, someone you are bringing along, where a distance opened that nobody named and you felt less needed than before. You missed the old closeness. Showing up anyway, with no speech prepared, kept the door open. You carry a love that asks for less."
+    },
+    {
+      "key": "lived.animal.乙巳.harm.month",
+      "text": "Green shade is cool, and it also hides things. The Snake let a quiet hurt grow at your work, a slight you swallowed, credit that went elsewhere, a trust that thinned a little each month while everyone stayed polite. You took it home in your jaw and your sleep. Writing down what you had done, for your own eyes, gave you your footing back. You left knowing your worth without waiting to be told."
+    },
+    {
+      "key": "lived.animal.乙巳.harm.year",
+      "text": "The Snake made no sound as it passed, and some of what it left was just as quiet. Something wore thin between you and the family you grew up in, or what remains of it, through things left unsaid, calls that got shorter, and a small ache you carried around without showing anyone. It never broke. It tired you all the same. One honest sentence, said without heat, mended more than you expected. You carry the nerve to speak sooner."
+    },
+    {
+      "key": "lived.animal.乙巳.none",
+      "text": "The Snake passed through the tall grass beside you and never turned its head your way. It shook nothing loose at home, at work, among your family or the people coming up behind you, and so the long quiet year was yours to fill with whatever you chose to grow. That freedom felt strange, like a day with no alarm. Picking one thing and tending it gave the months a spine. You carry what you planted yourself."
+    },
+    {
+      "key": "lived.animal.乙巳.punish.day",
+      "text": "The Snake circled back along its own track that year. At home an old argument came back with it, and you and the people you live with or love rubbed on the same rough place, the one you both knew how to step around and somehow stepped on anyway. Some nights you slept badly. Stopping before the last word helped more than winning. You carry a softer way of being right."
+    },
+    {
+      "key": "lived.animal.乙巳.punish.hour",
+      "text": "A coil tightens slowly, and you do not feel it until it is tight. The Snake brought an old strain back between you and the ones who come after you, a child, a student, someone you are bringing along, and a pattern you had sworn to leave behind showed up in your own voice. Hearing it hurt. Saying sorry early, in plain words, loosened it each time. You keep the habit of catching yourself sooner."
+    },
+    {
+      "key": "lived.animal.乙巳.punish.month",
+      "text": "Old skin itches before it comes off. The Snake itched at your work that year, and a friction you thought was behind you returned there, the same kind of person, the same kind of rule, the same knot between your shoulders by the middle of the week. It wore on you because it was so familiar. Naming your part in it, without blame, took the sting down. You left knowing which fights are worth your breath."
+    },
+    {
+      "key": "lived.animal.乙巳.punish.year",
+      "text": "The Snake remembered where every old stone lay. It took you back to a sore spot in the family you grew up in, or what remains of it, and the same friction you knew by heart came around again, in the same tone of voice and with the same heat rising in your chest. It ground on you for months. You stopped answering it in the old way, and it lost its grip. You carry a quieter reply now."
+    },
+    {
+      "key": "lived.animal.乙巳.repeat.day",
+      "text": "The Snake came home to a place that already knew its ways. Your own home echoed that year, and the mood between you and the people you live with or love was played back louder, so a good week felt very good and a tense one filled every corner of the house. There was nowhere to hide from it. Small kindnesses, done early in the day, set the tone. You keep the knowledge that you set the weather at home."
+    },
+    {
+      "key": "lived.animal.乙巳.repeat.hour",
+      "text": "A shed skin keeps the exact shape of what wore it. The Snake showed you that with the ones who come after you, a child, a student, someone you are bringing along, who handed your own words and ways back to you all year. Some of it made you proud, and some of it made you wince. You changed one small thing in yourself and saw it change in them. What you pass on is who you are."
+    },
+    {
+      "key": "lived.animal.乙巳.repeat.month",
+      "text": "Two coils lay one on top of the other, and the weight doubled. The Snake gave your work more of what it already was, so busy seasons grew busier, a slow stretch grew slower, and the habits you brought to the desk were handed back to you twice as large. That wore you out, and it showed you what was yours to change. Dropping one habit made the whole week lighter. You left knowing how you really work."
+    },
+    {
+      "key": "lived.animal.乙巳.repeat.year",
+      "text": "The Snake met its own shape that year, like a path that doubles back on itself. In the family you grew up in, or what remains of it, the old note sounded twice, and whatever was already true of your people became more so, the warmth warmer and the stubborn places harder to move. You saw yourself in them more than you liked. Laughing at the likeness took the edge off. You carry your roots with clearer eyes."
+    }
+  ]
+}

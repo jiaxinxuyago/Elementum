@@ -1,6 +1,64 @@
 {
   "$variable": "term_zh",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "POSITION.term_zh",
+        "kind": "variable",
+        "id": "POSITION.term_zh",
+        "type": "text.vocab",
+        "name": "Seat name in Chinese",
+        "axis": "GOD_POSITION",
+        "count": 70,
+        "shown_as": "GOD·POSITION × 70",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 70,
+        "written": 70,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "code",
+          "path": "content/positions.js",
+          "key": "positionZh (line 49), called at components/reading/positionsResolve.js:60",
+          "twin": {
+            "kind": "station",
+            "path": "POSITION/*.json",
+            "key": "candidates.term_zh"
+          }
+        },
+        "flags": [
+          "AXIS_CHANGED",
+          "NOT_IN_STATION"
+        ],
+        "flag_note": {
+          "AXIS_CHANGED": "GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1).",
+          "NOT_IN_STATION": "Built in code. The station key POSITION · term_zh holds the same names and no code reads it (rulings 21 and 33)."
+        },
+        "notes": "Built in code from the god and the seat. The station twin is not obsolete.",
+        "pages": [
+          "profile.chart"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "profile.chart",
+            "field": "Seat row: seat name in Chinese",
+            "shown": "Seat row: seat name in Chinese - POSITION.term_zh - GOD·POSITION × 70",
+            "type": "text.vocab",
+            "from": "free",
+            "singleton": true,
+            "flags": [
+              "NOT_IN_STATION"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "POSITION": [
       {

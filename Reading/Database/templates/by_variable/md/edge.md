@@ -4,6 +4,26 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_GOD.edge` | `ELEMENT_GOD.edge` | text.reading | ELEMENT·GOD × 50 | 5 | 1 | 250 | 250 | 0 | live | none |
+
+Fields that draw `ELEMENT_GOD.edge`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.energy.fn.where`: Where it runs: lead line - ELEMENT_GOD.edge - ELEMENT·GOD × 50 (text.reading, from free)
+- `reading.energy.fn.where`: Where it runs: three doors, the part of life - ELEMENT_GOD.edge - ELEMENT·GOD × 50 (text.vocab, from free)
+
+Note: Five lines a cell: the lead, three part-of-life lines, the measure line.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_GOD (×50)
 
 ### The Twin · 金_比肩

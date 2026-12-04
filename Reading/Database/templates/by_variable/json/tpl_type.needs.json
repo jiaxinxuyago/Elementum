@@ -1,0 +1,153 @@
+{
+  "$variable": "tpl_type · needs",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_type · needs",
+    "type": "text.template",
+    "name": "Needs clause of the type line",
+    "axis": "NEED_STATE",
+    "count": 7,
+    "shown_as": "NEED_STATE × 7",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 7,
+    "written": 7,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_type.json",
+      "key": "candidates.needs"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "NEED_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "NEED_STATE: A computed state (ruling 23)."
+    },
+    "notes": "Slots: El.",
+    "pages": [
+      "reading.catalogue",
+      "reading.daymaster.type"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Type line",
+      "shown": "Type line - tpl_type · needs - NEED_STATE × 7",
+      "type": "text.template",
+      "from": "free",
+      "singleton": true,
+      "when": "fills {needs}, by the amount of the energy to grow, or same, or balanced",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Type line (a Balanced chart)",
+      "shown": "Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7",
+      "type": "text.template",
+      "from": "free",
+      "when": "fills {needs}, the form balanced",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "NEED_STATE",
+    "display": "NEED_STATE",
+    "name": "What the chart needs",
+    "kind": "computed",
+    "count": 7,
+    "members": [
+      "absent",
+      "thin",
+      "present",
+      "abundant",
+      "dominant",
+      "same",
+      "balanced"
+    ]
+  },
+  "members": [
+    {
+      "member": "absent",
+      "state": "written",
+      "lines": [
+        {
+          "key": "needs.absent",
+          "text": "and it holds none of the {El} you need."
+        }
+      ]
+    },
+    {
+      "member": "thin",
+      "state": "written",
+      "lines": [
+        {
+          "key": "needs.thin",
+          "text": "and it holds little of the {El} you need."
+        }
+      ]
+    },
+    {
+      "member": "present",
+      "state": "written",
+      "lines": [
+        {
+          "key": "needs.present",
+          "text": "and it could use more of the {El} you need."
+        }
+      ]
+    },
+    {
+      "member": "abundant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "needs.abundant",
+          "text": "and the {El} you need is already there to use."
+        }
+      ]
+    },
+    {
+      "member": "dominant",
+      "state": "written",
+      "lines": [
+        {
+          "key": "needs.dominant",
+          "text": "and the {El} you need is already there to use."
+        }
+      ]
+    },
+    {
+      "member": "same",
+      "state": "written",
+      "lines": [
+        {
+          "key": "needs.same",
+          "text": "and that is the {El} you need."
+        }
+      ]
+    },
+    {
+      "member": "balanced",
+      "state": "written",
+      "lines": [
+        {
+          "key": "needs.balanced",
+          "text": "and your five energies stay close to even."
+        }
+      ]
+    }
+  ]
+}

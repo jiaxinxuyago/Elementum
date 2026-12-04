@@ -1,0 +1,534 @@
+{
+  "$variable": "code.positions.DOMAIN_TAXONOMY",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.positions.DOMAIN_TAXONOMY",
+    "type": "text.vocab",
+    "name": "Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth)",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 8,
+    "written": 8,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "content/positions.js",
+      "key": "DOMAIN_TAXONOMY",
+      "also": [
+        "engine/almanac/index.js:29 DOMAINS (what the Almanac reads)"
+      ]
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "The eight names are held in two tables.",
+    "pages": [
+      "reading.dm.energies",
+      "guidance.chapters.board",
+      "guidance.domain.decade",
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.open",
+      "guidance.domain.seats",
+      "guidance.domain.year",
+      "guidance.domains",
+      "guidance.hub",
+      "almanac.day.sits.lands",
+      "almanac.month",
+      "almanac.month.lands.domains",
+      "almanac.month.lands.open",
+      "almanac.year",
+      "almanac.year.measures.domain",
+      "almanac.year.measures.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.energies",
+      "field": "Next card: claim of the Domains reading",
+      "shown": "Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the one or two parts of life",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Where it lands board: part-of-life names",
+      "shown": "Where it lands board: part-of-life names - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "all_shown": true,
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.decade",
+      "field": "Back row: the domain name",
+      "shown": "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.decade",
+      "field": "Empty tab line",
+      "shown": "Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Back row: the domain name",
+      "shown": "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Seats heading",
+      "shown": "Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Door to Life Chapters",
+      "shown": "Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Back row: the domain name",
+      "shown": "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Lock line",
+      "shown": "Lock line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Seats heading",
+      "shown": "Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Door to Life Chapters",
+      "shown": "Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Back row: the domain name",
+      "shown": "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Eyebrow: the domain name",
+      "shown": "Eyebrow: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Intro: how many seats rule it and where",
+      "shown": "Intro: how many seats rule it and where - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Back row: the domain name",
+      "shown": "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Seats heading",
+      "shown": "Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Gap row",
+      "shown": "Gap row - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Door to Life Chapters",
+      "shown": "Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.year",
+      "field": "Back row: the domain name",
+      "shown": "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.year",
+      "field": "Empty tab line",
+      "shown": "Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "advisor",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Scroll: domain name",
+      "shown": "Scroll: domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Scroll: read button",
+      "shown": "Scroll: read button - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills the slot {domain}",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Scene headline",
+      "shown": "Scene headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "Domains: the one or two domain names",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Top two parts of life: name",
+      "shown": "Top two parts of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "The other parts of life, named in a line",
+      "shown": "The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "slots: the names of the parts of life",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"Where it lands\": headline",
+      "shown": "Tile \"Where it lands\": headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slots: the one or two parts of life that carry the most weight",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"Where it lands\": name of each part of life",
+      "shown": "Tile \"Where it lands\": name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "Part of life: name",
+      "shown": "Part of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "The other parts of life, named in a line",
+      "shown": "The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "slots: the names of the parts of life",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Headline of where the month lands",
+      "shown": "Headline of where the month lands - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slots: the one or two parts of life that carry the most weight",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Six parts of life: name of each part of life",
+      "shown": "Six parts of life: name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Measures tile: part of life name",
+      "shown": "Measures tile: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.domain",
+      "field": "Part guide: parts of life",
+      "shown": "Part guide: parts of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Six strokes: part of life name",
+      "shown": "Six strokes: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Other parts list: part of life name",
+      "shown": "Other parts list: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Quiet and also touched line",
+      "shown": "Quiet and also touched line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "written"
+    },
+    {
+      "member": "Wealth",
+      "state": "written"
+    },
+    {
+      "member": "Love",
+      "state": "written"
+    },
+    {
+      "member": "Family",
+      "state": "written"
+    },
+    {
+      "member": "Social",
+      "state": "written"
+    },
+    {
+      "member": "Health",
+      "state": "written"
+    },
+    {
+      "member": "Mind",
+      "state": "written"
+    },
+    {
+      "member": "Growth",
+      "state": "written"
+    }
+  ]
+}

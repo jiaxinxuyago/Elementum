@@ -1,0 +1,93 @@
+{
+  "$variable": "tpl_type · mode",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_type · mode",
+    "type": "text.vocab",
+    "name": "Mode of the type line",
+    "axis": "FAMILY",
+    "count": 5,
+    "shown_as": "FAMILY × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_type.json",
+      "key": "candidates.mode"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+    },
+    "notes": "",
+    "pages": [
+      "reading.catalogue",
+      "reading.daymaster.type"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Type line",
+      "shown": "Type line - tpl_type · mode - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "singleton": true,
+      "when": "fills {mode}, by that function",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Type line (a Balanced chart)",
+      "shown": "Type line (a Balanced chart) - tpl_type · mode - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "fills {mode}",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "body",
+      "mind",
+      "expression",
+      "action",
+      "order"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "mode.own",
+      "text": "more of you"
+    },
+    {
+      "key": "mode.feeds",
+      "text": "what feeds you"
+    },
+    {
+      "key": "mode.tames",
+      "text": "what shapes you"
+    },
+    {
+      "key": "mode.you_feed",
+      "text": "what you feed"
+    },
+    {
+      "key": "mode.you_tame",
+      "text": "what you shape"
+    }
+  ]
+}

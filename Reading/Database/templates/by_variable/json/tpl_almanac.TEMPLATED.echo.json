@@ -1,0 +1,106 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · echo",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · echo",
+    "type": "text.reading",
+    "name": "Echo line (the month presses the same gate)",
+    "axis": "GATE",
+    "count": 4,
+    "shown_as": "GATE × 4",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · echo.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "almanac.day.sits.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Echo line (the month presses the same gate)",
+      "shown": "Echo line (the month presses the same gate) - tpl_almanac · TEMPLATED · echo - GATE × 4",
+      "type": "text.reading",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "GATE",
+    "display": "GATE",
+    "name": "The four gates (life chapters)",
+    "kind": "primitive",
+    "count": 4,
+    "members": [
+      "year",
+      "month",
+      "day",
+      "hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "year",
+      "name": "Year Gate · The Early Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · echo.year",
+          "text": "With the family you grew up in, you take the month's strain and the day's together as one load."
+        }
+      ]
+    },
+    {
+      "member": "month",
+      "name": "Month Gate · The Rising Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · echo.month",
+          "text": "Today you meet the pressure the month has put on your work again, now at its sharpest."
+        }
+      ]
+    },
+    {
+      "member": "day",
+      "name": "Day Gate · The Home Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · echo.day",
+          "text": "At home, with a partner or the people you live with, you carry the month's pressure and the day's at once."
+        }
+      ]
+    },
+    {
+      "member": "hour",
+      "name": "Hour Gate · The Late Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · echo.hour",
+          "text": "You meet the month's pull and the day's together in your plans for later and with the young people in your life."
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,25 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `STEM.inscription` | `STEM.inscription` | text.reading | STEM × 10 | 1 | 1 | 10 | 10 | 0 | live | none |
+
+Fields that draw `STEM.inscription`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `revelation.story.who`: Inscription - STEM.inscription - STEM × 10 (text.reading, from free)
+- `reading.daymaster.claims`: Inscription - STEM.inscription - STEM × 10 (text.reading, from free)
+- `reading.dm.who`: Inscription - STEM.inscription - STEM × 10 (text.reading, from free)
+
+<!-- GENERATED:datamap:variable END -->
+
 ## STEM (×10)
 
 | Archetype | Key | Value |

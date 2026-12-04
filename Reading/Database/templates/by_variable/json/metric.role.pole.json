@@ -1,0 +1,282 @@
+{
+  "$variable": "metric.role.pole",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.role.pole",
+    "type": "metric",
+    "name": "Role of an energy (grow, release, keep)",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": {
+      "axis": "POLE",
+      "count": 3
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/energyRoles.js",
+      "key": "classifyEnergyRoles"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "The engine gives one of five roles and the page folds them to grow, release or keep. Engine, dense run: 3 of 3 met.",
+    "pages": [
+      "reading.catalogue",
+      "reading.sheet",
+      "guidance.blueprint.season",
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.sections",
+      "guidance.chapters.years",
+      "almanac.day",
+      "almanac.day.sits.work.energy",
+      "almanac.day.sits.work.five",
+      "almanac.month",
+      "almanac.month.sits.work.energy",
+      "almanac.month.sits.work.five"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Wheel: release and grow zones",
+      "shown": "Wheel: release and grow zones - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Wheel node: role pip",
+      "shown": "Wheel node: role pip - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Raised wheel: release and grow zones",
+      "shown": "Raised wheel: release and grow zones - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Raised wheel: role pip of each node",
+      "shown": "Raised wheel: role pip of each node - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Seek and Ease: ink dots",
+      "shown": "Seek and Ease: ink dots - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy: function line",
+      "shown": "Chapter energy: function line - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "when": "the word grow or release",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy: grow or release arrow",
+      "shown": "Chapter energy: grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: grow or release arrow",
+      "shown": "Year card: grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Seek: element and function",
+      "shown": "Seek: element and function - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "singleton": true,
+      "when": "which energies the chart grows",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Seek: element and function",
+      "shown": "Seek: element and function - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "seeker",
+      "singleton": true,
+      "when": "which energies the chart grows",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: grow or release arrow",
+      "shown": "Year card: grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day",
+      "field": "Header: grow or release arrow on the dot",
+      "shown": "Header: grow or release arrow on the dot - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "when": "which arrow: the role of that element in the reader's chart",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Energy rows: grow or release arrow on each dot",
+      "shown": "Energy rows: grow or release arrow on each dot - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "advisor",
+      "when": "which arrow: the role of that element in the reader's chart",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.five",
+      "field": "Five energies: grow or release arrow",
+      "shown": "Five energies: grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "advisor",
+      "singleton": true,
+      "when": "which arrow",
+      "flags": []
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: grow or release arrow on the dot",
+      "shown": "Header: grow or release arrow on the dot - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "free",
+      "when": "which arrow: the role of that element in the reader's chart",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Energy rows: grow or release arrow on each dot",
+      "shown": "Energy rows: grow or release arrow on each dot - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "advisor",
+      "when": "which arrow: the role of that element in the reader's chart",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.five",
+      "field": "Five energies: grow or release arrow",
+      "shown": "Five energies: grow or release arrow - metric.role.pole - ELEMENT × 5",
+      "type": "metric",
+      "from": "advisor",
+      "singleton": true,
+      "when": "which arrow",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "fire",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "earth",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "metal",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "water",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

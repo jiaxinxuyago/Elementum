@@ -1,6 +1,26 @@
 {
   "$variable": "line",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "TG_PATTERN.line",
+        "kind": "obsolete",
+        "id": "TG_PATTERN.line",
+        "status": "written_no_page",
+        "type": "text.reading",
+        "axis": "TG_PAIRING",
+        "count": 9,
+        "units": 9,
+        "why": "Written, and no page of the new design draws it (ruling 11). settled from the code: no reader: TG_PATTERNS[].line is named by no screen or resolver",
+        "replaced_by": null,
+        "flags": [
+          "NO_DOOR"
+        ]
+      }
+    ]
+  },
   "axes": {
     "TG_PATTERN": [
       {

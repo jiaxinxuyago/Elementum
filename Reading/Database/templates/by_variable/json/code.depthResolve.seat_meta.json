@@ -1,0 +1,87 @@
+{
+  "$variable": "code.depthResolve.seat_meta",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.depthResolve.seat_meta",
+    "type": "text.template",
+    "name": "Line under a seat's name: its chapter, ages and tense",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "resolveDomainView · blocks[].meta"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "Slots: the chapter name (code.positions.GATES), the ages of the gate (GATE_SPAN, domainsResolve.js:43), a year.",
+    "pages": [
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.seats"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.how",
+      "field": "Seat: chapter, ages and tense",
+      "shown": "Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Seat list: chapter, ages and tense",
+      "shown": "Seat list: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Seat: chapter, ages and tense",
+      "shown": "Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

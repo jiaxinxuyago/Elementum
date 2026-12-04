@@ -4,6 +4,35 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `CONDITION.reading` | `CONDITION.reading` | text.reading | CONDITION × 3 | 19 | 1 | 55 | 55 | 0 | live | AXIS_CHANGED |
+
+Fields that draw `CONDITION.reading`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.dm.condition`: Gifts and costs - CONDITION.reading - CONDITION × 3 (text.reading, from free)
+- `reading.dm.condition`: What helps: the verb - CONDITION.reading - CONDITION × 3 (text.vocab, from free)
+- `reading.dm.condition`: What helps: the line - CONDITION.reading - CONDITION × 3 (text.reading, from free)
+- `reading.dm.energies`: Heading: the functions to grow or to release - CONDITION.reading - CONDITION × 3 (text.vocab, from free). When: the parts grow and release
+- `reading.dm.run`: You will recognise it: scenes - CONDITION.reading - CONDITION × 3 (text.reading, from free)
+- `reading.dm.run`: Codex: how the condition works - CONDITION.reading - CONDITION × 3 (text.reading, from free)
+
+Note: Units as counted in the station: 55, not 3 × 19. Nine parts (status, mech, gifts, costs, scenes, verb, helps, grow, release) hold 17 to 19 lines a condition, and Balanced has no grow or release line.
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `POSITION.reading` | obsolete: written_no_page (NO_DOOR). Row `POSITION.reading` of `datamap/obsolete.json` | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: 16 variants drawn only with the switch off. 3 seen with it on in the first walk, never in the deep walk |
+| `TG_PATTERN.reading` | obsolete: old_design_only (NO_DOOR). Row `TG_PATTERN.reading` of `datamap/obsolete.json` | Drawn only where the design switch is off. To be deleted on release (ruling 11). text walk: drawn with the switch off, never with it on |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## POSITION (×70)
 
 | Archetype | Key | Value |

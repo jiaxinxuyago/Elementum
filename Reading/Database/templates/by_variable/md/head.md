@@ -4,6 +4,28 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_PAIR.head` | `ELEMENT_PAIR.head` | text.reading | ELEMENT·PAIR × 25 | 1 | 1 | 25 | 25 | 0 | live | none |
+
+Fields that draw `ELEMENT_PAIR.head`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.dm.core`: Core energy: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25 (text.reading, from free). When: a yang Day Master
+- `reading.energy`: Energy tile: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25 (text.teaser, from free). When: a yang Day Master
+- `reading.energy.own.nature`: Nature card: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25 (text.reading, from free). When: a yang Day Master
+- `reading.sheet`: Sheet head: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25 (text.teaser, from free). When: a yang Day Master
+
+Note: The yang Day Master's wording. The yin one reads ELEMENT_PAIR.head_yin.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_PAIR (×25)
 
 | Archetype | Key | Value |

@@ -4,6 +4,27 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_PAIR.mechanism` | `ELEMENT_PAIR.mechanism` | text.reading | ELEMENT·PAIR × 25 | 4 | 1 | 100 | 100 | 0 | live | none |
+
+Fields that draw `ELEMENT_PAIR.mechanism`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.energy.fn.remedy`: State line - ELEMENT_PAIR.mechanism - ELEMENT·PAIR × 25 (text.reading, from free). When: else the turn of the mechanism: friction_turn for an energy to release, catalyst_turn for one to grow
+- `reading.energy.own.why`: Mechanism: classical line - ELEMENT_PAIR.mechanism - ELEMENT·PAIR × 25 (text.reading, from free)
+- `reading.energy.own.why`: Mechanism: how the energy acts on you - ELEMENT_PAIR.mechanism - ELEMENT·PAIR × 25 (text.reading, from free)
+
+Note: Four lines a pair: the classical line in Chinese, the base line, the turn for an energy to grow, the turn for an energy to release.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_PAIR (×25)
 
 ### Wood core × Wood — the Core · 木_木

@@ -4,6 +4,33 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_PAIR.function` | `ELEMENT_PAIR.function` | text.reading | ELEMENT·PAIR × 25 | 7 | 1 | 175 | 175 | 0 | live | none |
+
+Fields that draw `ELEMENT_PAIR.function`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.energy`: Function tile: teaser line - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 (text.teaser, from free). When: an energy to release that the chart holds enough of: the opening beat of its advice, "Seek {Element}, the {Function} energy."
+- `reading.energy.fn.open`: Definition: lead sentence - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 (text.reading, from free). When: definition_catalyst, definition_friction or definition_balanced, by the role of the energy and the condition of the chart
+- `reading.energy.fn.open`: Definition: the rest - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 (text.reading, from free). When: the second sentence of the pair's definition, and the whole text on a Balanced chart or when two gods share the energy
+- `reading.energy.fn.remedy`: Remedy door: the energy to seek - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 (text.reading, from free)
+- `reading.energy.fn.remedy`: Advice - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 (text.reading, from free)
+
+Note: Seven lines a pair: the function name, and a definition and an advice line for grow, release and keep.
+
+| Station key | In the map as | Why |
+|---|---|---|
+| `FUNCTION_METRICS.function` | a key, not content: nobody writes for it | It steers a lookup: the function a measure file belongs to |
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_PAIR (×25)
 
 ### Wood core × Wood — the Core · 木_木

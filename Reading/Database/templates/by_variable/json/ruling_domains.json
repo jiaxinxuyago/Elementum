@@ -1,6 +1,19 @@
 {
   "$variable": "ruling_domains",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "GOD.ruling_domains",
+        "kind": "key",
+        "id": "GOD.ruling_domains",
+        "status": "key",
+        "axis": "GOD",
+        "steers": "the three parts of life a god rules: engine/almanac/index.js RULING and k2.js GOD_RULING_DOMAINS steer every domain lookup"
+      }
+    ]
+  },
   "axes": {
     "GOD": [
       {

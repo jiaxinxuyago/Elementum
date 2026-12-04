@@ -1,0 +1,136 @@
+{
+  "$variable": "code.dayMetrics.labels",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.dayMetrics.labels",
+    "type": "text.vocab",
+    "name": "Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread",
+    "axis": "DAY_MEASURE",
+    "count": 5,
+    "shown_as": "DAY_MEASURE × 5",
+    "forms": 2,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 7,
+    "units_reason": "7 of 10: five names and the two ends of the one thread.",
+    "written": 7,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "engine",
+      "path": "engine/dayMetrics.js",
+      "key": "dayMetrics · bars[].label and ends"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Units as counted: 5 names and the 2 ends of the one thread. Owner ruling AD4 named the five.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.cond.measures",
+      "almanac.day.cond.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"Your condition\": headline",
+      "shown": "Tile \"Your condition\": headline - code.dayMetrics.labels - DAY_MEASURE × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slots: the measure that runs highest and the one that runs lowest",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: name",
+      "shown": "Measure: name - code.dayMetrics.labels - DAY_MEASURE × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Measure: where it stands, in words",
+      "shown": "Measure: where it stands, in words - code.dayMetrics.labels - DAY_MEASURE × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slot: the end the thread leans to",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.day.cond.open",
+      "field": "Headline of the condition",
+      "shown": "Headline of the condition - code.dayMetrics.labels - DAY_MEASURE × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "slots: the measure that runs highest and the one that runs lowest",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DAY_MEASURE",
+    "display": "DAY_MEASURE",
+    "name": "The five day measures",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "drive",
+      "mood",
+      "stamina",
+      "closeness",
+      "mind"
+    ]
+  },
+  "members": [
+    {
+      "member": "drive",
+      "name": "Drive",
+      "state": "written"
+    },
+    {
+      "member": "mood",
+      "name": "Mood",
+      "state": "written"
+    },
+    {
+      "member": "stamina",
+      "name": "Stamina",
+      "state": "written"
+    },
+    {
+      "member": "closeness",
+      "name": "Intimacy",
+      "state": "written"
+    },
+    {
+      "member": "mind",
+      "name": "Instinct vs Intellect",
+      "state": "written"
+    }
+  ]
+}

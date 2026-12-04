@@ -1,0 +1,90 @@
+{
+  "$variable": "code.almanac.RARITY",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.almanac.RARITY",
+    "type": "text.vocab",
+    "name": "How often a lead comes round (every 12 days, once a year, once in 12 years)",
+    "axis": "LEAD_KIND",
+    "count": 12,
+    "shown_as": "LEAD_KIND × 12 (11 to write)",
+    "to_write": 11,
+    "to_write_note": "Left out: quiet. A quiet period has no phrase.",
+    "forms": 3,
+    "form_axis": "PERIOD",
+    "alternates": 1,
+    "units": 27,
+    "units_reason": "Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none.",
+    "written": 27,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "engine",
+      "path": "engine/almanac/index.js",
+      "key": "RARITY and RARITY_EXACT"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "LEAD_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "LEAD_KIND: Computed from a period against the chart.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. To write: 11 of 12. Left out: quiet. A quiet period has no phrase.",
+    "pages": [
+      "almanac.day.sits.work.land",
+      "almanac.month.sits.work.land"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "How often this lead comes round",
+      "shown": "How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write)",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "How often this lead comes round",
+      "shown": "How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write)",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "LEAD_KIND",
+    "display": "LEAD_KIND",
+    "name": "What leads a period",
+    "kind": "computed",
+    "count": 12,
+    "members": [
+      "clash",
+      "punish",
+      "harm",
+      "bind",
+      "frame",
+      "repeat",
+      "star",
+      "void",
+      "return",
+      "turned",
+      "mark",
+      "quiet"
+    ]
+  }
+}

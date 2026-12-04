@@ -4,6 +4,40 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `FUNCTION_METRICS.bars` | `FUNCTION_METRICS.bars` | text.vocab | FUNCTION_MEASURE × 15 | 4 | 1 | 50 | 50 | 0 | live | none |
+
+Fields that draw `FUNCTION_METRICS.bars`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `revelation.story.energy`: Measure row: name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free)
+- `revelation.story.energy`: Measure row: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free)
+- `reading.energy`: Function tile: measure name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free)
+- `reading.energy`: Function tile: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free)
+- `reading.energy.fn.measures`: Measure: name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free)
+- `reading.energy.fn.measures`: Measure: ask line - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.reading, from free)
+- `reading.energy.fn.measures`: Measure: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free)
+- `almanac.day`: Header: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free). When: the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)
+- `almanac.day.cond.why.1`: Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from advisor). When: slot: the persona of the day's god (bars[].persona, through GOD_EN)
+- `almanac.day.cond.why.2`: Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from advisor). When: slot: the persona of the day's god (bars[].persona, through GOD_EN)
+- `almanac.hub`: Day tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free). When: the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)
+- `almanac.hub`: Month tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free). When: the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)
+- `almanac.hub`: Year tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free). When: the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)
+- `almanac.month`: Header: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free). When: the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)
+- `almanac.year`: Energy tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free). When: the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch
+- `almanac.year.energy.open`: Three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 (text.vocab, from free). When: the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch
+
+Note: Units as counted in the station: 50. Each measure has a name and an ask line. A trait also names its god and persona, a thread its two ends. The 50 units are 15 names, 15 ask lines, 10 persona names and 10 thread ends. The station files hold 75 strings with the keys and the Chinese god names.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## FUNCTION_METRICS (×5)
 
 ### Body · body

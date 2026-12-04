@@ -1,0 +1,239 @@
+{
+  "$variable": "tpl_year · makeup",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · makeup",
+    "type": "text.template",
+    "name": "The year against your makeup",
+    "axis": "FAMILY_ENERGY_STATE",
+    "count": 17,
+    "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+    "per": "JIAZI",
+    "per_count": 60,
+    "per_written": 2,
+    "per_signs_written": [
+      "丙午",
+      "丁未"
+    ],
+    "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 17,
+    "written": 34,
+    "written_unreachable": 4,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"makeup.丁未.action.even\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "Written for 丙午 and 丁未, as tpl_year · feel.",
+    "pages": [
+      "almanac.year.energy.portrait"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.portrait",
+      "field": "What you are made of: paragraph",
+      "shown": "What you are made of: paragraph - tpl_year · makeup - FAMILY·ENERGY_STATE × 17, each year sign",
+      "type": "text.template",
+      "from": "free",
+      "when": "for this year and the year after",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_ENERGY_STATE",
+    "display": "FAMILY·ENERGY_STATE",
+    "name": "Function by the state of its energy",
+    "kind": "computed",
+    "count": 17,
+    "members": [
+      "body.core_over",
+      "body.core_under",
+      "body.core_even",
+      "mind.grow",
+      "mind.need",
+      "mind.heavy",
+      "expression.grow",
+      "expression.need",
+      "expression.heavy",
+      "expression.even",
+      "action.grow",
+      "action.need",
+      "action.heavy",
+      "action.even",
+      "order.grow",
+      "order.need",
+      "order.heavy"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "makeup.丁未.action.even",
+      "text": "Fire is neither short nor heavy in you, so your {dm} nature meets this year on level ground. The work is steady, the wanting is modest, and what you earn comes at the pace of a slow climb, one careful step and then the next, with a view that widens a little each season. Nothing rushes you. Some weeks feel flat and you grow bored. Mend one thing you own, and the interest returns."
+    },
+    {
+      "key": "makeup.丁未.action.grow",
+      "text": "Your {dm} nature has a little fire to work with, and it wants more. This year hands it over in small steady amounts, so the effort you put in at the desk and the kitchen table comes back as something you hold, count and keep. The pace is slow and that frustrates you. Graze. Take what is in front of you each day, and the store fills before the cold comes."
+    },
+    {
+      "key": "makeup.丁未.action.heavy",
+      "text": "You are {dm} with far too much fire already on your plate. There are more chances, more wants and more things to manage than two hands hold, and this year's low heat adds to the pile without any noise, so the list glows at you from the bedside late at night. It wears you thin. Choose two things to tend and let the others cool. What you finish feeds you better than what you chase."
+    },
+    {
+      "key": "makeup.丁未.action.need",
+      "text": "You carry {dm} at the core and plenty of {top} beside it, and almost no fire to reach for. This year a small flame shows up on your table, a chance to earn, a thing worth wanting, a task that pays you back when you tend it. You are unused to wanting, and it makes your hands restless. Start small. The fire is gentle and sinks in slowly, so one tended thing teaches you the rest."
+    },
+    {
+      "key": "makeup.丁未.body.core_even",
+      "text": "You are fire in good measure, and this year speaks your own language back to you. A flame beside a flame makes a steadier light, so you trust your own step, you keep your own hours, and the people who are like you gather close and warm their hands with you through the long evenings. You feel fully yourself. The risk is a hard head. Ask one honest question before you decide anything large."
+    },
+    {
+      "key": "makeup.丁未.body.core_over",
+      "text": "You are fire, and you already burn hotter than your days ask for. This year adds its own slow heat to yours, and because it is gentle it lingers, settling in your jaw, your temper and your stubborn streak and smouldering there for weeks. People who are much like you start to feel like rivals. Give the heat somewhere to go. Walk, lend a hand, and let someone else be right."
+    },
+    {
+      "key": "makeup.丁未.body.core_under",
+      "text": "You are fire, and for a long time yours has burned low. This year sets a second small flame beside you, and then a third, friends of your own kind who sit down at your hearth without being asked and stay until you remember how warm you are. You are out of practice at taking help. Take it. A flame fed by its neighbours stands up straight again."
+    },
+    {
+      "key": "makeup.丁未.expression.even",
+      "text": "Your {dm} nature and its fire are well matched, so what you make this year comes out at an easy pace. You speak when you have something to say, you cook, you build, you play, and the pleasure of it stays the size of a lamp on a table, warm and close and enough. Nothing begs to be bigger. On slow days you feel ordinary. Share the bread anyway, and the day turns."
+    },
+    {
+      "key": "makeup.丁未.expression.grow",
+      "text": "Your {dm} nature holds a little fire, and that fire is how you show yourself. This year feeds it by the spoonful, so the words come easier, the things you make come out warmer, and people lean in at the kitchen counter to hear how the story ends. You still doubt the work at night. Keep making. A small thing finished each week quiets the doubt better than any praise."
+    },
+    {
+      "key": "makeup.丁未.expression.heavy",
+      "text": "You are {dm}, and fire already pours out of you faster than you take anything in. This year's heat is soft and it stays, so the talking, the making and the giving go on after you are empty, like a kettle left on a low ring until it boils dry. You feel it in your throat and your sleep. Go quiet on purpose. One evening a week with nothing to show fills you again."
+    },
+    {
+      "key": "makeup.丁未.expression.need",
+      "text": "At heart you are {dm}, wrapped in a good deal of {top}, and you have almost no fire to speak with. This year lights a candle near your voice and your hands, and you find yourself saying the thing, making the thing, laughing at the table louder than you planned. It startles you. The flame is small enough to trust. Show one person what you made, and the shyness loosens its grip."
+    },
+    {
+      "key": "makeup.丁未.mind.even",
+      "text": "You are {dm}, and the fire that looks after you is neither thin nor thick. This year keeps a low lamp burning beside you, enough to read by, enough to rest by, and you move between thinking and doing without the old tug of feeling behind or feeling smothered. It is a quiet gift. The quiet turns lonely on some evenings. Call someone older than you, and let them do the talking."
+    },
+    {
+      "key": "makeup.丁未.mind.grow",
+      "text": "Some fire lives in you already, and your {dm} nature leans toward it like cold hands toward a stove. This year the warmth comes as rest, as study, as an older voice that tells you something true at the right hour, and you grow stronger for each of them. You feel guilty sitting still. Sit anyway. What you learn by lamplight this year holds you up for a long while after."
+    },
+    {
+      "key": "makeup.丁未.mind.heavy",
+      "text": "Your {dm} nature is already wrapped in more fire than it uses. You have plenty of comfort, plenty of advice and plenty of thinking, and this year tucks one more blanket around you, so the warm chair gets harder to leave and a plan sits in your head for weeks without touching the ground. It makes you drowsy and a little sad. Get up and do one small thing badly. Movement lets the heat out."
+    },
+    {
+      "key": "makeup.丁未.mind.need",
+      "text": "You are {dm} through and through, with {top} close behind and hardly any fire to warm you. For you fire is care, the hand on your back, the teacher, the long night of sleep, and this year it comes to your door as a shawl laid over your shoulders by someone who asks for nothing. Being looked after feels odd. Stay still for it. The warmth is mild, and you take it in without effort."
+    },
+    {
+      "key": "makeup.丁未.order.even",
+      "text": "Fire sits in balance in you, and your {dm} nature neither craves it nor fears it. So this year's hearth asks a fair amount of you and no more, a role to keep, a few rules to follow, a standard you already know how to meet without losing sleep over it. The days are plain. On the dull ones you feel unseen. Do the work well anyway, and let the steady warmth be its own pay."
+    },
+    {
+      "key": "makeup.丁未.order.grow",
+      "text": "There is some fire in you already, and your {dm} nature does well with it. This year adds a steady lamp to it, which means the rules you live under start to work for you, and the people who watch your work begin to trust it and say so. Some days the watching tires your shoulders. Keep to plain habits. A fixed hour to start and a fixed hour to stop carry you up the slow hill."
+    },
+    {
+      "key": "makeup.丁未.order.heavy",
+      "text": "Your {dm} nature already lives under more fire than it needs, and this year lays another warm layer on top. The heat is gentle, so it lingers, and a duty you thought was finished keeps glowing in your chest long after the workday ends and the phone goes dark. It smoulders. You ease it by handing one thing back each week. Say no early, in a quiet voice, and sleep comes easier."
+    },
+    {
+      "key": "makeup.丁未.order.need",
+      "text": "You are {dm} at the core, with a great deal of {top} around it and almost no fire anywhere in you. So this year's small flame arrives as the thing you were missing, a standard to meet, a name on the door, someone who expects you at a set hour. It feels strange at first. The flame is low and kind, and you take it in a little each day. By autumn the duty fits like a coat you chose."
+    },
+    {
+      "key": "makeup.丙午.action.even",
+      "text": "The fire in you is well measured. You are {dm} at the core, and your wanting and your working stay in a fair trade with each other, so you rarely chase more than you can care for. This year puts more on the table, more to earn and more to look after, and you meet it with a level head. A few weeks run hot. You keep your pace, and the effort pays you back honestly."
+    },
+    {
+      "key": "makeup.丙午.action.grow",
+      "text": "You are {dm} at the core, and the fire you carry is the part of you that wants things and goes after them. You have enough of it to know the taste of effort that pays, and an appetite for a great deal more. This year feeds that appetite. Chances come faster than your phone can keep up with, and some days your hands feel full. Trust your reach. You are built to hold this."
+    },
+    {
+      "key": "makeup.丙午.action.heavy",
+      "text": "You are {dm} at the core, and you carry more fire than one person needs. Fire is your wanting, your list of things to win and manage and keep, and that list was already long before this year began adding to it. Now it grows again. The chasing wears on your sleep. Let some chances pass by untouched, because what you hold with rested hands is worth more to you than everything you grab."
+    },
+    {
+      "key": "makeup.丙午.action.need",
+      "text": "Look closely at your own makeup. You are {dm} at the core, with a good deal of {top} around you and almost no fire. Fire is the thing you reach for, the prize, the work that pays you back, and for a long time there was little within reach. This year it is everywhere. So much at once feels like too many open doors. Pick one and walk through it slowly."
+    },
+    {
+      "key": "makeup.丙午.body.core_even",
+      "text": "Fire is what you are, and you carry it in good measure. This year is fire too, so everything in you that is warm and sure of itself gets turned up, and people feel it when you walk through the door. The risk is running past your own limits because it all feels so easy. Rest before you need it. With that one habit kept, this is a year of being fully yourself, in good company."
+    },
+    {
+      "key": "makeup.丙午.body.core_over",
+      "text": "You are fire at the core, and you already burn bright. This year brings a whole sky of the same heat, so your will gets louder, your pace gets faster, and people who want what you want start crowding the same ground. It is a lot of you at once. Tempers run short and sleep runs thin. Give way now and then, share the lead, and find shade before you are spent."
+    },
+    {
+      "key": "makeup.丙午.body.core_under",
+      "text": "You are fire at the core, and for a long time it has been a small flame in a windy place. You have kept it lit mostly by yourself, giving heat to work and to other people until you forgot how it feels to be warm. This year is your own kind arriving in full. Friends show up. You stand taller, trust your own mind again, and learn that sharing the heat does not shrink you."
+    },
+    {
+      "key": "makeup.丙午.expression.even",
+      "text": "You are {dm} at the core, with a fair share of fire, enough to say what you mean and enough sense to stop there. This year turns your voice up a little, and you find yourself making more, tasting more, and laughing later into the night than you usually do. Now and then you say too much. A night of rest sets it right. It is a good year to finish something and show it."
+    },
+    {
+      "key": "makeup.丙午.expression.grow",
+      "text": "Fire is how you show yourself. You are {dm} at the core, and the fire you carry is your making and your speaking, the part of you that enjoys a full table and a good laugh. You have some, and it has always done you good. This year pours in more, and what you make finds people faster than you are ready for. Being seen takes nerve. Your pleasure in the work steadies you."
+    },
+    {
+      "key": "makeup.丙午.expression.heavy",
+      "text": "You are {dm} at the core, and a lot of you is already going out as fire. You give, you talk, you make, you perform, and by evening there is often very little left of you for yourself. This year opens the tap wider, and everyone wants a piece of what you do. That drains you. Keep some of your warmth at home, speak softly on the tired days, and let quiet fill you again."
+    },
+    {
+      "key": "makeup.丙午.expression.need",
+      "text": "You are {dm} at the core, with so much {top} around you and barely a spark of fire. Fire is your voice, the way what is inside you gets out into the open, and you have kept a great deal inside for a very long time. This year gives you the spark. Words come, ideas come, and the wish to be seen comes with them. It feels exposed. Speak anyway, and start small."
+    },
+    {
+      "key": "makeup.丙午.mind.even",
+      "text": "You are {dm} at the core, and the fire that looks after you is there in a healthy amount. You know when to rest and when to get up again. This year adds warmth to your days, a little more time to read and think, a few more people who check that you got home safe. Some afternoons you drift. A walk brings you back, and what you learn this year stays with you."
+    },
+    {
+      "key": "makeup.丙午.mind.grow",
+      "text": "You are {dm} at the core, and the fire in you is what feeds you. It is the warm kitchen, the older voice that believes in you, the book that settles your thoughts, and you do well every time you get more of it. This year gives you plenty. Help arrives before you ask, and your part is the hard one of accepting it. Lean back a little. You are being backed."
+    },
+    {
+      "key": "makeup.丙午.mind.heavy",
+      "text": "You carry a great deal of fire already. You are {dm} at the core, and fire for you is thinking and being cared for, so much of both that your own feet sometimes forget how to move. This year brings even more advice, more shelter, more hours spent turning things over in your head. It gets stuffy. Open a window, step outside the door, and do one small thing with your hands each day."
+    },
+    {
+      "key": "makeup.丙午.mind.need",
+      "text": "Here is what you are made of. You are {dm} at the core, surrounded by {top}, with almost no fire to warm you. Fire is the hand on your shoulder, the teacher, the rest that puts you back together, and you have gone a long way with very little of it. This year it comes to you. Being looked after feels odd when you are used to managing alone. Let yourself be helped."
+    },
+    {
+      "key": "makeup.丙午.order.even",
+      "text": "You are {dm} at the core, and the fire in you sits at a fair level. You know how to carry a duty without letting it carry you off. This year turns the heat up for everyone, and you feel it as a steady hand on your back, a standard that stays beside you from morning until the lights go out. Some weeks it presses. Your balance holds, and you keep your word without losing your evenings."
+    },
+    {
+      "key": "makeup.丙午.order.grow",
+      "text": "You are {dm} at the core, and there is already some fire in you. It is the part of you that likes a clear rule, a real deadline, a person who expects you to show up. This year feeds that part, and the weight it hands you fits your shoulders better than you expect. Some evenings the standard feels high. You rise to it anyway. People start to trust your name."
+    },
+    {
+      "key": "makeup.丙午.order.heavy",
+      "text": "There is already a lot of fire in you. You are {dm} at the core, and for years that core has lived under heat, under rules and duties and other people's eyes on your work. This year adds more of the same, and your shoulders know it before your mind does. You owe nobody every yes. Choose the few duties that are truly yours, hand back the rest, and guard your sleep like something that matters."
+    },
+    {
+      "key": "makeup.丙午.order.need",
+      "text": "Start with what you are made of. You are {dm} at the core, with plenty of {top} beside it and hardly any fire. All your life you have carried strength that nobody asked you to aim, and you got used to setting your own standard in private. This year the fire arrives and asks for your best in the open. It feels strange at first. Let it ask, because being held to something is what you were missing."
+    }
+  ]
+}

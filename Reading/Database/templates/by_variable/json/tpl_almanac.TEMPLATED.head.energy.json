@@ -1,0 +1,201 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · head.energy",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · head.energy",
+    "type": "text.reading",
+    "name": "Period headline, first half: the energy",
+    "axis": "FAMILY_PERIOD_POLE",
+    "count": 13,
+    "shown_as": "FAMILY·PERIOD·POLE × 13",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 13,
+    "written": 13,
+    "missing": 0,
+    "written_unreachable": 2,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · head.energy.{function}.{grow|release|even}\"]"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart."
+    },
+    "notes": "The first half of a period's headline (almanacResolve.js:49), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.week",
+      "almanac.hub",
+      "almanac.month",
+      "almanac.month.sits.behind"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Header: headline",
+      "shown": "Header: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Days to plan around: headline of the day",
+      "shown": "Days to plan around: headline of the day - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13",
+      "type": "text.reading",
+      "from": "advisor",
+      "locked_for": [
+        "seeker"
+      ],
+      "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Day tile: headline",
+      "shown": "Day tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Month tile: headline",
+      "shown": "Month tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: headline",
+      "shown": "Year tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: headline",
+      "shown": "Header: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Days to plan around this month: headline of the day",
+      "shown": "Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_PERIOD_POLE",
+    "display": "FAMILY·PERIOD·POLE",
+    "name": "Function of a period's energy by grow, release, even",
+    "kind": "computed",
+    "count": 13,
+    "members_rule": "FAMILY × POLE, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.action.even",
+      "text": "{el} gives you a fair load"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.action.grow",
+      "text": "{el} widens your reach"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.action.release",
+      "text": "{el} piles tasks on you"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.body.even",
+      "text": "{el} keeps you level"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.body.grow",
+      "text": "{el} steadies you"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.body.release",
+      "text": "{el} makes you dig in"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.expression.even",
+      "text": "{el} lets you speak plainly"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.expression.grow",
+      "text": "{el} loosens your tongue"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.expression.release",
+      "text": "{el} draws on your reserves"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.mind.even",
+      "text": "{el} sits quietly with you"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.mind.grow",
+      "text": "{el} feeds your thinking"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.mind.release",
+      "text": "{el} keeps you in your head"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.order.even",
+      "text": "{el} keeps you on time"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.order.grow",
+      "text": "{el} sharpens you"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.energy.order.release",
+      "text": "{el} presses on you"
+    }
+  ]
+}

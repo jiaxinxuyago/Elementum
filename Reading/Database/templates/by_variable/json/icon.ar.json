@@ -1,0 +1,306 @@
+{
+  "$variable": "icon.ar",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.ar",
+    "type": "icon",
+    "name": "Grow and release arrow",
+    "axis": "DIRECTION",
+    "count": 2,
+    "shown_as": "DIRECTION × 2",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 2,
+    "written": 2,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "grow (ar-up) or release (ar-down). POLE is 3 and 2 are drawn: keep has no arrow",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "ar-down, ar-up"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Two arrows: grow draws ar-up, release ar-down. An energy held even draws no arrow, so the axis is DIRECTION and not POLE (rulings 28 and 45).",
+    "pages": [
+      "reading.catalogue",
+      "reading.daymaster.five",
+      "reading.energy",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where",
+      "reading.sheet",
+      "reading.wordsheet",
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.years",
+      "almanac.day",
+      "almanac.day.sits.work.energy",
+      "almanac.day.sits.work.five",
+      "almanac.month",
+      "almanac.month.sits.work.energy",
+      "almanac.month.sits.work.five"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Wheel node: role pip",
+      "shown": "Wheel node: role pip - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: role pill",
+      "shown": "Energy row: role pill - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the arrow up or down",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: role pill",
+      "shown": "Function tile: role pill - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the arrow up or down",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Head: role pill",
+      "shown": "Head: role pill - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the arrow up or down",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Head: role pill",
+      "shown": "Head: role pill - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the arrow up or down",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Raised wheel: role pip of each node",
+      "shown": "Raised wheel: role pip of each node - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Sheet head: role pill",
+      "shown": "Sheet head: role pill - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "when": "the arrow up or down",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.wordsheet",
+      "field": "Watermark sign",
+      "shown": "Watermark sign - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "when": "the words Grow and Release",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy: grow or release arrow",
+      "shown": "Chapter energy: grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: grow or release arrow",
+      "shown": "Year card: grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Decade grow or release arrow",
+      "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: grow or release arrow",
+      "shown": "Year card: grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.day",
+      "field": "Header: grow or release arrow on the dot",
+      "shown": "Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Energy rows: grow or release arrow on each dot",
+      "shown": "Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.five",
+      "field": "Five energies: grow or release arrow",
+      "shown": "Five energies: grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "advisor",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: grow or release arrow on the dot",
+      "shown": "Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Energy rows: grow or release arrow on each dot",
+      "shown": "Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.five",
+      "field": "Five energies: grow or release arrow",
+      "shown": "Five energies: grow or release arrow - icon.ar - DIRECTION × 2",
+      "type": "icon",
+      "from": "advisor",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DIRECTION",
+    "display": "DIRECTION",
+    "name": "Grow or release",
+    "kind": "primitive",
+    "count": 2,
+    "members": [
+      "grow",
+      "release"
+    ]
+  },
+  "members": [
+    {
+      "member": "grow",
+      "state": "drawn"
+    },
+    {
+      "member": "release",
+      "state": "drawn"
+    }
+  ]
+}

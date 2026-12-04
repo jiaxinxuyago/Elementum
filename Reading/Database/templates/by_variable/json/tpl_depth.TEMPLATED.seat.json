@@ -1,0 +1,82 @@
+{
+  "$variable": "tpl_depth · TEMPLATED · seat",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · TEMPLATED · seat",
+    "type": "text.reading",
+    "name": "Heavy decade bow (a seat line gives way to the decade)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · seat.heavy_decade\"] and its family"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "calendar run: drawn for 947 of 5,112 charts.",
+    "pages": [
+      "guidance.domain.how",
+      "guidance.domain.seats"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.how",
+      "field": "Seat: reading",
+      "shown": "Seat: reading - tpl_depth · TEMPLATED · seat - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "a heavy decade of the same god runs in those years: added after a forward line",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Seat: reading",
+      "shown": "Seat: reading - tpl_depth · TEMPLATED · seat - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "a heavy decade of the same god runs in those years: added after a forward line",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · seat.heavy_decade",
+          "form": "heavy_decade",
+          "text": "A decade that weighs on this same side of you runs through those years, so you earn it slowly and pay for it first."
+        }
+      ]
+    }
+  ]
+}

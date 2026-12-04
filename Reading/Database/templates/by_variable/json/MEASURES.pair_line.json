@@ -1,0 +1,168 @@
+{
+  "$variable": "MEASURES.pair_line",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "MEASURES.pair_line",
+    "type": "text.reading",
+    "name": "Pair measure line (a line for each band or stand)",
+    "axis": "PAIR_MEASURE_BAND",
+    "count": 21,
+    "shown_as": "PAIR_MEASURE·BAND × 21",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 21,
+    "written": 0,
+    "missing": 21,
+    "status": "planned",
+    "ruling": "CBR-1 A",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR_MEASURE_BAND: No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
+      "SPECIAL_FAMILY": "PAIR_MEASURE_BAND: Keyed by a computed outcome of two charts (rulings 8 and 9)."
+    },
+    "notes": "CBR-1 A: 21 new lines. They wait for the methods tests and the BaZi reader's check of the pair rules (MMR-2 A).",
+    "pages": [
+      "compat.meas.measure"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.meas.measure",
+      "field": "Measure: its line",
+      "shown": "Measure: its line - MEASURES.pair_line - PAIR_MEASURE·BAND × 21",
+      "type": "text.reading",
+      "from": "free",
+      "when": "planned (CBR-1 A): a line of its own for each band of each measure and each stand of a thread, 21 units. Not written",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR_MEASURE_BAND",
+    "display": "PAIR_MEASURE·BAND",
+    "name": "Pair measure by band",
+    "kind": "pair",
+    "count": 21,
+    "members": [
+      "chemistry=Chemistry_low",
+      "chemistry=Chemistry_mid",
+      "chemistry=Chemistry_high",
+      "comfort=Comfort_low",
+      "comfort=Comfort_mid",
+      "comfort=Comfort_high",
+      "trust=Trust_low",
+      "trust=Trust_mid",
+      "trust=Trust_high",
+      "growth=Growth_low",
+      "growth=Growth_mid",
+      "growth=Growth_high",
+      "lasting=Lasting_low",
+      "lasting=Lasting_mid",
+      "lasting=Lasting_high",
+      "gives=Who gives_low",
+      "gives=Who gives_mid",
+      "gives=Who gives_high",
+      "leads=Who leads_low",
+      "leads=Who leads_mid",
+      "leads=Who leads_high"
+    ]
+  },
+  "members": [
+    {
+      "member": "chemistry=Chemistry_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "chemistry=Chemistry_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "chemistry=Chemistry_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "comfort=Comfort_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "comfort=Comfort_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "comfort=Comfort_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "trust=Trust_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "trust=Trust_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "trust=Trust_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "growth=Growth_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "growth=Growth_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "growth=Growth_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "lasting=Lasting_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "lasting=Lasting_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "lasting=Lasting_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "gives=Who gives_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "gives=Who gives_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "gives=Who gives_high",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "leads=Who leads_low",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "leads=Who leads_mid",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "leads=Who leads_high",
+      "state": "missing: to be written"
+    }
+  ]
+}

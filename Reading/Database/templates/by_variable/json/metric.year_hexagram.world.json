@@ -1,0 +1,110 @@
+{
+  "$variable": "metric.year_hexagram.world",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.year_hexagram.world",
+    "type": "metric",
+    "name": "The world's sign of the year: a hexagram",
+    "axis": "WORLD_YEAR",
+    "count": 9,
+    "shown_as": "WORLD_YEAR × 9",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 9,
+    "written": 0,
+    "status": "live",
+    "outcomes": {
+      "axis": "HEXAGRAM",
+      "count": 64
+    },
+    "source": {
+      "kind": "code",
+      "path": "engine/almanac/yearReactions.js",
+      "key": "WORLD (line 94)"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 5 variables wait for content a ruling asks for (ruling 24).",
+      "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
+    },
+    "notes": "Entered by hand for the nine years 2024 to 2032, the same for every reader. The table ends in 2032.",
+    "pages": [
+      "almanac.year.energy.signs"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "Sign box: hexagram figure",
+      "shown": "Sign box: hexagram figure - metric.year_hexagram.world - WORLD_YEAR × 9",
+      "type": "metric",
+      "from": "free",
+      "when": "the world's sign",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "WORLD_YEAR",
+    "display": "WORLD_YEAR",
+    "name": "The years with a world hexagram",
+    "kind": "calendar",
+    "count": 9,
+    "members": [
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2032"
+    ]
+  },
+  "members": [
+    {
+      "member": "2024",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2025",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2026",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2027",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2028",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2029",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2030",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2031",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "2032",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

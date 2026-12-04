@@ -1,6 +1,68 @@
 {
   "$variable": "inscription",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "STEM.inscription",
+        "kind": "variable",
+        "id": "STEM.inscription",
+        "type": "text.reading",
+        "name": "Day Master inscription",
+        "axis": "STEM",
+        "count": 10,
+        "shown_as": "STEM × 10",
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 10,
+        "written": 10,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "STEM/*.json",
+          "key": "candidates.inscription"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "",
+        "pages": [
+          "revelation.story.who",
+          "reading.daymaster.claims",
+          "reading.dm.who"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "revelation.story.who",
+            "field": "Inscription",
+            "shown": "Inscription - STEM.inscription - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.daymaster.claims",
+            "field": "Inscription",
+            "shown": "Inscription - STEM.inscription - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          },
+          {
+            "page": "reading.dm.who",
+            "field": "Inscription",
+            "shown": "Inscription - STEM.inscription - STEM × 10",
+            "type": "text.reading",
+            "from": "free",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "STEM": [
       {

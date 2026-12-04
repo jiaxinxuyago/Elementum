@@ -1,6 +1,19 @@
 {
   "$variable": "gate",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "POSITION.gate",
+        "kind": "key",
+        "id": "POSITION.gate",
+        "status": "key",
+        "axis": "GOD_POSITION",
+        "steers": "the gate of the seat (year, month, day, hour): positionsResolve.js groups seats by it"
+      }
+    ]
+  },
   "axes": {
     "POSITION": [
       {

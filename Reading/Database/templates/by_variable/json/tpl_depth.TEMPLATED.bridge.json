@@ -1,0 +1,74 @@
+{
+  "$variable": "tpl_depth · TEMPLATED · bridge",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · TEMPLATED · bridge",
+    "type": "text.reading",
+    "name": "Bridge line (the season warns against what the structure is built on)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "written_unreachable": 1,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · bridge.season_breaker\"] and its family"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "Settled by the engine: bridge.season_structure was drawn for 7,108 of 42,600 charts. bridge.season_breaker is written and no code builds its key.",
+    "pages": [
+      "guidance.blueprint.season"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season and structure bridge line",
+      "shown": "Season and structure bridge line - tpl_depth · TEMPLATED · bridge - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "advisor",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_depth · bridge.season_breaker",
+          "form": "season_breaker",
+          "text": "Your season leans on the same force that strains what your chart is built on. You use it for balance and watch what it takes from your work."
+        },
+        {
+          "key": "TEMPLATED tpl_depth · bridge.season_structure",
+          "form": "season_structure",
+          "text": "Your chart is built on {element}, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+        }
+      ]
+    }
+  ]
+}

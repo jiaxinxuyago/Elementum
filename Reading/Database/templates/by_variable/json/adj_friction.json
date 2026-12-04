@@ -1,6 +1,40 @@
 {
   "$variable": "adj_friction",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "GOD.adj_friction",
+        "kind": "variable",
+        "id": "GOD.adj_friction",
+        "type": "text.vocab",
+        "name": "Three trait words of a god, to release (fallback)",
+        "axis": "GOD",
+        "count": 10,
+        "shown_as": "GOD × 10",
+        "forms": 3,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 30,
+        "written": 30,
+        "missing": 0,
+        "status": "dormant",
+        "waits_behind": "ELEMENT_GOD.adj_chips and ELEMENT_GOD.fn_reading: read only for a cell with no chips, and all 100 cells have a ledger",
+        "source": {
+          "kind": "station",
+          "path": "GOD/*.json",
+          "key": "candidates.adj_friction"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "reader_exists_not_drawn: journeyData.js:450 reads it only where a cell of ELEMENT_GOD.adj_chips has no chips. All 50 cells have chips, so it cannot show today. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_GOD.adj_chips and ELEMENT_GOD.fn_reading: read only for a cell with no chips, and all 100 cells have a ledger.",
+        "pages": [],
+        "new_since_beta1": false,
+        "fields": []
+      }
+    ]
+  },
   "axes": {
     "GOD": [
       {

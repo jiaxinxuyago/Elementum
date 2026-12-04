@@ -1,0 +1,94 @@
+{
+  "$variable": "tpl_almanac · PUSH · clash",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · PUSH · clash",
+    "type": "text.template",
+    "name": "Push line, a clash day",
+    "axis": "GATE",
+    "count": 4,
+    "shown_as": "GATE × 4",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "surface": "push",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"PUSH · clash.day\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "GATE",
+    "display": "GATE",
+    "name": "The four gates (life chapters)",
+    "kind": "primitive",
+    "count": 4,
+    "members": [
+      "year",
+      "month",
+      "day",
+      "hour"
+    ]
+  },
+  "members": [
+    {
+      "member": "year",
+      "name": "Year Gate · The Early Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · clash.year",
+          "text": "Something in your first home shifts today. Read your day."
+        }
+      ]
+    },
+    {
+      "member": "month",
+      "name": "Month Gate · The Rising Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · clash.month",
+          "text": "A settled plan at work comes loose today. Read your day."
+        }
+      ]
+    },
+    {
+      "member": "day",
+      "name": "Day Gate · The Home Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · clash.day",
+          "text": "Plans at home change suddenly today. Read your day."
+        }
+      ]
+    },
+    {
+      "member": "hour",
+      "name": "Hour Gate · The Late Chapter",
+      "state": "written",
+      "lines": [
+        {
+          "key": "PUSH · clash.hour",
+          "text": "Something you set for later shifts today. Read your day."
+        }
+      ]
+    }
+  ]
+}

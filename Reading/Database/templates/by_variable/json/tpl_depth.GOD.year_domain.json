@@ -1,0 +1,177 @@
+{
+  "$variable": "tpl_depth · GOD · year_domain",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_depth · GOD · year_domain",
+    "type": "text.reading",
+    "name": "Year line of a god for a part of life",
+    "axis": "GOD_DOMAIN",
+    "count": 30,
+    "shown_as": "GOD·DOMAIN × 30",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 30,
+    "written": 30,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"GOD bijian · year_domain.Family\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "guidance.domain.year"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.year",
+      "field": "Year line",
+      "shown": "Year line - tpl_depth · GOD · year_domain - GOD·DOMAIN × 30",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "GOD_DOMAIN",
+    "display": "GOD·DOMAIN",
+    "name": "God by the part of life it rules",
+    "kind": "compound",
+    "count": 30,
+    "members_rule": "GOD × DOMAIN, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "GOD bijian · year_domain.Family",
+      "text": "With siblings and cousins weighing in, you settle family matters this year between equals of your own age."
+    },
+    {
+      "key": "GOD bijian · year_domain.Growth",
+      "text": "This year you see your own shape by working alongside equals, leaning less on anyone's approval and more on your own judgement."
+    },
+    {
+      "key": "GOD bijian · year_domain.Social",
+      "text": "Among friends this year, you spend more time with peers who do what you do than with anyone who looks up to you."
+    },
+    {
+      "key": "GOD jiecai · year_domain.Career",
+      "text": "You keep your share this year by naming it before anyone else does, as a colleague or partner reaches for the same credit."
+    },
+    {
+      "key": "GOD jiecai · year_domain.Social",
+      "text": "This year you compete with friends for the same invitations and attention, sharing your circle more widely than you planned."
+    },
+    {
+      "key": "GOD jiecai · year_domain.Wealth",
+      "text": "You decide how much of your own money to put in this year, as shared purchases and a friend's request for help both ask for it."
+    },
+    {
+      "key": "GOD piancai · year_domain.Family",
+      "text": "Your family life widens this year to relatives far away or newly met, drawing your time and money to people beyond your own door."
+    },
+    {
+      "key": "GOD piancai · year_domain.Social",
+      "text": "You move easily this year between groups that never meet each other, carried there by introductions and unplanned encounters."
+    },
+    {
+      "key": "GOD piancai · year_domain.Wealth",
+      "text": "Through a second job or an unexpected offer, you take in money by side doors this year and spread it across more ventures than usual."
+    },
+    {
+      "key": "GOD pianyin · year_domain.Career",
+      "text": "This year you learn more out of sight than you earn in plain view, with your work turned toward study and specialist skill."
+    },
+    {
+      "key": "GOD pianyin · year_domain.Growth",
+      "text": "Out of public view, you grow more yourself this year through solitary study and interests nobody assigned you."
+    },
+    {
+      "key": "GOD pianyin · year_domain.Mind",
+      "text": "You study alone this year, pulled toward odd, specialist subjects nobody nearby would think to ask about."
+    },
+    {
+      "key": "GOD qisha · year_domain.Career",
+      "text": "You hold up better than anyone expects this year, when a demanding task or a hard deadline tests your work."
+    },
+    {
+      "key": "GOD qisha · year_domain.Growth",
+      "text": "You grow fastest this year where something forces you to, a deadline or a tough brief or a role with real stakes."
+    },
+    {
+      "key": "GOD qisha · year_domain.Health",
+      "text": "Pressure settles into your body this year as tension you carry without noticing, and you feel it first in your sleep."
+    },
+    {
+      "key": "GOD shangguan · year_domain.Career",
+      "text": "Sure of your skill and short with the rules, you say out loud this year what colleagues only grumble about."
+    },
+    {
+      "key": "GOD shangguan · year_domain.Mind",
+      "text": "You sharpen your thinking against the ideas you are handed this year, finding flaws in what others accept faster than you manage to keep quiet about them."
+    },
+    {
+      "key": "GOD shangguan · year_domain.Social",
+      "text": "Your conversations with friends grow sharper and wittier this year, until you are the one your circle quotes the next day."
+    },
+    {
+      "key": "GOD shishen · year_domain.Career",
+      "text": "You get paid more readily this year for what you enjoy making, because your work grows easier and pleases people."
+    },
+    {
+      "key": "GOD shishen · year_domain.Family",
+      "text": "This year you cook, host and make the place feel lived in, with the people around you gathering over food and easy company."
+    },
+    {
+      "key": "GOD shishen · year_domain.Health",
+      "text": "Your body follows the pace you set this year, with meals, sleep and easy pleasures filling more of your days."
+    },
+    {
+      "key": "GOD zhengcai · year_domain.Career",
+      "text": "Your pay tracks your effort this year, earned through the hours you put in and the details you get right."
+    },
+    {
+      "key": "GOD zhengcai · year_domain.Family",
+      "text": "You watch the money in your family this year, keeping track of what is owed and what is put by, and take the worry of it on yourself."
+    },
+    {
+      "key": "GOD zhengcai · year_domain.Wealth",
+      "text": "Your attention turns to bills, savings and the slow work of keeping accounts this year, until you know where each part of your money goes."
+    },
+    {
+      "key": "GOD zhengguan · year_domain.Career",
+      "text": "You are given a title, a set of rules or a formal promise at work this year, ending it more trusted than you began."
+    },
+    {
+      "key": "GOD zhengguan · year_domain.Family",
+      "text": "You carry family duties in full view of your relatives this year, from the forms that need filling to speaking up for the people you belong to."
+    },
+    {
+      "key": "GOD zhengguan · year_domain.Social",
+      "text": "You take on roles among friends this year, a committee seat or a host's duty, and become known for showing up when you said you would."
+    },
+    {
+      "key": "GOD zhengyin · year_domain.Family",
+      "text": "You get more help and more opinions from a relative this year than you asked for, looked after whether you planned it or not."
+    },
+    {
+      "key": "GOD zhengyin · year_domain.Health",
+      "text": "This year you accept more looking after than you normally allow, leaning on quiet evenings, a calm home and someone else's care."
+    },
+    {
+      "key": "GOD zhengyin · year_domain.Mind",
+      "text": "You learn most this year when someone else sets the syllabus, with books, courses and a patient teacher filling your evenings."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "$variable": "metric.condition.band",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.condition.band",
+    "type": "metric",
+    "name": "The condition of the chart",
+    "axis": "CHART",
+    "count": 1,
+    "shown_as": "CHART × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": {
+      "axis": "CONDITION",
+      "count": 3
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/energyRoles.js",
+      "key": "resolveBand"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "One outcome a chart. Engine, dense run: all 30 Day Master by condition cells met, the rarest 797 charts.",
+    "pages": [
+      "revelation.story.cond",
+      "reading.dm.run"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.cond",
+      "field": "Run dial",
+      "shown": "Run dial - metric.condition.band - CHART × 1",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Gauge: run dial",
+      "shown": "Gauge: run dial - metric.condition.band - CHART × 1",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "CHART",
+    "display": "CHART",
+    "name": "The whole chart",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "chart"
+    ]
+  },
+  "members": [
+    {
+      "member": "chart",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

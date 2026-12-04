@@ -1,0 +1,786 @@
+{
+  "$variable": "derived.reader_progress",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.reader_progress",
+    "type": "derived",
+    "name": "Reader progress: page k of n and the minutes of reading",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/V5Reader.jsx",
+      "key": "LeafReader"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "Worked out on the page, never written.",
+    "pages": [
+      "reading.catalogue",
+      "reading.daymaster.claims",
+      "reading.daymaster.edge",
+      "reading.daymaster.five",
+      "reading.daymaster.head",
+      "reading.daymaster.run",
+      "reading.daymaster.sign",
+      "reading.daymaster.type",
+      "reading.dm.condition",
+      "reading.dm.core",
+      "reading.dm.energies",
+      "reading.dm.run",
+      "reading.dm.who",
+      "reading.energy.fn.keywords",
+      "reading.energy.fn.measures",
+      "reading.energy.fn.open",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where",
+      "reading.energy.own.hold",
+      "reading.energy.own.nature",
+      "reading.energy.own.why",
+      "guidance.blueprint.open",
+      "guidance.blueprint.pairings",
+      "guidance.blueprint.runs",
+      "guidance.blueprint.season",
+      "guidance.blueprint.seen",
+      "guidance.blueprint.structure",
+      "guidance.blueprint.unseen",
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.close",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.open",
+      "guidance.chapters.sections",
+      "guidance.chapters.years",
+      "guidance.domain.decade",
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.open",
+      "guidance.domain.seats",
+      "guidance.domain.year",
+      "guidance.stars.close",
+      "guidance.stars.guests",
+      "guidance.stars.open",
+      "guidance.stars.years",
+      "almanac.day.cond.behind",
+      "almanac.day.cond.measures",
+      "almanac.day.cond.open",
+      "almanac.day.cond.why.1",
+      "almanac.day.cond.why.2",
+      "almanac.day.sits.behind",
+      "almanac.day.sits.lands",
+      "almanac.day.sits.open",
+      "almanac.day.sits.week",
+      "almanac.day.sits.work.energy",
+      "almanac.day.sits.work.five",
+      "almanac.day.sits.work.land",
+      "almanac.month.lands.domains",
+      "almanac.month.lands.open",
+      "almanac.month.sits.behind",
+      "almanac.month.sits.open",
+      "almanac.month.sits.work.energy",
+      "almanac.month.sits.work.five",
+      "almanac.month.sits.work.land",
+      "almanac.year.energy.close",
+      "almanac.year.energy.open",
+      "almanac.year.energy.portrait",
+      "almanac.year.energy.reactions",
+      "almanac.year.energy.signs",
+      "almanac.year.measures.domain",
+      "almanac.year.measures.open",
+      "almanac.year.zodiac.animal",
+      "almanac.year.zodiac.months",
+      "almanac.year.zodiac.open",
+      "almanac.year.zodiac.stars",
+      "almanac.year.zodiac.meetings",
+      "almanac.year.zodiac.turns",
+      "compat.fit.open",
+      "compat.fit.reading",
+      "compat.meas.behind",
+      "compat.meas.measure",
+      "compat.meas.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.catalogue",
+      "field": "Read count line",
+      "shown": "Read count line - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.claims",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.edge",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.head",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.run",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.sign",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.condition",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.core",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.energies",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.run",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.dm.who",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.keywords",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.measures",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.hold",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.energy.own.why",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.pairings",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.runs",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.seen",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.unseen",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.close",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.decade",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.year",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.close",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.guests",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.years",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.cond.behind",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.cond.measures",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.cond.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.cond.why.1",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.cond.why.2",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.behind",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.five",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.lands.domains",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.five",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.energy.close",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.energy.portrait",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.energy.reactions",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.measures.domain",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.animal",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.stars",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.meetings",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.turns",
+      "field": "Page count and minutes",
+      "shown": "Page count and minutes - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "compat.fit.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.fit.reading",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.meas.behind",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.meas.measure",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.meas.open",
+      "field": "Reader progress (page k of n, minutes)",
+      "shown": "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

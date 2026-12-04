@@ -1,0 +1,81 @@
+{
+  "$variable": "metric.pair_relation.tie",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.pair_relation.tie",
+    "type": "metric",
+    "name": "The tie between two Day Masters, drawn as a mark (one sign bleeds into the other, cuts a crescent from it, or the two stand side by side)",
+    "axis": "PAIR",
+    "count": 1,
+    "shown_as": "PAIR × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 0,
+    "status": "live",
+    "outcomes": {
+      "axis": "PAIR_RELATION",
+      "count": 5
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/compatibility.js",
+      "key": "computeCompatibility · relation"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PAIR: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "PAIR: Its home is two charts at once (rulings 8 and 46)."
+    },
+    "notes": "One mark a pair. Its caption is code.CompatB1.TIE.",
+    "pages": [
+      "compat.fit.open",
+      "compat.reveal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.fit.open",
+      "field": "Tie mark: how the two Day Masters stand",
+      "shown": "Tie mark: how the two Day Masters stand - metric.pair_relation.tie - PAIR × 1",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Tile \"How you two fit\": tie mark: how the two Day Masters stand",
+      "shown": "Tile \"How you two fit\": tie mark: how the two Day Masters stand - metric.pair_relation.tie - PAIR × 1",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PAIR",
+    "display": "PAIR",
+    "name": "The pair of charts",
+    "kind": "pair",
+    "count": 1,
+    "members": [
+      "pair"
+    ]
+  },
+  "members": [
+    {
+      "member": "pair",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

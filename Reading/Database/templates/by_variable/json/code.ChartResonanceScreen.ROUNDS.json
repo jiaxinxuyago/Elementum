@@ -1,0 +1,75 @@
+{
+  "$variable": "code.ChartResonanceScreen.ROUNDS",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.ChartResonanceScreen.ROUNDS",
+    "type": "text.vocab",
+    "name": "The three questions of the hour finder and their four answers each",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 15,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 15,
+    "written": 15,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/ChartResonanceScreen.jsx",
+      "key": "ROUNDS"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+    },
+    "notes": "15 units: 3 questions and 12 answers. Each answer carries tags that score the twelve hours. The census matched the answer Warmth to a function measure name. It is an answer option (QA2 note 1).",
+    "pages": [
+      "profile.hour.question"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "profile.hour.question",
+      "field": "Question",
+      "shown": "Question - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "profile.hour.question",
+      "field": "Answer options",
+      "shown": "Answer options - code.ChartResonanceScreen.ROUNDS - TEMPLATED × 1",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

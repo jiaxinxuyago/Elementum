@@ -1,0 +1,126 @@
+{
+  "$variable": "image.domain",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.domain",
+    "type": "image",
+    "name": "Part-of-life painting",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 8,
+    "written": 8,
+    "missing": 0,
+    "status": "live",
+    "fallback": "nothing",
+    "files_on_disk": 8,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/sections/dom_{domain}.png",
+      "key": "sectionArt('dom')"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+    },
+    "notes": "",
+    "pages": [
+      "guidance.domain.open",
+      "guidance.domains",
+      "guidance.hub"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.open",
+      "field": "Domain painting",
+      "shown": "Domain painting - image.domain - DOMAIN × 8",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Scroll: domain painting",
+      "shown": "Scroll: domain painting - image.domain - DOMAIN × 8",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Scene painting",
+      "shown": "Scene painting - image.domain - DOMAIN × 8",
+      "type": "image",
+      "from": "free",
+      "singleton": true,
+      "when": "Domains: the painting of the heaviest domain",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "painted"
+    },
+    {
+      "member": "Wealth",
+      "state": "painted"
+    },
+    {
+      "member": "Love",
+      "state": "painted"
+    },
+    {
+      "member": "Family",
+      "state": "painted"
+    },
+    {
+      "member": "Social",
+      "state": "painted"
+    },
+    {
+      "member": "Health",
+      "state": "painted"
+    },
+    {
+      "member": "Mind",
+      "state": "painted"
+    },
+    {
+      "member": "Growth",
+      "state": "painted"
+    }
+  ]
+}

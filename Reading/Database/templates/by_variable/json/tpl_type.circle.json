@@ -1,0 +1,139 @@
+{
+  "$variable": "tpl_type · circle",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_type · circle",
+    "type": "text.template",
+    "name": "type: circle",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 3,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 3,
+    "written": 3,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_type.json",
+      "key": "candidates.circle",
+      "also": [
+        "components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door)"
+      ]
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "Slots: Bond, El, Fuel. The cta form is also typed as a literal on the compatibility door, which does not read the station.",
+    "pages": [
+      "revelation.story.rx",
+      "reading.catalogue",
+      "reading.daymaster.type",
+      "compat.door"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.rx",
+      "field": "Circle line",
+      "shown": "Circle line - tpl_type · circle - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Circle tile: headline",
+      "shown": "Circle tile: headline - tpl_type · circle - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.catalogue",
+      "field": "Circle tile: foot question",
+      "shown": "Circle tile: foot question - tpl_type · circle - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Circle line",
+      "shown": "Circle line - tpl_type · circle - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Door: who completes your chart",
+      "shown": "Door: who completes your chart - tpl_type · circle - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "compat.door",
+      "field": "Door headline",
+      "shown": "Door headline - tpl_type · circle - TEMPLATED × 1",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "the cta form: \"Who completes your chart?\"",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "compat.door",
+      "field": "Add tile: who the reader's chart looks for",
+      "shown": "Add tile: who the reader's chart looks for - tpl_type · circle - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "singleton": true,
+      "when": "the head form, or the balanced form for a chart that needs no element",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written",
+      "lines": [
+        {
+          "key": "circle.head",
+          "form": "head",
+          "text": "{Fuel} carry the {El} you need"
+        },
+        {
+          "key": "circle.balanced",
+          "form": "balanced",
+          "text": "Your chart is even. {Bond} is your closest match"
+        },
+        {
+          "key": "circle.cta",
+          "form": "cta",
+          "text": "Who completes your chart?"
+        }
+      ]
+    }
+  ]
+}

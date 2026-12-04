@@ -1,0 +1,163 @@
+{
+  "$variable": "tpl_year · lived.world",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · lived.world",
+    "type": "text.reading",
+    "name": "The world's sign for the year, lived form",
+    "axis": "WORLD_YEAR",
+    "count": 9,
+    "shown_as": "WORLD_YEAR × 9",
+    "forms": 10,
+    "form_axis": "WORLD_PART",
+    "alternates": 1,
+    "units": 90,
+    "written": 10,
+    "missing": 80,
+    "status": "partial",
+    "ruling": "ruling 24",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.world.乙巳.asks\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 5 variables wait for content a ruling asks for (ruling 24).",
+      "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
+    },
+    "notes": "The lived form of tpl_year · world. Written for 2025. Keyed by the calendar class alone: one is due a year (ruling 26).",
+    "pages": [
+      "almanac.year.energy.signs"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "World’s sign: part paragraph",
+      "shown": "World’s sign: part paragraph - tpl_year · lived.world - WORLD_YEAR × 9",
+      "type": "text.reading",
+      "from": "advisor",
+      "locked_for": [
+        "seeker"
+      ],
+      "when": "for the year before, read in the past tense (Advisor)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "WORLD_YEAR",
+    "display": "WORLD_YEAR",
+    "name": "The years with a world hexagram",
+    "kind": "calendar",
+    "count": 9,
+    "members": [
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2032"
+    ]
+  },
+  "members": [
+    {
+      "member": "2024",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2025",
+      "state": "written",
+      "lines": [
+        {
+          "key": "lived.world.乙巳.asks",
+          "form": "asks",
+          "text": "What that year asked of you, and of everyone, was to let the old skin go. Whatever you outgrew then is still behind you. Whatever you began quietly then is the thing you are living now."
+        },
+        {
+          "key": "lived.world.乙巳.body",
+          "form": "body",
+          "text": "The body of the world was shedding too. There was a tiredness that comes with growing, a soreness in the joints of things. Sleep was restless. What helped was patience with the awkward middle, when the old skin was off and the new one had not yet hardened."
+        },
+        {
+          "key": "lived.world.乙巳.ends",
+          "form": "ends",
+          "text": "What ended was the belief that things would go back to how they were. Old agreements were dropped, old loyalties were renegotiated, and names that had stood for a generation lost their hold. Much of it was shed without a fight, the way a skin is left behind on a warm stone."
+        },
+        {
+          "key": "lived.world.乙巳.gathers",
+          "form": "gathers",
+          "text": "People drew into small, careful circles. Trust was given slowly and to few. Under that caution something else was growing, a wish to find others who saw the same change coming, and the first threads of the gatherings that came after were tied that year."
+        },
+        {
+          "key": "lived.world.乙巳.heard",
+          "form": "heard",
+          "text": "The ones who were heard spoke of renewal and meant it. Fresh voices rose quickly, and some old ones changed their tune to keep their place. People learned to tell a real change of heart from a change of face. That skill has been useful ever since."
+        },
+        {
+          "key": "lived.world.乙巳.light",
+          "form": "light",
+          "text": "What came to light did so in pieces. A seam opened here, a secret slipped out there, and old certainties were shown to be thinner than anyone had said. It was a year of realising, slowly and then all at once, that the rules people grew up with were being rewritten."
+        },
+        {
+          "key": "lived.world.乙巳.mood",
+          "form": "mood",
+          "text": "The mood was restless under a calm surface. People kept their plans to themselves and watched. There was a feeling of something growing quietly behind closed doors, in governments, in companies, in families, and of everyone waiting to see who would move first."
+        },
+        {
+          "key": "lived.world.乙巳.sign",
+          "form": "sign",
+          "text": "Revolution was the old skin splitting. It was the year the world stopped pretending the old arrangements still fit. Change like that is never believed while it is happening. People only trusted it once the day had come and gone, and they looked back and saw that nothing was where they had left it."
+        },
+        {
+          "key": "lived.world.乙巳.turns",
+          "form": "turns",
+          "text": "The year began green and hopeful and reached its height in early summer, when the changes came fastest. Heat built quietly through the warm months. By early winter the pace broke, and the world went into the next year lighter, barer and ready for the fire."
+        },
+        {
+          "key": "lived.world.乙巳.work",
+          "form": "work",
+          "text": "Work changed its shape. New tools moved from curiosity to daily habit, and many people saw for the first time that their trade would have to be learned again. Money was wary and quick to move. Those who did well had started changing before they were forced to."
+        }
+      ]
+    },
+    {
+      "member": "2026",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2027",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2028",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2029",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2030",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2031",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2032",
+      "state": "missing: to be written"
+    }
+  ]
+}

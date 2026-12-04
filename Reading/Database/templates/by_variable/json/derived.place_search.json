@@ -1,0 +1,48 @@
+{
+  "$variable": "derived.place_search",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.place_search",
+    "type": "derived",
+    "name": "City matches from the place search (name, region and country)",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "services/geocoding.js",
+      "key": "searchCities"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "From an outside place search. Never written.",
+    "pages": [
+      "firstrun.step5"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "firstrun.step5",
+      "field": "City matches: name, region and country",
+      "shown": "City matches: name, region and country - derived.place_search - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

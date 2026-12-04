@@ -1,0 +1,142 @@
+{
+  "$variable": "tpl_almanac · ENERGY · year",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · ENERGY · year",
+    "type": "text.reading",
+    "name": "Year energy line (Almanac copy)",
+    "axis": "FAMILY_ENERGY_STATE",
+    "count": 17,
+    "shown_as": "FAMILY·ENERGY_STATE × 17",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 17,
+    "written": 17,
+    "missing": 0,
+    "written_unreachable": 2,
+    "status": "dormant",
+    "waits_behind": "tpl_chapters · ENERGY · year: almanacResolve.js energyLine reads the Life Chapters unit of the same key first, and it is always written",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"ENERGY action · year.even\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
+      "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
+    },
+    "notes": "reader_exists_not_drawn: almanacResolve.js energyLine reads the Life Chapters unit of the same key first (tpl_chapters · ENERGY · year), and that unit is always written. main run: 0 of 42,600 year pages drew this copy. Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_chapters · ENERGY · year: almanacResolve.js energyLine reads the Life Chapters unit of the same key first, and it is always written.",
+    "pages": [],
+    "new_since_beta1": true
+  },
+  "fields": [],
+  "axis": {
+    "id": "FAMILY_ENERGY_STATE",
+    "display": "FAMILY·ENERGY_STATE",
+    "name": "Function by the state of its energy",
+    "kind": "computed",
+    "count": 17,
+    "members": [
+      "body.core_over",
+      "body.core_under",
+      "body.core_even",
+      "mind.grow",
+      "mind.need",
+      "mind.heavy",
+      "expression.grow",
+      "expression.need",
+      "expression.heavy",
+      "expression.even",
+      "action.grow",
+      "action.need",
+      "action.heavy",
+      "action.even",
+      "order.grow",
+      "order.need",
+      "order.heavy"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "ENERGY action · year.even",
+      "text": "{el} brings Action for a whole year, a steady current through your working life. Each season sets the usual pace for your effort and your earnings."
+    },
+    {
+      "key": "ENERGY action · year.grow",
+      "text": "{el} brings Action for a whole year, more of an energy that serves your chart. A fresh field opens with every season, and each one calls for harder effort from you."
+    },
+    {
+      "key": "ENERGY action · year.heavy",
+      "text": "{el} brings Action for a whole year, more drive than your chart can use. Chances pull at you from every side, and each one takes a share of your strength."
+    },
+    {
+      "key": "ENERGY action · year.need",
+      "text": "{el} brings Action for a whole year, an energy your chart runs short of. Your efforts stretch into new places, where you have to build something that lasts."
+    },
+    {
+      "key": "ENERGY body · year.core_even",
+      "text": "{el} brings more Body for a whole year, a measured flow of your own energy. Your pace stays even from spring to winter."
+    },
+    {
+      "key": "ENERGY body · year.core_over",
+      "text": "{el} brings more Body for a whole year, a strength that weighs on your chart. Others give way to you often, while the year shows where your force stops helping."
+    },
+    {
+      "key": "ENERGY body · year.core_under",
+      "text": "{el} brings more Body for a whole year, a strength your chart runs short of. Your footing grows firmer as the seasons turn, while the year wants you on your own feet."
+    },
+    {
+      "key": "ENERGY expression · year.even",
+      "text": "{el} brings Expression for a whole year, at a level your chart holds without strain. Your voice stays your own, and it gives out as much as you mean and no more."
+    },
+    {
+      "key": "ENERGY expression · year.grow",
+      "text": "{el} brings Expression for a whole year, more of an outlet that serves your chart. Craft grows sharper with use, while each season wants more hours from your hands."
+    },
+    {
+      "key": "ENERGY expression · year.heavy",
+      "text": "{el} brings Expression for a whole year, an outlet your chart does better without. Pleasure and talk fill your calendar, while they use up strength you need for yourself."
+    },
+    {
+      "key": "ENERGY expression · year.need",
+      "text": "{el} brings Expression for a whole year, an outlet your chart runs short of. Through the seasons your voice grows bolder, while new places wait to hear what you think."
+    },
+    {
+      "key": "ENERGY mind · year.even",
+      "text": "{el} brings Mind for a whole year, in a measure that leaves you as you are. Support arrives when it is due, with no need for you to wait or lean."
+    },
+    {
+      "key": "ENERGY mind · year.grow",
+      "text": "{el} brings Mind for a whole year, a support your chart welcomes. Learning comes your way each season, and each lesson wants patient hours from you."
+    },
+    {
+      "key": "ENERGY mind · year.heavy",
+      "text": "{el} brings Mind for a whole year, a comfort your chart does better without. Caution settles on you like a thick coat, and it holds you still until you are sure."
+    },
+    {
+      "key": "ENERGY mind · year.need",
+      "text": "{el} brings Mind for a whole year, a support your chart runs short of. Teachers, books and quiet hours appear, while each of them wants your time."
+    },
+    {
+      "key": "ENERGY order · year.even",
+      "text": "{el} brings Order for a whole year, a balanced share of rules and duty. Obligations neither grow nor shrink, while you carry them at your usual pace."
+    },
+    {
+      "key": "ENERGY order · year.grow",
+      "text": "{el} brings Order for a whole year, more of a pressure that serves your chart. Responsibility gathers around you season by season, and each new duty claims part of your evenings."
+    },
+    {
+      "key": "ENERGY order · year.heavy",
+      "text": "{el} brings Order for a whole year, pressure that works against your chart. Demands come from more sides than you can answer, and they test your patience often."
+    },
+    {
+      "key": "ENERGY order · year.need",
+      "text": "{el} brings Order for a whole year, a firmness your chart runs short of. Pressure comes from outside through the seasons, while you learn to hold your shape under it."
+    }
+  ]
+}

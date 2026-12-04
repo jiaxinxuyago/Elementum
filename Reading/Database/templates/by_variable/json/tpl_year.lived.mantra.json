@@ -1,0 +1,162 @@
+{
+  "$variable": "tpl_year · lived.mantra",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · lived.mantra",
+    "type": "text.reading",
+    "name": "Year mantra, lived form",
+    "axis": "FAMILY_ENERGY_STATE",
+    "count": 17,
+    "shown_as": "FAMILY·ENERGY_STATE × 17, each year sign",
+    "per": "JIAZI",
+    "per_count": 60,
+    "per_written": 1,
+    "per_signs_written": [
+      "乙巳"
+    ],
+    "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 17,
+    "written": 17,
+    "written_unreachable": 2,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.mantra.乙巳.action.even\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+      "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+    },
+    "notes": "The lived form of tpl_year · mantra. Written for 乙巳.",
+    "pages": [
+      "almanac.year.energy.portrait"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.portrait",
+      "field": "Line to keep",
+      "shown": "Line to keep - tpl_year · lived.mantra - FAMILY·ENERGY_STATE × 17, each year sign",
+      "type": "text.reading",
+      "from": "free",
+      "when": "for the year before, read in the past tense (Seeker and Advisor)",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_ENERGY_STATE",
+    "display": "FAMILY·ENERGY_STATE",
+    "name": "Function by the state of its energy",
+    "kind": "computed",
+    "count": 17,
+    "members": [
+      "body.core_over",
+      "body.core_under",
+      "body.core_even",
+      "mind.grow",
+      "mind.need",
+      "mind.heavy",
+      "expression.grow",
+      "expression.need",
+      "expression.heavy",
+      "expression.even",
+      "action.grow",
+      "action.need",
+      "action.heavy",
+      "action.even",
+      "order.grow",
+      "order.need",
+      "order.heavy"
+    ]
+  },
+  "station_rows": [
+    {
+      "key": "lived.mantra.乙巳.action.even",
+      "text": "Slow, honest gains. You kept what you tended."
+    },
+    {
+      "key": "lived.mantra.乙巳.action.grow",
+      "text": "Quiet effort paid. You learned to wait, then move."
+    },
+    {
+      "key": "lived.mantra.乙巳.action.heavy",
+      "text": "Enough turned out to be a place to rest."
+    },
+    {
+      "key": "lived.mantra.乙巳.action.need",
+      "text": "The year showed you that wanting was allowed."
+    },
+    {
+      "key": "lived.mantra.乙巳.body.core_even",
+      "text": "You were fully yourself that year. Keep the feeling."
+    },
+    {
+      "key": "lived.mantra.乙巳.body.core_over",
+      "text": "You learned that bending kept you whole."
+    },
+    {
+      "key": "lived.mantra.乙巳.body.core_under",
+      "text": "The year gave you back to yourself, with company."
+    },
+    {
+      "key": "lived.mantra.乙巳.expression.even",
+      "text": "You spoke in your own voice, and it was enough."
+    },
+    {
+      "key": "lived.mantra.乙巳.expression.grow",
+      "text": "What you made that year was truly yours."
+    },
+    {
+      "key": "lived.mantra.乙巳.expression.heavy",
+      "text": "You learned to finish one thing and let silence follow."
+    },
+    {
+      "key": "lived.mantra.乙巳.expression.need",
+      "text": "Your voice came up green. You let it be heard."
+    },
+    {
+      "key": "lived.mantra.乙巳.mind.even",
+      "text": "Quiet hours were well spent. You came out clearer."
+    },
+    {
+      "key": "lived.mantra.乙巳.mind.grow",
+      "text": "You rested, you learned, and both made you stronger."
+    },
+    {
+      "key": "lived.mantra.乙巳.mind.heavy",
+      "text": "Thinking had its limit. You learned to stand up and go."
+    },
+    {
+      "key": "lived.mantra.乙巳.mind.need",
+      "text": "The year taught you that being held was safe."
+    },
+    {
+      "key": "lived.mantra.乙巳.order.even",
+      "text": "Steady duty, quietly done. That was the gift."
+    },
+    {
+      "key": "lived.mantra.乙巳.order.grow",
+      "text": "You grew toward the standard. It fit you."
+    },
+    {
+      "key": "lived.mantra.乙巳.order.heavy",
+      "text": "You learned which duties were yours. The others you set down."
+    },
+    {
+      "key": "lived.mantra.乙巳.order.need",
+      "text": "The year gave you a shape to grow along."
+    }
+  ]
+}

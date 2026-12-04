@@ -1,0 +1,154 @@
+{
+  "$variable": "code.ChartResonanceScreen.HOURS",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.ChartResonanceScreen.HOURS",
+    "type": "text.vocab",
+    "name": "The twelve branch hours of the hour finder (sign, animal, clock window)",
+    "axis": "BRANCH",
+    "count": 12,
+    "shown_as": "BRANCH × 12",
+    "forms": 3,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 36,
+    "written": 36,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/ChartResonanceScreen.jsx",
+      "key": "HOURS"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "BRANCH: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+    },
+    "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours.",
+    "pages": [
+      "profile.hour.result"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "profile.hour.result",
+      "field": "Found hour: branch character",
+      "shown": "Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "profile.hour.result",
+      "field": "Found hour: name",
+      "shown": "Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "profile.hour.result",
+      "field": "Found hour: clock window",
+      "shown": "Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "profile.hour.result",
+      "field": "Runner chips",
+      "shown": "Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "BRANCH",
+    "display": "BRANCH",
+    "name": "The twelve branches",
+    "kind": "primitive",
+    "count": 12,
+    "members": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ]
+  },
+  "members": [
+    {
+      "member": "子",
+      "state": "written"
+    },
+    {
+      "member": "丑",
+      "state": "written"
+    },
+    {
+      "member": "寅",
+      "state": "written"
+    },
+    {
+      "member": "卯",
+      "state": "written"
+    },
+    {
+      "member": "辰",
+      "state": "written"
+    },
+    {
+      "member": "巳",
+      "state": "written"
+    },
+    {
+      "member": "午",
+      "state": "written"
+    },
+    {
+      "member": "未",
+      "state": "written"
+    },
+    {
+      "member": "申",
+      "state": "written"
+    },
+    {
+      "member": "酉",
+      "state": "written"
+    },
+    {
+      "member": "戌",
+      "state": "written"
+    },
+    {
+      "member": "亥",
+      "state": "written"
+    }
+  ]
+}

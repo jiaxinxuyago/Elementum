@@ -1,0 +1,92 @@
+{
+  "$variable": "tpl_codex_tests · root",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_codex_tests · root",
+    "type": "text.template",
+    "name": "Root test line (得地)",
+    "axis": "TEST_RESULT",
+    "count": 3,
+    "shown_as": "TEST_RESULT × 3 (2 to write)",
+    "to_write": 2,
+    "to_write_note": "Left out: pass_same. The root test is passed or failed.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 2,
+    "units_reason": "Units 2, not 3: the root test is passed or failed. Slots: Core.",
+    "written": 2,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_codex_tests.json",
+      "key": "candidates.root"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
+    },
+    "notes": "Units 2, not 3: the root test is passed or failed. Slots: Core. To write: 2 of 3. Left out: pass_same. The root test is passed or failed.",
+    "pages": [
+      "reading.dm.run"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.run",
+      "field": "Codex: test row, the line",
+      "shown": "Codex: test row, the line - tpl_codex_tests · root - TEST_RESULT × 3 (2 to write)",
+      "type": "text.template",
+      "from": "free",
+      "when": "the Root row",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEST_RESULT",
+    "display": "TEST_RESULT",
+    "name": "The result of one strength test",
+    "kind": "computed",
+    "count": 3,
+    "members": [
+      "pass",
+      "pass_same",
+      "fail"
+    ]
+  },
+  "members": [
+    {
+      "member": "pass",
+      "state": "written",
+      "lines": [
+        {
+          "key": "root.pass",
+          "text": "{Core} sits in the lower half of your chart and holds you up."
+        }
+      ]
+    },
+    {
+      "member": "pass_same",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "fail",
+      "state": "written",
+      "lines": [
+        {
+          "key": "root.fail",
+          "text": "No {Core} sits in the lower half of your chart to hold you up."
+        }
+      ]
+    }
+  ]
+}

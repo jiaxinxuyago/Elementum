@@ -1,0 +1,147 @@
+{
+  "$variable": "tpl_domains · domain_unruled_headline",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_domains · domain_unruled_headline",
+    "type": "text.reading",
+    "name": "Unruled part of life, headline",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8 (5 to write)",
+    "to_write": 5,
+    "to_write_note": "Left out: Career, Family and Love, which always have a seat.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "units_reason": "Units 5, not 8, as tpl_domains · domain_unruled.",
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.domain_unruled_headline"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+    },
+    "notes": "Units 5, not 8, as tpl_domains · domain_unruled. To write: 5 of 8. Left out: Career, Family and Love, which always have a seat.",
+    "pages": [
+      "guidance.domain.open",
+      "guidance.domains"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.open",
+      "field": "Headline",
+      "shown": "Headline - tpl_domains · domain_unruled_headline - DOMAIN × 8 (5 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "no seat rules the domain",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Scroll: headline",
+      "shown": "Scroll: headline - tpl_domains · domain_unruled_headline - DOMAIN × 8 (5 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "singleton": true,
+      "when": "no seat rules the domain",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "Wealth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_unruled_headline.Wealth",
+          "text": "Your money rises and falls with each decade."
+        }
+      ]
+    },
+    {
+      "member": "Love",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "Family",
+      "state": "not written for (see to_write in the record)"
+    },
+    {
+      "member": "Social",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_unruled_headline.Social",
+          "text": "Your circle widens and thins with the decades."
+        }
+      ]
+    },
+    {
+      "member": "Health",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_unruled_headline.Health",
+          "text": "Your health moves with the decade you are in."
+        }
+      ]
+    },
+    {
+      "member": "Mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_unruled_headline.Mind",
+          "text": "Your thinking changes character with each decade."
+        }
+      ]
+    },
+    {
+      "member": "Growth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_unruled_headline.Growth",
+          "text": "Your growth keeps the pace of each decade."
+        }
+      ]
+    }
+  ]
+}

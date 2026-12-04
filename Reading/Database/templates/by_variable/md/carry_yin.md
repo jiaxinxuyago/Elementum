@@ -4,6 +4,25 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_PAIR.carry_yin` | `ELEMENT_PAIR.carry_yin` | text.reading | ELEMENT·PAIR·CARRY_STATE × 115 (8 to write) | 2 | 1 | 16 | 16 | 0 | live | NEW_AXIS, SPECIAL_FAMILY |
+
+Fields that draw `ELEMENT_PAIR.carry_yin`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.energy.fn.remedy`: State line - ELEMENT_PAIR.carry_yin - ELEMENT·PAIR·CARRY_STATE × 115 (8 to write) (text.reading, from free). When: a yin Day Master, where the pair holds its own wording
+
+Note: A sparse override, written only where the yin Day Master reads differently (ruling 4): 8 cells and 16 lines can be read. 25 more cells (37 lines) sit under catalyst and friction, which no code reads. To write: 8 of 115. A sparse override (ruling 4): 8 cells can be read, written only where the yin Day Master reads differently.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_PAIR (×16)
 
 ### Wood core × Wood — the Core · 木_木

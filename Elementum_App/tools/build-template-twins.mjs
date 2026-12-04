@@ -10,6 +10,12 @@
 //      for line-by-line comparison across archetypes. Registry fields
 //      only — __ore never pivots. TEMPLATED is excluded: each of its
 //      by_axis files already IS a single-variable view.
+//   3. templates/corpus_review.html, the reading view of the ten stems.
+//   4. The views of the data variable map (Reading/Database/datamap):
+//      the axis cards and _AXES.md, the by-variable records, the map
+//      block of each pivot. Written by tools/datamap/stationViews.mjs,
+//      called at the end of this file. If the map is not valid, steps
+//      1 to 3 are whole, step 4 writes nothing and the exit code is 1.
 // Views are GENERATED — never hand-edit; edit the by_axis JSON (or
 // request the change) and re-run:
 //   node tools/build-template-twins.mjs
@@ -216,3 +222,9 @@ fs.writeFileSync(path.join(STATION, 'corpus_review.html'), C.join('\n'), 'utf8')
 console.log(`✓ ${n} axis twins in ${MD_DIR}`);
 console.log(`✓ ${m} variable pivots (json + md) in ${path.join(STATION, 'by_variable')}`);
 console.log(`✓ corpus_review.html (${(order.STEM || []).length} stems) in ${STATION}`);
+
+// ── 4 · the data variable map's views ──────────────────────────────
+// Steps 1 and 2 delete and rebuild by_axis/md and by_variable, so the map's
+// files there (the axis cards, _AXES.md, the by-variable records and the map
+// block of each pivot) are written by this same run. Source: Reading/Database/datamap.
+await (await import('./datamap/stationViews.mjs')).writeStationViews();

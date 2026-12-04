@@ -4,6 +4,47 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `POSITION.term` | `POSITION.term` | text.vocab | GOD·POSITION × 70 | 1 | 1 | 70 | 70 | 0 | live | AXIS_CHANGED, NOT_IN_STATION |
+| `CONDITION.term` | `CONDITION.term` | text.vocab | CONDITION × 3 | 1 | 1 | 3 | 3 | 0 | live | AXIS_CHANGED |
+| `CONDITION.term` | `REMEDY.term` | text.vocab | REMEDY × 2 | 1 | 1 | 2 | 2 | 0 | live | AXIS_CHANGED |
+
+Fields that draw `POSITION.term`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `guidance.domain.how`: Seat: name - POSITION.term - GOD·POSITION × 70 (text.vocab, from seeker). When: one seat in the gate
+- `guidance.domain.locked`: Seat list: name - POSITION.term - GOD·POSITION × 70 (text.vocab, from free). When: one seat in the gate
+- `guidance.domain.seats`: Seat: name - POSITION.term - GOD·POSITION × 70 (text.vocab, from seeker). When: one seat in the gate
+- `profile.chart`: Seat row: seat name - POSITION.term - GOD·POSITION × 70 (text.vocab, from free)
+
+Note: Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete.
+
+Fields that draw `CONDITION.term`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.catalogue`: Words note: condition chip - CONDITION.term - CONDITION × 3 (text.vocab, from free)
+- `reading.dm.condition`: Headline: what the condition means - CONDITION.term - CONDITION × 3 (text.vocab, from free)
+- `reading.dm.run`: Condition pill: name - CONDITION.term - CONDITION × 3 (text.vocab, from free)
+- `reading.dm.run`: Codex: score line - CONDITION.term - CONDITION × 3 (text.vocab, from free). When: fills {Condition}
+- `reading.share`: Card: condition pill, name - CONDITION.term - CONDITION × 3 (text.vocab, from free)
+- `reading.wordsheet`: Chip: the condition word - CONDITION.term - CONDITION × 3 (text.vocab, from free)
+
+Note: The folder also holds the two remedy names under the same key. They are the variable REMEDY.term (ruling 2).
+
+Fields that draw `REMEDY.term`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.wordsheet`: Body: the condition word - REMEDY.term - REMEDY × 2 (text.vocab, from free). When: the remedy verb in small letters inside that clause
+
+Note: The remedy half of the station key CONDITION.term: the folder CONDITION holds the two remedy files beside the three conditions (ruling 2).
+
+<!-- GENERATED:datamap:variable END -->
+
 ## POSITION (×70)
 
 | Archetype | Key | Value |

@@ -1,6 +1,64 @@
 {
   "$variable": "carry_yin",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_PAIR.carry_yin",
+        "kind": "variable",
+        "id": "ELEMENT_PAIR.carry_yin",
+        "type": "text.reading",
+        "name": "Carry line, the yin Day Master's own wording",
+        "axis": "ELEMENT_PAIR_CARRY_STATE",
+        "count": 115,
+        "shown_as": "ELEMENT·PAIR·CARRY_STATE × 115 (8 to write)",
+        "to_write": 8,
+        "to_write_note": "A sparse override (ruling 4): 8 cells can be read, written only where the yin Day Master reads differently.",
+        "forms": 2,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 16,
+        "units_reason": "A sparse override, written only where the yin Day Master reads differently (ruling 4): 8 cells and 16 lines can be read. 25 more cells (37 lines) sit under catalyst and friction, which no code reads.",
+        "written": 16,
+        "missing": 0,
+        "written_unreachable": 37,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_PAIR/*.json",
+          "key": "candidates.carry_yin"
+        },
+        "flags": [
+          "NEW_AXIS",
+          "SPECIAL_FAMILY"
+        ],
+        "flag_note": {
+          "NEW_AXIS": "ELEMENT_PAIR_CARRY_STATE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+          "SPECIAL_FAMILY": "ELEMENT_PAIR_CARRY_STATE: One of its parts is a computed state (CARRY_STATE)."
+        },
+        "notes": "A sparse override, written only where the yin Day Master reads differently (ruling 4): 8 cells and 16 lines can be read. 25 more cells (37 lines) sit under catalyst and friction, which no code reads. To write: 8 of 115. A sparse override (ruling 4): 8 cells can be read, written only where the yin Day Master reads differently.",
+        "pages": [
+          "reading.energy.fn.remedy"
+        ],
+        "new_since_beta1": false,
+        "fields": [
+          {
+            "page": "reading.energy.fn.remedy",
+            "field": "State line",
+            "shown": "State line - ELEMENT_PAIR.carry_yin - ELEMENT·PAIR·CARRY_STATE × 115 (8 to write)",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a yin Day Master, where the pair holds its own wording",
+            "flags": [
+              "NEW_AXIS",
+              "SPECIAL_FAMILY"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_PAIR": [
       {

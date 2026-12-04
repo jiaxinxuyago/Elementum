@@ -1,0 +1,83 @@
+{
+  "$variable": "code.DomainsViews.claim",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.DomainsViews.claim",
+    "type": "text.template",
+    "name": "Claim line of the Domains reading (which parts of life carry the most weight)",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/DomainsViews.jsx",
+      "key": "claim, line 72",
+      "also": [
+        "components/journey/DepthViews.jsx:117",
+        "components/journey/V5Views.jsx:164",
+        "components/journey/JourneyStage.jsx:596 (v5Next.domains)"
+      ]
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+    },
+    "notes": "Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly. The sentence is typed in four files.",
+    "pages": [
+      "reading.dm.energies",
+      "guidance.hub"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.dm.energies",
+      "field": "Next card: claim of the Domains reading",
+      "shown": "Next card: claim of the Domains reading - code.DomainsViews.claim - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Scene headline",
+      "shown": "Scene headline - code.DomainsViews.claim - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "singleton": true,
+      "when": "Domains: which parts of life carry the most weight",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

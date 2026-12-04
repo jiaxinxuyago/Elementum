@@ -1,0 +1,495 @@
+{
+  "$variable": "derived.date",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.date",
+    "type": "derived",
+    "name": "A calendar year or a date worked from the chart or the clock",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/chaptersResolve.js",
+      "key": "resolveEnergyChapters · startYear, fromYear, years"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "A free number. One id for a year or a date wherever a page prints one.",
+    "pages": [
+      "guidance.chapters.board",
+      "guidance.chapters.chapter",
+      "guidance.chapters.decade",
+      "guidance.chapters.gap",
+      "guidance.chapters.sections",
+      "guidance.chapters.years",
+      "guidance.domain.decade",
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.seats",
+      "guidance.domain.year",
+      "guidance.mentor",
+      "guidance.stars.close",
+      "guidance.stars.guests",
+      "guidance.stars.open",
+      "guidance.stars.years",
+      "almanac.day",
+      "almanac.day.cond.open",
+      "almanac.day.sits.lands",
+      "almanac.day.sits.open",
+      "almanac.day.sits.week",
+      "almanac.hub",
+      "almanac.month",
+      "almanac.month.lands.open",
+      "almanac.month.sits.behind",
+      "almanac.month.sits.open",
+      "almanac.year",
+      "almanac.year.energy.open",
+      "almanac.year.measures.open",
+      "almanac.year.zodiac.months",
+      "almanac.year.zodiac.open",
+      "almanac.year.zodiac.turns"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.board",
+      "field": "Years of this decade: year",
+      "shown": "Years of this decade: year - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Decade label",
+      "shown": "Decade label - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "its first year",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Lock line of the years",
+      "shown": "Lock line of the years - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "this year and the last year shown",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter age span and status",
+      "shown": "Chapter age span and status - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the year a coming chapter starts",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Decade label",
+      "shown": "Decade label - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "its first year",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Year card: head",
+      "shown": "Year card: head - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "locked_for": [
+        "free",
+        "seeker"
+      ],
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Years of this decade: year",
+      "shown": "Years of this decade: year - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Lock line of the years",
+      "shown": "Lock line of the years - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "this year and the last year shown",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Seek: which decade brings it",
+      "shown": "Seek: which decade brings it - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "the first year of that decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.decade",
+      "field": "Decade label",
+      "shown": "Decade label - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "its first year",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Chapter age span and status",
+      "shown": "Chapter age span and status - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the year a coming chapter starts",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.gap",
+      "field": "Decade label",
+      "shown": "Decade label - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "its first year",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Years of this decade: year",
+      "shown": "Years of this decade: year - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Lock line of the years",
+      "shown": "Lock line of the years - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "when": "this year and the last year shown",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Seek: which decade brings it",
+      "shown": "Seek: which decade brings it - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "when": "the first year of that decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Year card: head",
+      "shown": "Year card: head - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "Years of this decade: year",
+      "shown": "Years of this decade: year - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.decade",
+      "field": "Decade heading",
+      "shown": "Decade heading - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "when": "the years of the decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Seat: chapter, ages and tense",
+      "shown": "Seat: chapter, ages and tense - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "when": "the year a coming chapter starts",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Seat list: chapter, ages and tense",
+      "shown": "Seat list: chapter, ages and tense - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the year a coming chapter starts",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Seat: chapter, ages and tense",
+      "shown": "Seat: chapter, ages and tense - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "when": "the year a coming chapter starts",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.year",
+      "field": "Year heading",
+      "shown": "Year heading - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "when": "the year",
+      "flags": []
+    },
+    {
+      "page": "guidance.mentor",
+      "field": "Mentor context (sent to the model, never drawn)",
+      "shown": "Mentor context (sent to the model, never drawn) - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "when": "today, the month, the year and the twelve months of the year, with the level of each",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.close",
+      "field": "Lock line of the guests your years bring",
+      "shown": "Lock line of the guests your years bring - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "when": "the first and the last year",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.guests",
+      "field": "Guest: where it sits or when it comes",
+      "shown": "Guest: where it sits or when it comes - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "a year",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.open",
+      "field": "Who is here: star names",
+      "shown": "Who is here: star names - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "a guest on its way: the years of its decade",
+      "flags": []
+    },
+    {
+      "page": "guidance.stars.years",
+      "field": "Year guest: the years it visits",
+      "shown": "Year guest: the years it visits - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.day",
+      "field": "Header: eyebrow (the date and the element of the day)",
+      "shown": "Header: eyebrow (the date and the element of the day) - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.cond.open",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.lands",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Eyebrow: the date and the element of the day",
+      "shown": "Eyebrow: the date and the element of the day - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Days to plan around: date",
+      "shown": "Days to plan around: date - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "locked_for": [
+        "seeker"
+      ],
+      "flags": []
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Day tile: eyebrow (the date and the element of the day)",
+      "shown": "Day tile: eyebrow (the date and the element of the day) - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Month tile: eyebrow (the dates of the month)",
+      "shown": "Month tile: eyebrow (the dates of the month) - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Decade tile: the years of the decade",
+      "shown": "Decade tile: the years of the decade - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: eyebrow (the date and the element of the month)",
+      "shown": "Header: eyebrow (the date and the element of the month) - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.lands.open",
+      "field": "Eyebrow: the date and the element of the month",
+      "shown": "Eyebrow: the date and the element of the month - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Eyebrow: the date and the element of the month",
+      "shown": "Eyebrow: the date and the element of the month - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Days to plan around this month: date",
+      "shown": "Days to plan around this month: date - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.open",
+      "field": "Eyebrow: the date and the element of the month",
+      "shown": "Eyebrow: the date and the element of the month - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year",
+      "field": "Zodiac tile: dates of the year",
+      "shown": "Zodiac tile: dates of the year - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Dates of the year",
+      "shown": "Dates of the year - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.measures.open",
+      "field": "Dates of the year",
+      "shown": "Dates of the year - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "Month strip: month letter",
+      "shown": "Month strip: month letter - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "What lies ahead: date",
+      "shown": "What lies ahead: date - derived.date - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Dates of the year",
+      "shown": "Dates of the year - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Lunar year line",
+      "shown": "Lunar year line - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.turns",
+      "field": "Turning point: dates",
+      "shown": "Turning point: dates - derived.date - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

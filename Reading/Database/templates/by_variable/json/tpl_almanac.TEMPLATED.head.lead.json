@@ -1,0 +1,292 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · head.lead",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · head.lead",
+    "type": "text.reading",
+    "name": "Period headline, second half: what leads",
+    "axis": "PERIOD_LEAD",
+    "count": 37,
+    "shown_as": "PERIOD_LEAD × 37 (36 to write)",
+    "to_write": 36,
+    "to_write_note": "Left out: quiet. A quiet period has no second half.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 36,
+    "units_reason": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56).",
+    "written": 36,
+    "missing": 0,
+    "written_unreachable": 1,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · head.land.{kind}.{gate}\"], head.mark.{mark}, head.star.{star}, head.return, head.turned, head.void"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PERIOD_LEAD: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "PERIOD_LEAD: Computed from a day against the chart."
+    },
+    "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.week",
+      "almanac.hub",
+      "almanac.month",
+      "almanac.month.sits.behind"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Header: headline",
+      "shown": "Header: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Days to plan around: headline of the day",
+      "shown": "Days to plan around: headline of the day - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write)",
+      "type": "text.reading",
+      "from": "advisor",
+      "locked_for": [
+        "seeker"
+      ],
+      "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Day tile: headline",
+      "shown": "Day tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Month tile: headline",
+      "shown": "Month tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: headline",
+      "shown": "Year tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: headline",
+      "shown": "Header: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write)",
+      "type": "text.reading",
+      "from": "free",
+      "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Days to plan around this month: headline of the day",
+      "shown": "Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write)",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PERIOD_LEAD",
+    "display": "PERIOD_LEAD",
+    "name": "The lead of a period, in full",
+    "kind": "computed",
+    "count": 37,
+    "members_rule": "LEAD_KIND × GATE × MARK × STAR_DAY, less the cells cut"
+  },
+  "station_rows": [
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.bind.day",
+      "text": "home draws you closer"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.bind.hour",
+      "text": "someone younger leans closer"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.bind.month",
+      "text": "a work alliance takes shape"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.bind.year",
+      "text": "your first home calls you back"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.clash.day",
+      "text": "home shifts"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.clash.hour",
+      "text": "a plan for later moves"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.clash.month",
+      "text": "work pushes back"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.clash.year",
+      "text": "a family plan comes undone"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.frame.day",
+      "text": "a home matter gathers force"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.frame.hour",
+      "text": "plans for later gain strength"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.frame.month",
+      "text": "work gathers pace"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.frame.year",
+      "text": "your family gathers round"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.harm.day",
+      "text": "a small word at home stings"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.harm.hour",
+      "text": "someone younger pulls away"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.harm.month",
+      "text": "something at work quietly sours"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.harm.year",
+      "text": "an older relative's remark hurts"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.punish.day",
+      "text": "an old row at home flares up"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.punish.hour",
+      "text": "the young test your patience"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.punish.month",
+      "text": "a work dispute grinds on"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.punish.year",
+      "text": "a family quarrel returns"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.repeat.day",
+      "text": "home replays an old scene"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.repeat.hour",
+      "text": "a long plan loops back"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.repeat.month",
+      "text": "work goes over old ground"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.land.repeat.year",
+      "text": "old family stories come back"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.mark.birthday",
+      "text": "your birthday opens a new year"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.mark.decade",
+      "text": "a new ten-year chapter starts"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.mark.gate",
+      "text": "a new stage of life opens"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.mark.month",
+      "text": "a new month begins"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.mark.year",
+      "text": "spring opens the year"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.return",
+      "text": "your own day comes round"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.star.taohua",
+      "text": "eyes turn your way"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.star.tiande",
+      "text": "the day's edges soften"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.star.tianyi",
+      "text": "someone with standing helps"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.star.yima",
+      "text": "the road calls"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.star.yuede",
+      "text": "a hard turn has its uses"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.turned",
+      "text": "your own day turns over"
+    },
+    {
+      "key": "TEMPLATED tpl_almanac · head.void",
+      "text": "the day runs light"
+    }
+  ]
+}

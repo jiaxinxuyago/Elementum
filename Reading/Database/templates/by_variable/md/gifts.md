@@ -4,6 +4,26 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `STEM.gifts` | `STEM.gifts` | text.reading | STEM × 10 | 14 | 1 | 140 | 140 | 0 | live | none |
+
+Fields that draw `STEM.gifts`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.dm.energies`: Energy row: face chip - STEM.gifts - STEM × 10 (text.vocab, from free). When: the phrase of a gift, through an energy to grow or keep
+- `reading.dm.energies`: Energy row: face text - STEM.gifts - STEM × 10 (text.reading, from free). When: the text of the gift
+
+Note: Seven gifts a Day Master, each tagged with the function it opens through (two Body, two Mind, one each of Expression, Action, Order).
+
+<!-- GENERATED:datamap:variable END -->
+
 ## STEM (×10)
 
 ### The Oak · 甲

@@ -1,0 +1,116 @@
+{
+  "$variable": "icon.inline-yy",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.inline-yy",
+    "type": "icon",
+    "name": "Taichi mark (drawn inline)",
+    "axis": "POLARITY",
+    "count": 2,
+    "shown_as": "POLARITY × 2",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 2,
+    "written": 2,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "the polarity of the Day Master: the whole taichi, or the reader’s side marked",
+    "source": {
+      "kind": "icon",
+      "path": "drawn inside a component",
+      "key": "inline:86dd09, inline:cb04f9"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "POLARITY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "revelation.naming",
+      "reading.daymaster.edge",
+      "reading.daymaster.head",
+      "reading.daymaster.sign",
+      "reading.share"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.naming",
+      "field": "Taichi mark: the yin or yang side",
+      "shown": "Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.daymaster.edge",
+      "field": "Taichi mark inside the line",
+      "shown": "Taichi mark inside the line - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.daymaster.head",
+      "field": "Taichi mark: the yin or yang side",
+      "shown": "Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.daymaster.sign",
+      "field": "Taichi mark inside the overview",
+      "shown": "Taichi mark inside the overview - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.share",
+      "field": "Card: taichi mark",
+      "shown": "Card: taichi mark - icon.inline-yy - POLARITY × 2",
+      "type": "icon",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "POLARITY",
+    "display": "POLARITY",
+    "name": "Yang and yin",
+    "kind": "primitive",
+    "count": 2,
+    "members": [
+      "yang",
+      "yin"
+    ]
+  },
+  "members": [
+    {
+      "member": "yang",
+      "state": "drawn"
+    },
+    {
+      "member": "yin",
+      "state": "drawn"
+    }
+  ]
+}

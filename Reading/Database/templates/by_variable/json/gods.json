@@ -1,6 +1,19 @@
 {
   "$variable": "gods",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "FUNCTION_METRICS.gods",
+        "kind": "key",
+        "id": "FUNCTION_METRICS.gods",
+        "status": "key",
+        "axis": "FAMILY",
+        "steers": "the two gods of a function: engine/functionMetrics.js"
+      }
+    ]
+  },
   "axes": {
     "FUNCTION_METRICS": [
       {

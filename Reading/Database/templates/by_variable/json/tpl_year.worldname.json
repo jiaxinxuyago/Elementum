@@ -1,0 +1,133 @@
+{
+  "$variable": "tpl_year · worldname",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_year · worldname",
+    "type": "text.vocab",
+    "name": "Name of the world's sign",
+    "axis": "WORLD_YEAR",
+    "count": 9,
+    "shown_as": "WORLD_YEAR × 9",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 9,
+    "written": 2,
+    "missing": 7,
+    "status": "partial",
+    "ruling": "ruling 24",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"worldname.丁未\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "WORLD_YEAR: No folder in the station and no name in REA_01. To write: 4 of its 5 variables wait for content a ruling asks for (ruling 24).",
+      "SPECIAL_FAMILY": "WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
+    },
+    "notes": "Written for 2026 and 2027. Keyed by the calendar class alone: one is due a year (ruling 26).",
+    "pages": [
+      "almanac.year.energy.open",
+      "almanac.year.energy.signs"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Contents: section titles under each part",
+      "shown": "Contents: section titles under each part - tpl_year · worldname - WORLD_YEAR × 9",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "Advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "Sign box: sign name",
+      "shown": "Sign box: sign name - tpl_year · worldname - WORLD_YEAR × 9",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the world’s sign, Advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "WORLD_YEAR",
+    "display": "WORLD_YEAR",
+    "name": "The years with a world hexagram",
+    "kind": "calendar",
+    "count": 9,
+    "members": [
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2032"
+    ]
+  },
+  "members": [
+    {
+      "member": "2024",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2025",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2026",
+      "state": "written",
+      "lines": [
+        {
+          "key": "worldname.丙午",
+          "text": "Fellowship"
+        }
+      ]
+    },
+    {
+      "member": "2027",
+      "state": "written",
+      "lines": [
+        {
+          "key": "worldname.丁未",
+          "text": "Approach"
+        }
+      ]
+    },
+    {
+      "member": "2028",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2029",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2030",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2031",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "2032",
+      "state": "missing: to be written"
+    }
+  ]
+}

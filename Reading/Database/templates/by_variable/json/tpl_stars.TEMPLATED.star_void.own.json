@@ -1,0 +1,76 @@
+{
+  "$variable": "tpl_stars · TEMPLATED · star_void.own",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_stars · TEMPLATED · star_void.own",
+    "type": "text.reading",
+    "name": "Empty Seat note on the Empty Seat's own card",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 2,
+    "form_axis": "TENSE",
+    "alternates": 1,
+    "units": 2,
+    "written": 2,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_stars.json",
+      "key": "candidates.units[\"TEMPLATED tpl_stars · star_void.own\"] and .own.lived"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "One note in two forms, now and lived, read on the card of the reader's own Empty Seat (depthResolve.js:141).",
+    "pages": [
+      "guidance.stars.guests"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.stars.guests",
+      "field": "Empty Seat note",
+      "shown": "Empty Seat note - tpl_stars · TEMPLATED · star_void.own - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "on the Empty Seat's own card",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_stars · star_void.own",
+          "text": "You feel what sits beside this seat more lightly, the good and the hard alike."
+        },
+        {
+          "key": "TEMPLATED tpl_stars · star_void.own.lived",
+          "form": "lived",
+          "text": "You took in less of what stood beside this seat then, helpful or heavy."
+        }
+      ]
+    }
+  ]
+}

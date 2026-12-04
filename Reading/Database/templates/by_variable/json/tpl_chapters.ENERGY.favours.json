@@ -1,0 +1,973 @@
+{
+  "$variable": "tpl_chapters · ENERGY · favours",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_chapters · ENERGY · favours",
+    "type": "text.reading",
+    "name": "Part-of-life pair for a decade",
+    "axis": "FAMILY_DOMAIN_DIRECTION",
+    "count": 80,
+    "shown_as": "FAMILY·DOMAIN·DIRECTION × 80 (70 to write)",
+    "to_write": 70,
+    "to_write_note": "Left out: the ten Love cells. No god rules Love and a decade has no gate.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 70,
+    "units_reason": "Units 70, not 80: no god rules Love and a decade has no gate, so the ten Love lines are written and never met.",
+    "written": 70,
+    "missing": 0,
+    "written_unreachable": 10,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_chapters.json",
+      "key": "candidates.units[\"ENERGY action · favours.decade.Career.grow\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Units 70, not 80: no god rules Love and a decade has no gate, so the ten Love lines are written and never met. To write: 70 of 80. Left out: the ten Love cells. No god rules Love and a decade has no gate.",
+    "pages": [
+      "guidance.chapters.decade",
+      "guidance.chapters.sections",
+      "guidance.chapters.years"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.decade",
+      "field": "This decade favours: lean into and over",
+      "shown": "This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write)",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "This decade favours: lean into and over",
+      "shown": "This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write)",
+      "type": "text.reading",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "This decade favours: lean into and over",
+      "shown": "This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write)",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_DOMAIN_DIRECTION",
+    "display": "FAMILY·DOMAIN·DIRECTION",
+    "name": "Function by part of life, to grow or to release",
+    "kind": "compound",
+    "count": 80,
+    "members_rule": "80 members: FAMILY × DOMAIN × DIRECTION",
+    "members_sample": [
+      "body_Career_grow",
+      "body_Career_release",
+      "body_Wealth_grow",
+      "order_Growth_release"
+    ],
+    "members_listed_by": "the product of its parts"
+  },
+  "members": [
+    {
+      "member": "body_Career_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Career.grow",
+          "form": "decade",
+          "text": "Work you own outright|work someone else signs off"
+        }
+      ]
+    },
+    {
+      "member": "body_Career_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Career.release",
+          "form": "decade",
+          "text": "The work itself|who gets the credit"
+        }
+      ]
+    },
+    {
+      "member": "body_Wealth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Wealth.grow",
+          "form": "decade",
+          "text": "Paying your own way|someone else picking up the bill"
+        }
+      ]
+    },
+    {
+      "member": "body_Wealth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Wealth.release",
+          "form": "decade",
+          "text": "Separate savings|a kitty with friends"
+        }
+      ]
+    },
+    {
+      "member": "body_Love_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Love.grow",
+          "form": "decade",
+          "text": "Holding your own view|agreeing to please"
+        }
+      ]
+    },
+    {
+      "member": "body_Love_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Love.release",
+          "form": "decade",
+          "text": "Letting the other choose|choosing first every time"
+        }
+      ]
+    },
+    {
+      "member": "body_Family_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Family.grow",
+          "form": "decade",
+          "text": "Saying what you need|fitting round others"
+        }
+      ]
+    },
+    {
+      "member": "body_Family_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Family.release",
+          "form": "decade",
+          "text": "Letting a point drop|winning every one"
+        }
+      ]
+    },
+    {
+      "member": "body_Social_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Social.grow",
+          "form": "decade",
+          "text": "Friends who match your pace|friends who carry you"
+        }
+      ]
+    },
+    {
+      "member": "body_Social_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Social.release",
+          "form": "decade",
+          "text": "Cheering others on|keeping score"
+        }
+      ]
+    },
+    {
+      "member": "body_Health_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Health.grow",
+          "form": "decade",
+          "text": "Effort you keep up|one big burst"
+        }
+      ]
+    },
+    {
+      "member": "body_Health_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Health.release",
+          "form": "decade",
+          "text": "Sweating it off|bottling it up"
+        }
+      ]
+    },
+    {
+      "member": "body_Mind_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Mind.grow",
+          "form": "decade",
+          "text": "Your own conclusions|what everyone else thinks"
+        }
+      ]
+    },
+    {
+      "member": "body_Mind_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Mind.release",
+          "form": "decade",
+          "text": "Checking with someone you trust|going with your gut"
+        }
+      ]
+    },
+    {
+      "member": "body_Growth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Growth.grow",
+          "form": "decade",
+          "text": "Doing it yourself|waiting for help"
+        }
+      ]
+    },
+    {
+      "member": "body_Growth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY body · favours.decade.Growth.release",
+          "form": "decade",
+          "text": "Beating your own mark|beating someone else's"
+        }
+      ]
+    },
+    {
+      "member": "mind_Career_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Career.grow",
+          "form": "decade",
+          "text": "Being shown the ropes|a grander title"
+        }
+      ]
+    },
+    {
+      "member": "mind_Career_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Career.release",
+          "form": "decade",
+          "text": "Making a start|waiting until you are ready"
+        }
+      ]
+    },
+    {
+      "member": "mind_Wealth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Wealth.grow",
+          "form": "decade",
+          "text": "A course that pays off later|quick cash now"
+        }
+      ]
+    },
+    {
+      "member": "mind_Wealth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Wealth.release",
+          "form": "decade",
+          "text": "Moving the money|reading about where to move it"
+        }
+      ]
+    },
+    {
+      "member": "mind_Love_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Love.grow",
+          "form": "decade",
+          "text": "Letting yourself be looked after|doing it all yourself"
+        }
+      ]
+    },
+    {
+      "member": "mind_Love_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Love.release",
+          "form": "decade",
+          "text": "A shared task|a long talk about the two of you"
+        }
+      ]
+    },
+    {
+      "member": "mind_Family_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Family.grow",
+          "form": "decade",
+          "text": "A quiet evening at home|a full house"
+        }
+      ]
+    },
+    {
+      "member": "mind_Family_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Family.release",
+          "form": "decade",
+          "text": "Cooking for someone|being cooked for"
+        }
+      ]
+    },
+    {
+      "member": "mind_Social_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Social.grow",
+          "form": "decade",
+          "text": "A friend who listens|a crowd that cheers"
+        }
+      ]
+    },
+    {
+      "member": "mind_Social_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Social.release",
+          "form": "decade",
+          "text": "Setting a date to meet|meaning to get in touch"
+        }
+      ]
+    },
+    {
+      "member": "mind_Health_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Health.grow",
+          "form": "decade",
+          "text": "A day off when you need it|pushing on through"
+        }
+      ]
+    },
+    {
+      "member": "mind_Health_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Health.release",
+          "form": "decade",
+          "text": "Getting outside|another day indoors"
+        }
+      ]
+    },
+    {
+      "member": "mind_Mind_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Mind.grow",
+          "form": "decade",
+          "text": "A long book|a quick scroll"
+        }
+      ]
+    },
+    {
+      "member": "mind_Mind_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Mind.release",
+          "form": "decade",
+          "text": "A choice made today|another week of weighing"
+        }
+      ]
+    },
+    {
+      "member": "mind_Growth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Growth.grow",
+          "form": "decade",
+          "text": "Lessons from someone who knows|guesswork on your own"
+        }
+      ]
+    },
+    {
+      "member": "mind_Growth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY mind · favours.decade.Growth.release",
+          "form": "decade",
+          "text": "A skill you use daily|a skill you read about"
+        }
+      ]
+    },
+    {
+      "member": "expression_Career_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Career.grow",
+          "form": "decade",
+          "text": "Showing your work|keeping it in a drawer"
+        }
+      ]
+    },
+    {
+      "member": "expression_Career_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Career.release",
+          "form": "decade",
+          "text": "Saying it once|saying it twice"
+        }
+      ]
+    },
+    {
+      "member": "expression_Wealth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Wealth.grow",
+          "form": "decade",
+          "text": "Selling what you make|a fixed wage"
+        }
+      ]
+    },
+    {
+      "member": "expression_Wealth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Wealth.release",
+          "form": "decade",
+          "text": "Waiting a week before buying|buying on the spot"
+        }
+      ]
+    },
+    {
+      "member": "expression_Love_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Love.grow",
+          "form": "decade",
+          "text": "Saying how you feel|hoping it shows"
+        }
+      ]
+    },
+    {
+      "member": "expression_Love_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Love.release",
+          "form": "decade",
+          "text": "A quiet evening in|a big night out"
+        }
+      ]
+    },
+    {
+      "member": "expression_Family_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Family.grow",
+          "form": "decade",
+          "text": "Making a mess together|keeping it spotless"
+        }
+      ]
+    },
+    {
+      "member": "expression_Family_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Family.release",
+          "form": "decade",
+          "text": "Hearing them out|having your say"
+        }
+      ]
+    },
+    {
+      "member": "expression_Social_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Social.grow",
+          "form": "decade",
+          "text": "Hosting a dinner|waiting for an invite"
+        }
+      ]
+    },
+    {
+      "member": "expression_Social_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Social.release",
+          "form": "decade",
+          "text": "Listening first|the last word"
+        }
+      ]
+    },
+    {
+      "member": "expression_Health_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Health.grow",
+          "form": "decade",
+          "text": "A dance class|a gym routine"
+        }
+      ]
+    },
+    {
+      "member": "expression_Health_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Health.release",
+          "form": "decade",
+          "text": "Plain meals|rich food"
+        }
+      ]
+    },
+    {
+      "member": "expression_Mind_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Mind.grow",
+          "form": "decade",
+          "text": "Making something|studying how it is made"
+        }
+      ]
+    },
+    {
+      "member": "expression_Mind_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Mind.release",
+          "form": "decade",
+          "text": "A thought tried on a friend|ten kept to yourself"
+        }
+      ]
+    },
+    {
+      "member": "expression_Growth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Growth.grow",
+          "form": "decade",
+          "text": "A public showing|private practice"
+        }
+      ]
+    },
+    {
+      "member": "expression_Growth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY expression · favours.decade.Growth.release",
+          "form": "decade",
+          "text": "Getting it right|getting it seen"
+        }
+      ]
+    },
+    {
+      "member": "action_Career_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Career.grow",
+          "form": "decade",
+          "text": "Two things on the go|one slow project"
+        }
+      ]
+    },
+    {
+      "member": "action_Career_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Career.release",
+          "form": "decade",
+          "text": "One piece of work finished|two half started"
+        }
+      ]
+    },
+    {
+      "member": "action_Wealth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Wealth.grow",
+          "form": "decade",
+          "text": "Money from two places|more from one"
+        }
+      ]
+    },
+    {
+      "member": "action_Wealth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Wealth.release",
+          "form": "decade",
+          "text": "Clearing a debt|signing for a new one"
+        }
+      ]
+    },
+    {
+      "member": "action_Love_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Love.grow",
+          "form": "decade",
+          "text": "New plans as a pair|the usual weekend"
+        }
+      ]
+    },
+    {
+      "member": "action_Love_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Love.release",
+          "form": "decade",
+          "text": "An evening with no plans|another shared project"
+        }
+      ]
+    },
+    {
+      "member": "action_Family_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Family.grow",
+          "form": "decade",
+          "text": "Doing up the house together|each keeping to their own corner"
+        }
+      ]
+    },
+    {
+      "member": "action_Family_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Family.release",
+          "form": "decade",
+          "text": "Turning up to help|paying someone to"
+        }
+      ]
+    },
+    {
+      "member": "action_Social_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Social.grow",
+          "form": "decade",
+          "text": "Friends who do business|friends who just chat"
+        }
+      ]
+    },
+    {
+      "member": "action_Social_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Social.release",
+          "form": "decade",
+          "text": "A walk with a friend|a networking event"
+        }
+      ]
+    },
+    {
+      "member": "action_Health_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Health.grow",
+          "form": "decade",
+          "text": "A day on your feet|a morning in bed"
+        }
+      ]
+    },
+    {
+      "member": "action_Health_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Health.release",
+          "form": "decade",
+          "text": "A slow afternoon|a list that keeps growing"
+        }
+      ]
+    },
+    {
+      "member": "action_Mind_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Mind.grow",
+          "form": "decade",
+          "text": "A problem you fix by hand|an idea on paper"
+        }
+      ]
+    },
+    {
+      "member": "action_Mind_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Mind.release",
+          "form": "decade",
+          "text": "One decision at a time|ten open questions"
+        }
+      ]
+    },
+    {
+      "member": "action_Growth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Growth.grow",
+          "form": "decade",
+          "text": "A task a size too big|a book on the subject"
+        }
+      ]
+    },
+    {
+      "member": "action_Growth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY action · favours.decade.Growth.release",
+          "form": "decade",
+          "text": "Getting better at what you have|adding something new"
+        }
+      ]
+    },
+    {
+      "member": "order_Career_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Career.grow",
+          "form": "decade",
+          "text": "Keeping a role|starting a new one"
+        }
+      ]
+    },
+    {
+      "member": "order_Career_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Career.release",
+          "form": "decade",
+          "text": "Work you set yourself|orders from above"
+        }
+      ]
+    },
+    {
+      "member": "order_Wealth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Wealth.grow",
+          "form": "decade",
+          "text": "Money on the same day each month|money when it comes"
+        }
+      ]
+    },
+    {
+      "member": "order_Wealth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Wealth.release",
+          "form": "decade",
+          "text": "A budget you set|bills set for you"
+        }
+      ]
+    },
+    {
+      "member": "order_Love_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Love.grow",
+          "form": "decade",
+          "text": "Keeping your word to a partner|leaving things vague"
+        }
+      ]
+    },
+    {
+      "member": "order_Love_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Love.release",
+          "form": "decade",
+          "text": "Easy evenings|rules about who does what"
+        }
+      ]
+    },
+    {
+      "member": "order_Family_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Family.grow",
+          "form": "decade",
+          "text": "Keeping your word at home|winning a point"
+        }
+      ]
+    },
+    {
+      "member": "order_Family_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Family.release",
+          "form": "decade",
+          "text": "Letting the dishes wait|a rota for everything"
+        }
+      ]
+    },
+    {
+      "member": "order_Social_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Social.grow",
+          "form": "decade",
+          "text": "A club with a job to do|friends for laughs"
+        }
+      ]
+    },
+    {
+      "member": "order_Social_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Social.release",
+          "form": "decade",
+          "text": "Friends with no agenda|people who want something"
+        }
+      ]
+    },
+    {
+      "member": "order_Health_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Health.grow",
+          "form": "decade",
+          "text": "A set training plan|exercise when you like"
+        }
+      ]
+    },
+    {
+      "member": "order_Health_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Health.release",
+          "form": "decade",
+          "text": "A day with no alarm|a packed schedule"
+        }
+      ]
+    },
+    {
+      "member": "order_Mind_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Mind.grow",
+          "form": "decade",
+          "text": "A proper course|dabbling"
+        }
+      ]
+    },
+    {
+      "member": "order_Mind_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Mind.release",
+          "form": "decade",
+          "text": "Thinking for yourself|thinking what is expected"
+        }
+      ]
+    },
+    {
+      "member": "order_Growth_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Growth.grow",
+          "form": "decade",
+          "text": "A standard to meet|a path of your own"
+        }
+      ]
+    },
+    {
+      "member": "order_Growth_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "ENERGY order · favours.decade.Growth.release",
+          "form": "decade",
+          "text": "Learning for the fun of it|being marked on it"
+        }
+      ]
+    }
+  ]
+}

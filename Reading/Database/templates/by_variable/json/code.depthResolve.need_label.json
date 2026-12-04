@@ -1,0 +1,92 @@
+{
+  "$variable": "code.depthResolve.need_label",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.depthResolve.need_label",
+    "type": "text.template",
+    "name": "Label of a season need (rank, stem, persona, where it shows)",
+    "axis": "SHOWN",
+    "count": 3,
+    "shown_as": "SHOWN × 3",
+    "forms": 4,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 10,
+    "units_reason": "10 of 12: three state words, five rank words and two absent lines. The rank words and the absent lines are not keyed by the state.",
+    "written": 10,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "resolveBlueprint · needs[].label, STATE_WORD"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "SHOWN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "SHOWN: A computed state.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name).",
+    "pages": [
+      "guidance.blueprint.season"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season need: label",
+      "shown": "Season need: label - code.depthResolve.need_label - SHOWN × 3",
+      "type": "text.template",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season figure: rank and state under each seal",
+      "shown": "Season figure: rank and state under each seal - code.depthResolve.need_label - SHOWN × 3",
+      "type": "text.vocab",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "SHOWN",
+    "display": "SHOWN",
+    "name": "Shown, rooted, hidden",
+    "kind": "computed",
+    "count": 3,
+    "members": [
+      "hidden",
+      "rooted",
+      "shown"
+    ]
+  },
+  "members": [
+    {
+      "member": "hidden",
+      "state": "written"
+    },
+    {
+      "member": "rooted",
+      "state": "written"
+    },
+    {
+      "member": "shown",
+      "state": "written"
+    }
+  ]
+}

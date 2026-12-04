@@ -4,6 +4,31 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_GOD.fn_reading` | `ELEMENT_GOD.fn_reading` | text.reading | ELEMENT·GOD·DIRECTION × 100 | 13 | 1 | 1,300 | 1,300 | 0 | live | NEW_AXIS |
+
+Fields that draw `ELEMENT_GOD.fn_reading`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `revelation.story.energy`: Three words - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 (text.vocab, from free). When: the three ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers
+- `reading.energy`: Function tile: three words - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 (text.vocab, from free). When: the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers
+- `reading.energy.fn.keywords`: Keyword strip - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 (text.vocab, from free). When: the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers
+- `reading.energy.fn.keywords`: Keyword: heading - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 (text.vocab, from free). When: the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers
+- `reading.energy.fn.keywords`: Keyword: reading - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 (text.reading, from free)
+- `reading.energy.fn.open`: Definition: the rest - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 (text.reading, from free). When: the lead god's own tail, the part define at the energy's pole
+- `reading.energy.fn.open`: In you it shows as: keywords - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 (text.vocab, from free). When: the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers
+
+Note: Thirteen lines a cell: one define line, and three ledger rows of a word and three angles (drive, cost to self, cost to others).
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_GOD (×50)
 
 ### The Twin · 金_比肩

@@ -1,0 +1,107 @@
+{
+  "$variable": "code.EnergyJourney.RelationMark",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.EnergyJourney.RelationMark",
+    "type": "text.template",
+    "name": "Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you)",
+    "axis": "FAMILY",
+    "count": 5,
+    "shown_as": "FAMILY × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/EnergyJourney.jsx",
+      "key": "RelationMark · said (line 193), and the core form at lines 186 to 190"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
+      "NOT_IN_STATION": "The words are written in JSX and the station has no file for them (ruling 12)."
+    },
+    "notes": "Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md).",
+    "pages": [
+      "reading.energy",
+      "reading.energy.own.nature",
+      "reading.sheet"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: caption of the mark",
+      "shown": "Energy tile: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: caption of the mark",
+      "shown": "Nature card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: caption of the mark",
+      "shown": "Card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "body",
+      "mind",
+      "expression",
+      "action",
+      "order"
+    ]
+  },
+  "members": [
+    {
+      "member": "body",
+      "state": "written"
+    },
+    {
+      "member": "mind",
+      "state": "written"
+    },
+    {
+      "member": "expression",
+      "state": "written"
+    },
+    {
+      "member": "action",
+      "state": "written"
+    },
+    {
+      "member": "order",
+      "state": "written"
+    }
+  ]
+}

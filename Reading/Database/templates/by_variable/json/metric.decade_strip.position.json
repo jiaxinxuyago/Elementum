@@ -1,0 +1,100 @@
+{
+  "$variable": "metric.decade_strip.position",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.decade_strip.position",
+    "type": "metric",
+    "name": "The decade strip (the decades, and the year of the decade)",
+    "axis": "CHART",
+    "count": 1,
+    "shown_as": "CHART × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": {
+      "range": "7 to 9 decades, year 1 to 10 of the decade",
+      "count": null
+    },
+    "source": {
+      "kind": "code",
+      "path": "components/reading/chaptersResolve.js",
+      "key": "resolveEnergyChapters"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "Drawn as beads (k of 10).",
+    "pages": [
+      "guidance.chapters.open",
+      "almanac.hub",
+      "almanac.year.zodiac.months"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.chapters.open",
+      "field": "Age line: lift arrows of each decade",
+      "shown": "Age line: lift arrows of each decade - metric.decade_strip.position - CHART × 1",
+      "type": "metric",
+      "from": "free",
+      "singleton": true,
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Decade tile: year of the decade, in words and as beads",
+      "shown": "Decade tile: year of the decade, in words and as beads - metric.decade_strip.position - CHART × 1",
+      "type": "metric",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "Decade heading: year of the decade",
+      "shown": "Decade heading: year of the decade - metric.decade_strip.position - CHART × 1",
+      "type": "metric",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "Decade beads",
+      "shown": "Decade beads - metric.decade_strip.position - CHART × 1",
+      "type": "metric",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "CHART",
+    "display": "CHART",
+    "name": "The whole chart",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "chart"
+    ]
+  },
+  "members": [
+    {
+      "member": "chart",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}

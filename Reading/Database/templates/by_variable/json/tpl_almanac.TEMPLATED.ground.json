@@ -1,0 +1,128 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · ground",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · ground",
+    "type": "text.reading",
+    "name": "Ground line of a period",
+    "axis": "GROUND",
+    "count": 5,
+    "shown_as": "GROUND × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · ground.drains\"] and its family"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "GROUND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "GROUND: Computed from a period's own stem and branch."
+    },
+    "notes": "",
+    "pages": [
+      "almanac.day.sits.work.energy",
+      "almanac.month.sits.work.energy"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.sits.work.energy",
+      "field": "Ground line (the energy under it)",
+      "shown": "Ground line (the energy under it) - tpl_almanac · TEMPLATED · ground - GROUND × 5",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.energy",
+      "field": "Ground line (the energy under it)",
+      "shown": "Ground line (the energy under it) - tpl_almanac · TEMPLATED · ground - GROUND × 5",
+      "type": "text.reading",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "GROUND",
+    "display": "GROUND",
+    "name": "The ground under a period's energy",
+    "kind": "computed",
+    "count": 5,
+    "members": [
+      "feeds",
+      "drains",
+      "presses",
+      "resists",
+      "matches"
+    ]
+  },
+  "members": [
+    {
+      "member": "feeds",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · ground.feeds",
+          "text": "Under it runs {g}, which feeds the {e}. You get the energy's full pull from start to finish."
+        }
+      ]
+    },
+    {
+      "member": "drains",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · ground.drains",
+          "text": "Under it runs {g}, which the {e} feeds. You meet the energy with some of its force drained away."
+        }
+      ]
+    },
+    {
+      "member": "presses",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · ground.presses",
+          "text": "Under it runs {g}, which the {e} shapes. You take the two as one steady pressure."
+        }
+      ]
+    },
+    {
+      "member": "resists",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · ground.resists",
+          "text": "Under it runs {g}, which shapes the {e}. You find yourself pulled in two directions at once."
+        }
+      ]
+    },
+    {
+      "member": "matches",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · ground.matches",
+          "text": "Under it runs more {g}. You take it at full strength."
+        }
+      ]
+    }
+  ]
+}

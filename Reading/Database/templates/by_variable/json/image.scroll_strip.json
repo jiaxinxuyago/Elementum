@@ -1,0 +1,173 @@
+{
+  "$variable": "image.scroll_strip",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.scroll_strip",
+    "type": "image",
+    "name": "Scroll strip (a Day Master with an energy)",
+    "axis": "STEM_ELEMENT",
+    "count": 50,
+    "shown_as": "STEM·ELEMENT × 50",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 50,
+    "written": 50,
+    "missing": 0,
+    "status": "live",
+    "fallback": "the energy hero, plus ArtTodo on dev",
+    "files_on_disk": 50,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/pairs/strip_{py}_{el}.png",
+      "key": "stripArt(stem, el) · journey/inkArt.jsx"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "STEM_ELEMENT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "ASR-1 A: the scroll strip stands for all fifty, and the pair painting slot retires.",
+    "pages": [
+      "revelation.story.energy",
+      "reading.daymaster.five",
+      "reading.dm.core",
+      "reading.energy",
+      "reading.energy.fn.keywords",
+      "reading.energy.fn.open",
+      "reading.energy.own.nature",
+      "reading.sheet",
+      "almanac.day.sits.open",
+      "almanac.year",
+      "almanac.year.energy.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.energy",
+      "field": "Scroll strip painting",
+      "shown": "Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: scroll strip painting",
+      "shown": "Energy row: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.dm.core",
+      "field": "Core energy: scroll strip painting",
+      "shown": "Core energy: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Energy tile: scroll strip painting",
+      "shown": "Energy tile: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.keywords",
+      "field": "Closing painting",
+      "shown": "Closing painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.open",
+      "field": "Scroll strip painting",
+      "shown": "Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.own.nature",
+      "field": "Nature card: scroll strip painting",
+      "shown": "Nature card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.sheet",
+      "field": "Card: scroll strip painting",
+      "shown": "Card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Painting strip: the Day Master meets the day's energy",
+      "shown": "Painting strip: the Day Master meets the day's energy - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Energy tile: scroll strip",
+      "shown": "Energy tile: scroll strip - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Scroll strip",
+      "shown": "Scroll strip - image.scroll_strip - STEM·ELEMENT × 50",
+      "type": "image",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "STEM_ELEMENT",
+    "display": "STEM·ELEMENT",
+    "name": "Day Master by energy element",
+    "kind": "compound",
+    "count": 50,
+    "members_rule": "50 members: STEM × ELEMENT",
+    "members_sample": [
+      "jia_wood",
+      "jia_fire",
+      "jia_earth",
+      "gui_water"
+    ]
+  }
+}

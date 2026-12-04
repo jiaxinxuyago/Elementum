@@ -1,0 +1,284 @@
+{
+  "$variable": "tpl_ladder · try",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · try",
+    "type": "text.reading",
+    "name": "Try (the step for an energy)",
+    "axis": "FAMILY_POLE",
+    "count": 15,
+    "shown_as": "FAMILY·POLE × 15",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 15,
+    "written": 15,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.try"
+    },
+    "flags": [
+      "NEW_AXIS"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_POLE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+    },
+    "notes": "",
+    "pages": [
+      "revelation.story.rx",
+      "reading.daymaster.five",
+      "reading.daymaster.type",
+      "reading.energy",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.rx",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · try - FAMILY·POLE × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the step to grow the function of the needed energy",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: try line",
+      "shown": "Energy row: try line - tpl_ladder · try - FAMILY·POLE × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "by the function and the role",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · try - FAMILY·POLE × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the step to grow the function of the needed energy",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: teaser line",
+      "shown": "Function tile: teaser line - tpl_ladder · try - FAMILY·POLE × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "else the last sentence of the step, by function and role",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "To try",
+      "shown": "To try - tpl_ladder · try - FAMILY·POLE × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "by the function and the role",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "To try",
+      "shown": "To try - tpl_ladder · try - FAMILY·POLE × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "by the function and the role",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_POLE",
+    "display": "FAMILY·POLE",
+    "name": "Function by grow, release, keep",
+    "kind": "compound",
+    "count": 15,
+    "members": [
+      "body_grow",
+      "body_release",
+      "body_keep",
+      "mind_grow",
+      "mind_release",
+      "mind_keep",
+      "expression_grow",
+      "expression_release",
+      "expression_keep",
+      "action_grow",
+      "action_release",
+      "action_keep",
+      "order_grow",
+      "order_release",
+      "order_keep"
+    ]
+  },
+  "members": [
+    {
+      "member": "body_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Body.grow",
+          "text": "say no to one request this week, and keep the no."
+        }
+      ]
+    },
+    {
+      "member": "body_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Body.release",
+          "text": "hand one task to someone else this week and leave it with them."
+        }
+      ]
+    },
+    {
+      "member": "body_keep",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Body.keep",
+          "text": "keep one hour a week that belongs only to you."
+        }
+      ]
+    },
+    {
+      "member": "mind_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Mind.grow",
+          "text": "give yourself one quiet hour a day to read or rest."
+        }
+      ]
+    },
+    {
+      "member": "mind_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Mind.release",
+          "text": "give your next decision a deadline, then decide on the day."
+        }
+      ]
+    },
+    {
+      "member": "mind_keep",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Mind.keep",
+          "text": "learn one new thing a week, and use it."
+        }
+      ]
+    },
+    {
+      "member": "expression_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Expression.grow",
+          "text": "say one unfinished thought out loud this week."
+        }
+      ]
+    },
+    {
+      "member": "expression_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Expression.release",
+          "text": "before you share it, wait one night."
+        }
+      ]
+    },
+    {
+      "member": "expression_keep",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Expression.keep",
+          "text": "make one small thing a week and show it to someone."
+        }
+      ]
+    },
+    {
+      "member": "action_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Action.grow",
+          "text": "aim it at one result that matters this week, not five that don't."
+        }
+      ]
+    },
+    {
+      "member": "action_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Action.release",
+          "text": "drop one goal this month that you only chase from habit."
+        }
+      ]
+    },
+    {
+      "member": "action_keep",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Action.keep",
+          "text": "finish one task each day before you start the next."
+        }
+      ]
+    },
+    {
+      "member": "order_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Order.grow",
+          "text": "take on one commitment someone else will hold you to."
+        }
+      ]
+    },
+    {
+      "member": "order_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Order.release",
+          "text": "let one rule go this week and see what holds."
+        }
+      ]
+    },
+    {
+      "member": "order_keep",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try.Order.keep",
+          "text": "keep one promise to someone else this week, on time."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,73 @@
 {
   "$variable": "mechanism_yin",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "ELEMENT_PAIR.mechanism_yin",
+        "kind": "variable",
+        "id": "ELEMENT_PAIR.mechanism_yin",
+        "type": "text.reading",
+        "name": "Mechanism, the yin Day Master's own wording",
+        "axis": "ELEMENT_PAIR",
+        "count": 25,
+        "shown_as": "ELEMENT·PAIR × 25 (19 to write)",
+        "to_write": 19,
+        "to_write_note": "A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently.",
+        "forms": 3,
+        "form_axis": "PART",
+        "alternates": 1,
+        "units": 46,
+        "units_reason": "A sparse override of the base line and the two turns, written in 19 of 25 files where the yin Day Master reads differently (ruling 4). Units as counted: 46.",
+        "written": 46,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "ELEMENT_PAIR/*.json",
+          "key": "candidates.mechanism_yin"
+        },
+        "flags": [],
+        "flag_note": {},
+        "notes": "A sparse override of the base line and the two turns, written in 19 of 25 files where the yin Day Master reads differently (ruling 4). Units as counted: 46. To write: 19 of 25. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently.",
+        "pages": [
+          "reading.energy.fn.remedy",
+          "reading.energy.own.why"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "reading.energy.fn.remedy",
+            "field": "State line",
+            "shown": "State line - ELEMENT_PAIR.mechanism_yin - ELEMENT·PAIR × 25 (19 to write)",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a yin Day Master, where the pair holds its own turn",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.why",
+            "field": "Mechanism: classical line",
+            "shown": "Mechanism: classical line - ELEMENT_PAIR.mechanism_yin - ELEMENT·PAIR × 25 (19 to write)",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a yin Day Master, where the pair holds its own line",
+            "flags": []
+          },
+          {
+            "page": "reading.energy.own.why",
+            "field": "Mechanism: how the energy acts on you",
+            "shown": "Mechanism: how the energy acts on you - ELEMENT_PAIR.mechanism_yin - ELEMENT·PAIR × 25 (19 to write)",
+            "type": "text.reading",
+            "from": "free",
+            "when": "a yin Day Master, where the pair holds its own line",
+            "flags": []
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "ELEMENT_PAIR": [
       {

@@ -1,0 +1,86 @@
+{
+  "$variable": "code.AlmanacViews.CODEX_NOTE",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.AlmanacViews.CODEX_NOTE",
+    "type": "text.vocab",
+    "name": "Topic line of the Codex door behind a reading",
+    "axis": "CODEX_ENTRY",
+    "count": 8,
+    "shown_as": "CODEX_ENTRY × 8 (4 to write)",
+    "to_write": 4,
+    "to_write_note": "Left out: four entries no Almanac page names. Four are named here.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 4,
+    "units_reason": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month.",
+    "written": 4,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/almanac/AlmanacViews.jsx",
+      "key": "CODEX_NOTE"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
+      "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
+    },
+    "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here.",
+    "pages": [
+      "almanac.day.sits.behind",
+      "almanac.month.sits.behind"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.sits.behind",
+      "field": "Codex door: the topic it names",
+      "shown": "Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write)",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.behind",
+      "field": "Codex door: the topic it names",
+      "shown": "Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write)",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "CODEX_ENTRY",
+    "display": "CODEX_ENTRY",
+    "name": "The entries of the Codex",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "What is BaZi?",
+      "Day Master",
+      "The Five Elements",
+      "The Council",
+      "Life Chapters",
+      "Clashes & Combinations",
+      "Void & Empty Branch",
+      "Yin / Yang Polarity"
+    ]
+  }
+}

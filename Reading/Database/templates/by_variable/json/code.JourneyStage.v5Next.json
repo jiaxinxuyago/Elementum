@@ -1,0 +1,78 @@
+{
+  "$variable": "code.JourneyStage.v5Next",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.JourneyStage.v5Next",
+    "type": "text.template",
+    "name": "Next reading line for Life Chapters: You are in your {chapter}",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/JourneyStage.jsx",
+      "key": "v5Next.chapters (line 597)"
+    },
+    "flags": [
+      "AXIS_CHANGED",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+      "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+    },
+    "notes": "One sentence: You are in your {chapter}. Slot: the chapter name (code.positions.GATES). The other lines of v5Next are other variables: the domains line is code.DomainsViews.claim, the stars line code.depthResolve.stars_claim, the blueprint line the structure name.",
+    "pages": [
+      "guidance.domains",
+      "guidance.hub"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domains",
+      "field": "Next card: headline of Your life chapters",
+      "shown": "Next card: headline of Your life chapters - code.JourneyStage.v5Next - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.hub",
+      "field": "Scene headline",
+      "shown": "Scene headline - code.JourneyStage.v5Next - TEMPLATED × 1",
+      "type": "text.teaser",
+      "from": "free",
+      "singleton": true,
+      "when": "Life Chapters: You are in your {chapter}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written"
+    }
+  ]
+}

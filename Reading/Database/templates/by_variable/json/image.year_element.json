@@ -1,0 +1,100 @@
+{
+  "$variable": "image.year_element",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "image.year_element",
+    "type": "image",
+    "name": "Year element painting",
+    "axis": "ELEMENT",
+    "count": 5,
+    "shown_as": "ELEMENT × 5",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 5,
+    "written": 5,
+    "missing": 0,
+    "status": "live",
+    "fallback": "nothing",
+    "files_on_disk": 5,
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/sections/year_{el}.png",
+      "key": "sectionArt('year') · periodArt.js"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "The fallback where a year sign has no painting.",
+    "pages": [
+      "almanac.hub",
+      "almanac.year",
+      "almanac.year.zodiac.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: painting",
+      "shown": "Year tile: painting - image.year_element - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "when": "it is not painted yet: the element's season",
+      "flags": []
+    },
+    {
+      "page": "almanac.year",
+      "field": "Zodiac tile: painting of the year",
+      "shown": "Zodiac tile: painting of the year - image.year_element - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "when": "until then: the painting of the element of the year",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.zodiac.open",
+      "field": "Painting of the year",
+      "shown": "Painting of the year - image.year_element - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "when": "until then: the painting of the element of the year",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "kind": "primitive",
+    "count": 5,
+    "members": [
+      "wood",
+      "fire",
+      "earth",
+      "metal",
+      "water"
+    ]
+  },
+  "members": [
+    {
+      "member": "wood",
+      "state": "painted"
+    },
+    {
+      "member": "fire",
+      "state": "painted"
+    },
+    {
+      "member": "earth",
+      "state": "painted"
+    },
+    {
+      "member": "metal",
+      "state": "painted"
+    },
+    {
+      "member": "water",
+      "state": "painted"
+    }
+  ]
+}

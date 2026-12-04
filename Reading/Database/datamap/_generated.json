@@ -1,0 +1,51 @@
+{
+  "note": "Written by Elementum_App/tools/build-data-var-map.mjs. Never hand-edit. The hash is of the four source files of this folder. The workbook carries its own hash in the hidden sheet _meta.",
+  "notes": {
+    "NEW_AXIS": "NEW_AXIS means new as of the map of 2026-12-04: on that day the axis had no folder of its own in the station and no name in the taxonomy of REA_01. The flag is set by hand in axes.json and no tool takes it off or tests it against the disk. The axis cards the tool writes into the station and the list at the end of REA_01 name every new axis, and neither is its home. An axis stops being new when its home is created and the flag and new_axis_tier are taken off in axes.json by hand, with the flag on its variables and fields.",
+    "markdown_limit": "No generated Markdown file may pass 450 KB, so that github.com renders it. The tool fails when one does. The pages of the map are in the companion REA_03A for that reason.",
+    "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
+    "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
+  },
+  "hash": "a2d67a70e8a41828e0ef514dfc5f0863fc24f1d20bbf435236dff84a236115aa",
+  "source": {
+    "axes.json": "f7e333e5a9f4b3ee092dfc59aded34ad8c84c9a286f28868b43e10ad9ef75a67",
+    "variables.json": "ddd026e2b95f2b92844fadcd17f4ba5e55a7256f25ee900a622f887e98226f6d",
+    "pages.json": "708a04a1bcbc4d1f444a36f99cab3ba70278e79fe358c7aad0677431100ebe83",
+    "obsolete.json": "f9d7894cfc9ea3ae8130e971aa9a7c365a48ef50559bc0dea5649f7a5af24423"
+  },
+  "totals": {
+    "axes": 133,
+    "variables": 358,
+    "keys": 14,
+    "pages": 135,
+    "fields": 1042,
+    "bindings": 1600,
+    "obsolete": 265
+  },
+  "binary": {
+    "Reading/Database/REA_03_generation_schema.xlsx": "ba026d0c97ea2a5759373a8f6633a2ac7ed7a3a78c4651090088d7b23a5d7a71"
+  },
+  "writers": {
+    "docs": [
+      "Reading/Documents/REA_03_Reading_Generation_Schema.md",
+      "Reading/Documents/REA_01_Archetype_System.md",
+      "Reading/Documents/REA_03A_Data_Variable_Map_Pages.md"
+    ],
+    "xlsx": [
+      "Reading/Database/REA_03_generation_schema.xlsx"
+    ],
+    "dev": [
+      "Elementum_App/src/components/dev/dataVarMap.generated.json"
+    ],
+    "station": {
+      "files": 547,
+      "folders": {
+        "Reading/Database/templates/by_axis/json": 111,
+        "Reading/Database/templates/by_axis/md": 111,
+        "Reading/Database/templates/by_variable": 1,
+        "Reading/Database/templates/by_variable/json": 162,
+        "Reading/Database/templates/by_variable/md": 162
+      }
+    }
+  }
+}

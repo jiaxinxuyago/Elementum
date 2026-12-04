@@ -1,0 +1,101 @@
+{
+  "$variable": "tpl_almanac · TEMPLATED · land.quiet",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_almanac · TEMPLATED · land.quiet",
+    "type": "text.reading",
+    "name": "Reading of a quiet period",
+    "axis": "TEMPLATED",
+    "count": 1,
+    "shown_as": "TEMPLATED × 1",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 1,
+    "written": 1,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · land.quiet\"]"
+    },
+    "flags": [
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+    },
+    "notes": "One line, read when nothing leads the day or the month. almanacResolve.js landing:82.",
+    "pages": [
+      "almanac.day",
+      "almanac.day.sits.open",
+      "almanac.month",
+      "almanac.month.sits.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "free",
+      "when": "nothing leads the period",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.open",
+      "field": "Day reading: what leads the day",
+      "shown": "Day reading: what leads the day - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "free",
+      "when": "nothing leads the period",
+      "flags": []
+    },
+    {
+      "page": "almanac.month",
+      "field": "Tile \"How it sits with you\": first sentence of the reading",
+      "shown": "Tile \"How it sits with you\": first sentence of the reading - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "nothing leads the period",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.open",
+      "field": "Month reading: what leads the month",
+      "shown": "Month reading: what leads the month - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "nothing leads the period",
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "kind": "primitive",
+    "count": 1,
+    "members": [
+      "one"
+    ]
+  },
+  "members": [
+    {
+      "member": "one",
+      "state": "written",
+      "lines": [
+        {
+          "key": "TEMPLATED tpl_almanac · land.quiet",
+          "text": "No strong pull lands on your chart this time. You meet the period at the pace its energy sets."
+        }
+      ]
+    }
+  ]
+}

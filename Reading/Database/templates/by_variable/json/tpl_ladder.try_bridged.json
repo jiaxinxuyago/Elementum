@@ -1,0 +1,237 @@
+{
+  "$variable": "tpl_ladder · try_bridged",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_ladder · try_bridged",
+    "type": "text.reading",
+    "name": "Try, bridged (amount and step pull apart)",
+    "axis": "FAMILY_BRIDGE",
+    "count": 10,
+    "shown_as": "FAMILY·BRIDGE × 10",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 10,
+    "written": 10,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.try_bridged"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "FAMILY_BRIDGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE)."
+    },
+    "notes": "",
+    "pages": [
+      "revelation.story.rx",
+      "reading.daymaster.five",
+      "reading.daymaster.type",
+      "reading.energy",
+      "reading.energy.fn.remedy",
+      "reading.energy.fn.where"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "revelation.story.rx",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
+      "type": "text.reading",
+      "from": "free",
+      "when": "when the needed energy is already abundant or dominant",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.daymaster.five",
+      "field": "Energy row: try line",
+      "shown": "Energy row: try line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
+      "type": "text.reading",
+      "from": "free",
+      "when": "when the amount and the role pull apart",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.daymaster.type",
+      "field": "Start here: the step",
+      "shown": "Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
+      "type": "text.reading",
+      "from": "free",
+      "when": "when the needed energy is already abundant or dominant",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.energy",
+      "field": "Function tile: teaser line",
+      "shown": "Function tile: teaser line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
+      "type": "text.reading",
+      "from": "free",
+      "when": "else the last sentence of the bridged step",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.remedy",
+      "field": "To try",
+      "shown": "To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
+      "type": "text.reading",
+      "from": "free",
+      "when": "when the amount and the role pull apart",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "reading.energy.fn.where",
+      "field": "To try",
+      "shown": "To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10",
+      "type": "text.reading",
+      "from": "free",
+      "when": "when the amount and the role pull apart",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "FAMILY_BRIDGE",
+    "display": "FAMILY·BRIDGE",
+    "name": "Function by a bridging case",
+    "kind": "compound",
+    "count": 10,
+    "members": [
+      "body_low_release",
+      "body_high_grow",
+      "mind_low_release",
+      "mind_high_grow",
+      "expression_low_release",
+      "expression_high_grow",
+      "action_low_release",
+      "action_high_grow",
+      "order_low_release",
+      "order_high_grow"
+    ]
+  },
+  "members": [
+    {
+      "member": "body_low_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Body.low_release",
+          "text": "let one contest go this week without stepping in."
+        }
+      ]
+    },
+    {
+      "member": "body_high_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Body.high_grow",
+          "text": "back your own call on one decision this week without asking around."
+        }
+      ]
+    },
+    {
+      "member": "mind_low_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Mind.low_release",
+          "text": "decide one small thing today on what you already know."
+        }
+      ]
+    },
+    {
+      "member": "mind_high_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Mind.high_grow",
+          "text": "turn one thing you have studied into a plan this week."
+        }
+      ]
+    },
+    {
+      "member": "expression_low_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Expression.low_release",
+          "text": "keep one opinion to yourself this week and watch what happens."
+        }
+      ]
+    },
+    {
+      "member": "expression_high_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Expression.high_grow",
+          "text": "show one finished piece to people this week."
+        }
+      ]
+    },
+    {
+      "member": "action_low_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Action.low_release",
+          "text": "let one new opportunity go by this month."
+        }
+      ]
+    },
+    {
+      "member": "action_high_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Action.high_grow",
+          "text": "give your biggest goal your best hours this week."
+        }
+      ]
+    },
+    {
+      "member": "order_low_release",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Order.low_release",
+          "text": "turn down one new obligation this week."
+        }
+      ]
+    },
+    {
+      "member": "order_high_grow",
+      "state": "written",
+      "lines": [
+        {
+          "key": "try_bridged.Order.high_grow",
+          "text": "say yes to one responsibility that stretches you."
+        }
+      ]
+    }
+  ]
+}

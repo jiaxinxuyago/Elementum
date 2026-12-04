@@ -1,6 +1,59 @@
 {
   "$variable": "decade_lines",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "GOD.decade_lines",
+        "kind": "variable",
+        "id": "GOD.decade_lines",
+        "type": "text.reading",
+        "name": "Decade line of a god for a part of life",
+        "axis": "GOD_DOMAIN_PERIOD_SIDE",
+        "count": 60,
+        "shown_as": "GOD·DOMAIN·PERIOD_SIDE × 60",
+        "forms": 2,
+        "form_axis": "TENSE",
+        "alternates": 1,
+        "units": 120,
+        "written": 120,
+        "missing": 0,
+        "status": "live",
+        "source": {
+          "kind": "station",
+          "path": "GOD/*.json",
+          "key": "candidates.decade_lines"
+        },
+        "flags": [
+          "NEW_AXIS",
+          "SPECIAL_FAMILY"
+        ],
+        "flag_note": {
+          "NEW_AXIS": "GOD_DOMAIN_PERIOD_SIDE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A).",
+          "SPECIAL_FAMILY": "GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE)."
+        },
+        "notes": "Each god holds its three parts of life, each for a helping and a heavy decade, each lived and ahead (ruling F).",
+        "pages": [
+          "guidance.domain.decade"
+        ],
+        "new_since_beta1": true,
+        "fields": [
+          {
+            "page": "guidance.domain.decade",
+            "field": "Decade line",
+            "shown": "Decade line - GOD.decade_lines - GOD·DOMAIN·PERIOD_SIDE × 60",
+            "type": "text.reading",
+            "from": "advisor",
+            "flags": [
+              "NEW_AXIS",
+              "SPECIAL_FAMILY"
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "axes": {
     "GOD": [
       {

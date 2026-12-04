@@ -1,0 +1,138 @@
+{
+  "$variable": "icon.sign",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "icon.sign",
+    "type": "icon",
+    "name": "Day sign",
+    "axis": "DAY_SIGN",
+    "count": 8,
+    "shown_as": "DAY_SIGN × 8",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 8,
+    "written": 8,
+    "missing": 0,
+    "status": "live",
+    "picked_by": "the kind of the day’s lead: six landings, a star day, a Void day",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DAY_SIGN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "DAY_SIGN: Keyed by a day's computed lead."
+    },
+    "notes": "",
+    "pages": [
+      "almanac.day.sits.week",
+      "almanac.day.sits.work.land",
+      "almanac.month.sits.work.land",
+      "almanac.year.zodiac.months"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day.sits.week",
+      "field": "Week: sign of each day's lead",
+      "shown": "Week: sign of each day's lead - icon.sign - DAY_SIGN × 8",
+      "type": "icon",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing map: sign on each line",
+      "shown": "Landing map: sign on each line - icon.sign - DAY_SIGN × 8",
+      "type": "icon",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing map: sign on each line",
+      "shown": "Landing map: sign on each line - icon.sign - DAY_SIGN × 8",
+      "type": "icon",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year.zodiac.months",
+      "field": "Month strip: sign of the month",
+      "shown": "Month strip: sign of the month - icon.sign - DAY_SIGN × 8",
+      "type": "icon",
+      "from": "advisor",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DAY_SIGN",
+    "display": "DAY_SIGN",
+    "name": "The signs of a day's lead",
+    "kind": "computed",
+    "count": 8,
+    "members": [
+      "sign-bind",
+      "sign-clash",
+      "sign-frame",
+      "sign-harm",
+      "sign-punish",
+      "sign-repeat",
+      "sign-star",
+      "sign-void"
+    ]
+  },
+  "members": [
+    {
+      "member": "sign-bind",
+      "state": "drawn"
+    },
+    {
+      "member": "sign-clash",
+      "state": "drawn"
+    },
+    {
+      "member": "sign-frame",
+      "state": "drawn"
+    },
+    {
+      "member": "sign-harm",
+      "state": "drawn"
+    },
+    {
+      "member": "sign-punish",
+      "state": "drawn"
+    },
+    {
+      "member": "sign-repeat",
+      "state": "drawn"
+    },
+    {
+      "member": "sign-star",
+      "state": "drawn"
+    },
+    {
+      "member": "sign-void",
+      "state": "drawn"
+    }
+  ]
+}

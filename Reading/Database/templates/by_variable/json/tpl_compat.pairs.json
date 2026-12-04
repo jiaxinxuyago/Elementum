@@ -1,0 +1,521 @@
+{
+  "$variable": "tpl_compat · pairs",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_compat · pairs",
+    "type": "text.reading",
+    "name": "Pair reading (archetype, headline, reading)",
+    "axis": "ELEMENT_PAIR_UNORDERED",
+    "count": 15,
+    "shown_as": "ELEMENT_PAIR_UNORDERED × 15",
+    "forms": 3,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 45,
+    "written": 45,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_compat.json",
+      "key": "candidates.pairs"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+    },
+    "notes": "",
+    "pages": [
+      "compat.door",
+      "compat.fit.open",
+      "compat.fit.reading",
+      "compat.meas.behind",
+      "compat.meas.measure",
+      "compat.meas.open",
+      "compat.reveal"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "compat.door",
+      "field": "Person tile: the name of the bond",
+      "shown": "Person tile: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.fit.open",
+      "field": "Back row: the name of the bond",
+      "shown": "Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form: the name of the bond",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.fit.open",
+      "field": "Name of the bond",
+      "shown": "Name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.fit.open",
+      "field": "Headline of the bond",
+      "shown": "Headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the headline form",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.fit.reading",
+      "field": "Back row: the name of the bond",
+      "shown": "Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form: the name of the bond",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.fit.reading",
+      "field": "The reading of the pair",
+      "shown": "The reading of the pair - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.reading",
+      "from": "seeker",
+      "locked_for": [
+        "free"
+      ],
+      "when": "the reading form",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.meas.behind",
+      "field": "Back row: the name of the bond",
+      "shown": "Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form: the name of the bond",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.meas.measure",
+      "field": "Back row: the name of the bond",
+      "shown": "Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form: the name of the bond",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.meas.open",
+      "field": "Back row: the name of the bond",
+      "shown": "Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form: the name of the bond",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Bond: name",
+      "shown": "Bond: name - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.vocab",
+      "from": "free",
+      "when": "the archetype form",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "compat.reveal",
+      "field": "Tile \"How you two fit\": headline of the bond",
+      "shown": "Tile \"How you two fit\": headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+      "type": "text.teaser",
+      "from": "free",
+      "when": "the headline form",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "ELEMENT_PAIR_UNORDERED",
+    "display": "ELEMENT_PAIR_UNORDERED",
+    "name": "Two Day Master elements, in either order",
+    "kind": "pair",
+    "count": 15,
+    "members": [
+      "Metal×Metal",
+      "Wood×Wood",
+      "Fire×Fire",
+      "Earth×Earth",
+      "Water×Water",
+      "Metal×Fire",
+      "Metal×Wood",
+      "Metal×Water",
+      "Earth×Metal",
+      "Fire×Wood",
+      "Earth×Wood",
+      "Water×Wood",
+      "Earth×Fire",
+      "Fire×Water",
+      "Earth×Water"
+    ]
+  },
+  "members": [
+    {
+      "member": "Metal×Metal",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Metal×Metal.archetype",
+          "form": "archetype",
+          "text": "The Mirror"
+        },
+        {
+          "key": "pairs.Metal×Metal.headline",
+          "form": "headline",
+          "text": "Kindred but Exacting"
+        },
+        {
+          "key": "pairs.Metal×Metal.reading",
+          "form": "reading",
+          "text": "Two blades in one room. You recognise each other instantly — the same precision, the same refusal to pretend. The risk is that neither yields first; the gift is a bond where nothing needs to be explained."
+        }
+      ]
+    },
+    {
+      "member": "Wood×Wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Wood×Wood.archetype",
+          "form": "archetype",
+          "text": "The Grove"
+        },
+        {
+          "key": "pairs.Wood×Wood.headline",
+          "form": "headline",
+          "text": "Kindred and Growing"
+        },
+        {
+          "key": "pairs.Wood×Wood.reading",
+          "form": "reading",
+          "text": "Two reaching things, often toward the same light. You grow each other forward and rarely run out of next steps. Watch for competing for the same ground rather than rooting in your own."
+        }
+      ]
+    },
+    {
+      "member": "Fire×Fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Fire×Fire.archetype",
+          "form": "archetype",
+          "text": "The Beacon"
+        },
+        {
+          "key": "pairs.Fire×Fire.headline",
+          "form": "headline",
+          "text": "Bright and Volatile"
+        },
+        {
+          "key": "pairs.Fire×Fire.reading",
+          "form": "reading",
+          "text": "Two flames make a brilliant, exhausting light. When aligned you illuminate everything; when not, you consume the oxygen between you. Build in rest — fire that never banks burns out."
+        }
+      ]
+    },
+    {
+      "member": "Earth×Earth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Earth×Earth.archetype",
+          "form": "archetype",
+          "text": "The Mountain"
+        },
+        {
+          "key": "pairs.Earth×Earth.headline",
+          "form": "headline",
+          "text": "Stable and Steadfast"
+        },
+        {
+          "key": "pairs.Earth×Earth.reading",
+          "form": "reading",
+          "text": "Two steady grounds. This is the most durable of pairings — slow to ignite, almost impossible to topple. The shadow is inertia: comfort can quietly become a refusal to move."
+        }
+      ]
+    },
+    {
+      "member": "Water×Water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Water×Water.archetype",
+          "form": "archetype",
+          "text": "The Confluence"
+        },
+        {
+          "key": "pairs.Water×Water.headline",
+          "form": "headline",
+          "text": "Deep and Fluid"
+        },
+        {
+          "key": "pairs.Water×Water.reading",
+          "form": "reading",
+          "text": "Two depths that mingle without seam. You understand each other beneath words, often before words. The caution: two currents with no banks can lose direction together."
+        }
+      ]
+    },
+    {
+      "member": "Metal×Fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Metal×Fire.archetype",
+          "form": "archetype",
+          "text": "The Forge"
+        },
+        {
+          "key": "pairs.Metal×Fire.headline",
+          "form": "headline",
+          "text": "Challenging but Growth-Focused"
+        },
+        {
+          "key": "pairs.Metal×Fire.reading",
+          "form": "reading",
+          "text": "Fire meets Metal — the most productive tension in the five-element system. One sharpens, the other reveals; together you make each other more exact than either is alone. It runs hot, and the heat is the point — handled with care, this is the relationship that forges both of you."
+        }
+      ]
+    },
+    {
+      "member": "Metal×Wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Metal×Wood.archetype",
+          "form": "archetype",
+          "text": "The Pruning"
+        },
+        {
+          "key": "pairs.Metal×Wood.headline",
+          "form": "headline",
+          "text": "Complementary Opposites"
+        },
+        {
+          "key": "pairs.Metal×Wood.reading",
+          "form": "reading",
+          "text": "Metal shapes Wood. One brings direction and the cut; the other brings growth and reach. At its best this is editor-and-author; at its worst, the cutting feels like control. The balance is consent — Wood must want the shaping."
+        }
+      ]
+    },
+    {
+      "member": "Metal×Water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Metal×Water.archetype",
+          "form": "archetype",
+          "text": "The Spring"
+        },
+        {
+          "key": "pairs.Metal×Water.headline",
+          "form": "headline",
+          "text": "Harmonious and Creative"
+        },
+        {
+          "key": "pairs.Metal×Water.reading",
+          "form": "reading",
+          "text": "Metal feeds Water — a generative, easy current. You give each other clarity and flow without forcing it. One of the most naturally supportive pairings: the precision of Metal becomes the source the Water carries outward."
+        }
+      ]
+    },
+    {
+      "member": "Earth×Metal",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Earth×Metal.archetype",
+          "form": "archetype",
+          "text": "The Vein"
+        },
+        {
+          "key": "pairs.Earth×Metal.headline",
+          "form": "headline",
+          "text": "Harmonious and Nourishing"
+        },
+        {
+          "key": "pairs.Earth×Metal.reading",
+          "form": "reading",
+          "text": "Earth bears Metal — a quietly nourishing bond. One provides ground and resource; the other provides definition and worth. Steady, reliable, and unflashy in the best way; you make each other feel substantial."
+        }
+      ]
+    },
+    {
+      "member": "Fire×Wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Fire×Wood.archetype",
+          "form": "archetype",
+          "text": "The Kindling"
+        },
+        {
+          "key": "pairs.Fire×Wood.headline",
+          "form": "headline",
+          "text": "Harmonious and Energising"
+        },
+        {
+          "key": "pairs.Fire×Wood.reading",
+          "form": "reading",
+          "text": "Wood feeds Fire — vitality on tap. The growth-energy of one becomes the light and warmth of the other. This is an enlivening pairing; the only watch-out is burning through the fuel faster than it regrows."
+        }
+      ]
+    },
+    {
+      "member": "Earth×Wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Earth×Wood.archetype",
+          "form": "archetype",
+          "text": "The Roots"
+        },
+        {
+          "key": "pairs.Earth×Wood.headline",
+          "form": "headline",
+          "text": "Complementary Opposites"
+        },
+        {
+          "key": "pairs.Earth×Wood.reading",
+          "form": "reading",
+          "text": "Wood parts Earth. One wants to grow and disrupt; the other wants to hold and stabilise. Real tension lives here — and real complementarity, if each respects what the other protects. Not effortless, but generative."
+        }
+      ]
+    },
+    {
+      "member": "Water×Wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Water×Wood.archetype",
+          "form": "archetype",
+          "text": "The Rains"
+        },
+        {
+          "key": "pairs.Water×Wood.headline",
+          "form": "headline",
+          "text": "Harmonious and Nourishing"
+        },
+        {
+          "key": "pairs.Water×Wood.reading",
+          "form": "reading",
+          "text": "Water grows Wood — a nurturing, future-facing bond. One supplies depth and feeling; the other turns it into growth and direction. You bring out each other’s capacity to become."
+        }
+      ]
+    },
+    {
+      "member": "Earth×Fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Earth×Fire.archetype",
+          "form": "archetype",
+          "text": "The Hearth"
+        },
+        {
+          "key": "pairs.Earth×Fire.headline",
+          "form": "headline",
+          "text": "Harmonious and Warm"
+        },
+        {
+          "key": "pairs.Earth×Fire.reading",
+          "form": "reading",
+          "text": "Fire makes Earth — warmth that builds something lasting. The passion of one settles into the foundation of the other. A grounding, generous pairing: it turns heat into home."
+        }
+      ]
+    },
+    {
+      "member": "Fire×Water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Fire×Water.archetype",
+          "form": "archetype",
+          "text": "The Steam"
+        },
+        {
+          "key": "pairs.Fire×Water.headline",
+          "form": "headline",
+          "text": "Challenging but Transformative"
+        },
+        {
+          "key": "pairs.Fire×Water.reading",
+          "form": "reading",
+          "text": "Water meets Fire — the classic clash. Left raw, one extinguishes the other; held with skill, the meeting produces steam — pure transformation. This pairing asks the most and, when it works, changes both of you the most."
+        }
+      ]
+    },
+    {
+      "member": "Earth×Water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "pairs.Earth×Water.archetype",
+          "form": "archetype",
+          "text": "The Riverbank"
+        },
+        {
+          "key": "pairs.Earth×Water.headline",
+          "form": "headline",
+          "text": "Complementary Opposites"
+        },
+        {
+          "key": "pairs.Earth×Water.reading",
+          "form": "reading",
+          "text": "Earth dams Water. One contains and directs; the other flows and erodes. Boundaries are the whole story here — with clear ones, the bank gives the river its shape; without them, the water just wears the ground away."
+        }
+      ]
+    }
+  ]
+}

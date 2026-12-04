@@ -4,6 +4,25 @@
 >
 > GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.
 
+<!-- GENERATED:datamap:variable START -->
+## In the data variable map
+
+Added by `tools/datamap/stationViews.mjs` from `Reading/Database/datamap/`. The tables below this block are the twin tool's and are not changed.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+| Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `ELEMENT_PAIR.carry` | `ELEMENT_PAIR.carry` | text.reading | ELEMENT·PAIR·CARRY_STATE × 115 | 2 | 1 | 230 | 230 | 0 | live | NEW_AXIS, SPECIAL_FAMILY |
+
+Fields that draw `ELEMENT_PAIR.carry`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
+
+- `reading.energy.fn.remedy`: State line - ELEMENT_PAIR.carry - ELEMENT·PAIR·CARRY_STATE × 115 (text.reading, from free). When: when the amount speaks: missing, wide, spared, thin, excess or unrooted. Its clause and its remedy joined
+
+Note: Two lines a cell: the clause and the remedy. The station also holds 50 catalyst and friction cells (100 lines) that no code reads: journeyData.js stateTurn reads six states.
+
+<!-- GENERATED:datamap:variable END -->
+
 ## ELEMENT_PAIR (×25)
 
 ### Wood core × Wood — the Core · 木_木

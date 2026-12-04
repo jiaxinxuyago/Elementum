@@ -1,0 +1,46 @@
+# NEW AXIS, WRITTEN, NEEDS A HOME · STRUCTURE × 11: The eleven structures
+
+> GENERATED from the data variable map (`Reading/Database/datamap/`). Do not hand-edit. Change the four JSON files of the map, then run `node tools/build-template-twins.mjs` in `Elementum_App`.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+**New axis, written, with no home of its own.** Its content is written and drawn. It lives inside a `TEMPLATED` file or in code, or the engine works it out. It needs a name and a home, and no writing. This folder holds only this card.
+
+|   |   |
+|---|---|
+| Axis | `STRUCTURE`, shown as STRUCTURE |
+| Name | The eleven structures |
+| Kind | primitive |
+| Count | 11 |
+| Members | `正官` Magistrate structure, `七杀` General structure, `正财` Steward structure, `偏财` Horizon structure, `正印` Sage structure, `偏印` Alchemist structure, `食神` Artisan structure, `伤官` Virtuoso structure, `建禄` Self-made structure, `月刃` Rival structure, `月劫` Rival structure |
+| Basis | 格局 by 子平真诠: the stem the month branch reveals names the structure. Eight god structures, and 建禄, 月刃, 月劫 when the month branch is the Day Master's own. |
+| Proof of the count | src/engine/depth/chartDepth.js · STRUCTURE_NAME:35. 8 god structures + 建禄 + 月刃 + 月劫. Two share the English name Rival structure |
+| Station folder | none yet |
+| Status | live |
+| New axis tier | to_home: NEW, to home |
+| Flags | `NEW_AXIS`: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Part of | `STRUCTURE_STATE` |
+
+## Variables homed here (2)
+
+### Text (2)
+
+| Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [`tpl_depth · STRUCTURE · reading`](../../../../../by_variable/md/tpl_depth.STRUCTURE.reading.md) | Structure reading (格局) | text.reading | STRUCTURE × 11 | 1 | 1 | 11 | 11 | 0 | live | station: `TEMPLATED/tpl_depth.json`, key `units["STRUCTURE jianlu_ge · reading"] and its family` | guidance.blueprint.open |
+| [`code.chartDepth.STRUCTURE_NAME`](../../../../../by_variable/md/code.chartDepth.STRUCTURE_NAME.md) | Name of a structure (Chinese and English) | text.vocab | STRUCTURE × 11 | 2 | 1 | 22 | 22 | 0 | live | code: `src/engine/depth/chartDepth.js`, STRUCTURE_NAME | guidance.blueprint.open, guidance.hub, guidance.stars.close, guidance.stars.years |
+
+## New since the Beta 1 design (2)
+
+No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
+
+- [`tpl_depth · STRUCTURE · reading`](../../../../../by_variable/md/tpl_depth.STRUCTURE.reading.md) (text.reading, live): Structure reading (格局)
+- [`code.chartDepth.STRUCTURE_NAME`](../../../../../by_variable/md/code.chartDepth.STRUCTURE_NAME.md) (text.vocab, live): Name of a structure (Chinese and English)
+
+## Obsolete here (0)
+
+None.
+
+## Where this card goes next
+
+When this class gets station files of its own, the folder `by_axis/json/STRUCTURE/` is made, `station_folder` is set on the axis in `datamap/axes.json`, and the next run writes this card there.

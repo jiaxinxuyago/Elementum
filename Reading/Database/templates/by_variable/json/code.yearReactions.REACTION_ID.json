@@ -1,0 +1,79 @@
+{
+  "$variable": "code.yearReactions.REACTION_ID",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "code.yearReactions.REACTION_ID",
+    "type": "text.vocab",
+    "name": "Classical name of a year reaction, printed small beside its heading (食神制杀)",
+    "axis": "YEAR_REACTION",
+    "count": 14,
+    "shown_as": "YEAR_REACTION × 14 (13 to write)",
+    "to_write": 13,
+    "to_write_note": "Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name.",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 13,
+    "units_reason": "Units 13, not 14: the year that feeds an energy already too strong (feeds_heavy) has no classical name and prints no mark. Seven of the names are also names of the nine pairings (TG_PATTERN.name_zh), which is why the census matched that key.",
+    "written": 13,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "code",
+      "path": "engine/almanac/yearReactions.js",
+      "key": "REACTION_ID keys, TABLE names"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "YEAR_REACTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "YEAR_REACTION: Computed from the year's stem against the chart.",
+      "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
+    },
+    "notes": "Units 13, not 14: the year that feeds an energy already too strong (feeds_heavy) has no classical name and prints no mark. Seven of the names are also names of the nine pairings (TG_PATTERN.name_zh), which is why the census matched that key. The code reads the engine table, not the station. To write: 13 of 14. Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name.",
+    "pages": [
+      "almanac.year.energy.reactions"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.year.energy.reactions",
+      "field": "Reaction heading: classical name",
+      "shown": "Reaction heading: classical name - code.yearReactions.REACTION_ID - YEAR_REACTION × 14 (13 to write)",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "YEAR_REACTION",
+    "display": "YEAR_REACTION",
+    "name": "The reactions of a year",
+    "kind": "computed",
+    "count": 14,
+    "members": [
+      "yangren_qisha",
+      "shishen_qisha",
+      "sha_yin",
+      "guansha",
+      "cai_guansha",
+      "shangguan_guan",
+      "guan_yin",
+      "xiao_shi",
+      "shishang_cai",
+      "shangguan_yin",
+      "bijie_cai",
+      "cai_yin",
+      "bijie_bang",
+      "feeds_heavy"
+    ]
+  }
+}

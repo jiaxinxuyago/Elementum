@@ -1,0 +1,255 @@
+{
+  "$variable": "derived.birth_chart",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "derived.birth_chart",
+    "type": "derived",
+    "name": "The birth chart (four pillars, their gods and hidden stems)",
+    "axis": "NONE",
+    "count": 0,
+    "shown_as": "no axis",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 0,
+    "written": 0,
+    "status": "live",
+    "source": {
+      "kind": "engine",
+      "path": "engine/calculator.js",
+      "key": "calculateBaziChart"
+    },
+    "flags": [],
+    "flag_note": {},
+    "notes": "Worked from the birth data, never written. A pillar's sign is one of JIAZI 60 and a seat's god one of GOD 10. Engine, dense run: all 60 signs met in each pillar.",
+    "pages": [
+      "guidance.blueprint.pairings",
+      "guidance.blueprint.season",
+      "guidance.blueprint.seen",
+      "guidance.blueprint.structure",
+      "guidance.blueprint.unseen",
+      "guidance.chapters.chapter",
+      "guidance.chapters.open",
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.seats",
+      "guidance.domains",
+      "guidance.mentor",
+      "codex.entry",
+      "codex.hub",
+      "almanac.day.sits.work.land",
+      "almanac.month.sits.work.land",
+      "profile.chart"
+    ],
+    "new_since_beta1": false
+  },
+  "fields": [
+    {
+      "page": "guidance.blueprint.pairings",
+      "field": "Ties figure: branch signs",
+      "shown": "Ties figure: branch signs - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.pairings",
+      "field": "Bond: label",
+      "shown": "Bond: label - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "when": "the branch signs",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season figure: birth month branch",
+      "shown": "Season figure: birth month branch - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.season",
+      "field": "Season need: label",
+      "shown": "Season need: label - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "when": "the stem the season asks for",
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.seen",
+      "field": "Gates figure: stem and branch signs",
+      "shown": "Gates figure: stem and branch signs - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Gates figure: stem and branch signs",
+      "shown": "Gates figure: stem and branch signs - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.structure",
+      "field": "Hidden stems of the strongest seat",
+      "shown": "Hidden stems of the strongest seat - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.blueprint.unseen",
+      "field": "Gates figure: stem and branch signs",
+      "shown": "Gates figure: stem and branch signs - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.chapter",
+      "field": "Chapter energy: element name over its ground",
+      "shown": "Chapter energy: element name over its ground - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "which stem and branch the gate holds",
+      "flags": []
+    },
+    {
+      "page": "guidance.chapters.open",
+      "field": "Life line: seat dots of each gate",
+      "shown": "Life line: seat dots of each gate - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "which seats each gate holds",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.how",
+      "field": "Life line: seat dots, lit for this domain",
+      "shown": "Life line: seat dots, lit for this domain - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "which seats each gate holds",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Life line: seat dots, lit for this domain",
+      "shown": "Life line: seat dots, lit for this domain - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "which seats each gate holds",
+      "flags": []
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Life line: seat dots, lit for this domain",
+      "shown": "Life line: seat dots, lit for this domain - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "seeker",
+      "singleton": true,
+      "when": "which seats each gate holds",
+      "flags": []
+    },
+    {
+      "page": "guidance.domains",
+      "field": "Scroll: seat pips",
+      "shown": "Scroll: seat pips - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "the seats that rule this domain",
+      "flags": []
+    },
+    {
+      "page": "guidance.mentor",
+      "field": "Mentor context (sent to the model, never drawn)",
+      "shown": "Mentor context (sent to the model, never drawn) - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "when": "the pillars, the gods by seat, the faces of each element",
+      "flags": []
+    },
+    {
+      "page": "codex.entry",
+      "field": "In your chart line",
+      "shown": "In your chart line - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "the pillars, the Day Master, the count of each element",
+      "flags": []
+    },
+    {
+      "page": "codex.hub",
+      "field": "In your chart line",
+      "shown": "In your chart line - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "when": "the pillars, the Day Master, the count of each element",
+      "flags": []
+    },
+    {
+      "page": "almanac.day.sits.work.land",
+      "field": "Landing map: ink dot of each gate",
+      "shown": "Landing map: ink dot of each gate - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "when": "the branch of each gate",
+      "flags": []
+    },
+    {
+      "page": "almanac.month.sits.work.land",
+      "field": "Landing map: ink dot of each gate",
+      "shown": "Landing map: ink dot of each gate - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "advisor",
+      "singleton": true,
+      "when": "the branch of each gate",
+      "flags": []
+    },
+    {
+      "page": "profile.chart",
+      "field": "Four pillars: stem and branch characters",
+      "shown": "Four pillars: stem and branch characters - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    },
+    {
+      "page": "profile.chart",
+      "field": "Four pillars: hidden stems",
+      "shown": "Four pillars: hidden stems - derived.birth_chart - no axis",
+      "type": "derived",
+      "from": "free",
+      "singleton": true,
+      "flags": []
+    }
+  ],
+  "axis": {
+    "id": "NONE",
+    "display": "NONE",
+    "name": "No class",
+    "kind": "primitive",
+    "count": 0,
+    "members": []
+  }
+}

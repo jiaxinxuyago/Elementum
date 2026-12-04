@@ -1,6 +1,19 @@
 {
   "$variable": "target_domains",
   "generated_note": "GENERATED comparative pivot of the by_axis station (registry fields only; __ore and TEMPLATED excluded). Truth = by_axis/json — edit there, then re-run node tools/build-template-twins.mjs.",
+  "map": {
+    "note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+    "records": [
+      {
+        "station_key": "TG_PATTERN.target_domains",
+        "kind": "key",
+        "id": "TG_PATTERN.target_domains",
+        "status": "key",
+        "axis": "TG_PAIRING",
+        "steers": "the parts of life a pairing line is filed under: domainsResolve.js"
+      }
+    ]
+  },
   "axes": {
     "TG_PATTERN": [
       {

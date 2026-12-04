@@ -1,0 +1,157 @@
+{
+  "$variable": "metric.period_keywords.words",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "metric.period_keywords.words",
+    "type": "metric",
+    "name": "The keywords of a day, a month, a year",
+    "axis": "PERIOD",
+    "count": 3,
+    "shown_as": "PERIOD × 3",
+    "forms": 1,
+    "form_axis": null,
+    "alternates": 1,
+    "units": 3,
+    "written": 0,
+    "written_note": "a metric is computed, never written",
+    "status": "live",
+    "outcomes": {
+      "range": "two or three words from the ten trait names and five function names",
+      "count": null
+    },
+    "source": {
+      "kind": "engine",
+      "path": "engine/functionMetrics.js",
+      "key": "periodKeywords"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
+    },
+    "notes": "MET4 A: the reader's own bar names, never written by hand. The words come from FUNCTION_METRICS.bars and the function names. One set of two or three words a period (a day, a month, a year).",
+    "pages": [
+      "almanac.day",
+      "almanac.hub",
+      "almanac.month",
+      "almanac.year",
+      "almanac.year.energy.open"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "almanac.day",
+      "field": "Header: three keywords",
+      "shown": "Header: three keywords - metric.period_keywords.words - PERIOD × 3",
+      "type": "metric",
+      "from": "free",
+      "when": "the rule that picks the two or three words",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Day tile: three keywords",
+      "shown": "Day tile: three keywords - metric.period_keywords.words - PERIOD × 3",
+      "type": "metric",
+      "from": "free",
+      "when": "the rule that picks the two or three words",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Month tile: three keywords",
+      "shown": "Month tile: three keywords - metric.period_keywords.words - PERIOD × 3",
+      "type": "metric",
+      "from": "free",
+      "when": "the rule that picks the two or three words",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.hub",
+      "field": "Year tile: three keywords",
+      "shown": "Year tile: three keywords - metric.period_keywords.words - PERIOD × 3",
+      "type": "metric",
+      "from": "free",
+      "when": "the rule that picks the two or three words",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.month",
+      "field": "Header: three keywords",
+      "shown": "Header: three keywords - metric.period_keywords.words - PERIOD × 3",
+      "type": "metric",
+      "from": "free",
+      "when": "the rule that picks the two or three words",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year",
+      "field": "Energy tile: three keywords",
+      "shown": "Energy tile: three keywords - metric.period_keywords.words - PERIOD × 3",
+      "type": "metric",
+      "from": "free",
+      "when": "the rule that picks the words",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "almanac.year.energy.open",
+      "field": "Three keywords",
+      "shown": "Three keywords - metric.period_keywords.words - PERIOD × 3",
+      "type": "metric",
+      "from": "free",
+      "when": "the rule that picks the words",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "PERIOD",
+    "display": "PERIOD",
+    "name": "Day, month, year",
+    "kind": "calendar",
+    "count": 3,
+    "members": [
+      "day",
+      "month",
+      "year"
+    ]
+  },
+  "members": [
+    {
+      "member": "day",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "month",
+      "state": "computed by the engine, never written"
+    },
+    {
+      "member": "year",
+      "state": "computed by the engine, never written"
+    }
+  ]
+}
