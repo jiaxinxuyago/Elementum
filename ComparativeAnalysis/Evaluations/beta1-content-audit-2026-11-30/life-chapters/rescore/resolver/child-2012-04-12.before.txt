@@ -1,0 +1,46 @@
+2012-4-12 9h female, aged 14
+Early Chapter (now)
+  THE ENERGY  body · chapter.year.grow.now: Since your first years you have grown up with Water, your own energy, and your chart is the stronger for it. People your age pull you into what they are doing, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend.
+  WHERE IT LANDS  Family (body · chapter_domain.Family.grow), Social (body · chapter_domain.Social.grow)
+    At home, you do better by saying what you need than by keeping everyone happy, and the place you claim at the table stays yours.
+    With friends, you seek out peers who challenge you more than people who admire you, gaining nerve from every friendly contest.
+  WORKING WITH IT  body · chapter_manual.grow: You have more of your own energy to draw on this chapter, which suits your chart. You get the most from it among equals who treat you as one of them and say what they think.
+  decade from 3 (lived)  body · decade.grow.early.a
+  decade from 13 (now)  body · decade.grow.early.now  chips: Mind
+Rising Chapter (coming)
+  THE ENERGY  expression · chapter.month.release.coming: From your late teens Wood, the energy of Expression, pushes you to say and try it all against the grain of your chart. Those in charge do not welcome all of it. You do your best talking after you have let the other person finish, when the first heat has gone.
+  WHERE IT LANDS  Social (expression · chapter_domain.Social.release), Mind (expression · chapter_domain.Mind.release), Family (expression · chapter_domain.Family.release)
+    With friends, you do better on a long walk with one person than on a big night with many, and people trust you more when you share less.
+    In your thinking, you get further when you try an idea on one listener and take in the reply, giving your best thought the time it needs to ripen.
+    At home, you keep the household calm by holding back the first reply and choosing the kind word over the sharp one.
+  WORKING WITH IT  (none)
+  decade from 23 (coming)  mind · decade.grow.coming.a
+  decade from 33 (coming)  mind · decade.grow.coming.b
+Home Chapter (coming)
+  THE ENERGY  expression · chapter.day.release.coming: From your mid-thirties you meet Wood at home as the energy of Expression, one your chart does better without. Your tongue runs quick, and a partner hears more of your opinions than they asked for. You bring the warmth back when you ask a question after dinner and listen to the whole answer.
+  WHERE IT LANDS  Health (expression · chapter_domain.Health.release), Growth (expression · chapter_domain.Growth.release)
+    In Health, you keep your energy with a steady appetite instead of feasts, and with nights that end before you have talked yourself tired.
+    In Growth, you go further with slow work out of sight than with quick display, holding one thing back until it is right.
+  WORKING WITH IT  (none)
+  decade from 43 (coming)  order · decade.release.coming.a
+Late Chapter (coming)
+  THE ENERGY  action · chapter.hour.release.coming: From your late forties you meet Fire, the energy of Action, as more that needs your care than your chart wants. The people after you start plans and pass the work on to you. You take it task by task, and the rest keeps until tomorrow.
+  WHERE IT LANDS  Family (action · chapter_domain.Family.release), Social (action · chapter_domain.Social.release)
+    At home, you count for more by turning up and helping with one thing than by promising many.
+    With friends, you keep a few close people rather than a wide circle, the ones who ask for your company and not for a favour.
+  WORKING WITH IT  (none)
+  decade from 53 (coming)  order · decade.release.coming.b
+  decade from 63 (coming)  action · decade.release.late.coming.a
+  decade from 73 (coming)  action · decade.release.late.coming.b
+Years
+  2026  action · year.heavy: Month after month this year you meet Fire, the energy of Action, in more to chase than suits you. You face more tasks than days to give them, then keep your week in hand with a short list and a plain no.
+  2027  action · year.heavy.b: Still busy with Fire this year, you carry more errands than you would choose. You bring last year's list into this one by crossing off what does not matter.
+        landing land.year.frame.day.early: You see more people coming and going through your home this year, and find where your own corner fits among them.
+  2028  order · year.heavy: All year you answer to Earth, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then set your own pace for an evening or talk with someone close.
+  2029  order · year.heavy.b: You carry Earth, the energy of Order, into a second year and the weight does not lift. You meet the same demands again and guard a few unhurried hours each week on purpose.
+        landing land.year.clash.day.early: You meet a push this year to change your daily life at home and give yourself time to get used to it.
+  2030  mind · year.need: All through this year you live with Metal, the energy of Mind, a support your chart runs short of. You take your questions to people who know the answers and stay until you understand them.
+        landing land.year.clash.month.early: You find school changing sharply this year, in a class or among friends, and take it one week at a time.
+  2031  mind · year.need.b: This is the second year running that you turn to Metal, a support you still want. You build on what you started to understand last year by checking your thinking with people who know more.
+Your Almanac, Year page (2026)
+  action · year.heavy: Month after month this year you meet Fire, the energy of Action, in more to chase than suits you. You face more tasks than days to give them, then keep your week in hand with a short list and a plain no.

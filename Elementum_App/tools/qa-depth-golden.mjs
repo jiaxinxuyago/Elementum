@@ -199,6 +199,32 @@ const reader = (birth, hu = false) => {
   eq('LC batch 1954-05-22', 'landings', lands(page(ld)), 'frame.year.late bind.year.late clash.day frame.month.late frame.year.late.b clash.month.late');
   eq('LC batch 1954-05-22', 'landings, keys missing', without(/land\.year\..*\.b$/, () => lands(page(ld))), 'frame.year.late bind.year.late clash.day frame.month.late frame.year.late clash.month.late');
 }
+{ // The Life Chapters corrective batch (re-score, 2026-12-04): one case per resolver change; each new read falls back to the
+  // line read before when its key is not written (the keys taken out of the content for one call).
+  const page = (birth) => { const { chart, opts } = reader(birth); return resolveEnergyChapters(chart, resolvePositions(chart, false), opts); };
+  const sk = (u) => (u ? u.key.replace(/^(ENERGY |TEMPLATED tpl_\w+ · )/, '') : '-');
+  const without = (re, fn) => { const held = Object.entries(ENERGY_CHAPTER_UNITS).filter(([k]) => re.test(k)); for (const [k] of held) delete ENERGY_CHAPTER_UNITS[k]; try { return fn(); } finally { for (const [k, v] of held) ENERGY_CHAPTER_UNITS[k] = v; } };
+  const kid = { year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }; // aged 14
+  const golden = { year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }; // aged 31
+  const ys = (L) => L.years.map((y) => sk(y)).join(' ');
+  // 4a: a reader under 16 today reads the child year line (.early, .b.early) for every year shown
+  eq('LC corrective 2012-04-12', 'year lines, under 16', ys(page(kid)), 'action · year.heavy.early action · year.heavy.b.early order · year.heavy.early order · year.heavy.b.early mind · year.need.early mind · year.need.b.early');
+  eq('LC corrective 2012-04-12', 'year lines, keys missing', without(/· year\..*\.early$/, () => ys(page(kid))), 'action · year.heavy action · year.heavy.b order · year.heavy order · year.heavy.b mind · year.need mind · year.need.b');
+  eq('LC corrective golden', 'year lines, adult', String(/\.early/.test(ys(page(golden)))), 'false');
+  // 4c: a reader under 16 reads the child coming Home Chapter line
+  const home = (L) => sk(L.chapters.find((c) => c.key === 'day').energyU);
+  eq('LC corrective 2012-04-12', 'coming Home line, under 16', home(page(kid)), 'expression · chapter.day.release.coming.early');
+  eq('LC corrective 2012-04-12', 'coming Home line, key missing', without(/chapter\.day\..*\.coming\.early$/, () => home(page(kid))), 'expression · chapter.day.release.coming');
+  // 4b (P-3 A): the current chapter of a reader under 16 has no domain lines (WHERE IT LANDS) and no manual (WORKING WITH IT)
+  const nowCh = (L) => { const c = L.chapters.find((x) => x.status === 'now'); return `${c.key} lines:${c.lines.length} manual:${c.manual ? 'yes' : 'no'}`; };
+  eq('LC corrective 2012-04-12', 'current chapter, under 16', nowCh(page(kid)), 'year lines:0 manual:no');
+  eq('LC corrective golden', 'current chapter, adult', nowCh(page(golden)), 'month lines:3 manual:yes');
+  // 5: from 65, a current Late Chapter picks no Career, and a decade from 65 shows no Career chip; the next domain fills in
+  const late = (L) => { const c = L.chapters.find((x) => x.key === 'hour'); const d = c.decades.find((x) => x.tense === 'now'); return `${L.age} ${c.lines.map((x) => x.domain).join(',')} | ${d ? `${d.startAge}:${(d.favours || []).map((f) => f.domain).join(',')}` : '-'}`; };
+  eq('LC corrective 1953-01-04', 'Late Chapter at 73', late(page({ year: 1953, month: 1, day: 4, hour: 9, gender: 'female' })), '73 Family,Health,Growth | 69:Social,Mind'); // read Family,Career,Health
+  eq('LC corrective 1953-05-18', 'decade from 66', late(page({ year: 1953, month: 5, day: 18, hour: 9, gender: 'female' })).split(' | ')[1], '66:Wealth'); // read Career,Wealth
+  eq('LC corrective 1962-01-04', 'Late Chapter at 64 keeps Career', late(page({ year: 1962, month: 1, day: 4, hour: 9, gender: 'female' })).split(' | ')[0], '64 Family,Social,Career');
+}
 { // The Domains rewrite batch (2026-12-03). DOM-6 A: a bond line reads its past version once the reader has left the bond's
   // later gate (after 34 for a Month Gate bond, after 47 for a Day Gate bond), and the line read before when none is written.
   const bonds = (birth) => { const { chart, opts } = reader(birth); return resolveBlueprint(chart, resolvePositions(chart, false), opts).pairs.bonds.map((b) => b.key.split('· bond.')[1]).join(' '); };

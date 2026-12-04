@@ -1,0 +1,42 @@
+1953-1-4 9h female, aged 73
+Early Chapter (lived)
+  THE ENERGY  mind · chapter.year.release.lived: Through your school years you lived with Water, the energy of Mind, and your chart did better without it. You were looked after closely, and others in your first home decided much for you. You did your real growing on the days you made or mended something yourself, a kite, a den or a broken toy.
+  WHERE IT LANDS  (no domain lines)
+  WORKING WITH IT  (none)
+  decade from 9 (lived)  order · decade.grow.early.a
+Rising Chapter (lived)
+  THE ENERGY  mind · chapter.month.release.lived: From your late teens to your mid-thirties you carried Water, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. You got moving on the days you put what you knew to work on something you could finish in a week.
+  WHERE IT LANDS  (no domain lines)
+  WORKING WITH IT  (none)
+  decade from 19 (lived)  order · decade.grow.lived.a
+  decade from 29 (lived)  action · decade.grow.lived.a
+Home Chapter (lived)
+  THE ENERGY  body · chapter.day.release.lived: From your mid-thirties to your late forties you took in Wood, your own energy, and it was more than your chart needed. Home was a place of strong wills and long standoffs, where you rarely backed down first. You got through by learning to let someone else have the last word before a row set hard.
+  WHERE IT LANDS  (no domain lines)
+  WORKING WITH IT  (none)
+  decade from 39 (lived)  action · decade.grow.lived.b
+Late Chapter (now)
+  THE ENERGY  order · chapter.hour.grow.now: Since your late forties you have lived by Metal, the energy of Order, and your chart has been glad of it. You hold a settled place as the one whose word decides, whose standards the people after you take up. You give that authority daily attention and carry it lightly.
+  WHERE IT LANDS  Family (order · chapter_domain.Family.grow), Health (order · chapter_domain.Health.grow), Growth (order · chapter_domain.Growth.grow)
+    At home, you favour set routines over loose ones, and you keep to the ones you agree with the people you live with.
+    In Health, you have more energy once your days run to a pattern, with regular meals and set times instead of grazing.
+    In Growth, you rise fastest against a clear standard, when someone you respect tests what you know instead of leaving you to guess at your progress.
+  WORKING WITH IT  order · chapter_manual.grow: You have Order to work inside this chapter, a frame your chart is glad of. You get the most from it when you take one defined role and hold to firm dates.
+  decade from 49 (lived)  expression · decade.grow.lived.a
+  decade from 59 (lived)  expression · decade.grow.late.lived.a
+  decade from 69 (now)  body · decade.release.late.now  chips: Social, Mind
+Years
+  2026  expression · year.grow: From the start of this year you have Fire, the energy of Expression, as a voice you enjoy using. You say and make what you mean, enjoying the making as much as the result.
+        landing land.year.clash.month.late: Pressed this year to change the part you play, you decide step by step which work to keep.
+  2027  expression · year.grow.b: You keep making and saying what you like through a second year of Fire. You take a skill you kept for pleasure a step further, then show the new work to more people than last year.
+        landing land.year.harm.month.late: All through this year, you keep doing your own part with care while a shared effort you value cools with no one saying why.
+  2028  action · year.need: This whole year you take in Earth, the energy of Action, a reach your chart runs short of. You put your effort into offers and practical plans, and each one asks you to follow it up the same week.
+        landing land.year.punish.hour: You find your standards tested this year by someone you train or a younger relative, then hold them with one calm talk after another.
+  2029  action · year.need.b: For a second year you work with Earth, a reach you still want more of. You go back to what you opened last year until each piece has the steady hours it asks for.
+        landing land.year.clash.day: You face a strong push to change how you live at home this year, and give every choice about it time to settle.
+  2030  order · year.grow: Through the year you keep to Metal, the energy of Order, a firm frame that suits you. You work inside clear edges, letting others know what to bring you.
+        landing land.year.clash.year.late: You face a pull this year to loosen an old tie to the family you grew up in and give ground slowly.
+  2031  order · year.grow.b: Into one more year with Metal, you find the frame still holding. You let last year's duties settle into habit, then give the newer ones your full attention.
+        landing land.year.clash.hour: As you watch someone you look out for pull sharply in a new direction this year, you stay close by asking more and advising less.
+Your Almanac, Year page (2026)
+  expression · year.need: This year you meet Fire, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out, then show what you make beyond your own circle.

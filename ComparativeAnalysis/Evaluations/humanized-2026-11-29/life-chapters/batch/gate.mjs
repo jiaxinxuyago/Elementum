@@ -54,8 +54,10 @@ const LOVE_PAIR = /partner (who|with)[^.]* over (one|a partner|someone)\b/i;    
 const sentencesOf = (t) => (t.match(/[^.!?]+[.!?]+/g) || []);
 // ── the Beta 1 content audit rules (owner CS-ALL A, 2026-12-01; added with the rewrite batch of 2026-12-03, BATCH_REPORT 5.4) ──
 // LC-4: an element name fills the slot, so a phrase that reads as a place or a thing with Water or Earth in it fails:
-// "on {el}" (draw on and lean on excepted, the ruling's own fix), "under {el}", "bring {el}", "shaped by {el}", "the whole of the {el}"
-const LC4 = /(?<!\b(draw|draws|drew|drawn|drawing|lean|leans|leaned|leaning) )\bon \{(el|e)\}|\bunder \{(el|e)\}|\b(bring|brings|bringing|brought)( you| me| us)? \{(el|e)\}|\bshaped by \{(el|e)\}|\bwhole of the \{(el|e)\}/i;
+// "on {el}", "under {el}", "bring {el}", "shaped by {el}", "the whole of the {el}". Re-score corrective (2026-12-04, rule 8):
+// no element name after "on" at all, with or without an article and one word between, ground lines ({g}) included;
+// "draw on" and "lean on" are no longer excepted
+const LC4 = /\bon (the |a |an )?(\w+ )?\{(el|e|g)\}|\bunder \{(el|e)\}|\b(bring|brings|bringing|brought)( you| me| us)? \{(el|e)\}|\bshaped by \{(el|e)\}|\bwhole of the \{(el|e)\}/i;
 function polish(u, F) {
   const t = u.text; const k = u.key; const fnm = (k.match(/^ENERGY (\w+)/) || [])[1];
   const rel = /\.(release|heavy|core_over)\b/.test(k);
@@ -95,9 +97,12 @@ for (const u of units) {
   if (!readerLast) F('the reader is not the subject of the last sentence');
   if (words(last) < 5) F('last sentence under five words');
   // teen: a lived decade that began at 11 to 15 (LC-3). A landing that ends on .early is this year's line for a reader
-  // under sixteen, in the present, so it is not read as a lived line (the one exemption of 2026-12-03).
+  // under sixteen, in the present, so it is not read as a lived line (the one exemption of 2026-12-03). Extended
+  // 2026-12-04: a child year line (year.<state>.early, year.<state>.b.early) is this year's line for a reader under
+  // sixteen, and a child coming Home line (chapter.day.<dir>.coming.early) is a coming line, not a lived one.
   const tense0 = (u.key.match(/\.(lived|early|teen|now|coming)(\.[ab])?$/) || [])[1];
-  const tense = u.kind === 'land' && tense0 === 'early' ? undefined : tense0;
+  const tense = (u.kind === 'land' || u.kind === 'year_energy') && tense0 === 'early' ? undefined
+    : /· chapter\.day\.\w+\.coming\.early$/.test(u.key) ? 'coming' : tense0;
   const past = tense === 'lived' || tense === 'early' || tense === 'teen';
   if (past && /\b(will|is|are|has|have|carries|brings)\b/.test(u.text.split('.')[0]) && u.kind !== 'ground') F('a lived unit opens in the past tense');
   if (past && /\bwill\b/i.test(u.text)) F('"will" in a lived unit');

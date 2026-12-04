@@ -106,11 +106,14 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     const e = closed ? null : readEnergy(ctx, g === 'day' ? null : p.stem, p.branch, g);
     const fill = e ? { el: e.el, g: e.ground?.el } : {};
     let lines = [];
-    if (e && t !== 'lived') {
+    // a reader under sixteen reads no domain line in the chapter they are in (owner P-3 A: the resolver hides WHERE IT LANDS
+    // and WORKING WITH IT, code only); from sixty-five a current Late Chapter picks no Career (re-score rule 5, 2026-12-04)
+    const noCareer = t === 'now' && g === 'hour' && age >= 65;
+    if (e && t !== 'lived' && !(minor && t === 'now')) {
       const gd = GATE_DOMAIN[g]; const fk = (d) => `ENERGY ${e.fn.toLowerCase()} · chapter_domain.${d}.${e.dir}`;
-      let pick = [gd, ...ranked(e.weights).filter((d) => d !== gd)].filter((d) => !held(d) && !used.has(fk(d))).slice(0, 3);
+      let pick = [gd, ...ranked(e.weights).filter((d) => d !== gd)].filter((d) => !held(d) && !(noCareer && d === 'Career') && !used.has(fk(d))).slice(0, 3);
       // a chapter keeps at least two lines: when the repeats are dropped, the next domains not yet read fill in (re-audit G1-016)
-      if (pick.length < 2) pick = [...pick, ...DOMAINS.filter((d) => !held(d) && !pick.includes(d) && !used.has(fk(d)))].slice(0, 2);
+      if (pick.length < 2) pick = [...pick, ...DOMAINS.filter((d) => !held(d) && !(noCareer && d === 'Career') && !pick.includes(d) && !used.has(fk(d)))].slice(0, 2);
       pick.forEach((d) => used.add(fk(d)));
       lines = pick.map((d) => ({ domain: d, ...unit(fk(d), dDomain(d, e), fill) }));
     }
@@ -139,17 +142,19 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
         d.ground = l.ground ? unit(groundKeys(l.ground.rel, l.dir, false), dGround('now'), { el: l.el, g: l.ground.el }) : null;
         // the favours skip the domains the chapter has already read (audit M6 A)
         const shown = new Set(lines.map((x) => x.domain));
-        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm)).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`, `What ${l.fn} brings|the rest`) }));
+        // a decade from sixty-five shows no Career chip; the next domain by the ranking fills in (re-score rule 5, 2026-12-04)
+        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm) && !(l.startAge >= 65 && dm === 'Career')).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`, `What ${l.fn} brings|the rest`) }));
       }
       return d;
     });
     if (closed) return { ...base, decades: decs };
     const out = { ...base, energy: e, decades: decs,
-      energyU: unit(`ENERGY ${e.fn.toLowerCase()} · chapter.${g}.${e.dir}.${t}`, dChapter(CHAPTER[g], e, t), fill),
+      // a reader under sixteen reads the child coming Home line where one is written (re-score rule 4c, 2026-12-04)
+      energyU: unit([...(minor && g === 'day' && t === 'coming' ? [`ENERGY ${e.fn.toLowerCase()} · chapter.day.${e.dir}.coming.early`] : []), `ENERGY ${e.fn.toLowerCase()} · chapter.${g}.${e.dir}.${t}`], dChapter(CHAPTER[g], e, t), fill),
       groundU: e.ground ? unit(groundKeys(e.ground.rel, e.dir, t === 'lived'), dGround(t), fill) : null,
       board: DOMAINS.filter((d) => !held(d)).map((d) => ({ domain: d, w: e.weights[d] })),
       lines, manual: null };
-    if (t === 'now') {
+    if (t === 'now' && !minor) {
       const first = seekEls[0];
       const brings = first ? luck.find((l) => l.el === first && decTense(l) !== 'lived') : null;
       out.manual = { ...unit(`ENERGY ${e.fn.toLowerCase()} · chapter_manual.${e.dir}`, `This chapter works for you when its ${e.fn} is put to use, and you feel the difference.`, fill),
@@ -188,7 +193,8 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     return {
       year: y.year, el: e.el, fn: e.fn, dir: e.dir, state: stateOf(e), lift: e.lift, status: y.year === yearNow ? 'now' : 'coming',
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
-      ...unit(ykey, `{el} brings ${e.fn} for a whole year, and you feel it ${e.dir === 'grow' ? 'lift you' : 'weigh on you'}.`, { el: e.el }),
+      // a reader under sixteen reads the child year line (.early) where one is written (re-score rule 4a, 2026-12-04)
+      ...unit([...(minor ? [`${ykey}.early`] : []), ykey], `{el} brings ${e.fn} for a whole year, and you feel it ${e.dir === 'grow' ? 'lift you' : 'weigh on you'}.`, { el: e.el }),
       land: b ? { kind, gate: b.g, label: `${LAND_VERB[kind]} your ${GATE_NAME[b.g]}`, ...landU } : null,
       stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en && !(under && ROMANCE_GUESTS.has(s.id))).map((s) => ({ id: s.id, en: s.en })),
     };

@@ -1,0 +1,39 @@
+1953-5-18 9h female, aged 73
+Early Chapter (lived)
+  THE ENERGY  action · chapter.year.grow.lived: From your first years you lived with Water, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort got you what you wanted.
+  WHERE IT LANDS  (no domain lines)
+  WORKING WITH IT  (none)
+  decade from 6 (lived)  body · decade.release.early.a
+Rising Chapter (lived)
+  THE ENERGY  mind · chapter.month.release.lived: From your late teens to your mid-thirties you carried Fire, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. You got moving on the days you put what you knew to work on something you could finish in a week.
+  WHERE IT LANDS  (no domain lines)
+  WORKING WITH IT  (none)
+  decade from 16 (lived)  body · decade.release.lived.a
+  decade from 26 (lived)  expression · decade.grow.lived.a
+Home Chapter (lived)
+  THE ENERGY  mind · chapter.day.release.lived: From your mid-thirties to your late forties you lived with Fire, the energy of Mind, while your chart worked better without it. The household was soft and settled, with every choice thought over twice. You got out of your head through one practical project, a fence put up or a wall painted, and learned that thinking needs a task.
+  WHERE IT LANDS  (no domain lines)
+  WORKING WITH IT  (none)
+  decade from 36 (lived)  expression · decade.grow.lived.b
+  decade from 46 (lived)  action · decade.grow.lived.a
+Late Chapter (now)
+  THE ENERGY  body · chapter.hour.release.now: Since your late forties you have lived with Earth, your own energy, while your chart has all the strength it needs. You guard what you built closely, even from the people after you who want a hand in it. Each time you yield a piece of the work to younger hands, you find that a lighter grip holds more.
+  WHERE IT LANDS  Family (body · chapter_domain.Family.release), Social (body · chapter_domain.Social.release), Growth (body · chapter_domain.Growth.release)
+    At home, you let someone else be right, and the peace you keep is worth more than any point you could win.
+    With friends, you gain more from a shared meal than from a friendly contest, since what you give up in winning comes back as company.
+    In Growth, you build a skill quietly instead of looking for a test of strength, and what you learn without an opponent stays with you.
+  WORKING WITH IT  body · chapter_manual.release: You bring more of your own energy to this chapter than your chart needs, and it shows as stubbornness. You settle it when you give way to someone first on a small point.
+  decade from 56 (lived)  action · decade.grow.late.lived.a
+  decade from 66 (now)  order · decade.grow.late.now  chips: Wealth
+Years
+  2026  mind · year.heavy: You spend the year with Fire, the energy of Mind, as thought that works against your chart. You leave your plans on paper until you take up one plain task and see it through, a drawer cleared or a call made.
+  2027  mind · year.heavy.b: You carry Fire through a second year, a comfort that slows you more than it helps. You talk last year's lingering doubts through with a friend, then build or plant something to work them off.
+  2028  body · year.core_over: All through the year you live with Earth, your own energy, at a strength beyond what your chart needs. You meet each exchange as a contest of wills, then keep it small by letting minor points go.
+        landing land.year.punish.month.late: You protect your goodwill this year by taking your time, as those you work beside look more closely at what you do.
+  2029  body · year.core_over.b: Again this year you carry Earth as extra force your chart could do without. You calm old rivalries when they flare by giving ground first and slowing down beside someone close.
+        landing land.year.frame.year.late: Drawn into your wider family's plans this year, you choose how much of the shaping to take on.
+  2030  expression · year.grow: From the start of this year you have Metal, the energy of Expression, as a voice you enjoy using. You say and make what you mean, enjoying the making as much as the result.
+  2031  expression · year.grow.b: You keep making and saying what you like through a second year of Metal. You take a skill you kept for pleasure a step further, then show the new work to more people than last year.
+        landing land.year.clash.month.late: Pressed this year to change the part you play, you decide step by step which work to keep.
+Your Almanac, Year page (2026)
+  mind · year.heavy: You spend the year with Fire, the energy of Mind, as thought that works against your chart. You leave your plans on paper until you take up one plain task and see it through, a drawer cleared or a call made.

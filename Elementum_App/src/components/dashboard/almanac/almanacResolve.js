@@ -65,7 +65,9 @@ function energyLine(r, hor) {
   const draft = `${e.fn}, an energy you ${e.sign > 0 ? 'grow' : e.sign < 0 ? 'release' : 'hold even'}. ${{ need: 'Your chart is short of it, and this brings it.', grow: 'Your chart holds it already, and more of it helps.', heavy: 'Your chart already holds too much of it.', core_over: 'It is your own element, and you already run over.', core_under: 'It is your own element, and it refills you.', core_even: 'It is your own element.', even: 'It neither lifts nor weighs on you.' }[e.state]}`;
   // keyed by the energy's function, so the text holds for every chart in that state; {el} is filled here
   const key = `ENERGY ${lc(e.fn)} · ${hor}.${e.state}${v}`;
+  // a reader under sixteen reads the year line's child line (.early) where one is written (Life Chapters re-score, 2026-12-04)
   let u = hor === 'year' ? chapterUnit(key, unit(key, draft)) : unit(key, draft);
+  if (hor === 'year' && r.age != null && r.age < MINOR_AGE) u = chapterUnit(`${key}.early`, u);
   if (u.draft && hor === 'month' && v) u = unit(key.slice(0, -2), draft); // a yin variant not yet written reads its base
   return { ...u, text: u.text.replace(/\{el\}/g, e.el) };
 }

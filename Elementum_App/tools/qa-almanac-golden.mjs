@@ -72,6 +72,11 @@ eq('ALM-9 rows sort', yearPage(born(1979, 6, 14, 10), '1979-06-14').ahead.map((a
 { const body = (c, bd) => { const r = resolveAlmanac(c, { kind: 'year', date: '2026-12-01', birthDate: bd }); return `${r.age} ${r.lead.key} ${(r.landing?.body?.key || '-').split(' · ').pop()}`; };
   eq('P-3 year landing, child line', body(born(2011, 5, 16, 9, 'male'), '2011-05-16'), '15 bind.day land.year.bind.day.early');
   eq('P-3 year landing, adult control', body(born(1981, 5, 16, 9, 'male'), '1981-05-16').replace(/^\d+ \S+ /, '').endsWith('.early'), false); }
+// The Life Chapters corrective batch (2026-12-04): the Year page's year line reads the child line (.early) for a reader under
+// sixteen where one is written, as Life Chapters does; an adult reads the base line. 2012-04-12 (aged 14): Fire, Action, heavy.
+{ const line = (c, bd) => resolveAlmanac(c, { kind: 'year', date: '2026-12-01', birthDate: bd }).line.key.split(' · ').pop();
+  eq('child year line', line(born(2012, 4, 12, 9), '2012-04-12'), 'year.heavy.early');
+  eq('child year line, adult control', line(born(1995, 4, 29, 18, 'male'), '1995-04-29').endsWith('.early'), false); }
 
 console.log(fails ? `${fails} mismatch(es)` : 'almanac golden: all match');
 process.exit(fails ? 1 : 0);
