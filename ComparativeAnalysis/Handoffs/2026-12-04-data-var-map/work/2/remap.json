@@ -1,0 +1,323 @@
+{
+  "note": "Old id to new, the base and the merge together. An older binding is fixed by this file.",
+  "axes": [
+    {
+      "old": "JIAZI_LANDING",
+      "new": "LANDING",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "JIAZI_FAMILY_ENERGY_STATE",
+      "new": "FAMILY_ENERGY_STATE",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "JIAZI_FAMILY_PERIOD_POLE",
+      "new": "FAMILY_PERIOD_POLE",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "JIAZI_POLE",
+      "new": "POLE",
+      "per": "JIAZI",
+      "ruling": 26,
+      "how": "the year sign left the axis: bind the chart class and carry per JIAZI"
+    },
+    {
+      "old": "ELEMENT_GOD_POLE",
+      "new": "ELEMENT_GOD_DIRECTION",
+      "ruling": 28,
+      "how": "renamed"
+    }
+  ],
+  "variables": [
+    {
+      "old": "tpl_depth · TEMPLATED · season_need",
+      "new": null,
+      "now_in": "obsolete.json",
+      "how": "retired: no code builds its key and the engine never drew it"
+    },
+    {
+      "old": "tpl_share_coreline · pattern",
+      "new": null,
+      "now_in": "obsolete.json",
+      "how": "ruling 21: drawn nowhere"
+    },
+    {
+      "old": "REMEDY.defline",
+      "new": null,
+      "now_in": "obsolete.json",
+      "status": "written_no_page",
+      "why": "Written, and no code reads it. journeyData.js:127 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail."
+    },
+    {
+      "old": "image.library_tile",
+      "new": null,
+      "now_in": "obsolete.json",
+      "status": "image_unused",
+      "why": "No page of the new design picks a library tile by the element. Four of the 74 files are drawn as fixed pictures (g_hero_3, g_hero_8, g_hero_10 and t_water_6_w, on the next reading buttons and the reading catalogue), and each page lists them under fixed.images. The other 70 files are drawn by the older screens only."
+    },
+    {
+      "old": "GOD.keyword",
+      "new": null,
+      "now_in": "obsolete.json",
+      "status": "written_no_page",
+      "why": "Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1573 to 1576, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named."
+    },
+    {
+      "old": "CONDITION.remedy",
+      "new": null,
+      "now_in": "variables.json · keys",
+      "why": "ruling 15: the station field holds the id of the remedy a condition takes (Channel, Refill, none for Balanced) and steers a lookup. No code prints it: the remedy's name on a page is REMEDY.term, and the pairing lives in code (journeyData.js:124 APPROACH)"
+    }
+  ],
+  "variables_added_beside_a_1b_id": [
+    {
+      "beside": "CONDITION.term",
+      "added": "REMEDY.term",
+      "when": "the field draws Channel or Refill"
+    },
+    {
+      "beside": "CONDITION.defline",
+      "added": "REMEDY.defline",
+      "when": "the field draws the definition line of a remedy"
+    }
+  ],
+  "splits": [
+    {
+      "old": "tpl_almanac · TEMPLATED · head",
+      "new": [
+        "tpl_almanac · TEMPLATED · head.energy",
+        "tpl_almanac · TEMPLATED · head.lead"
+      ],
+      "parent_kept": false,
+      "why": "ruling 44"
+    },
+    {
+      "old": "tpl_almanac · TEMPLATED · land",
+      "new": [
+        "tpl_almanac · TEMPLATED · land",
+        "tpl_almanac · TEMPLATED · land.void",
+        "tpl_almanac · TEMPLATED · land.quiet"
+      ],
+      "parent_kept": true,
+      "why": "ruling 44: land.void and land.quiet have another key shape and no gate"
+    },
+    {
+      "old": "tpl_almanac · TEMPLATED · rule",
+      "new": [
+        "tpl_almanac · TEMPLATED · rule",
+        "tpl_almanac · TEMPLATED · rule.even"
+      ],
+      "parent_kept": true,
+      "why": "rulings 44 and 45: ten lines by function for grow and release, and one line for any energy held even"
+    },
+    {
+      "old": "tpl_depth · TEMPLATED · bond",
+      "new": [
+        "tpl_depth · TEMPLATED · bond",
+        "tpl_depth · TEMPLATED · bond.none_hard"
+      ],
+      "parent_kept": true,
+      "why": "ruling 44: bond.none_hard is a line written once, with no bond and no gates in its key"
+    },
+    {
+      "old": "tpl_stars · TEMPLATED · star_void",
+      "new": [
+        "tpl_stars · TEMPLATED · star_void",
+        "tpl_stars · TEMPLATED · star_void.own"
+      ],
+      "parent_kept": true,
+      "why": "ruling 44: star_void.own has no star kind in its key"
+    },
+    {
+      "old": "tpl_year · hex",
+      "new": [
+        "tpl_year · hex",
+        "tpl_year · hex.none"
+      ],
+      "parent_kept": true,
+      "why": "ruling 44: hex.none is one line for a reader with no birth hour"
+    },
+    {
+      "old": "metric.year_sign.figure",
+      "new": [
+        "metric.year_hexagram.reader",
+        "metric.year_hexagram.world"
+      ],
+      "parent_kept": false,
+      "why": "ruling 32"
+    }
+  ],
+  "folds": [
+    {
+      "old": "code.ChaptersViews.AGE_SPAN",
+      "new": "code.positions.GATES",
+      "why": "ruling 50: the age span of a chapter is a fourth form of code.positions.GATES"
+    },
+    {
+      "old": "code.AlmanacYearB2.function_line",
+      "new": "tpl_relation_row · pattern",
+      "why": "ruling 48, dispute 1 A3: the same sentence, {Element} is your {Function}"
+    }
+  ],
+  "axis_moves": [
+    {
+      "id": "tpl_almanac · TEMPLATED · rule",
+      "old": "FAMILY_PERIOD_POLE × 13",
+      "new": "FAMILY_DIRECTION × 10",
+      "why": "rulings 44 and 45: ten lines by function for grow and release, and one line for any energy held even"
+    },
+    {
+      "id": "code.almanacResolve.landing_clause",
+      "old": "EVENT_KIND × 6",
+      "new": "TEMPLATED × 1",
+      "why": "ruling 48: the verb is the variable code.chaptersResolve.LAND_VERB, so this id holds the sentence frame alone"
+    },
+    {
+      "id": "icon.ar",
+      "old": "POLE × 3",
+      "new": "DIRECTION × 2",
+      "why": "rulings 28 and 45: keep draws no arrow, so the set to draw is DIRECTION 2"
+    },
+    {
+      "id": "tpl_almanac · TEMPLATED · pillar",
+      "old": "LEAD_KIND × 12",
+      "new": "PILLAR_ECHO × 2",
+      "why": "ruling 45"
+    },
+    {
+      "id": "metric.lift.step",
+      "old": "PERIOD × 3",
+      "new": "TIME_SPAN × 5",
+      "why": "ruling 52"
+    },
+    {
+      "id": "metric.pair_ring.number",
+      "old": "PAIR_MEASURE × 7",
+      "new": "PAIR × 1",
+      "why": "ruling 46"
+    },
+    {
+      "id": "metric.pair_relation.tie",
+      "old": "TEMPLATED × 1",
+      "new": "PAIR × 1",
+      "why": "ruling 46"
+    },
+    {
+      "id": "metric.condition.band",
+      "old": "TEMPLATED × 1",
+      "new": "CHART × 1",
+      "why": "ruling 41"
+    },
+    {
+      "id": "metric.dm_strength.score",
+      "old": "TEMPLATED × 1",
+      "new": "CHART × 1",
+      "why": "ruling 41"
+    },
+    {
+      "id": "metric.intake_spend.percent",
+      "old": "TEMPLATED × 1",
+      "new": "CHART × 1",
+      "why": "ruling 41"
+    },
+    {
+      "id": "metric.star_count.number",
+      "old": "TEMPLATED × 1",
+      "new": "CHART × 1",
+      "why": "ruling 41: one count a chart"
+    },
+    {
+      "id": "metric.decade_strip.position",
+      "old": "TEMPLATED × 1",
+      "new": "CHART × 1",
+      "why": "ruling 41: one position a chart, on today's date"
+    },
+    {
+      "id": "metric.blueprint_figures.marks",
+      "old": "TEMPLATED × 1",
+      "new": "CHART × 1",
+      "why": "ruling 41: figures of the whole chart"
+    },
+    {
+      "id": "metric.season_month.state",
+      "old": "TEMPLATED × 1",
+      "new": "CHART × 1",
+      "why": "ruling 41: a fact of the chart's season asks, read against the month. My call, see judgement_calls"
+    },
+    {
+      "id": "metric.period_keywords.words",
+      "old": "TEMPLATED × 1",
+      "new": "PERIOD × 3",
+      "why": "my call: the words are of a day, a month or a year, so the axis is PERIOD 3 as for metric.loudness.level, not TEMPLATED"
+    }
+  ],
+  "metric_aliases": {
+    "code.AlmanacYearB2.function_line": "tpl_relation_row · pattern",
+    "FUNCTION_MEASURE": "metric.function_measure.level",
+    "fn.body.independence": "metric.function_measure.level",
+    "fn.body.competitiveness": "metric.function_measure.level",
+    "fn.body.solo_team": "metric.function_measure.level",
+    "fn.mind.intuition": "metric.function_measure.level",
+    "fn.mind.stability": "metric.function_measure.level",
+    "fn.mind.instinct_research": "metric.function_measure.level",
+    "fn.expression.warmth": "metric.function_measure.level",
+    "fn.expression.creativity": "metric.function_measure.level",
+    "fn.expression.reserved_expressive": "metric.function_measure.level",
+    "fn.action.ambition": "metric.function_measure.level",
+    "fn.action.discipline": "metric.function_measure.level",
+    "fn.action.focused_multitasking": "metric.function_measure.level",
+    "fn.order.leadership": "metric.function_measure.level",
+    "fn.order.responsibility": "metric.function_measure.level",
+    "fn.order.flexible_structured": "metric.function_measure.level",
+    "DAY_MEASURE": "metric.day_measure.level",
+    "day.drive": "metric.day_measure.level",
+    "day.mood": "metric.day_measure.level",
+    "day.stamina": "metric.day_measure.level",
+    "day.closeness": "metric.day_measure.level",
+    "day.mind": "metric.day_measure.level",
+    "PAIR_MEASURE": "metric.pair_measure.level",
+    "pair.chemistry": "metric.pair_measure.level",
+    "pair.comfort": "metric.pair_measure.level",
+    "pair.trust": "metric.pair_measure.level",
+    "pair.growth": "metric.pair_measure.level",
+    "pair.lasting": "metric.pair_measure.level",
+    "pair.gives": "metric.pair_measure.level",
+    "pair.leads": "metric.pair_measure.level",
+    "DOMAIN_MEASURE": "metric.domain_measure.level",
+    "domain.weight": "metric.domain_measure.level",
+    "domain.year": "metric.domain_measure.level",
+    "domain.effort": "metric.domain_measure.level",
+    "PAIR_RING": "metric.pair_ring.number",
+    "ring_number": "metric.pair_ring.number",
+    "ELEMENT_SHARE": "metric.element_share.percent",
+    "wheel_numbers": "metric.element_share.percent",
+    "VOLUME": "metric.volume.band",
+    "ROLE": "metric.role.pole",
+    "relation_mark": "metric.role.pole",
+    "CONDITION": "metric.condition.band",
+    "DM_STRENGTH": "metric.dm_strength.score",
+    "LIFT": "metric.lift.step",
+    "lift_arrows": "metric.lift.step",
+    "LOUDNESS": "metric.loudness.level",
+    "ripples": "metric.loudness.level",
+    "PARTS_OF_LIFE": "metric.parts_of_life.level",
+    "PERIOD_KEYWORDS": "metric.period_keywords.words",
+    "STAR_COUNT": "metric.star_count.number",
+    "DECADE_STRIP": "metric.decade_strip.position",
+    "bead_count": "metric.decade_strip.position",
+    "BLUEPRINT_FIGURES": "metric.blueprint_figures.marks",
+    "gates_figure": "metric.blueprint_figures.marks",
+    "YEAR_SIGN": "metric.year_hexagram.reader",
+    "land_map": "metric.year_hexagram.reader",
+    "BIRTH_CHART": "derived.birth_chart",
+    "code.ChaptersViews.AGE_SPAN": "code.positions.GATES"
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "report": {
+    "proposed variables": 88,
+    "axes": 135,
+    "variables": 358,
+    "keys": 14,
+    "pages": 135,
+    "fields": 1046,
+    "obsolete": 265,
+    "trace rows": 3359,
+    "by decision": {
+      "axis added": 5,
+      "axis edited": 4,
+      "normalised": 2,
+      "split": 7,
+      "variable added": 2,
+      "variable edited": 46,
+      "fold": 2,
+      "dormant": 9,
+      "retired": 3,
+      "to keys": 1,
+      "obsolete row edited": 1,
+      "page added": 1,
+      "tier changed": 8,
+      "obsolete page": 9
+    },
+    "bindings": {
+      "dormant bindings taken off a field": 6,
+      "bindings remapped by a split": 25,
+      "bindings remapped by a fold": 8,
+      "twin bindings joined on a field": 4,
+      "bindings added by a decision": 3,
+      "part joined into when": 122,
+      "catalogue or art pages with no singleton": 6
+    },
+    "pages by builder": {
+      "2P1": 45,
+      "2P2": 30,
+      "2P3": 36,
+      "2P4": 23,
+      "merge": 1
+    }
+  },
+  "log": [
+    {
+      "kind": "axis added",
+      "what": "CHART × 1 (ruling 41)"
+    },
+    {
+      "kind": "axis added",
+      "what": "PAIR × 1 (ruling 46)"
+    },
+    {
+      "kind": "axis added",
+      "what": "TIME_SPAN × 5 (ruling 52)"
+    },
+    {
+      "kind": "axis added",
+      "what": "PILLAR_ECHO × 2 (ruling 45)"
+    },
+    {
+      "kind": "axis added",
+      "what": "DOMAIN_STATE × 4 (ruling 47, from vars_needed_3.json · axes_needed)"
+    },
+    {
+      "kind": "axis edited",
+      "what": "JIAZI (ruling 37: the dates of ruling 24, corrected)"
+    },
+    {
+      "kind": "axis edited",
+      "what": "PERIOD (ruling 52)"
+    },
+    {
+      "kind": "axis edited",
+      "what": "BRANCH (ruling 31)"
+    },
+    {
+      "kind": "axis edited",
+      "what": "DIRECTION (rulings 28 and 45)"
+    },
+    {
+      "kind": "normalised",
+      "what": "derived.dm_name: a derived fact has 0 units"
+    },
+    {
+      "kind": "normalised",
+      "what": "derived.season_cell: a derived fact has 0 units"
+    },
+    {
+      "kind": "split",
+      "what": "tpl_almanac · TEMPLATED · head into 2 (ruling 44)"
+    },
+    {
+      "kind": "split",
+      "what": "tpl_almanac · TEMPLATED · land into 3 (ruling 44: land.void and land.quiet have another key shape and no gate)"
+    },
+    {
+      "kind": "split",
+      "what": "tpl_almanac · TEMPLATED · rule into 2 (rulings 44 and 45: ten lines by function for grow and release, and one line for any energy held even)"
+    },
+    {
+      "kind": "split",
+      "what": "tpl_depth · TEMPLATED · bond into 2 (ruling 44: bond.none_hard is a line written once, with no bond and no gates in its key)"
+    },
+    {
+      "kind": "split",
+      "what": "tpl_stars · TEMPLATED · star_void into 2 (ruling 44: star_void.own has no star kind in its key)"
+    },
+    {
+      "kind": "split",
+      "what": "tpl_year · hex into 2 (ruling 44: hex.none is one line for a reader with no birth hour)"
+    },
+    {
+      "kind": "split",
+      "what": "metric.year_sign.figure into 2 (ruling 32)"
+    },
+    {
+      "kind": "variable added",
+      "what": "code.depthResolve.STAR_GLOSS (ruling 51: the same kind of table as GLOSS, not in the base)"
+    },
+    {
+      "kind": "variable added",
+      "what": "code.journeyData.REL_HEAD_FALLBACK (ruling 51, dispute 1 A10)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "POSITION.term (ruling 33 (the case of ruling 21): built in code, the station key is an unread twin)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "POSITION.term_zh (ruling 33)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "POSITION.slot_zh (ruling 33)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "image.stem_seal (ruling 50)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.CodexScreen.ENTRIES (ruling 50: five written parts an entry)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.positions.GATES (rulings 48 and 50: the age span is a fourth form, every code home listed)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "STEM.archetype_name (rulings 39 and 48: code copies of station text)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "image.dot_sign (ruling 39)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "STEM.dm_claims (ruling 50)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "STEM.dm_mechanism (ruling 50)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "tpl_relation_row · pattern (rulings 21 and 48, dispute 1 A3: the lines the new design draws)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "tpl_type · circle (ruling 48, dispute 3 A4)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.MetricBars.stand_words (ruling 48)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.compatMetrics.TIE_WORD (ruling 48)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.almanacResolve.LIFT_WORD (ruling 48)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.archetypeSchema.ELEMENTS (ruling 48, disputes 1 A7 and 4 judgement 9)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.k2.K2_FUNCTIONS (ruling 48, dispute 4 judgement 9)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.positions.DOMAIN_TAXONOMY (ruling 48, dispute 4 judgement 9)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.yearSign.YEAR_ANIMAL (ruling 48, dispute 4 item 1.2)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.AlmanacViews.CUE (rulings 47 and 48)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.AlmanacViews.also_touched (ruling 48, dispute 3 B2)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.chaptersResolve.LAND_VERB (ruling 48, dispute 3 B2: the six landing verbs are one variable)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.almanacResolve.landing_clause (ruling 48: the verb is the variable code.chaptersResolve.LAND_VERB, so this id holds the sentence frame alone)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.DomainsViews.claim (ruling 48, dispute 2 D)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.JourneyStage.v5Next (ruling 48: its domains sentence is code.DomainsViews.claim and its stars line is code.depthResolve.stars_claim, so one sentence is left)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.MergedViews.pillOf (ruling 48)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "icon.ar (rulings 28 and 45: keep draws no arrow, so the set to draw is DIRECTION 2)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "tpl_almanac · TEMPLATED · pillar (ruling 45)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.lift.step (ruling 52)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.pair_ring.number (ruling 46)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.pair_relation.tie (ruling 46)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.condition.band (ruling 41)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.dm_strength.score (ruling 41)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.intake_spend.percent (ruling 41)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.star_count.number (ruling 41: one count a chart)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.decade_strip.position (ruling 41: one position a chart, on today's date)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.blueprint_figures.marks (ruling 41: figures of the whole chart)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.season_month.state (ruling 41: a fact of the chart's season asks, read against the month. My call, see judgement_calls)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.period_keywords.words (my call: the words are of a day, a month or a year, so the axis is PERIOD 3 as for metric.loudness.level, not TEMPLATED)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.period_landing.gates (ruling 49: bound to its plain family, nothing new is made for the calendar)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.period_mix.adds (ruling 49)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "metric.parts_of_life.level (ruling 47)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "MEASURES.day_ask (ruling 49)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "MEASURES.pair_ask (ruling 49)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.dailyGuidance.ELEMENT_HOURS (rulings 16 and 50)"
+    },
+    {
+      "kind": "variable edited",
+      "what": "code.ChartResonanceScreen.confNote (ruling 35: the three lines are forms of one line written once)"
+    },
+    {
+      "kind": "fold",
+      "what": "code.ChaptersViews.AGE_SPAN into code.positions.GATES (ruling 50: the age span of a chapter is a fourth form of code.positions.GATES)"
+    },
+    {
+      "kind": "fold",
+      "what": "code.AlmanacYearB2.function_line into tpl_relation_row · pattern (ruling 48, dispute 1 A3: the same sentence, {Element} is your {Function})"
+    },
+    {
+      "kind": "dormant",
+      "what": "GOD.adj_catalyst"
+    },
+    {
+      "kind": "dormant",
+      "what": "GOD.adj_friction"
+    },
+    {
+      "kind": "dormant",
+      "what": "ELEMENT_GOD.adj_chips"
+    },
+    {
+      "kind": "dormant",
+      "what": "code.depthResolve.GLOSS"
+    },
+    {
+      "kind": "dormant",
+      "what": "code.depthResolve.STAR_GLOSS"
+    },
+    {
+      "kind": "dormant",
+      "what": "code.journeyData.REL_HEAD_FALLBACK"
+    },
+    {
+      "kind": "dormant",
+      "what": "tpl_almanac · ENERGY · year"
+    },
+    {
+      "kind": "dormant",
+      "what": "tpl_depth · TEMPLATED · year_bond"
+    },
+    {
+      "kind": "dormant",
+      "what": "CONDITION.run_line"
+    },
+    {
+      "kind": "retired",
+      "what": "REMEDY.defline"
+    },
+    {
+      "kind": "retired",
+      "what": "image.library_tile"
+    },
+    {
+      "kind": "retired",
+      "what": "GOD.keyword"
+    },
+    {
+      "kind": "to keys",
+      "what": "CONDITION.remedy"
+    },
+    {
+      "kind": "obsolete row edited",
+      "what": "code.archetypeSource.STEM_CARD_DATA (dispute 2 A6)"
+    },
+    {
+      "kind": "page added",
+      "what": "almanac.year.zodiac.meetings (ruling 34): 2 fields lifted from almanac.year.zodiac.stars"
+    },
+    {
+      "kind": "tier changed",
+      "what": "BRANCH: part_only to to_home"
+    },
+    {
+      "kind": "tier changed",
+      "what": "DIRECTION: part_only to to_home"
+    },
+    {
+      "kind": "tier changed",
+      "what": "STRUCTURE_STATUS: part_only to to_home"
+    },
+    {
+      "kind": "tier changed",
+      "what": "BOND: part_only to to_home"
+    },
+    {
+      "kind": "tier changed",
+      "what": "SHOWN: part_only to to_home"
+    },
+    {
+      "kind": "tier changed",
+      "what": "YEAR_REACTION: part_only to to_home"
+    },
+    {
+      "kind": "tier changed",
+      "what": "EVENT_KIND: part_only to to_home"
+    },
+    {
+      "kind": "tier changed",
+      "what": "ANIMAL: part_only to to_home"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "legacy.manual"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "legacy.selfreport"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "legacy.energy.domains"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "almanac.year.fallback.page"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "almanac.year.fallback.yr-sec"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "almanac.year.fallback.yr-close"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "almanac.year.fallback.lock"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "almanac.year.fallback.behind"
+    },
+    {
+      "kind": "obsolete page",
+      "what": "almanac.year.old"
+    }
+  ]
+}

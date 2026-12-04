@@ -1,0 +1,320 @@
+{
+ "note": "Judgement calls for the owner. taken is the choice the map holds, other is the choice not taken. from says who made it. Collected from work/2/base/SUMMARY.md, the four disputes files and the merge.",
+ "calls": [
+  {
+   "t": "The Free portrait of a day and of a month (UX7 A)",
+   "taken": "FAMILY·ENERGY_STATE × 17 with two paragraphs, 34 units each, after the year's Free portrait",
+   "other": "another grain, for the owner to name",
+   "why": "The owner ruling gives no axis. This is the director's proposal (ruling 30) and nothing is written until the owner confirms it.",
+   "from": "base, ruling 30"
+  },
+  {
+   "t": "A line written again for each year sign",
+   "taken": "the axis is the chart class and the variable carries per JIAZI (FAMILY·ENERGY_STATE × 17, each year sign)",
+   "other": "a compound with the year sign (JIAZI·FAMILY·ENERGY_STATE × 1,020)",
+   "why": "A year sign is the calendar, not a chart archetype. One sign is due a year, so the count to plan is the need of one sign.",
+   "from": "base, ruling 26"
+  },
+  {
+   "t": "The structure of the Blueprint",
+   "taken": "STRUCTURE_STATE × 87, the states the engine met",
+   "other": "STRUCTURE × 11 with the status as a form of 3",
+   "why": "A breaker fixes the status, so the two do not multiply. The engine asks for 86 notes and all are written.",
+   "from": "base, ruling 27"
+  },
+  {
+   "t": "Condition and remedy",
+   "taken": "two axes, CONDITION × 3 and REMEDY × 2, with REMEDY.term beside CONDITION.term",
+   "other": "one CONDITION of 5",
+   "why": "The code has two classes (ruling 2). The station folder CONDITION holds both.",
+   "from": "base"
+  },
+  {
+   "t": "The side of an energy (grow or release)",
+   "taken": "a part of the axis: ELEMENT·GOD·DIRECTION × 100, and DIRECTION × 2 beside POLE × 3",
+   "other": "ELEMENT·GOD × 50 with two forms",
+   "why": "The side is a fact of the chart (喜忌), not a moment or a tier. Where nothing is written for an energy held even the set of two is named DIRECTION (ruling 28).",
+   "from": "base"
+  },
+  {
+   "t": "GOD.decade_lines",
+   "taken": "GOD·DOMAIN·PERIOD_SIDE × 60, written lived and ahead",
+   "other": "its parts kept apart (DOMAIN × 7, three a god, by PERIOD_SIDE × 2)",
+   "why": "One compound shows the 60 archetypes that each need a line.",
+   "from": "base, ruling F"
+  },
+  {
+   "t": "The energy of a period by function",
+   "taken": "FAMILY·ENERGY_STATE × 17",
+   "other": "19, as the station writes",
+   "why": "The engine never makes Mind or Order even. The two written cells are named as unreachable.",
+   "from": "base"
+  },
+  {
+   "t": "Day, month and year, tier, and the ten parts of the world's sign",
+   "taken": "forms of one variant",
+   "other": "axes multiplied into the count",
+   "why": "A form is a moment or a depth of the same archetype (ruling A).",
+   "from": "base"
+  },
+  {
+   "t": "The push lines",
+   "taken": "live variables with surface push and no page",
+   "other": "the obsolete list",
+   "why": "The push worker reads them. They are live content (ruling 53).",
+   "from": "base"
+  },
+  {
+   "t": "Which axes are a special family",
+   "taken": "every computed, calendar and pair axis, and a compound with such a part",
+   "other": "only the axes a ruling names",
+   "why": "The brief defines a special family by its home. ANIMAL, YEAR_REACTION and HEXAGRAM fit the definition though the rulings call them new only.",
+   "from": "base"
+  },
+  {
+   "t": "The tie of an energy to the Day Master",
+   "taken": "FAMILY × 5",
+   "other": "PAIR_RELATION × 5",
+   "why": "The five ties inside one chart are the five functions seen from the Day Master. PAIR_RELATION is kept for two Day Masters (ruling 40).",
+   "from": "2P1"
+  },
+  {
+   "t": "A measure of the whole chart",
+   "taken": "CHART × 1 with its outcomes named",
+   "other": "TEMPLATED × 1",
+   "why": "TEMPLATED is for text written once. A dial or a score has one value a reader and nothing to write (ruling 41). Seven metrics sit on it.",
+   "from": "2P1, ruling 41"
+  },
+  {
+   "t": "What the reader types or picks",
+   "taken": "a field, bound to a derived fact on NONE × 0",
+   "other": "left out of the map",
+   "why": "It is the source of the chart and it is on the page.",
+   "from": "2P1"
+  },
+  {
+   "t": "A set shown whole to every reader",
+   "taken": "a field with all_shown: true (9 fields)",
+   "other": "the fixed list of the page",
+   "why": "The variable then lists the page and its count shows in the map (ruling 42).",
+   "from": "2P1, 2P2"
+  },
+  {
+   "t": "Type as used on a field",
+   "taken": "a headline is text.teaser on a tile and text.reading on its page, and the three keywords are text.vocab though their home is a reading",
+   "other": "the type of the variable everywhere",
+   "why": "The shape allows a field its own type.",
+   "from": "2P1"
+  },
+  {
+   "t": "Singleton on reading pages",
+   "taken": "set wherever the reader's own identity is drawn",
+   "other": "set on catalogue and art pages only",
+   "why": "The dev bar can then use one rule (ruling 43).",
+   "from": "2P1, 2P2, 2P4"
+  },
+  {
+   "t": "A line that carries the page's own part of life (Read Career)",
+   "taken": "a text.template field with the slot named",
+   "other": "a fixed label with {domain}",
+   "why": "Ruling 53.",
+   "from": "2P2"
+  },
+  {
+   "t": "Slot words held in code (shareWords, WHEN, the Blueprint label frames)",
+   "taken": "TEMPLATED × 1 with the phrases as forms",
+   "other": "a computed axis for each",
+   "why": "They are small sets of phrases picked by a count or a tense, not classes of archetypes.",
+   "from": "2P2"
+  },
+  {
+   "t": "Planned measure lines with no slot built",
+   "taken": "MEASURES.domain_line and domain_ask are bound to two fields of guidance.domain.open. MEASURES.day_ask and pair_ask have no page",
+   "other": "all with no page",
+   "why": "A domain measure row has a place for the line. The day and pair pages have none (ruling 49).",
+   "from": "2P2, 2P3"
+  },
+  {
+   "t": "One page template, many blocks",
+   "taken": "the eight guidance.chapters templates share their blocks, each listing what the walk met",
+   "other": "one template a block",
+   "why": "The reader lays blocks into pages by the height of the screen.",
+   "from": "2P2"
+  },
+  {
+   "t": "The reader's own day returning or turned over",
+   "taken": "PILLAR_ECHO × 2",
+   "other": "LEAD_KIND × 12 with 2 units",
+   "why": "A count is what must be written (ruling 45).",
+   "from": "2P3, ruling 45"
+  },
+  {
+   "t": "The pair's number in the ring",
+   "taken": "PAIR × 1",
+   "other": "PAIR_MEASURE × 7",
+   "why": "One number a pair (ruling 46).",
+   "from": "2P3, ruling 46"
+  },
+  {
+   "t": "A picture or a dot picked by the element of a day, a month or a decade",
+   "taken": "its plain family, not a special family",
+   "other": "a special family, keyed by the calendar",
+   "why": "Nothing new must be made for the calendar (ruling 49). The same reason takes the special flag off three period metrics.",
+   "from": "2P3, ruling 49"
+  },
+  {
+   "t": "The other person of a pair",
+   "taken": "the same STEM × 10 variables as the reader's own, not singletons",
+   "other": "variables of their own",
+   "why": "The same ten seals and names (ruling 49).",
+   "from": "2P3"
+  },
+  {
+   "t": "The three seats of the compatibility door (Fuel, Bond, Mirror)",
+   "taken": "labels, with the stems that sit there a derived fact",
+   "other": "a class of 3",
+   "why": "No content is keyed by the seat.",
+   "from": "2P3"
+  },
+  {
+   "t": "The confidence line of the hour finder",
+   "taken": "TEMPLATED × 1 in three forms",
+   "other": "a computed axis of three",
+   "why": "The outcome is a fact of three answers, not of the chart (ruling 35).",
+   "from": "2P4"
+  },
+  {
+   "t": "The questions of the hour finder",
+   "taken": "a variable, TEMPLATED × 1 with 15 units, held in code",
+   "other": "labels",
+   "why": "A reader sees it and it is reading content in code (ruling 12).",
+   "from": "2P4"
+  },
+  {
+   "t": "A colour picked by the Day Master's element",
+   "taken": "recorded as derived.element_colour, ELEMENT × 5",
+   "other": "left out as a style token",
+   "why": "It is what changes with the chart on two art pages.",
+   "from": "2P4"
+  },
+  {
+   "t": "The name of a year",
+   "taken": "derived.year_name on JIAZI × 60",
+   "other": "two vocabularies joined on the field",
+   "why": "Sixty names can show.",
+   "from": "2P4"
+  },
+  {
+   "t": "The year's sign figure",
+   "taken": "two metrics: the reader's own on HEXAGRAM × 64 with six lines, the world's on WORLD_YEAR × 9",
+   "other": "one metric on JIAZI",
+   "why": "Two figures with two sources (ruling 32).",
+   "from": "2P4, ruling 32"
+  },
+  {
+   "t": "The meetings of a year",
+   "taken": "a page template of its own, almanac.year.zodiac.meetings, read from code",
+   "other": "two fields on the stars page",
+   "why": "It has its own part of the reader (ruling 34).",
+   "from": "2P4, ruling 34"
+  },
+  {
+   "t": "A unit family with two key shapes",
+   "taken": "two variables. Seven families are split: head, land, rule, bond, star_void, hex and the year sign figure",
+   "other": "one variable with the shapes in its notes",
+   "why": "One variable, one axis (ruling 44). The lines for a Void day, a quiet period, an even energy, no hard bond, the reader's own Empty Seat and no birth hour sit on TEMPLATED × 1, as lines written once.",
+   "from": "merge, ruling 44"
+  },
+  {
+   "t": "The lines for a Void day and a quiet period",
+   "taken": "two variables on TEMPLATED × 1",
+   "other": "one variable on a set of two",
+   "why": "Each is one line written once. The ruling names a set only for the two pillar days.",
+   "from": "merge"
+  },
+  {
+   "t": "The star day line (tpl_almanac · STAR · day)",
+   "taken": "STAR_DAY × 8 with 5 units",
+   "other": "a new set of the five stars that can lead a day",
+   "why": "Two of the three missing stars read nothing at all and only one reads another variable, so the case is not the one ruling 45 names.",
+   "from": "merge"
+  },
+  {
+   "t": "The advice line of a period",
+   "taken": "FAMILY·DIRECTION × 10, and one line for an even energy apart",
+   "other": "FAMILY·PERIOD_POLE × 13 with 11 units",
+   "why": "Ten lines are written by function and side, and one line serves every even energy (rulings 44 and 45).",
+   "from": "merge"
+  },
+  {
+   "t": "The grow and release arrows",
+   "taken": "DIRECTION × 2",
+   "other": "POLE × 3 with 2 units",
+   "why": "An energy held even draws no arrow (rulings 28 and 45).",
+   "from": "merge"
+  },
+  {
+   "t": "CONDITION.run_line, which no field draws",
+   "taken": "dormant",
+   "other": "the obsolete list, written with no page",
+   "why": "Its only reader is the older first reading, which the code keeps as the fallback of the ladder reading and which cannot mount today (ruling 51). The owner may prefer to retire it with the older reading.",
+   "from": "merge"
+  },
+  {
+   "t": "CONDITION.remedy",
+   "taken": "a key",
+   "other": "written with no page",
+   "why": "The field holds the id of the remedy a condition takes. No code prints it (ruling 15).",
+   "from": "merge"
+  },
+  {
+   "t": "REMEDY.defline and GOD.keyword",
+   "taken": "the obsolete list, written with no page",
+   "other": "live variables, as the base had them",
+   "why": "No code reads the Channel and Refill definition lines. The only reader of the ten god keywords is the older domains section of an energy, which no door opens. The base listed both as read.",
+   "from": "merge"
+  },
+  {
+   "t": "The library tiles",
+   "taken": "four fixed pictures. The variable image.library_tile is retired",
+   "other": "a variable on ELEMENT × 5 with a pool of 74 files",
+   "why": "No page of the new design picks a tile by the element.",
+   "from": "merge"
+  },
+  {
+   "t": "The keywords of a period",
+   "taken": "PERIOD × 3",
+   "other": "TEMPLATED × 1 or CHART × 1",
+   "why": "One set of words for a day, a month and a year, as the loudness of a period.",
+   "from": "merge"
+  },
+  {
+   "t": "The season slots of a month (metric.season_month.state)",
+   "taken": "CHART × 1",
+   "other": "PERIOD × 3",
+   "why": "The slots are the chart's season asks. Only the month page draws them.",
+   "from": "merge"
+  },
+  {
+   "t": "The landing clause of a period",
+   "taken": "a sentence frame on TEMPLATED × 1 with the six verbs as code.chaptersResolve.LAND_VERB",
+   "other": "one variable on EVENT_KIND × 6",
+   "why": "The six verbs are one set of words typed twice (ruling 48).",
+   "from": "merge"
+  },
+  {
+   "t": "CHART and PAIR as new axes",
+   "taken": "flagged NEW_AXIS in the tier to_home",
+   "other": "not flagged, as TEMPLATED",
+   "why": "Neither has a folder or a name in REA_01. Nothing is written for either: every variable on them is a metric.",
+   "from": "merge"
+  },
+  {
+   "t": "Units of a derived fact",
+   "taken": "0",
+   "other": "the count of the set it ranges over",
+   "why": "It is worked out and never written.",
+   "from": "merge"
+  }
+ ]
+}

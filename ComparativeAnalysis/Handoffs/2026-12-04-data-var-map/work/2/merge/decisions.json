@@ -1,0 +1,1404 @@
+{
+  "note": "Every judgement of the merge, hand-written. merge.py reads this file and nothing else by hand. Each entry carries the ruling number or the reason. Paths are under Elementum_App/src/.",
+  "axes_add": [
+    {
+      "after": "TEMPLATED",
+      "why": "ruling 41",
+      "axis": {
+        "id": "CHART",
+        "display": "CHART",
+        "name": "The whole chart",
+        "kind": "primitive",
+        "count": 1,
+        "members": [
+          "chart"
+        ],
+        "of": [],
+        "unreachable": null,
+        "basis": "命局: a measure or a fact of the whole chart has one value a reader (the condition, the strength score, what the chart takes in and spends). It is no class of archetypes. The classes are its outcomes, named on each metric.",
+        "count_source": "ruling 41. No constant: one chart a reader (store/chartContext.jsx). The outcomes are counted on each metric (CONDITION 3, the strength score 0 to 7)",
+        "station_folder": null,
+        "status": "live",
+        "flags": [
+          "NEW_AXIS"
+        ],
+        "flag_note": {
+          "NEW_AXIS": ""
+        },
+        "new_axis_check": {
+          "station_folder": null,
+          "rea01_line": null
+        },
+        "note": "Kept apart from TEMPLATED, which is for text written once for every reader. Nothing is written for CHART: every variable on it is a metric."
+      }
+    },
+    {
+      "after": "CHART",
+      "why": "ruling 46",
+      "axis": {
+        "id": "PAIR",
+        "display": "PAIR",
+        "name": "The pair of charts",
+        "kind": "pair",
+        "count": 1,
+        "members": [
+          "pair"
+        ],
+        "of": [],
+        "unreachable": null,
+        "basis": "合盘: one number or fact of two charts read together (the ring number, the tie of the two Day Masters). The mirror of CHART for a pair. Its outcomes are named on each metric.",
+        "count_source": "ruling 46. No constant: one pair at a time (engine/compatMetrics.js ringNumber:172, engine/compatibility.js computeCompatibility)",
+        "station_folder": null,
+        "status": "live",
+        "flags": [
+          "NEW_AXIS",
+          "SPECIAL_FAMILY"
+        ],
+        "flag_note": {
+          "NEW_AXIS": "",
+          "SPECIAL_FAMILY": "Its home is two charts at once (rulings 8 and 46)."
+        },
+        "new_axis_check": {
+          "station_folder": null,
+          "rea01_line": null
+        },
+        "note": "Nothing is written for PAIR: every variable on it is a metric."
+      }
+    },
+    {
+      "after": "PERIOD",
+      "why": "ruling 52",
+      "axis": {
+        "id": "TIME_SPAN",
+        "display": "TIME_SPAN",
+        "name": "Chapter, decade, year, month, day",
+        "kind": "calendar",
+        "count": 5,
+        "members": [
+          "chapter",
+          "decade",
+          "year",
+          "month",
+          "day"
+        ],
+        "of": [],
+        "unreachable": null,
+        "basis": "The five spans a pillar is set against the chart for: a gate's own pillar (a life chapter, 四柱), a decade (大运), a year (流年), a month (流月) and a day (流日). The lift of each is measured the same way.",
+        "count_source": "components/reading/chaptersResolve.js · liftOf at lines 63 (chapter), 85 (decade), 173 and 193 (year). components/dashboard/almanac/almanacResolve.js reads it for a day, a month and a year. PERIOD (day, month, year) is the Almanac's own set and is a part of this one",
+        "station_folder": null,
+        "status": "live",
+        "flags": [
+          "NEW_AXIS",
+          "SPECIAL_FAMILY"
+        ],
+        "flag_note": {
+          "NEW_AXIS": "",
+          "SPECIAL_FAMILY": "A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
+        },
+        "new_axis_check": {
+          "station_folder": null,
+          "rea01_line": null
+        }
+      }
+    },
+    {
+      "after": "LEAD_KIND",
+      "why": "ruling 45",
+      "axis": {
+        "id": "PILLAR_ECHO",
+        "display": "PILLAR_ECHO",
+        "name": "The reader's own day comes back",
+        "kind": "computed",
+        "count": 2,
+        "members": [
+          "return",
+          "turned"
+        ],
+        "member_names": {
+          "return": "伏吟, the day pillar returns",
+          "turned": "反吟, the day pillar turned over"
+        },
+        "of": [],
+        "unreachable": null,
+        "basis": "伏吟 and 反吟: a day whose pillar is the reader's own day pillar again, or its opposite in both stem and branch. Two of the twelve leads of a day, and the only two that read the pillar line.",
+        "count_source": "components/dashboard/almanac/almanacResolve.js · landing:96 reads pillar.return or pillar.turned. The station holds the two units (TEMPLATED/tpl_almanac.json). The other ten leads read other variables",
+        "station_folder": null,
+        "status": "live",
+        "flags": [
+          "NEW_AXIS",
+          "SPECIAL_FAMILY"
+        ],
+        "flag_note": {
+          "NEW_AXIS": "",
+          "SPECIAL_FAMILY": "Computed from a day against the chart."
+        },
+        "new_axis_check": {
+          "station_folder": null,
+          "rea01_line": null
+        }
+      }
+    }
+  ],
+  "axes_from_builders": [
+    {
+      "id": "DOMAIN_STATE",
+      "from": "vars_needed_3.json · axes_needed",
+      "after": "TURN_KIND_POLE",
+      "why": "ruling 47"
+    }
+  ],
+  "axis_edits": [
+    {
+      "id": "JIAZI",
+      "why": "ruling 37: the dates of ruling 24, corrected",
+      "flag_note": {
+        "SPECIAL_FAMILY": "A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+      }
+    },
+    {
+      "id": "PERIOD",
+      "why": "ruling 52",
+      "note": "A part of TIME_SPAN (chapter, decade, year, month, day), which the lift is measured over."
+    },
+    {
+      "id": "BRANCH",
+      "why": "ruling 31",
+      "note": "Keyed alone by the hour finder's twelve hours (code.ChartResonanceScreen.HOURS)."
+    },
+    {
+      "id": "DIRECTION",
+      "why": "rulings 28 and 45",
+      "note": "Keyed alone by the grow and release arrows (icon.ar) and by the advice line of a period (tpl_almanac · TEMPLATED · rule), where nothing is drawn or written for an energy held even."
+    }
+  ],
+  "var_edits": [
+    {
+      "id": "POSITION.term",
+      "why": "ruling 33 (the case of ruling 21): built in code, the station key is an unread twin",
+      "set": {
+        "source": {
+          "kind": "code",
+          "path": "content/positions.js",
+          "key": "positionTerm (line 47), called at components/reading/positionsResolve.js:59",
+          "twin": {
+            "kind": "station",
+            "path": "POSITION/*.json",
+            "key": "candidates.term"
+          }
+        }
+      },
+      "own_flags": {
+        "NOT_IN_STATION": "Built in code from the persona name of the god and the gate name. The station holds the same 70 names under POSITION · term and no code reads them. That key is the home the code must come to read (rulings 21 and 33)."
+      },
+      "notes_add": "Built in code: {persona} at the {gate} for a stem seat, {persona} inside the {gate} for a branch seat. Slots: GOD.persona_name and code.positions.GATES. The station twin is not obsolete."
+    },
+    {
+      "id": "POSITION.term_zh",
+      "why": "ruling 33",
+      "set": {
+        "source": {
+          "kind": "code",
+          "path": "content/positions.js",
+          "key": "positionZh (line 49), called at components/reading/positionsResolve.js:60",
+          "twin": {
+            "kind": "station",
+            "path": "POSITION/*.json",
+            "key": "candidates.term_zh"
+          }
+        }
+      },
+      "own_flags": {
+        "NOT_IN_STATION": "Built in code. The station key POSITION · term_zh holds the same names and no code reads it (rulings 21 and 33)."
+      },
+      "notes_add": "Built in code from the god and the seat. The station twin is not obsolete."
+    },
+    {
+      "id": "POSITION.slot_zh",
+      "why": "ruling 33",
+      "set": {
+        "source": {
+          "kind": "code",
+          "path": "content/positions.js",
+          "key": "SLOTS (line 37)",
+          "twin": {
+            "kind": "station",
+            "path": "POSITION/*.json",
+            "key": "candidates.slot_zh"
+          }
+        }
+      },
+      "own_flags": {
+        "NOT_IN_STATION": "Read from the code list SLOTS. The station key POSITION · slot_zh holds the same seven names and no code reads it (rulings 21 and 33)."
+      },
+      "notes_add": "Read from the code list SLOTS. The station twin is not obsolete."
+    },
+    {
+      "id": "image.stem_seal",
+      "why": "ruling 50",
+      "set": {
+        "name": "Stem seal"
+      },
+      "notes_add": "Drawn for any stem: the Day Master, the other person of a pair, and each stem the birth season asks for (components/journey/BlueprintFigures.jsx:147)."
+    },
+    {
+      "id": "code.CodexScreen.ENTRIES",
+      "why": "ruling 50: five written parts an entry",
+      "set": {
+        "forms": 5,
+        "units": 40,
+        "written": 40
+      },
+      "notes_add": "Five parts an entry: title, sign, definition and two paragraphs (components/dashboard/CodexScreen.jsx:29 to 127). The line In your chart is the variable code.CodexScreen.ref."
+    },
+    {
+      "id": "code.positions.GATES",
+      "why": "rulings 48 and 50: the age span is a fourth form, every code home listed",
+      "set": {
+        "forms": 4,
+        "units": 16,
+        "written": 16
+      },
+      "also": [
+        "components/journey/DepthViews.jsx:26 (the short chapter word)",
+        "components/journey/GuidanceHub.jsx:47 (the short chapter word)",
+        "components/journey/DepthViews.jsx:27 and 29 GATE_AGES, GATE_AGES_WORDED (the age span)",
+        "components/reading/domainsResolve.js:43 GATE_SPAN (the age span)",
+        "components/journey/ChaptersViews.jsx:211 AGE_SPAN (the age span)",
+        "components/reading/chaptersResolve.js:26 (the chapter name)",
+        "components/reading/depthResolve.js:34 (the chapter name)"
+      ],
+      "notes_add": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files."
+    },
+    {
+      "id": "STEM.archetype_name",
+      "why": "rulings 39 and 48: code copies of station text",
+      "also": [
+        "components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads)",
+        "components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads)"
+      ],
+      "notes_add": "Two code copies of the ten names exist. A name changed in the station does not reach the welcome screen or the upgrade welcome."
+    },
+    {
+      "id": "image.dot_sign",
+      "why": "ruling 39",
+      "also": [
+        "components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes)"
+      ],
+      "notes_add": "The wheel reads a copy of the five dots embedded in the stylesheet. If the dots are painted again the copy must be made again."
+    },
+    {
+      "id": "STEM.dm_claims",
+      "why": "ruling 50",
+      "also": [
+        "content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149)"
+      ],
+      "notes_add": "The Mentor reads a code copy of this text (DM_READING)."
+    },
+    {
+      "id": "STEM.dm_mechanism",
+      "why": "ruling 50",
+      "also": [
+        "content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149)"
+      ],
+      "notes_add": "The Mentor reads a code copy of this text (DM_READING)."
+    },
+    {
+      "id": "tpl_relation_row · pattern",
+      "why": "rulings 21 and 48, dispute 1 A3: the lines the new design draws",
+      "set": {
+        "source": {
+          "kind": "code",
+          "path": "components/journey/LadderViews.jsx",
+          "key": "line 125: {Element} is your {Function}.",
+          "twin": {
+            "kind": "station",
+            "path": "TEMPLATED/tpl_relation_row.json",
+            "key": "candidates.pattern"
+          }
+        }
+      },
+      "also": [
+        "components/journey/RunSequence.jsx:69",
+        "components/journey/EnergyJourney.jsx:252",
+        "components/journey/FunctionReading.jsx:37",
+        "components/journey/MergedViews.jsx:382",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216"
+      ],
+      "notes_add": "The sentence is typed in JSX in six files. The lines the base cited (JourneyStage.jsx:560 and 1198) are not drawn by the new design."
+    },
+    {
+      "id": "tpl_type · circle",
+      "why": "ruling 48, dispute 3 A4",
+      "also": [
+        "components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door)"
+      ],
+      "notes_add": "The cta form is also typed as a literal on the compatibility door, which does not read the station."
+    },
+    {
+      "id": "code.MetricBars.stand_words",
+      "why": "ruling 48",
+      "also": [
+        "components/dashboard/almanac/AlmanacDayB1.jsx:194 (stand)",
+        "components/dashboard/tabs/CompatB1.jsx:72 (stand, with WHERE for a thread)"
+      ],
+      "notes_add": "The same sentence pattern is typed in three files."
+    },
+    {
+      "id": "code.compatMetrics.TIE_WORD",
+      "why": "ruling 48",
+      "also": [
+        "engine/dayMetrics.js:65 (the same seven ties as verbs: binds, joins, clashes, punishes, harms, repeats, matches. The day facts read this one)"
+      ],
+      "notes_add": "The seven ties are typed in two tables."
+    },
+    {
+      "id": "code.almanacResolve.LIFT_WORD",
+      "why": "ruling 48",
+      "also": [
+        "components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters)"
+      ],
+      "notes_add": "The five words are typed in two files."
+    },
+    {
+      "id": "code.archetypeSchema.ELEMENTS",
+      "why": "ruling 48, disputes 1 A7 and 4 judgement 9",
+      "also": [
+        "components/journey/journeyData.js:28 EL_NAME (what the reading pages print)",
+        "engine/calculator.js:30 STEM_ELEM (what the Almanac reads)"
+      ],
+      "notes_add": "The five names are held in three tables."
+    },
+    {
+      "id": "code.k2.K2_FUNCTIONS",
+      "why": "ruling 48, dispute 4 judgement 9",
+      "also": [
+        "engine/almanac/index.js:37 FN_OF_FAMILY (what the Almanac reads)"
+      ],
+      "notes_add": "The five function names are held in two tables."
+    },
+    {
+      "id": "code.positions.DOMAIN_TAXONOMY",
+      "why": "ruling 48, dispute 4 judgement 9",
+      "also": [
+        "engine/almanac/index.js:29 DOMAINS (what the Almanac reads)"
+      ],
+      "notes_add": "The eight names are held in two tables."
+    },
+    {
+      "id": "code.yearSign.YEAR_ANIMAL",
+      "why": "ruling 48, dispute 4 item 1.2",
+      "also": [
+        "components/dashboard/almanac/AlmanacViews.jsx:299 (a second copy of the twelve names)"
+      ],
+      "notes_add": "The twelve names are held in two tables."
+    },
+    {
+      "id": "code.AlmanacViews.CUE",
+      "why": "rulings 47 and 48",
+      "also": [
+        "components/journey/DepthViews.jsx:218 (its own copy of Quiet, Open, Tested, Mixed, read by a domain page)"
+      ],
+      "notes_add": "The four words are typed in two files."
+    },
+    {
+      "id": "code.AlmanacViews.also_touched",
+      "why": "ruling 48, dispute 3 B2",
+      "also": [
+        "components/dashboard/almanac/AlmanacMonthB1.jsx:141",
+        "components/dashboard/almanac/AlmanacYearB2.jsx:315"
+      ],
+      "notes_add": "The frame Also touched and Quiet is typed in three files."
+    },
+    {
+      "id": "code.chaptersResolve.LAND_VERB",
+      "why": "ruling 48, dispute 3 B2: the six landing verbs are one variable",
+      "also": [
+        "components/dashboard/almanac/almanacResolve.js:32 VERB (the same six verbs in lower case, set into the landing clause)"
+      ],
+      "notes_add": "The six verbs are typed in two tables, one with a capital and one without."
+    },
+    {
+      "id": "code.almanacResolve.landing_clause",
+      "why": "ruling 48: the verb is the variable code.chaptersResolve.LAND_VERB, so this id holds the sentence frame alone",
+      "set": {
+        "axis": "TEMPLATED",
+        "count": 1,
+        "forms": 1,
+        "units": 1,
+        "written": 1,
+        "name": "Landing clause of a period (the sentence frame)",
+        "source": {
+          "kind": "code",
+          "path": "components/dashboard/almanac/almanacResolve.js",
+          "key": "landing · clause (line 86)"
+        }
+      },
+      "notes_set": "One sentence frame: {The day's} {ground element} {verb} the {seat element} in your {gate name}, which stands for {gate life}. Slots: the period, two element names (code.archetypeSchema.ELEMENTS), the verb (code.chaptersResolve.LAND_VERB), the gate name and the life of the gate (code.positions.GATES). Drawn by Workings for Advisor only (AlmanacViews.jsx:384)."
+    },
+    {
+      "id": "code.DomainsViews.claim",
+      "why": "ruling 48, dispute 2 D",
+      "also": [
+        "components/journey/DepthViews.jsx:117",
+        "components/journey/V5Views.jsx:164",
+        "components/journey/JourneyStage.jsx:596 (v5Next.domains)"
+      ],
+      "notes_add": "The sentence is typed in four files."
+    },
+    {
+      "id": "code.JourneyStage.v5Next",
+      "why": "ruling 48: its domains sentence is code.DomainsViews.claim and its stars line is code.depthResolve.stars_claim, so one sentence is left",
+      "set": {
+        "forms": 1,
+        "form_axis": null,
+        "units": 1,
+        "written": 1,
+        "name": "Next reading line for Life Chapters: You are in your {chapter}",
+        "source": {
+          "kind": "code",
+          "path": "components/journey/JourneyStage.jsx",
+          "key": "v5Next.chapters (line 597)"
+        }
+      },
+      "notes_set": "One sentence: You are in your {chapter}. Slot: the chapter name (code.positions.GATES). The other lines of v5Next are other variables: the domains line is code.DomainsViews.claim, the stars line code.depthResolve.stars_claim, the blueprint line the structure name."
+    },
+    {
+      "id": "code.MergedViews.pillOf",
+      "why": "ruling 48",
+      "also": [
+        "components/journey/WheelMotion.jsx:69 VERB (the same three words for the wheel)",
+        "components/journey/JourneyStage.jsx:515 to 518 (the result pill)"
+      ],
+      "notes_add": "The three words are typed in three files."
+    },
+    {
+      "id": "icon.ar",
+      "why": "rulings 28 and 45: keep draws no arrow, so the set to draw is DIRECTION 2",
+      "set": {
+        "axis": "DIRECTION",
+        "count": 2,
+        "units": 2
+      },
+      "notes_set": "Two arrows: grow draws ar-up, release ar-down. An energy held even draws no arrow, so the axis is DIRECTION and not POLE (rulings 28 and 45)."
+    },
+    {
+      "id": "tpl_almanac · TEMPLATED · pillar",
+      "why": "ruling 45",
+      "set": {
+        "axis": "PILLAR_ECHO",
+        "count": 2,
+        "units": 2
+      },
+      "notes_set": "The two pillar days: return (伏吟) and turned (反吟). The other ten leads of a day read other variables (land, mark, STAR · day)."
+    },
+    {
+      "id": "metric.lift.step",
+      "why": "ruling 52",
+      "set": {
+        "axis": "TIME_SPAN",
+        "count": 5,
+        "units": 5,
+        "name": "The lift of a span of time"
+      },
+      "notes_set": "One step a span: a chapter, a decade, a year, a month, a day. The lift of a pillar set against the chart (liftOf). Engine, calendar run: 5 of 5 steps met."
+    },
+    {
+      "id": "metric.pair_ring.number",
+      "why": "ruling 46",
+      "set": {
+        "axis": "PAIR",
+        "count": 1,
+        "units": 1
+      },
+      "notes_set": "One number a pair, worked from the five level measures (MMR-3 A, engine/compatMetrics.js ringNumber:172). Engine, main run: 17 of 21 values met, 54 to 86. The older table of 15 pairs stays as the fallback."
+    },
+    {
+      "id": "metric.pair_relation.tie",
+      "why": "ruling 46",
+      "set": {
+        "axis": "PAIR",
+        "count": 1,
+        "units": 1
+      }
+    },
+    {
+      "id": "metric.condition.band",
+      "why": "ruling 41",
+      "set": {
+        "axis": "CHART",
+        "count": 1
+      }
+    },
+    {
+      "id": "metric.dm_strength.score",
+      "why": "ruling 41",
+      "set": {
+        "axis": "CHART",
+        "count": 1
+      }
+    },
+    {
+      "id": "metric.intake_spend.percent",
+      "why": "ruling 41",
+      "set": {
+        "axis": "CHART",
+        "count": 1
+      }
+    },
+    {
+      "id": "metric.star_count.number",
+      "why": "ruling 41: one count a chart",
+      "set": {
+        "axis": "CHART",
+        "count": 1
+      }
+    },
+    {
+      "id": "metric.decade_strip.position",
+      "why": "ruling 41: one position a chart, on today's date",
+      "set": {
+        "axis": "CHART",
+        "count": 1
+      }
+    },
+    {
+      "id": "metric.blueprint_figures.marks",
+      "why": "ruling 41: figures of the whole chart",
+      "set": {
+        "axis": "CHART",
+        "count": 1
+      }
+    },
+    {
+      "id": "metric.season_month.state",
+      "why": "ruling 41: a fact of the chart's season asks, read against the month. My call, see judgement_calls",
+      "set": {
+        "axis": "CHART",
+        "count": 1
+      },
+      "drop_own_flags": [
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "id": "metric.period_keywords.words",
+      "why": "my call: the words are of a day, a month or a year, so the axis is PERIOD 3 as for metric.loudness.level, not TEMPLATED",
+      "set": {
+        "axis": "PERIOD",
+        "count": 3,
+        "units": 3
+      },
+      "notes_add": "One set of two or three words a period (a day, a month, a year)."
+    },
+    {
+      "id": "metric.period_landing.gates",
+      "why": "ruling 49: bound to its plain family, nothing new is made for the calendar",
+      "drop_own_flags": [
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "id": "metric.period_mix.adds",
+      "why": "ruling 49",
+      "drop_own_flags": [
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "id": "metric.parts_of_life.level",
+      "why": "ruling 47",
+      "notes_add": "The direction of a part of life is DOMAIN_STATE (quiet, open, tested, mixed). Its word is code.AlmanacViews.CUE."
+    },
+    {
+      "id": "MEASURES.day_ask",
+      "why": "ruling 49",
+      "notes_add": "No slot is built on the day condition pages. It has no page until one is."
+    },
+    {
+      "id": "MEASURES.pair_ask",
+      "why": "ruling 49",
+      "notes_add": "No slot is built on the pair measure pages. It has no page until one is."
+    },
+    {
+      "id": "code.dailyGuidance.ELEMENT_HOURS",
+      "why": "rulings 16 and 50",
+      "notes_add": "Sent to the Mentor as bestHours (components/dashboard/consultantPayload.js:106) and never drawn."
+    },
+    {
+      "id": "code.ChartResonanceScreen.confNote",
+      "why": "ruling 35: the three lines are forms of one line written once",
+      "drop_own_flags": [
+        "SPECIAL_FAMILY"
+      ],
+      "notes_add": "Three forms by how far the best hour leads the second (ruling 35)."
+    }
+  ],
+  "splits": [
+    {
+      "parent": "tpl_almanac · TEMPLATED · head",
+      "why": "ruling 44",
+      "drop_parent": true,
+      "children": [
+        {
+          "id": "tpl_almanac · TEMPLATED · head.energy",
+          "name": "Period headline, first half: the energy",
+          "axis": "FAMILY_PERIOD_POLE",
+          "count": 13,
+          "forms": 1,
+          "alternates": 1,
+          "units": 13,
+          "written": 13,
+          "written_unreachable": 2,
+          "key": "candidates.units[\"TEMPLATED tpl_almanac · head.energy.{function}.{grow|release|even}\"]",
+          "notes": "The first half of a period's headline (almanacResolve.js:49), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached."
+        },
+        {
+          "id": "tpl_almanac · TEMPLATED · head.lead",
+          "name": "Period headline, second half: what leads",
+          "axis": "PERIOD_LEAD",
+          "count": 37,
+          "forms": 1,
+          "alternates": 1,
+          "units": 36,
+          "written": 36,
+          "written_unreachable": 1,
+          "key": "candidates.units[\"TEMPLATED tpl_almanac · head.land.{kind}.{gate}\"], head.mark.{mark}, head.star.{star}, head.return, head.turned, head.void",
+          "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads."
+        }
+      ],
+      "rebind": [
+        {
+          "match": {
+            "axis": "FAMILY_PERIOD_POLE"
+          },
+          "to": [
+            {
+              "var": "tpl_almanac · TEMPLATED · head.energy"
+            }
+          ]
+        },
+        {
+          "match": {
+            "axis": "PERIOD_LEAD"
+          },
+          "to": [
+            {
+              "var": "tpl_almanac · TEMPLATED · head.lead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "tpl_almanac · TEMPLATED · land",
+      "why": "ruling 44: land.void and land.quiet have another key shape and no gate",
+      "parent_set": {
+        "units": 44,
+        "written": 44
+      },
+      "parent_notes": "Units 44, not 48: a repeat never leads a month, so 4 of the 48 landing lines do not exist. The lines for a Void day and a quiet period are variables of their own (ruling 44).",
+      "children": [
+        {
+          "id": "tpl_almanac · TEMPLATED · land.void",
+          "name": "Reading of a Void day",
+          "axis": "TEMPLATED",
+          "count": 1,
+          "forms": 1,
+          "alternates": 1,
+          "units": 1,
+          "written": 1,
+          "key": "candidates.units[\"TEMPLATED tpl_almanac · land.void\"]",
+          "notes": "One line, read when the day falls on the reader's Empty Seat (空亡). almanacResolve.js landing:82."
+        },
+        {
+          "id": "tpl_almanac · TEMPLATED · land.quiet",
+          "name": "Reading of a quiet period",
+          "axis": "TEMPLATED",
+          "count": 1,
+          "forms": 1,
+          "alternates": 1,
+          "units": 1,
+          "written": 1,
+          "key": "candidates.units[\"TEMPLATED tpl_almanac · land.quiet\"]",
+          "notes": "One line, read when nothing leads the day or the month. almanacResolve.js landing:82."
+        }
+      ],
+      "rebind": [
+        {
+          "match": {},
+          "to": [
+            {
+              "var": "tpl_almanac · TEMPLATED · land",
+              "when": "a landing leads the period"
+            },
+            {
+              "var": "tpl_almanac · TEMPLATED · land.void",
+              "when": "a Void day",
+              "if_when_has": "land.void"
+            },
+            {
+              "var": "tpl_almanac · TEMPLATED · land.quiet",
+              "when": "nothing leads the period",
+              "if_when_has": "land.quiet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "tpl_almanac · TEMPLATED · rule",
+      "why": "rulings 44 and 45: ten lines by function for grow and release, and one line for any energy held even",
+      "parent_set": {
+        "axis": "FAMILY_DIRECTION",
+        "count": 10,
+        "units": 10,
+        "written": 10
+      },
+      "parent_notes": "Ten lines: one a function for an energy to grow and one for an energy to release (almanacResolve.js ruleLine:73). The line for an energy held even is a variable of its own.",
+      "children": [
+        {
+          "id": "tpl_almanac · TEMPLATED · rule.even",
+          "name": "Advice line of a period whose energy is held even",
+          "axis": "TEMPLATED",
+          "count": 1,
+          "forms": 1,
+          "alternates": 1,
+          "units": 1,
+          "written": 1,
+          "key": "candidates.units[\"TEMPLATED tpl_almanac · rule.even\"]",
+          "notes": "One line for any energy the chart holds even, whatever its function."
+        }
+      ],
+      "rebind": [
+        {
+          "match": {},
+          "to": [
+            {
+              "var": "tpl_almanac · TEMPLATED · rule",
+              "when": "the period's energy is one to grow or to release"
+            },
+            {
+              "var": "tpl_almanac · TEMPLATED · rule.even",
+              "when": "the period's energy is held even"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "tpl_depth · TEMPLATED · bond",
+      "why": "ruling 44: bond.none_hard is a line written once, with no bond and no gates in its key",
+      "parent_set": {
+        "units": 97,
+        "written": 97
+      },
+      "parent_notes": "Units as counted: 97 met of 134 written. A bond that dates a change reads lived, coming or past by the reader's age. 37 base lines are never read because both their tense lines are written.",
+      "children": [
+        {
+          "id": "tpl_depth · TEMPLATED · bond.none_hard",
+          "name": "Blueprint line when no hard bond sits between the gates",
+          "axis": "TEMPLATED",
+          "count": 1,
+          "forms": 1,
+          "alternates": 1,
+          "units": 1,
+          "written": 1,
+          "key": "candidates.units[\"TEMPLATED tpl_depth · bond.none_hard\"]",
+          "notes": "One line, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:324)."
+        }
+      ],
+      "rebind": [
+        {
+          "match": {
+            "field": "No hard bond line"
+          },
+          "to": [
+            {
+              "var": "tpl_depth · TEMPLATED · bond.none_hard"
+            }
+          ]
+        },
+        {
+          "match": {},
+          "to": [
+            {
+              "var": "tpl_depth · TEMPLATED · bond"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "tpl_stars · TEMPLATED · star_void",
+      "why": "ruling 44: star_void.own has no star kind in its key",
+      "parent_set": {
+        "units": 4,
+        "written": 4
+      },
+      "parent_notes": "A note under a helping and under a testing star whose branch sits on the Empty Seat, each now and lived (depthResolve.js:109).",
+      "children": [
+        {
+          "id": "tpl_stars · TEMPLATED · star_void.own",
+          "name": "Empty Seat note on the Empty Seat's own card",
+          "axis": "TEMPLATED",
+          "count": 1,
+          "forms": 2,
+          "form_axis": "TENSE",
+          "alternates": 1,
+          "units": 2,
+          "written": 2,
+          "key": "candidates.units[\"TEMPLATED tpl_stars · star_void.own\"] and .own.lived",
+          "notes": "One note in two forms, now and lived, read on the card of the reader's own Empty Seat (depthResolve.js:141)."
+        }
+      ],
+      "rebind": [
+        {
+          "match": {},
+          "to": [
+            {
+              "var": "tpl_stars · TEMPLATED · star_void",
+              "when": "under a helping or a testing star that shares a place with the Empty Seat"
+            },
+            {
+              "var": "tpl_stars · TEMPLATED · star_void.own",
+              "when": "on the Empty Seat's own card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "tpl_year · hex",
+      "why": "ruling 44: hex.none is one line for a reader with no birth hour",
+      "parent_set": {
+        "units": 448,
+        "written": 448
+      },
+      "parent_notes": "A reading and six line readings for each of 64 hexagrams. main run: 384 of 384 hexagram lines met. The line for a reader with no birth hour is a variable of its own.",
+      "children": [
+        {
+          "id": "tpl_year · hex.none",
+          "name": "Own sign: the line for a reader with no birth hour",
+          "axis": "TEMPLATED",
+          "count": 1,
+          "forms": 1,
+          "alternates": 1,
+          "units": 1,
+          "written": 1,
+          "key": "candidates.units[\"hex.none\"]",
+          "notes": "One line. The reader's own sign needs the birth hour."
+        }
+      ],
+      "rebind": [
+        {
+          "match": {},
+          "to": [
+            {
+              "var": "tpl_year · hex"
+            },
+            {
+              "var": "tpl_year · hex.none",
+              "when": "the reader has no birth hour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "metric.year_sign.figure",
+      "why": "ruling 32",
+      "drop_parent": true,
+      "children": [
+        {
+          "id": "metric.year_hexagram.reader",
+          "type": "metric",
+          "name": "The reader's own sign of the year: a hexagram with one line marked",
+          "axis": "HEXAGRAM",
+          "count": 64,
+          "forms": 6,
+          "form_axis": "HEXAGRAM_LINE",
+          "alternates": 1,
+          "units": 384,
+          "written": 0,
+          "source": {
+            "kind": "engine",
+            "path": "engine/almanac/heluo.js",
+            "key": "yearHexagram"
+          },
+          "outcomes": {
+            "axis": "HEXAGRAM_LINE",
+            "count": 6,
+            "note": "one of six lines marked on one of 64 figures"
+          },
+          "aliases": [
+            "YEAR_SIGN",
+            "land_map"
+          ],
+          "notes": "Worked from the chart and the year. It needs the birth hour: a reader with none sees no figure. Engine: 384 of 384 figure and line cells met."
+        },
+        {
+          "id": "metric.year_hexagram.world",
+          "type": "metric",
+          "name": "The world's sign of the year: a hexagram",
+          "axis": "WORLD_YEAR",
+          "count": 9,
+          "forms": 1,
+          "alternates": 1,
+          "units": 9,
+          "written": 0,
+          "source": {
+            "kind": "code",
+            "path": "engine/almanac/yearReactions.js",
+            "key": "WORLD (line 94)"
+          },
+          "outcomes": {
+            "axis": "HEXAGRAM",
+            "count": 64
+          },
+          "notes": "Entered by hand for the nine years 2024 to 2032, the same for every reader. The table ends in 2032."
+        }
+      ],
+      "rebind": [
+        {
+          "match": {},
+          "to": [
+            {
+              "var": "metric.year_hexagram.reader",
+              "when": "the reader's own sign (needs the birth hour)"
+            },
+            {
+              "var": "metric.year_hexagram.world",
+              "when": "the world's sign"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vars_add": [
+    {
+      "after": "code.depthResolve.GLOSS",
+      "why": "ruling 51: the same kind of table as GLOSS, not in the base",
+      "var": {
+        "id": "code.depthResolve.STAR_GLOSS",
+        "type": "text.vocab",
+        "name": "Short gloss of a star, used in draft lines",
+        "axis": "STAR",
+        "count": 19,
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 19,
+        "written": 19,
+        "source": {
+          "kind": "code",
+          "path": "components/reading/depthResolve.js",
+          "key": "STAR_GLOSS (line 44)"
+        },
+        "own_flags": {
+          "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)."
+        },
+        "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173)."
+      }
+    },
+    {
+      "after": "tpl_cycle_line · relation_labels",
+      "why": "ruling 51, dispute 1 A10",
+      "var": {
+        "id": "code.journeyData.REL_HEAD_FALLBACK",
+        "type": "text.template",
+        "name": "Headline pattern of an energy, used where a pair has no headline",
+        "axis": "FAMILY",
+        "count": 5,
+        "forms": 1,
+        "form_axis": null,
+        "alternates": 1,
+        "units": 5,
+        "written": 5,
+        "source": {
+          "kind": "code",
+          "path": "components/journey/journeyData.js",
+          "key": "REL_HEAD_FALLBACK (line 948), read at line 972"
+        },
+        "own_flags": {
+          "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)."
+        },
+        "notes": "Five patterns, one a tie of the energy to the Day Master. Slots: the element name and the archetype name."
+      }
+    }
+  ],
+  "folds": [
+    {
+      "drop": "code.ChaptersViews.AGE_SPAN",
+      "keep": "code.positions.GATES",
+      "why": "ruling 50: the age span of a chapter is a fourth form of code.positions.GATES",
+      "when": "the age span of the chapter"
+    },
+    {
+      "drop": "code.AlmanacYearB2.function_line",
+      "keep": "tpl_relation_row · pattern",
+      "why": "ruling 48, dispute 1 A3: the same sentence, {Element} is your {Function}"
+    }
+  ],
+  "field_add_vars": [
+    {
+      "match": {
+        "var": "code.almanacResolve.landing_clause"
+      },
+      "add": [
+        {
+          "var": "code.chaptersResolve.LAND_VERB",
+          "when": "the verb of the landing kind"
+        }
+      ],
+      "why": "ruling 48: the verb left the clause's variable"
+    },
+    {
+      "match": {
+        "page": "guidance.hub",
+        "field": "Scene headline",
+        "var": "code.JourneyStage.v5Next"
+      },
+      "add": [
+        {
+          "var": "code.DomainsViews.claim",
+          "when": "Domains: which parts of life carry the most weight"
+        }
+      ],
+      "set_when": "Life Chapters: You are in your {chapter}",
+      "why": "ruling 48: the domains sentence is one variable"
+    }
+  ],
+  "dormant": [
+    {
+      "id": "GOD.adj_catalyst",
+      "waits_behind": "ELEMENT_GOD.adj_chips and ELEMENT_GOD.fn_reading: read only for a cell with no chips, and all 100 cells have a ledger",
+      "why": "ruling 51"
+    },
+    {
+      "id": "GOD.adj_friction",
+      "waits_behind": "ELEMENT_GOD.adj_chips and ELEMENT_GOD.fn_reading: read only for a cell with no chips, and all 100 cells have a ledger",
+      "why": "ruling 51"
+    },
+    {
+      "id": "ELEMENT_GOD.adj_chips",
+      "waits_behind": "ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step",
+      "why": "rulings 39 and 51"
+    },
+    {
+      "id": "code.depthResolve.GLOSS",
+      "waits_behind": "the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387)",
+      "why": "ruling 51"
+    },
+    {
+      "id": "code.depthResolve.STAR_GLOSS",
+      "waits_behind": "tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows",
+      "why": "ruling 51"
+    },
+    {
+      "id": "code.journeyData.REL_HEAD_FALLBACK",
+      "waits_behind": "ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both",
+      "why": "ruling 51"
+    },
+    {
+      "id": "tpl_almanac · ENERGY · year",
+      "waits_behind": "tpl_chapters · ENERGY · year: almanacResolve.js energyLine reads the Life Chapters unit of the same key first, and it is always written",
+      "why": "ruling 51"
+    },
+    {
+      "id": "tpl_depth · TEMPLATED · year_bond",
+      "waits_behind": "tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24",
+      "why": "ruling 51"
+    },
+    {
+      "id": "CONDITION.run_line",
+      "waits_behind": "the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart",
+      "why": "ruling 51, found by the merge: no field draws it"
+    }
+  ],
+  "retire": [
+    {
+      "id": "REMEDY.defline",
+      "status": "written_no_page",
+      "flags": [
+        "NO_DOOR"
+      ],
+      "why": "Written, and no code reads it. journeyData.js:127 DEFLINE holds the Channel and Refill lines, and its only readers (journeyData.js:273, JourneyStage.jsx:842) look up a condition, never a remedy. The base named the wordsheet as its reader. That page draws CONDITION.defline with CONDITION.appr_tail."
+    },
+    {
+      "id": "image.library_tile",
+      "status": "image_unused",
+      "flags": [],
+      "why": "No page of the new design picks a library tile by the element. Four of the 74 files are drawn as fixed pictures (g_hero_3, g_hero_8, g_hero_10 and t_water_6_w, on the next reading buttons and the reading catalogue), and each page lists them under fixed.images. The other 70 files are drawn by the older screens only.",
+      "fixed_family": {
+        "family": "Library tiles drawn as fixed pictures",
+        "path": "/concept-arts/library/{g_hero_3,g_hero_8,g_hero_10,t_water_6_w}.png",
+        "files": 4,
+        "note": "Fixed: it does not change with the chart. A page lists it under fixed.images."
+      }
+    },
+    {
+      "id": "GOD.keyword",
+      "status": "written_no_page",
+      "flags": [
+        "NO_DOOR"
+      ],
+      "why": "Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1573 to 1576, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named."
+    }
+  ],
+  "to_keys": [
+    {
+      "id": "CONDITION.remedy",
+      "why": "ruling 15: the station field holds the id of the remedy a condition takes (Channel, Refill, none for Balanced) and steers a lookup. No code prints it: the remedy's name on a page is REMEDY.term, and the pairing lives in code (journeyData.js:124 APPROACH)",
+      "steers": "which remedy a condition takes"
+    }
+  ],
+  "all_shown": [
+    {
+      "page": "firstrun.loading",
+      "field": "Five element signs, turning"
+    },
+    {
+      "page": "firstrun.step4a",
+      "field": "Hour window tile: element sign"
+    },
+    {
+      "page": "firstrun.welcome",
+      "field": "Day Master plate, one of ten in turn"
+    },
+    {
+      "page": "firstrun.welcome",
+      "field": "Day Master name under the plate"
+    },
+    {
+      "page": "guidance.blueprint.runs",
+      "field": "Share figure: element names"
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Where it lands board: part-of-life marks"
+    },
+    {
+      "page": "guidance.chapters.board",
+      "field": "Where it lands board: part-of-life names"
+    },
+    {
+      "page": "codex.hub",
+      "field": "Entry title and sign"
+    },
+    {
+      "page": "codex.entry",
+      "field": "Entry title and sign"
+    }
+  ],
+  "all_shown_why": "rulings 42 and 53: the whole set shows to every reader whatever the chart",
+  "field_flags_keep": [
+    {
+      "page": "compat.door",
+      "var": "tpl_type · circle",
+      "flag": "NOT_IN_STATION",
+      "note": "On this page the line is a literal in CompatB1.jsx:206, a code copy of the station's cta form (the case of ruling 21).",
+      "why": "dispute 3 A4"
+    }
+  ],
+  "new_pages": [
+    {
+      "id": "almanac.year.zodiac.meetings",
+      "after": "almanac.year.zodiac.stars",
+      "copy_from": "almanac.year.zodiac.stars",
+      "why": "ruling 34",
+      "set": {
+        "name": "The Almanac, year, the zodiac: meetings",
+        "tiers": [
+          "seeker",
+          "advisor"
+        ],
+        "from_code": true,
+        "reach": "__goto('app-year'), the second tile, then Next to the part The meetings. Drawn only in a year that repeats or opposes one of the reader's own pillars",
+        "signal_how": "route app-year. main.al.yc holds .alp-host and the back row ends \"· The zodiac\". The part guide reads The meetings.",
+        "note": "Not met in the walk: read from the component (AlmanacYearB2.jsx:256). A section for each meeting of the year with the reader's own pillars, four kinds (engine/almanac/yearSign.js:53 to 56), laid out as a star page. Seeker and Advisor read it. Free has no such page."
+      },
+      "lift_fields": [
+        "Meeting heading",
+        "Meeting paragraph"
+      ],
+      "copy_fields": [
+        "Back row: year name",
+        "Page count and minutes"
+      ],
+      "locked_for": null,
+      "fixed": {
+        "labels": [
+          "{Year name} · The zodiac",
+          "The meetings",
+          "Part {k} of {n}",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      }
+    }
+  ],
+  "normalise": {
+    "derived_units_zero": "A derived fact is worked out and never written, so its units and written are 0 whatever set it ranges over. Three proposed variables gave the count of the set as units (derived.dm_name, derived.season_cell).",
+    "part_into_when": "Builder 3 wrote which half of a slot a variable fills under the key part. The shape has when. The merge joins part into when.",
+    "flag_text_out_of_notes": "The builders wrote the flag reasons into each field note. The merge takes that tail off the note and writes flag_note on the field from the variable, so a note cannot go stale when a flag changes.",
+    "signal": "Every page signal is an object: route, screen, reader, selector, text, how. Builders 1 and 4 wrote a sentence, builder 2 a sentence with signal_parts, builder 3 an object. how keeps the builder's sentence whole. The other keys are read out of it by script, and text holds a string on the screen where no selector tells the page."
+  },
+  "shared_source_ok": [
+    {
+      "vars": [
+        "CONDITION.term",
+        "REMEDY.term"
+      ],
+      "why": "ruling 2: one station key in a folder that holds two axes. The files differ (three condition files, two remedy files)."
+    },
+    {
+      "vars": [
+        "metric.volume.band",
+        "metric.role.pole",
+        "metric.element_share.percent"
+      ],
+      "why": "three measures read from one engine call"
+    },
+    {
+      "vars": [
+        "metric.loudness.level",
+        "metric.parts_of_life.level"
+      ],
+      "why": "two measures read from one engine call (readPeriod)"
+    },
+    {
+      "vars": [
+        "MEASURES.day_line",
+        "MEASURES.pair_line",
+        "MEASURES.domain_line",
+        "MEASURES.day_ask",
+        "MEASURES.pair_ask",
+        "MEASURES.domain_ask"
+      ],
+      "why": "planned and not written: none has a station key yet (CBR-1 A)"
+    },
+    {
+      "vars": [
+        "tpl_almanac · ENERGY · day_portrait",
+        "tpl_almanac · ENERGY · month_portrait"
+      ],
+      "why": "planned and not written: none has a station key yet (UX7 A)"
+    }
+  ],
+  "ruling_45_tested": {
+    "note": "Ruling 45 was tested over every variable whose units are under count × forms × alternates. Changed: tpl_almanac · TEMPLATED · pillar (PILLAR_ECHO 2), icon.ar (DIRECTION 2), tpl_almanac · TEMPLATED · rule (FAMILY_DIRECTION 10, with rule.even apart). Kept, because the missing cells belong to no other variable: they are cells the engine cannot reach or cells with nothing to write, and each is named in the notes of its variable.",
+    "kept": [
+      {
+        "ids": [
+          "tpl_almanac · STAR · day"
+        ],
+        "axis": "STAR_DAY 8, units 5",
+        "why": "Two of the three missing stars (文昌, 红鸾) score under the lead line and read nothing. Only 空亡 reads another variable (land.void). No named set of five exists, so the axis stays and the judgement is listed for the owner."
+      },
+      {
+        "ids": [
+          "tpl_almanac · TEMPLATED · mark",
+          "tpl_almanac · TEMPLATED · head.lead"
+        ],
+        "axis": "MARK 5 units 4, PERIOD_LEAD 37 units 36",
+        "why": "a new decade never leads and a quiet period has no second half: cells that cannot occur"
+      },
+      {
+        "ids": [
+          "tpl_codex_tests · root",
+          "tpl_codex_tests · allies"
+        ],
+        "axis": "TEST_RESULT 3, units 2",
+        "why": "the third result does not apply to these two tests"
+      },
+      {
+        "ids": [
+          "tpl_domains · domain_unruled",
+          "tpl_domains · domain_unruled_headline",
+          "tpl_domains · domain_waiting",
+          "tpl_domains · domain_waiting_headline",
+          "tpl_year · title.domain",
+          "tpl_chapters · ENERGY · favours"
+        ],
+        "axis": "DOMAIN 8 or a compound of it",
+        "why": "parts of life that always have a seat, or that no god rules, read no line"
+      },
+      {
+        "ids": [
+          "tpl_stars · STAR · arriving",
+          "tpl_stars · STAR · line",
+          "tpl_year · star",
+          "tpl_year · lived.star",
+          "tpl_year · title.star",
+          "tpl_year · lived.title.star",
+          "tpl_stars · STAR · reading"
+        ],
+        "axis": "STAR 19 or STAR_GATE 68",
+        "why": "魁罡 never arrives, and a sparse override is written only where it differs"
+      },
+      {
+        "ids": [
+          "tpl_depth · TEMPLATED · rescue"
+        ],
+        "axis": "FAMILY 5, units 12 of 15",
+        "why": "Body never protects a structure"
+      },
+      {
+        "ids": [
+          "tpl_depth · TEMPLATED · year_bond"
+        ],
+        "axis": "EVENT_KIND_GATE 24, units 6",
+        "why": "dormant: a partial fallback under the Life Chapters landing line"
+      },
+      {
+        "ids": [
+          "code.AlmanacViews.CODEX_NOTE",
+          "code.CodexScreen.ref",
+          "code.yearReactions.REACTION_ID",
+          "code.BlueprintFigures.TIE_ZH"
+        ],
+        "axis": "CODEX_ENTRY 8, YEAR_REACTION 14, BOND 6",
+        "why": "members with no line of this kind (an entry no page names, the reaction with no classical name, bond kinds that share a sign)"
+      },
+      {
+        "ids": [
+          "CONDITION.reading",
+          "ELEMENT_PAIR.carry_yin",
+          "ELEMENT_PAIR.mechanism_yin",
+          "POSITION.domain_climb",
+          "tpl_chapters · ENERGY · chapter",
+          "tpl_year · lived.title.react"
+        ],
+        "axis": "as the base",
+        "why": "forms that some members do not hold, or a sparse override (ruling 4)"
+      }
+    ]
+  },
+  "signal_fix": {
+    "app.error": {
+      "text": "A small adjustment",
+      "why": "the builder gave no route and no selector. The eyebrow of the fallback is the only mark (components/ErrorBoundary.jsx:44)"
+    }
+  },
+  "per_due_next": {
+    "text": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "why": "ruling 37: the dates of ruling 24, corrected. Set on every variable that carries per JIAZI"
+  },
+  "obsolete_edits": [
+    {
+      "id": "code.archetypeSource.STEM_CARD_DATA",
+      "why_add": "A second field of the table also reaches the Mentor: identity.archetypeLabel (components/dashboard/consultantPayload.js:76), the polarity, element and archetype name in one string. It is joined from facts the map already holds, so no variable was added for it.",
+      "why": "dispute 2 A6"
+    }
+  ]
+}

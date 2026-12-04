@@ -1,1 +1,9 @@
 - 10:26 read brief, rulings 1-53, phase 2 spec, base summary/counts/remap, disputes 1-4
+- 10:36 inputs inspected by script. merge/decisions.json written (axes, edits, splits, folds, dormant, retire, all_shown)
+- 10:41 merge.py, merge/lib.py, validate.py written. First pass of the validator: PASS after the shared sources and the signal form were settled
+- 10:46 unused base variables checked against their readers in code: REMEDY.defline and image.library_tile retired, CONDITION.remedy to keys, CONDITION.run_line and GOD.keyword dormant
+- 10:46 merge/judgement_calls.json (45) and merge/found.json (44 rows) written. merge/write_docs.py makes FLAGS.md, FOUND_ON_THE_WAY.md, SUMMARY.md
+- 10:46 merge.py, validate.py, write_docs.py rerun: PASS
+- 10:48 GOD.keyword rechecked in code: its reader is the obsolete page legacy.energy.domains, so it went to the obsolete list (written_no_page, NO_DOOR), not dormant
+- 10:48 final run: merge.py stable on rerun, validate.py PASS, base/check_base.py still PASS (base untouched), documents written. Totals: 135 axes, 358 variables, 14 keys, 135 pages, 1,046 fields, 265 obsolete rows, 3,359 raw fields traced
+- DONE. To rerun: python3 merge.py && python3 validate.py && python3 merge/write_docs.py
