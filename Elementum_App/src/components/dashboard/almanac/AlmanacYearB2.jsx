@@ -29,7 +29,7 @@
 // other. A year whose words are not written falls back to the page before.
 // ===================================================================
 import React from 'react';
-import { useChart } from '../../../store/chartContext.jsx';
+import { useChart, isHourUnknown } from '../../../store/chartContext.jsx';
 import { useUpgrade } from '../UpgradeModal.jsx';
 import { isoDay, periodOf } from '../../../engine/almanac/index.js';
 import { STEM_ELEM } from '../../../engine/index.js';
@@ -85,7 +85,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
   const plan = React.useMemo(() => yearPlan(today, tier), [today, tier]);
   const item = plan.find((x) => x.which === which) || plan.find((x) => x.which === 'now');
   const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
-  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: !!birthData?.hourUnknown, lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
+  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
   const m = useModel('year', item.date);
   // the three years of the switch, named by the year's own element and animal (never the reader's)
   const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier, YEAR_ANIMAL]);

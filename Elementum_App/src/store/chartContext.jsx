@@ -8,7 +8,7 @@
 
 import { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
 import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow, setLegacyChapterTurn, setLegacyBirthInstant } from '../engine/index.js';
-import { ENG1, ENG5, ENG6 } from '../designPass.js';
+import { ENG1, ENG5, ENG6, ENG7 } from '../designPass.js';
 import { utcOffsetMinutesAt } from '../lib/birthZone.js';
 import { supabase } from '../infra/supabase.js';
 import { effectiveTier } from '../infra/entitlement.js';
@@ -105,7 +105,7 @@ setLegacyChapterTurn(!ENG5);
 // ENG6 with ENG3 and ENG4 (owner 2026-12-04): the birth instant is read once, in the birthplace's zone, on the
 // dev link's new version. Where it is off the cache key is unchanged, so elementum.life keeps its cached chart.
 setLegacyBirthInstant(!ENG6);
-const FLOW_MODE = `${ENG1 ? 'terms' : 'older'}${ENG5 ? '+birthday' : ''}${ENG6 ? '+instant' : ''}`;
+const FLOW_MODE = `${ENG1 ? 'terms' : 'older'}${ENG5 ? '+birthday' : ''}${ENG6 ? '+instant' : ''}${ENG7 ? '+window3' : ''}`;
 
 // Returns the chart to seed state with: the cached chart if its engine version
 // matches AND it was computed today; otherwise a fresh recompute from birthData
@@ -323,11 +323,16 @@ export function resolveHourForCalc(birthData) {
   if (birthData.hourWindow) return WINDOW_MIDPOINTS[birthData.hourWindow] ?? 12;
   return 12;
 }
-// True when no hour and no window was given ("I don't know"): the calculator
-// then scores three pillars and leaves the noon hour out (E3, owner 2026-10-22).
+// True when no exact hour was given: the calculator then scores three pillars
+// and leaves the hour out (E3, owner 2026-10-22). With ENG7 (owner A, 2026-12-04)
+// a window counts as no exact hour too: its midpoint sits on a 时辰 boundary, so
+// scoring it let the birthplace pick the pillar. Before ENG7 a window is scored
+// from its midpoint. The Almanac reads the same answer (isHourUnknown below).
 export function resolveHourUnknownForCalc(birthData) {
-  return birthData.hour == null && !birthData.hourWindow;
+  return birthData.hour == null && (ENG7 || !birthData.hourWindow);
 }
+// For pages that read hour landings from the chart: whether the hour pillar was scored.
+export const isHourUnknown = (birthData) => !!birthData && (!!birthData.hourUnknown || (ENG7 && birthData.hour == null && !!birthData.hourWindow));
 
 // ── LOCATION → longitude resolution ───────────────────────────────────────
 // DES_04 §7 Step 5 + §22: if the user picked a geocoded suggestion we get an

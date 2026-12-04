@@ -26,7 +26,7 @@
 // the day already has, and shows its mark alone where none fits.
 // ===================================================================
 import React from 'react';
-import { useChart } from '../../../store/chartContext.jsx';
+import { useChart, isHourUnknown } from '../../../store/chartContext.jsx';
 import { useUpgrade } from '../UpgradeModal.jsx';
 import { isoDay } from '../../../engine/almanac/index.js';
 import { dayMetrics } from '../../../engine/dayMetrics.js';
@@ -231,7 +231,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
   const dx = React.useMemo(() => {
     if (!chart) return null;
     const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
-    try { return dayMetrics(chart, { date, hourUnknown: !!birthData?.hourUnknown, birthDate: bd }); } catch (err) { console.warn('[almanac day]', err); return null; }
+    try { return dayMetrics(chart, { date, hourUnknown: isHourUnknown(birthData), birthDate: bd }); } catch (err) { console.warn('[almanac day]', err); return null; }
   }, [chart, birthData, date]);
   // a new page opens at its top
   React.useEffect(() => { let p = ref.current; while (p) { if (p.scrollTop) p.scrollTop = 0; p = p.parentElement; } }, [view, date]);

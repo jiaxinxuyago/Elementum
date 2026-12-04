@@ -109,6 +109,14 @@ export const ENG5_LIVE = false;
 // again, then delete the older reading (setLegacyBirthInstant in engine/calculator.js).
 export const ENG6_LIVE = false;
 
+// ENG7_LIVE — an approximate birth window ("morning") is read as three pillars, the same as "I have no idea"
+// (owner ENG7 A, 2026-12-04). Before, the window's midpoint was scored as a full hour pillar, and every midpoint
+// sits on a 时辰 boundary, so the birthplace's solar correction picked the pillar: 辰 in Beijing, 巳 in Shanghai,
+// while Your reading already showed the hour as unset. This changes the chart of a reader who gave a window, so
+// it is released as ENG6 is: off here means the dev link's new version only (ENG7 in designPass.js). Flip to true
+// only on the owner's word.
+export const ENG7_LIVE = false;
+
 // DOM7_LIVE — the five Blueprint and Domains composer fixes (owner DOM-7 A, 2026-12-01: "Fix all five, each with a test
 // chart, on the dev site first"): two seats in one gate read the lead seat's beat; a pairing the state already names as a
 // cure, or overrules, is not printed beside it; the season bridge is held where the season asks for the same element

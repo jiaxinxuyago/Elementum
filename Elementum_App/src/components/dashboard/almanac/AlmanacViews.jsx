@@ -10,7 +10,7 @@
 // ===================================================================
 
 import React from 'react';
-import { useChart } from '../../../store/chartContext.jsx';
+import { useChart, isHourUnknown } from '../../../store/chartContext.jsx';
 import { useUpgrade } from '../UpgradeModal.jsx';
 import { JOURNEY_DEFS } from '../../journey/journeyDefs.js';
 import { READING_ICONS } from '../../../icons/readingIcons.js';
@@ -254,7 +254,7 @@ function useModel(kind, date) {
   return React.useMemo(() => {
     if (!chart) return null;
     const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
-    try { return resolveAlmanac(chart, { kind, date, hourUnknown: !!birthData?.hourUnknown, birthDate: bd }); } catch (err) { console.warn('[almanac]', err); return null; }
+    try { return resolveAlmanac(chart, { kind, date, hourUnknown: isHourUnknown(birthData), birthDate: bd }); } catch (err) { console.warn('[almanac]', err); return null; }
   }, [chart, birthData, kind, date]);
 }
 
@@ -523,7 +523,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
   const plan = React.useMemo(() => yearPlan(today, tier), [today, tier]);
   const item = plan.find((x) => x.which === which) || plan.find((x) => x.which === 'now');
   const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
-  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: !!birthData?.hourUnknown, lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
+  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
   const m = useModel('year', item.date);
   // the three years of the switch, named by the year's own element and animal (never the reader's)
   const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier]);
@@ -607,7 +607,7 @@ function usePushSchedule() {
   React.useEffect(() => {
     if (!ALMANAC_PUSH || !chart || typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
     const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
-    try { syncPushSchedule(almanacPushCodes(chart, { hourUnknown: !!birthData?.hourUnknown, birthDate: bd })); } catch { /* reminders fall back to the daily line */ }
+    try { syncPushSchedule(almanacPushCodes(chart, { hourUnknown: isHourUnknown(birthData), birthDate: bd })); } catch { /* reminders fall back to the daily line */ }
   }, [chart, birthData]);
 }
 
