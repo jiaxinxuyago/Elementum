@@ -46,3 +46,9 @@ Worktree: scratchpad/wtG (main at 2c761e3). Notes and one-off scripts: this fold
 - 02:50 Slow engine test rerun with the lists in the source: 8 of 8, exit 0 (it now compares each of the four engine lists member for member). Old-name grep: only the handoff's own plan, backlog and phase log are left (history). Control build: with the dev copy of HEAD put back, all 335 production files are byte for byte the baseline. Dev copy restored, --check agrees.
 - 02:55 Found two more living tools that list station folders, outside Elementum_App/tools: ComparativeAnalysis/Prompts/lib.mjs (7 listings) and ComparativeAnalysis/Prompts/audit/pages.mjs (1). Both taught to skip *.template.json. zoneCorpus gives 2338 words before and after. Found on the way: node chart.mjs golden fails at HEAD too (poolDoors is not a function), not caused by this work. Dated one-off scripts under Handoffs/, Evaluations/ and Prompts/out/handoff/ also list station folders and were NOT edited (history). They stop with an error on a template.
   NEXT: final sequence once more, SUMMARY.md, final message.
+- 03:05 SUMMARY.md written. Final state of wtG: the ordered sequence passes (wrote 0, --check 914 agree), npm run check exit 0, the dev copy is the new one. Nothing committed. The renames are staged by git mv, everything else is unstaged.
+
+## State at hand-over
+- DONE: Part A, Part B points 1 to 7, Part C, all six gates, the proofs, SUMMARY.md, QUESTIONS.md.
+- NOT DONE: see "What is not done, or is weak" at the head of SUMMARY.md.
+- To pick up: nothing is in hand. To repeat the gates, from wtG/Elementum_App: node tools/build-data-var-map.mjs, node tools/build-template-twins.mjs, node tools/build-data-var-map.mjs (wrote 0), node tools/build-data-var-map.mjs --check, npm run check.
