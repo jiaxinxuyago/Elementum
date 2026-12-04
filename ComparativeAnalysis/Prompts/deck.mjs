@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './lib.mjs';
 const CAND = ROOT + 'ComparativeAnalysis/Prompts/out/handoff/2026-10-01-geng-golden-v07/fable-v07/';
-const ORIG = ROOT + 'ComparativeAnalysis/Handoffs/2026-10-01-geng-golden-v07/benchmark/';
+const ORIG = ROOT + 'ComparativeAnalysis/Evaluations/handoff-geng-golden-2026-10-01/benchmark/'; // moved from the handoff package 2026-12-04 (HK-11 e)
 const OUT = ROOT + 'ComparativeAnalysis/Evaluations/handoff-geng-golden-2026-10-01/owner-read/';
 const SEED = 20261001;
 let s = SEED; const rnd = () => { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; };
