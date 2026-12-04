@@ -60,7 +60,7 @@ run node tools/build-data-var-map.mjs
 grep -n 'courage\|"slot":"drive"' "$T"
 run node tools/build-data-var-map.mjs --check
 
-step "8. --check fails on a pointer changed by hand, and the tool writes it again"
+step "8. a pointer to a station key changed by hand: the template is behind the station, which is a warning and exit 0 (round 2), and the tool writes it again. A code pointer changed by hand fails: see proof_station_behind.sh"
 P="../Reading/Database/templates/by_axis/json/STEM/STEM.manifesto.template.json"
 sed -i 's#"file":"Reading/Database/templates/by_axis/json/STEM/jia.json"#"file":"Reading/Database/templates/by_axis/json/STEM/somewhere_else.json"#' "$P"
 TAIL=6 run node tools/build-data-var-map.mjs --check

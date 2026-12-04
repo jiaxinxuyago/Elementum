@@ -13,6 +13,7 @@ src={f:open(f).read() for f in files}
 n=0; bit=0; quiet=[]
 for c in sorted(sig):
     rx=re.compile(r'(?<![\w.-])'+re.escape(c)+r'(?![\w-])')
+    if not re.search(r'[-_\d]',c): continue   # a plain word (on, open, come) is in the prose of many files: left out
     hold=[f for f,s in src.items() if rx.search(s)]
     if len(hold)<2: continue
     for f in hold:
