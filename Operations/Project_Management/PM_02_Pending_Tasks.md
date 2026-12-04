@@ -269,6 +269,27 @@ Record: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md` (what was deleted and move
 | m | The three handoff folders that were in use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`) | | The design pass session moves them to `Memory/handoffs/` when its task ends. |
 | n | A citation that was already broken | | DES_15 and this file (STORE-3) cite `2026-10-22-capacitor-shell/STEPS.md`, which exists only on the branch `capacitor-shell`. |
 
+### CR-1 · The full QA sweep and code review of 2026-12-04: what was not fixed that day ⏳ BACKLOG
+Record: `Memory/handoffs/2026-12-04-qa-and-code-review/REVIEW.md` (the criteria, every finding with its evidence, what was fixed and what waits). Rows that need the owner are in `PM_04` §3: ENG6, ENG7, PAY-1, PAY-2, LLM-1, PUSH-1, DEV-ACCESS, APP-ANON, PERF-1. The rest is engineering work that changes no behavior and needs no ruling. In the order the review recommends:
+
+| # | Item | Review code |
+|---|---|---|
+| a | Make the boundary rule true: the lint rule lists 19 files and misses 76 deep imports. Replace the list with patterns, name the two sub-barrels (`engine/almanac`, `engine/depth`) in DEV_03 A1 | A-H2 |
+| b | The engine imports three content files (`compatContent.js`, `metrics.js`, `k2.js`). Move the numeric tables into the engine unchanged and leave the words in content | A-H1 |
+| c | Give the resolver layer a home. About 2,260 lines of pure logic (`*Resolve.js`, `journeyData.js`) live under `components/` and are imported by tools. Update DEV_02 and the app README, which still describe the April tree and do not account for `store/`, `lib/`, `services/`, `icons/`, `styles/` and the three flag files | assessment |
+| d | Retire finished switches: fold the nine release flags that are always true, delete the Legacy almanac pages and the dead arms. Flag by flag, with the sweeps | A-M7 |
+| e | Split `JourneyStage.jsx` (one function of 1,789 lines, touched by 40 of the last 184 commits) into views over one state hook, after (d). Memoize its resolvers on the way | A-M1, P-13 |
+| f | One home for each table and color: stem pinyin (4 copies), stem to element (4), the cycle maps (9), element hanzi (5), the palette declared three times, endpoints in four places | A-M2, A-M3, A-M4, S-12 |
+| g | The contract chunk has no runtime reader and no longer matches what the reading consumes (three live fields undeclared, three retired ones still listed). Delete it or wire a real check | A-M5, P-6 |
+| h | 228 exports with no importer outside their own file. Delete, or drop the `export` word | A-M11 |
+| i | Hand-run tools that no longer work: `export-screens-html.mjs`, `capture-replicas.mjs`, `tools/batchGenerate.js` (a dependency that is not installed) | A-M8 |
+| j | About 6.2 MB of images in `public/` that ship and that nothing reads (36 files, listed in the record) | P-8 |
+| k | Sentry is imported whole (419 KB, 175 KB of it never started). Import only what is used | P-3 |
+| l | Design tokens: three seal reds and three inks close to the token values, 148 off-scale corner radii. A visible change of a few units, so it goes through the design director | P-7 |
+| m | Smaller items: the two fixed back targets (Codex, chart resonance), the push time that ignores minutes and summer time, the layout-property transitions, the `ALMANAC_PUSH` variable missing from the push worker's config, the billing portal link that carries the same id as the Founding link (check it in Stripe before the button is wired) | C-L1, C-L2, P-15, S-13, S-14 |
+| n | Three cosmetic items on the unreleased design at 360 wide (the friends caption, the year card label), and the profile notice "Location not confirmed" beside a confirmed city. For the design pass session | QA |
+| o | The repository's Playwright (1.60.0) wants a Chromium build the cloud containers do not have, so the sweeps need a shim there. Pin one or the other | QA |
+
 ---
 
 ## Completed log

@@ -143,7 +143,9 @@ export default {
         // customer link is stored either way and customer.subscription.created
         // sets the plan from its price.
         const plan = planOf(session);
-        const fields = { stripe_customer_id: session.customer || null };
+        // The customer link is written only here and only when Stripe sends one:
+        // the subscription events find the row by it, so nothing may blank it.
+        const fields = session.customer ? { stripe_customer_id: session.customer } : {};
         if (plan) Object.assign(fields, { sub_tier: plan, sub_status: session.payment_status === 'paid' ? 'active' : 'trialing' });
         try {
           await grantEntitlement(env, userId, fields);
@@ -163,7 +165,10 @@ export default {
           return new Response('received (unknown product — logged)', { status: 200 });
         }
         try {
-          await grantEntitlement(env, userId, { ...product.fields(), stripe_customer_id: session.customer || null });
+          // No stripe_customer_id here: a one-time checkout carries no customer (or a
+          // new one), and writing it would cut a subscriber's row off from their
+          // renewal and cancellation events (review 2026-12-04, S1).
+          await grantEntitlement(env, userId, product.fields());
           console.log(`${product.name} granted: user=${userId} session=${session.id}`);
         } catch (err) {
           // 500 → Stripe retries with backoff; nothing is lost.

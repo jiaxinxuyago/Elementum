@@ -1,0 +1,144 @@
+# The full QA sweep and code review of 2026-12-04
+
+Asked by the owner on 2026-12-04: a full QA sweep for bugs of every severity, then a full code review against a professional standard, with fixers sent for the bugs. The purpose: keep the project clean while QA holds, and nothing should affect the app.
+
+Run by the housekeeping session (session_01YXTNNQz6xY3gk9hcikgD9t) at head 9a06878. Five agents did the reading and testing. Their scratch scripts did not go into the repository. This file is the record. What waits is in `PM_02` CR-1 and `PM_04` §3.
+
+## 1 · Result in one table
+
+Totals are added here when the fixes of the day have landed. Rows marked FIX in the tables below are with the fixers.
+
+## 2 · QA
+
+Guidance followed: `.claude/agents/qa-sweep.md` (the sweep playbook), `PM_01` §1 and §2 (the daily QA stack), `DEV_03` C7, `DEV_04`.
+
+| Check | Result |
+|---|---|
+| `npm run check` (lint and 22 engine and content checks) | pass |
+| `npm run build` | pass |
+| Route sweep, 29 routes at 3 phone sizes | pass, every flag at zero, no console message of any level |
+| Journey sweep, 17 steps | 17 of 17 |
+| Reading coverage, 1,203 charts | 0 failing lines in every section |
+| Domains sentence shape (R16) | pass, 4 of 1,800 pages |
+| Data variable map against the code | pass, 118 of 133 counts proven |
+| Engine fuzz by the correctness reviewer, 162,240 charts | 0 throws, 0 malformed charts |
+| Edge birth data in the built app (newborn, 1900, hour unknown, windows, no location) across 16 routes | no crash, no "undefined" or "NaN" on screen |
+
+What the sweeps do not see, the reviewers found by driving the built app with odd states (no chart, blocked files, a mocked purchase return). Those are in §3.
+
+Cosmetic items seen in the screenshots: the onboarding Back button wraps at 360 and 375 wide on step 7 (fixed), the "THEM" caption is cut on the friends page at 360 and the year card's "WEIGHS" label is cramped at 360 (both on the unreleased design, left for the design pass session), the reveal footnote is hard to read over the painting on small phones, the profile shows "Location not confirmed" beside a confirmed city under the test preset (not traced).
+
+The sweeps needed a shim in the cloud container: the repository's Playwright 1.60.0 asks for Chromium build 1223 and the container has 1243.
+
+## 3 · Code review
+
+### The criteria
+
+`Operations/Development/DEV_03_Code_Review_Standards.md` is the binding standard and was applied whole, to the code as it stands and not to a diff: §2 correctness (C1 to C7), §3 security and the money path (S1 to S7), §4 architecture (A1 to A10), §5 performance (P1 to P8), §6 consistency (K1 to K5). Every finding follows §7: a location, the criterion, a concrete failure, and whether it was reproduced.
+
+As the architect I added four tests that the standard implies and does not state:
+
+1. Does the code match the architecture the documents describe? Where they differ, which one is wrong?
+2. Is each guard that the standard calls "lint-backed" in fact enforced, or does a green check hide a gap?
+3. Do the golden tests cover the inputs real readers give (real longitudes, device time zones, the first hour of the day)?
+4. Can a hostile caller spend money, write data or unlock paid content? Each worker endpoint was read as an attacker would.
+
+### Verdict
+
+The core is sound. The engine is deterministic at 120°E, cycle-free and well tested. The content pipeline is generated and gated. No secret is in the repository. Entitlements have no client write path and the webhook checks its signature first. The app does not crash on any route with any edge birth data.
+
+The weak points are four. The engine's handling of the birth instant (time zone and midnight). The server side of the money path (the webhook's customer link, the Consultant's spend caps, an open push endpoint). States a normal test never reaches (no chart, a failed file, the purchase return in the same tab). And structure that has drifted from its documents (boundaries, dead release switches, a first load twice its budget).
+
+### Correctness (C)
+
+| Code | Sev | Finding | Where | State |
+|---|---|---|---|---|
+| C-H1 | High | Wrong Day Master when the solar time correction crosses midnight. Reproduced: 1995-04-30 00:00 Beijing gives 壬辰, should be 辛卯 | `engine/calculator.js:598-603` | `PM_04` ENG6 |
+| C-H2 | High | The poll after a Stripe return in the same tab never reads entitlements (it keeps the first render's function, where the user is null). A buyer stays locked until a reload | `App.jsx:349-375` | FIX-A1 |
+| C-H3 | High | Known: day pillar by device zone, birth clock read as UTC+8, the Western year in January on the live site | `calculator.js:598,620` | `PM_04` ENG3, ENG4, ENG1-LIVE (ruled A, not built) |
+| C-M1 | Medium | One lazy file that fails during the idle prefetch reloads the page forever (176 loads in 20 seconds) | `main.jsx:20-23` | FIX-A2 |
+| C-M2 | Medium | Back from step 5 then Continue replaces "no idea" or a time window with 09:00 | `App.jsx:516` | FIX-A3 |
+| C-M3 | Medium | A time window is scored from a midpoint that sits on a 时辰 boundary, so the city picks the hour pillar | `store/chartContext.jsx:309-321` | `PM_04` ENG7 |
+| C-M4 | Medium | With no chart, the reading routes and the reveal are blank, and the friend flow discards its input | `JourneyStage.jsx:445`, `App.jsx:590-602`, `CompatFriendFlow.jsx:52` | FIX-A4, FIX-B4 |
+| C-M5 | Medium | Signing in from the purchase sheet opens checkout before reading entitlements. A founder is offered the pass again | `UpgradeModal.jsx:139-155,388,448` | FIX-B3 |
+| C-M6 | Medium | The error card's button needs two taps. Opening the loading route with no birth data stores a broken chart that crashes the reading | `ErrorBoundary.jsx:29-32`, `LoadingScreen.jsx:77-89` | FIX-A5 |
+| C-M7 | Medium | A returning reader with a chart and no account has no way back in from Welcome | `App.jsx:391-403` | `PM_04` APP-ANON |
+| C-M8 | Medium | The day wheel offers 31 days in every month. 30 February is accepted and read as 2 March | `OnboardingSteps.jsx:128-131` | FIX-B1 |
+| C-L1 | Low | Codex always goes back to Guidance, chart resonance always to Profile | `App.jsx:654,729` | CR-1 m |
+| C-L2 | Low | The reminder time drops the minutes, is 30 minutes late in half-hour zones and shifts with summer time | `infra/push.js:33-36` | CR-1 m |
+| C-L3 | Low | `calculateBaziChart` reads the clock and two module switches, so it is not pure as C4 asks | `calculator.js:558-563,680,690` | with ENG3 |
+
+### Security and the money path (S)
+
+| Code | Sev | Finding | Where | State |
+|---|---|---|---|---|
+| S-1 | Critical | A one-time purchase blanked the subscriber's Stripe customer link, so a later cancellation never landed and the paid tier never ended | `workers/stripe-webhook/index.js:146,166` | Fixed in code. `PM_04` PAY-1 for the deploy |
+| S-2 | High | The Consultant's daily cap and monthly budget do not hold against parallel or aborted requests, and fail open | `workers/llm/index.js:95-167,241-247` | `PM_04` LLM-1 |
+| S-3 | High | The push subscribe endpoint is an open, unvalidated write and can be used to post to any address | `workers/push/index.js:192-240` | `PM_04` PUSH-1 |
+| S-4 | High | Subscription events have no ordering guard | `stripe-webhook/index.js:180-199` | `PM_04` PAY-2 |
+| S-5 | High | `window.__edgePreview`, a dev preview hook, was read in the product build | `journey/journeyData.js:814` | FIX-A6 |
+| S-6 | Medium | No currency check where products are routed by amount | `stripe-webhook/index.js:156` | `PM_04` PAY-2 |
+| S-7 | Medium | Delayed payment methods are never granted | `stripe-webhook/index.js:139-176` | `PM_04` PAY-2 |
+| S-8 | Medium | A Founding grant always writes tier Seeker and can lower an early founder | `stripe-webhook/index.js:80` | `PM_04` PAY-2 |
+| S-9 | Medium | The client trusts its stored tier when the entitlement read fails, so an offline free user can show paid pages (the Consultant stays gated by the server) | `store/chartContext.jsx:133-192` | CR-1, with APP-ANON |
+| S-10 | Medium | dev.elementum.life is public and unlocks every paid page | `deploy-dev.yml`, `DevBar.jsx:293` | `PM_04` DEV-ACCESS |
+| S-11 | Medium | The analytics endpoint is gated only by the Origin header and lists the dev site | `workers/analytics/index.js:14-38` | CR-1 f |
+| S-12 | Medium | Public addresses declared outside `site.config.json` (analytics, Sentry, a second copy of the push address, four tools) | `infra/analytics.js:16`, `infra/monitoring.js:13`, `public/push-sw.js:11` | CR-1 f |
+| S-13 | Medium | `ALMANAC_PUSH` is read by the push worker and missing from its config, so a deploy would clear it | `workers/push/index.js:36` | CR-1 m |
+| S-14 | Medium | The billing portal link ends in the same id as the Founding payment link. Not yet wired to a button | `infra/links.js:20,23` | CR-1 m |
+| S-15 | Low | The push worker folder holds a third file and its banner is out of date | `workers/push/` | CR-1 m |
+| S-16 | Low | The report key is not compared in constant time. The webhook logs a buyer's email. Two screens build the checkout address by hand | several | CR-1 m |
+
+Found to hold, with the line that enforces each: no client write to entitlements (RLS select-own only), signature before any write, the price tables on both sides agree, no secret in 6,909 tracked files, the report endpoint fails closed, CORS is an allow list, no birth data leaves the device beyond the owner-approved Consultant context, the dev gate folds to false in the product build.
+
+### Architecture (A)
+
+| Code | Sev | Finding | State |
+|---|---|---|---|
+| A-H1 | High | The engine imports content (`compatibility.js:14`, `dayMetrics.js:52`, `functionMetrics.js:17-18`). The step thresholds that set engine levels live in a content file, outside the engine guard | CR-1 b |
+| A-H2 | High | The boundary lint rule lists 19 files by name. 76 imports go past a barrel unseen | CR-1 a |
+| A-M1 | Medium | `JourneyStage.jsx` is one function of 1,789 lines with 23 states | CR-1 e |
+| A-M2 | Medium | Lookup tables redeclared: stem pinyin 4 times, stem to element 4, cycle maps 9, element hanzi 5 | CR-1 f |
+| A-M3 | Medium | The palette has three homes. 358 raw colors copy a token | CR-1 f |
+| A-M4 | Medium | Endpoints live in four places | CR-1 f |
+| A-M5 | Medium | The contract chunk has no runtime reader | CR-1 g |
+| A-M6 | Medium | Three orphan share files | FIX-B5 |
+| A-M7 | Medium | Superseded almanac pages and nine release flags that are always true | CR-1 d |
+| A-M8 | Medium | Three hand-run tools no longer work | CR-1 i |
+| A-M9 | Medium | Iteration tags in file names (V5, B1, B2, obsolete). Deliberate until the new design releases | CR-1 d |
+| A-M10 | Medium | Stale comments that contradict the code, in seven files | FIX-B6 |
+| A-M11 | Medium | 228 exports with no outside importer | CR-1 h |
+| A-L1 to L4 | Low | 38 files without a banner, six bare catch blocks in the merge tool, size budgets, small leftovers | CR-1 |
+
+Checked and clean: no import cycle, the contract imports nothing, no price declared twice in code, no pair of components 70% alike except the share overlay, no `require`, no `var`, no TypeScript, all `.ps1` files carry the BOM.
+
+The architect's assessment. The five-chunk model in DEV_02 is no longer what the code is. The real shape is engine, content, a resolver layer that lives unnamed inside `components/`, UI, infra, and a flags module everything depends on. Releases are done by keeping two or three generations of a screen side by side, which is where the name tags, the dead arms and most of `JourneyStage`'s weight come from. Three changes pay back most, in this order: make the boundary rule true and enforced (a, b, c), retire finished switches (d), then split `JourneyStage` (e). The first two change no behavior.
+
+## 4 · Fixed on 2026-12-04
+
+In progress when this version was written. The webhook fix (S-1) is in the code.
+
+## 5 · Performance and consistency (P)
+
+Measured on the build of head 9a06878, before gzip:
+
+| | Now | Baseline 2026-07-07 |
+|---|---|---|
+| Main chunk | 1,750.6 KB | 864 KB (flag at 1 MB) |
+| All script | 3,646 KB | 1,281 KB |
+| Script on first load | 3,088 KB | |
+| Stylesheet | 887.7 KB, 527 KB of it embedded paintings | |
+| Images that ship | 308 files, 61 MB | |
+
+| Code | Sev | Finding | State |
+|---|---|---|---|
+| P-1 | Medium | `content/year.js` (381 KB) and about 85 KB of unreleased design code sit in the main chunk and no reader can reach them | `PM_04` PERF-1 |
+| P-2 | Medium | 12 paintings embedded in `journey.css` as base64, in the render-blocking stylesheet | `PM_04` PERF-1 |
+| P-3 | Medium | Sentry imported whole, 419 KB | CR-1 k |
+| P-4 | Medium | The content chunk is preloaded, so the split defers nothing | `PM_04` PERF-1 |
+| P-5 | Medium | The Consultant worker reads every user's usage rows for the month on each message | with LLM-1 |
+| P-6 | Medium | The schema and the content disagree: three live fields undeclared, three retired fields listed, 17 word caps exceeded | CR-1 g |
+| P-7 | Medium | 344 colors that match no token (three seal reds, three inks), 148 off-scale radii | CR-1 l |
+| P-8 | Medium | 36 images, 6.2 MB, ship and are read by nothing: 11 backgrounds, 15 portraits `t_*_{3,4,5}_p.png`, 5 `fan_geng_*`, 3 `guide_*`, 2 `atmospheric-*` | CR-1 j |
+| P-9 | Low | The service worker's cache pattern missed `/art/`, so 13 images were never cached offline | FIX-A7 |
+| P-10 to P-17 | Low | Supabase client larger than used, a tool with a missing dependency, framer-motion for two files, resolvers not memoized in `JourneyStage` (0.7 ms a render), effects without dependency lists in `V5Reader`, small layout-property transitions, a prefetched screen no route reaches, duplicate inline icons | CR-1 |
