@@ -17,7 +17,7 @@
 
 import crypto from 'node:crypto'
 import ExcelJS from 'exceljs'
-import { TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, shownAs, displayRow } from './load.mjs'
+import { TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow } from './load.mjs'
 import { waitsLine } from './docs.mjs'
 
 export const XLSX_PATH = 'Reading/Database/REA_03_generation_schema.xlsx'
@@ -66,9 +66,22 @@ export function sheets(map) {
     for (const v of variables.filter((x) => x.flags.includes('NOT_IN_STATION'))) push('NOT_IN_STATION', '', 'variable', `${v.id} - ${shownAs(v, map)}`, display(v.axis), v.count, '', '', v.id, v.flag_note.NOT_IN_STATION, `${v.units} units in ${v.source.path || 'code'}`)
     for (const p of pages) for (const f of p.fields) for (const e of f.vars) if ((e.flags || []).includes('NOT_IN_STATION')) push('NOT_IN_STATION', '', 'field', displayRow(f.field, e, map), display(e.axis), e.count, p.id, f.field, e.var, (f.flag_note || {}).NOT_IN_STATION || '', '')
     for (const o of obsolete.filter((x) => (x.flags || []).includes('NO_DOOR'))) push('NO_DOOR', '', 'obsolete row', o.id, display(o.axis), o.count ?? '', '', '', o.id, o.why, `${o.units ?? ''} units, ${o.status}, lives in ${o.lives_in}`)
+    // The head of the list: one row a flag with its totals, each in its unit, the same numbers as REA_03 M2 and the dev bar.
+    // A field row is one binding, and a line written again each year sign is listed under its class and under the year sign,
+    // so a flag has more rows than fields and variables: its total row says how many fields and variables the rows are.
+    const rowsOf = (f, on) => rows.filter((r) => r[0] === f && r[2] === on).length
+    const fieldRows = Object.fromEntries(FLAGS.map((f) => [f, rowsOf(f, 'field')]))
+    const head = FLAGS.map((f) => {
+      const x = t.flags[f]
+      const said = []
+      if (x.fields != null) said.push(`The ${fieldRows[f]} field rows below, one a binding, are ${x.fields} ${x.fields === 1 ? 'field' : 'fields'}.`)
+      if (x.variables != null && rowsOf(f, 'variable') !== x.variables) said.push(`The ${rowsOf(f, 'variable')} variable rows are ${x.variables} variables: a line written again each year sign is listed under its class and under the year sign.`)
+      return [f, '', 'total', x.words, '', '', '', '', '', FLAG_UNIT_RULE, said.join(' ')]
+    })
+    rows.unshift(...head)
     list.push({
       name: 'Flags',
-      cols: [{ h: 'Flag', w: 18 }, { h: 'New axis tier', w: 14 }, { h: 'Sits on', w: 12 }, { h: '[UI Field] - [Var] - [AXIS] × [Count]', w: 70, wrap: true }, { h: 'Axis', w: 30 }, { h: 'Count', w: 8 }, { h: 'Page', w: 30 }, { h: 'UI field', w: 36, wrap: true }, { h: 'Variable', w: 38 }, { h: 'Why it is flagged', w: 80, wrap: true }, { h: 'What waits', w: 40, wrap: true }],
+      cols: [{ h: 'Flag', w: 18 }, { h: 'New axis tier', w: 14 }, { h: 'Sits on', w: 12 }, { h: `[UI Field] - [Var] - [AXIS] × [Count]. A field row is one binding: ${FLAGS.filter((f) => t.flags[f].fields != null).map((f) => `${f} ${fieldRows[f]} rows are ${t.flags[f].fields} fields`).join(', ')}`, w: 70, wrap: true }, { h: 'Axis', w: 30 }, { h: 'Count', w: 8 }, { h: 'Page', w: 30 }, { h: 'UI field', w: 36, wrap: true }, { h: 'Variable', w: 38 }, { h: 'Why it is flagged', w: 80, wrap: true }, { h: 'What waits', w: 40, wrap: true }],
       rows,
       flagCol: 1,
     })
@@ -87,7 +100,7 @@ export function sheets(map) {
     }
     list.push({
       name: 'Pages',
-      cols: [{ h: '[UI Field] - [Var] - [AXIS] × [Count]', w: 80, wrap: true }, { h: 'Area', w: 14 }, { h: 'Page', w: 30 }, { h: 'Page name', w: 40, wrap: true }, { h: 'Page kind', w: 11 }, { h: 'UI field', w: 36, wrap: true }, { h: 'Variable', w: 38 }, { h: 'Variable name', w: 40, wrap: true }, { h: 'Type', w: 14 }, { h: 'Axis', w: 28 }, { h: 'Count', w: 8 }, { h: 'To write', w: 9 }, { h: 'Each year sign', w: 10 }, { h: 'From tier', w: 10 }, { h: 'Locked for', w: 14 }, { h: 'Singleton', w: 10 }, { h: 'All shown', w: 10 }, { h: 'Flags', w: 30, wrap: true }, { h: 'When (a field that picks between variables)', w: 44, wrap: true }, { h: 'Units', w: 8 }, { h: 'Written', w: 8 }, { h: 'Status', w: 10 }, { h: 'Field note', w: 70, wrap: true }, { h: 'Selector', w: 40 }],
+      cols: [{ h: `[UI Field] - [Var] - [AXIS] × [Count]. One row a binding: ${t.bindings} rows are ${t.fields} fields`, w: 80, wrap: true }, { h: 'Area', w: 14 }, { h: 'Page', w: 30 }, { h: 'Page name', w: 40, wrap: true }, { h: 'Page kind', w: 11 }, { h: 'UI field', w: 36, wrap: true }, { h: 'Variable', w: 38 }, { h: 'Variable name', w: 40, wrap: true }, { h: 'Type', w: 14 }, { h: 'Axis', w: 28 }, { h: 'Count', w: 8 }, { h: 'To write', w: 9 }, { h: 'Each year sign', w: 10 }, { h: 'From tier', w: 10 }, { h: 'Locked for', w: 14 }, { h: 'Singleton', w: 10 }, { h: 'All shown', w: 10 }, { h: 'Flags', w: 30, wrap: true }, { h: 'When (a field that picks between variables)', w: 44, wrap: true }, { h: 'Units', w: 8 }, { h: 'Written', w: 8 }, { h: 'Status', w: 10 }, { h: 'Field note', w: 70, wrap: true }, { h: 'Selector', w: 40 }],
       rows,
       statusCol: 22,
       flagCol: 18,
@@ -211,10 +224,16 @@ export function sheets(map) {
     for (const k of TYPES) add('Fields by type', k, t.fields_by_type[k] || 0)
     add('Fields', 'singleton', t.singleton_fields)
     add('Fields', 'shown whole to every reader', t.all_shown_fields)
-    for (const [k, n] of Object.entries(t.flags_on_axes)) add('Flags on axes', k, n)
-    for (const [k, n] of Object.entries(t.flags_on_variables)) add('Flags on variables', k, n)
-    for (const [k, n] of Object.entries(t.flags_on_fields)) add('Flags on fields', k, n)
-    add('Flags on obsolete rows', 'NO_DOOR', t.no_door)
+    // One unit for each number, the same as REA_03 M2 and the dev bar (flagTotalsOf in load.mjs).
+    for (const f of FLAGS) {
+      const x = t.flags[f]
+      const g = `Flag ${f}`
+      if (x.axes != null) add(g, 'axes', x.axes, x.tiers ? NEW_AXIS_TIERS.map((k) => `${x.tiers[k]} ${TIER_WORD[k].replace(/^\d /, '')}`).join(', ') : '')
+      if (x.variables != null) add(g, 'variables', x.variables)
+      if (x.fields != null) add(g, 'fields', x.fields, FLAG_UNIT_RULE)
+      if (x.bindings != null) add(g, 'bindings of those fields', x.bindings, 'the sheet Flags lists one row a binding, and its first rows say how many fields its rows are')
+      if (x.rows != null) add(g, 'obsolete rows', x.rows)
+    }
     add('Obsolete rows', 'all', t.obsolete)
     for (const k of OBSOLETE_STATUS) add('Obsolete by status', k, t.obsolete_by_status[k] || 0)
     list.push({ name: 'Totals', cols: [{ h: 'Group', w: 34 }, { h: 'Item', w: 44 }, { h: 'Value', w: 14 }, { h: 'Note', w: 70, wrap: true }], rows, bands: true })

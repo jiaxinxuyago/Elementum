@@ -10,6 +10,14 @@
 //   node tools/qa-data-var-map.mjs            one line an axis it cannot prove, totals, exit 1 on a difference
 //   node tools/qa-data-var-map.mjs --all      also one line for every axis it proves
 //   node tools/qa-data-var-map.mjs --source <dir>   read a scratch copy of the source
+//   node tools/qa-data-var-map.mjs --rows     the recount prints every station variable, not only those that differ
+//   node tools/qa-data-var-map.mjs --write    also writes the recount to Reading/Database/datamap/_recount.json
+//
+// After the counts comes the recount (tools/datamap/recount.mjs): the lines the station holds for every
+// variable against `written`, the key families of the station no row of the map claims, the code lines
+// cited in the source that are past the end of their file, and a new axis that has station files of its own.
+// The recount only warns. It never changes the exit code, so a content session that writes lines
+// keeps `npm run check` green. The slow engine runs are a test of their own: tools/qa-data-var-map-engine.mjs.
 //
 // How a count is proven, the word in the second column:
 //   list     an exported list or table of the engine or the content, counted
@@ -27,6 +35,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadMap, MapError } from './datamap/load.mjs'
+import { recount, report, writeRecount } from './datamap/recount.mjs'
 
 import { ELEMENTS, PATTERNS, VARY_CARDINALITY } from '../src/contract/archetypeSchema.js'
 import { HS, EB, STEM_YIN, calculateBaziChart } from '../src/engine/calculator.js'
@@ -68,6 +77,8 @@ const SRC = path.resolve(__dirname, '../src')
 const PUBLIC = path.resolve(__dirname, '../public')
 const args = process.argv.slice(2)
 const ALL = args.includes('--all')
+const ROWS = args.includes('--rows')
+const WRITE = args.includes('--write')
 const sourceArg = args.indexOf('--source')
 
 // ---- helpers
@@ -220,11 +231,11 @@ const PROOFS = {
 
 // ---- why an axis has no proof here
 const NO_PROOF = {
-  FAMILY_ENERGY_STATE: 'the cells the engine can reach, under the product. Counted by the engine runs',
-  FAMILY_PERIOD_POLE: 'the cells the engine can reach, under the product. Counted by the engine runs',
-  STRUCTURE_STATE: 'the states the engine met over 337,129 charts. Counted by the engine runs',
-  YEAR_REACTION_FAMILY_STRENGTH: 'the cells the engine can reach, under the product. Counted by the engine runs',
-  PERIOD_LEAD: 'the leads the engine met. Counted by the engine runs',
+  FAMILY_ENERGY_STATE: 'the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine',
+  FAMILY_PERIOD_POLE: 'the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine',
+  STRUCTURE_STATE: 'the states the engine meets over 337,129 charts. Proven by the slow test, npm run datamap:engine',
+  YEAR_REACTION_FAMILY_STRENGTH: 'the cells the engine can reach, under the product. Proven by the slow test, npm run datamap:engine',
+  PERIOD_LEAD: 'the leads the engine meets. Proven by the slow test, npm run datamap:engine',
   DOMAIN_MEASURE: 'read from a function body in a .jsx file (JourneyStage.jsx domMeasure)',
   TIME_SPAN: 'the spans liftOf is called for, read from two resolvers',
   PART: 'no count of its own: the number of parts is on each variable',
@@ -307,3 +318,16 @@ if (wrong.length) {
   process.exit(1)
 }
 console.log(`✓ data variable map: ${proven.length} of ${map.axes.length} axis counts equal the code (${split}). Live axes: ${liveProven} of ${liveAll}. ${cannot.length} cannot be proven by this test.`)
+
+// ---- the recount: what the station holds against what the map counts. A warning, never a failure.
+try {
+  const r = recount(map)
+  console.log('')
+  for (const line of report(r, { all: ROWS })) console.log(line)
+  // The record is of the real source only: a run on a scratch copy never overwrites it.
+  if (WRITE && sourceArg < 0) console.log(`  wrote ${writeRecount(r)}`)
+  else if (WRITE) console.log('  not written: --write records the recount of the real source, not of a scratch copy')
+} catch (e) {
+  console.log('')
+  console.log(`The recount could not run and the check goes on: ${String((e && e.message) || e)}`)
+}

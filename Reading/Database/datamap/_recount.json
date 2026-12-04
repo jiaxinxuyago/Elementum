@@ -1,0 +1,2426 @@
+{
+  "note": "Written by Elementum_App/tools/qa-data-var-map.mjs --write. A record of one run, not kept up by any check: the plain check prints the same table and writes nothing. Never hand-edit.",
+  "source_hash": "08bf2cf3243eb80f109799cca6084d72140f1a88b4b62aa27dda4e43d4b7e546",
+  "totals": {
+    "station_variables": 205,
+    "counted": 197,
+    "agree": 197,
+    "differ": 0,
+    "unclaimed_families": 0,
+    "retired_sets_unclaimed": 7,
+    "cited_lines": 998,
+    "cited_lines_stale": 0,
+    "cited_files_missing": 2,
+    "new_axes_with_station_files": 0
+  },
+  "variables": [
+    {
+      "variable": "CONDITION.term",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "CONDITION.defline",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "CONDITION.fold_verdict",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "CONDITION.reading",
+      "status": "live",
+      "map_says": {
+        "written": 55,
+        "unreachable": 0,
+        "units": 55
+      },
+      "station_holds": 55,
+      "state": "agrees"
+    },
+    {
+      "variable": "CONDITION.run_line",
+      "status": "dormant",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "CONDITION.run_short",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "CONDITION.run_headline",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "CONDITION.appr_tail",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_GOD.adj_chips",
+      "status": "dormant",
+      "map_says": {
+        "written": 300,
+        "unreachable": 0,
+        "units": 300
+      },
+      "station_holds": 300,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_GOD.fn_reading",
+      "status": "live",
+      "map_says": {
+        "written": 1300,
+        "unreachable": 0,
+        "units": 1300
+      },
+      "station_holds": 1300,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_GOD.edge",
+      "status": "live",
+      "map_says": {
+        "written": 250,
+        "unreachable": 0,
+        "units": 250
+      },
+      "station_holds": 250,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.mechanism",
+      "status": "live",
+      "map_says": {
+        "written": 100,
+        "unreachable": 0,
+        "units": 100
+      },
+      "station_holds": 100,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.function",
+      "status": "live",
+      "map_says": {
+        "written": 175,
+        "unreachable": 0,
+        "units": 175
+      },
+      "station_holds": 175,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.cta_verdict",
+      "status": "live",
+      "map_says": {
+        "written": 25,
+        "unreachable": 0,
+        "units": 25
+      },
+      "station_holds": 25,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.carry",
+      "status": "live",
+      "map_says": {
+        "written": 230,
+        "unreachable": 100,
+        "units": 230
+      },
+      "station_holds": 330,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.carry_yin",
+      "status": "live",
+      "map_says": {
+        "written": 16,
+        "unreachable": 37,
+        "units": 16
+      },
+      "station_holds": 53,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.mechanism_yin",
+      "status": "live",
+      "map_says": {
+        "written": 46,
+        "unreachable": 0,
+        "units": 46
+      },
+      "station_holds": 46,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.head",
+      "status": "live",
+      "map_says": {
+        "written": 25,
+        "unreachable": 0,
+        "units": 25
+      },
+      "station_holds": 25,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.head_yin",
+      "status": "live",
+      "map_says": {
+        "written": 25,
+        "unreachable": 0,
+        "units": 25
+      },
+      "station_holds": 25,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.story",
+      "status": "live",
+      "map_says": {
+        "written": 25,
+        "unreachable": 0,
+        "units": 25
+      },
+      "station_holds": 25,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_PAIR.story_yin",
+      "status": "live",
+      "map_says": {
+        "written": 25,
+        "unreachable": 0,
+        "units": 25
+      },
+      "station_holds": 25,
+      "state": "agrees"
+    },
+    {
+      "variable": "FUNCTION_METRICS.bars",
+      "status": "live",
+      "map_says": {
+        "written": 50,
+        "unreachable": 0,
+        "units": 50
+      },
+      "station_holds": 50,
+      "state": "agrees"
+    },
+    {
+      "variable": "GOD.persona_name",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "GOD.adj_catalyst",
+      "status": "dormant",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "GOD.adj_friction",
+      "status": "dormant",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "GOD.decade_lines",
+      "status": "live",
+      "map_says": {
+        "written": 120,
+        "unreachable": 0,
+        "units": 120
+      },
+      "station_holds": 120,
+      "state": "agrees"
+    },
+    {
+      "variable": "POSITION.domains",
+      "status": "live",
+      "map_says": {
+        "written": 160,
+        "unreachable": 0,
+        "units": 160
+      },
+      "station_holds": 160,
+      "state": "agrees"
+    },
+    {
+      "variable": "POSITION.domain_climb",
+      "status": "live",
+      "map_says": {
+        "written": 620,
+        "unreachable": 0,
+        "units": 620
+      },
+      "station_holds": 620,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.archetype_name",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.manifesto",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.inscription",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.stem_keywords",
+      "status": "live",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.dm_claims",
+      "status": "live",
+      "map_says": {
+        "written": 20,
+        "unreachable": 0,
+        "units": 20
+      },
+      "station_holds": 20,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.dm_mechanism",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.gifts",
+      "status": "live",
+      "map_says": {
+        "written": 140,
+        "unreachable": 0,
+        "units": 140
+      },
+      "station_holds": 140,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.shadows",
+      "status": "live",
+      "map_says": {
+        "written": 140,
+        "unreachable": 0,
+        "units": 140
+      },
+      "station_holds": 140,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.yourNature_desc",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.dm_overview",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM.ladder",
+      "status": "live",
+      "map_says": {
+        "written": 63,
+        "unreachable": 0,
+        "units": 63
+      },
+      "station_holds": 63,
+      "state": "agrees"
+    },
+    {
+      "variable": "STEM_BAND.yourNature_desc",
+      "status": "live",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "TG_PATTERN.name_zh",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "TG_PATTERN.name_en",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "TG_PATTERN.fused_line",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "TG_PATTERN.domain_lines",
+      "status": "live",
+      "map_says": {
+        "written": 18,
+        "unreachable": 0,
+        "units": 18
+      },
+      "station_holds": 18,
+      "state": "agrees"
+    },
+    {
+      "variable": "REMEDY.term",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · ENERGY · day",
+      "status": "live",
+      "map_says": {
+        "written": 34,
+        "unreachable": 4,
+        "units": 34
+      },
+      "station_holds": 38,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · ENERGY · month",
+      "status": "live",
+      "map_says": {
+        "written": 34,
+        "unreachable": 4,
+        "units": 34
+      },
+      "station_holds": 38,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · ENERGY · year",
+      "status": "dormant",
+      "map_says": {
+        "written": 17,
+        "unreachable": 2,
+        "units": 17
+      },
+      "station_holds": 19,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · GOD · favours",
+      "status": "live",
+      "map_says": {
+        "written": 120,
+        "unreachable": 0,
+        "units": 120
+      },
+      "station_holds": 120,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · PUSH · clash",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · PUSH · mark",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · PUSH · punish",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · PUSH · return",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · PUSH · turned",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · STAR · day",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · echo",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · favours_land",
+      "status": "live",
+      "map_says": {
+        "written": 24,
+        "unreachable": 0,
+        "units": 24
+      },
+      "station_holds": 24,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · ground",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · head.energy",
+      "status": "live",
+      "map_says": {
+        "written": 13,
+        "unreachable": 2,
+        "units": 13
+      },
+      "station_holds": 15,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · head.lead",
+      "status": "live",
+      "map_says": {
+        "written": 36,
+        "unreachable": 1,
+        "units": 36
+      },
+      "station_holds": 37,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · land",
+      "status": "live",
+      "map_says": {
+        "written": 44,
+        "unreachable": 0,
+        "units": 44
+      },
+      "station_holds": 44,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · land.void",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · land.quiet",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · mark",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 1,
+        "units": 4
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · pillar",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · rule",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · TEMPLATED · rule.even",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · ENERGY · chapter",
+      "status": "live",
+      "map_says": {
+        "written": 110,
+        "unreachable": 0,
+        "units": 110
+      },
+      "station_holds": 110,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · ENERGY · chapter_domain",
+      "status": "live",
+      "map_says": {
+        "written": 80,
+        "unreachable": 0,
+        "units": 80
+      },
+      "station_holds": 80,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · ENERGY · chapter_manual",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · ENERGY · decade",
+      "status": "live",
+      "map_says": {
+        "written": 130,
+        "unreachable": 10,
+        "units": 130
+      },
+      "station_holds": 140,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · ENERGY · favours",
+      "status": "live",
+      "map_says": {
+        "written": 70,
+        "unreachable": 10,
+        "units": 70
+      },
+      "station_holds": 80,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · ENERGY · year",
+      "status": "live",
+      "map_says": {
+        "written": 68,
+        "unreachable": 8,
+        "units": 68
+      },
+      "station_holds": 76,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · TEMPLATED · land",
+      "status": "live",
+      "map_says": {
+        "written": 61,
+        "unreachable": 6,
+        "units": 61
+      },
+      "station_holds": 67,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_chapters · TEMPLATED · ground",
+      "status": "live",
+      "map_says": {
+        "written": 43,
+        "unreachable": 1,
+        "units": 43
+      },
+      "station_holds": 44,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_codex_tests · score",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_codex_tests · reason",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_codex_tests · season",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_codex_tests · root",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_codex_tests · allies",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_compat · pairs",
+      "status": "live",
+      "map_says": {
+        "written": 45,
+        "unreachable": 0,
+        "units": 45
+      },
+      "station_holds": 45,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_compat · teaser",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_cycle_line · relation_labels",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · GOD · missing",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · GOD · season_need",
+      "status": "live",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · GOD · seen",
+      "status": "live",
+      "map_says": {
+        "written": 20,
+        "unreachable": 0,
+        "units": 20
+      },
+      "station_holds": 20,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · GOD · year_domain",
+      "status": "live",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · SEASON · reading",
+      "status": "live",
+      "map_says": {
+        "written": 120,
+        "unreachable": 0,
+        "units": 120
+      },
+      "station_holds": 120,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · STRUCTURE · reading",
+      "status": "live",
+      "map_says": {
+        "written": 11,
+        "unreachable": 0,
+        "units": 11
+      },
+      "station_holds": 11,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · STRUCTURE · status",
+      "status": "live",
+      "map_says": {
+        "written": 86,
+        "unreachable": 30,
+        "units": 86
+      },
+      "station_holds": 116,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · bond",
+      "status": "live",
+      "map_says": {
+        "written": 97,
+        "unreachable": 37,
+        "units": 97
+      },
+      "station_holds": 134,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · bond.none_hard",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 1,
+        "units": 1
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · bridge",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 1,
+        "units": 1
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · rescue",
+      "status": "live",
+      "map_says": {
+        "written": 12,
+        "unreachable": 0,
+        "units": 12
+      },
+      "station_holds": 12,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · seat",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · seen",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · strongest",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · structure_rule",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TEMPLATED · year_bond",
+      "status": "dormant",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 6
+      },
+      "station_holds": 6,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_depth · TG_PATTERN · blueprint_line",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_domains · domain_gaps",
+      "status": "live",
+      "map_says": {
+        "written": 21,
+        "unreachable": 0,
+        "units": 21
+      },
+      "station_holds": 21,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_domains · domain_unruled",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_domains · domain_unruled_headline",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_domains · domain_waiting",
+      "status": "live",
+      "map_says": {
+        "written": 7,
+        "unreachable": 0,
+        "units": 7
+      },
+      "station_holds": 7,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_domains · domain_waiting_headline",
+      "status": "live",
+      "map_says": {
+        "written": 7,
+        "unreachable": 0,
+        "units": 7
+      },
+      "station_holds": 7,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_domains · domain_note",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 1,
+        "units": 9
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · naming_footnote",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · model_heading",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · model_close",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · element_heading",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · function_plain",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · function_short",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · nature_pair",
+      "status": "live",
+      "map_says": {
+        "written": 20,
+        "unreachable": 0,
+        "units": 20
+      },
+      "station_holds": 20,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · in_you",
+      "status": "live",
+      "map_says": {
+        "written": 25,
+        "unreachable": 0,
+        "units": 25
+      },
+      "station_holds": 25,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · notice",
+      "status": "live",
+      "map_says": {
+        "written": 15,
+        "unreachable": 0,
+        "units": 15
+      },
+      "station_holds": 15,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · try",
+      "status": "live",
+      "map_says": {
+        "written": 15,
+        "unreachable": 0,
+        "units": 15
+      },
+      "station_holds": 15,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · condition",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · mode_plain",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · need_phrase",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · circle_close",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · need_pattern",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · bridge",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_ladder · try_bridged",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_now_line · fn_clause",
+      "status": "live",
+      "map_says": {
+        "written": 12,
+        "unreachable": 0,
+        "units": 12
+      },
+      "station_holds": 12,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_now_line · core",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_now_line · volume_clause",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_rx_ribbon · pattern",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_rx_ribbon · clauses",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_stars · STAR · arriving",
+      "status": "live",
+      "map_says": {
+        "written": 54,
+        "unreachable": 0,
+        "units": 54
+      },
+      "station_holds": 54,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_stars · STAR · line",
+      "status": "live",
+      "map_says": {
+        "written": 37,
+        "unreachable": 0,
+        "units": 37
+      },
+      "station_holds": 37,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_stars · STAR · reading",
+      "status": "live",
+      "map_says": {
+        "written": 172,
+        "unreachable": 18,
+        "units": 172
+      },
+      "station_holds": 190,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_stars · TEMPLATED · star_void",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_stars · TEMPLATED · star_void.own",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_type · name",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_type · pattern",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_type · mode",
+      "status": "live",
+      "map_says": {
+        "written": 5,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": 5,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_type · needs",
+      "status": "live",
+      "map_says": {
+        "written": 7,
+        "unreachable": 0,
+        "units": 7
+      },
+      "station_holds": 7,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_type · circle",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · animal",
+      "status": "live",
+      "map_says": {
+        "written": 42,
+        "unreachable": 8,
+        "units": 25,
+        "signs": [
+          "丁未",
+          "丙午"
+        ]
+      },
+      "station_holds": 50,
+      "station_signs": [
+        "丁未",
+        "丙午"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · closing",
+      "status": "live",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 3,
+        "signs": [
+          "丁未",
+          "丙午"
+        ]
+      },
+      "station_holds": 6,
+      "station_signs": [
+        "丁未",
+        "丙午"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · domain",
+      "status": "live",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · feel",
+      "status": "live",
+      "map_says": {
+        "written": 34,
+        "unreachable": 4,
+        "units": 17,
+        "signs": [
+          "丁未",
+          "丙午"
+        ]
+      },
+      "station_holds": 38,
+      "station_signs": [
+        "丁未",
+        "丙午"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · hex",
+      "status": "live",
+      "map_says": {
+        "written": 448,
+        "unreachable": 0,
+        "units": 448
+      },
+      "station_holds": 448,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · hex.none",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · hexname",
+      "status": "live",
+      "map_says": {
+        "written": 64,
+        "unreachable": 0,
+        "units": 64
+      },
+      "station_holds": 64,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · land",
+      "status": "live",
+      "map_says": {
+        "written": 24,
+        "unreachable": 0,
+        "units": 24
+      },
+      "station_holds": 24,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.animal",
+      "status": "live",
+      "map_says": {
+        "written": 13,
+        "unreachable": 12,
+        "units": 25,
+        "signs": [
+          "乙巳"
+        ]
+      },
+      "station_holds": 25,
+      "station_signs": [
+        "乙巳"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.closing",
+      "status": "live",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 3,
+        "signs": [
+          "乙巳"
+        ]
+      },
+      "station_holds": 3,
+      "station_signs": [
+        "乙巳"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.domain",
+      "status": "live",
+      "map_says": {
+        "written": 30,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": 30,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.feel",
+      "status": "live",
+      "map_says": {
+        "written": 17,
+        "unreachable": 2,
+        "units": 17,
+        "signs": [
+          "乙巳"
+        ]
+      },
+      "station_holds": 19,
+      "station_signs": [
+        "乙巳"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.land",
+      "status": "live",
+      "map_says": {
+        "written": 24,
+        "unreachable": 0,
+        "units": 24
+      },
+      "station_holds": 24,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.lunar",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.makeup",
+      "status": "live",
+      "map_says": {
+        "written": 17,
+        "unreachable": 2,
+        "units": 17,
+        "signs": [
+          "乙巳"
+        ]
+      },
+      "station_holds": 19,
+      "station_signs": [
+        "乙巳"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.mantra",
+      "status": "live",
+      "map_says": {
+        "written": 17,
+        "unreachable": 2,
+        "units": 17,
+        "signs": [
+          "乙巳"
+        ]
+      },
+      "station_holds": 19,
+      "station_signs": [
+        "乙巳"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.meet",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.react",
+      "status": "live",
+      "map_says": {
+        "written": 42,
+        "unreachable": 2,
+        "units": 42
+      },
+      "station_holds": 44,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.seasons",
+      "status": "live",
+      "map_says": {
+        "written": 13,
+        "unreachable": 2,
+        "units": 13,
+        "signs": [
+          "乙巳"
+        ]
+      },
+      "station_holds": 15,
+      "station_signs": [
+        "乙巳"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.star",
+      "status": "live",
+      "map_says": {
+        "written": 18,
+        "unreachable": 1,
+        "units": 18
+      },
+      "station_holds": 19,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.feel",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.mantra",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.meet",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.react",
+      "status": "live",
+      "map_says": {
+        "written": 11,
+        "unreachable": 0,
+        "units": 11
+      },
+      "station_holds": 11,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.seasons",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.star",
+      "status": "live",
+      "map_says": {
+        "written": 8,
+        "unreachable": 1,
+        "units": 8
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.turn",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.title.world",
+      "status": "live",
+      "map_says": {
+        "written": 6,
+        "unreachable": 0,
+        "units": 6
+      },
+      "station_holds": 6,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.turn",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.world",
+      "status": "partial",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 90
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lived.worldname",
+      "status": "partial",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · lunar",
+      "status": "live",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 2
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · makeup",
+      "status": "live",
+      "map_says": {
+        "written": 34,
+        "unreachable": 4,
+        "units": 17,
+        "signs": [
+          "丁未",
+          "丙午"
+        ]
+      },
+      "station_holds": 38,
+      "station_signs": [
+        "丁未",
+        "丙午"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · mantra",
+      "status": "live",
+      "map_says": {
+        "written": 34,
+        "unreachable": 4,
+        "units": 17,
+        "signs": [
+          "丁未",
+          "丙午"
+        ]
+      },
+      "station_holds": 38,
+      "station_signs": [
+        "丁未",
+        "丙午"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · meet",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · react",
+      "status": "live",
+      "map_says": {
+        "written": 42,
+        "unreachable": 2,
+        "units": 42
+      },
+      "station_holds": 44,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · seasons",
+      "status": "live",
+      "map_says": {
+        "written": 26,
+        "unreachable": 4,
+        "units": 13,
+        "signs": [
+          "丁未",
+          "丙午"
+        ]
+      },
+      "station_holds": 30,
+      "station_signs": [
+        "丁未",
+        "丙午"
+      ],
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · star",
+      "status": "live",
+      "map_says": {
+        "written": 18,
+        "unreachable": 1,
+        "units": 18
+      },
+      "station_holds": 19,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · tease",
+      "status": "partial",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 120
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.animal",
+      "status": "partial",
+      "map_says": {
+        "written": 3,
+        "unreachable": 0,
+        "units": 60
+      },
+      "station_holds": 3,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.domain",
+      "status": "live",
+      "map_says": {
+        "written": 7,
+        "unreachable": 1,
+        "units": 7
+      },
+      "station_holds": 8,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.feel",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.hex",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.hexline",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.land",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.makeup",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.mantra",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.meet",
+      "status": "live",
+      "map_says": {
+        "written": 4,
+        "unreachable": 0,
+        "units": 4
+      },
+      "station_holds": 4,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.react",
+      "status": "live",
+      "map_says": {
+        "written": 22,
+        "unreachable": 0,
+        "units": 22
+      },
+      "station_holds": 22,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.seasons",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.star",
+      "status": "live",
+      "map_says": {
+        "written": 18,
+        "unreachable": 1,
+        "units": 18
+      },
+      "station_holds": 19,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.turn",
+      "status": "live",
+      "map_says": {
+        "written": 1,
+        "unreachable": 0,
+        "units": 1
+      },
+      "station_holds": 1,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · title.world",
+      "status": "live",
+      "map_says": {
+        "written": 10,
+        "unreachable": 0,
+        "units": 10
+      },
+      "station_holds": 10,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · turn",
+      "status": "live",
+      "map_says": {
+        "written": 9,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 9,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · world",
+      "status": "partial",
+      "map_says": {
+        "written": 20,
+        "unreachable": 0,
+        "units": 90
+      },
+      "station_holds": 20,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_year · worldname",
+      "status": "partial",
+      "map_says": {
+        "written": 2,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": 2,
+      "state": "agrees"
+    },
+    {
+      "variable": "MEASURES.function_line",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 75
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "MEASURES.day_line",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 30
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "MEASURES.pair_line",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 21
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "MEASURES.domain_line",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 9
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "MEASURES.day_ask",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 5
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "MEASURES.pair_ask",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 7
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "MEASURES.domain_ask",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 3
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "tpl_almanac · GOD · month_line",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 60
+      },
+      "station_holds": 0,
+      "state": "agrees"
+    },
+    {
+      "variable": "ELEMENT_GOD.edge_latent",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 50
+      },
+      "station_holds": null,
+      "state": "not counted",
+      "why": "planned, and its source names no key of its own yet"
+    },
+    {
+      "variable": "tpl_almanac · ENERGY · day_portrait",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 34
+      },
+      "station_holds": 0,
+      "state": "agrees"
+    },
+    {
+      "variable": "tpl_almanac · ENERGY · month_portrait",
+      "status": "planned",
+      "map_says": {
+        "written": 0,
+        "unreachable": 0,
+        "units": 34
+      },
+      "station_holds": 0,
+      "state": "agrees"
+    }
+  ],
+  "unclaimed": [],
+  "retired_unclaimed": [
+    {
+      "kind": "retired set",
+      "where": "GOD/*.json",
+      "family": "__ore.retired_2026-12-04_beta1_rescore",
+      "files": 2
+    },
+    {
+      "kind": "retired set",
+      "where": "GOD/*.json",
+      "family": "__ore.retired_2026-12-04_beta1_final",
+      "files": 10
+    },
+    {
+      "kind": "retired set",
+      "where": "POSITION/*.json",
+      "family": "__ore.retired_2026-12-04_beta1_rescore",
+      "files": 62
+    },
+    {
+      "kind": "retired set",
+      "where": "POSITION/*.json",
+      "family": "__ore.retired_2026-12-04_beta1_final",
+      "files": 59
+    },
+    {
+      "kind": "retired set",
+      "where": "TEMPLATED/*.json",
+      "family": "__ore.retired_2026-12-04_beta1_rescore",
+      "files": 2
+    },
+    {
+      "kind": "retired set",
+      "where": "TEMPLATED/*.json",
+      "family": "__ore.retired_2026-12-04_beta1_final",
+      "files": 2
+    },
+    {
+      "kind": "retired set",
+      "where": "TG_PATTERN/*.json",
+      "family": "__ore.retired_2026-12-04_beta1_rescore",
+      "files": 4
+    }
+  ],
+  "cited_lines": {
+    "cited": 998,
+    "stale": [],
+    "missing": [
+      {
+        "where": "obsolete row STEM.pinyin_display",
+        "cites": "share/ShareIdentityCard.jsx:37"
+      },
+      {
+        "where": "obsolete row icon.inline:b0d306",
+        "cites": "src/components/share/ShareCardOverlay.jsx:73"
+      }
+    ]
+  },
+  "new_axis_with_station_files": [],
+  "not_counted": []
+}

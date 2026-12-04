@@ -13,16 +13,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.reading |
 | Axis and count | FAMILY·ENERGY_STATE × 17 |
 | Axis | `FAMILY_ENERGY_STATE`: Function by the state of its energy (computed) |
-| Forms | 1 |
+| Forms | 2 (`TENSE`) |
 | Alternates | 2 |
-| Units | 34 |
-| Written | 34 |
+| Units | 68 |
+| Written | 68 |
 | Missing | 0 |
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["ENERGY action · year.even"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).<br>`SPECIAL_FAMILY`: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). |
-| Notes | The second year of a pair reads the b line. The station also writes mind.even and order.even (4 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, FAMILY×5.ENERGY_STATE×7.ALTERNATE 19. |
+| Notes | Two forms: the year line, and its child form .early for a reader under sixteen, written on 2026-12-04 (components/reading/chaptersResolve.js:202). The second year of a pair reads the b line, in both forms. The station also writes mind.even and order.even in every form and alternate (8 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, with .b 19, with .early 19, with .b.early 19. Recount of 2026-12-04: 68 of 76 lines met. |
 
 ## Fields that draw it
 

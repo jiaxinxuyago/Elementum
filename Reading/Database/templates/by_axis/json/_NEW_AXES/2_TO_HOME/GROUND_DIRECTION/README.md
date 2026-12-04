@@ -27,7 +27,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`tpl_chapters · TEMPLATED · ground`](../../../../../by_variable/md/tpl_chapters.TEMPLATED.ground.md) | Ground line of a chapter or a decade | text.reading | GROUND·DIRECTION × 10 | 2 | 2 | 39 | 39 | 0 | live | station: `TEMPLATED/tpl_chapters.json`, key `units["TEMPLATED tpl_chapters · ground.drains.grow"] and its family` | guidance.chapters.board, guidance.chapters.chapter, guidance.chapters.decade, guidance.chapters.sections |
+| [`tpl_chapters · TEMPLATED · ground`](../../../../../by_variable/md/tpl_chapters.TEMPLATED.ground.md) | Ground line of a chapter or a decade | text.reading | GROUND·DIRECTION × 10 | 2 | 3 | 43 | 43 | 0 | live | station: `TEMPLATED/tpl_chapters.json`, key `units["TEMPLATED tpl_chapters · ground.drains.grow"] and its family` | guidance.chapters.board, guidance.chapters.chapter, guidance.chapters.decade, guidance.chapters.sections |
 
 ## New since the Beta 1 design (1)
 

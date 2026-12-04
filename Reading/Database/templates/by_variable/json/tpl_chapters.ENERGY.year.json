@@ -8,13 +8,13 @@
     "axis": "FAMILY_ENERGY_STATE",
     "count": 17,
     "shown_as": "FAMILY·ENERGY_STATE × 17",
-    "forms": 1,
-    "form_axis": null,
+    "forms": 2,
+    "form_axis": "TENSE",
     "alternates": 2,
-    "units": 34,
-    "written": 34,
+    "units": 68,
+    "written": 68,
     "missing": 0,
-    "written_unreachable": 4,
+    "written_unreachable": 8,
     "status": "live",
     "source": {
       "kind": "station",
@@ -29,7 +29,7 @@
       "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
       "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
     },
-    "notes": "The second year of a pair reads the b line. The station also writes mind.even and order.even (4 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, FAMILY×5.ENERGY_STATE×7.ALTERNATE 19.",
+    "notes": "Two forms: the year line, and its child form .early for a reader under sixteen, written on 2026-12-04 (components/reading/chaptersResolve.js:202). The second year of a pair reads the b line, in both forms. The station also writes mind.even and order.even in every form and alternate (8 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, with .b 19, with .early 19, with .b.early 19. Recount of 2026-12-04: 68 of 76 lines met.",
     "pages": [
       "guidance.chapters.decade",
       "guidance.chapters.years"

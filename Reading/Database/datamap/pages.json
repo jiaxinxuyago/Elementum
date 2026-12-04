@@ -810,11 +810,14 @@
           "ELEMENTUM",
           "Ten signs. Five energies. Which one are you?",
           "Discover Yours",
+          "Open Your Reading",
           "→",
           "Already mapped?",
+          "Have an account?",
           "Sign in",
           "Terms·Privacy",
           "Continue as {email}",
+          "Start a new chart",
           "Your elemental energy, read from the moment you were born. (switch off)"
         ],
         "icons": [],
@@ -13080,14 +13083,15 @@
       "name": "Life Chapters: board page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
       "tiers": [
         "free",
         "seeker",
         "advisor"
       ],
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's second page: where it lands, the lines for each part of life, and the decades that fit under them. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -13763,22 +13767,22 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
-      },
-      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's second page: where it lands, the lines for each part of life, and the decades that fit under them."
+      }
     },
     {
       "id": "guidance.chapters.chapter",
       "name": "Life Chapters: chapter page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
       "tiers": [
         "free",
         "seeker",
         "advisor"
       ],
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's first page: its painting, name, energy and lift, then its reading and the first decades. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -14475,22 +14479,22 @@
           "/concept-arts/library/t_water_6_w.png"
         ],
         "marks": []
-      },
-      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's first page: its painting, name, energy and lift, then its reading and the first decades."
+      }
     },
     {
       "id": "guidance.chapters.close",
       "name": "Life Chapters: close page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
       "tiers": [
         "free",
         "seeker",
         "advisor"
       ],
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The last page when the closing lock and the door to the Codex do not fit under the last chapter. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -14572,22 +14576,22 @@
           "/concept-arts/library/t_water_6_w.png"
         ],
         "marks": []
-      },
-      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The last page when the closing lock and the door to the Codex do not fit under the last chapter."
+      }
     },
     {
       "id": "guidance.chapters.decade",
       "name": "Life Chapters: decade page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
       "tiers": [
         "free",
         "seeker",
         "advisor"
       ],
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of decades, with the favours of the current decade, its years and, for Advisor, the first year cards. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -15781,22 +15785,22 @@
           "/concept-arts/library/t_water_6_w.png"
         ],
         "marks": []
-      },
-      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of decades, with the favours of the current decade, its years and, for Advisor, the first year cards."
+      }
     },
     {
       "id": "guidance.chapters.gap",
       "name": "Life Chapters: gap page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
       "tiers": [
         "free",
         "seeker",
         "advisor"
       ],
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The Late Chapter of a reader with no birth hour: the chapter is closed and only its decades show. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -16165,22 +16169,22 @@
           "/concept-arts/library/t_water_6_w.png"
         ],
         "marks": []
-      },
-      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The Late Chapter of a reader with no birth hour: the chapter is closed and only its decades show."
+      }
     },
     {
       "id": "guidance.chapters.open",
       "name": "Life Chapters: the opening page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), page 1",
       "tiers": [
         "free",
         "seeker",
         "advisor"
       ],
+      "note": "The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -16479,13 +16483,14 @@
       "name": "Life Chapters: sections page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
       "tiers": [
         "seeker",
         "advisor"
       ],
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of a chapter that runs on: part-of-life lines, working with it, what the decade favours, the lived years. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -17080,20 +17085,20 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
-      },
-      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of a chapter that runs on: part-of-life lines, working with it, what the decade favours, the lived years."
+      }
     },
     {
       "id": "guidance.chapters.years",
       "name": "Life Chapters: years page",
       "area": "guidance",
       "kind": "reading",
-      "component": "ChaptersPage",
-      "file": "src/components/journey/DepthViews.jsx",
+      "component": "ChaptersPaper",
+      "file": "src/components/journey/ChaptersViews.jsx",
       "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
       "tiers": [
         "advisor"
       ],
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. Advisor: the year cards of the decade the reader is in. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.",
       "signal": {
         "route": null,
         "screen": "chapters",
@@ -17652,8 +17657,7 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
-      },
-      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. Advisor: the year cards of the decade the reader is in."
+      }
     },
     {
       "id": "guidance.domain.decade",

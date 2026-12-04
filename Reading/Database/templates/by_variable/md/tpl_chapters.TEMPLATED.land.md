@@ -15,14 +15,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Axis | `EVENT_KIND_GATE`: Landing by the gate it lands on (computed) |
 | Forms | 3 (`TENSE`) |
 | Alternates | 2 |
-| Units | 60. Units as counted: 60 met of 66 written. Three moments: 24 base lines, 18 early lines for a year lived under sixteen and 12 late lines. |
-| Written | 60 |
+| Units | 61. Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early. |
+| Written | 61 |
 | Missing | 0 |
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["TEMPLATED tpl_almanac · land.year.bind.day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: EVENT_KIND_GATE: Computed from a period against the chart. |
-| Notes | Units as counted: 60 met of 66 written. Three moments: 24 base lines, 18 early lines for a year lived under sixteen and 12 late lines. b versions: 8 base and 4 late. Six punish alternates (b and late.b) were not met in 51,000 charts. |
+| Notes | Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:197). Six punish alternates (b and late.b) were not met in 51,000 charts. |
 
 ## Fields that draw it
 

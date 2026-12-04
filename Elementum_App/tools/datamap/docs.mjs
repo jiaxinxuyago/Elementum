@@ -2,8 +2,8 @@
 // ELEMENTUM · the data variable map · the document writer
 // ===================================================================
 // Fills the generated blocks of two documents from the source of the map:
-//   Reading/Documents/REA_03_Reading_Generation_Schema.md   six blocks
-//       flags, totals, axes, variables, pageindex, obsolete
+//   Reading/Documents/REA_03_Reading_Generation_Schema.md   seven blocks
+//       headline (five lines of numbers right under the title), flags, totals, axes, variables, pageindex, obsolete
 //   Reading/Documents/REA_03A_Data_Variable_Map_Pages.md     written whole: every page and field
 //       (the pages are a companion file so that each document stays under the size github.com
 //       renders. PAGE_COMPANIONS says which areas go into which file: to split again, add a row)
@@ -23,12 +23,12 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import { REPO_ROOT, TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, YEAR_AXES, shownAs, displayRow } from './load.mjs'
+import { REPO_ROOT, TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, YEAR_AXES, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow } from './load.mjs'
 import { sourceLine, samplesOf, MEMBERS_LIMIT } from './devModule.mjs'
 
 export const REA_03 = 'Reading/Documents/REA_03_Reading_Generation_Schema.md'
 export const REA_01 = 'Reading/Documents/REA_01_Archetype_System.md'
-export const BLOCKS_REA_03 = ['flags', 'totals', 'axes', 'variables', 'pageindex', 'obsolete']
+export const BLOCKS_REA_03 = ['headline', 'flags', 'totals', 'axes', 'variables', 'pageindex', 'obsolete']
 // The companions that hold the pages, each a whole generated document. One today. If a companion grows past the
 // size limit of the tool, split it by area: give each row its own file, title and list of areas.
 export const PAGE_COMPANIONS = [
@@ -95,7 +95,8 @@ const flagsOfAxis = (a) => a.flags.map((f) => (f === 'NEW_AXIS' ? `NEW_AXIS (${T
 const membersLine = (a) => {
   if (a.members && a.members.length && a.members.length <= MEMBERS_LIMIT) return a.members.join(', ')
   const four = samplesOf(a)
-  const rule = a.members_rule || (a.members ? `${a.members.length} members` : '')
+  // An axis with an empty list and no rule (NONE) ranges over no class: it has no members to count.
+  const rule = a.members_rule || (a.members && a.members.length ? `${a.members.length} members` : a.members ? 'No members: it ranges over no class.' : '')
   const sample = four.length ? ` For example: ${four.slice(0, -1).join(', ')} to ${four[four.length - 1]}.` : ''
   return `${rule}${rule && !/\.$/.test(rule) && sample ? '.' : ''}${sample}`
 }
@@ -110,8 +111,36 @@ export const waitsLine = (v) => {
   return `${num(v.written)} of ${num(v.units)} written`
 }
 const isWhole = (v) => v.status === 'live' || v.status === 'dormant'
+// The units still to write on chart classes: every planned variable, and what is missing of a partial variable
+// that is keyed by a chart class (not by the calendar alone, where one sign or one entry is due a year).
+function unitsToWrite(map) {
+  const planned = map.variables.filter((v) => v.status === 'planned')
+  const chartPartial = map.variables.filter((v) => v.status === 'partial' && !v.per && !calendarOnly(v))
+  const plannedUnits = planned.reduce((n, v) => n + unitsMissing(v), 0)
+  const chartPartialUnits = chartPartial.reduce((n, v) => n + unitsMissing(v), 0)
+  return { planned, plannedUnits, chartPartial, chartPartialUnits, toWrite: plannedUnits + chartPartialUnits }
+}
 const pagesOf = (map, v) => uniq((map.fieldsByVar[v.id] || []).map((r) => r.page))
 const fieldsOf = (map, v) => (map.fieldsByVar[v.id] || []).map((r) => `${r.page} · ${r.field}`)
+
+// ===================================================================
+// Block 0 · headline: five lines of numbers, right under the title of REA_03
+// ===================================================================
+function headlineBlock(map) {
+  const { totals: t } = map
+  const w = unitsToWrite(map)
+  const byType = TYPES.map((k) => `${TYPE_NAME[k].toLowerCase()} ${num(t.variables_by_type[k] || 0)}`).join(', ')
+  const all = t.units_by_type.find((r) => r.type === 'all')
+  const tiers = t.new_axes_by_tier
+  const F = t.flags
+  return [
+    `- **Axes:** ${num(t.axes)}, of which ${num(t.axes_by_status.live || 0)} live${t.axes_by_status.planned ? `, ${num(t.axes_by_status.planned)} planned` : ''} and ${num(t.axes_by_status.obsolete || 0)} obsolete. Each has its count, basis and proof in [M3](#m3).`,
+    `- **Variables:** ${num(t.variables)} on ${s(t.pages, 'page')} and ${s(t.fields, 'field')}. By type: ${byType}.`,
+    `- **Units to write:** ${num(w.toWrite)} on chart classes, on ${s(w.planned.length, 'planned variable')}${w.chartPartial.length ? ` and ${s(w.chartPartial.length, 'partial variable')}` : ''}. ${num(all.written)} are written. A year adds the lines of one year sign: ${num(all.year_need)} units.`,
+    `- **New axes:** ${num(t.new_axes)} in three tiers. ${num(tiers.to_write || 0)} have content still to write, ${num(tiers.to_home || 0)} are written and need only a name and a home, ${num(tiers.part_only || 0)} are parts or sets of outcomes.`,
+    `- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: ${F.SPECIAL_FAMILY.words}. Text not in the station: ${F.NOT_IN_STATION.words}. ${cap(F.NO_DOOR.words)} have no door.`,
+  ]
+}
 
 // ===================================================================
 // Block 1 · flags
@@ -125,9 +154,9 @@ function flagsBlock(map) {
   const special = fields.filter(({ f }) => f.flags.includes('SPECIAL_FAMILY'))
   const planned = variables.filter((v) => v.status === 'planned')
   const partial = variables.filter((v) => v.status === 'partial')
-  const plannedUnits = planned.reduce((n, v) => n + unitsMissing(v), 0)
+  const { plannedUnits, chartPartial, chartPartialUnits, toWrite } = unitsToWrite(map)
 
-  out.push(`The map holds ${s(t.axes, 'axis', 'axes')}, ${s(t.variables, 'variable')}, ${s(t.pages, 'page')} and ${s(t.fields, 'field')}. ${num(newAxes.length)} axes are new: ${num(byTier('to_write').length)} have content still to write, ${num(byTier('to_home').length)} are written and need only a name and a home, and ${num(byTier('part_only').length)} are parts or sets of outcomes. ${s(special.length, 'field')} home to a special family.`)
+  out.push(`The map holds ${s(t.axes, 'axis', 'axes')}, ${s(t.variables, 'variable')}, ${s(t.pages, 'page')} and ${s(t.fields, 'field')}. ${num(newAxes.length)} axes are new: ${num(byTier('to_write').length)} have content still to write, ${num(byTier('to_home').length)} are written and need only a name and a home, and ${num(byTier('part_only').length)} are parts or sets of outcomes. ${s(special.length, 'field')} home to a special family (${s(t.flags.SPECIAL_FAMILY.axes, 'axis', 'axes')}, ${s(t.flags.SPECIAL_FAMILY.variables, 'variable')}). The totals of every flag, each in its unit, are in M2 under "Flags, counted".`)
   out.push('')
   out.push('Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.')
   out.push('')
@@ -157,7 +186,7 @@ function flagsBlock(map) {
   out.push(...table(['Variable', 'Name', 'Axis × count', 'Units', 'Ruling', 'Pages'], [...planned, ...partial].map(waitRow)))
   out.push('')
   const partialCal = partial.length > 0 && partial.every(calendarOnly)
-  out.push(`Units to write on chart classes, all planned variables: ${num(plannedUnits)}.${partialCal ? ` The ${s(partial.length, 'partial variable')} ${partial.length === 1 ? 'is' : 'are'} keyed by the calendar alone and ${partial.length === 1 ? 'needs' : 'need'} one sign or one entry a year, not the whole class.` : partial.length ? ` ${s(partial.length, 'variable')} ${partial.length === 1 ? 'is' : 'are'} partial: the table gives what is written of each.` : ''}`)
+  out.push(`Units to write on chart classes: ${num(toWrite)}, ${chartPartial.length ? `${num(plannedUnits)} on planned variables and ${num(chartPartialUnits)} missing on ${s(chartPartial.length, 'partial variable')} of a chart class` : 'all on planned variables'}.${partialCal ? ` The ${s(partial.length, 'partial variable')} ${partial.length === 1 ? 'is' : 'are'} keyed by the calendar alone and ${partial.length === 1 ? 'needs' : 'need'} one sign or one entry a year, not the whole class.` : partial.length ? ` ${s(partial.length, 'variable')} ${partial.length === 1 ? 'is' : 'are'} partial: the table gives what is written of each.` : ''}`)
   out.push('')
   for (const a of byTier('to_write')) {
     const vs = varsByAxis[a.id] || []
@@ -270,7 +299,7 @@ function flagsBlock(map) {
   out.push('#### NOT_IN_STATION')
   out.push('')
   const nis = variables.filter((v) => v.flags.includes('NOT_IN_STATION'))
-  out.push(`${s(nis.length, 'variable')} are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. ${num(nis.reduce((n, v) => n + v.units, 0))} units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing.`)
+  out.push(`${s(nis.length, 'variable')} are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill ${s(t.flags.NOT_IN_STATION.fields, 'field')}. ${num(nis.reduce((n, v) => n + v.units, 0))} units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing.`)
   out.push('')
   out.push(...table(['Variable', 'Axis × count', 'Units', 'Status', 'Code home', 'Pages'], nis.map((v) => [code(v.id), code(shownAs(v, map)), num(v.units), v.status, esc(v.source.path || '') + ((v.source.also || []).length ? ` (and ${v.source.also.length} more)` : ''), num(pagesOf(map, v).length)])))
   out.push('')
@@ -279,7 +308,7 @@ function flagsBlock(map) {
   const cuA = axes.filter((a) => a.flags.includes('COUNT_UNPROVEN'))
   const cuV = variables.filter((v) => v.flags.includes('COUNT_UNPROVEN'))
   out.push(cuA.length ? `${s(cuA.length, 'axis', 'axes')} carry it: ${cuA.map((a) => `${axisCell(a)} (${esc(a.flag_note.COUNT_UNPROVEN)})`).join('. ')}.` : 'No axis carries it: every count of an axis is proven from the code or by a run of the engine.')
-  out.push(cuV.length ? `${s(cuV.length, 'variable')} ${cuV.length === 1 ? 'carries' : 'carry'} it for ${cuV.length === 1 ? 'its' : 'their'} units:` : 'No variable carries it.')
+  out.push(cuV.length ? `${s(cuV.length, 'variable')} ${cuV.length === 1 ? 'carries' : 'carry'} it for ${cuV.length === 1 ? 'its' : 'their'} units, drawn by ${s(t.flags.COUNT_UNPROVEN.fields, 'field')}:` : 'No variable carries it.')
   out.push('')
   for (const v of cuV) out.push(`- ${code(v.id)}: ${esc(v.flag_note.COUNT_UNPROVEN)}`)
   out.push('')
@@ -343,7 +372,8 @@ function totalsBlock(map) {
   const partial = variables.filter((v) => v.status === 'partial')
   out.push(`**Planned and not written:** ${s(planned.length, 'variable')}, ${num(planned.reduce((n, v) => n + unitsMissing(v), 0))} units. ${planned.map((v) => `${esc(v.ruling || 'no ruling named')}: ${code(v.id)} ${num(v.units)}`).join('. ')}.`)
   out.push('')
-  if (partial.length) out.push(`**Partial:** ${s(partial.length, 'variable')}${partial.every(calendarOnly) ? ', all keyed by the calendar alone, so one sign or one entry is due a year' : ''}. ${partial.map((v) => `${code(v.id)}: ${waitsLine(v)}`).join('. ')}.`)
+  const w = unitsToWrite(map)
+  if (partial.length) out.push(`**Partial:** ${s(partial.length, 'variable')}${partial.every(calendarOnly) ? ', all keyed by the calendar alone, so one sign or one entry is due a year' : w.chartPartial.length ? `, ${num(w.chartPartial.length)} of them on a chart class with ${s(w.chartPartialUnits, 'unit')} missing` : ''}. ${partial.map((v) => `${code(v.id)}: ${waitsLine(v)}`).join('. ')}.`)
   out.push('')
   const per = variables.filter((v) => v.per)
   if (per.length) {
@@ -364,11 +394,13 @@ function totalsBlock(map) {
   }
   out.push('#### Flags, counted')
   out.push('')
-  const fl = (o) => Object.keys(o).length ? line(o) : 'none'
-  out.push(`- On axes: ${fl(t.flags_on_axes)}.`)
-  out.push(`- On variables: ${fl(t.flags_on_variables)}.`)
-  out.push(`- On fields: ${fl(t.flags_on_fields)}.`)
-  out.push(`- \`NO_DOOR\` sits on ${s(t.no_door, 'row')} of the obsolete list and on no variable.`)
+  out.push(`One unit for each number, and the same numbers in this document, in the workbook and in the dev bar. ${FLAG_UNIT_RULE} \`NO_DOOR\` sits on rows of the obsolete list and on no variable. The sheet Flags of the workbook lists one row a binding, so it holds more rows than there are fields: its first rows say how many fields its rows are.`)
+  out.push('')
+  out.push(...table(['Flag', 'Total', 'Bindings of those fields'], FLAGS.map((f) => {
+    const x = t.flags[f]
+    const words = f === 'NEW_AXIS' ? `${x.words} (axes: ${NEW_AXIS_TIERS.map((k) => `${num(x.tiers[k])} ${TIER_WORD[k]}`).join(', ')})` : x.words
+    return [code(f), words, x.bindings == null ? '' : num(x.bindings)]
+  })))
   out.push('')
   out.push('#### Pages and fields by area')
   out.push('')
@@ -715,6 +747,7 @@ export function blocks(map) {
   // heading of the document, so their parts are lifted one level. Flags keeps two levels of its own.
   const lift = (lines) => lines.map((l) => (l.startsWith('#### ') ? l.slice(1) : l)).join('\n')
   return {
+    headline: headlineBlock(map).join('\n'),
     flags: flagsBlock(map).join('\n'),
     totals: lift(totalsBlock(map)),
     axes: lift(axesBlock(map)),

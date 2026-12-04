@@ -16,6 +16,13 @@
 //     the address with no hash, two more the app has to read, and every older link
 //     of ROUTE_ALIAS (read out of src/App.jsx, never a copied list), each opened cold.
 //     The month reading at 667 on a pinned date, Life Chapters at 667 on a pinned date
+//   · eight more fixed cases, one for each page the census read from code and nobody had
+//     walked: the meetings page of a year's zodiac reading (a chart born in a 丙午 year, on a
+//     pinned date in the 丙午 year 2026), the profile, the sign-in sheet (a tap on the profile,
+//     no form is filled in or sent), the Mentor, the returning welcome (the dev hook
+//     __welcomeSeeker), and three that have no dev hook: the error screen, the purchase
+//     ceremony and the password recovery sheet. Those three are shown through React's own
+//     tree in the dev build (reactReach, below). Nothing is signed in, bought or sent
 //   · the tab itself: one run in a 1280 wide window that opens the Schema tab and
 //     holds what it draws against the hook: the pages, and the words of every row
 //     at eleven stops, and after twenty-one changes of route between pages told by the
@@ -45,9 +52,10 @@
 // A stop is tried up to three times, since a screen may still be arriving.
 // A page error, and a step the walk could not make, fail the sweep too.
 //
-// Pages the census read from code (from_code) are listed as not walked. Where a script
-// can still stand on one (the Mentor, the profile, the sign-in sheet) its signal is
-// tested and the report says so.
+// Pages the census read from code (from_code) each have a fixed case now, so with the run
+// `fixed` none is left "not walked". The report marks them "read from code, stood on by
+// this sweep". If React's tree can no longer be read (reactReach), the page falls back to
+// "not walked" with a note, and the sweep does not fail for it.
 //
 // Output: tools/qa-output/schema/latest/report.json, one line a page, and a total on
 // the last line. Exit 0 when every walked page passed and none was missed, 1 otherwise.
@@ -616,6 +624,37 @@ async function walk(R) {
   });
 }
 
+// Three pages have no dev hook and no way in without an account, a purchase or a crash. In the dev
+// build a script can still show them through React's own tree, with no change to the app:
+//   error     the app's ErrorBoundary (the one that takes resetKey) is told it has an error. Nothing
+//             is thrown, and the next change of route clears it, as it does for a reader
+//   ceremony  playCeremony() of the upgrade context: what the app calls once a purchase is confirmed.
+//             It only shows the screen. No tier is set and nothing is bought
+//   recovery  the recovery state of the auth provider is set, as the PASSWORD_RECOVERY event sets it.
+//             The sheet shows its one field. Nothing is typed or sent
+// Runs in the page. Returns 'ok', or why it could not.
+const reactReach = (what) => {
+  const root = document.getElementById('root'); const key = root && Object.keys(root).find((k) => k.startsWith('__reactContainer$'));
+  if (!key) return 'React\'s root is not readable';
+  const stack = [root[key]]; let n = 0;
+  while (stack.length && n++ < 300000) {
+    const f = stack.pop(); if (!f) continue;
+    if (f.sibling) stack.push(f.sibling);
+    if (f.child) stack.push(f.child);
+    const inst = f.stateNode; const val = f.memoizedProps && f.memoizedProps.value;
+    if (what === 'error' && inst && typeof inst.setState === 'function' && inst.state && 'hasError' in inst.state && f.memoizedProps && 'resetKey' in f.memoizedProps) { inst.setState({ hasError: true }); return 'ok'; }
+    if (what === 'ceremony' && val && typeof val.playCeremony === 'function') { val.playCeremony(); return 'ok'; }
+    if (what === 'recovery' && val && typeof val.endRecovery === 'function' && 'recovery' in val) {
+      // The provider keeps `recovery` in a state of its own: the one state that is false once the session has been read.
+      if (!val.ready) return 'the auth provider is not ready';
+      const hooks = []; for (let h = f.return && f.return.memoizedState; h; h = h.next) if (h.queue && typeof h.queue.dispatch === 'function' && h.memoizedState === false) hooks.push(h);
+      if (hooks.length !== 1) return `the auth provider holds ${hooks.length} states that could be the recovery state`;
+      hooks[0].queue.dispatch(true); return 'ok';
+    }
+  }
+  return `nothing of that kind in React's tree (${n} nodes)`;
+};
+
 // ── the fixed cases ─────────────────────────────────────────────────
 // The three faults the buddy check of 2026-12-04 found, kept as cases the sweep always runs.
 async function fixedCases(browser) {
@@ -646,6 +685,61 @@ async function fixedCases(browser) {
     await step(R, 'the month reading at 667', async () => { await R.go('app-today', 700); await R.go('app-month', 950); await R.click('.adb-tile-sits', 0, 950); const n = await cards(R, 'almanac.month.sits at 667, pinned'); if (n < 2) walkLog.push(`${R.name}: the month reading has ${n} pages, the case needs two or more`); });
     await step(R, 'Life Chapters at 667', async () => { await R.jr('chapters'); await cards(R, 'guidance.chapters at 667, pinned'); await R.jr('chapters'); await R.rewind(); if (await R.click('.lc-full', 0, 900)) await cards(R, 'guidance.chapters in full at 667, pinned'); });
     await shut(R);
+  }
+  // 4. The pages the census read from code (backlog B8, 2026-12-04). Each has a way in that signs
+  //    nobody in, buys nothing and sends no form.
+  {
+    // The meetings page of a year's zodiac reading. A reader meets it in a year that repeats or opposes one of
+    // their own pillars: this chart was born in a 丙午 year and the pinned date is in the 丙午 year 2026.
+    const R = await open(browser, 'meet', 'advisor', { date: PINNED, name: 'fixed-meet:advisor' });
+    await step(R, 'the meetings page of a year', async () => {
+      await R.go('app-today', 700); await R.go('app-year', 1000); await R.closeSheets(); await R.click('.yc-tile-zodiac', 0, 1000); await R.rewind();
+      let met = 0;
+      for (let n = 0; n < 30; n++) {
+        const e = await R.eyes(); if (e.leaf == null) break;
+        if (/meeting/i.test(e.guide || '')) { met++; await stop(R, { id: 'almanac.year.zodiac.meetings', card: true }, `almanac.year.zodiac.meetings, card ${n + 1} of the zodiac reading (born 1966, the year 2026)`); }
+        if (!(await R.next())) break;
+      }
+      if (!met) walkLog.push(`${R.name}: the zodiac reading of 2026 holds no meetings page for a chart born 1966-06-15. The case needs a chart and a year that meet`);
+    });
+    await shut(R);
+  }
+  {
+    const R = await open(browser, 'bal', 'advisor', { name: 'fixed-code:advisor' });
+    // The profile, and the sign-in sheet over it. The sheet is opened and read. No field is filled in.
+    await step(R, 'the profile and the sign-in sheet', async () => {
+      await R.go('app-today', 400); await R.go('app-profile', 1200); await stop(R, { id: 'profile' }, 'profile');
+      if (!(await R.clickText('.el-frame button', /sign in|create account|save your|log in/, 1000))) { walkLog.push(`${R.name}: the profile holds no sign-in button`); return; }
+      if ((await R.eyes()).dialog.includes('Sign in')) await stop(R, { id: 'profile.auth', under: 'profile' }, 'profile.auth, the sign-in sheet over the profile'); else walkLog.push(`${R.name}: the tap on the profile's sign-in button opens no sheet`);
+    });
+    // The Mentor, as it opens. Nothing is asked.
+    await step(R, 'the Mentor', async () => { await R.go('app-today', 400); await R.go('app-consultant', 1400); await stop(R, { id: 'guidance.mentor' }, 'guidance.mentor, as it opens'); });
+    // The returning welcome: the dev hook plays it over the page.
+    await step(R, 'the returning welcome', async () => {
+      await R.go('app-today', 900);
+      const has = await R.page.evaluate(() => { if (typeof window.__welcomeSeeker !== 'function') return false; window.__welcomeSeeker(); return true; });
+      await sleep(1400);
+      if (has) await stop(R, { id: 'upgrade.welcome', under: 'almanac.hub' }, 'upgrade.welcome, over the Almanac hub'); else walkLog.push(`${R.name}: the dev hook __welcomeSeeker is gone`);
+    });
+    await shut(R);
+  }
+  // The three with no hook. When React's tree cannot be read the page stays "not walked", with a note.
+  for (const [what, tier, route, exp, label, after] of [
+    ['error', 'advisor', 'app-reading', { id: 'app.error' }, 'app.error, in place of Your reading', 'reading.catalogue'],
+    ['ceremony', 'free', 'app-reading', { id: 'upgrade.ceremony', under: 'reading.catalogue' }, 'upgrade.ceremony, over Your reading', null],
+    ['recovery', 'advisor', 'app-profile', { id: 'profile.recovery', under: 'profile' }, 'profile.recovery, over the profile', null],
+  ]) {
+    const R = await open(browser, 'bal', tier, { name: `fixed-${what}:${tier}` });
+    await step(R, `the ${what} screen`, async () => {
+      await R.go('app-today', 500); await R.go(route, 1100);
+      const how = await R.page.evaluate(reactReach, what); await sleep(what === 'ceremony' ? 1500 : 800);
+      if (how !== 'ok') { notes.push(`${R.name}: ${exp.id} not walked, ${how}. A dev hook in the app would make this case sure`); return; }
+      await stop(R, exp, label);
+      // The error screen clears on the next change of route, as it does for a reader: the page behind is named again.
+      if (after) { await R.go('app-today', 900); await R.jr('catalogue'); await stop(R, { id: after }, `${after}, after the error screen has cleared`); }
+    });
+    await R.ctx.close().catch(() => {});   // closed without a tap: no button of these screens is pressed
+    for (const x of [...new Set(R.errs)]) pageErrs.push(`${R.name}: ${x}`);
   }
 }
 
@@ -745,7 +839,7 @@ for (const p of MAP.pages) {
   rows.push({ id: p.id, state, from_code: !!p.from_code, stops: s ? s.stops : 0, as_second_block: s ? s.second : 0, charts: [...charts], tiers: TIERS.filter((t) => tiers.has(t)), page_tiers: p.tiers, heights: s ? [...s.heights].sort() : [], short, fields: p.fields.length, lit: s ? Math.round(s.lit * 100) : null, fails: s ? s.fails.slice(0, 6) : [] });
 }
 console.log('\npage · state · stops (of which as a second block on a page) · charts · tiers · frame heights · fields found on the page at best');
-for (const r of rows) console.log(`${r.id.padEnd(34)} ${r.state.padEnd(10)} ${String(r.stops).padStart(4)}${(r.as_second_block ? ` (${r.as_second_block})` : '').padEnd(7)} ${r.charts.join(',').padEnd(10)} ${r.tiers.map((t) => t[0]).join(',').padEnd(6)} ${r.heights.join('/').padEnd(8)} ${r.fields ? `${r.lit == null ? '-' : r.lit + '%'} of ${r.fields}` : 'no field'}${r.from_code ? '  (from code)' : ''}${r.short ? '  (thin: not on two charts and each of its tiers)' : ''}`);
+for (const r of rows) console.log(`${r.id.padEnd(34)} ${r.state.padEnd(10)} ${String(r.stops).padStart(4)}${(r.as_second_block ? ` (${r.as_second_block})` : '').padEnd(7)} ${r.charts.join(',').padEnd(10)} ${r.tiers.map((t) => t[0]).join(',').padEnd(6)} ${r.heights.join('/').padEnd(8)} ${r.fields ? `${r.lit == null ? '-' : r.lit + '%'} of ${r.fields}` : 'no field'}${r.from_code ? (r.state === 'pass' ? '  (read from code, stood on by this sweep)' : '  (from code)') : ''}${r.short ? '  (thin: not on two charts and each of its tiers)' : ''}`);
 if (walkLog.length) { console.log('\nSteps the walk could not make:'); for (const w of walkLog) console.log(`  ${w}`); }
 if (notes.length) { console.log('\nNotes:'); for (const w of notes) console.log(`  ${w}`); }
 if (continuedSeen.length) { console.log('\nCards that continue a reading and have no page of their own (the tab names the reading and says so):'); for (const c of continuedSeen) console.log(`  ${c.run} ${c.label}: ${c.page}, holds ${c.holds}, ${c.rows} rows`); }

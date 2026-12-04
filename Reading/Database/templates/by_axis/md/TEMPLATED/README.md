@@ -266,14 +266,14 @@ The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapter
 | `TEMPLATED/tpl_almanac.json` | [`tpl_almanac · GOD · month_line`](../../../by_variable/md/tpl_almanac.GOD.month_line.md) | text.reading | GOD·DOMAIN·PERIOD_SIDE × 60 | 60 | 0 | 60 | planned |
 | `TEMPLATED/tpl_almanac.json` | [`tpl_almanac · ENERGY · day_portrait`](../../../by_variable/md/tpl_almanac.ENERGY.day_portrait.md) | text.reading | FAMILY·ENERGY_STATE × 17 | 34 | 0 | 34 | planned |
 | `TEMPLATED/tpl_almanac.json` | [`tpl_almanac · ENERGY · month_portrait`](../../../by_variable/md/tpl_almanac.ENERGY.month_portrait.md) | text.reading | FAMILY·ENERGY_STATE × 17 | 34 | 0 | 34 | planned |
-| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · chapter`](../../../by_variable/md/tpl_chapters.ENERGY.chapter.md) | text.reading | FAMILY·GATE·DIRECTION × 40 | 100 | 100 | 0 | live |
+| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · chapter`](../../../by_variable/md/tpl_chapters.ENERGY.chapter.md) | text.reading | FAMILY·GATE·DIRECTION × 40 | 110 | 110 | 0 | live |
 | `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · chapter_domain`](../../../by_variable/md/tpl_chapters.ENERGY.chapter_domain.md) | text.reading | FAMILY·DOMAIN·DIRECTION × 80 | 80 | 80 | 0 | live |
 | `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · chapter_manual`](../../../by_variable/md/tpl_chapters.ENERGY.chapter_manual.md) | text.reading | FAMILY·DIRECTION × 10 | 10 | 10 | 0 | live |
 | `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · decade`](../../../by_variable/md/tpl_chapters.ENERGY.decade.md) | text.reading | FAMILY·DIRECTION × 10 | 130 | 130 | 0 | live |
 | `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · favours`](../../../by_variable/md/tpl_chapters.ENERGY.favours.md) | text.reading | FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | 70 | 70 | 0 | live |
-| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · year`](../../../by_variable/md/tpl_chapters.ENERGY.year.md) | text.reading | FAMILY·ENERGY_STATE × 17 | 34 | 34 | 0 | live |
-| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · TEMPLATED · land`](../../../by_variable/md/tpl_chapters.TEMPLATED.land.md) | text.reading | EVENT_KIND·GATE × 24 | 60 | 60 | 0 | live |
-| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · TEMPLATED · ground`](../../../by_variable/md/tpl_chapters.TEMPLATED.ground.md) | text.reading | GROUND·DIRECTION × 10 | 39 | 39 | 0 | live |
+| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · ENERGY · year`](../../../by_variable/md/tpl_chapters.ENERGY.year.md) | text.reading | FAMILY·ENERGY_STATE × 17 | 68 | 68 | 0 | live |
+| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · TEMPLATED · land`](../../../by_variable/md/tpl_chapters.TEMPLATED.land.md) | text.reading | EVENT_KIND·GATE × 24 | 61 | 61 | 0 | live |
+| `TEMPLATED/tpl_chapters.json` | [`tpl_chapters · TEMPLATED · ground`](../../../by_variable/md/tpl_chapters.TEMPLATED.ground.md) | text.reading | GROUND·DIRECTION × 10 | 43 | 43 | 0 | live |
 | `TEMPLATED/tpl_codex_tests.json` | [`tpl_codex_tests · reason`](../../../by_variable/md/tpl_codex_tests.reason.md) | text.template | STRENGTH_TEST_OUTCOME × 4 | 4 | 4 | 0 | live |
 | `TEMPLATED/tpl_codex_tests.json` | [`tpl_codex_tests · season`](../../../by_variable/md/tpl_codex_tests.season.md) | text.template | TEST_RESULT × 3 | 3 | 3 | 0 | live |
 | `TEMPLATED/tpl_codex_tests.json` | [`tpl_codex_tests · root`](../../../by_variable/md/tpl_codex_tests.root.md) | text.template | TEST_RESULT × 3 (2 to write) | 2 | 2 | 0 | live |
@@ -298,7 +298,7 @@ The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapter
 | `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_unruled_headline`](../../../by_variable/md/tpl_domains.domain_unruled_headline.md) | text.reading | DOMAIN × 8 (5 to write) | 5 | 5 | 0 | live |
 | `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_waiting`](../../../by_variable/md/tpl_domains.domain_waiting.md) | text.reading | DOMAIN × 8 (7 to write) | 7 | 7 | 0 | live |
 | `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_waiting_headline`](../../../by_variable/md/tpl_domains.domain_waiting_headline.md) | text.reading | DOMAIN × 8 (7 to write) | 7 | 7 | 0 | live |
-| `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_note`](../../../by_variable/md/tpl_domains.domain_note.md) | text.reading | DOMAIN × 8 | 10 | 10 | 0 | live |
+| `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_note`](../../../by_variable/md/tpl_domains.domain_note.md) | text.reading | DOMAIN × 8 | 9 | 9 | 0 | live |
 | `TEMPLATED/tpl_ladder.json` | [`tpl_ladder · element_heading`](../../../by_variable/md/tpl_ladder.element_heading.md) | text.vocab | ELEMENT × 5 | 5 | 5 | 0 | live |
 | `TEMPLATED/tpl_ladder.json` | [`tpl_ladder · function_plain`](../../../by_variable/md/tpl_ladder.function_plain.md) | text.vocab | FAMILY × 5 | 5 | 5 | 0 | live |
 | `TEMPLATED/tpl_ladder.json` | [`tpl_ladder · function_short`](../../../by_variable/md/tpl_ladder.function_short.md) | text.vocab | FAMILY × 5 | 5 | 5 | 0 | live |
@@ -343,8 +343,8 @@ The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapter
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.title.react`](../../../by_variable/md/tpl_year.lived.title.react.md) | text.vocab | YEAR_REACTION·FAMILY × 22 (11 to write) | 11 | 11 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.title.star`](../../../by_variable/md/tpl_year.lived.title.star.md) | text.vocab | STAR × 19 (8 to write) | 8 | 8 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.turn`](../../../by_variable/md/tpl_year.lived.turn.md) | text.reading | TURN_KIND·POLE × 9 | 9 | 9 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.world`](../../../by_variable/md/tpl_year.lived.world.md) | text.reading | WORLD_YEAR × 9 | 90 | 10 | 80 | partial |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.worldname`](../../../by_variable/md/tpl_year.lived.worldname.md) | text.vocab | WORLD_YEAR × 9 | 9 | 1 | 8 | partial |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.world`](../../../by_variable/md/tpl_year.lived.world.md) | text.reading | WORLD_YEAR × 9 | 90 | 10 | 10 due each year (1 year written) | partial |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.worldname`](../../../by_variable/md/tpl_year.lived.worldname.md) | text.vocab | WORLD_YEAR × 9 | 9 | 1 | 1 due each year (1 year written) | partial |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lunar`](../../../by_variable/md/tpl_year.lunar.md) | text.template | LUNAR_SIDE × 2 | 2 | 2 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · makeup`](../../../by_variable/md/tpl_year.makeup.md) | text.template | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · mantra`](../../../by_variable/md/tpl_year.mantra.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written) | live |
@@ -352,16 +352,16 @@ The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapter
 | `TEMPLATED/tpl_year.json` | [`tpl_year · react`](../../../by_variable/md/tpl_year.react.md) | text.reading | YEAR_REACTION·FAMILY·STRENGTH × 42 | 42 | 42 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · seasons`](../../../by_variable/md/tpl_year.seasons.md) | text.reading | FAMILY·PERIOD·POLE × 13, each year sign | 13 | 26 over 2 year signs | one sign a year (2 of 60 written) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · star`](../../../by_variable/md/tpl_year.star.md) | text.reading | STAR × 19 (18 to write) | 18 | 18 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · tease`](../../../by_variable/md/tpl_year.tease.md) | text.teaser | JIAZI × 60 | 120 | 4 | 116 | partial |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · title.animal`](../../../by_variable/md/tpl_year.title.animal.md) | text.vocab | JIAZI × 60 | 60 | 3 | 57 | partial |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · tease`](../../../by_variable/md/tpl_year.tease.md) | text.teaser | JIAZI × 60 | 120 | 4 | 2 due each year (2 years written) | partial |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · title.animal`](../../../by_variable/md/tpl_year.title.animal.md) | text.vocab | JIAZI × 60 | 60 | 3 | 1 due each year (3 years written) | partial |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · title.domain`](../../../by_variable/md/tpl_year.title.domain.md) | text.vocab | DOMAIN × 8 (7 to write) | 7 | 7 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · title.land`](../../../by_variable/md/tpl_year.title.land.md) | text.vocab | GATE × 4 | 4 | 4 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · title.meet`](../../../by_variable/md/tpl_year.title.meet.md) | text.vocab | MEET_KIND × 4 | 4 | 4 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · title.react`](../../../by_variable/md/tpl_year.title.react.md) | text.vocab | YEAR_REACTION·FAMILY × 22 | 22 | 22 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · title.star`](../../../by_variable/md/tpl_year.title.star.md) | text.vocab | STAR × 19 (18 to write) | 18 | 18 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · turn`](../../../by_variable/md/tpl_year.turn.md) | text.reading | TURN_KIND·POLE × 9 | 9 | 9 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · world`](../../../by_variable/md/tpl_year.world.md) | text.reading | WORLD_YEAR × 9 | 90 | 20 | 70 | partial |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · worldname`](../../../by_variable/md/tpl_year.worldname.md) | text.vocab | WORLD_YEAR × 9 | 9 | 2 | 7 | partial |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · world`](../../../by_variable/md/tpl_year.world.md) | text.reading | WORLD_YEAR × 9 | 90 | 20 | 10 due each year (2 years written) | partial |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · worldname`](../../../by_variable/md/tpl_year.worldname.md) | text.vocab | WORLD_YEAR × 9 | 9 | 2 | 1 due each year (2 years written) | partial |
 
 ## Obsolete rows of other classes in this folder's files (8)
 

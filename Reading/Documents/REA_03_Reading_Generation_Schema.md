@@ -1,5 +1,16 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
+<!-- GENERATED:datamap:headline START -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+
+- **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
+- **Variables:** 359 on 135 pages and 1,045 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
+- **Units to write:** 328 on chart classes, on 11 planned variables. 7,845 are written. A year adds the lines of one year sign: 210 units.
+- **New axes:** 101 in three tiers. 11 have content still to write, 76 are written and need only a name and a home, 14 are parts or sets of outcomes.
+- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 218 fields. Text not in the station: 88 variables, 311 fields. 78 obsolete rows have no door.
+
+<!-- GENERATED:datamap:headline END -->
+
 > **Formerly DES_05 + DES_07** (moved to the Reading library 2026-07-23) **and before that DOC6 + DOC9** (2026-07-09). Historical citations of "DES_05", "DES_07", "DOC6" or "DOC9" refer to this file (registry: Operations/README.md).
 
 > **The data variable map of the app.** Every data field of every page, the variable it draws, the axis family the variable is keyed by, and the number of variants that family needs. It covers the four kinds of data the UI shows: written text, metrics, icons and pictures. Rebuilt 2026-12-04 for the Beta 1 design (owner-directed). The registry of text variables that stood here before is kept whole in the archive copy. That registry was consolidated on 2026-07-28 (owner-directed) from the older Reading_Schema (the v2.1 content model, whose §7 decision log is carried as §7 here), the retired Reading_Data_Variables and the still-true content of the retired Archetype_Fields, and this document was transition id REA_14 on that day before the same-day renumbering. Vocabulary constants live in REA_02 (the Dictionary), and this document only consumes them. Pedagogy: REA_06. Historical citations of "Reading_Schema §7" or "REA_03 §7" (any era) refer to §7 here.
@@ -77,9 +88,9 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
 
-The map holds 133 axes, 359 variables, 135 pages and 1,045 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 218 fields home to a special family.
+The map holds 133 axes, 359 variables, 135 pages and 1,045 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 218 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
 Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.
 
@@ -121,7 +132,7 @@ A ruling asks for content keyed by each of these classes and it is not all writt
 | `tpl_year · worldname` | Name of the world's sign | `WORLD_YEAR × 9` | 2 written (2 years). 1 due each year | ruling 24 | almanac.year.energy.open, almanac.year.energy.signs |
 | `image.year_sign` | Year sign painting | `JIAZI × 60` | 1 written (1 year). 1 due each year | ASR-3 A | almanac.hub, almanac.year and 1 more |
 
-Units to write on chart classes, all planned variables: 328. The 7 partial variables are keyed by the calendar alone and need one sign or one entry a year, not the whole class.
+Units to write on chart classes: 328, all on planned variables. The 7 partial variables are keyed by the calendar alone and need one sign or one entry a year, not the whole class.
 
 #### `GOD·DOMAIN·PERIOD_SIDE × 60`  (also a special family)
 
@@ -425,7 +436,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 
 #### NOT_IN_STATION
 
-88 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. 1,067 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing.
+88 variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. They fill 311 fields. 1,067 units. The rule since 2026-11-29 is that every line a reader sees comes from the station. The map records where each lives and moves nothing.
 
 | Variable | Axis × count | Units | Status | Code home | Pages |
 |---|---|---|---|---|---|
@@ -521,7 +532,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 #### COUNT_UNPROVEN
 
 No axis carries it: every count of an axis is proven from the code or by a run of the engine.
-2 variables carry it for their units:
+2 variables carry it for their units, drawn by 4 fields:
 
 - `code.dayMetrics.facts`: The 142 sentences are the audit's count, not recounted.
 - `code.compatMetrics.facts`: The 53 sentences are the audit's count, not recounted.
@@ -634,7 +645,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -650,7 +661,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 
 | Type | Variables | Live | Partial | Planned | Dormant | Units | Written | Missing | Never written | Dormant units | Need of one year | Written over the years |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,450 | 6,122 | 328 | 0 | 23 | 170 | 235 |
+| `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,498 | 6,170 | 328 | 0 | 23 | 170 | 235 |
 | `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,051 | 1,051 | 0 | 0 | 389 | 3 | 6 |
 | `text.template` | 68 | 66 | 0 | 0 | 2 | 383 | 383 | 0 | 0 | 8 | 34 | 51 |
 | `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 |
@@ -658,7 +669,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 | `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 |
 | `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 |
 | `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 359 | 332 | 7 | 11 | 9 | 8,125 | 7,797 | 328 | 480 | 420 | 210 | 297 |
+| **all** | 359 | 332 | 7 | 11 | 9 | 8,173 | 7,845 | 328 | 480 | 420 | 210 | 297 |
 
 **Planned and not written:** 11 variables, 328 units. CBR-1 A: `MEASURES.function_line` 75. CBR-1 A: `MEASURES.day_line` 30. CBR-1 A: `MEASURES.pair_line` 21. CBR-1 A: `MEASURES.domain_line` 9. CBR-1 A: `MEASURES.day_ask` 5. CBR-1 A: `MEASURES.pair_ask` 7. CBR-1 A: `MEASURES.domain_ask` 3. CBR-2 A: `tpl_almanac · GOD · month_line` 60. CBR-3 A: `ELEMENT_GOD.edge_latent` 50. UX7 A: `tpl_almanac · ENERGY · day_portrait` 34. UX7 A: `tpl_almanac · ENERGY · month_portrait` 34.
 
@@ -687,10 +698,16 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 
 ### Flags, counted
 
-- On axes: NEW_AXIS 101, AXIS_CHANGED 10, SPECIAL_FAMILY 67.
-- On variables: AXIS_CHANGED 120, NEW_AXIS 188, SPECIAL_FAMILY 116, NOT_IN_STATION 88, COUNT_UNPROVEN 2.
-- On fields: NEW_AXIS 445, NOT_IN_STATION 311, SPECIAL_FAMILY 218, COUNT_UNPROVEN 4.
-- `NO_DOOR` sits on 78 rows of the obsolete list and on no variable.
+One unit for each number, and the same numbers in this document, in the workbook and in the dev bar. A field is counted once, however many of its bindings carry the flag. Axes and variables are counted as axes and variables. `NO_DOOR` sits on rows of the obsolete list and on no variable. The sheet Flags of the workbook lists one row a binding, so it holds more rows than there are fields: its first rows say how many fields its rows are.
+
+| Flag | Total | Bindings of those fields |
+|---|---|---|
+| `NEW_AXIS` | 101 axes, 188 variables, 445 fields (axes: 11 to write, 76 to home, 14 part only) | 552 |
+| `SPECIAL_FAMILY` | 67 axes, 116 variables, 218 fields | 278 |
+| `COUNT_UNPROVEN` | 0 axes, 2 variables, 4 fields | 4 |
+| `AXIS_CHANGED` | 10 axes, 120 variables |   |
+| `NO_DOOR` | 78 obsolete rows |   |
+| `NOT_IN_STATION` | 88 variables, 311 fields | 450 |
 
 ### Pages and fields by area
 
@@ -714,7 +731,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -1173,7 +1190,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 | `TEMPLATED × 1` | one |
 | `CHART × 1` | chart |
 | `PAIR × 1` | pair |
-| `NONE × 0` | 0 members |
+| `NONE × 0` | No members: it ranges over no class. |
 | `CODEX_ENTRY × 8` | What is BaZi?, Day Master, The Five Elements, The Council, Life Chapters, Clashes & Combinations, Void & Empty Branch, Yin / Yang Polarity |
 | `STEM·BAND·PATTERN × 150` | 150 members: STEM × CONDITION × CHART_PATTERN. For example: 甲_Overfueled_pure, 甲_Overfueled_rooted, 甲_Overfueled_flowing to 癸_Underfueled_tested. |
 | `CHART_PATTERN × 5` | pure, rooted, flowing, forging, tested |
@@ -1194,7 +1211,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1233,7 +1250,7 @@ Written text of a reading page.
 | `tpl_domains · domain_unruled_headline` | Unruled part of life, headline | `DOMAIN × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_unruled_headline | NEW_AXIS, AXIS_CHANGED |
 | `tpl_domains · domain_waiting` | Part of life still waiting | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting | NEW_AXIS, AXIS_CHANGED |
 | `tpl_domains · domain_waiting_headline` | Part of life still waiting, headline | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting_headline | NEW_AXIS, AXIS_CHANGED |
-| `tpl_domains · domain_note` | Closing note of a part of life | `DOMAIN × 8` | 10 of 10 (3 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.domain_note | NEW_AXIS, AXIS_CHANGED |
+| `tpl_domains · domain_note` | Closing note of a part of life | `DOMAIN × 8` | 9 of 9 (3 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.domain_note | NEW_AXIS, AXIS_CHANGED |
 | `tpl_stars · STAR · arriving` | Arriving star reading (with a decade, with a year) | `STAR × 19 (18 to write)` | 54 of 54 (3 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · arriving.decade.coming"] and its family | NEW_AXIS |
 | `tpl_stars · STAR · line` | Star line (in the chart, and arriving) | `STAR × 19` | 37 of 37 (2 forms) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · line"] and its family | NEW_AXIS |
 | `tpl_year · lived.star` | Arriving star reading, lived form | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.star.guasu"] and its family | NEW_AXIS |
@@ -1277,13 +1294,13 @@ Written text of a reading page.
 | `tpl_almanac · TEMPLATED · rule` | Rule line of a period (how to use the energy) | `FAMILY·DIRECTION × 10` | 10 of 10 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · rule.action.grow"] and its family | NEW_AXIS |
 | `tpl_chapters · ENERGY · chapter_manual` | Life chapter manual line (the chapter you are in) | `FAMILY·DIRECTION × 10` | 10 of 10 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter_manual.grow"] and its family | NEW_AXIS |
 | `tpl_chapters · ENERGY · decade` | Decade line | `FAMILY·DIRECTION × 10` | 130 of 130 (9 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · decade.grow.coming.a"] and its family | NEW_AXIS |
-| `tpl_chapters · ENERGY · chapter` | Life chapter energy line | `FAMILY·GATE·DIRECTION × 40` | 100 of 100 (3 forms by TENSE) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter.day.grow.coming"] and its family | NEW_AXIS |
+| `tpl_chapters · ENERGY · chapter` | Life chapter energy line | `FAMILY·GATE·DIRECTION × 40` | 110 of 110 (4 forms by TENSE) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter.day.grow.coming"] and its family | NEW_AXIS |
 | `tpl_chapters · ENERGY · chapter_domain` | Life chapter line for a part of life | `FAMILY·DOMAIN·DIRECTION × 80` | 80 of 80 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter_domain.Career.grow"] and its family | NEW_AXIS |
 | `tpl_chapters · ENERGY · favours` | Part-of-life pair for a decade | `FAMILY·DOMAIN·DIRECTION × 80 (70 to write)` | 70 of 70 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · favours.decade.Career.grow"] and its family | NEW_AXIS |
 | `tpl_now_line · fn_clause` | Now line clause (what a function does for this condition) | `CONDITION·FAMILY × 12` | 12 of 12 | live | station · TEMPLATED/tpl_now_line.json · candidates.fn_clause | NEW_AXIS |
 | `tpl_almanac · ENERGY · day` | Day energy line | `FAMILY·ENERGY_STATE × 17` | 34 of 34 (2 alternates) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["ENERGY action · day.even.a"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · ENERGY · month` | Month energy line | `FAMILY·ENERGY_STATE × 17` | 34 of 34 (2 alternates) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["ENERGY action · month.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_chapters · ENERGY · year` | Year energy line | `FAMILY·ENERGY_STATE × 17` | 34 of 34 (2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · year.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_chapters · ENERGY · year` | Year energy line | `FAMILY·ENERGY_STATE × 17` | 68 of 68 (2 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · year.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · feel` | How the year feels | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 34 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["feel.丁未.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · lived.feel` | How the year felt, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 17 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.feel.乙巳.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · lived.mantra` | Year mantra, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 17 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.mantra.乙巳.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
@@ -1294,7 +1311,7 @@ Written text of a reading page.
 | `tpl_year · lived.seasons` | The seasons of the year, lived form | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 13 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.seasons.乙巳.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · seasons` | The seasons of the year | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 26 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["seasons.丁未.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · TEMPLATED · ground` | Ground line of a period | `GROUND × 5` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · ground.drains"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_chapters · TEMPLATED · ground` | Ground line of a chapter or a decade | `GROUND·DIRECTION × 10` | 39 of 39 (2 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_chapters · ground.drains.grow"] and its family | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_chapters · TEMPLATED · ground` | Ground line of a chapter or a decade | `GROUND·DIRECTION × 10` | 43 of 43 (2 forms by TENSE, 3 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_chapters · ground.drains.grow"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_ladder · bridge` | Bridging line | `BRIDGE × 2` | 2 of 2 | live | station · TEMPLATED/tpl_ladder.json · candidates.bridge | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_depth · STRUCTURE · status` | Structure state note (formed, strained, broken, and why) | `STRUCTURE_STATE × 87` | 86 of 86 | live | station · TEMPLATED/tpl_depth.json · candidates.units["STRUCTURE jianlu_ge · status.formed.none"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_depth · TEMPLATED · bond` | Bond line between gates | `BOND·GATE_SET × 41` | 97 of 97 (3 forms by TENSE) | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · bond.bind.day_hour"] and its family | NEW_AXIS, SPECIAL_FAMILY |
@@ -1306,7 +1323,7 @@ Written text of a reading page.
 | `tpl_year · turn` | Turning month line | `TURN_KIND·POLE × 9` | 9 of 9 | live | station · TEMPLATED/tpl_year.json · candidates.units["turn.clash.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · TEMPLATED · favours_land` | Part-of-life pair turned by a landing | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · favours_land.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · TEMPLATED · land` | Landing line for a day and a month | `EVENT_KIND·GATE × 24` | 44 of 44 (2 forms by PERIOD) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · land.day.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_chapters · TEMPLATED · land` | Year landing line (Life Chapters and the Almanac year) | `EVENT_KIND·GATE × 24` | 60 of 60 (3 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_almanac · land.year.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_chapters · TEMPLATED · land` | Year landing line (Life Chapters and the Almanac year) | `EVENT_KIND·GATE × 24` | 61 of 61 (3 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_almanac · land.year.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · land` | Year landing reading | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_year.json · candidates.units["land.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · lived.land` | Year landing reading, lived form | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.land.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · animal` | Year animal reading | `LANDING × 25 (21 to write), each year sign` | 25 a sign. 42 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["animal.丁未.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
@@ -1712,7 +1729,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
 
 135 pages and 1,045 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1861,7 +1878,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
 
 265 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

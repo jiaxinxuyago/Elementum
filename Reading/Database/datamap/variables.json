@@ -2507,12 +2507,12 @@
       "axis": "FAMILY_GATE_DIRECTION",
       "count": 40,
       "shown_as": "FAMILY·GATE·DIRECTION × 40",
-      "forms": 3,
+      "forms": 4,
       "form_axis": "TENSE",
       "alternates": 1,
-      "units": 100,
-      "units_reason": "Units 100, not 120: the Year Gate is never coming and the Hour Gate is never lived. main and young runs: 100 of 100 met.",
-      "written": 100,
+      "units": 110,
+      "units_reason": "Units 110, not 160: the Year Gate is never coming and the Hour Gate is never lived (100 lines in the three tenses), and the child form of a coming line is written for the Home Chapter alone (10 lines).",
+      "written": 110,
       "status": "live",
       "source": {
         "kind": "station",
@@ -2531,7 +2531,7 @@
       "flag_note": {
         "NEW_AXIS": "FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
       },
-      "notes": "Units 100, not 120: the Year Gate is never coming and the Hour Gate is never lived. main and young runs: 100 of 100 met.",
+      "notes": "Units 110, not 160: the Year Gate is never coming and the Hour Gate is never lived (100 lines in the three tenses). The fourth form is the child line chapter.day.{side}.coming.early, written on 2026-12-04 for the ten cells of the Home Chapter: a reader under sixteen reads it for the Home Chapter ahead (components/reading/chaptersResolve.js:154). Recount of 2026-12-04: 110 of 110 lines met.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
@@ -2539,8 +2539,8 @@
         "journey/DepthViews.jsx (StarsPage)",
         "journey/DepthViews.jsx + DomainsViews.jsx"
       ],
-      "station_units": 100,
-      "engine": "Engine: 100 of 100 written units drawn in the main and young runs"
+      "station_units": 110,
+      "engine": "Engine: 110 of 110 written units drawn (work/7/reach_new_keys.mjs, 51,000 charts, 2026-12-04)"
     },
     {
       "id": "tpl_chapters · ENERGY · chapter_domain",
@@ -2712,12 +2712,12 @@
       "axis": "FAMILY_ENERGY_STATE",
       "count": 17,
       "shown_as": "FAMILY·ENERGY_STATE × 17",
-      "forms": 1,
-      "form_axis": null,
+      "forms": 2,
+      "form_axis": "TENSE",
       "alternates": 2,
-      "units": 34,
-      "written": 34,
-      "written_unreachable": 4,
+      "units": 68,
+      "written": 68,
+      "written_unreachable": 8,
       "status": "live",
       "source": {
         "kind": "station",
@@ -2736,14 +2736,14 @@
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
         "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
       },
-      "notes": "The second year of a pair reads the b line. The station also writes mind.even and order.even (4 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, FAMILY×5.ENERGY_STATE×7.ALTERNATE 19.",
+      "notes": "Two forms: the year line, and its child form .early for a reader under sixteen, written on 2026-12-04 (components/reading/chaptersResolve.js:202). The second year of a pair reads the b line, in both forms. The station also writes mind.even and order.even in every form and alternate (8 lines), which the engine never reaches. Key shapes: FAMILY×5.ENERGY_STATE×7 19, with .b 19, with .early 19, with .b.early 19. Recount of 2026-12-04: 68 of 76 lines met.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
         "journey/ChaptersViews.jsx"
       ],
-      "station_units": 38,
-      "engine": "Engine: 34 of 38 written units drawn in the main and young runs"
+      "station_units": 76,
+      "engine": "Engine: 68 of 76 written units drawn (work/7/reach_new_keys.mjs, 51,000 charts, 2026-12-04)"
     },
     {
       "id": "tpl_chapters · TEMPLATED · land",
@@ -2755,9 +2755,9 @@
       "forms": 3,
       "form_axis": "TENSE",
       "alternates": 2,
-      "units": 60,
-      "units_reason": "Units as counted: 60 met of 66 written. Three moments: 24 base lines, 18 early lines for a year lived under sixteen and 12 late lines.",
-      "written": 60,
+      "units": 61,
+      "units_reason": "Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early.",
+      "written": 61,
       "written_unreachable": 6,
       "status": "live",
       "source": {
@@ -2777,14 +2777,14 @@
         "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
-      "notes": "Units as counted: 60 met of 66 written. Three moments: 24 base lines, 18 early lines for a year lived under sixteen and 12 late lines. b versions: 8 base and 4 late. Six punish alternates (b and late.b) were not met in 51,000 charts.",
+      "notes": "Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:197). Six punish alternates (b and late.b) were not met in 51,000 charts.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
         "journey/ChaptersViews.jsx"
       ],
-      "station_units": 66,
-      "engine": "Engine: 60 of 66 written units drawn in the main and young runs"
+      "station_units": 67,
+      "engine": "Engine: 61 of 67 written units drawn (work/7/reach_new_keys.mjs, 51,000 charts, 2026-12-04)"
     },
     {
       "id": "tpl_chapters · TEMPLATED · ground",
@@ -2795,10 +2795,10 @@
       "shown_as": "GROUND·DIRECTION × 10",
       "forms": 2,
       "form_axis": "TENSE",
-      "alternates": 2,
-      "units": 39,
-      "units_reason": "Units 39 of 40: ground.matches.grow.lived.b was not met in 51,000 charts. Key shapes: GROUND×5.POLE×2 10, GROUND×5.POLE×2.TENSE 10, GROUND×5.POLE×2.ALTERNATE 10, GROUND×5.POLE×2.TENSE.ALTERNATE 10.",
-      "written": 39,
+      "alternates": 3,
+      "units": 43,
+      "units_reason": "Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines, and four cells have a c version for a third use on one page. ground.matches.grow.lived.b was not met in 51,000 charts.",
+      "written": 43,
       "written_unreachable": 1,
       "status": "live",
       "source": {
@@ -2820,7 +2820,7 @@
         "NEW_AXIS": "GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
       },
-      "notes": "Units 39 of 40: ground.matches.grow.lived.b was not met in 51,000 charts. Key shapes: GROUND×5.POLE×2 10, GROUND×5.POLE×2.TENSE 10, GROUND×5.POLE×2.ALTERNATE 10, GROUND×5.POLE×2.TENSE.ALTERNATE 10.",
+      "notes": "Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:170). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts. The axis ALTERNATE lists a and b only.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
@@ -2829,8 +2829,8 @@
         "journey/MergedViews.jsx (sheet)",
         "journey/RunSequence.jsx"
       ],
-      "station_units": 40,
-      "engine": "Engine: 39 of 40 written units drawn in the main and young runs"
+      "station_units": 44,
+      "engine": "Engine: 43 of 44 written units drawn (work/7/reach_new_keys.mjs, 51,000 charts, 2026-12-04)"
     },
     {
       "id": "tpl_codex_tests · score",
@@ -3485,6 +3485,7 @@
       "alternates": 1,
       "units": 1,
       "written": 1,
+      "written_unreachable": 1,
       "status": "live",
       "source": {
         "kind": "station",
@@ -3500,7 +3501,7 @@
       "flag_note": {
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
-      "notes": "One line, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:324).",
+      "notes": "One line, drawn when no clash, punishment or harm sits between the gates (components/reading/depthResolve.js:336). The station also holds bond.none_hard.nohour since 2026-12-04, a version for a reader with no birth hour. No code builds its key: it is stored and unread (ENG-Q3), so it is counted as out of reach and not as a unit.",
       "split_of": "tpl_depth · TEMPLATED · bond",
       "read": "yes",
       "reader": [
@@ -3510,7 +3511,9 @@
         "journey/FunctionReading.jsx",
         "journey/GuidanceHub.jsx",
         "journey/RunSequence.jsx"
-      ]
+      ],
+      "station_units": 2,
+      "engine": "Engine: 1 of 2 written units drawn (work/7/reach_new_keys.mjs, 51,000 charts, 2026-12-04)"
     },
     {
       "id": "tpl_depth · TEMPLATED · bridge",
@@ -4015,9 +4018,10 @@
       "forms": 3,
       "form_axis": "PART",
       "alternates": 1,
-      "units": 10,
-      "units_reason": "Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35).",
-      "written": 10,
+      "units": 9,
+      "units_reason": "Units 9 of 10 written: one line for what lies ahead for seven parts of life, and two lines for Love by the age of the reader (before 35, from 35). The ahead line of Love is written and no chart reaches it.",
+      "written": 9,
+      "written_unreachable": 1,
       "status": "live",
       "source": {
         "kind": "station",
@@ -4037,12 +4041,13 @@
         "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
-      "notes": "Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35). Written on 2026-12-04, after the map was counted (the final check, finding 1). The code reads these lines first and falls back to the sentences of code.domainsResolve.notes (components/reading/domainsResolve.js:182 to 189).",
+      "notes": "Units 9 of 10 written: one line for what lies ahead for seven parts of life, and two lines for Love by the age of the reader (before 35, from 35). The ahead line of Love is written and no chart reaches it as the resolver stands (0 of 51,000 charts). Written on 2026-12-04, after the map was counted (the final check, finding 1). The code reads these lines first and falls back to the sentences of code.domainsResolve.notes (components/reading/domainsResolve.js:182 to 189).",
       "read": "yes",
       "reader": [
         "components/reading/domainsResolve.js"
       ],
-      "station_units": 10
+      "station_units": 10,
+      "engine": "Engine: 9 of 10 written units drawn (work/7/reach_new_keys.mjs, 51,000 charts, 2026-12-04)"
     },
     {
       "id": "tpl_hour_chip · pattern",

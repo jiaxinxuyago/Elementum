@@ -27,9 +27,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Status | Units | Written | Missing | Ruling | What it is |
 |---|---|---|---|---|---|---|
-| [`tpl_year · tease`](../../../../../by_variable/md/tpl_year.tease.md) | partial | 120 | 4 | 116 | ruling 24 | Year teaser for the next tier |
-| [`tpl_year · title.animal`](../../../../../by_variable/md/tpl_year.title.animal.md) | partial | 60 | 3 | 57 | ruling 24 | Title of the animal section |
-| [`image.year_sign`](../../../../../by_variable/md/image.year_sign.md) | partial | 60 | 1 | 59 | ASR-3 A | Year sign painting |
+| [`tpl_year · tease`](../../../../../by_variable/md/tpl_year.tease.md) | partial | 120 | 4 | 2 due each year (2 years written) | ruling 24 | Year teaser for the next tier |
+| [`tpl_year · title.animal`](../../../../../by_variable/md/tpl_year.title.animal.md) | partial | 60 | 3 | 1 due each year (3 years written) | ruling 24 | Title of the animal section |
+| [`image.year_sign`](../../../../../by_variable/md/image.year_sign.md) | partial | 60 | 1 | 1 due each year (1 year written) | ASR-3 A | Year sign painting |
 
 ## Variables homed here (5)
 
@@ -37,14 +37,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`tpl_year · tease`](../../../../../by_variable/md/tpl_year.tease.md) | Year teaser for the next tier | text.teaser | JIAZI × 60 | 2 | 1 | 120 | 4 | 116 | partial | station: `TEMPLATED/tpl_year.json`, key `units["tease.advisor.丁未"] and its family` | almanac.year.energy.signs, almanac.year.measures.open |
-| [`tpl_year · title.animal`](../../../../../by_variable/md/tpl_year.title.animal.md) | Title of the animal section | text.vocab | JIAZI × 60 | 1 | 1 | 60 | 3 | 57 | partial | station: `TEMPLATED/tpl_year.json`, key `units["title.animal.丁未"] and its family` | almanac.year, almanac.year.energy.close, almanac.year.energy.signs, almanac.year.zodiac.animal, almanac.year.zodiac.open |
+| [`tpl_year · tease`](../../../../../by_variable/md/tpl_year.tease.md) | Year teaser for the next tier | text.teaser | JIAZI × 60 | 2 | 1 | 120 | 4 | 2 due each year (2 years written) | partial | station: `TEMPLATED/tpl_year.json`, key `units["tease.advisor.丁未"] and its family` | almanac.year.energy.signs, almanac.year.measures.open |
+| [`tpl_year · title.animal`](../../../../../by_variable/md/tpl_year.title.animal.md) | Title of the animal section | text.vocab | JIAZI × 60 | 1 | 1 | 60 | 3 | 1 due each year (3 years written) | partial | station: `TEMPLATED/tpl_year.json`, key `units["title.animal.丁未"] and its family` | almanac.year, almanac.year.energy.close, almanac.year.energy.signs, almanac.year.zodiac.animal, almanac.year.zodiac.open |
 
 ### Pictures (1)
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`image.year_sign`](../../../../../by_variable/md/image.year_sign.md) | Year sign painting | image | JIAZI × 60 | 1 | 1 | 60 | 1 | 59 | partial | picture files: `public/concept-arts/sections/yearsign_{el}_{animal}.png` | almanac.hub, almanac.year, almanac.year.zodiac.open |
+| [`image.year_sign`](../../../../../by_variable/md/image.year_sign.md) | Year sign painting | image | JIAZI × 60 | 1 | 1 | 60 | 1 | 1 due each year (1 year written) | partial | picture files: `public/concept-arts/sections/yearsign_{el}_{animal}.png` | almanac.hub, almanac.year, almanac.year.zodiac.open |
 
 ### Derived facts (2)
 

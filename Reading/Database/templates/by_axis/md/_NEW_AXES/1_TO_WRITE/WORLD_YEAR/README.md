@@ -25,10 +25,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Status | Units | Written | Missing | Ruling | What it is |
 |---|---|---|---|---|---|---|
-| [`tpl_year · lived.world`](../../../../../by_variable/md/tpl_year.lived.world.md) | partial | 90 | 10 | 80 | ruling 24 | The world's sign for the year, lived form |
-| [`tpl_year · lived.worldname`](../../../../../by_variable/md/tpl_year.lived.worldname.md) | partial | 9 | 1 | 8 | ruling 24 | Name of the world's sign, lived form |
-| [`tpl_year · world`](../../../../../by_variable/md/tpl_year.world.md) | partial | 90 | 20 | 70 | ruling 24 | The world's sign for the year, in ten parts |
-| [`tpl_year · worldname`](../../../../../by_variable/md/tpl_year.worldname.md) | partial | 9 | 2 | 7 | ruling 24 | Name of the world's sign |
+| [`tpl_year · lived.world`](../../../../../by_variable/md/tpl_year.lived.world.md) | partial | 90 | 10 | 10 due each year (1 year written) | ruling 24 | The world's sign for the year, lived form |
+| [`tpl_year · lived.worldname`](../../../../../by_variable/md/tpl_year.lived.worldname.md) | partial | 9 | 1 | 1 due each year (1 year written) | ruling 24 | Name of the world's sign, lived form |
+| [`tpl_year · world`](../../../../../by_variable/md/tpl_year.world.md) | partial | 90 | 20 | 10 due each year (2 years written) | ruling 24 | The world's sign for the year, in ten parts |
+| [`tpl_year · worldname`](../../../../../by_variable/md/tpl_year.worldname.md) | partial | 9 | 2 | 1 due each year (2 years written) | ruling 24 | Name of the world's sign |
 
 ## Variables homed here (5)
 
@@ -36,10 +36,10 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`tpl_year · lived.world`](../../../../../by_variable/md/tpl_year.lived.world.md) | The world's sign for the year, lived form | text.reading | WORLD_YEAR × 9 | 10 | 1 | 90 | 10 | 80 | partial | station: `TEMPLATED/tpl_year.json`, key `units["lived.world.乙巳.asks"] and its family` | almanac.year.energy.signs |
-| [`tpl_year · lived.worldname`](../../../../../by_variable/md/tpl_year.lived.worldname.md) | Name of the world's sign, lived form | text.vocab | WORLD_YEAR × 9 | 1 | 1 | 9 | 1 | 8 | partial | station: `TEMPLATED/tpl_year.json`, key `units["lived.worldname.乙巳"] and its family` | almanac.year.energy.open, almanac.year.energy.signs |
-| [`tpl_year · world`](../../../../../by_variable/md/tpl_year.world.md) | The world's sign for the year, in ten parts | text.reading | WORLD_YEAR × 9 | 10 | 1 | 90 | 20 | 70 | partial | station: `TEMPLATED/tpl_year.json`, key `units["world.丁未.asks"] and its family` | almanac.year.energy.signs |
-| [`tpl_year · worldname`](../../../../../by_variable/md/tpl_year.worldname.md) | Name of the world's sign | text.vocab | WORLD_YEAR × 9 | 1 | 1 | 9 | 2 | 7 | partial | station: `TEMPLATED/tpl_year.json`, key `units["worldname.丁未"] and its family` | almanac.year.energy.open, almanac.year.energy.signs |
+| [`tpl_year · lived.world`](../../../../../by_variable/md/tpl_year.lived.world.md) | The world's sign for the year, lived form | text.reading | WORLD_YEAR × 9 | 10 | 1 | 90 | 10 | 10 due each year (1 year written) | partial | station: `TEMPLATED/tpl_year.json`, key `units["lived.world.乙巳.asks"] and its family` | almanac.year.energy.signs |
+| [`tpl_year · lived.worldname`](../../../../../by_variable/md/tpl_year.lived.worldname.md) | Name of the world's sign, lived form | text.vocab | WORLD_YEAR × 9 | 1 | 1 | 9 | 1 | 1 due each year (1 year written) | partial | station: `TEMPLATED/tpl_year.json`, key `units["lived.worldname.乙巳"] and its family` | almanac.year.energy.open, almanac.year.energy.signs |
+| [`tpl_year · world`](../../../../../by_variable/md/tpl_year.world.md) | The world's sign for the year, in ten parts | text.reading | WORLD_YEAR × 9 | 10 | 1 | 90 | 20 | 10 due each year (2 years written) | partial | station: `TEMPLATED/tpl_year.json`, key `units["world.丁未.asks"] and its family` | almanac.year.energy.signs |
+| [`tpl_year · worldname`](../../../../../by_variable/md/tpl_year.worldname.md) | Name of the world's sign | text.vocab | WORLD_YEAR × 9 | 1 | 1 | 9 | 2 | 1 due each year (2 years written) | partial | station: `TEMPLATED/tpl_year.json`, key `units["worldname.丁未"] and its family` | almanac.year.energy.open, almanac.year.energy.signs |
 
 ### Metrics (1)
 

@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash ea3b60056739). -->
+<!-- Made from Reading/Database/datamap/ (source hash 08bf2cf3243e). -->
 
 135 pages and 1,045 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -165,7 +165,7 @@ Note: No singleton on this page: the dev bar shows every field (ruling 36).
 | Day Master plate, one of ten in turn - image.stem_medallion - STEM × 10 | image | Free | all shown |
 | Day Master name under the plate - STEM.archetype_name - STEM × 10 | text.vocab | Free | all shown |
 
-Fixed, the same for every reader: 9 interface labels, 0 icons, 1 picture, 0 marks.
+Fixed, the same for every reader: 12 interface labels, 0 icons, 1 picture, 0 marks.
 
 ## The revelation · 6 pages, 55 fields
 
@@ -1216,9 +1216,9 @@ Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 mar
 
 ### `guidance.chapters.board` · Life Chapters: board page
 
-Reading page · Free, Seeker, Advisor · 19 fields · component `ChaptersPage`.
+Reading page · Free, Seeker, Advisor · 19 fields · component `ChaptersPaper`.
 
-Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's second page: where it lands, the lines for each part of life, and the decades that fit under them.
+Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's second page: where it lands, the lines for each part of life, and the decades that fit under them. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1262,9 +1262,9 @@ Fixed, the same for every reader: 15 interface labels, 2 icons, 1 picture, 0 mar
 
 ### `guidance.chapters.chapter` · Life Chapters: chapter page
 
-Reading page · Free, Seeker, Advisor · 19 fields · component `ChaptersPage`.
+Reading page · Free, Seeker, Advisor · 19 fields · component `ChaptersPaper`.
 
-Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's first page: its painting, name, energy and lift, then its reading and the first decades.
+Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's first page: its painting, name, energy and lift, then its reading and the first decades. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1311,9 +1311,9 @@ Fixed, the same for every reader: 18 interface labels, 3 icons, 2 pictures, 0 ma
 
 ### `guidance.chapters.close` · Life Chapters: close page
 
-Reading page · Free, Seeker, Advisor · 2 fields · component `ChaptersPage`.
+Reading page · Free, Seeker, Advisor · 2 fields · component `ChaptersPaper`.
 
-Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The last page when the closing lock and the door to the Codex do not fit under the last chapter.
+Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The last page when the closing lock and the door to the Codex do not fit under the last chapter. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
@@ -1326,9 +1326,9 @@ Fixed, the same for every reader: 8 interface labels, 3 icons, 2 pictures, 0 mar
 
 ### `guidance.chapters.decade` · Life Chapters: decade page
 
-Reading page · Free, Seeker, Advisor · 33 fields · component `ChaptersPage`.
+Reading page · Free, Seeker, Advisor · 33 fields · component `ChaptersPaper`.
 
-Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of decades, with the favours of the current decade, its years and, for Advisor, the first year cards.
+Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of decades, with the favours of the current decade, its years and, for Advisor, the first year cards. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1397,9 +1397,9 @@ Fixed, the same for every reader: 20 interface labels, 4 icons, 2 pictures, 0 ma
 
 ### `guidance.chapters.gap` · Life Chapters: gap page
 
-Reading page · Free, Seeker, Advisor · 10 fields · component `ChaptersPage`.
+Reading page · Free, Seeker, Advisor · 10 fields · component `ChaptersPaper`.
 
-Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The Late Chapter of a reader with no birth hour: the chapter is closed and only its decades show.
+Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The Late Chapter of a reader with no birth hour: the chapter is closed and only its decades show. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1428,7 +1428,9 @@ Fixed, the same for every reader: 9 interface labels, 3 icons, 2 pictures, 0 mar
 
 ### `guidance.chapters.open` · Life Chapters: the opening page
 
-Reading page · Free, Seeker, Advisor · 9 fields · component `ChaptersPage`.
+Reading page · Free, Seeker, Advisor · 9 fields · component `ChaptersPaper`.
+
+Note: The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1453,9 +1455,9 @@ Fixed, the same for every reader: 17 interface labels, 3 icons, 1 picture, 0 mar
 
 ### `guidance.chapters.sections` · Life Chapters: sections page
 
-Reading page · Seeker, Advisor · 17 fields · component `ChaptersPage`.
+Reading page · Seeker, Advisor · 17 fields · component `ChaptersPaper`.
 
-Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of a chapter that runs on: part-of-life lines, working with it, what the decade favours, the lived years.
+Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of a chapter that runs on: part-of-life lines, working with it, what the decade favours, the lived years. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1495,9 +1497,9 @@ Fixed, the same for every reader: 14 interface labels, 3 icons, 1 picture, 0 mar
 
 ### `guidance.chapters.years` · Life Chapters: years page
 
-Reading page · Advisor · 17 fields · component `ChaptersPage`.
+Reading page · Advisor · 17 fields · component `ChaptersPaper`.
 
-Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. Advisor: the year cards of the decade the reader is in.
+Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. Advisor: the year cards of the decade the reader is in. The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|

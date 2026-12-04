@@ -339,9 +339,16 @@ function missingOf(v) {
   return Math.max(0, (v.units || 0) - (v.written || 0))
 }
 const writtenCell = (v) => (v.type === 'metric' ? 'computed' : v.type === 'derived' ? 'worked out' : v.per ? `${num(v.written)} over ${plural(v.per_written, 'year sign', 'year signs')}` : num(v.written))
+// A variable keyed by the calendar alone (a year sign, a world year) is due one sign or one entry a year.
+// Its missing cell says so, and never prints the whole class less what is written, which reads as a backlog.
+const YEAR_AXES = ['JIAZI', 'WORLD_YEAR'] // the same two as YEAR_AXES in load.mjs
 const missingCell = (v) => {
   const m = missingOf(v)
   if (v.per) return `one sign a year (${v.per_written} of ${v.per_count} written)`
+  if (m !== null && m > 0 && YEAR_AXES.includes(v.axis)) {
+    const aYear = v.forms * v.alternates
+    return `${num(aYear)} due each year (${plural(Math.round(v.written / aYear), 'year', 'years')} written)`
+  }
   return m === null ? ' ' : num(m)
 }
 function livesToday(v, folder) {

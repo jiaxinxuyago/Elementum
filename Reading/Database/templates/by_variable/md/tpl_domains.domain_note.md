@@ -15,14 +15,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Axis | `DOMAIN`: The eight parts of life (primitive) |
 | Forms | 3 (`PART`) |
 | Alternates | 1 |
-| Units | 10. Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35). |
-| Written | 10 |
+| Units | 9. Units 9 of 10 written: one line for what lies ahead for seven parts of life, and two lines for Love by the age of the reader (before 35, from 35). The ahead line of Love is written and no chart reaches it. |
+| Written | 9 |
 | Missing | 0 |
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_domains.json`, key `domain_note` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`AXIS_CHANGED`: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). |
-| Notes | Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35). Written on 2026-12-04, after the map was counted (the final check, finding 1). The code reads these lines first and falls back to the sentences of code.domainsResolve.notes (components/reading/domainsResolve.js:182 to 189). |
+| Notes | Units 9 of 10 written: one line for what lies ahead for seven parts of life, and two lines for Love by the age of the reader (before 35, from 35). The ahead line of Love is written and no chart reaches it as the resolver stands (0 of 51,000 charts). Written on 2026-12-04, after the map was counted (the final check, finding 1). The code reads these lines first and falls back to the sentences of code.domainsResolve.notes (components/reading/domainsResolve.js:182 to 189). |
 
 ## Fields that draw it
 

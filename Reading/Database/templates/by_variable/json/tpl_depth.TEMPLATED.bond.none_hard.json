@@ -14,6 +14,7 @@
     "units": 1,
     "written": 1,
     "missing": 0,
+    "written_unreachable": 1,
     "status": "live",
     "source": {
       "kind": "station",
@@ -26,7 +27,7 @@
     "flag_note": {
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
     },
-    "notes": "One line, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:324).",
+    "notes": "One line, drawn when no clash, punishment or harm sits between the gates (components/reading/depthResolve.js:336). The station also holds bond.none_hard.nohour since 2026-12-04, a version for a reader with no birth hour. No code builds its key: it is stored and unread (ENG-Q3), so it is counted as out of reach and not as a unit.",
     "pages": [
       "guidance.blueprint.pairings"
     ],

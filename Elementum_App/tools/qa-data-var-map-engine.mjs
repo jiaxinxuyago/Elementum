@@ -1,0 +1,277 @@
+// ===================================================================
+// ELEMENTUM · the data variable map · the counts only the engine can prove (slow)
+// ===================================================================
+// tools/qa-data-var-map.mjs proves 118 axis counts from the engine's own lists in a second.
+// It cannot prove a count that is "the cells the engine can reach": that takes a run over many
+// charts. This test repeats the engine runs of Phase 2 of the map (the handoff of 2026-12-04,
+// work/2/base/scripts/count_engine.mjs and count_calendar.mjs) and compares what the engine
+// reaches with Reading/Database/datamap/axes.json. It exits 1 on a difference.
+//
+//   node tools/qa-data-var-map-engine.mjs            the full runs, two and a half to four minutes on four cores
+//   node tools/qa-data-var-map-engine.mjs --quick    one chart in eleven, for a first look. A sample cannot
+//                                                    prove a count: it fails only when the engine reaches
+//                                                    MORE than the map holds, or a cell the map does not list
+//   --source <dir>     read a scratch copy of the source
+//   --jobs <n>         the number of processes (default: the cores of the machine, four at most)
+//   npm run datamap:engine    the same as the first line
+//
+// It is NOT part of `npm run check`. Run it before a release, and after any change under src/engine
+// (or to a resolver under src/components that the runs call).
+//
+// What is proven, and by which run:
+//   STRUCTURE_STATE                 dense run: every day of 1940 to 2010 at the twelve double-hours and once
+//                                   with no hour (337,129 charts). The states structureOf returns, with the
+//                                   path that formed each. The rarest state is met in 3 charts, so nothing
+//                                   smaller than the whole run proves the count.
+//   FAMILY_ENERGY_STATE             calendar run: one birth for each month and hour of 1940 to 2010 (20,448
+//   FAMILY_PERIOD_POLE              charts), each read against the sixty years 2024 to 2083, 36 months and
+//   PERIOD_LEAD                     the 400 days from 2026-01-15, and against the twelve years 2024 to 2035
+//   YEAR_REACTION_FAMILY_STRENGTH   for the year's reactions.
+//   TIME_SPAN                       the spans a lift is worked out for, read from the page models of
+//                                   Life Chapters and the Almanac on every 500th chart of the calendar run.
+//   DOMAIN_MEASURE                  the measures domMeasure returns (JourneyStage.jsx), read as text: the
+//                                   function sits in a .jsx file and no engine function returns the set.
+//   DOMAIN_MEASURE_BAND             the product of DOMAIN_MEASURE and LEVEL_BAND.
+// Not proven by any run, and why, is printed at the end: a class that is one by definition, a set with
+// no count of its own, and the obsolete axes.
+// ===================================================================
+
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { fork } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
+import { loadMap, MapError } from './datamap/load.mjs'
+
+const __filename = fileURLToPath(import.meta.url)
+const SRC = path.resolve(path.dirname(__filename), '../src')
+const args = process.argv.slice(2)
+const argOf = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : null }
+const QUICK = args.includes('--quick')
+const STEP = QUICK ? 11 : 1 // one chart in eleven: a prime, so the sample mixes genders and hours
+const PART = argOf('--part') // set on a child process: "k/n"
+const Y0 = 1940
+const Y1 = 2010
+const TODAY = '2026-12-04' // the age of a reader is taken on the day the map was counted
+
+// ---- the engine, loaded once in each process
+async function engine() {
+  const A = SRC + '/'
+  const { calculateBaziChart } = await import(A + 'engine/calculator.js')
+  const { structureOf } = await import(A + 'engine/depth/index.js')
+  const { ruleStrength } = await import(A + 'engine/depth/pairings.js')
+  const { almanacContext, periodOf, readPeriod, leadsFor } = await import(A + 'engine/almanac/index.js')
+  const { yearSign } = await import(A + 'engine/almanac/yearSign.js')
+  const { buildEnergyChart } = await import(A + 'engine/buildEnergyChart.js')
+  const jd = await import(A + 'components/journey/journeyData.js')
+  const { STEM_CARD_DATA } = await import(A + 'content/index.js')
+  const { resolvePositions } = await import(A + 'components/reading/positionsResolve.js')
+  const { resolveChapters } = await import(A + 'components/reading/depthResolve.js')
+  const { resolveAlmanac } = await import(A + 'components/dashboard/almanac/almanacResolve.js')
+  return { calculateBaziChart, structureOf, ruleStrength, almanacContext, periodOf, readPeriod, leadsFor, yearSign, buildEnergyChart, jd, STEM_CARD_DATA, resolvePositions, resolveChapters, resolveAlmanac }
+}
+
+// ---- one share of the two runs. Gives { tallies: { name: [cells] }, charts, errors }
+async function runPart(k, n) {
+  const E = await engine()
+  const T = {}
+  const inc = (name, cell) => { (T[name] ||= new Set()).add(cell) }
+  const errs = {}
+  const safe = (name, f) => { try { return f() } catch (e) { const key = `${name}: ${String(e.message).slice(0, 90)}`; errs[key] = (errs[key] || 0) + 1; return null } }
+  const lc = (x) => String(x || '').toLowerCase()
+  const SIGN = (x) => (x > 0 ? 'grow' : x < 0 ? 'release' : 'even')
+  const charts = { dense: 0, calendar: 0 }
+
+  // the dense run: the structure of every chart, by the rules the page runs (v2)
+  let dayIndex = -1
+  for (let t = Date.UTC(Y0, 0, 1); t <= Date.UTC(Y1, 11, 31); t += 86400000) {
+    dayIndex++
+    if (dayIndex % STEP !== 0 || Math.floor(dayIndex / STEP) % n !== k) continue
+    const d = new Date(t)
+    const base = { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate(), location: 'Beijing' }
+    for (let j = 0; j < 13; j++) {
+      const hu = j === 12
+      const chart = safe('chart', () => E.calculateBaziChart({ ...base, hour: hu ? 12 : j * 2, hourUnknown: hu || undefined, gender: (dayIndex * 13 + j) % 2 ? 'male' : 'female' }))
+      if (!chart) continue
+      charts.dense++
+      const st = safe('structure', () => E.structureOf(chart, { strength: E.ruleStrength(chart), hourUnknown: hu, luck: chart.luckPillars, rules: 'v2' }))
+      if (st) inc('STRUCTURE_STATE', `${st.key}|${st.status}|${st.breakerId}|${st.path ?? '-'}`)
+    }
+  }
+
+  // the calendar run: what a year, a month and a day bring to a chart
+  let i = 0
+  for (let y = Y0; y <= Y1; y++) for (let mo = 1; mo <= 12; mo++) for (let h = 0; h < 24; h++) {
+    i++
+    if (i % STEP !== 0 || Math.floor(i / STEP) % n !== k) continue
+    const day = 1 + ((y * 7 + mo * 11 + h * 5) % 28)
+    const hu = i % 24 === 0
+    const chart = safe('chart', () => E.calculateBaziChart({ year: y, month: mo, day, hour: hu ? 12 : h, hourUnknown: hu, location: 'Beijing', gender: i % 2 ? 'male' : 'female' }))
+    if (!chart) continue
+    charts.calendar++
+    const ctx = E.almanacContext(chart, { hourUnknown: hu, birthDate: chart.meta.birthDate })
+    for (let yy = 2024; yy <= 2083; yy++) {
+      const p = E.periodOf('year', `${yy}-07-01`)
+      const r = safe('year', () => E.readPeriod(ctx, p, { asOf: `${yy}-07-01` }))
+      if (r) { inc('FAMILY_ENERGY_STATE.year', `${lc(r.energy.fn)}.${r.energy.state}`); inc('FAMILY_PERIOD_POLE.year', `${lc(r.energy.fn)}.${SIGN(r.energy.sign)}`) }
+      if (yy <= 2035) {
+        const ys = safe('yearSign', () => E.yearSign(chart, yy))
+        if (ys) for (const x of ys.reactions) inc('YEAR_REACTION_FAMILY_STRENGTH', `${x.id}.${x.strong ? 'strong' : 'weak'}`)
+      }
+    }
+    for (let q = 0; q < 36; q++) {
+      const d = `${2025 + Math.floor((q + 1) / 12)}-${String(((q + 1) % 12) + 1).padStart(2, '0')}-15`
+      const r = safe('month', () => E.readPeriod(ctx, E.periodOf('month', d), { asOf: d }))
+      if (r) inc('FAMILY_ENERGY_STATE.month', `${lc(r.energy.fn)}.${r.energy.state}`)
+    }
+    for (const r of safe('days', () => E.leadsFor(ctx, '2026-01-15', 400)) || []) {
+      const L = r.lead
+      inc('PERIOD_LEAD', L.gate ? `${L.kind}.${L.gate}` : L.kind === 'mark' ? `mark.${L.mark}` : L.kind === 'star' ? `star.${L.star}` : L.kind)
+      inc('FAMILY_ENERGY_STATE.day', `${lc(r.energy.fn)}.${r.energy.state}`)
+      inc('FAMILY_PERIOD_POLE.day', `${lc(r.energy.fn)}.${SIGN(r.energy.sign)}`)
+    }
+    // the spans a lift is worked out for, read from the page models
+    if (i % 500 === 0) {
+      const m = safe('journey', () => E.jd.buildJourneyModel({ chart, ec: E.buildEnergyChart(chart), identity: {}, card: E.STEM_CARD_DATA[chart.pillars.day.stem] }))
+      if (m) {
+        const opts = { hourUnknown: hu, condition: m.condition, roles: Object.fromEntries(Object.entries(m.byEl).map(([key, v]) => [key, v.role])), today: TODAY }
+        const ch = safe('chapters', () => E.resolveChapters(chart, E.resolvePositions(chart, hu), opts))
+        const hasLift = (x) => x && x.lift && Number.isInteger(x.lift.step)
+        if (ch) {
+          if ((ch.chapters || []).some((c) => hasLift(c.energy))) inc('TIME_SPAN', 'chapter')
+          if ((ch.chapters || []).some((c) => (c.decades || []).some(hasLift))) inc('TIME_SPAN', 'decade')
+          if ((ch.years || []).some(hasLift)) inc('TIME_SPAN', 'year')
+        }
+        for (const kind of ['day', 'month', 'year']) {
+          const al = safe(`almanac.${kind}`, () => E.resolveAlmanac(chart, { kind, date: TODAY, hourUnknown: hu, birthDate: chart.meta.birthDate }))
+          if (hasLift(al)) inc('TIME_SPAN', kind)
+        }
+      }
+    }
+  }
+  return { charts, errors: errs, tallies: Object.fromEntries(Object.entries(T).map(([name, set]) => [name, [...set]])) }
+}
+
+if (PART) {
+  const [k, n] = PART.split('/').map(Number)
+  const out = await runPart(k, n)
+  process.send(out, () => process.exit(0))
+} else {
+  // ---- the parent: read the map, share the runs out, compare
+  let map
+  try { map = loadMap(argOf('--source') ? { dir: argOf('--source') } : {}) } catch (e) {
+    if (e instanceof MapError) { console.error(e.message); process.exit(1) }
+    throw e
+  }
+  const jobs = Math.max(1, Number(argOf('--jobs')) || Math.min(4, os.availableParallelism ? os.availableParallelism() : os.cpus().length))
+  const t0 = Date.now()
+  console.log(`data variable map, the engine runs${QUICK ? ' (--quick: one chart in eleven, a first look and not a proof)' : ''}: ${jobs} ${jobs === 1 ? 'process' : 'processes'}. The full runs take two and a half to four minutes on four cores.`)
+  const parts = await Promise.all(Array.from({ length: jobs }, (_, k) => new Promise((resolve, reject) => {
+    const child = fork(__filename, [...(QUICK ? ['--quick'] : []), '--part', `${k}/${jobs}`], { stdio: ['ignore', 'inherit', 'inherit', 'ipc'] })
+    let got = null
+    child.on('message', (m) => { got = m })
+    child.on('exit', (code) => (got ? resolve(got) : reject(new Error(`share ${k + 1} of ${jobs} ended with code ${code} and sent no result`))))
+    child.on('error', reject)
+  }))).catch((e) => { console.error(`✗ the engine runs could not finish: ${e.message}`); process.exit(1) })
+  const T = {}
+  const errors = {}
+  const charts = { dense: 0, calendar: 0 }
+  for (const p of parts) {
+    for (const [name, cells] of Object.entries(p.tallies)) for (const c of cells) (T[name] ||= new Set()).add(c)
+    for (const [key, cnt] of Object.entries(p.errors)) errors[key] = (errors[key] || 0) + cnt
+    charts.dense += p.charts.dense
+    charts.calendar += p.charts.calendar
+  }
+  const cells = (...names) => { const out = new Set(); for (const nm of names) for (const c of T[nm] || []) out.add(c); return out }
+
+  // DOMAIN_MEASURE: the object domMeasure returns, read from the source. `seats` is a working number, not a measure.
+  const domMeasures = () => {
+    const text = fs.readFileSync(path.join(SRC, 'components/journey/JourneyStage.jsx'), 'utf8')
+    const i = text.indexOf('const domMeasure = (() => {')
+    if (i < 0) throw new Error('JourneyStage.jsx has no domMeasure')
+    const body = text.slice(i, text.indexOf('})();', i))
+    const m = /return \{([^;]*)\};/.exec(body)
+    if (!m) throw new Error('domMeasure returns no object literal')
+    const keys = []
+    let depth = 0
+    let cur = ''
+    for (const ch of m[1] + ',') {
+      if ('([{'.includes(ch)) depth++
+      else if (')]}'.includes(ch)) depth--
+      if (ch === ',' && depth === 0) { const key = /^\s*([A-Za-z_]\w*)/.exec(cur); if (key) keys.push(key[1]); cur = '' } else cur += ch
+    }
+    return new Set(keys.filter((x) => x !== 'seats'))
+  }
+
+  // ---- the proofs: axis id -> { run, reached: Set, parts: { label: Set } }
+  const PROOFS = {
+    STRUCTURE_STATE: { run: 'dense', reached: cells('STRUCTURE_STATE') },
+    FAMILY_ENERGY_STATE: { run: 'calendar', reached: cells('FAMILY_ENERGY_STATE.day', 'FAMILY_ENERGY_STATE.month', 'FAMILY_ENERGY_STATE.year'), parts: { 'a day': cells('FAMILY_ENERGY_STATE.day'), 'a month': cells('FAMILY_ENERGY_STATE.month'), 'a year': cells('FAMILY_ENERGY_STATE.year') } },
+    FAMILY_PERIOD_POLE: { run: 'calendar', reached: cells('FAMILY_PERIOD_POLE.day', 'FAMILY_PERIOD_POLE.year'), parts: { 'a day': cells('FAMILY_PERIOD_POLE.day'), 'a year': cells('FAMILY_PERIOD_POLE.year') } },
+    YEAR_REACTION_FAMILY_STRENGTH: { run: 'calendar', reached: cells('YEAR_REACTION_FAMILY_STRENGTH') },
+    PERIOD_LEAD: { run: 'calendar', reached: cells('PERIOD_LEAD') },
+    TIME_SPAN: { run: 'calendar', reached: cells('TIME_SPAN') },
+  }
+  const fails = []
+  const lines = []
+  const label = (a) => `${a.display} × ${a.count}`
+  const pad = (x, w) => String(x).padEnd(w)
+  for (const [id, p] of Object.entries(PROOFS)) {
+    const a = map.AX[id]
+    if (!a) { fails.push(`${id}: this test holds a proof for an axis the map no longer has`); continue }
+    const got = p.reached.size
+    const members = Array.isArray(a.members) && a.members.length === a.count ? new Set(a.members) : null
+    const stray = members ? [...p.reached].filter((c) => !members.has(c)) : []
+    const unmet = members ? [...members].filter((c) => !p.reached.has(c)) : []
+    const partsLine = p.parts ? ` (${Object.entries(p.parts).map(([w, set]) => `${set.size} for ${w}`).join(', ')})` : ''
+    let ok = true
+    if (stray.length) { ok = false; fails.push(`${label(a)}: the engine reaches ${stray.length === 1 ? 'a cell' : 'cells'} the map does not list: ${stray.slice(0, 6).join(', ')}`) }
+    if (got > a.count) { ok = false; fails.push(`${label(a)}: the engine reaches ${got}${partsLine}. For example: ${[...p.reached].slice(0, 3).join(', ')}`) }
+    if (!QUICK && got < a.count) { ok = false; fails.push(`${label(a)}: the engine reaches ${got}${partsLine}${unmet.length ? `. Not met: ${unmet.slice(0, 6).join(', ')}` : ''}`) }
+    lines.push(`  ${ok ? (QUICK && got < a.count ? '·' : '✓') : '✗'} ${pad(label(a), 40)} ${pad(p.run, 9)} ${got} reached${partsLine}${QUICK && got < a.count ? ', in a sample' : ''}`)
+  }
+  // DOMAIN_MEASURE from the text, then its product
+  {
+    const a = map.AX.DOMAIN_MEASURE
+    let got = null
+    try { got = domMeasures() } catch (e) { fails.push(`DOMAIN_MEASURE: the proof could not run: ${e.message}`) }
+    if (a && got) {
+      const want = new Set(a.members || [])
+      const same = got.size === a.count && [...got].every((x) => want.has(x))
+      if (!same) fails.push(`${label(a)}: domMeasure returns ${got.size} measures (${[...got].join(', ')})`)
+      lines.push(`  ${same ? '✓' : '✗'} ${pad(label(a), 40)} ${pad('text', 9)} ${got.size} returned by domMeasure (${[...got].join(', ')})`)
+      const b = map.AX.DOMAIN_MEASURE_BAND
+      if (b) {
+        const other = (b.of || []).filter((x) => x !== 'DOMAIN_MEASURE').reduce((nn, x) => nn * map.AX[x].count, 1)
+        const prod = got.size * other
+        if (prod !== b.count) fails.push(`${label(b)}: ${got.size} measures by ${other} bands is ${prod}`)
+        lines.push(`  ${prod === b.count ? '✓' : '✗'} ${pad(label(b), 40)} ${pad('product', 9)} ${got.size} × ${other}`)
+      }
+    }
+  }
+  const BY_DEFINITION = {
+    PART: 'no count of its own: the number of parts is on each variable',
+    TEMPLATED: 'one by definition: text written once for every reader',
+    CHART: 'one by definition: one chart a reader',
+    PAIR: 'one by definition: one pair at a time',
+    NONE: 'no class: a free number or date',
+    ROLE_STATE: 'obsolete: read from the keys of two retired templates',
+    PRESENCE: 'obsolete: empty in the station and read by nothing',
+  }
+  const errList = Object.entries(errors)
+  for (const [key, cnt] of errList) fails.push(`the engine threw ${cnt} ${cnt === 1 ? 'time' : 'times'}: ${key}`)
+  console.log(`  charts: ${charts.dense.toLocaleString('en-US')} in the dense run, ${charts.calendar.toLocaleString('en-US')} in the calendar run. ${Math.round((Date.now() - t0) / 1000)} seconds.`)
+  for (const l of lines) console.log(l)
+  console.log('  Not proven by any run:')
+  for (const [id, why] of Object.entries(BY_DEFINITION)) if (map.AX[id]) console.log(`  · ${pad(label(map.AX[id]), 40)} ${why}`)
+  if (fails.length) {
+    console.error(`✗ data variable map, the engine runs: ${fails.length} ${fails.length === 1 ? 'difference' : 'differences'} between what the engine reaches and Reading/Database/datamap/axes.json`)
+    for (const f of fails) console.error(`    ${f}`)
+    console.error('  If the engine is right, change the count with node tools/datamap/set-count.mjs AXIS N (and the members, the cells cut and the proof on the axis by hand), then run node tools/build-data-var-map.mjs.')
+    process.exit(1)
+  }
+  const n = Object.keys(PROOFS).length + 2
+  console.log(QUICK
+    ? `✓ data variable map, the engine runs (--quick): no count of the ${n} is passed by the sample. The full run is the proof.`
+    : `✓ data variable map, the engine runs: ${n} of ${n} axis counts equal what the engine reaches.`)
+}

@@ -6,7 +6,9 @@
 // when its Schema tab opens, so no chunk a reader loads grows.
 //
 // The shape is fixed by section 7 of the plan (03_PHASES_3_TO_5.md of the
-// 2026-12-04 handoff) and holds no key that section does not name. Compact JSON,
+// 2026-12-04 handoff) and holds no key that section does not name, but one:
+// totals.flags (added with the upkeep tools, backlog item B5), the flag totals
+// in one unit each, so the Flags view prints the numbers of REA_03 and the workbook. Compact JSON,
 // one line. Every key is always there, so the dev bar never tests for one.
 // Never hand-edit the file: run node tools/build-data-var-map.mjs.
 // ===================================================================
@@ -93,7 +95,9 @@ export function slim(map) {
   const t = map.totals
   return {
     hash: map.hash,
-    totals: { axes: t.axes, variables: t.variables, pages: t.pages, fields: t.fields, obsolete: t.obsolete, obsolete_by_status: t.obsolete_by_status },
+    // totals.flags: the flag totals, one unit each, as REA_03 and the workbook print them (flagTotalsOf in load.mjs).
+    // A field is counted once, however many of its bindings carry the flag. `words` is the line to print.
+    totals: { axes: t.axes, variables: t.variables, pages: t.pages, fields: t.fields, obsolete: t.obsolete, obsolete_by_status: t.obsolete_by_status, flags: t.flags },
     axes,
     variables,
     pages,

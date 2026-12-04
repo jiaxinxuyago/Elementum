@@ -412,6 +412,7 @@ export function totalsOf(map) {
     return out
   }
   return {
+    flags: flagTotalsOf(map),
     axes: axes.length,
     axes_by_kind: countBy(axes, (a) => a.kind),
     axes_by_status: countBy(axes, (a) => a.status),
@@ -439,6 +440,46 @@ export function totalsOf(map) {
     obsolete_by_status: countBy(obsolete, (o) => o.status),
     no_door: obsolete.filter((o) => (o.flags || []).includes('NO_DOOR')).length,
   }
+}
+
+// The flag totals, in one unit each. Every output prints these numbers and no other count of a flag
+// (the document, the workbook and the dev bar's slim copy under totals.flags).
+//   A FIELD is counted once, however many of its bindings carry the flag.
+//   Axes and variables are counted as axes and variables. NO_DOOR sits on rows of the obsolete list.
+// `bindings` is given beside `fields` because the workbook lists one row a binding: its head says how many fields those rows are.
+// `words` is the line to print: "67 axes, 173 variables, 218 fields".
+export const FLAG_UNIT_RULE = 'A field is counted once, however many of its bindings carry the flag. Axes and variables are counted as axes and variables.'
+export function flagTotalsOf(map) {
+  const { axes, variables, pages, obsolete } = map
+  const fields = pages.flatMap((p) => p.fields)
+  const num = (n) => Number(n).toLocaleString('en-US')
+  const word = (n, one, many) => `${num(n)} ${n === 1 ? one : many}`
+  const out = { unit: FLAG_UNIT_RULE }
+  for (const f of FLAGS) {
+    if (f === 'NO_DOOR') {
+      const rows = obsolete.filter((o) => (o.flags || []).includes(f)).length
+      out[f] = { rows, words: word(rows, 'obsolete row', 'obsolete rows') }
+      continue
+    }
+    const row = {}
+    const parts = []
+    if (f !== 'NOT_IN_STATION') {
+      row.axes = axes.filter((a) => (a.flags || []).includes(f)).length
+      parts.push(word(row.axes, 'axis', 'axes'))
+    }
+    row.variables = variables.filter((v) => (v.flags || []).includes(f)).length
+    parts.push(word(row.variables, 'variable', 'variables'))
+    // A field never carries AXIS_CHANGED: the flag is about the older documents, not about a page.
+    if (FIELD_FLAGS.includes(f)) {
+      row.fields = fields.filter((x) => (x.flags || []).includes(f)).length
+      row.bindings = fields.reduce((n, x) => n + x.vars.filter((e) => (e.flags || []).includes(f)).length, 0)
+      parts.push(word(row.fields, 'field', 'fields'))
+    }
+    if (f === 'NEW_AXIS') row.tiers = Object.fromEntries(NEW_AXIS_TIERS.map((t) => [t, axes.filter((a) => a.new_axis_tier === t).length]))
+    row.words = parts.join(', ')
+    out[f] = row
+  }
+  return out
 }
 
 // Run alone: node tools/datamap/load.mjs   prints the totals, exit 1 when a rule fails.
