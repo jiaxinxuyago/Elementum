@@ -255,8 +255,12 @@
         "key": "candidates.appr_tail"
       },
       "pages": [],
-      "flags": [],
-      "flag_note": {},
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REMEDY: REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2)."
+      },
       "notes": "",
       "read": "yes",
       "reader": [
@@ -334,12 +338,8 @@
         "key": "candidates.edge"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_GOD: REA_03 section 1 marks ELEMENT·GOD Planned. It is written 50 of 50 and drawn."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Five lines a cell: the lead, three part-of-life lines, the measure line.",
       "read": "yes",
       "reader": [
@@ -368,12 +368,8 @@
         "key": "candidates.mechanism"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Four lines a pair: the classical line in Chinese, the base line, the turn for an energy to grow, the turn for an energy to release.",
       "read": "yes",
       "reader": [
@@ -401,12 +397,8 @@
         "key": "candidates.function"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Seven lines a pair: the function name, and a definition and an advice line for grow, release and keep.",
       "read": "yes",
       "reader": [
@@ -435,12 +427,8 @@
         "key": "candidates.cta_verdict"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -532,12 +520,8 @@
         "key": "candidates.mechanism_yin"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "A sparse override of the base line and the two turns, written in 19 of 25 files where the yin Day Master reads differently (ruling 4). Units as counted: 46.",
       "read": "yes",
       "reader": [
@@ -564,12 +548,8 @@
         "key": "candidates.head"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "The yang Day Master's wording. The yin one reads ELEMENT_PAIR.head_yin.",
       "read": "yes",
       "reader": [
@@ -598,12 +578,8 @@
         "key": "candidates.head_yin"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -632,12 +608,8 @@
         "key": "candidates.story"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "The yang Day Master's wording. The yin one reads ELEMENT_PAIR.story_yin.",
       "read": "yes",
       "reader": [
@@ -663,12 +635,8 @@
         "key": "candidates.story_yin"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_PAIR: REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -1303,12 +1271,8 @@
         "key": "candidates.yourNature_desc"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "STEM_BAND: REA_03 section 1 marks STEM·BAND Planned. It is written 30 of 30 and drawn."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -1449,8 +1413,12 @@
         "key": "candidates.term"
       },
       "pages": [],
-      "flags": [],
-      "flag_note": {},
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REMEDY: REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2)."
+      },
       "notes": "The remedy half of the station key CONDITION.term: the folder CONDITION holds the two remedy files beside the three conditions (ruling 2).",
       "read": "yes",
       "reader": [],
@@ -1474,8 +1442,12 @@
         "key": "candidates.defline"
       },
       "pages": [],
-      "flags": [],
-      "flag_note": {},
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REMEDY: REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2)."
+      },
       "notes": "The remedy half of the station key CONDITION.defline: the folder CONDITION holds the two remedy files beside the three conditions (ruling 2).",
       "read": "yes",
       "reader": [
@@ -5758,13 +5730,11 @@
       "pages": [],
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "AXIS_CHANGED"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. It must be created as a home for content.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7).",
-        "AXIS_CHANGED": "JIAZI: The contract file lists annualPillar 60 as available. No list of the sixty stands in code, and REA_01 does not name the class."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
       },
       "notes": "Two forms: the teaser shown to Free for Seeker and the one shown to Seeker for Advisor. Written for 丙午 and 丁未.",
       "read": "yes",
@@ -5794,13 +5764,11 @@
       "pages": [],
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "AXIS_CHANGED"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. It must be created as a home for content.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7).",
-        "AXIS_CHANGED": "JIAZI: The contract file lists annualPillar 60 as available. No list of the sixty stands in code, and REA_01 does not name the class."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
       },
       "notes": "Written for 乙巳, 丙午 and 丁未.",
       "read": "yes",
@@ -7009,13 +6977,11 @@
       "pages": [],
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "AXIS_CHANGED"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. It must be created as a home for content.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7).",
-        "AXIS_CHANGED": "JIAZI: The contract file lists annualPillar 60 as available. No list of the sixty stands in code, and REA_01 does not name the class."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
       },
       "notes": "Units 1 a year, not 60: the figure of the year in progress, its animal, and the reader's hexagram with one of six lines. Engine: 384 of 384 hexagram lines met.",
       "aliases": [
@@ -7297,12 +7263,8 @@
         "key": "candidates.edge (a new key, to be written)"
       },
       "pages": [],
-      "flags": [
-        "AXIS_CHANGED"
-      ],
-      "flag_note": {
-        "AXIS_CHANGED": "ELEMENT_GOD: REA_03 section 1 marks ELEMENT·GOD Planned. It is written 50 of 50 and drawn."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "CBR-3 A: 50 leads. Today the edge block is held back for such an energy.",
       "ruling": "CBR-3 A"
     },
@@ -7963,13 +7925,11 @@
       "pages": [],
       "flags": [
         "NEW_AXIS",
-        "SPECIAL_FAMILY",
-        "AXIS_CHANGED"
+        "SPECIAL_FAMILY"
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. It must be created as a home for content.",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7).",
-        "AXIS_CHANGED": "JIAZI: The contract file lists annualPillar 60 as available. No list of the sixty stands in code, and REA_01 does not name the class."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is needed each year, and three are written (乙巳 lived, 丙午, 丁未). It grows one a year (ruling 7)."
       },
       "notes": "ASR-3 A: one painting a year sign. The Year page shows three years (2025, 2026, 2027), and one of the three is painted (the Fire Horse). The Fire Goat is due before 4 February 2027. The full class is 60 and grows one a year.",
       "files_on_disk": 1,

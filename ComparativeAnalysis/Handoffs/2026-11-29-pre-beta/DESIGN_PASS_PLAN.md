@@ -1418,3 +1418,11 @@ HK1 started 2026-12-04 06:39 UTC as its own session: session_01YXTNNQz6xY3gk9hci
 - Cleanup: a file is removed only if nothing reads or cites it, it is not the only record of a ruling or result, and its purpose has ended. Unsure means keep and list.
 - Stale citations in the off-limits files are listed, not fixed, for a later documentation pass.
 - Its report: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md`, with every deleted path and the commit that last held it.
+
+### 2026-12-04, 09:58 UTC: the data variable map, Phase 1 passed
+
+The owner is asleep. No owner message since "Good night, show me the full report in the morning". Record of the night so far:
+- Phase 1 (census of UI fields, inventory of the variable base) passed its buddy checks at 09:58 UTC. The census failed its first check (4 blockers) and was rebuilt: 140 page templates, 3,359 fields. The inventory was checked three times. Log: `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/PHASE_LOG.md`.
+- The director's rulings on axes and classes are 1 to 25 in `01_AXIS_RULINGS.md` (the owner gave leave to decide these without asking). Flags for the owner so far: the new axis `PERIOD_SIDE` × 2, two sentences written in page code with an unread station twin, and the year switch falling back to the older year layout from 4 February 2027.
+- Phase 2 started 09:58 UTC: builder 2A (the variable base, counts proven by the engine) and four page builders (2P1 to 2P4), then a merge and a buddy check. Plans: `02_PHASE2.md`, `02b_PAGE_BUILDER_TASK.md`, `03_PHASES_3_TO_5.md`.
+- Nothing in the app has changed tonight. Every push so far is documents in the data map folder.
