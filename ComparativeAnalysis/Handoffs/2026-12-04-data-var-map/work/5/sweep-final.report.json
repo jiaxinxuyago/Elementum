@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:5199/",
- "map": "e62bee0836086f91864486d69f698663e9d7e93d29c946c5467bd0a2a46fb944",
+ "map": "a2d67a70e8a41828e0ef514dfc5f0863fc24f1d20bbf435236dff84a236115aa",
  "total": {
   "pages": 135,
   "pass": 131,
@@ -8,16 +8,18 @@
   "missed": 0,
   "not_walked": 3,
   "bar": 1,
-  "thin": 1,
+  "thin": 0,
   "from_code_signal_tested": [
    "guidance.mentor",
    "almanac.year.zodiac.meetings",
    "profile",
    "profile.auth"
   ],
-  "stops": 1653,
+  "stops": 3861,
   "stray_fails": 0,
   "runs": [
+   "fixed",
+   "tab",
    "ref:free",
    "ref:seeker",
    "ref:advisor",
@@ -28,10 +30,84 @@
    "nohour:seeker",
    "nohour:advisor",
    "nohour2:advisor",
-   "meet:advisor"
+   "meet:advisor",
+   "ref:free:667",
+   "ref:seeker:667",
+   "ref:advisor:667",
+   "b:free:667",
+   "b:seeker:667",
+   "b:advisor:667",
+   "bal:advisor:667",
+   "bal:seeker:667",
+   "bal:free:667",
+   "nohour:advisor:667",
+   "ref:free:600",
+   "ref:seeker:600",
+   "b:free:600",
+   "b:seeker:600",
+   "bal:advisor:600"
   ],
-  "seconds": 569
+  "seconds": 1092
  },
+ "by_height": [
+  {
+   "frame": 844,
+   "stops": 1668,
+   "failed": 0
+  },
+  {
+   "frame": 667,
+   "stops": 1488,
+   "failed": 0
+  },
+  {
+   "frame": 600,
+   "stops": 705,
+   "failed": 0
+  }
+ ],
+ "continued_cards": [
+  {
+   "run": "ref:free:667",
+   "label": "almanac.month.lands card 2 (almanac-month-lands-2026-11-07)",
+   "page": "almanac.month.lands.open",
+   "frame": 667,
+   "holds": "a lock (al-lock)",
+   "rows": 1
+  },
+  {
+   "run": "b:free:667",
+   "label": "almanac.month.lands card 2 (almanac-month-lands-2026-11-07)",
+   "page": "almanac.month.lands.open",
+   "frame": 667,
+   "holds": "a lock (al-lock)",
+   "rows": 1
+  },
+  {
+   "run": "bal:free:667",
+   "label": "almanac.month.lands card 2 (almanac-month-lands-2026-11-07)",
+   "page": "almanac.month.lands.open",
+   "frame": 667,
+   "holds": "a lock (al-lock)",
+   "rows": 1
+  },
+  {
+   "run": "ref:free:600",
+   "label": "almanac.month.lands card 2 (almanac-month-lands-2026-11-07)",
+   "page": "almanac.month.lands.open",
+   "frame": 600,
+   "holds": "a lock (al-lock)",
+   "rows": 1
+  },
+  {
+   "run": "b:free:600",
+   "label": "almanac.month.lands card 2 (almanac-month-lands-2026-11-07)",
+   "page": "almanac.month.lands.open",
+   "frame": 600,
+   "holds": "a lock (al-lock)",
+   "rows": 1
+  }
+ ],
  "rows": [
   {
    "id": "firstrun.loading",
@@ -52,6 +128,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 1,
@@ -78,6 +157,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 1,
    "lit": 100,
@@ -102,6 +184,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 1,
@@ -128,6 +213,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 1,
    "lit": 100,
@@ -152,6 +240,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 1,
@@ -178,6 +269,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 1,
    "lit": 100,
@@ -202,6 +296,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 2,
@@ -228,6 +325,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 0,
    "lit": 0,
@@ -252,6 +352,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 0,
@@ -278,6 +381,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 0,
    "lit": 0,
@@ -303,6 +409,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 1,
    "lit": 100,
@@ -312,7 +421,7 @@
    "id": "firstrun.welcome",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 9,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -327,6 +436,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 2,
@@ -353,6 +465,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 10,
    "lit": 100,
@@ -377,6 +492,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 5,
@@ -403,6 +521,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 13,
    "lit": 100,
@@ -427,6 +548,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 10,
@@ -453,6 +577,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 7,
    "lit": 100,
@@ -477,6 +604,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 10,
@@ -505,6 +635,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 23,
    "lit": 89,
@@ -529,6 +662,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 7,
@@ -555,6 +691,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 5,
    "lit": 100,
@@ -579,6 +718,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 14,
@@ -605,6 +747,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 9,
    "lit": 100,
@@ -629,6 +774,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 5,
@@ -655,6 +803,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 9,
    "lit": 100,
@@ -680,6 +831,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 11,
    "lit": 91,
@@ -689,10 +843,11 @@
    "id": "reading.dm.condition",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -706,6 +861,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -716,10 +876,11 @@
    "id": "reading.dm.core",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -733,6 +894,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 12,
@@ -743,10 +909,11 @@
    "id": "reading.dm.energies",
    "state": "pass",
    "from_code": false,
-   "stops": 20,
+   "stops": 50,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -760,6 +927,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 16,
@@ -770,10 +942,11 @@
    "id": "reading.dm.run",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -787,6 +960,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 17,
@@ -797,10 +975,11 @@
    "id": "reading.dm.who",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -814,6 +993,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -840,6 +1024,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 24,
    "lit": 100,
@@ -849,10 +1036,12 @@
    "id": "reading.energy.fn.keywords",
    "state": "pass",
    "from_code": false,
-   "stops": 60,
+   "stops": 90,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -864,6 +1053,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -874,10 +1068,12 @@
    "id": "reading.energy.fn.measures",
    "state": "pass",
    "from_code": false,
-   "stops": 30,
+   "stops": 45,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -889,6 +1085,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 11,
@@ -899,10 +1100,12 @@
    "id": "reading.energy.fn.open",
    "state": "pass",
    "from_code": false,
-   "stops": 30,
+   "stops": 45,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -914,6 +1117,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -924,10 +1132,12 @@
    "id": "reading.energy.fn.remedy",
    "state": "pass",
    "from_code": false,
-   "stops": 30,
+   "stops": 45,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -939,6 +1149,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 11,
@@ -949,10 +1164,11 @@
    "id": "reading.energy.fn.where",
    "state": "pass",
    "from_code": false,
-   "stops": 12,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "ref"
    ],
    "tiers": [
@@ -964,6 +1180,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -974,10 +1195,12 @@
    "id": "reading.energy.own.hold",
    "state": "pass",
    "from_code": false,
-   "stops": 30,
+   "stops": 45,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -989,6 +1212,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -999,10 +1227,12 @@
    "id": "reading.energy.own.nature",
    "state": "pass",
    "from_code": false,
-   "stops": 30,
+   "stops": 45,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1015,19 +1245,26 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 11,
-   "lit": 82,
+   "lit": 91,
    "fails": []
   },
   {
    "id": "reading.energy.own.why",
    "state": "pass",
    "from_code": false,
-   "stops": 30,
+   "stops": 45,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1039,6 +1276,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 11,
@@ -1065,6 +1307,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 13,
    "lit": 100,
@@ -1089,6 +1334,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 24,
@@ -1115,19 +1363,24 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 5,
-   "lit": 60,
+   "lit": 80,
    "fails": []
   },
   {
    "id": "guidance.blueprint.open",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1139,6 +1392,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 4,
@@ -1149,10 +1407,12 @@
    "id": "guidance.blueprint.pairings",
    "state": "pass",
    "from_code": false,
-   "stops": 3,
+   "stops": 16,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1161,19 +1421,26 @@
    "page_tiers": [
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 10,
-   "lit": 90,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "guidance.blueprint.runs",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 13,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1181,6 +1448,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -1191,10 +1463,12 @@
    "id": "guidance.blueprint.season",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 12,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1202,6 +1476,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 12,
@@ -1212,10 +1491,12 @@
    "id": "guidance.blueprint.seen",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 12,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1223,6 +1504,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 6,
@@ -1233,10 +1519,12 @@
    "id": "guidance.blueprint.structure",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 12,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1245,19 +1533,26 @@
    "page_tiers": [
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 8,
-   "lit": 88,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "guidance.blueprint.unseen",
    "state": "pass",
    "from_code": false,
-   "stops": 3,
+   "stops": 13,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1265,6 +1560,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -1275,10 +1575,11 @@
    "id": "guidance.chapters.board",
    "state": "pass",
    "from_code": false,
-   "stops": 34,
+   "stops": 93,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1293,19 +1594,25 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 19,
-   "lit": 74,
+   "lit": 68,
    "fails": []
   },
   {
    "id": "guidance.chapters.chapter",
    "state": "pass",
    "from_code": false,
-   "stops": 61,
+   "stops": 167,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1320,19 +1627,25 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 19,
-   "lit": 89,
+   "lit": 79,
    "fails": []
   },
   {
    "id": "guidance.chapters.close",
    "state": "pass",
    "from_code": false,
-   "stops": 8,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1346,6 +1659,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 2,
@@ -1356,10 +1674,11 @@
    "id": "guidance.chapters.decade",
    "state": "pass",
    "from_code": false,
-   "stops": 62,
-   "as_second_block": 24,
+   "stops": 164,
+   "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1374,16 +1693,21 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 33,
-   "lit": 100,
+   "lit": 48,
    "fails": []
   },
   {
    "id": "guidance.chapters.gap",
    "state": "pass",
    "from_code": false,
-   "stops": 7,
+   "stops": 9,
    "as_second_block": 0,
    "charts": [
     "nohour2",
@@ -1399,6 +1723,10 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    667,
+    844
+   ],
    "short": false,
    "fields": 10,
    "lit": 90,
@@ -1408,10 +1736,11 @@
    "id": "guidance.chapters.open",
    "state": "pass",
    "from_code": false,
-   "stops": 17,
+   "stops": 44,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1425,6 +1754,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -1435,10 +1769,11 @@
    "id": "guidance.chapters.sections",
    "state": "pass",
    "from_code": false,
-   "stops": 72,
-   "as_second_block": 58,
+   "stops": 169,
+   "as_second_block": 36,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1450,6 +1785,11 @@
    "page_tiers": [
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 14,
@@ -1460,10 +1800,11 @@
    "id": "guidance.chapters.years",
    "state": "pass",
    "from_code": false,
-   "stops": 40,
+   "stops": 112,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1474,19 +1815,26 @@
    "page_tiers": [
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 17,
-   "lit": 88,
+   "lit": 94,
    "fails": []
   },
   {
    "id": "guidance.domain.decade",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 39,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1494,6 +1842,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -1504,10 +1857,12 @@
    "id": "guidance.domain.how",
    "state": "pass",
    "from_code": false,
-   "stops": 24,
+   "stops": 84,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1520,19 +1875,25 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 12,
-   "lit": 92,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "guidance.domain.locked",
    "state": "pass",
    "from_code": false,
-   "stops": 40,
+   "stops": 140,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "ref"
    ],
    "tiers": [
@@ -1542,6 +1903,11 @@
    "page_tiers": [
     "free",
     "seeker"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 10,
@@ -1552,10 +1918,12 @@
    "id": "guidance.domain.open",
    "state": "pass",
    "from_code": false,
-   "stops": 72,
+   "stops": 252,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1567,6 +1935,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 13,
@@ -1577,13 +1950,16 @@
    "id": "guidance.domain.seats",
    "state": "pass",
    "from_code": false,
-   "stops": 17,
+   "stops": 126,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
+    "free",
     "seeker",
     "advisor"
    ],
@@ -1591,19 +1967,26 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 11,
-   "lit": 91,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "guidance.domain.year",
    "state": "pass",
    "from_code": false,
-   "stops": 9,
+   "stops": 32,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -1611,6 +1994,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -1637,6 +2025,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 8,
    "lit": 100,
@@ -1661,6 +2052,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 8,
@@ -1687,6 +2081,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 3,
    "lit": 33,
@@ -1696,20 +2093,27 @@
    "id": "guidance.stars.close",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 17,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour",
     "ref"
    ],
    "tiers": [
     "free",
-    "seeker"
+    "seeker",
+    "advisor"
    ],
    "page_tiers": [
     "free",
     "seeker"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 3,
@@ -1720,10 +2124,11 @@
    "id": "guidance.stars.guests",
    "state": "pass",
    "from_code": false,
-   "stops": 83,
+   "stops": 216,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1737,6 +2142,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -1747,10 +2157,11 @@
    "id": "guidance.stars.open",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1764,6 +2175,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 3,
@@ -1774,10 +2190,11 @@
    "id": "guidance.stars.years",
    "state": "pass",
    "from_code": false,
-   "stops": 13,
+   "stops": 37,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1787,6 +2204,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -1813,6 +2235,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 4,
    "lit": 100,
@@ -1837,6 +2262,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 4,
@@ -1863,6 +2291,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 11,
    "lit": 100,
@@ -1872,22 +2303,30 @@
    "id": "almanac.day.cond.behind",
    "state": "pass",
    "from_code": false,
-   "stops": 3,
+   "stops": 11,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour",
     "ref"
    ],
    "tiers": [
-    "free"
+    "free",
+    "seeker",
+    "advisor"
    ],
    "page_tiers": [
     "free",
     "seeker",
     "advisor"
    ],
-   "short": true,
+   "heights": [
+    600,
+    667,
+    844
+   ],
+   "short": false,
    "fields": 1,
    "lit": 100,
    "fails": []
@@ -1896,10 +2335,11 @@
    "id": "almanac.day.cond.measures",
    "state": "pass",
    "from_code": false,
-   "stops": 17,
+   "stops": 47,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1914,19 +2354,25 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 8,
-   "lit": 88,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "almanac.day.cond.open",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1940,6 +2386,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -1950,10 +2401,11 @@
    "id": "almanac.day.cond.why.1",
    "state": "pass",
    "from_code": false,
-   "stops": 4,
+   "stops": 9,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1963,6 +2415,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 3,
@@ -1973,9 +2430,11 @@
    "id": "almanac.day.cond.why.2",
    "state": "pass",
    "from_code": false,
-   "stops": 3,
+   "stops": 10,
    "as_second_block": 0,
    "charts": [
+    "b",
+    "bal",
     "nohour2",
     "nohour",
     "ref"
@@ -1986,6 +2445,11 @@
    "page_tiers": [
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 2,
    "lit": 100,
@@ -1995,10 +2459,12 @@
    "id": "almanac.day.sits.behind",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 2,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2010,6 +2476,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 2,
@@ -2020,10 +2491,12 @@
    "id": "almanac.day.sits.lands",
    "state": "pass",
    "from_code": false,
-   "stops": 4,
+   "stops": 14,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2033,6 +2506,11 @@
    "page_tiers": [
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -2043,10 +2521,12 @@
    "id": "almanac.day.sits.open",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2058,6 +2538,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -2068,10 +2553,12 @@
    "id": "almanac.day.sits.week",
    "state": "pass",
    "from_code": false,
-   "stops": 4,
+   "stops": 19,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2081,6 +2568,11 @@
    "page_tiers": [
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -2091,10 +2583,12 @@
    "id": "almanac.day.sits.work.energy",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 7,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2102,6 +2596,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -2112,10 +2611,12 @@
    "id": "almanac.day.sits.work.five",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 7,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2123,6 +2624,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 4,
@@ -2133,10 +2639,12 @@
    "id": "almanac.day.sits.work.land",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 7,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2144,6 +2652,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -2154,7 +2667,7 @@
    "id": "almanac.hub",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 7,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -2169,6 +2682,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 18,
@@ -2195,6 +2711,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 13,
    "lit": 100,
@@ -2204,10 +2723,12 @@
    "id": "almanac.month.lands.domains",
    "state": "pass",
    "from_code": false,
-   "stops": 4,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2217,6 +2738,11 @@
    "page_tiers": [
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -2227,10 +2753,12 @@
    "id": "almanac.month.lands.open",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 26,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2242,6 +2770,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -2252,10 +2785,12 @@
    "id": "almanac.month.sits.behind",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 23,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2268,19 +2803,26 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 6,
-   "lit": 33,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "almanac.month.sits.open",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 35,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2292,6 +2834,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -2302,10 +2849,12 @@
    "id": "almanac.month.sits.work.energy",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 7,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2313,6 +2862,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -2323,10 +2877,12 @@
    "id": "almanac.month.sits.work.five",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 7,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2335,19 +2891,26 @@
    "page_tiers": [
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 6,
-   "lit": 83,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "almanac.month.sits.work.land",
    "state": "pass",
    "from_code": false,
-   "stops": 2,
+   "stops": 7,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2356,19 +2919,26 @@
    "page_tiers": [
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 8,
-   "lit": 88,
+   "lit": 100,
    "fails": []
   },
   {
    "id": "almanac.year",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2380,6 +2950,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 16,
@@ -2390,10 +2965,12 @@
    "id": "almanac.year.energy.close",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2405,6 +2982,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 4,
@@ -2415,10 +2997,12 @@
    "id": "almanac.year.energy.open",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2430,6 +3014,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -2440,10 +3029,12 @@
    "id": "almanac.year.energy.portrait",
    "state": "pass",
    "from_code": false,
-   "stops": 30,
+   "stops": 75,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2455,6 +3046,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 8,
@@ -2465,10 +3061,12 @@
    "id": "almanac.year.energy.reactions",
    "state": "pass",
    "from_code": false,
-   "stops": 24,
+   "stops": 59,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2480,6 +3078,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 6,
@@ -2490,10 +3093,12 @@
    "id": "almanac.year.energy.signs",
    "state": "pass",
    "from_code": false,
-   "stops": 50,
+   "stops": 119,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2505,6 +3110,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 13,
@@ -2515,10 +3125,12 @@
    "id": "almanac.year.measures.domain",
    "state": "pass",
    "from_code": false,
-   "stops": 36,
+   "stops": 75,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2528,6 +3140,11 @@
    "page_tiers": [
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -2538,10 +3155,12 @@
    "id": "almanac.year.measures.open",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 25,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2553,6 +3172,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 12,
@@ -2563,11 +3187,13 @@
    "id": "almanac.year.zodiac.animal",
    "state": "pass",
    "from_code": false,
-   "stops": 22,
+   "stops": 52,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "meet",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2579,6 +3205,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -2589,11 +3220,13 @@
    "id": "almanac.year.zodiac.months",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 16,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "meet",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2601,6 +3234,11 @@
    ],
    "page_tiers": [
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 10,
@@ -2611,11 +3249,13 @@
    "id": "almanac.year.zodiac.open",
    "state": "pass",
    "from_code": false,
-   "stops": 11,
+   "stops": 26,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "meet",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2627,6 +3267,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 7,
@@ -2637,10 +3282,12 @@
    "id": "almanac.year.zodiac.stars",
    "state": "pass",
    "from_code": false,
-   "stops": 12,
+   "stops": 24,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2652,6 +3299,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 6,
@@ -2674,6 +3326,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 4,
    "lit": 100,
@@ -2683,11 +3338,13 @@
    "id": "almanac.year.zodiac.turns",
    "state": "pass",
    "from_code": false,
-   "stops": 9,
+   "stops": 19,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
     "meet",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2697,6 +3354,11 @@
    "page_tiers": [
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -2723,6 +3385,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 9,
    "lit": 100,
@@ -2747,6 +3412,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 5,
@@ -2773,6 +3441,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 9,
    "lit": 100,
@@ -2797,6 +3468,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 10,
@@ -2823,6 +3497,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 9,
    "lit": 89,
@@ -2847,6 +3524,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 0,
@@ -2873,6 +3553,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 5,
    "lit": 100,
@@ -2882,10 +3565,12 @@
    "id": "compat.door",
    "state": "pass",
    "from_code": false,
-   "stops": 12,
+   "stops": 27,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2897,6 +3582,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -2907,10 +3597,12 @@
    "id": "compat.fit.open",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2922,6 +3614,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 9,
@@ -2932,10 +3629,12 @@
    "id": "compat.fit.reading",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2947,6 +3646,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -2957,10 +3661,12 @@
    "id": "compat.meas.behind",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2972,6 +3678,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 5,
@@ -2982,10 +3693,12 @@
    "id": "compat.meas.measure",
    "state": "pass",
    "from_code": false,
-   "stops": 18,
+   "stops": 63,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -2998,19 +3711,26 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    600,
+    667,
+    844
+   ],
    "short": false,
    "fields": 8,
-   "lit": 75,
+   "lit": 88,
    "fails": []
   },
   {
    "id": "compat.meas.open",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -3022,6 +3742,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 6,
@@ -3032,10 +3757,12 @@
    "id": "compat.reveal",
    "state": "pass",
    "from_code": false,
-   "stops": 6,
+   "stops": 21,
    "as_second_block": 0,
    "charts": [
     "b",
+    "bal",
+    "nohour",
     "ref"
    ],
    "tiers": [
@@ -3047,6 +3774,11 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    600,
+    667,
+    844
    ],
    "short": false,
    "fields": 18,
@@ -3073,6 +3805,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 5,
    "lit": 80,
@@ -3098,6 +3833,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 1,
    "lit": 0,
@@ -3107,7 +3845,7 @@
    "id": "profile.chart",
    "state": "pass",
    "from_code": false,
-   "stops": 10,
+   "stops": 11,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -3124,6 +3862,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 11,
@@ -3150,6 +3891,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 0,
    "lit": 0,
@@ -3174,6 +3918,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 2,
@@ -3200,6 +3947,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 6,
    "lit": 100,
@@ -3218,6 +3968,7 @@
     "seeker",
     "advisor"
    ],
+   "heights": [],
    "short": false,
    "fields": 0,
    "lit": null,
@@ -3236,6 +3987,7 @@
     "seeker",
     "advisor"
    ],
+   "heights": [],
    "short": false,
    "fields": 2,
    "lit": null,
@@ -3260,6 +4012,9 @@
     "free",
     "seeker",
     "advisor"
+   ],
+   "heights": [
+    844
    ],
    "short": false,
    "fields": 2,
@@ -3286,6 +4041,9 @@
     "seeker",
     "advisor"
    ],
+   "heights": [
+    844
+   ],
    "short": false,
    "fields": 3,
    "lit": 100,
@@ -3304,6 +4062,7 @@
     "seeker",
     "advisor"
    ],
+   "heights": [],
    "short": false,
    "fields": 0,
    "lit": null,
@@ -3322,6 +4081,7 @@
     "seeker",
     "advisor"
    ],
+   "heights": [],
    "short": false,
    "fields": 0,
    "lit": null,

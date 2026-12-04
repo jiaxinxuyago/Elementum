@@ -1,0 +1,713 @@
+{
+ "looks": [
+  {
+   "file": "shots/r2-look-1-catalogue.png",
+   "w": 390,
+   "h": 844
+  },
+  {
+   "file": "shots/r2-look-2-reader-page.png",
+   "w": 390,
+   "h": 844,
+   "page": [
+    "reading.energy.fn.keywords"
+   ]
+  },
+  {
+   "file": "shots/r2-look-3-legend.png",
+   "w": 390,
+   "h": 844
+  },
+  {
+   "file": "shots/r2-look-4-axes-search.png",
+   "w": 390,
+   "h": 650
+  },
+  {
+   "file": "shots/r2-look-5-flags.png",
+   "w": 390,
+   "h": 844
+  }
+ ],
+ "S3": {
+  "pages": 146,
+  "chip_sets_equal_rows_shown": 146,
+  "presses": 580,
+  "presses_right": 580,
+  "empty_list_under_a_count": [],
+  "bad": [],
+  "singleton_pages": [
+   {
+    "id": "revelation.naming",
+    "fields": 10,
+    "singletons": 6,
+    "default": {
+     "All": 6,
+     "Text": 1,
+     "Metrics": 0,
+     "Icons": 2,
+     "Pictures": 3,
+     "Derived": 0,
+     "Flagged": 1
+    },
+    "every": {
+     "All": 10,
+     "Text": 5,
+     "Metrics": 0,
+     "Icons": 2,
+     "Pictures": 3,
+     "Derived": 0,
+     "Flagged": 2
+    }
+   },
+   {
+    "id": "reading.catalogue",
+    "fields": 23,
+    "singletons": 18,
+    "default": {
+     "All": 24,
+     "Text": 11,
+     "Metrics": 3,
+     "Icons": 4,
+     "Pictures": 5,
+     "Derived": 1,
+     "Flagged": 7
+    },
+    "every": {
+     "All": 33,
+     "Text": 16,
+     "Metrics": 3,
+     "Icons": 4,
+     "Pictures": 6,
+     "Derived": 4,
+     "Flagged": 8
+    }
+   },
+   {
+    "id": "reading.energy",
+    "fields": 24,
+    "singletons": 11,
+    "default": {
+     "All": 16,
+     "Text": 6,
+     "Metrics": 1,
+     "Icons": 5,
+     "Pictures": 3,
+     "Derived": 1,
+     "Flagged": 7
+    },
+    "every": {
+     "All": 36,
+     "Text": 22,
+     "Metrics": 3,
+     "Icons": 6,
+     "Pictures": 4,
+     "Derived": 1,
+     "Flagged": 17
+    }
+   },
+   {
+    "id": "reading.share",
+    "fields": 13,
+    "singletons": 11,
+    "default": {
+     "All": 11,
+     "Text": 4,
+     "Metrics": 0,
+     "Icons": 3,
+     "Pictures": 2,
+     "Derived": 2,
+     "Flagged": 3
+    },
+    "every": {
+     "All": 15,
+     "Text": 5,
+     "Metrics": 0,
+     "Icons": 3,
+     "Pictures": 3,
+     "Derived": 4,
+     "Flagged": 3
+    }
+   },
+   {
+    "id": "guidance.domains",
+    "fields": 8,
+    "singletons": 2,
+    "default": {
+     "All": 5,
+     "Text": 3,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 0,
+     "Derived": 2,
+     "Flagged": 3
+    },
+    "every": {
+     "All": 13,
+     "Text": 8,
+     "Metrics": 0,
+     "Icons": 2,
+     "Pictures": 1,
+     "Derived": 2,
+     "Flagged": 11
+    }
+   },
+   {
+    "id": "guidance.hub",
+    "fields": 8,
+    "singletons": 8,
+    "default": {
+     "All": 17,
+     "Text": 10,
+     "Metrics": 1,
+     "Icons": 1,
+     "Pictures": 5,
+     "Derived": 0,
+     "Flagged": 14
+    },
+    "every": {
+     "All": 17,
+     "Text": 10,
+     "Metrics": 1,
+     "Icons": 1,
+     "Pictures": 5,
+     "Derived": 0,
+     "Flagged": 14
+    }
+   },
+   {
+    "id": "codex.hub",
+    "fields": 4,
+    "singletons": 1,
+    "default": {
+     "All": 5,
+     "Text": 3,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 0,
+     "Derived": 2,
+     "Flagged": 2
+    },
+    "every": {
+     "All": 8,
+     "Text": 6,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 0,
+     "Derived": 2,
+     "Flagged": 5
+    }
+   },
+   {
+    "id": "compat.door",
+    "fields": 9,
+    "singletons": 3,
+    "default": {
+     "All": 7,
+     "Text": 4,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 1,
+     "Derived": 2,
+     "Flagged": 2
+    },
+    "every": {
+     "All": 15,
+     "Text": 7,
+     "Metrics": 1,
+     "Icons": 0,
+     "Pictures": 2,
+     "Derived": 5,
+     "Flagged": 5
+    }
+   },
+   {
+    "id": "compat.reveal",
+    "fields": 18,
+    "singletons": 3,
+    "default": {
+     "All": 3,
+     "Text": 1,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 1,
+     "Derived": 1,
+     "Flagged": 0
+    },
+    "every": {
+     "All": 19,
+     "Text": 8,
+     "Metrics": 4,
+     "Icons": 0,
+     "Pictures": 4,
+     "Derived": 3,
+     "Flagged": 11
+    }
+   },
+   {
+    "id": "upgrade.ceremony",
+    "fields": 2,
+    "singletons": 2,
+    "default": {
+     "All": 2,
+     "Text": 0,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 1,
+     "Derived": 1,
+     "Flagged": 0
+    },
+    "every": {
+     "All": 2,
+     "Text": 0,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 1,
+     "Derived": 1,
+     "Flagged": 0
+    }
+   },
+   {
+    "id": "upgrade.welcome",
+    "fields": 3,
+    "singletons": 3,
+    "default": {
+     "All": 3,
+     "Text": 1,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 1,
+     "Derived": 1,
+     "Flagged": 0
+    },
+    "every": {
+     "All": 3,
+     "Text": 1,
+     "Metrics": 0,
+     "Icons": 0,
+     "Pictures": 1,
+     "Derived": 1,
+     "Flagged": 0
+    }
+   }
+  ]
+ },
+ "S4": [
+  {
+   "step": "Follow, the catalogue",
+   "page": "reading.catalogue",
+   "banner": "Singletons only: 18 of 23 fields.Show every field",
+   "rows": 18
+  },
+  {
+   "step": "Show every field pressed",
+   "page": "reading.catalogue",
+   "banner": "Every field shown. 18 of 23 are singletons.Singletons only",
+   "rows": 23
+  },
+  {
+   "step": "on to the Almanac hub (app)",
+   "page": "almanac.hub",
+   "banner": "No singleton on this page: every field is shown.",
+   "rows": 18
+  },
+  {
+   "step": "on to the compatibility door (app)",
+   "page": "compat.door",
+   "banner": "Singletons only: 3 of 9 fields.Show every field",
+   "rows": 3
+  },
+  {
+   "step": "back on the catalogue (app)",
+   "page": "reading.catalogue",
+   "banner": "Every field shown. 18 of 23 are singletons.Singletons only",
+   "rows": 23
+  },
+  {
+   "step": "jumped from the Flags view to \"reading.catalogue · Wheel node: role word - code.MergedViews\" (true)",
+   "page": "reading.catalogue",
+   "banner": "Every field shown. 18 of 23 are singletons.Singletons only",
+   "rows": 23
+  },
+  {
+   "step": "then compat.reveal picked",
+   "page": "compat.reveal",
+   "banner": "Singletons only: 3 of 18 fields.Show every field",
+   "rows": 3
+  },
+  {
+   "step": "then reading.catalogue picked",
+   "page": "reading.catalogue",
+   "banner": "Every field shown. 18 of 23 are singletons.Singletons only",
+   "rows": 23
+  },
+  {
+   "step": "then Follow the screen (the catalogue)",
+   "page": "reading.catalogue",
+   "banner": "Every field shown. 18 of 23 are singletons.Singletons only",
+   "rows": 23
+  }
+ ],
+ "S6": [
+  {
+   "field": "Scene painting",
+   "line": "On the page now (4 places): dom_wealth.png",
+   "hl": [
+    {
+     "x": 756,
+     "y": 203,
+     "w": 222,
+     "h": 216,
+     "inside": true
+    },
+    {
+     "x": 992,
+     "y": 203,
+     "w": 70,
+     "h": 216,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  },
+  {
+   "field": "Blueprint scene: structure name in Chinese",
+   "line": "On the page now: 月劫格",
+   "hl": [
+    {
+     "x": 846,
+     "y": 215,
+     "w": 41,
+     "h": 86,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  },
+  {
+   "field": "Day Master seal",
+   "line": "On the page now: ji.png",
+   "hl": [
+    {
+     "x": 738,
+     "y": 256,
+     "w": 80,
+     "h": 80,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  },
+  {
+   "field": "Stars scene: first guests and how many more",
+   "line": "On the page now (3 places): the Rice Planter",
+   "hl": [
+    {
+     "x": 811,
+     "y": 325,
+     "w": 111,
+     "h": 24,
+     "inside": true
+    },
+    {
+     "x": 811,
+     "y": 347,
+     "w": 107,
+     "h": 24,
+     "inside": true
+    },
+    {
+     "x": 811,
+     "y": 369,
+     "w": 81,
+     "h": 24,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  },
+  {
+   "field": "Day Master archetype name",
+   "line": "On the page now: The Field",
+   "hl": [
+    {
+     "x": 731,
+     "y": 364,
+     "w": 93,
+     "h": 31,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  },
+  {
+   "field": "Domains scene: marks of the heaviest domains",
+   "line": "On the page now (2 places): a drawing, no text",
+   "hl": [
+    {
+     "x": 890,
+     "y": 364,
+     "w": 21,
+     "h": 21,
+     "inside": true
+    },
+    {
+     "x": 925,
+     "y": 364,
+     "w": 21,
+     "h": 21,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  },
+  {
+   "field": "Life Chapters scene: the chapter you are in",
+   "line": "On the page now: Late",
+   "hl": [
+    {
+     "x": 844,
+     "y": 367,
+     "w": 45,
+     "h": 24,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  },
+  {
+   "field": "Scene headline",
+   "line": "On the page now (4 places): Wealth and Family carry the most weight in your life",
+   "hl": [
+    {
+     "x": 756,
+     "y": 459,
+     "w": 222,
+     "h": 44,
+     "inside": true
+    },
+    {
+     "x": 992,
+     "y": 459,
+     "w": 70,
+     "h": 44,
+     "inside": true
+    }
+   ],
+   "frame": [
+    672,
+    1062
+   ],
+   "boxes_outside_the_frame": 0
+  }
+ ],
+ "S5_seal": "On the page now: Your seal: how am I running?Found by a looser path: a class of the map's path changes with the chart.",
+ "S7": {
+  "exists": true,
+  "closed_by_default": true,
+  "text": "▾ What the chips mean\nA row reads [UI Field] - [Var] - [AXIS] × [Count]: where the reader sees it, the variable that fills it, the axis family the variable is written by, and how many variants that family has.\nTHE END OF A ROW\n(n to write) the variable is read for fewer members than the family holds: n is what must be written.\n, each year sign the line is written again for every year sign. The count is the need of one sign.\nno axis a number or a date of this chart. Nothing is written for it.\nTYPE\ntext.teaser written text on a tile, a sheet or a catalogue, to draw the reader in.\ntext.reading written text of a reading page.\ntext.vocab a short written label that varies by an axis: a name, a keyword, a condition term.\ntext.template a sentence written once, whose slots fill from other variables.\nmetric a value the engine works out at reading time and draws as a mark. The rule stays in code.\nicon a line or brush icon chosen by an axis.\nimage a painting or a painted sign chosen by an axis.\nderived worked out from the chart and never written: a date, a pillar name, a percent.\nFLAGS\nnew axis the axis family has no station folder and no name in REA_01, and must be created.\nspecial family the home is not a plain class of one chart: a calendar sign, two charts at once, a worked-out outcome, or a set that grows.\nnot in station text a reader sees that lives in code and has no station file.\ncount not proven the count could not be proven from the code.\naxis changed the axis in the old map differs from what the code now does.\nA field with a flag has an amber edge.\nWHO SEES IT\nfrom Free the lowest tier that sees the field.\nlocked for Free that tier meets the field behind a lock.\nsingleton persistent data of this reader: one value, the same wherever it is drawn. A catalogue or an art page shows these only.\nall shown the whole set shows to every reader, whatever the chart.",
+  "words": 367,
+  "explains": {
+   "text.teaser": true,
+   "text.reading": true,
+   "text.vocab": true,
+   "text.template": true,
+   "metric": true,
+   "icon": true,
+   "image": true,
+   "derived": true,
+   "new axis": true,
+   "special family": true,
+   "not in station": true,
+   "count not proven": true,
+   "axis changed": true,
+   "from Free": true,
+   "locked for": true,
+   "singleton": true,
+   "all shown": true,
+   "(n to write)": true,
+   ", each year sign": true,
+   "no axis": true,
+   "amber edge": true,
+   "page kind (catalogue, art, reading, flow, utility)": false,
+   "the page tier chips": false,
+   "from code, not walked": false,
+   "a second block": false
+  }
+ },
+ "S8": [
+  {
+   "pid": "almanac.year.zodiac.animal",
+   "v": "tpl_year · animal",
+   "source": {
+    "written": 42,
+    "units": 25,
+    "per": "JIAZI"
+   },
+   "tab": [
+    "units: 25 (21 of 25 members to write)",
+    "written: 42 written over the year signs, 25 due each sign",
+    "units: 25 (13 of 25 members to write)",
+    "written: 13 written over the year signs, 25 due each sign"
+   ]
+  },
+  {
+   "pid": "almanac.year.zodiac.animal",
+   "v": "tpl_year · lived.animal",
+   "source": {
+    "written": 13,
+    "units": 25,
+    "per": "JIAZI"
+   },
+   "tab": [
+    "units: 25 (21 of 25 members to write)",
+    "written: 42 written over the year signs, 25 due each sign",
+    "units: 25 (13 of 25 members to write)",
+    "written: 13 written over the year signs, 25 due each sign"
+   ]
+  },
+  {
+   "pid": "almanac.year.zodiac.open",
+   "v": "tpl_year · tease",
+   "found": false
+  }
+ ],
+ "S9": {
+  "note": "133 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+  "search": {
+   "丙午": {
+    "rows": 0,
+    "first": []
+   },
+   "甲子": {
+    "rows": 1,
+    "first": [
+     "JIAZI × 60 The sixty signscalendarnew · "
+    ]
+   },
+   "JIAZI": {
+    "rows": 1,
+    "first": [
+     "JIAZI × 60 The sixty signscalendarnew · "
+    ]
+   },
+   "sixty": {
+    "rows": 2,
+    "first": [
+     "HEXAGRAM × 64 The sixty-four hexagramsco",
+     "JIAZI × 60 The sixty signscalendarnew · "
+    ]
+   },
+   "gate": {
+    "rows": 8,
+    "first": [
+     "GATE × 4 The four gates (life chapters)p",
+     "STAR·GATE × 68 Star by the gate it sits ",
+     "DOMAIN·GATE × 21 Part of life by a gate "
+    ]
+   }
+  },
+  "axes_rows": 133,
+  "none_listed": [
+   "NONE"
+  ],
+  "for_example_none": [],
+  "with_a_rule_and_samples": 12,
+  "rows_with_no_axis_in_the_source": 0
+ },
+ "flags": {
+  "special_line": {
+   "head": "▾ Special families and their fields68 axes · 256 fields",
+   "first": "67 axes are flagged in the source. 1 more is here because a field binding on it is flagged: POLE."
+  },
+  "axis_link": {
+   "search": "=GOD_DOMAIN_PERIOD_SIDE",
+   "rows": 1,
+   "open": 1,
+   "show_every_axis": true
+  },
+  "folds_kept": {
+   "before": [
+    "▾ New axes: content to write11",
+    "▾ Special families and their f",
+    "▾ Text a reader sees that is n"
+   ],
+   "after_the_axis_link_and_back": [
+    "▾ New axes: content to write11",
+    "GOD·DOMAIN·PERIOD_SIDE × 60 Go",
+    "▾ Special families and their f",
+    "▾ Text a reader sees that is n"
+   ]
+  }
+ },
+ "mended": {
+  "rows": 17,
+  "source_fields": 14,
+  "first_14": [],
+  "mended": [
+   {
+    "field": "Underneath heading of the chapter",
+    "differs_from_the_source_field": []
+   },
+   {
+    "field": "Chapter energy reading",
+    "differs_from_the_source_field": []
+   },
+   {
+    "field": "Chapter ground line",
+    "differs_from_the_source_field": []
+   }
+  ],
+  "foot": "135 pages · 1042 fields · 358 variables · 133 axes265 obsolete rows, kept for reference in Reading/Database/datamap/obsolete.jsonMended by the dev bar until the source holds it: almanac.month.sits.open: the test also holds where the advice line is. almanac.day.sits.open: the test also holds where the advice line is. guidance.chapters.sections: 3 fields of a chapter's reading that can run on to it.map a2d67a70e8a4",
+  "head_chips": [
+   "reading",
+   "Seeker",
+   "Advisor",
+   "17 fields"
+  ],
+  "note_of_row_15": "The chapter's reading run on to a page of its own, met at a frame of 667. Listed here by the dev bar until the source lists it. c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{"
+ },
+ "hook_keys": [
+  "ids",
+  "second",
+  "secondFields",
+  "under",
+  "sheet",
+  "orphan",
+  "continued",
+  "lock",
+  "at",
+  "rows",
+  "hash",
+  "mended"
+ ],
+ "errs": []
+}

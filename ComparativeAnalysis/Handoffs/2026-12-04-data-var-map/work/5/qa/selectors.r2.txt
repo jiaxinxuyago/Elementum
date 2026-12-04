@@ -1,0 +1,19 @@
+totals {"fields":1042,"on_a_walked_page":1040,"resolved":1017,"resolved_by_the_tabs_reader":963,"resolved_by_the_checkers_reader_only_row_not_shown":54,"not_resolved":20,"no_selector":3,"tab_no_checker_yes":0,"tab_yes_checker_no":6}
+{"fields":1042,"walked":1040,"found":1017,"notFound":20,"noSel":3}
+15 not met on these charts and tiers, or opens on a tap
+3 a class that changes with the chart, written as fixed
+2 a selector with brackets, read with child steps
+3 no selector in the map (read from code)
+pages with a field not found: 13
+reading.dm.run 12 of 17 | reading.sheet 22 of 24 | guidance.chapters.decade 32 of 33 | guidance.domain.how 8 of 12 | guidance.mentor 1 of 3 | almanac.day.sits.open 8 of 9 | almanac.year.energy.close 3 of 4 | compat.add.hour 9 of 10 | compat.add.hourwindow 8 of 9 | compat.meas.behind 3 of 5 | profile 4 of 5 | profile.auth 0 of 1 | upgrade.sheet 1 of 2
+a class that changes with the chart:
+   reading.dm.run | Codex: test row, passed or not and its points | div.paper-data.mg-tests (never seen: mg-tests)
+   reading.dm.run | Codex: test row, the line | div.paper-data.mg-tests (never seen: mg-tests)
+   guidance.domain.how | Door to Life Chapters | div.fit-b.fit-tail (never seen: fit-tail)
+the two readers disagree 6
+   tab finds it, checker 0: reading.catalogue · Wheel centre: Day Master seal · div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.center-seal.a-seal
+   tab finds it, checker 0: reading.sheet · Raised wheel: Day Master seal at the centre · div.wm-focusbox > div.wm-rise > div.wheel.mg-wheel.wm > button.center-seal.a-seal
+   tab finds it, checker 0: guidance.blueprint.pairings · No hard bond line · div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p.dpp-note
+   tab finds it, checker 0: guidance.chapters.gap · Decade grow or release arrow · div.lc-dh > span.lc-ink.lc-ink-s > span.lc-dir.grow > svg
+   tab finds it, checker 0: guidance.domain.how · Closing note · div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note
+   tab finds it, checker 0: almanac.month.sits.work.five · Birth season slots: the elements the season asks for · div.al-card.al-work > div.al-slots > span.al-slot.wash.s-met > svg

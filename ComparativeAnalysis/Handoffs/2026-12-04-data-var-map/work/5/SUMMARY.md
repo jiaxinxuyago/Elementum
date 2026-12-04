@@ -238,3 +238,243 @@ app.tabbar                         bar           0                          no f
 - **No page was left that the signal cannot tell apart.** No allow list exists in the sweep. No data attribute was added to app code.
 - `app.tabbar` was never offered as the page in 1,653 stops.
 - Selectors that find nothing on a page that is on screen are mostly fields a tap opens or a chart does not have (the Codex rows of the Day Master reading, the relation labels of the wheel). A few census paths carry a class that varies by chart as if it were fixed (`span.lc-dir.grow`), so that row says "not on screen" for a reader whose arrow is a release arrow. Pages under 80% at best (13): `firstrun.step5` 50% (the city matches show after typing), `reading.dm.run` 71%, `reading.wordsheet` 60%, `guidance.chapters.board` 74%, `guidance.mentor` 33% and `profile.auth` 0% (read from code, no path), `almanac.month.sits.behind` 33%, `almanac.year.energy.close` 75%, `almanac.year.energy.portrait` 75%, `almanac.year.zodiac.months` 70%, `compat.meas.behind` 60%, `compat.meas.measure` 75%, `upgrade.sheet` 50%. This is a count for the director, not a gate of the sweep.
+
+## Round 2: after the buddy check (work/5/QA.md, FAIL: 3 blockers, 9 should-fix, 16 notes)
+
+Everything above this line is the first round as it was reported. What changed since is here. Where the two differ (the hook's shape, the sweep's runs and totals, the bundle sizes), this section is the true one. Files touched: `schemaPage.js`, `SchemaTab.jsx`, `tools/qa-schema-sweep.mjs`. Nothing else.
+
+### The sweep is part of the fix
+
+`tools/qa-schema-sweep.mjs` now:
+- runs fixed cases every time: the address with no hash for a new reader and for a reader with a chart, `#/nowhere`, `#/chart-reveal`, `#/APP-TODAY` (no `__goto`), then the month reading and Life Chapters at a frame of 390 x 667 on a pinned date (2026-12-04, the chart 1995-05-13 16:00, Advisor)
+- walks three frame heights: everything at 844 as before, and the readers that pack blocks by the height of the screen again at 667 and at 600 (Life Chapters short and in full, four domains with their tabs, Stars, the Blueprint, the six Almanac readers with their workings, the two compatibility readers), on four charts at 667 (Free, Seeker and Advisor) and three at 600 (Free and Seeker, and one Advisor)
+- judges a card that the tab calls a continuation (below) by its own eyes, and fails any other card with no page
+- tells each reader card by its own eyes (the classes and headings on the card, never `signal.test`, the rules of `work/5/qa/oracle.mjs`): the tab's first page must be the card's first block, and the tab may name no page whose block is not on the card
+- checks that a card of Life Chapters that holds "The energy", a chapter's "Underneath" or "Working with it" has a row with that variable
+- opens the tab itself in a 1280 wide window and holds the pages and the number of fields it draws against the hook, then opens the Axes and Flags views and taps a row
+- fails on a page error and on a step the walk could not make
+
+Proof that it sees the faults, same six runs before and after the fix (`fixed, tab, bal:advisor:667, ref:advisor, b:seeker:667, nohour:free`, 735 stops):
+
+| | Last line |
+|---|---|
+| The finder before the fix (`work/5/sweep-before-fix.log`) | `SCHEMA SWEEP FAIL: 135 pages. 126 pass, 4 fail, 0 missed, 4 not walked (from code), 1 a bar and never a page. 51 thin. 23 second blocks met. Frame 844: 362 stops, 4 failed. Frame 667: 373 stops, 17 failed. 0 steps not made, 0 page errors. 735 stops on 6 runs in 332s.` |
+| After (`work/5/sweep-after-fix-same-runs.log`) | `SCHEMA SWEEP PASS: 135 pages. 130 pass, 0 fail, 0 missed, 4 not walked (from code), 1 a bar and never a page. 52 thin. 8 second blocks met. Frame 844: 362 stops, 0 failed. Frame 667: 373 stops, 0 failed. 0 steps not made, 0 page errors. 735 stops on 6 runs in 332s.` |
+
+The 21 failed stops before the fix are the checker's: 4 for B1 (no hash twice, `#/nowhere`, `#/chart-reveal`), 2 for B2 (month reading 2 of 3), 15 for B3 (Life Chapters 5 of 19, and 3, 7, 20, 24 in full, on the pinned run and on the live one. The 1990 chart at Seeker 7, 11, 18). No other stop failed, so the sweep's own telling of a card agreed with the unfixed tab everywhere else.
+
+Two pages swapped inside a reader now fail. A scratch copy of the sweep with a stub after the hook's answer (`reading.dm.who` with `.core`, `guidance.stars.open` with `.guests`), one short run of 27 stops: 10 failed stops ("the tab names reading.dm.core, the card holds reading.dm.who"). The sweep as it is, same run: 0 failed.
+
+The full sweep on the fixed code, 28 runs (`work/5/sweep-final.log`, `work/5/sweep-final.report.json`), its last line:
+
+`SCHEMA SWEEP PASS: 135 pages. 131 pass, 0 fail, 0 missed, 3 not walked (from code), 1 a bar and never a page. 0 thin. 38 second blocks met. Frame 844: 1668 stops, 0 failed. Frame 667: 1488 stops, 0 failed. Frame 600: 705 stops, 0 failed. 5 continuation cards. 0 steps not made, 0 page errors. 3861 stops on 28 runs in 1092s.`
+
+### A card that continues a reading (found by the director's full run, 18:00 UTC)
+
+The first full run of the new sweep failed on one card, twice: for a Free reader at 667 the month's "Where it lands" reading puts its lock on a card of its own (at 844 the lock shares the card with the six bars). No test names that card and it holds no data field.
+
+Fixed as a class, in `findPageIds`: when a reader is on screen and no test of the map holds, the card continues that reader's reading. The tab names the reader's opening template, heads it "A card that continues this reading", says "This card holds a lock and no data field of its own" (or, with no lock on the card, that no test names it), and lists only the fields of that page that are on the card, which may be none. `__schemaPage()` returns the page id with `continued: true` and `lock`.
+
+The sweep passes such a card only when its own eyes see a lock on it or nothing but interface labels, the page named is the reader's opening template, and every row listed is on the card. A card with no page and a block the sweep knows, or with text that is no label and no lock, fails.
+
+Where the shape was looked for: every reader that packs by height (the day's two readings and their workings, the month's two, the year's three, Life Chapters short and in full, four domains with their tabs, Stars, the Blueprint, the two compatibility readers), at Free, Seeker and Advisor at 667 on three charts and a fourth at Advisor, and at Free and Seeker at 600 on two charts with one more at Advisor. 2,193 stops at the two short frames. The cards met, all the same card:
+
+- `ref:free:667 almanac.month.lands card 2 (almanac-month-lands-2026-11-07): almanac.month.lands.open, holds a lock (al-lock), 1 rows`
+- `b:free:667 almanac.month.lands card 2 (almanac-month-lands-2026-11-07): almanac.month.lands.open, holds a lock (al-lock), 1 rows`
+- `bal:free:667 almanac.month.lands card 2 (almanac-month-lands-2026-11-07): almanac.month.lands.open, holds a lock (al-lock), 1 rows`
+- `ref:free:600 almanac.month.lands card 2 (almanac-month-lands-2026-11-07): almanac.month.lands.open, holds a lock (al-lock), 1 rows`
+- `b:free:600 almanac.month.lands card 2 (almanac-month-lands-2026-11-07): almanac.month.lands.open, holds a lock (al-lock), 1 rows`
+
+No other reader has a card with no page at 667 or 600: not the day's readings, the month's "How it sits", the year's three, Life Chapters, a domain, Stars, the Blueprint or compatibility. The one row listed on the card is the reader's progress bar.
+
+### The blockers
+
+- **B1, fixed.** `hashNow` reads the route as `App.jsx` `readHash()` does (lower case, the older links, an empty or unknown name is the Welcome screen), the checker's code. Checked: the five addresses are fixed cases of the sweep, and the tab opened cold names `firstrun.welcome`.
+- **B2, fixed in my own file, due in the source.** The checker's correction is a change of `pages.json` (the test of `almanac.month.sits.open` and of `almanac.day.sits.open` also holds where the advice line is). The source is not mine to edit, so `schemaPage.js` mends its own copy of the map when it loads (`mend()`), skips the mend when the source already carries it, and the tab's foot says what was mended. Checked: month reading 2 of 3 at 667 is named `almanac.month.sits.open`. A reader card that no test names is now named by its reading (see "A card that continues a reading").
+- **B3, fixed in my own file, due in the source.** The same `mend()` adds the three fields of a chapter's reading to `guidance.chapters.sections` (the checker's part 1). The wrong light is cured without app code: the reader tells the paragraphs of a chapter apart by the heading over them ("The energy", "Underneath", "Working with it"), and a path is now read as the census wrote it, a chain of the nearest classed ancestors, so a paragraph inside a decade block no longer answers to a chapter's path. Checked at 667, Life Chapters 5 of 19: "Working with it line" says "not on screen", "Chapter energy reading" lights the reading, "Underneath heading of the chapter" lights "Underneath · Fire, Expression". The checker's part 2 (a class of its own in `ChaptersViews.jsx`) is app code and stays with the director.
+
+**For the director: two edits of `Reading/Database/datamap/pages.json` are due** (then `node tools/build-data-var-map.mjs`): the two `visible` tests, and the three fields on `guidance.chapters.sections`. When they are in, `mend()` does nothing and can be deleted.
+
+### The should-fix items
+
+- **S1, done.** See "The sweep is part of the fix". Each of its five points is in: card by card, 667, the tab at 1280, the cold open, page errors and steps not made fail.
+- **S2, done.** `app.error` leads the sheets. Not walked by the sweep (no script reaches the error screen without breaking the chart). The checker tried this same change.
+- **S3, done.** The filter counts are the counts of the rows shown (catalogue: All 24 with singletons only, All 33 with every field).
+- **S4, done.** "Show every field" belongs to one page. Another page shows its singletons again, and a jump opens every field of its own page only.
+- **S5, done for what is mine.** A path with a space is split. A hand-written selector with brackets is tried again with ancestor steps. A path whose class changes with the chart is tried a second time with the first class of each step only, and the row then says "Found by a looser path". The 8 paths themselves are the source's to mend (`{state}`).
+- **S6, done.** The lighter scrolls a sideways scroller too. An element that stays outside the phone frame gets no outline and the row says so.
+- **S7, done.** A closed fold at the foot of the Page view, "What the chips mean": the row form, the three tails, the eight types, the five flags, the tier, the lock, singleton, all shown.
+- **S8, done.** A variable with `per` reads "42 written over the year signs, 25 due each sign".
+- **S9, done.** Under the search box: a class of more than thirty members is searched by its rule and its samples only, with the count of such classes and the path of the full lists. "For example" is dropped when there is no sample. The reader takes `members`, `samples` and `rule` in every spelling the slim copy has had.
+
+### The notes
+
+1. Lag: no correction named. The sweep's three tries span the worst lag measured.
+2. The observer: no correction named.
+3. The frame moves 25 px when the Schema tab opens: left as it is, the director approved the look and the wider panel.
+4. `schemaPage` chunk in the dev link's precache: `vite.config.js` is not mine. One more entry in `globIgnores` (`'**/schemaPage-*.js'`) would do it.
+5. The build without dev tools emits the dev bar's chunk: so it did before this task. Nothing loads it.
+6. Done: the fold says how many axes are flagged in the source and names those that are there by a flagged field (POLE).
+7. Done: the outline is cut to the phone frame, and a card beside the one in view gets none.
+8. Done: a picture with no text reads its own label, then its picture, never the label of a box around it.
+9. Done: with the design switch off the Page view says the map describes the new design.
+10. Done: a link to an axis shows that axis alone, opened, with "show every axis" beside it. The folds of the Flags view and its open axis are kept across a jump.
+11. Done: `__schemaPage()` returns `secondFields`, and `orphan` and `mended`.
+12. The older year page on a later clock: the map's, not the tab's. The sweep notes it and does not fail on it.
+13. The app's own console errors with no chart: not the tab.
+14. Text on a card that no path finds: the paths are the census's. The chained reading of a path and the looser second try find more of them (see the last column of the table).
+15. 16. The checker's own log: nothing to do.
+
+### The gates, round 2
+
+| Gate | Result |
+|---|---|
+| Schema sweep, all runs, frames 844, 667 and 600 | `SCHEMA SWEEP PASS: 135 pages. 131 pass, 0 fail, 0 missed, 3 not walked (from code), 1 a bar and never a page. 0 thin. 38 second blocks met. Frame 844: 1668 stops, 0 failed. Frame 667: 1488 stops, 0 failed. Frame 600: 705 stops, 0 failed. 5 continuation cards. 0 steps not made, 0 page errors. 3861 stops on 28 runs in 1092s.` |
+| Journey sweep on 5199 | 17 of 17 steps passed |
+| Route sweep on 5199 | clean: every count 0 |
+| `npx eslint .` | 0 errors (86 warnings, older, none in these files) |
+| `npm run build` | passes. Entry chunk 1,750,566 bytes as before, the dev bar's chunk 62.02 kB (19.12 kB gzip), precache 36 entries and 4,459.42 KiB (the director's `globIgnores` keeps the dev bar's chunk out) |
+
+The dev server on 5199 is stopped. The six screenshots in `work/5/shots/` were taken again after the fixes.
+
+### The sweep, page by page, round 2
+
+Columns: state, stops (in brackets: as a second block), charts, tiers, frame heights, the share of the template's fields found on the page at best.
+
+```
+firstrun.loading                   pass          6        b,ref      f,s,a  844      100% of 1
+firstrun.step1                     pass          6        b,ref      f,s,a  844      100% of 1
+firstrun.step2                     pass          6        b,ref      f,s,a  844      100% of 1
+firstrun.step3                     pass          6        b,ref      f,s,a  844      100% of 1
+firstrun.step4                     pass          6        b,ref      f,s,a  844      100% of 1
+firstrun.step4a                    pass          6        b,ref      f,s,a  844      100% of 1
+firstrun.step5                     pass          6        b,ref      f,s,a  844      50% of 2
+firstrun.step6                     pass          6        b,ref      f,s,a  844      no field
+firstrun.step6a                    pass          6        b,ref      f,s,a  844      no field
+firstrun.step7                     pass          6        b,ref      f,s,a  844      no field
+firstrun.step7a                    pass          6        b,ref      f,s,a  844      100% of 1
+firstrun.welcome                   pass          9        b,ref      f,s,a  844      100% of 2
+revelation.naming                  pass          6        b,ref      f,s,a  844      100% of 10
+revelation.story.cond              pass          6        b,ref      f,s,a  844      100% of 5
+revelation.story.energy            pass         30        b,ref      f,s,a  844      100% of 13
+revelation.story.model             pass          6        b,ref      f,s,a  844      100% of 10
+revelation.story.rx                pass          6        b,ref      f,s,a  844      100% of 7
+revelation.story.who               pass          6        b,ref      f,s,a  844      100% of 10
+reading.catalogue                  pass         16        b,nohour2,nohour,ref f,s,a  844      89% of 23
+reading.daymaster.claims           pass          6        b,ref      f,s,a  844      100% of 7
+reading.daymaster.edge             pass          6        b,ref      f,s,a  844      100% of 5
+reading.daymaster.five             pass          6        b,ref      f,s,a  844      100% of 14
+reading.daymaster.head             pass          6        b,ref      f,s,a  844      100% of 9
+reading.daymaster.run              pass          6        b,ref      f,s,a  844      100% of 5
+reading.daymaster.sign             pass          6        b,ref      f,s,a  844      100% of 9
+reading.daymaster.type             pass          6        b,ref      f,s,a  844      91% of 11
+reading.dm.condition               pass         25        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 8
+reading.dm.core                    pass         25        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 12
+reading.dm.energies                pass         50        b,bal,nohour2,nohour,ref f,s,a  600/667/844 94% of 16
+reading.dm.run                     pass         25        b,bal,nohour2,nohour,ref f,s,a  600/667/844 71% of 17
+reading.dm.who                     pass         25        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 8
+reading.energy                     pass         30        b,ref      f,s,a  844      100% of 24
+reading.energy.fn.keywords         pass         90        b,bal,nohour,ref f,s,a  600/667/844 100% of 7
+reading.energy.fn.measures         pass         45        b,bal,nohour,ref f,s,a  600/667/844 100% of 11
+reading.energy.fn.open             pass         45        b,bal,nohour,ref f,s,a  600/667/844 100% of 8
+reading.energy.fn.remedy           pass         45        b,bal,nohour,ref f,s,a  600/667/844 100% of 11
+reading.energy.fn.where            pass         21        b,bal,ref  f,s,a  600/667/844 100% of 8
+reading.energy.own.hold            pass         45        b,bal,nohour,ref f,s,a  600/667/844 100% of 8
+reading.energy.own.nature          pass         45        b,bal,nohour,ref f,s,a  600/667/844 91% of 11
+reading.energy.own.why             pass         45        b,bal,nohour,ref f,s,a  600/667/844 100% of 11
+reading.share                      pass          6        b,ref      f,s,a  844      100% of 13
+reading.sheet                      pass         30        b,ref      f,s,a  844      88% of 24
+reading.wordsheet                  pass          6        b,ref      f,s,a  844      80% of 5
+guidance.blueprint.open            pass         21        b,bal,nohour,ref f,s,a  600/667/844 100% of 4
+guidance.blueprint.pairings        pass         16        b,bal,nohour,ref a      600/667/844 100% of 10
+guidance.blueprint.runs            pass         13        b,bal,nohour,ref a      600/667/844 100% of 7
+guidance.blueprint.season          pass         12        b,bal,nohour,ref a      600/667/844 100% of 12
+guidance.blueprint.seen            pass         12        b,bal,nohour,ref a      600/667/844 100% of 6
+guidance.blueprint.structure       pass         12        b,bal,nohour,ref a      600/667/844 100% of 8
+guidance.blueprint.unseen          pass         13        b,bal,nohour,ref a      600/667/844 100% of 7
+guidance.chapters.board            pass         93        b,bal,nohour2,nohour,ref f,s,a  600/667/844 68% of 19
+guidance.chapters.chapter          pass        167        b,bal,nohour2,nohour,ref f,s,a  600/667/844 79% of 19
+guidance.chapters.close            pass         21        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 2
+guidance.chapters.decade           pass        164        b,bal,nohour2,nohour,ref f,s,a  600/667/844 48% of 33
+guidance.chapters.gap              pass          9        nohour2,nohour f,s,a  667/844  90% of 10
+guidance.chapters.open             pass         44        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 9
+guidance.chapters.sections         pass        169 (36)   b,bal,nohour2,nohour,ref s,a    600/667/844 100% of 14
+guidance.chapters.years            pass        112        b,bal,nohour2,nohour,ref a      600/667/844 94% of 17
+guidance.domain.decade             pass         39        b,bal,nohour,ref a      600/667/844 100% of 5
+guidance.domain.how                pass         84        b,bal,nohour,ref f,s,a  600/667/844 100% of 12
+guidance.domain.locked             pass        140        b,bal,ref  f,s    600/667/844 100% of 10
+guidance.domain.open               pass        252        b,bal,nohour,ref f,s,a  600/667/844 100% of 13
+guidance.domain.seats              pass        126        b,bal,nohour,ref f,s,a  600/667/844 100% of 11
+guidance.domain.year               pass         32        b,bal,nohour,ref a      600/667/844 100% of 5
+guidance.domains                   pass          6        b,ref      f,s,a  844      100% of 8
+guidance.hub                       pass         12        b,ref      f,s,a  844      100% of 8
+guidance.mentor                    pass          6        b,ref      f,s,a  844      33% of 3  (from code)
+guidance.stars.close               pass         17        b,bal,nohour,ref f,s,a  600/667/844 100% of 3
+guidance.stars.guests              pass        216        b,bal,nohour2,nohour,ref f,s,a  600/667/844 89% of 9
+guidance.stars.open                pass         25        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 3
+guidance.stars.years               pass         37        b,bal,nohour2,nohour,ref a      600/667/844 100% of 5
+codex.entry                        pass         12        b,ref      f,s,a  844      100% of 4
+codex.hub                          pass         12        b,ref      f,s,a  844      100% of 4
+almanac.day                        pass          6        b,ref      f,s,a  844      100% of 11
+almanac.day.cond.behind            pass         11        b,bal,nohour,ref f,s,a  600/667/844 100% of 1
+almanac.day.cond.measures          pass         47        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 8
+almanac.day.cond.open              pass         25        b,bal,nohour2,nohour,ref f,s,a  600/667/844 100% of 5
+almanac.day.cond.why.1             pass          9        b,bal,nohour2,nohour,ref a      600/667/844 100% of 3
+almanac.day.cond.why.2             pass         10        b,bal,nohour2,nohour,ref a      600/667/844 100% of 2
+almanac.day.sits.behind            pass         21 (2)    b,bal,nohour,ref f,s,a  600/667/844 100% of 2
+almanac.day.sits.lands             pass         14        b,bal,nohour,ref s,a    600/667/844 100% of 8
+almanac.day.sits.open              pass         21        b,bal,nohour,ref f,s,a  600/667/844 89% of 9
+almanac.day.sits.week              pass         19        b,bal,nohour,ref s,a    600/667/844 100% of 7
+almanac.day.sits.work.energy       pass          7        b,bal,nohour,ref a      600/667/844 100% of 9
+almanac.day.sits.work.five         pass          7        b,bal,nohour,ref a      600/667/844 100% of 4
+almanac.day.sits.work.land         pass          7        b,bal,nohour,ref a      600/667/844 100% of 8
+almanac.hub                        pass          7        b,ref      f,s,a  844      100% of 18
+almanac.month                      pass          6        b,ref      f,s,a  844      100% of 13
+almanac.month.lands.domains        pass         21        b,bal,nohour,ref s,a    600/667/844 100% of 7
+almanac.month.lands.open           pass         26        b,bal,nohour,ref f,s,a  600/667/844 100% of 7
+almanac.month.sits.behind          pass         23        b,bal,nohour,ref f,s,a  600/667/844 100% of 6
+almanac.month.sits.open            pass         35        b,bal,nohour,ref f,s,a  600/667/844 100% of 7
+almanac.month.sits.work.energy     pass          7        b,bal,nohour,ref a      600/667/844 100% of 9
+almanac.month.sits.work.five       pass          7        b,bal,nohour,ref a      600/667/844 100% of 6
+almanac.month.sits.work.land       pass          7        b,bal,nohour,ref a      600/667/844 100% of 8
+almanac.year                       pass         25        b,bal,nohour,ref f,s,a  600/667/844 100% of 16
+almanac.year.energy.close          pass         25        b,bal,nohour,ref f,s,a  600/667/844 75% of 4
+almanac.year.energy.open           pass         25        b,bal,nohour,ref f,s,a  600/667/844 100% of 9
+almanac.year.energy.portrait       pass         75        b,bal,nohour,ref f,s,a  600/667/844 75% of 8
+almanac.year.energy.reactions      pass         59        b,bal,nohour,ref f,s,a  600/667/844 83% of 6
+almanac.year.energy.signs          pass        119        b,bal,nohour,ref f,s,a  600/667/844 100% of 13
+almanac.year.measures.domain       pass         75        b,bal,nohour,ref s,a    600/667/844 100% of 9
+almanac.year.measures.open         pass         25        b,bal,nohour,ref f,s,a  600/667/844 83% of 12
+almanac.year.zodiac.animal         pass         52        b,bal,meet,nohour,ref f,s,a  600/667/844 100% of 5
+almanac.year.zodiac.months         pass         16        b,bal,meet,nohour,ref a      600/667/844 70% of 10
+almanac.year.zodiac.open           pass         26        b,bal,meet,nohour,ref f,s,a  600/667/844 100% of 7
+almanac.year.zodiac.stars          pass         24        b,bal,nohour,ref f,s,a  600/667/844 83% of 6
+almanac.year.zodiac.meetings       pass          1        meet       a      844      100% of 4  (from code)
+almanac.year.zodiac.turns          pass         19        b,bal,meet,nohour,ref s,a    600/667/844 100% of 5
+compat.add.current                 pass          6        b,ref      f,s,a  844      100% of 9
+compat.add.date                    pass          6        b,ref      f,s,a  844      100% of 5
+compat.add.gender                  pass          6        b,ref      f,s,a  844      100% of 9
+compat.add.hour                    pass          6        b,ref      f,s,a  844      90% of 10
+compat.add.hourwindow              pass          6        b,ref      f,s,a  844      89% of 9
+compat.add.leave                   pass          6        b,ref      f,s,a  844      no field
+compat.add.name                    pass          6        b,ref      f,s,a  844      100% of 5
+compat.door                        pass         27        b,bal,nohour,ref f,s,a  600/667/844 100% of 9
+compat.fit.open                    pass         21        b,bal,nohour,ref f,s,a  600/667/844 100% of 9
+compat.fit.reading                 pass         21        b,bal,nohour,ref f,s,a  600/667/844 100% of 5
+compat.meas.behind                 pass         21        b,bal,nohour,ref f,s,a  600/667/844 60% of 5
+compat.meas.measure                pass         63        b,bal,nohour,ref f,s,a  600/667/844 88% of 8
+compat.meas.open                   pass         21        b,bal,nohour,ref f,s,a  600/667/844 100% of 6
+compat.reveal                      pass         21        b,bal,nohour,ref f,s,a  600/667/844 100% of 18
+profile                            pass          6        b,ref      f,s,a  844      80% of 5  (from code)
+profile.auth                       pass          6        b,ref      f,s,a  844      0% of 1  (from code)
+profile.chart                      pass         11        b,nohour2,nohour,ref f,s,a  844      100% of 11
+profile.hour.intro                 pass          6        b,ref      f,s,a  844      no field
+profile.hour.question              pass         18        b,ref      f,s,a  844      100% of 2
+profile.hour.result                pass          6        b,ref      f,s,a  844      100% of 6
+profile.recovery                   not walked    0                                   no field  (from code)
+upgrade.ceremony                   not walked    0                                   - of 2  (from code)
+upgrade.sheet                      pass         12        b,ref      f,s,a  844      50% of 2
+upgrade.welcome                    pass          6        b,ref      f,s,a  844      100% of 3
+app.error                          not walked    0                                   no field  (from code)
+app.tabbar                         bar           0                                   no field
+```

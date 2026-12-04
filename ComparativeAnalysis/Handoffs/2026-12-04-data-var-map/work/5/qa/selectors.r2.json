@@ -1,64 +1,38 @@
 {
  "totals": {
   "fields": 1042,
-  "on_a_walked_page": 1026,
-  "found": 977,
-  "not_found": 46,
+  "on_a_walked_page": 1040,
+  "found": 1017,
+  "not_found": 20,
   "no_selector": 3,
-  "never_on_a_walked_page": 16
+  "never_on_a_walked_page": 2
  },
  "why": {
   "not met on these charts and tiers, or opens on a tap": {
-   "n": 40,
+   "n": 15,
    "fields": [
-    "reading.daymaster.type · Type line (a Balanced chart)",
     "reading.dm.run · Codex: how the condition works",
     "reading.dm.run · Codex: which element is Body and which is Mind",
     "reading.dm.run · Codex: score line",
     "reading.sheet · Raised wheel: role pip of each node",
     "reading.sheet · Raised wheel: function name of each node",
-    "guidance.chapters.board · Decade line",
-    "guidance.chapters.chapter · Underneath heading of the chapter",
-    "guidance.chapters.chapter · Chapter ground line",
-    "guidance.chapters.chapter · Decade line",
-    "guidance.chapters.chapter · Next card: headline of Your stars",
-    "guidance.chapters.decade · Year card: head",
-    "guidance.chapters.decade · Year card: ink dot",
     "guidance.chapters.decade · Year card: new decade line",
-    "guidance.chapters.decade · Year card: function",
-    "guidance.chapters.decade · Year card: lift arrows",
-    "guidance.chapters.decade · Year card: grow or release arrow",
-    "guidance.chapters.decade · Working with it line",
-    "guidance.chapters.decade · Years of this decade: year",
-    "guidance.chapters.decade · Years of this decade: lift arrows",
-    "guidance.chapters.decade · Lock line of the years",
-    "guidance.chapters.decade · Year card: energy line",
-    "guidance.chapters.decade · Year card: landing line",
-    "guidance.chapters.decade · Year card: landing label",
-    "guidance.chapters.decade · Seek: element and function",
-    "guidance.chapters.decade · Seek: element sign",
-    "guidance.chapters.decade · Seek: which decade brings it",
-    "guidance.chapters.decade · Year card: arriving stars",
     "guidance.domain.how · Seat: name",
     "guidance.domain.how · Seat: chapter, ages and tense",
     "guidance.domain.how · Seat: reading",
-    "guidance.domain.locked · Life line: your age on the four chapters",
-    "guidance.domain.locked · Life line: seat dots, lit for this domain",
     "almanac.day.sits.open · Void day line",
     "almanac.year.energy.close · Next row: headline of the zodiac reading",
     "compat.add.hour · Their seat: birth hour",
     "compat.add.hourwindow · Their seat: birth hour",
     "compat.meas.behind · Eyebrow of the facts: the two Day Master stems",
-    "compat.meas.behind · Facts each measure was read from",
-    "profile.chart · Hour chip"
+    "compat.meas.behind · Facts each measure was read from"
    ]
   },
   "a class that changes with the chart, written as fixed": {
-   "n": 4,
+   "n": 3,
    "fields": [
     "reading.dm.run · Codex: test row, passed or not and its points",
     "reading.dm.run · Codex: test row, the line",
-    "guidance.chapters.decade · Years of this decade: ink dot",
     "guidance.domain.how · Door to Life Chapters"
    ]
   },
@@ -90,12 +64,6 @@
    "field": "Codex: test row, the line",
    "sel": "div.dmr-codex > div.paper-data.mg-tests > div.mg-test.ok > p~12/400",
    "step": "div.paper-data.mg-tests (never seen: mg-tests)"
-  },
-  {
-   "page": "guidance.chapters.decade",
-   "field": "Years of this decade: ink dot",
-   "sel": "div.lc-lived > span.lc-yc.s# > span.lc-ink.lc-ink-xs > span.v5-dot",
-   "step": "span.lc-ink.lc-ink-xs (never seen: lc-ink-xs)"
   },
   {
    "page": "guidance.domain.how",
@@ -217,10 +185,8 @@
   },
   "reading.daymaster.type": {
    "walked": 11,
-   "found": 10,
-   "not_found": [
-    "Type line (a Balanced chart)"
-   ]
+   "found": 11,
+   "not_found": []
   },
   "reading.dm.condition": {
    "walked": 8,
@@ -353,20 +319,13 @@
   },
   "guidance.chapters.board": {
    "walked": 19,
-   "found": 18,
-   "not_found": [
-    "Decade line"
-   ]
+   "found": 19,
+   "not_found": []
   },
   "guidance.chapters.chapter": {
    "walked": 19,
-   "found": 15,
-   "not_found": [
-    "Underneath heading of the chapter",
-    "Chapter ground line",
-    "Decade line",
-    "Next card: headline of Your stars"
-   ]
+   "found": 19,
+   "not_found": []
   },
   "guidance.chapters.close": {
    "walked": 2,
@@ -375,27 +334,15 @@
   },
   "guidance.chapters.decade": {
    "walked": 33,
-   "found": 15,
+   "found": 32,
    "not_found": [
-    "Year card: head",
-    "Year card: ink dot",
-    "Year card: new decade line",
-    "Year card: function",
-    "Year card: lift arrows",
-    "Year card: grow or release arrow",
-    "Working with it line",
-    "Years of this decade: year",
-    "Years of this decade: ink dot",
-    "Years of this decade: lift arrows",
-    "Lock line of the years",
-    "Year card: energy line",
-    "Year card: landing line",
-    "Year card: landing label",
-    "Seek: element and function",
-    "Seek: element sign",
-    "Seek: which decade brings it",
-    "Year card: arriving stars"
+    "Year card: new decade line"
    ]
+  },
+  "guidance.chapters.gap": {
+   "walked": 10,
+   "found": 10,
+   "not_found": []
   },
   "guidance.chapters.open": {
    "walked": 9,
@@ -429,11 +376,8 @@
   },
   "guidance.domain.locked": {
    "walked": 10,
-   "found": 8,
-   "not_found": [
-    "Life line: your age on the four chapters",
-    "Life line: seat dots, lit for this domain"
-   ]
+   "found": 10,
+   "not_found": []
   },
   "guidance.domain.open": {
    "walked": 13,
@@ -672,6 +616,11 @@
    "found": 6,
    "not_found": []
   },
+  "almanac.year.zodiac.meetings": {
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
   "almanac.year.zodiac.turns": {
    "walked": 5,
    "found": 5,
@@ -765,10 +714,8 @@
   },
   "profile.chart": {
    "walked": 11,
-   "found": 10,
-   "not_found": [
-    "Hour chip"
-   ]
+   "found": 11,
+   "not_found": []
   },
   "profile.hour.question": {
    "walked": 2,
@@ -794,16 +741,11 @@
   }
  },
  "the_two_readers_disagree": [
-  "tab 0, checker finds it: guidance.chapters.chapter · Underneath heading of the chapter · div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec",
-  "tab 0, checker finds it: guidance.chapters.chapter · Chapter ground line · div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
-  "tab 0, checker finds it: guidance.chapters.decade · Working with it line · div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
   "tab finds it, checker 0: reading.catalogue · Wheel centre: Day Master seal · div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
   "tab finds it, checker 0: reading.sheet · Raised wheel: Day Master seal at the centre · div.wm-focusbox > div.wm-rise > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
   "tab finds it, checker 0: guidance.blueprint.pairings · No hard bond line · div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p.dpp-note",
+  "tab finds it, checker 0: guidance.chapters.gap · Decade grow or release arrow · div.lc-dh > span.lc-ink.lc-ink-s > span.lc-dir.grow > svg",
   "tab finds it, checker 0: guidance.domain.how · Closing note · div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note",
-  "tab finds it, checker 0: guidance.domain.locked · Seats heading · div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > span.paper-ey.dpp-ownhead",
-  "tab finds it, checker 0: almanac.day.sits.work.land · Landing map: the reader's age on the gate they live in · div.al-land > div.al-landrow > span.al-landgate.hit > em~9/400",
-  "tab finds it, checker 0: almanac.month.sits.work.five · Birth season slots: the elements the season asks for · div.al-card.al-work > div.al-slots > span.al-slot.wash.s-met > svg",
-  "tab finds it, checker 0: almanac.month.sits.work.land · Landing map: sign on each line · div.al-land > div.al-landlines > span.al-landsign.soft > svg"
+  "tab finds it, checker 0: almanac.month.sits.work.five · Birth season slots: the elements the season asks for · div.al-card.al-work > div.al-slots > span.al-slot.wash.s-met > svg"
  ]
 }

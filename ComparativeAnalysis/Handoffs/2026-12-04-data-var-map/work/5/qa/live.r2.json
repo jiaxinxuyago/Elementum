@@ -1,0 +1,231 @@
+{
+ "live": [
+  {
+   "width": 1280,
+   "service_worker": "allow",
+   "stops": 7,
+   "dev_bar_anywhere": false,
+   "hooks": [
+    "undefined"
+   ],
+   "requests": 219,
+   "dev_file_requests": [],
+   "errs": [],
+   "rows": [
+    {
+     "route": "(no hash)",
+     "hash": "",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " @keyframes welcomeFadeUp { from { opacity: 0; tra"
+    },
+    {
+     "route": "app-reading",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe FieldBirth char"
+    },
+    {
+     "route": "app-today",
+     "hash": "#/app-today",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " Your AlmanacAcross timeToday · Fri 4 DecWater wid"
+    },
+    {
+     "route": "app-guidance",
+     "hash": "#/app-guidance",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": "Your GuidancePaths ForwardFive ways to walk with y"
+    },
+    {
+     "route": "app-profile",
+     "hash": "#/app-profile",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": "Your ProfileAccount & SettingsBirth DataBirth date"
+    },
+    {
+     "route": "a tap on the catalogue: ty-chip door  :: ModeBodyEarth 41%",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe FieldBirth char"
+    },
+    {
+     "route": "then: backrow :: YOUR READING · YOUR DAY MASTER",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe FieldBirth char"
+    }
+   ]
+  },
+  {
+   "width": 390,
+   "service_worker": "block",
+   "stops": 7,
+   "dev_bar_anywhere": false,
+   "hooks": [
+    "undefined"
+   ],
+   "requests": 112,
+   "dev_file_requests": [],
+   "errs": [],
+   "rows": [
+    {
+     "route": "(no hash)",
+     "hash": "",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " @keyframes welcomeFadeUp { from { opacity: 0; tra"
+    },
+    {
+     "route": "app-reading",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe FieldBirth char"
+    },
+    {
+     "route": "app-today",
+     "hash": "#/app-today",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " Your AlmanacAcross timeToday · Fri 4 DecWater wid"
+    },
+    {
+     "route": "app-guidance",
+     "hash": "#/app-guidance",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": "Your GuidancePaths ForwardFive ways to walk with y"
+    },
+    {
+     "route": "app-profile",
+     "hash": "#/app-profile",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": "Your ProfileAccount & SettingsBirth DataBirth date"
+    },
+    {
+     "route": "a tap on the catalogue: ty-chip door  :: ModeBodyEarth 41%",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe FieldBirth char"
+    },
+    {
+     "route": "then: backrow :: YOUR READING · YOUR DAY MASTER",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe FieldBirth char"
+    }
+   ]
+  }
+ ],
+ "dev": {
+  "steps": [
+   {
+    "step": "Chart tab, app-reading",
+    "map_requests": 0,
+    "devbar": 1
+   },
+   {
+    "step": "Chart tab, app-today",
+    "map_requests": 0,
+    "devbar": 1
+   },
+   {
+    "step": "Chart tab, app-guidance",
+    "map_requests": 0,
+    "devbar": 1
+   },
+   {
+    "step": "Chart tab, 2.5 s more",
+    "map_requests": 0
+   },
+   {
+    "step": "Schema tab opened",
+    "map_requests": 1,
+    "page_named": [
+     "guidance.hub"
+    ]
+   },
+   {
+    "step": "Axes, Flags, Chart, Schema again",
+    "map_requests": 1
+   },
+   {
+    "step": "a route change",
+    "map_requests": 1,
+    "page_named": [
+     "almanac.hub"
+    ]
+   },
+   {
+    "step": "a call of the hook",
+    "map_requests": 1,
+    "hook": [
+     "almanac.hub"
+    ]
+   }
+  ],
+  "map_urls": [
+   "/assets/dataVarMap.generated-Cf0YKGNO.json"
+  ],
+  "errs": [],
+  "hook_alone": {
+   "before": 0,
+   "after": 1,
+   "ids": [
+    "reading.catalogue"
+   ]
+  }
+ }
+}

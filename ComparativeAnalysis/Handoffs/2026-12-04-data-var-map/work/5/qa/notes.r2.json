@@ -1,0 +1,79 @@
+{
+ "note8": [
+  {
+   "page": "almanac.hub",
+   "field": "Day tile: painting",
+   "says": "On the page now: hero_water_yin.png"
+  },
+  {
+   "page": "almanac.hub",
+   "field": "Day tile: element ink dot",
+   "says": "On the page now: dotf-water.png"
+  },
+  {
+   "page": "almanac.hub",
+   "field": "Month tile: element ink dot",
+   "says": "On the page now: dotf-earth.png"
+  },
+  {
+   "page": "almanac.hub",
+   "field": "Month tile: painting",
+   "says": "On the page now: hero_earth_yang.png"
+  },
+  {
+   "page": "almanac.hub",
+   "field": "Year tile: element ink dot",
+   "says": "On the page now: dotf-fire.png"
+  },
+  {
+   "page": "almanac.hub",
+   "field": "Year tile: painting",
+   "says": "On the page now: yearsign_fire_horse.png"
+  },
+  {
+   "page": "almanac.hub",
+   "field": "Decade tile: element ink dot",
+   "says": "On the page now: dotf-fire.png"
+  },
+  {
+   "page": "almanac.day",
+   "field": "Header: element ink dot",
+   "says": "On the page now: dotf-water.png"
+  },
+  {
+   "page": "almanac.month",
+   "field": "Header: element ink dot",
+   "says": "On the page now: dotf-earth.png"
+  }
+ ],
+ "outline_left_up": {
+  "tapped_before": "Age line: lift arrows of each decade",
+  "then": "Age line: ages of each decade",
+  "says": "not on screen",
+  "boxes_still_on_the_page": 6
+ },
+ "errs1": [],
+ "note9": [
+  {
+   "route": "app-reading",
+   "dp2": false,
+   "line": "The design switch is off. The map describes the new design, so a page of before may be named by the new page of its route, or by none.",
+   "pages": [
+    "reading.catalogue"
+   ]
+  },
+  {
+   "route": "app-today",
+   "dp2": false,
+   "line": "The design switch is off. The map describes the new design, so a page of before may be named by the new page of its route, or by none.",
+   "pages": []
+  },
+  {
+   "route": "app-guidance",
+   "dp2": false,
+   "line": "The design switch is off. The map describes the new design, so a page of before may be named by the new page of its route, or by none.",
+   "pages": []
+  }
+ ],
+ "errs2": []
+}
