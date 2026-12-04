@@ -9,12 +9,18 @@
 // Signatures (Dominant lens — real authored text where it exists), and
 // templated decade/year text (Current chapter). Setup persists in
 // localStorage. Advisor sees an "Ask your consultant" link per domain.
+//
+// ENG1 (owner ENG1-LIVE-2, 2026-12-04): where the chart's current flow is on
+// the solar-term calendar, the year in the "Current chapter" sentence turns at
+// 立春, so in January it is still last year's. The sentence is kept, and a strip
+// under it gives the chapter's ages and the year's name with its dates.
 // ===================================================================
 
 import { useState } from 'react';
-import { DP2 } from '../../designPass.js';
+import { DP2, ENG1 } from '../../designPass.js';
 import { useChart } from '../../store/chartContext.jsx';
 import { STEM_CARD_DATA, TG_CARD_DATA } from '../../content/index.js';
+import { YEAR_ANIMAL } from '../../engine/almanac/yearSign.js';
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
 import { GUIDE } from '../guidance/guideName.js';
 import {
@@ -46,6 +52,11 @@ const DOMAINS = [
   { key: 'health',        label: 'Health',        sigKey: 'health',        pig: 'wood' },
   { key: 'purpose',       label: 'Purpose',       sigKey: null,            pig: 'water' },
 ];
+
+// '2026-02-04' as '4 Feb 2026', the Almanac's way of writing a date. The spaces do not break, so on a
+// narrow screen a span of two dates breaks after "to" and each date stays whole.
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const dayOf = (iso) => { const [y, m, d] = String(iso).split('-').map(Number); return `${d}\u00a0${MON[m - 1]}\u00a0${y}`; };
 
 function readSetup() {
   try { return JSON.parse(localStorage.getItem(SETUP_KEY) || 'null'); } catch { return null; }
@@ -158,7 +169,12 @@ export default function EnergyManualScreen({ onBack, onOpenConsultant }) {
 
       <Section pig={pig} label="Natal: your base nature here">{natal}</Section>
       {sig && <Section pig={pig} label="Dominant energy: how it shows up">{sig.text}</Section>}
-      <Section pig={pig} label="Current chapter — now">{current}</Section>
+      <Section pig={pig} label="Current chapter — now" after={ENG1 && decade && fy?.start && fy?.end ? (
+        <NowStrip cells={[
+          { label: 'Chapter', el: decade.element, value: decade.element, sub: `Age ${decade.startAge} to ${decade.endAge}` },
+          { label: 'Year', el: fy.stemElement, value: [fy.stemElement, YEAR_ANIMAL[fy.branch]].filter(Boolean).join(' '), sub: `${dayOf(fy.start)}\u00a0to ${dayOf(fy.end)}` },
+        ]} />
+      ) : null}>{current}</Section>
 
       {isAdvisor && (
         <button type="button" onClick={onOpenConsultant} style={{
@@ -171,11 +187,32 @@ export default function EnergyManualScreen({ onBack, onOpenConsultant }) {
   );
 }
 
-function Section({ pig, label, children }) {
+function Section({ pig, label, children, after }) {
   return (
     <section style={{ background: cardstockBg, border: `1px solid ${paperHair}`, borderRadius: 16, padding: '18px', marginBottom: 14 }}>
       <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 10, letterSpacing: 2, textTransform: 'uppercase', color: withAlpha(pig, 'CC'), fontWeight: 500, marginBottom: 10 }}>{label}</div>
       <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 15, lineHeight: 1.75, color: inkSoft, margin: 0 }}>{children}</p>
+      {after}
     </section>
+  );
+}
+
+// The chapter and the year the sentence above speaks of, each with its span (ENG1).
+function NowStrip({ cells }) {
+  return (
+    <dl style={{ display: 'grid', gridTemplateColumns: `repeat(${cells.length}, minmax(0, 1fr))`, margin: '14px 0 0', paddingTop: 13, borderTop: `1px solid ${paperHair}` }}>
+      {cells.map((c, i) => (
+        <div key={c.label} style={{ minWidth: 0, paddingLeft: i ? 14 : 0, paddingRight: i < cells.length - 1 ? 14 : 0, borderLeft: i ? `1px solid ${paperHair}` : 'none' }}>
+          <dt style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 10, letterSpacing: 2, textTransform: 'uppercase', color: inkLight, fontWeight: 500 }}>{c.label}</dt>
+          <dd style={{ margin: '5px 0 0' }}>
+            <span style={{ display: 'flex', alignItems: 'center', gap: 7, fontFamily: "'EB Garamond', Georgia, serif", fontSize: 17, lineHeight: 1.25, color: ink }}>
+              <span aria-hidden="true" style={{ flexShrink: 0, width: 7, height: 7, borderRadius: '50%', background: pigments[String(c.el).toLowerCase()]?.deep || bronzeDark }} />
+              {c.value}
+            </span>
+            <span style={{ display: 'block', marginTop: 3, fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, lineHeight: 1.4, color: inkLight }}>{c.sub}</span>
+          </dd>
+        </div>
+      ))}
+    </dl>
   );
 }
