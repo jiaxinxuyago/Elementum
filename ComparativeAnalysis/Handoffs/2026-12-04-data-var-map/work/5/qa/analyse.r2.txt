@@ -1,0 +1,46 @@
+coverage {"shown_and_equal":{"fields":958,"bindings":1479,"to_write":46,"per_year_sign":12,"no_axis":218,"flagged":769,"locked":55,"all_shown":8,"singleton":235},"source":{"fields":1042,"bindings":1600,"to_write":47,"per_year_sign":12,"no_axis":235,"flagged":837,"locked":57,"all_shown":9,"singleton":239}}
+early {"changes":686,"still_old_at_the_early_read":62,"early_read_ms":[254,390]}
+{"stops":960,"right":944,"wrong":16,"untold":0,"rowdiff":42,"hookdiff":0,"earlyStale":61,"lateStale":0,"slow":0,"none":4,"changes":686,"inherited":5,"changesEarlyStale":62}
+pages reached 129 never reached guidance.chapters.gap, almanac.year.zodiac.meetings, profile.recovery, upgrade.ceremony, app.error, app.tabbar
+wrong 16
+  W A:advisor:667 chapters card 5 (app-reading/chapters/chapters 5 of 19 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W A:advisor:667 chapters in full card 3 (app-reading/chapters/chapters 3 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W A:advisor:667 chapters in full card 7 (app-reading/chapters/chapters 7 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W A:advisor:667 chapters in full card 20 (app-reading/chapters/chapters 20 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W A:advisor:667 chapters in full card 24 (app-reading/chapters/chapters 24 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W B:seeker:667 chapters card 7 (app-reading/chapters/chapters 7 of 16 · 3 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W B:seeker:667 chapters card 9 (app-reading/chapters/chapters 9 of 16 · 3 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W B:seeker:667 chapters in full card 3 (app-reading/chapters/chapters 3 of 21 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W B:seeker:667 chapters in full card 7 (app-reading/chapters/chapters 7 of 21 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W B:seeker:667 chapters in full card 11 (app-reading/chapters/chapters 11 of 21 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W B:seeker:667 chapters in full card 14 (app-reading/chapters/chapters 14 of 21 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W E:seeker:667 chapters card 7 (app-reading/chapters/chapters 7 of 15 · 3 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W E:seeker:667 chapters in full card 3 (app-reading/chapters/chapters 3 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W E:seeker:667 chapters in full card 7 (app-reading/chapters/chapters 7 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W E:seeker:667 chapters in full card 11 (app-reading/chapters/chapters 11 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+  W E:seeker:667 chapters in full card 18 (app-reading/chapters/chapters 18 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
+untold 0
+row or hook differences that stay 42
+  D A:advisor:667 chapters card 5: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters card 7: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters card 8: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters card 9: guidance.chapters.sections: rows 2 for 0 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#16
+  D A:advisor:667 chapters in full card 3: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters in full card 7: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters in full card 9: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters in full card 10: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters in full card 11: guidance.chapters.sections: rows 2 for 0 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#16
+  D A:advisor:667 chapters in full card 20: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D A:advisor:667 chapters in full card 24: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+  D B:advisor:844 chapters card 9: guidance.chapters.sections: rows 17 for 14 in the source || guidance.chapters.sections: extra guidance.chapters.sections#14 || guidance.chapters.sections: extra guidance.chapters.sections#15
+slow (wrong at the late read, right 1.5 s later) 0
+early read differs from the late read 61 of which still the page before 46
+second blocks: fields lost 0 fields shown and not there 0
+blocks on the page by the checker that the tab does not name, with elements of theirs that no named page lists: 4 pairs
+  X guidance.chapters.sections <- guidance.chapters.chapter | stops 16 | Underneath heading of the chapter 16 | e.g. A:advisor:667 chapters card 5
+  X guidance.domain.locked <- guidance.domain.decade | stops 8 | Empty tab line 8 | e.g. B:seeker:667 domain Love tab 1 card 2
+  X guidance.domain.locked <- guidance.domain.year | stops 8 | Empty tab line 8 | e.g. B:seeker:667 domain Love tab 2 card 2
+  X guidance.chapters.years <- guidance.chapters.sections | stops 2 | Working with it line 2 | e.g. A:advisor:667 chapters card 10
+selectors: fields 1042 on a walked page 1026 found 923 not found 100 no selector 3 the two readers disagree 65
+errors 0 []
+could not 0 []

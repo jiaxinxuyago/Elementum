@@ -1,0 +1,85 @@
+[
+ {
+  "step": "new reader, cold open, Schema tab opened",
+  "hash": "",
+  "screen": "",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are you? · Discover You",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "msg": {},
+  "select": "firstrun.welcome"
+ },
+ {
+  "step": "tapped \"Discover Yours→\"",
+  "hash": "step1",
+  "screen": "",
+  "card": "9:41 · Step 1 of 7 · Year · Month · Day · Hour · When were you born? · “The year you arriv",
+  "tab": [
+   "firstrun.step1"
+  ],
+  "msg": {},
+  "select": "firstrun.step1"
+ },
+ {
+  "step": "tapped \"▼\"",
+  "hash": "step1",
+  "screen": "",
+  "card": "9:41 · Step 1 of 7 · Year · Month · Day · Hour · When were you born? · “The year you arriv",
+  "tab": [
+   "firstrun.step1"
+  ],
+  "msg": {},
+  "select": "firstrun.step1"
+ },
+ {
+  "step": "tapped \"▼\"",
+  "hash": "step1",
+  "screen": "",
+  "card": "9:41 · Step 1 of 7 · Year · Month · Day · Hour · When were you born? · “The year you arriv",
+  "tab": [
+   "firstrun.step1"
+  ],
+  "msg": {},
+  "select": "firstrun.step1"
+ },
+ {
+  "errs": []
+ },
+ {
+  "step": "returning reader, loaded again with no hash, 1 s",
+  "hash": "",
+  "screen": "",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are you? · Discover You",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "msg": {},
+  "select": "firstrun.welcome"
+ },
+ {
+  "step": "returning reader, 3.5 s later",
+  "hash": "",
+  "screen": "",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are you? · Discover You",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "msg": {},
+  "select": "firstrun.welcome"
+ },
+ {
+  "step": "returning reader, loaded at #/app-today",
+  "hash": "app-today",
+  "screen": "",
+  "card": "Your Almanac · Across time · Today · · Fri · 4 Dec · · · a · Water · day · Water feeds you",
+  "tab": [
+   "almanac.hub"
+  ],
+  "msg": {},
+  "select": "almanac.hub"
+ },
+ {
+  "errs": []
+ }
+]

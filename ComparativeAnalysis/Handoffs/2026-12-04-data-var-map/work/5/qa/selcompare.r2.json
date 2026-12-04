@@ -1,0 +1,245 @@
+{
+ "totals": {
+  "stops_matched": 886,
+  "same_card": 769,
+  "fields_compared": 8253,
+  "both": 5444,
+  "lost": 121,
+  "gained": 202,
+  "neither": 2486
+ },
+ "found_before_and_not_now": {
+  "guidance.chapters.decade · Working with it line": {
+   "stops": 31,
+   "eg": "A:advisor:667 | chapters card 3",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text"
+  },
+  "guidance.chapters.sections · Working with it line": {
+   "stops": 22,
+   "eg": "A:advisor:667 | chapters card 5",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text"
+  },
+  "guidance.chapters.board · Underneath heading of the chapter": {
+   "stops": 16,
+   "eg": "A:advisor:667 | chapters card 6",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec"
+  },
+  "guidance.chapters.decade · Chapter energy reading": {
+   "stops": 24,
+   "eg": "A:advisor:667 | chapters card 9",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text"
+  },
+  "guidance.chapters.decade · Decade ground line": {
+   "stops": 17,
+   "eg": "A:advisor:667 | chapters card 16",
+   "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.dp-dec.lc-dec > p.elpos-domread.dp-text"
+  },
+  "guidance.chapters.board · Chapter energy reading": {
+   "stops": 4,
+   "eg": "A:advisor:667 | chapters in full card 21",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text"
+  },
+  "guidance.chapters.board · Chapter ground line": {
+   "stops": 3,
+   "eg": "A:advisor:667 | chapters in full card 21",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text"
+  },
+  "guidance.chapters.chapter · Underneath heading of the chapter": {
+   "stops": 2,
+   "eg": "B:advisor:844 | chapters card 6",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec"
+  },
+  "guidance.chapters.chapter · Chapter ground line": {
+   "stops": 2,
+   "eg": "B:advisor:844 | chapters card 6",
+   "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text"
+  }
+ },
+ "found_now_and_not_before": {
+  "guidance.domain.how · Closing note": {
+   "stops": 14,
+   "eg": "A:advisor:667 | domain Love tab 0 card 2",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note"
+  },
+  "guidance.domain.seats · Seats heading": {
+   "stops": 13,
+   "eg": "A:advisor:667 | domain Love tab 0 card 3",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > span.paper-ey.dpp-ownhead"
+  },
+  "guidance.domain.seats · Gap row": {
+   "stops": 14,
+   "eg": "A:advisor:667 | domain Love tab 0 card 3",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > p.paper-p.dpp-gap"
+  },
+  "guidance.domain.how · Seats heading": {
+   "stops": 3,
+   "eg": "A:advisor:667 | domain Career tab 0 card 2",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > span.paper-ey.dpp-ownhead"
+  },
+  "guidance.domain.seats · Closing note": {
+   "stops": 10,
+   "eg": "A:advisor:667 | domain Career tab 0 card 3",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note"
+  },
+  "guidance.chapters.decade · Decade grow or release arrow": {
+   "stops": 20,
+   "eg": "A:advisor:667 | chapters card 3",
+   "sel": "div.lc-dh > span.lc-ink.lc-ink-s > span.lc-dir.release > svg"
+  },
+  "guidance.chapters.years · Year card: grow or release arrow": {
+   "stops": 12,
+   "eg": "A:advisor:667 | chapters card 10",
+   "sel": "div.lc-yh > span.lc-ink.lc-ink-s > span.lc-dir.release > svg"
+  },
+  "guidance.stars.guests · Guest: name and Chinese name": {
+   "stops": 18,
+   "eg": "A:advisor:667 | stars card 7",
+   "sel": "div.fit-b > div.dpp-star > div.dpp-starhead > span.dp-star.gift"
+  },
+  "guidance.blueprint.structure · Gates figure: element ink dots": {
+   "stops": 1,
+   "eg": "A:advisor:667 | blueprint card 2",
+   "sel": "div.bpf-row.bpf-stems > span.bpf-cell.shows > span.bpf-pair > span.v5-dot.bpf-dot"
+  },
+  "guidance.blueprint.structure · Gates figure: stem and branch signs": {
+   "stops": 1,
+   "eg": "A:advisor:667 | blueprint card 2",
+   "sel": "div.bpf-row.bpf-stems > span.bpf-cell.shows > span.bpf-pair > span.bpf-glyph"
+  },
+  "guidance.blueprint.structure · What protects it": {
+   "stops": 3,
+   "eg": "A:advisor:667 | blueprint card 2",
+   "sel": "div.dpp-blueprint div.fit-b > div.dpp-item"
+  },
+  "guidance.blueprint.pairings · Ties figure: sign of each tie": {
+   "stops": 1,
+   "eg": "A:advisor:667 | blueprint card 12",
+   "sel": "div.bpf.bpf-gates.m-ties > div.bpf-arcs.{dir} > span.bpf-tie.soft > b~12/500/uc"
+  },
+  "guidance.blueprint.pairings · No hard bond line": {
+   "stops": 4,
+   "eg": "A:advisor:667 | blueprint card 12",
+   "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p.dpp-note"
+  },
+  "almanac.day.sits.work.land · Landing map: the reader's age on the gate they live in": {
+   "stops": 2,
+   "eg": "A:advisor:667 | day sits workings 2",
+   "sel": "div.al-land > div.al-landrow > span.al-landgate.hit > em~9/400"
+  },
+  "almanac.month.sits.work.land · Landing map: sign on each line": {
+   "stops": 1,
+   "eg": "A:advisor:667 | month sits workings 2",
+   "sel": "div.al-land > div.al-landlines > span.al-landsign.soft > svg"
+  },
+  "almanac.month.sits.work.five · Birth season slots: the elements the season asks for": {
+   "stops": 1,
+   "eg": "A:advisor:667 | month sits workings 3",
+   "sel": "div.al-card.al-work > div.al-slots > span.al-slot.wash.s-met > svg"
+  },
+  "reading.catalogue · Wheel centre: Day Master seal": {
+   "stops": 6,
+   "eg": "B:advisor:844 | reading.catalogue",
+   "sel": "div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.center-seal.a-seal"
+  },
+  "reading.sheet · Raised wheel: Day Master seal at the centre": {
+   "stops": 10,
+   "eg": "B:advisor:844 | reading.sheet water",
+   "sel": "div.wm-focusbox > div.wm-rise > div.wheel.mg-wheel.wm > button.center-seal.a-seal"
+  },
+  "reading.sheet · Sheet head: role pill": {
+   "stops": 5,
+   "eg": "B:advisor:844 | reading.sheet water",
+   "sel": "div.mg-sheet > div.mg-shhead > span.mg-rr > span.role-pill.fric"
+  },
+  "reading.energy.own.nature · Nature card: relation mark": {
+   "stops": 8,
+   "eg": "B:advisor:844 | en water card 1",
+   "sel": "div.enp > section.enp-page.paper > div.ej-natcard > span.rm.rm-lg.core"
+  },
+  "reading.energy.fn.remedy · Head: role pill": {
+   "stops": 5,
+   "eg": "B:advisor:844 | fn water card 5",
+   "sel": "section.fnp-page.paper.fnp-remedy > div.ej-remedy > span.ej-remhead > span.role-pill.fric"
+  },
+  "reading.sheet · Card: relation mark": {
+   "stops": 2,
+   "eg": "B:advisor:844 | reading.sheet earth",
+   "sel": "div.wm-card > div.wm-cardtx > div.wm-eq > span.rm.rmB.rm-sm"
+  },
+  "reading.energy · Energy tile: relation mark": {
+   "stops": 2,
+   "eg": "B:advisor:844 | reading.energy earth",
+   "sel": "div.cardstock.ej-tile.ej-tile-energy > span.ej-tbody > span.ej-tmarkrow > span.rm.rmB.rm-md"
+  },
+  "reading.energy · Function tile: role pill": {
+   "stops": 5,
+   "eg": "B:advisor:844 | reading.energy earth",
+   "sel": "div.jstage > div.cardstock.ej-tile.ej-tile-fn > span.ej-ttease > span.role-pill.cat"
+  },
+  "reading.dm.energies · Release and grow line": {
+   "stops": 1,
+   "eg": "B:advisor:844 | dm card 5",
+   "sel": "div.jstage > div.dmr > section.paper.dmr-page > p.paper-p.dmr-both"
+  },
+  "reading.dm.energies · Start line": {
+   "stops": 1,
+   "eg": "B:advisor:844 | dm card 6",
+   "sel": "div.jstage > div.dmr > section.paper.dmr-page > p.paper-p.dmr-start"
+  },
+  "guidance.chapters.chapter · Chapter energy: grow or release arrow": {
+   "stops": 15,
+   "eg": "B:advisor:844 | chapters card 2",
+   "sel": "div.lc-ehead > span.lc-ink.lc-ink-l > span.lc-dir.grow > svg"
+  },
+  "almanac.day.sits.work.land · Landing map: sign on each line": {
+   "stops": 1,
+   "eg": "B:advisor:844 | day sits workings 2",
+   "sel": "div.al-land > div.al-landlines > span.al-landsign.soft > svg"
+  },
+  "compat.meas.measure · Measure: name": {
+   "stops": 4,
+   "eg": "B:advisor:844 | compat meas card 2",
+   "sel": "div.cmp-measures > div.cmp-m.thread > div.cmp-mhead > h2.paper-h2"
+  },
+  "compat.meas.measure · Measure: icon": {
+   "stops": 4,
+   "eg": "B:advisor:844 | compat meas card 2",
+   "sel": "div.cmp-m.thread > div.cmp-mhead > h2.paper-h2 > svg.cm-ico"
+  },
+  "compat.meas.measure · Measure: where the two stand, in words": {
+   "stops": 4,
+   "eg": "B:advisor:844 | compat meas card 2",
+   "sel": "div.cmp-measures > div.cmp-m.thread > div.cmp-mhead > small~10/400/uc"
+  },
+  "compat.door · Add tile: who the reader's chart looks for": {
+   "stops": 2,
+   "eg": "B:advisor:844 | compat.door, with a person",
+   "sel": "div.el-frame > main.cmp.cmp-door > div.cmp-tile.cmp-add.seats > b.cmp-thead"
+  },
+  "almanac.day.cond.measures · Measure: its line (Stamina, Intimacy, Instinct vs Intellect)": {
+   "stops": 1,
+   "eg": "B:seeker:667 | day cond card 2",
+   "sel": "section.alp.paper > div.alp-sec > div.adb-m > p.paper-p.adb-pair"
+  },
+  "almanac.month.lands.domains · The other parts of life, named in a line": {
+   "stops": 2,
+   "eg": "B:seeker:667 | month lands card 2",
+   "sel": "div.alp-host > section.alp.paper > div.alp-sec.glue > p.paper-p.amb-rest"
+  },
+  "guidance.domain.locked · Seats heading": {
+   "stops": 4,
+   "eg": "E:free:844 | domain Love tab 0 card 3",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > span.paper-ey.dpp-ownhead"
+  },
+  "guidance.domain.locked · Closing note": {
+   "stops": 1,
+   "eg": "E:free:844 | domain Career tab 0 card 3",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note"
+  },
+  "guidance.chapters.chapter · Decade grow or release arrow": {
+   "stops": 1,
+   "eg": "E:free:844 | chapters card 6",
+   "sel": "div.lc-dh > span.lc-ink.lc-ink-s > span.lc-dir.grow > svg"
+  }
+ }
+}

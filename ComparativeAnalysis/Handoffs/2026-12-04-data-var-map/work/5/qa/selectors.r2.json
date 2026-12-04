@@ -1,0 +1,809 @@
+{
+ "totals": {
+  "fields": 1042,
+  "on_a_walked_page": 1026,
+  "found": 977,
+  "not_found": 46,
+  "no_selector": 3,
+  "never_on_a_walked_page": 16
+ },
+ "why": {
+  "not met on these charts and tiers, or opens on a tap": {
+   "n": 40,
+   "fields": [
+    "reading.daymaster.type · Type line (a Balanced chart)",
+    "reading.dm.run · Codex: how the condition works",
+    "reading.dm.run · Codex: which element is Body and which is Mind",
+    "reading.dm.run · Codex: score line",
+    "reading.sheet · Raised wheel: role pip of each node",
+    "reading.sheet · Raised wheel: function name of each node",
+    "guidance.chapters.board · Decade line",
+    "guidance.chapters.chapter · Underneath heading of the chapter",
+    "guidance.chapters.chapter · Chapter ground line",
+    "guidance.chapters.chapter · Decade line",
+    "guidance.chapters.chapter · Next card: headline of Your stars",
+    "guidance.chapters.decade · Year card: head",
+    "guidance.chapters.decade · Year card: ink dot",
+    "guidance.chapters.decade · Year card: new decade line",
+    "guidance.chapters.decade · Year card: function",
+    "guidance.chapters.decade · Year card: lift arrows",
+    "guidance.chapters.decade · Year card: grow or release arrow",
+    "guidance.chapters.decade · Working with it line",
+    "guidance.chapters.decade · Years of this decade: year",
+    "guidance.chapters.decade · Years of this decade: lift arrows",
+    "guidance.chapters.decade · Lock line of the years",
+    "guidance.chapters.decade · Year card: energy line",
+    "guidance.chapters.decade · Year card: landing line",
+    "guidance.chapters.decade · Year card: landing label",
+    "guidance.chapters.decade · Seek: element and function",
+    "guidance.chapters.decade · Seek: element sign",
+    "guidance.chapters.decade · Seek: which decade brings it",
+    "guidance.chapters.decade · Year card: arriving stars",
+    "guidance.domain.how · Seat: name",
+    "guidance.domain.how · Seat: chapter, ages and tense",
+    "guidance.domain.how · Seat: reading",
+    "guidance.domain.locked · Life line: your age on the four chapters",
+    "guidance.domain.locked · Life line: seat dots, lit for this domain",
+    "almanac.day.sits.open · Void day line",
+    "almanac.year.energy.close · Next row: headline of the zodiac reading",
+    "compat.add.hour · Their seat: birth hour",
+    "compat.add.hourwindow · Their seat: birth hour",
+    "compat.meas.behind · Eyebrow of the facts: the two Day Master stems",
+    "compat.meas.behind · Facts each measure was read from",
+    "profile.chart · Hour chip"
+   ]
+  },
+  "a class that changes with the chart, written as fixed": {
+   "n": 4,
+   "fields": [
+    "reading.dm.run · Codex: test row, passed or not and its points",
+    "reading.dm.run · Codex: test row, the line",
+    "guidance.chapters.decade · Years of this decade: ink dot",
+    "guidance.domain.how · Door to Life Chapters"
+   ]
+  },
+  "a selector with brackets, read with child steps": {
+   "n": 2,
+   "fields": [
+    "guidance.mentor · Conversation: your messages",
+    "upgrade.sheet · Resume card: the account email"
+   ]
+  },
+  "no selector in the map (read from code)": {
+   "n": 3,
+   "fields": [
+    "guidance.mentor · Mentor context (sent to the model, never drawn) (no selector)",
+    "profile · Signed in line: the account email (no selector)",
+    "profile.auth · Email in the confirm and reset lines (no selector)"
+   ]
+  }
+ },
+ "varies": [
+  {
+   "page": "reading.dm.run",
+   "field": "Codex: test row, passed or not and its points",
+   "sel": "div.dmr-codex > div.paper-data.mg-tests > div.mg-test.ok > span.mg-tk",
+   "step": "div.paper-data.mg-tests (never seen: mg-tests)"
+  },
+  {
+   "page": "reading.dm.run",
+   "field": "Codex: test row, the line",
+   "sel": "div.dmr-codex > div.paper-data.mg-tests > div.mg-test.ok > p~12/400",
+   "step": "div.paper-data.mg-tests (never seen: mg-tests)"
+  },
+  {
+   "page": "guidance.chapters.decade",
+   "field": "Years of this decade: ink dot",
+   "sel": "div.lc-lived > span.lc-yc.s# > span.lc-ink.lc-ink-xs > span.v5-dot",
+   "step": "span.lc-ink.lc-ink-xs (never seen: lc-ink-xs)"
+  },
+  {
+   "page": "guidance.domain.how",
+   "field": "Door to Life Chapters",
+   "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > button.dpp-door > span~16/600",
+   "step": "div.fit-b.fit-tail (never seen: fit-tail)"
+  }
+ ],
+ "by_page": {
+  "firstrun.loading": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step1": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step2": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step3": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step4": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step4a": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step5": {
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "firstrun.step7a": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.welcome": {
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "revelation.naming": {
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "revelation.story.cond": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "revelation.story.energy": {
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "revelation.story.model": {
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "revelation.story.rx": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "revelation.story.who": {
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "reading.catalogue": {
+   "walked": 23,
+   "found": 23,
+   "not_found": []
+  },
+  "reading.daymaster.claims": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "reading.daymaster.edge": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "reading.daymaster.five": {
+   "walked": 14,
+   "found": 14,
+   "not_found": []
+  },
+  "reading.daymaster.head": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "reading.daymaster.run": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "reading.daymaster.sign": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "reading.daymaster.type": {
+   "walked": 11,
+   "found": 10,
+   "not_found": [
+    "Type line (a Balanced chart)"
+   ]
+  },
+  "reading.dm.condition": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.dm.core": {
+   "walked": 12,
+   "found": 12,
+   "not_found": []
+  },
+  "reading.dm.energies": {
+   "walked": 16,
+   "found": 16,
+   "not_found": []
+  },
+  "reading.dm.run": {
+   "walked": 17,
+   "found": 12,
+   "not_found": [
+    "Codex: how the condition works",
+    "Codex: which element is Body and which is Mind",
+    "Codex: score line",
+    "Codex: test row, passed or not and its points",
+    "Codex: test row, the line"
+   ]
+  },
+  "reading.dm.who": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy": {
+   "walked": 24,
+   "found": 24,
+   "not_found": []
+  },
+  "reading.energy.fn.keywords": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "reading.energy.fn.measures": {
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.energy.fn.open": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy.fn.remedy": {
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.energy.fn.where": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy.own.hold": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy.own.nature": {
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.energy.own.why": {
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.share": {
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "reading.sheet": {
+   "walked": 24,
+   "found": 22,
+   "not_found": [
+    "Raised wheel: role pip of each node",
+    "Raised wheel: function name of each node"
+   ]
+  },
+  "reading.wordsheet": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "guidance.blueprint.open": {
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
+  "guidance.blueprint.pairings": {
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "guidance.blueprint.runs": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "guidance.blueprint.season": {
+   "walked": 12,
+   "found": 12,
+   "not_found": []
+  },
+  "guidance.blueprint.seen": {
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "guidance.blueprint.structure": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "guidance.blueprint.unseen": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "guidance.chapters.board": {
+   "walked": 19,
+   "found": 18,
+   "not_found": [
+    "Decade line"
+   ]
+  },
+  "guidance.chapters.chapter": {
+   "walked": 19,
+   "found": 15,
+   "not_found": [
+    "Underneath heading of the chapter",
+    "Chapter ground line",
+    "Decade line",
+    "Next card: headline of Your stars"
+   ]
+  },
+  "guidance.chapters.close": {
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "guidance.chapters.decade": {
+   "walked": 33,
+   "found": 15,
+   "not_found": [
+    "Year card: head",
+    "Year card: ink dot",
+    "Year card: new decade line",
+    "Year card: function",
+    "Year card: lift arrows",
+    "Year card: grow or release arrow",
+    "Working with it line",
+    "Years of this decade: year",
+    "Years of this decade: ink dot",
+    "Years of this decade: lift arrows",
+    "Lock line of the years",
+    "Year card: energy line",
+    "Year card: landing line",
+    "Year card: landing label",
+    "Seek: element and function",
+    "Seek: element sign",
+    "Seek: which decade brings it",
+    "Year card: arriving stars"
+   ]
+  },
+  "guidance.chapters.open": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "guidance.chapters.sections": {
+   "walked": 14,
+   "found": 14,
+   "not_found": []
+  },
+  "guidance.chapters.years": {
+   "walked": 17,
+   "found": 17,
+   "not_found": []
+  },
+  "guidance.domain.decade": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "guidance.domain.how": {
+   "walked": 12,
+   "found": 8,
+   "not_found": [
+    "Door to Life Chapters",
+    "Seat: name",
+    "Seat: chapter, ages and tense",
+    "Seat: reading"
+   ]
+  },
+  "guidance.domain.locked": {
+   "walked": 10,
+   "found": 8,
+   "not_found": [
+    "Life line: your age on the four chapters",
+    "Life line: seat dots, lit for this domain"
+   ]
+  },
+  "guidance.domain.open": {
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "guidance.domain.seats": {
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "guidance.domain.year": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "guidance.domains": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "guidance.hub": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "guidance.mentor": {
+   "walked": 3,
+   "found": 1,
+   "not_found": [
+    "Conversation: your messages",
+    "Mentor context (sent to the model, never drawn) (no selector)"
+   ]
+  },
+  "guidance.stars.close": {
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  },
+  "guidance.stars.guests": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "guidance.stars.open": {
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  },
+  "guidance.stars.years": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "codex.entry": {
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
+  "codex.hub": {
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
+  "almanac.day": {
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "almanac.day.cond.behind": {
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "almanac.day.cond.measures": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.day.cond.open": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "almanac.day.cond.why.1": {
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  },
+  "almanac.day.cond.why.2": {
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "almanac.day.sits.behind": {
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "almanac.day.sits.lands": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.day.sits.open": {
+   "walked": 9,
+   "found": 8,
+   "not_found": [
+    "Void day line"
+   ]
+  },
+  "almanac.day.sits.week": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.day.sits.work.energy": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.day.sits.work.five": {
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
+  "almanac.day.sits.work.land": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.hub": {
+   "walked": 18,
+   "found": 18,
+   "not_found": []
+  },
+  "almanac.month": {
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "almanac.month.lands.domains": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.month.lands.open": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.month.sits.behind": {
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.month.sits.open": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.month.sits.work.energy": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.month.sits.work.five": {
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.month.sits.work.land": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.year": {
+   "walked": 16,
+   "found": 16,
+   "not_found": []
+  },
+  "almanac.year.energy.close": {
+   "walked": 4,
+   "found": 3,
+   "not_found": [
+    "Next row: headline of the zodiac reading"
+   ]
+  },
+  "almanac.year.energy.open": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.year.energy.portrait": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.year.energy.reactions": {
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.year.energy.signs": {
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "almanac.year.measures.domain": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.year.measures.open": {
+   "walked": 12,
+   "found": 12,
+   "not_found": []
+  },
+  "almanac.year.zodiac.animal": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "almanac.year.zodiac.months": {
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "almanac.year.zodiac.open": {
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.year.zodiac.stars": {
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.year.zodiac.turns": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.add.current": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "compat.add.date": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.add.gender": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "compat.add.hour": {
+   "walked": 10,
+   "found": 9,
+   "not_found": [
+    "Their seat: birth hour"
+   ]
+  },
+  "compat.add.hourwindow": {
+   "walked": 9,
+   "found": 8,
+   "not_found": [
+    "Their seat: birth hour"
+   ]
+  },
+  "compat.add.name": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.door": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "compat.fit.open": {
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "compat.fit.reading": {
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.meas.behind": {
+   "walked": 5,
+   "found": 3,
+   "not_found": [
+    "Eyebrow of the facts: the two Day Master stems",
+    "Facts each measure was read from"
+   ]
+  },
+  "compat.meas.measure": {
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "compat.meas.open": {
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "compat.reveal": {
+   "walked": 18,
+   "found": 18,
+   "not_found": []
+  },
+  "profile": {
+   "walked": 5,
+   "found": 4,
+   "not_found": [
+    "Signed in line: the account email (no selector)"
+   ]
+  },
+  "profile.auth": {
+   "walked": 1,
+   "found": 0,
+   "not_found": [
+    "Email in the confirm and reset lines (no selector)"
+   ]
+  },
+  "profile.chart": {
+   "walked": 11,
+   "found": 10,
+   "not_found": [
+    "Hour chip"
+   ]
+  },
+  "profile.hour.question": {
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "profile.hour.result": {
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "upgrade.sheet": {
+   "walked": 2,
+   "found": 1,
+   "not_found": [
+    "Resume card: the account email"
+   ]
+  },
+  "upgrade.welcome": {
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  }
+ },
+ "the_two_readers_disagree": [
+  "tab 0, checker finds it: guidance.chapters.chapter · Underneath heading of the chapter · div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec",
+  "tab 0, checker finds it: guidance.chapters.chapter · Chapter ground line · div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
+  "tab 0, checker finds it: guidance.chapters.decade · Working with it line · div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
+  "tab finds it, checker 0: reading.catalogue · Wheel centre: Day Master seal · div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
+  "tab finds it, checker 0: reading.sheet · Raised wheel: Day Master seal at the centre · div.wm-focusbox > div.wm-rise > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
+  "tab finds it, checker 0: guidance.blueprint.pairings · No hard bond line · div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p.dpp-note",
+  "tab finds it, checker 0: guidance.domain.how · Closing note · div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note",
+  "tab finds it, checker 0: guidance.domain.locked · Seats heading · div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > span.paper-ey.dpp-ownhead",
+  "tab finds it, checker 0: almanac.day.sits.work.land · Landing map: the reader's age on the gate they live in · div.al-land > div.al-landrow > span.al-landgate.hit > em~9/400",
+  "tab finds it, checker 0: almanac.month.sits.work.five · Birth season slots: the elements the season asks for · div.al-card.al-work > div.al-slots > span.al-slot.wash.s-met > svg",
+  "tab finds it, checker 0: almanac.month.sits.work.land · Landing map: sign on each line · div.al-land > div.al-landlines > span.al-landsign.soft > svg"
+ ]
+}

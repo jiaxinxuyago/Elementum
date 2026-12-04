@@ -1,0 +1,408 @@
+[
+ {
+  "how": "cold",
+  "address": "",
+  "hash_now": "",
+  "screen": "",
+  "on_the_page": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "route_read": "welcome",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/",
+  "hash_now": "",
+  "screen": "",
+  "on_the_page": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "route_read": "welcome",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#",
+  "hash_now": "",
+  "screen": "",
+  "on_the_page": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "route_read": "welcome",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/nowhere",
+  "hash_now": "nowhere",
+  "screen": "",
+  "on_the_page": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "route_read": "welcome",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/chart-reveal",
+  "hash_now": "chart-reveal",
+  "screen": "",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR ENERGIES · PILLAR CHART · Four Pillars · Eight",
+  "tab": [
+   "profile.chart"
+  ],
+  "hook": [
+   "profile.chart"
+  ],
+  "route_read": "app-pillars",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/CHART-REVEAL",
+  "hash_now": "CHART-REVEAL",
+  "screen": "",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR ENERGIES · PILLAR CHART · Four Pillars · Eight",
+  "tab": [
+   "profile.chart"
+  ],
+  "hook": [
+   "profile.chart"
+  ],
+  "route_read": "app-pillars",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/app-decade",
+  "hash_now": "app-decade",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/app-energymap",
+  "hash_now": "app-energymap",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-elemental",
+  "hash_now": "read-elemental",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-daymaster",
+  "hash_now": "read-daymaster",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-tengods",
+  "hash_now": "read-tengods",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-forces",
+  "hash_now": "read-forces",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-chapters",
+  "hash_now": "read-chapters",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-patterns",
+  "hash_now": "read-patterns",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-seasonal",
+  "hash_now": "read-seasonal",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/read-locked",
+  "hash_now": "read-locked",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-reading",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/APP-TODAY",
+  "hash_now": "APP-TODAY",
+  "screen": "",
+  "on_the_page": "Your Almanac · Across time · Today · · Fri · 4 Dec · · · a · Water · d",
+  "tab": [
+   "almanac.hub"
+  ],
+  "hook": [
+   "almanac.hub"
+  ],
+  "route_read": "app-today",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/app-draw",
+  "hash_now": "app-draw",
+  "screen": "gcat",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · Guidance · You know your five energies. Four readin",
+  "tab": [
+   "firstrun.welcome",
+   "guidance.hub"
+  ],
+  "hook": [
+   "firstrun.welcome",
+   "guidance.hub"
+  ],
+  "route_read": "welcome",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/app-daymaster",
+  "hash_now": "app-daymaster",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "hook": [
+   "reading.catalogue"
+  ],
+  "route_read": "app-daymaster",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/app-guidance",
+  "hash_now": "app-guidance",
+  "screen": "gcat",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · Guidance · You know your five energies. Four readin",
+  "tab": [
+   "guidance.hub"
+  ],
+  "hook": [
+   "guidance.hub"
+  ],
+  "route_read": "app-guidance",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/app-pillars",
+  "hash_now": "app-pillars",
+  "screen": "",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR ENERGIES · PILLAR CHART · Four Pillars · Eight",
+  "tab": [
+   "profile.chart"
+  ],
+  "hook": [
+   "profile.chart"
+  ],
+  "route_read": "app-pillars",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#/Welcome",
+  "hash_now": "Welcome",
+  "screen": "",
+  "on_the_page": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "route_read": "welcome",
+  "msg": {}
+ },
+ {
+  "how": "cold",
+  "address": "#app-profile",
+  "hash_now": "app-profile",
+  "screen": "",
+  "on_the_page": "Your Profile · Account & Settings · Birth Data · Birth date · 1978 / 1",
+  "tab": [
+   "profile"
+  ],
+  "hook": [
+   "profile"
+  ],
+  "route_read": "app-profile",
+  "msg": {}
+ },
+ {
+  "how": "hash set in place",
+  "address": "#/app-draw",
+  "hash_now": "app-draw",
+  "screen": "gcat",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · Guidance · You know your five energies. Four readin",
+  "tab": [
+   "firstrun.welcome",
+   "guidance.hub"
+  ],
+  "msg": {}
+ },
+ {
+  "how": "hash set in place",
+  "address": "#/chart-reveal",
+  "hash_now": "chart-reveal",
+  "screen": "",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR ENERGIES · PILLAR CHART · Four Pillars · Eight",
+  "tab": [
+   "profile.chart"
+  ],
+  "msg": {}
+ },
+ {
+  "how": "hash set in place",
+  "address": "#/nowhere",
+  "hash_now": "nowhere",
+  "screen": "",
+  "on_the_page": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "msg": {}
+ },
+ {
+  "how": "hash set in place",
+  "address": "#/app-today",
+  "hash_now": "app-today",
+  "screen": "",
+  "on_the_page": "Your Almanac · Across time · Today · · Fri · 4 Dec · · · a · Water · d",
+  "tab": [
+   "almanac.hub"
+  ],
+  "msg": {}
+ },
+ {
+  "how": "hash set in place",
+  "address": "#/READ-ELEMENTAL",
+  "hash_now": "READ-ELEMENTAL",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Field · Birth chart › ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "msg": {}
+ },
+ {
+  "errs": []
+ }
+]

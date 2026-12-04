@@ -1,0 +1,456 @@
+{
+ "axes": {
+  "count": "133 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+  "rows": 133,
+  "equal": 110
+ },
+ "search": [
+  {
+   "kind": "id",
+   "q": "STEM_BAND",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "id",
+   "q": "jiazi",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "id",
+   "q": "FUNCTION_MEASURE",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "display",
+   "q": "STEM·BAND",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "name",
+   "q": "hexagram",
+   "shown": 3,
+   "count": "3 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 3,
+   "source_every_member": 3,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "name",
+   "q": "sixty signs",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "name",
+   "q": "Day Master by condition",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "甲_balanced",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "Overfueled",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "丙午",
+   "shown": 0,
+   "count": "0 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 0,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": [
+    "JIAZI × 60"
+   ]
+  },
+  {
+   "kind": "member",
+   "q": "癸亥",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "wealth",
+   "shown": 7,
+   "count": "7 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 7,
+   "source_every_member": 8,
+   "ok": true,
+   "missed_by_samples": [
+    "GOD·DOMAIN·PERIOD_SIDE × 60"
+   ]
+  },
+  {
+   "kind": "none",
+   "q": "zzzz",
+   "shown": 0,
+   "count": "0 of 133 axis families. Count is the number of variants each must be written for. A class of more than thirty members is searched by its rule and its samples only (29 classes): the full lists are in Reading/Database/datamap/axes.json.",
+   "source_what_the_tab_holds": 0,
+   "source_every_member": 0,
+   "ok": true,
+   "missed_by_samples": []
+  }
+ ],
+ "flags": {
+  "to_write": {
+   "count_shown": "11",
+   "rows": 11,
+   "source": 11,
+   "open_at_first": true
+  },
+  "to_home": {
+   "count_shown": "76",
+   "rows": 76,
+   "source": 76,
+   "open_at_first": false
+  },
+  "part_only": {
+   "count_shown": "14",
+   "rows": 14,
+   "source": 14,
+   "open_at_first": false
+  },
+  "special": {
+   "count_shown": "68 axes · 256 fields",
+   "rows": 68,
+   "source_axes_flagged": 67,
+   "source_axes_with_a_flagged_binding": 57,
+   "source_union": 68,
+   "source_fields": 255,
+   "bindings_flagged_on_an_axis_not_flagged": [
+    "POLE"
+   ],
+   "flagged_axes_with_no_flagged_field": 11
+  },
+  "unproven": {
+   "count_shown": "4",
+   "source_bindings": 4,
+   "source_axes": 0,
+   "source_vars": 2
+  },
+  "changed": {
+   "count_shown": "10 axes · 119 variables",
+   "source": "10 axes · 119 variables"
+  },
+  "off": {
+   "count_shown": "86 variables",
+   "source": "86 variables",
+   "source_vars_flagged": 88
+  }
+ },
+ "jumps": {
+  "total": 864,
+  "right": 861,
+  "wrong": 3,
+  "examples": [
+   {
+    "where": "fold 1 · FAMILY·GATE·DIRECTION × 40",
+    "t": "guidance.chapters.sections · Chapter energy reading - tpl_chapters · ENERGY · chapter",
+    "select": "guidance.chapters.sections",
+    "open": [
+     {
+      "key": "guidance.chapters.sections#15",
+      "field": "Chapter energy reading",
+      "vars": [
+       "tpl_chapters · ENERGY · chapter",
+       "code.archetypeSchema.ELEMENTS"
+      ],
+      "inView": true
+     }
+    ],
+    "head": true,
+    "follow": "false",
+    "fi": -1
+   },
+   {
+    "where": "fold 1 · GROUND·DIRECTION × 10",
+    "t": "guidance.chapters.sections · Chapter ground line - tpl_chapters · TEMPLATED · ground",
+    "select": "guidance.chapters.sections",
+    "open": [
+     {
+      "key": "guidance.chapters.sections#16",
+      "field": "Chapter ground line",
+      "vars": [
+       "tpl_chapters · TEMPLATED · ground",
+       "code.archetypeSchema.ELEMENTS"
+      ],
+      "inView": true
+     }
+    ],
+    "head": true,
+    "follow": "false",
+    "fi": -1
+   },
+   {
+    "where": "fold 3 · GROUND·DIRECTION × 10",
+    "t": "guidance.chapters.sections · Chapter ground line - tpl_chapters · TEMPLATED · ground",
+    "select": "guidance.chapters.sections",
+    "open": [
+     {
+      "key": "guidance.chapters.sections#16",
+      "field": "Chapter ground line",
+      "vars": [
+       "tpl_chapters · TEMPLATED · ground",
+       "code.archetypeSchema.ELEMENTS"
+      ],
+      "inView": true
+     }
+    ],
+    "head": true,
+    "follow": "false",
+    "fi": -1
+   }
+  ]
+ },
+ "picker": {
+  "groups": [
+   {
+    "label": "First run (12)",
+    "n": 12
+   },
+   {
+    "label": "Revelation (6)",
+    "n": 6
+   },
+   {
+    "label": "Your reading (25)",
+    "n": 25
+   },
+   {
+    "label": "Guidance (28)",
+    "n": 28
+   },
+   {
+    "label": "Codex (2)",
+    "n": 2
+   },
+   {
+    "label": "Almanac (36)",
+    "n": 36
+   },
+   {
+    "label": "Compatibility (14)",
+    "n": 14
+   },
+   {
+    "label": "Profile (7)",
+    "n": 7
+   },
+   {
+    "label": "Upgrade (3)",
+    "n": 3
+   },
+   {
+    "label": "App (2)",
+    "n": 2
+   }
+  ],
+  "options": 135,
+  "value_when_following": "reading.catalogue",
+  "steps": [
+   {
+    "step": "following, on the catalogue",
+    "select": "reading.catalogue",
+    "heads": [
+     "reading.catalogue"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 18
+   },
+   {
+    "step": "picked almanac.year.zodiac.animal",
+    "select": "almanac.year.zodiac.animal",
+    "heads": [
+     "almanac.year.zodiac.animal"
+    ],
+    "msg": {
+     "picked": "Picked from the list. On screen now: reading.catalogue"
+    },
+    "follow": false,
+    "rows": 5
+   },
+   {
+    "step": "moved the app to a function reading, still picked",
+    "select": "almanac.year.zodiac.animal",
+    "heads": [
+     "almanac.year.zodiac.animal"
+    ],
+    "msg": {
+     "picked": "Picked from the list. On screen now: reading.energy.fn.open"
+    },
+    "follow": false,
+    "rows": 5
+   },
+   {
+    "step": "Follow the screen pressed",
+    "select": "reading.energy.fn.open",
+    "heads": [
+     "reading.energy.fn.open"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 8
+   },
+   {
+    "step": "Next card, following",
+    "select": "reading.energy.fn.keywords",
+    "heads": [
+     "reading.energy.fn.keywords"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 7
+   },
+   {
+    "step": "jumped from the Flags view",
+    "select": "almanac.day.cond.why.1",
+    "heads": [
+     "almanac.day.cond.why.1"
+    ],
+    "msg": {
+     "picked": "Picked from the list. On screen now: reading.energy.fn.keywords"
+    },
+    "follow": false,
+    "rows": 3
+   },
+   {
+    "step": "Follow the screen pressed after the jump",
+    "select": "reading.energy.fn.keywords",
+    "heads": [
+     "reading.energy.fn.keywords"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 7
+   }
+  ],
+  "app_at_end": {
+   "hash": "app-reading",
+   "screen": "elsec",
+   "leaf": "fn-fire",
+   "prog": "2 of 6 · 1 min"
+  }
+ },
+ "problems": [
+  "axis ELEMENT: chips [\"primitive\",\"266 fields · 14 variables\"] for [\"primitive\",\"263 fields · 14 variables\"]",
+  "axis ELEMENT: fields title Variables homed here · 14,Fields that use it · 266 for 263",
+  "axis ELEMENT: fields listed 266 for 263",
+  "axis ELEMENT: fields differ: first guidance.chapters.sections|Chapter energy reading for guidance.chapters.sections|Lock line of the years",
+  "axis FAMILY: chips [\"primitive\",\"axis changed\",\"79 fields · 14 variables\"] for [\"primitive\",\"axis changed\",\"78 fields · 14 variables\"]",
+  "axis FAMILY: fields title Variables homed here · 14,Fields that use it · 79 for 78",
+  "axis FAMILY: fields listed 79 for 78",
+  "axis FAMILY: fields differ: first guidance.chapters.sections|Underneath heading of the chapter for guidance.chapters.years|Year card: function",
+  "axis POLE: tpl_year · closing state \"live, 6 written over the year signs, 3 due each sign\" for \"live, 6 of 3 written\"",
+  "axis POLE: tpl_year · lived.closing state \"live, 3 written over the year signs, 3 due each sign\" for \"live, 3 of 3 written\"",
+  "axis ELEMENT_PAIR_OTHER: members rule \"\" for \"ELEMENT × ELEMENT, less the cells cut\"",
+  "axis ELEMENT_PAIR_OTHER: members samples \"ELEMENT × ELEMENT, less the cells cut\" for []",
+  "axis ELEMENT_PAIR_CARRY_STATE: members rule \"\" for \"ELEMENT_PAIR × CARRY_STATE, less the cells cut\"",
+  "axis ELEMENT_PAIR_CARRY_STATE: members samples \"ELEMENT_PAIR × CARRY_STATE, less the cells cut\" for []",
+  "axis GOD_DOMAIN: members rule \"\" for \"GOD × DOMAIN, less the cells cut\"",
+  "axis GOD_DOMAIN: members samples \"GOD × DOMAIN, less the cells cut\" for []",
+  "axis GOD_POSITION_DOMAIN: members rule \"\" for \"GOD_POSITION × DOMAIN, less the cells cut\"",
+  "axis GOD_POSITION_DOMAIN: members samples \"GOD_POSITION × DOMAIN, less the cells cut\" for []",
+  "axis TG_PAIRING_DOMAIN: members rule \"\" for \"TG_PAIRING × DOMAIN, less the cells cut\"",
+  "axis TG_PAIRING_DOMAIN: members samples \"TG_PAIRING × DOMAIN, less the cells cut\" for []",
+  "axis STAR_GATE: members rule \"\" for \"STAR × GATE, less the cells cut\"",
+  "axis STAR_GATE: members samples \"STAR × GATE, less the cells cut\" for []",
+  "axis DOMAIN_GATE: members rule \"\" for \"DOMAIN × GATE, less the cells cut\"",
+  "axis DOMAIN_GATE: members samples \"DOMAIN × GATE, less the cells cut\" for []",
+  "axis FAMILY_GATE_DIRECTION: chips [\"compound\",\"new · to home\",\"4 fields · 1 variable\"] for [\"compound\",\"new · to home\",\"3 fields · 1 variable\"]",
+  "axis FAMILY_GATE_DIRECTION: fields title Variables homed here · 1,Fields that use it · 4 for 3",
+  "axis FAMILY_GATE_DIRECTION: fields listed 4 for 3",
+  "axis FAMILY_GATE_DIRECTION: fields differ: first guidance.chapters.sections|Chapter energy reading for undefined",
+  "axis CONDITION_FAMILY: members rule \"\" for \"CONDITION × FAMILY, less the cells cut\"",
+  "axis CONDITION_FAMILY: members samples \"CONDITION × FAMILY, less the cells cut\" for []",
+  "axis FAMILY_ENERGY_STATE: tpl_year · feel state \"live, 34 written over the year signs, 17 due each sign\" for \"live, 34 of 17 written\"",
+  "axis FAMILY_ENERGY_STATE: tpl_year · lived.feel state \"live, 17 written over the year signs, 17 due each sign\" for \"live, 17 of 17 written\"",
+  "axis FAMILY_ENERGY_STATE: tpl_year · lived.makeup state \"live, 17 written over the year signs, 17 due each sign\" for \"live, 17 of 17 written\"",
+  "axis FAMILY_ENERGY_STATE: tpl_year · lived.mantra state \"live, 17 written over the year signs, 17 due each sign\" for \"live, 17 of 17 written\"",
+  "axis FAMILY_ENERGY_STATE: tpl_year · makeup state \"live, 34 written over the year signs, 17 due each sign\" for \"live, 34 of 17 written\"",
+  "axis FAMILY_ENERGY_STATE: tpl_year · mantra state \"live, 34 written over the year signs, 17 due each sign\" for \"live, 34 of 17 written\"",
+  "axis FAMILY_PERIOD_POLE: members rule \"\" for \"FAMILY × POLE, less the cells cut\"",
+  "axis FAMILY_PERIOD_POLE: members samples \"FAMILY × POLE, less the cells cut\" for []",
+  "axis FAMILY_PERIOD_POLE: tpl_year · lived.seasons state \"live, 13 written over the year signs, 13 due each sign\" for \"live, 13 of 13 written\"",
+  "axis FAMILY_PERIOD_POLE: tpl_year · seasons state \"live, 26 written over the year signs, 13 due each sign\" for \"live, 26 of 13 written\"",
+  "axis GROUND_DIRECTION: chips [\"computed\",\"new · to home\",\"special family\",\"4 fields · 1 variable\"] for [\"computed\",\"new · to home\",\"special family\",\"3 fields · 1 variable\"]",
+  "axis GROUND_DIRECTION: fields title Variables homed here · 1,Fields that use it · 4 for 3",
+  "axis GROUND_DIRECTION: fields listed 4 for 3",
+  "axis GROUND_DIRECTION: fields differ: first guidance.chapters.sections|Chapter ground line for undefined",
+  "axis STRUCTURE_STATE: members rule \"\" for \"STRUCTURE × STRUCTURE_STATUS × BREAKER × BREAKER_DETAIL, less the cells cut\"",
+  "axis STRUCTURE_STATE: members samples \"STRUCTURE × STRUCTURE_STATUS × BREAKER × BREAKER_DETAIL, less the cells cut\" for []",
+  "axis BOND_GATE_SET: members rule \"\" for \"BOND × GATE_SET, less the cells cut\"",
+  "axis BOND_GATE_SET: members samples \"BOND × GATE_SET, less the cells cut\" for []",
+  "axis YEAR_REACTION_FAMILY: members rule \"\" for \"YEAR_REACTION × FAMILY, less the cells cut\"",
+  "axis YEAR_REACTION_FAMILY: members samples \"YEAR_REACTION × FAMILY, less the cells cut\" for []",
+  "axis YEAR_REACTION_FAMILY_STRENGTH: members rule \"\" for \"YEAR_REACTION_FAMILY × STRENGTH, less the cells cut\"",
+  "axis YEAR_REACTION_FAMILY_STRENGTH: members samples \"YEAR_REACTION_FAMILY × STRENGTH, less the cells cut\" for []",
+  "axis LANDING: members rule \"\" for \"the 24 cells of EVENT_KIND_GATE, and none\"",
+  "axis LANDING: members samples \"the 24 cells of EVENT_KIND_GATE, and none\" for []",
+  "axis LANDING: tpl_year · animal state \"live, 42 written over the year signs, 25 due each sign\" for \"live, 42 of 25 written\"",
+  "axis LANDING: tpl_year · lived.animal state \"live, 13 written over the year signs, 25 due each sign\" for \"live, 13 of 25 written\"",
+  "axis PERIOD_LEAD: members rule \"\" for \"LEAD_KIND × GATE × MARK × STAR_DAY, less the cells cut\"",
+  "axis PERIOD_LEAD: members samples \"LEAD_KIND × GATE × MARK × STAR_DAY, less the cells cut\" for []",
+  "axis PART: members rule \"\" for \"named on each variable\"",
+  "axis PART: members samples \"named on each variable\" for []",
+  "axis ROLE_STATE: members rule \"\" for \"read from the keys of tpl_verdict_line · clauses (8) and tpl_element_verdict · clauses (6)\"",
+  "axis ROLE_STATE: members samples \"read from the keys of tpl_verdict_line · clauses (8) and tpl_element_verdict · c\" for []",
+  "Flags to_home FAMILY_GATE_DIRECTION: line \"4 fields · 1 variable\" for \"3 fields · 1 variable\"",
+  "Flags to_home FAMILY_GATE_DIRECTION: 4 fields listed for 3",
+  "Flags to_home GROUND_DIRECTION: line \"4 fields · 1 variable\" for \"3 fields · 1 variable\"",
+  "Flags to_home GROUND_DIRECTION: 4 fields listed for 3",
+  "Flags special: count \"68 axes · 256 fields\" for \"68 axes · 255 fields\"",
+  "Flags special GROUND_DIRECTION: fields 4 for 3",
+  "Flags jumps: 3 of 864 do not land on the page with the row opened"
+ ],
+ "errs": []
+}

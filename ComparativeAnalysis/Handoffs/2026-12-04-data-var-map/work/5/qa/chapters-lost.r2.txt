@@ -1,0 +1,20 @@
+where the card holds a chapter section, the tab lists its variable:
+{"energy at 667":{"stops":21,"listed":21,"lost":0},"under at 667":{"stops":17,"listed":17,"lost":0},"working at 667":{"stops":6,"listed":6,"lost":0},"energy at 844":{"stops":8,"listed":8,"lost":0},"under at 844":{"stops":6,"listed":6,"lost":0},"working at 844":{"stops":2,"listed":2,"lost":0}}
+the first check's wrong stops: 17. Right now: 17
+  right | A:advisor:667 | chapters card 5 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | A:advisor:667 | chapters in full card 3 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | A:advisor:667 | chapters in full card 7 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | A:advisor:667 | chapters in full card 20 | same card as the first check: true | card holds energy, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | A:advisor:667 | chapters in full card 24 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | A:advisor:667 | month sits card 2 | same card as the first check: true | card "Month · How it sits with you · 2 of 3 · 1 min · Advice · Use", tab almanac.month.sits.open
+  right | B:seeker:667 | chapters card 7 | same card as the first check: true | card holds energy, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | B:seeker:667 | chapters card 9 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | B:seeker:667 | chapters in full card 3 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | B:seeker:667 | chapters in full card 7 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | B:seeker:667 | chapters in full card 11 | same card as the first check: true | card holds energy, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | B:seeker:667 | chapters in full card 14 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | E:seeker:667 | chapters card 7 | same card as the first check: true | card holds energy, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | E:seeker:667 | chapters in full card 3 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | E:seeker:667 | chapters in full card 7 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | E:seeker:667 | chapters in full card 11 | same card as the first check: true | card holds energy, tab guidance.chapters.sections (3 of the chapter's variables listed)
+  right | E:seeker:667 | chapters in full card 18 | same card as the first check: true | card holds energy and under, tab guidance.chapters.sections (3 of the chapter's variables listed)
