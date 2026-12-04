@@ -121,7 +121,7 @@ SETTLED={
  'tpl_elemental_draw.decks':(OFF,'static: the Elemental Draw shows only where the pass is off (DRAW_ON in designPass.js)'),
 }
 IN_DOUBT={'tpl_relation_row.pattern':'the sentence is drawn ("Metal is your Body", JourneyStage.jsx:560 and :1198). The code writes it in JSX and fills the slot with the function noun, not the relation noun, so the station pattern is not what the code reads. For the director (QA B1)'}
-STRUCT={'gate','slot_kind','trigger_gods','target_domains','gods','function','dm_element','kind','family_key','domains','ruling_domains'}
+STRUCT={'POSITION.gate','POSITION.slot_kind','TG_PATTERN.trigger_gods','TG_PATTERN.target_domains','FUNCTION_METRICS.gods','FUNCTION_METRICS.function','ELEMENT_GOD.dm_element','CONDITION.kind','FAMILY.family_key','GOD.domains','POSITION.domains','GOD.ruling_domains'}
 SCREEN_COMP={'Reading tab':'journey/JourneyStage.jsx + MergedViews.jsx','Energy sheet':'journey/MergedViews.jsx (sheet)','Energy page, two tiles':'journey/EnergyJourney.jsx',"The energy's own pages":'journey/EnergyJourney.jsx + LadderViews.jsx','The function pages':'journey/FunctionReading.jsx','Day Master reading':'journey/RunSequence.jsx','Day Master page':'journey/V5Views.jsx + MergedViews.jsx','Share card':'share/ShareIdentityCard.jsx','Birth chart':'reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx','Guidance hub':'journey/GuidanceHub.jsx','Domains':'journey/DomainsViews.jsx','A domain':'journey/DepthViews.jsx + DomainsViews.jsx','Life Chapters':'journey/ChaptersViews.jsx','Stars':'journey/DepthViews.jsx (StarsPage)','Blueprint':'journey/DepthViews.jsx (BlueprintPage) + BlueprintFigures.jsx','Codex':'dashboard/CodexScreen.jsx','A Codex entry':'dashboard/CodexScreen.jsx','Your Mentor':'dashboard/AIConsultantScreen.jsx','Upgrade sheet':'dashboard/UpgradeModal.jsx','Almanac hub':'dashboard/almanac/AlmanacHubB1.jsx','Almanac day':'dashboard/almanac/AlmanacDayB1.jsx','Almanac day, a reading':'dashboard/almanac/AlmanacDayB1.jsx','Almanac month':'dashboard/almanac/AlmanacMonthB1.jsx','Almanac month, a reading':'dashboard/almanac/AlmanacMonthB1.jsx','Almanac year':'dashboard/almanac/AlmanacYearB2.jsx','Almanac year, a reading':'dashboard/almanac/AlmanacYearB2.jsx','Compatibility door':'dashboard/tabs/CompatB1.jsx','Adding a person':'dashboard/CompatFriendB1.jsx','Compatibility reveal':'dashboard/tabs/CompatB1.jsx','How you two fit':'dashboard/tabs/CompatB1.jsx','How you two measure':'dashboard/tabs/CompatB1.jsx','Profile':'dashboard/tabs/ProfileScreen.jsx','Finding your hour':'dashboard/ChartResonanceScreen.jsx','First run':'onboarding/OnboardingSteps.jsx','The revelation':'journey/JourneyStage.jsx (reveal) + LadderViews.jsx'}
 DEEP=[r for r in RUNS if r.get('walk')=='deep']; FIRST=[r for r in RUNS if r.get('walk')=='first']
 WALK_NOTE=f"{len(DEEP)} deep runs (every expander, tab and control opened) and {sum(len(r['chart'].split(','))*len(r['tiers']) for r in FIRST)} first runs"
@@ -142,6 +142,8 @@ def verdict(vid, key=None, kind='registry', structural=False, has_text=True, res
         r.update(read_by_new_design='no',basis='a key or a list the code reads to pick other text. It is not printed as text of its own'+(' (reader: '+', '.join(rd.get('files',[])[:2])+')' if rd.get('exists') else ''),key_read_by_code=bool(rd.get('exists')))
     elif vid in IN_DOUBT and on:
         yes('pattern match by its fixed words',in_doubt=IN_DOUBT[vid])
+    elif vid in SETTLED and s['deep']==0 and on<=3 and (on==0 or s['probed']>=20 or s['pattern_on']==0 and s['first']<=2):
+        r.update(read_by_new_design=SETTLED[vid][0],basis='settled from the code: '+SETTLED[vid][1]+(f'. The first walk matched {on} of {s["probed"]} strings, which reads as a chance match' if on else ''))
     elif 0<on<=3 and s['only_before']>=3*on and s['deep']==0:
         r.update(read_by_new_design=OFF,basis=f"text walk: {s['only_before']} variants drawn only with the switch off. {on} seen with it on in the first walk, never in the deep walk",rare_on=on,screens_before=list(s['screens_before'].keys())[:5],confidence='medium')
     elif s['deep']>0: yes('deep walk: text only this variable holds was drawn')
@@ -187,8 +189,8 @@ for f in st['fields']:
     e=dict(id=vid,key=k,kind='registry',axis=axis,axis_count=axis_n,axis_folder=ax,folder_files=f['axis_files'],variant_files=f['files'],variants_with_text=f['with_text'],units=f['units'],labels=f['labels'],labels_in_chinese=f.get('cjk_labels',0),words=f['words'],empty_slots=f['empty_slots'],lines_per_variant=f['lines_per_variant'],value_kind=f['value_kind'],leaf_paths=f['leaf_paths'],inner=f['inner'],slots=f['slots'],station_path=f'by_axis/json/{ax}/*.json · candidates.{k}',by_variable_file=f'by_variable/json/{k}.json' if f['by_variable_file'] else None,code_mapped_files=f['code_mapped_files'],code_home=sorted(short(h) for h in home.get(vid,[]))[:5],rea03=dict(listed=bool(rr),section=rr['sec'] if rr else None,line=rr['line'] if rr else None,axis_text=(rr['cells'][2][:80] if rr and len(rr['cells'])>2 else None),status=(re.sub(r'\*','',rr['cells'][-1])[:90] if rr else None)))
     e.update(inner_summary(f['inner']))
     e['transcribed_to_code']=bool(f['code_mapped_files']>0 or home.get(vid))
-    e.update(verdict(vid,key=k,structural=(k in STRUCT),has_text=f['with_text']>0))
-    if k in STRUCT: e['role']='key or taxonomy label: code reads it to pick or name other text'
+    e.update(verdict(vid,key=k,structural=(vid in STRUCT),has_text=f['with_text']>0))
+    if vid in STRUCT: e['role']='key or taxonomy label: code reads it to pick or name other text'
     mr=reach_reg(vid)
     if mr: e['page_model_reach']=mr
     subs={x.split('::')[1]:SEEN[x] for x in SEEN if x.startswith(vid+'::')}
