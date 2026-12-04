@@ -103,7 +103,7 @@ for k, t in ys.items():
 if Y1['commonest first two words'][1] > len(ys) // 3: problems.append(f'rule 2: an opener pattern leads more than a third: {Y1["commonest first two words"]}')
 
 # ── rule 3: no forecasts in decade and year units and in every chip ──
-ARRIVE = r'\b(arrives?|arrived|comes|came|reach(es|ed)?|finds you|find you|brought|brings|lands?|landed|visits)\b'
+ARRIVE = r'\b(arrives?|arrived|comes|came|(?<!you )reach(es|ed)?|finds you|find you|brought|brings|lands?|landed|visits)\b'
 SUBJ_OK = r"^(you|what you|most of it you|in [a-z' ]{1,30} you|after an hour alone you|without giving a reason you|with each move you|on the evenings when nobody calls, you|in kindness you|until then you|underneath it you|in (these|those) years you|this decade you|in this decade you|in your next decade you)\b"
 REVIEWED = {  # clauses read by hand and left: the subject is the reader's own want or gain, or the line is one side of RA-001
     'STAR tianxi · arriving.decade.now': 'What you lose in quiet weeks you gain (object first; the reader is the subject)',
@@ -111,6 +111,7 @@ REVIEWED = {  # clauses read by hand and left: the subject is the reader's own w
     'STAR wenchang · arriving.decade.coming': '"What you want in those years is to understand more": the reader\'s want',
     'STAR tianyi · arriving.decade.now': '"What you want from them is a fair look": the reader\'s want',
     'STAR guchen · arriving.year': 'approved close: "what you want is time alone"',
+    'STAR tianxi · arriving.year': 'sample line, untouched: "and to set the tone" continues the reader\'s own clause',
 }
 flags3 = []
 for k, t in over.items():

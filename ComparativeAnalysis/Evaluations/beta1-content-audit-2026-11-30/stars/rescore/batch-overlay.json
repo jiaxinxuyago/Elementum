@@ -262,13 +262,13 @@
    "key": "STAR huagai · arriving.decade.now",
    "kind": "star_arriving",
    "page": "huagai",
-   "text": "This decade you follow art, belief or one long question further than the people around you do. You spend longer alone than you planned and do your truest work in those hours."
+   "text": "This decade you take art, belief or one long question further than anyone near you does. You spend longer alone than you planned and do your truest work in those hours."
   },
   {
    "key": "STAR huagai · arriving.year",
    "kind": "star_arriving",
    "page": "huagai",
-   "text": "You lean toward art, belief or a long piece of thinking and care less for the crowd than for the work. You show what you make to fewer people than usual, and you make something nobody else could have."
+   "text": "You go further into art, belief or a long piece of thinking than usual and care less for the crowd than for the work. You show what you make to fewer people than usual, and you make something nobody else could have."
   },
   {
    "key": "STAR huagai · line",
@@ -646,7 +646,7 @@
    "key": "STAR kongwang · arriving.decade.now",
    "kind": "star_arriving",
    "page": "kongwang",
-   "text": "This decade you work toward things with an empty seat at your side and get much of it slowly or small. You tire of the waiting, and you take the rough stretches of these years more lightly too."
+   "text": "This decade you work toward things with an empty seat at your side and get much of it slowly or small. You tire of the waiting, and you take the rough stretches more lightly too."
   },
   {
    "key": "STAR kongwang · arriving.year",
@@ -688,13 +688,13 @@
    "key": "STAR kongwang · reading.month.coming",
    "kind": "star_reading",
    "page": "kongwang",
-   "text": "From your late teens you work for praise and progress that come late or thin, in study and at work. You feel the setbacks of that time less, too. You keep going in those years on less reward than most people need."
+   "text": "From your late teens you work for praise and progress that come late or thin, in class and at work. You feel the setbacks of that time less, too. You keep going in those years on less reward than most people need."
   },
   {
    "key": "STAR kongwang · reading.month.lived",
    "kind": "star_reading",
    "page": "kongwang",
-   "text": "From your late teens into your early thirties you pushed for results in study and at work and got them late or smaller than you hoped. You took the hard knocks of those years lightly too. You came away with a habit of building on what you already had, instead of waiting on what others said was coming."
+   "text": "From your late teens into your early thirties you pushed for results in your studies and your work and got them late or smaller than you hoped. You took the hard knocks of those years lightly too. You came away with a habit of building on what you already had, instead of waiting on what others said was coming."
   },
   {
    "key": "STAR kongwang · reading.month.now",
@@ -850,7 +850,7 @@
    "key": "STAR taohua · arriving.year",
    "kind": "star_arriving",
    "page": "taohua",
-   "text": "You win people over more quickly than usual and are wanted in more places than you have evenings for. You draw some notice you never asked for, giving it less time than it wants."
+   "text": "You win people over more quickly than usual and are wanted in more places than you have evenings for. You get some notice you never asked for, giving it less time than it wants."
   },
   {
    "key": "STAR taohua · line",
@@ -886,7 +886,7 @@
    "key": "STAR taohua · reading.hour.coming",
    "kind": "star_reading",
    "page": "taohua",
-   "text": "Once you reach your late forties you stay easy to like and put the people after you at ease. You draw more attention than you ask for and answer less of it than you once did. You are good company in those years for people of every age."
+   "text": "Once you reach your late forties you stay easy to like and put the people after you at ease. You draw more attention than you ask for, answering less of it than you once did. You are good company in those years for people of every age."
   },
   {
    "key": "STAR taohua · reading.hour.lived",
@@ -898,7 +898,7 @@
    "key": "STAR taohua · reading.hour.now",
    "kind": "star_reading",
    "page": "taohua",
-   "text": "At this stage you are still sought out and put the younger people around you at ease. You draw some notice you would rather hold at arm's length. You are generous with your warmth, and the ones after you learn it from you."
+   "text": "At this stage you are still sought out and put the younger people around you at ease. Some of the notice you draw you would rather hold at arm's length. You are generous with your warmth, and the ones after you learn it from you."
   },
   {
    "key": "STAR taohua · reading.month.coming",
@@ -946,7 +946,7 @@
    "key": "STAR tiande · arriving.year",
    "kind": "star_arriving",
    "page": "tiande",
-   "text": "In a tight spot you steady yourself quickly, taking bad news more calmly than you thought you would. You move on without looking back at how close it came."
+   "text": "In a tight spot you steady yourself quickly, taking bad news more calmly than you thought you would. You move on without dwelling on what went wrong."
   },
   {
    "key": "STAR tiande · line",
@@ -1150,7 +1150,7 @@
    "key": "STAR tianyi · reading.day.lived",
    "kind": "star_reading",
    "page": "tianyi",
-   "text": "At home in your mid-thirties and forties you went to people of standing when your household needed help and asked plainly. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so."
+   "text": "At home in your mid-thirties and forties you asked people of standing plainly whenever your household needed help. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so."
   },
   {
    "key": "STAR tianyi · reading.day.now",
@@ -1360,7 +1360,7 @@
    "key": "STAR wenchang · reading.hour.lived",
    "kind": "star_reading",
    "page": "wenchang",
-   "text": "Once you reached your late forties you ran your work on reading and writing and found answers in study that others missed. You took the hours you gave the page out of your hours with people. You see your way of thinking in how the people after you work now."
+   "text": "Once you reached your late forties you ran your work on reading and writing and found answers in study that others missed. You took the hours you gave the page out of your hours with people. You see your way of thinking in the work of the people after you now."
   },
   {
    "key": "STAR wenchang · reading.hour.now",

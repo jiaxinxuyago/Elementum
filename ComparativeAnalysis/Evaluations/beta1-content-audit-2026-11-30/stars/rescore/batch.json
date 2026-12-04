@@ -316,7 +316,7 @@
   "key": "STAR huagai · arriving.decade.now",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "This decade you turn inward, toward art, belief or one long question that few around you follow. The hours you spend alone run longer than you planned, and you do your truest work in them.",
-  "new": "This decade you follow art, belief or one long question further than the people around you do. You spend longer alone than you planned and do your truest work in those hours.",
+  "new": "This decade you take art, belief or one long question further than anyone near you does. You spend longer alone than you planned and do your truest work in those hours.",
   "note": "The hours no longer act, and the first sentence no longer repeats the chip (\"You turn your attention inward\")."
  },
  {
@@ -336,7 +336,7 @@
   "key": "STAR huagai · arriving.year",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "During that time you are drawn toward art, belief or a long piece of thinking, and the crowd matters less than the work. Fewer people follow what you make, and you come out of it with something only you could have made.",
-  "new": "You lean toward art, belief or a long piece of thinking and care less for the crowd than for the work. You show what you make to fewer people than usual, and you make something nobody else could have.",
+  "new": "You go further into art, belief or a long piece of thinking than usual and care less for the crowd than for the work. You show what you make to fewer people than usual, and you make something nobody else could have.",
   "note": "Owner-approved line. Changed only where the rule requires it: rule 2 takes \"During that time\", rule 3 takes \"the crowd matters less\" and \"Fewer people follow what you make\". It no longer says how the time ends (\"you come out of it\")."
  },
  {
@@ -656,7 +656,7 @@
   "key": "STAR kongwang · reading.month.coming",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "From your late teens you work for praise and progress that come late or thin, at school and in early jobs. You feel the setbacks of that time less, too. You tire in those years of waiting on what has not come.",
-  "new": "From your late teens you work for praise and progress that come late or thin, in study and at work. You feel the setbacks of that time less, too. You keep going in those years on less reward than most people need.",
+  "new": "From your late teens you work for praise and progress that come late or thin, in class and at work. You feel the setbacks of that time less, too. You keep going in those years on less reward than most people need.",
   "note": "A test guest closed on the cost alone, to children. Closed on what carries the reader; RD-012's \"what is already in your hands\" would be a fourth close of that kind for this guest (the cap is three)."
  },
  {
@@ -666,7 +666,7 @@
   "key": "STAR kongwang · reading.month.lived",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "From your late teens into your early thirties the results you pushed for in study and first jobs arrived late or smaller than you hoped. The hard knocks of those years landed lightly too. You came away with a habit of building on what you already had, instead of waiting on what others said was coming.",
-  "new": "From your late teens into your early thirties you pushed for results in study and at work and got them late or smaller than you hoped. You took the hard knocks of those years lightly too. You came away with a habit of building on what you already had, instead of waiting on what others said was coming.",
+  "new": "From your late teens into your early thirties you pushed for results in your studies and your work and got them late or smaller than you hoped. You took the hard knocks of those years lightly too. You came away with a habit of building on what you already had, instead of waiting on what others said was coming.",
   "note": "Owner-approved line. Changed only where the rule requires it: rule 5 names it (results and knocks were the subjects) and rule 4 takes \"first jobs\". The opening span and the close are the approved ones."
  },
  {
@@ -676,7 +676,7 @@
   "key": "STAR kongwang · arriving.decade.now",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "This decade you work toward things with an empty seat at your side, and much of it comes slowly or small. You get tired waiting on it, and the tiredness is the real cost of these years.",
-  "new": "This decade you work toward things with an empty seat at your side and get much of it slowly or small. You tire of the waiting, and you take the rough stretches of these years more lightly too.",
+  "new": "This decade you work toward things with an empty seat at your side and get much of it slowly or small. You tire of the waiting, and you take the rough stretches more lightly too.",
   "note": "One text from two proposals: nothing \"comes\", and the unit closes on the lightening its chip promises, not on tiredness alone. Its label of two decades is REPORT item (c)."
  },
  {
@@ -856,7 +856,7 @@
   "key": "STAR taohua · reading.hour.coming",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "Once you reach your late forties you grow more charming, not less, and you are good company for the people after you. You draw more attention than you ask for. You are easy company in those years for people of every age.",
-  "new": "Once you reach your late forties you stay easy to like and put the people after you at ease. You draw more attention than you ask for and answer less of it than you once did. You are good company in those years for people of every age.",
+  "new": "Once you reach your late forties you stay easy to like and put the people after you at ease. You draw more attention than you ask for, answering less of it than you once did. You are good company in those years for people of every age.",
   "note": "One text from four: \"company\" once, the cost has a size, the first and last sentences no longer say the same thing."
  },
  {
@@ -866,7 +866,7 @@
   "key": "STAR taohua · reading.hour.now",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "At this stage people keep seeking you out, and you put the younger people around you at ease. Some of the notice comes from people you would rather keep at arm's length. You are generous with your warmth, and the younger ones learn it from you.",
-  "new": "At this stage you are still sought out and put the younger people around you at ease. You draw some notice you would rather hold at arm's length. You are generous with your warmth, and the ones after you learn it from you.",
+  "new": "At this stage you are still sought out and put the younger people around you at ease. Some of the notice you draw you would rather hold at arm's length. You are generous with your warmth, and the ones after you learn it from you.",
   "note": "RB-027's rewrite (\"people\" three times, \"keep\" twice)."
  },
  {
@@ -906,7 +906,7 @@
   "key": "STAR taohua · arriving.year",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "In a year like this you win people over quickly, and you are wanted in more places than you have evenings for. Some of the notice you draw is not the kind you asked for, and you give it less time than it wants.",
-  "new": "You win people over more quickly than usual and are wanted in more places than you have evenings for. You draw some notice you never asked for, giving it less time than it wants.",
+  "new": "You win people over more quickly than usual and are wanted in more places than you have evenings for. You get some notice you never asked for, giving it less time than it wants.",
   "note": "A double unit; no time opener; \"Some of the notice you draw\" was the subject."
  },
  {
@@ -996,7 +996,7 @@
   "key": "STAR tiande · arriving.year",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "Over those months you take bad news more calmly than you thought you would, and you come through tight spots with little lasting harm. Afterwards you notice how close each one came, and you move on without much of a mark.",
-  "new": "In a tight spot you steady yourself quickly, taking bad news more calmly than you thought you would. You move on without looking back at how close it came.",
+  "new": "In a tight spot you steady yourself quickly, taking bad news more calmly than you thought you would. You move on without dwelling on what went wrong.",
   "note": "A double unit. RB-012: it forecast near misses and said one thing twice. No time opener."
  },
  {
@@ -1146,7 +1146,7 @@
   "key": "STAR tianyi · reading.day.lived",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "At home in your late thirties and forties you asked people of standing to back your household, and you were heard when it counted. With that support you settled faster than you would have alone, and it spared you some of the building. You are thankful to this day to everyone who vouched for you.",
-  "new": "At home in your mid-thirties and forties you went to people of standing when your household needed help and asked plainly. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so.",
+  "new": "At home in your mid-thirties and forties you asked people of standing plainly whenever your household needed help. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so.",
   "note": "One text from four proposals: no \"back your household\", no event (\"you were heard when it counted\"), no \"everyone who vouched for you\"."
  },
  {
@@ -1346,7 +1346,7 @@
   "key": "STAR wenchang · reading.hour.lived",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
   "old": "Once you were past your late forties you ran your work on reading and writing, and you found answers in study that others missed. The hours you gave the page came out of your hours with people. You left the people after you a way of thinking they still use.",
-  "new": "Once you reached your late forties you ran your work on reading and writing and found answers in study that others missed. You took the hours you gave the page out of your hours with people. You see your way of thinking in how the people after you work now.",
+  "new": "Once you reached your late forties you ran your work on reading and writing and found answers in study that others missed. You took the hours you gave the page out of your hours with people. You see your way of thinking in the work of the people after you now.",
   "note": "Span; a lived close in the present (\"You left\" read as if the reader had died)."
  },
  {

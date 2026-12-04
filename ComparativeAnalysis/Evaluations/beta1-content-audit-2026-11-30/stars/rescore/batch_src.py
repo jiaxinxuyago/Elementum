@@ -87,12 +87,12 @@ e('huagai · reading.day.lived', '4', 'RA-010 RC-040', [('late thirties', 'mid-t
 e('huagai · reading.hour.coming', '8', 'RB-037', [('and after you put', 'and after, you put')], 'TWEAK: the comma that stops "after you put".')
 e('huagai · reading.hour.lived', '4', 'RD-006', [('In the years after your late forties you gave', 'In your late forties and after, you gave')], 'Span opener only.')
 e('huagai · arriving.decade.now', '3 8 1', 'RC-003 RB-031',
-  'This decade you follow art, belief or one long question further than the people around you do. You spend longer alone than you planned and do your truest work in those hours.',
+  'This decade you take art, belief or one long question further than anyone near you does. You spend longer alone than you planned and do your truest work in those hours.',
   'The hours no longer act, and the first sentence no longer repeats the chip ("You turn your attention inward").')
 e('huagai · arriving.decade.coming', '3 1', 'RA-003 RC-003 RD-001',
   [('The people around you follow less of it, and you mind', 'You share less of it with the people around you and mind')], 'A third person was the subject.')
 e('huagai · arriving.year', '2 3', 'RA-004 RC-003 RD-001 RB-001',
-  'You lean toward art, belief or a long piece of thinking and care less for the crowd than for the work. You show what you make to fewer people than usual, and you make something nobody else could have.',
+  'You go further into art, belief or a long piece of thinking than usual and care less for the crowd than for the work. You show what you make to fewer people than usual, and you make something nobody else could have.',
   AP + 'rule 2 takes "During that time", rule 3 takes "the crowd matters less" and "Fewer people follow what you make". It no longer says how the time ends ("you come out of it").')
 
 # ── jiangxing · the Banner Captain ──
@@ -176,13 +176,13 @@ e('kongwang · line.arriving', '3', 'RD-001 RD-031',
   SM + 'rule 3 ("gains and hardships both land lighter": things land).')
 e('kongwang · reading.year.now', '8', 'RD-028', [('Hard days at school weigh', 'Hard days weigh')], 'TWEAK: "at school" twice in a row.')
 e('kongwang · reading.month.coming', '4 8', 'RD-012',
-  [('at school and in early jobs', 'in study and at work'), ('You tire in those years of waiting on what has not come.', 'You keep going in those years on less reward than most people need.')],
+  [('at school and in early jobs', 'in class and at work'), ('You tire in those years of waiting on what has not come.', 'You keep going in those years on less reward than most people need.')],
   'A test guest closed on the cost alone, to children. Closed on what carries the reader; RD-012\'s "what is already in your hands" would be a fourth close of that kind for this guest (the cap is three).')
 e('kongwang · reading.month.lived', '5 4', 'RC-005 RC-002',
-  [('the results you pushed for in study and first jobs arrived late or smaller than you hoped. The hard knocks of those years landed lightly too.', 'you pushed for results in study and at work and got them late or smaller than you hoped. You took the hard knocks of those years lightly too.')],
+  [('the results you pushed for in study and first jobs arrived late or smaller than you hoped. The hard knocks of those years landed lightly too.', 'you pushed for results in your studies and your work and got them late or smaller than you hoped. You took the hard knocks of those years lightly too.')],
   AP + 'rule 5 names it (results and knocks were the subjects) and rule 4 takes "first jobs". The opening span and the close are the approved ones.')
 e('kongwang · arriving.decade.now', '3 8', 'RB-003 RD-031 RD-001',
-  'This decade you work toward things with an empty seat at your side and get much of it slowly or small. You tire of the waiting, and you take the rough stretches of these years more lightly too.',
+  'This decade you work toward things with an empty seat at your side and get much of it slowly or small. You tire of the waiting, and you take the rough stretches more lightly too.',
   'One text from two proposals: nothing "comes", and the unit closes on the lightening its chip promises, not on tiredness alone. Its label of two decades is REPORT item (c).')
 e('kongwang · arriving.decade.coming', '3 8', 'RA-028 RB-005 RC-035 RD-031',
   'In your next decade you reach for things and get them late or thinner than you hope. You feel the rough stretches of those years less too, taking both more calmly than you used to.',
@@ -226,10 +226,10 @@ e('taohua · reading.day.now', '1', 'RC-001',
   [(' outside it, and you still draw notice', ' outside it, still drawing notice'), (' ask for, and you weigh it', ' ask for and weigh it')], 'Two of three joints recast.')
 e('taohua · reading.day.lived', '1', 'RC-001', [(' liked to visit, and you kept drawing', ' liked to visit and kept drawing')], 'One joint of two. Its first clause is RB-024\'s blur with the Joyful Herald and is left for the ruling.')
 e('taohua · reading.hour.coming', '8', 'RA-024 RB-028 RC-028 RD-026',
-  'Once you reach your late forties you stay easy to like and put the people after you at ease. You draw more attention than you ask for and answer less of it than you once did. You are good company in those years for people of every age.',
+  'Once you reach your late forties you stay easy to like and put the people after you at ease. You draw more attention than you ask for, answering less of it than you once did. You are good company in those years for people of every age.',
   'One text from four: "company" once, the cost has a size, the first and last sentences no longer say the same thing.')
 e('taohua · reading.hour.now', '8 1', 'RB-027',
-  'At this stage you are still sought out and put the younger people around you at ease. You draw some notice you would rather hold at arm\'s length. You are generous with your warmth, and the ones after you learn it from you.',
+  'At this stage you are still sought out and put the younger people around you at ease. Some of the notice you draw you would rather hold at arm\'s length. You are generous with your warmth, and the ones after you learn it from you.',
   'RB-027\'s rewrite ("people" three times, "keep" twice).')
 e('taohua · reading.hour.lived', '4', 'RD-006', [('In the years after your late forties you kept', 'In your late forties and after, you kept')], 'Span opener only.')
 e('taohua · arriving.decade.now', '1', 'RC-001',
@@ -239,7 +239,7 @@ e('taohua · arriving.decade.coming', '8 1', 'RA-040 RC-048 RD-023 RC-001',
   'In your next decade you draw people in and make friends with less effort than before. You get more notice than you have time to sort through, and you find it hard to turn a kind face away.',
   'One text from three TWEAKs: "it" had no noun.')
 e('taohua · arriving.year', '2 3 1', 'RB-001 RC-001',
-  'You win people over more quickly than usual and are wanted in more places than you have evenings for. You draw some notice you never asked for, giving it less time than it wants.',
+  'You win people over more quickly than usual and are wanted in more places than you have evenings for. You get some notice you never asked for, giving it less time than it wants.',
   'A double unit; no time opener; "Some of the notice you draw" was the subject.')
 
 # ── tiande · the Heavenly Guardian ──
@@ -259,7 +259,7 @@ e('tiande · arriving.decade.now', '8 1', 'RB-030 RC-032 RB-031',
   'In this decade you find a setback smaller than you feared and are back on your feet quickly. You feel safer in these years than you did before and show it in the risks you accept.',
   'One text from two: the broken comparison ("more lightly than it first looked") is gone, and the first sentence no longer repeats the chip.')
 e('tiande · arriving.year', '2 3 1', 'RB-012 RB-001 RC-001',
-  'In a tight spot you steady yourself quickly, taking bad news more calmly than you thought you would. You move on without looking back at how close it came.',
+  'In a tight spot you steady yourself quickly, taking bad news more calmly than you thought you would. You move on without dwelling on what went wrong.',
   'A double unit. RB-012: it forecast near misses and said one thing twice. No time opener.')
 
 # ── tianxi · the Joyful Herald ──
@@ -294,7 +294,7 @@ e('tianyi · reading.month.lived', '4 1', 'RB-035 RC-001',
   'Span frame; three joints in three sentences recast.')
 e('tianyi · reading.day.coming', '1', 'RC-001', [(' for you, and you open doors', ' for you and open doors')], 'Joint only.')
 e('tianyi · reading.day.lived', '4 5 8', 'RA-020 RB-017 RC-008 RD-017 RC-002',
-  'At home in your mid-thirties and forties you went to people of standing when your household needed help and asked plainly. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so.',
+  'At home in your mid-thirties and forties you asked people of standing plainly whenever your household needed help. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so.',
   'One text from four proposals: no "back your household", no event ("you were heard when it counted"), no "everyone who vouched for you".')
 e('tianyi · reading.hour.coming', '4', 'RA-012 RC-043 RD-010', [('in your fifties', 'in those years')],
   AP + 'rule 4 ("in your fifties" for a gate that opens at 48 and has no end). RB-009 and RD-029 ask for more and wait for the owner.')
@@ -345,7 +345,7 @@ e('wenchang · reading.hour.now', '4 1', 'RA-011',
   [('Since your late forties you have stayed quick on paper, and you put', 'From your late forties on, you stay quick on paper and put')],
   SM + 'rule 4 (a reader of 48 has no "since"). RC-019 asks for a new close; the owner saw this one, so it waits.')
 e('wenchang · reading.hour.lived', '4 8 1', 'RD-006 RD-007',
-  'Once you reached your late forties you ran your work on reading and writing and found answers in study that others missed. You took the hours you gave the page out of your hours with people. You see your way of thinking in how the people after you work now.',
+  'Once you reached your late forties you ran your work on reading and writing and found answers in study that others missed. You took the hours you gave the page out of your hours with people. You see your way of thinking in the work of the people after you now.',
   'Span; a lived close in the present ("You left" read as if the reader had died).')
 e('wenchang · arriving.decade.now', '8 1', 'RA-016 RB-033',
   [('you think with a lettered edge, and you are at your best with', 'you think best in words and are at your strongest with')], '"A lettered edge" is not a phrase.')
