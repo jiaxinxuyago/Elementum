@@ -2,8 +2,8 @@
 // CONTENT · public API barrel
 // ─────────────────────────────────────────────────────────────────────────────
 // Generated archetype text/content + the resolver that maps a chart to it.
-// Depends on `@/engine` (for band resolution) and `@/contract` (schema) only.
-// UI consumers import from here (`@/content`); never deep-import a source file.
+// Depends on the engine barrel (band resolution) and the contract barrel only.
+// UI consumers import this barrel by relative path, never a source file.
 //
 // Curated (not `export *`) on purpose: STEM_CARD_DATA (component-facing card
 // data) is exported here from archetypeSource.js. The internal band×pattern

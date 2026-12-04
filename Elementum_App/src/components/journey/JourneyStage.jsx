@@ -11,8 +11,7 @@
 // Deviations, per the integration rulings (REA_02 §6b):
 //   · No prototype tab bar — the app's persistent ReadingTabBar renders
 //     underneath (76px slot, same height the dock docks above).
-//   · The identity-card float uses a share overlay written inline below —
-//     it duplicates components/share/ShareCardOverlay.jsx, it does not reuse it.
+//   · The identity-card float uses a share overlay written inline below.
 //   · Element "Full reading" + DM CTA route to the existing app pages.
 //   · First-run flag: localStorage for guests (profile flag when the
 //     accounts stack lands — INF backlog).

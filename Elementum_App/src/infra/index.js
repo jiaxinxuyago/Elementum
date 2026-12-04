@@ -1,10 +1,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // INFRA · public API barrel
 // ─────────────────────────────────────────────────────────────────────────────
-// Chunk ④ (client side): external endpoints + outbound links. Depends on
-// nothing else in the app. Consumers import from here (`@/infra`), never a
-// deep source file. Server-side/Worker code + the wrangler deploy manifest are
-// the other half of this chunk — see README.md.
+// Chunk ④ (client side): external endpoints + outbound links. Depends only
+// on ../devtools.js and site.config.json. Consumers import this barrel by
+// relative path, never a deep source file. Server-side/Worker code + the
+// wrangler deploy manifest are the other half of this chunk — see README.md.
 // ─────────────────────────────────────────────────────────────────────────────
 
 export { GEOCODING } from './endpoints.js';

@@ -1,9 +1,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // ENGINE · public API barrel
 // ─────────────────────────────────────────────────────────────────────────────
-// Pure BaZi calculation. NO dependencies on content, contract, or UI — this is
-// the computational core. Consumers (UI components, the content resolver)
-// import from here (`@/engine`); never deep-import an engine source file.
+// BaZi calculation, the computational core. No dependency on contract or UI.
+// compatibility.js, dayMetrics.js and functionMetrics.js import ../content/
+// (known gap, see PM_02 CR-1). Consumers import this barrel by relative path
+// (`../engine/index.js`), never an engine source file.
 //
 // Verified collision-free, so each module is re-exported wholesale.
 // ─────────────────────────────────────────────────────────────────────────────

@@ -2,15 +2,14 @@
 // INFRA · external links
 // ─────────────────────────────────────────────────────────────────────────────
 // Centralized home for outbound links so nothing is hard-coded across the UI
-// (rule 4). Values are null until the Beta lights each one up; consumers must
+// (rule 4). A null value (social, app stores) is not live yet; consumers must
 // treat null as "not yet available" and hide/disable the affordance.
 // ─────────────────────────────────────────────────────────────────────────────
 
-// Stripe checkout / payment links, per pricing tier.
-// TODO(beta): populate when Stripe is wired (see INF_01 backend architecture).
+// Stripe checkout / payment links, per pricing tier. All live (INF_01 §4.2).
 export const PAYMENT = {
   // Subscriptions (S6 A): one Payment Link per plan, each with metadata
-  // plan=seeker|advisor (INF_02 §1.8). Null until the owner creates them.
+  // plan=seeker|advisor (INF_02 §1.8).
   // LIVE 2026-10-22; open them only through checkoutUrl() below.
   seekerCheckout: 'https://buy.stripe.com/6oU8wIaYX3bSd651OI7Re06',        // $9.99/mo
   seekerAnnualCheckout: 'https://buy.stripe.com/6oUeV63wvh2Ic21ale7Re07',  // $59.99/yr, 7-day trial
