@@ -10,8 +10,12 @@ F7           identical  780x1688  sha256 e157b27ffab7864e
 F8           identical  780x1688  sha256 63a68f9176449ded
 F8_low       identical  780x1688  sha256 274007649363fb58
 F8c          identical  780x1688  sha256 4180883d6e140c06
-F9_owner     DIFFERENT  1271 pixels, box (38, 264, 400, 345)
+F9_owner     identical  780x1688  sha256 31856f3459378a68
 F9_plain     identical  780x1688  sha256 19a9c38f40d3c790
 F9_owner     context identical  10107 bytes  sha256 7af8537301b6cef4
 F9_plain     context identical  9427 bytes  sha256 158cc2d834386df5
-14 screens compared, 1 differences
+14 screens compared, 0 differences
+note: this is the second round, after the director's rulings on F6 and F7 (build after: scratchpad/h/dist_after2).
+The two builds were first captured at the same time. In that run one screen of the build BEFORE (F9_owner, the Mentor's
+greeting still arriving) came out 1,271 pixels off. Taken one after the other, twice more on each build, it is the
+same on both (sha256 31856f3459378a68, as in the first round). The set above is the build before retaken on its own.

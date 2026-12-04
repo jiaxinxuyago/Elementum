@@ -1,0 +1,17 @@
+process.env.TZ = 'UTC'; const R = '/home/user/elementum/Elementum_App/src/';
+const { calculateBaziChart } = await import(R + 'engine/calculator.js'); const { buildEnergyChart } = await import(R + 'engine/buildEnergyChart.js');
+const { almanacContext, periodOf, readPeriod } = await import(R + 'engine/almanac/index.js'); const { branchBonds } = await import(R + 'engine/depth/chartDepth.js'); const { branchTie } = await import(R + 'engine/compatMetrics.js');
+const { decadePole } = await import(R + 'components/reading/domainsResolve.js'); const { resolveAlmanac } = await import(R + 'components/dashboard/almanac/almanacResolve.js');
+const jd = await import(R + 'components/journey/journeyData.js'); const { STEM_CARD_DATA } = await import(R + 'content/index.js'); const { detectPatterns } = await import(R + 'engine/calculator.js');
+for (const g of ['male', 'female']) { const c = calculateBaziChart({ year: 1974, month: 1, day: 14, hour: 10, gender: g, location: 'Beijing' }); const P = c.pillars; const ec = buildEnergyChart(c);
+  console.log(g, ['year', 'month', 'day', 'hour'].map((k) => P[k].stem + P[k].branch).join(' '), c.dayMaster.strength, JSON.stringify(c.dayMaster.strengthTests), 'band', ec.band, ec.energies.map((e) => `${e.el} ${e.presence} [${e.roles}]`).join(' | '));
+  if (g === 'female') { console.log('  female first decade', c.luckPillars[0].stem + c.luckPillars[0].branch, c.luckPillars[0].startAge); continue; }
+  console.log('  natal bonds', JSON.stringify(branchBonds(c).map((b) => b.type + ' ' + b.branches + ' ' + b.gates.join('-')))); console.log('  patterns', JSON.stringify(detectPatterns(P)).slice(0, 300));
+  const br = ['year', 'month', 'day', 'hour'].map((k) => P[k].branch); for (let i = 0; i < 4; i++) for (let j = i + 1; j < 4; j++) console.log('  tie', br[i] + br[j], JSON.stringify(branchTie(br[i], br[j])));
+  console.log('  luck', c.luckPillars.slice(0, 3).map((l) => `${l.stem}${l.branch} ${l.startAge}-${l.endAge} ${l.element}`).join(' | '));
+  const m = jd.buildJourneyModel({ chart: c, ec, identity: {}, card: STEM_CARD_DATA[P.day.stem] }); const roles = Object.fromEntries(Object.entries(m.byEl).map(([k, v]) => [k, v.role])); console.log('  condition', m.condition, 'roles', JSON.stringify(roles), 'decadePole wood', decadePole('wood', roles, m.condition));
+  const ctx = almanacContext(c, { birthDate: '1974-01-14' }); console.log('  sign', JSON.stringify(ctx.sign));
+  for (const [kind, date] of [['year', '2034-06-01'], ['day', '2026-12-06'], ['month', '2026-12-06']]) { const p = periodOf(kind, date); const r = readPeriod(ctx, p, { asOf: date }); console.log(' ', kind, date, p.stem + p.branch, 'god', r.god, 'pole', r.pole, 'sign', r.energy.sign, 'state', r.energy.state, 'lead', r.lead.key, 'bonds', r.bonds.map((b) => b.kind + '.' + b.gate).join(','), '| domains', Object.entries(r.domains).filter(([, x]) => x.lvl).map(([d, x]) => `${d}:${x.lvl}:${x.dir}:${x.why.join('+')}`).join(' '));
+    const al = resolveAlmanac(c, { kind, date, birthDate: '1974-01-14' }); console.log('    board', al.domains.filter((x) => x.lvl >= 1).map((x) => `${x.domain}:${x.dir}${x.fav ? ':fav=' + x.fav.key : ''}${x.line ? ':line=' + x.line.key : ''}${x.land ? ':land' : ''}`).join(' | ')); console.log('    energy line', al.energyLine?.key || JSON.stringify(Object.keys(al)).slice(0, 200)); }
+  console.log('  month in force on 2026-12-04', JSON.stringify(periodOf('month', '2026-12-04')));
+}
