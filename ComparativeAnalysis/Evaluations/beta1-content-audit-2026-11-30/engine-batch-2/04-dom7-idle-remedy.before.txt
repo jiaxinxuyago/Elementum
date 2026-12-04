@@ -1,0 +1,30 @@
+
+══ B138 first audit (建禄, idle) · born 1988-05-03 9:00 male · 戊辰 丙辰 戊午 丁巳
+  decades: 1989(1) 正印 · 1999(11) 比肩 · 2009(21) 劫财 · 2019(31) 食神 · 2029(41) 伤官 · 2039(51) 偏财 · 2049(61) 正财 · 2059(71) 七杀 · 2069(81) 正官
+  A Self-made structure · 建禄格 · Formed, under strain. STRUCTURE jianlu_ge · status.strained.idle
+  -- switch OFF (elementum.life)
+     what protects it · General decade 2059 to 2068
+     TEMPLATED tpl_depth · rescue.officer: Outside pressure protects it, a boss or a rule or a deadline, and you meet that pressure in a later decade.
+  -- switch ON (dev site)
+     what protects it · General decade 2059 to 2068
+     TEMPLATED tpl_depth · rescue.officer: Outside pressure protects it, a boss or a rule or a deadline, and you meet that pressure in a later decade.
+
+══ B157 first audit (月刃, idle) · born 1982-07-04 8:00 female · 壬戌 丙午 戊子 丙辰
+  decades: 1991(9) 正官 · 2001(19) 七杀 · 2011(29) 正财 · 2021(39) 偏财 · 2031(49) 伤官 · 2041(59) 食神 · 2051(69) 劫财 · 2061(79) 比肩 · 2071(89) 正印
+  A Rival structure · 月刃格 · Formed, under strain. STRUCTURE yueren_ge · status.strained.idle
+  -- switch OFF (elementum.life)
+     what protects it · Magistrate decade 1991 to 2000 · General decade 2001 to 2010
+     TEMPLATED tpl_depth · rescue.officer.lived: Outside pressure protects it, a boss or a rule or a deadline, and you met that pressure in years now behind you.
+  -- switch ON (dev site)
+     what protects it · Magistrate decade 1991 to 2000 · General decade 2001 to 2010
+     TEMPLATED tpl_depth · rescue.officer.lived: Outside pressure protects it, a boss or a rule or a deadline, and you met that pressure in years now behind you.
+
+══ B016 (正财, heavywealth; B-023) · born 1982-01-13 16:00 male · no birth hour · 辛酉 辛丑 丙申 ··
+  decades: 1985(3) 偏财 · 1995(13) 伤官 · 2005(23) 食神 · 2015(33) 劫财 · 2025(43) 比肩 · 2035(53) 正印 · 2045(63) 偏印 · 2055(73) 正官 · 2065(83) 七杀
+  A Steward structure · 正财格 · Formed, under strain. STRUCTURE zhengcai_ge · status.strained.heavywealth
+  -- switch OFF (elementum.life)
+     what protects it · Sage decade 2035 to 2044 · Alchemist decade 2045 to 2054
+     TEMPLATED tpl_depth · rescue.seal: Support protects it, a teacher or a backer or a home base, and you find that support in your next decade and later ones.
+  -- switch ON (dev site)
+     what protects it · Sage decade 2035 to 2044 · Alchemist decade 2045 to 2054
+     TEMPLATED tpl_depth · rescue.seal: Support protects it, a teacher or a backer or a home base, and you find that support in your next decade and later ones.

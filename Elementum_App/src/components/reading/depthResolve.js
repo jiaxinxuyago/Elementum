@@ -228,7 +228,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   // 1 · the structure
   const v2 = opts.bpRules ?? DEPTH_RULES_V2;
   const dom7 = opts.dom7 ?? DOM7; // DOM-7 A (owner 2026-12-01): the dev site first
-  const s = structureOf(chart, { strength: ruleStrength(chart), hourUnknown: hu, luck: chart.luckPillars, rules: v2 ? 'v2' : 'v1' });
+  const s = structureOf(chart, { strength: ruleStrength(chart), hourUnknown: hu, luck: chart.luckPillars, rules: v2 ? 'v2' : 'v1', dom7 });
   const sGod = STRUCT_GOD[s.key] || s.key; const P = persona(sGod);
   const reading = unit(`STRUCTURE ${STRUCT_ID[s.key]} · reading`, `Your chart is built around the ${P}, and its ${GLOSS[sGod]} organises the rest of your reading.`);
   const w = s.why; const holder = persona(w.holder);
@@ -254,13 +254,17 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const statusKey = byPath && UNITS[byPath] ? byPath : UNITS[byStructure] || v2 ? byStructure : `STRUCTURE ${fam} · status.${s.status}.${bId}`;
   const statusUnit = fill(statusKey, { breakers: breakers.join(' and the '), stand: pl(breakers.length, 'stands', 'stand'), gods: P }, statusText2);
   const rel = (l) => (l === cur ? 'now' : cur && l.startYear === (luck[luck.indexOf(cur) + 1] || {}).startYear ? 'next' : l.endAge < age ? 'already lived' : 'later');
-  const rescueDecs = s.rescueDecades.map((r) => luck.find((l) => l.startYear === r.startYear)).filter((l) => l && l.startAge <= DEC_MAX);
+  let rescueDecs = s.rescueDecades.map((r) => luck.find((l) => l.startYear === r.startYear)).filter((l) => l && l.startAge <= DEC_MAX);
+  // DOM-7 A (B-005): an idle self structure names the family of its nearest decade still to come (officer, wealth or
+  // output), with that family's decades; with none to come it reads the officer, as before
+  let rescueFam = s.rescue;
+  if (dom7 && s.breakerId === 'idle') { const near = rescueDecs.find((l) => rel(l) !== 'already lived'); rescueFam = near ? FAMILY_OF[near.god] : 'officer'; rescueDecs = rescueDecs.filter((l) => FAMILY_OF[l.god] === rescueFam); }
   const ahead = rescueDecs.filter((l) => rel(l) !== 'already lived');
   const when = WHEN[[...new Set(ahead.map(rel))].join(' ')] || 'a later decade';
   const rescueForm = !rescueDecs.length ? '.none' : !ahead.length ? '.lived' : '';
-  const rescue = s.rescue ? {
+  const rescue = rescueFam ? {
     label: rescueDecs.length ? `what protects it · ${rescueDecs.map((l) => `${persona(l.god)} decade ${l.startYear} to ${l.endYear}`).join(' · ')}` : 'what protects it',
-    ...fill(`TEMPLATED tpl_depth · rescue.${s.rescue}${rescueForm}`, { when }, rescueText(s.rescue, !rescueDecs.length ? null : ahead.length ? when : 'already lived')),
+    ...fill(`TEMPLATED tpl_depth · rescue.${rescueFam}${rescueForm}`, { when }, rescueText(rescueFam, !rescueDecs.length ? null : ahead.length ? when : 'already lived')),
   } : null;
   // 2 · strongest, missing, the season
   const els = Object.entries(chart.elements || {}).map(([e, v]) => [e, v.score || 0]).sort((a, b) => b[1] - a[1]);

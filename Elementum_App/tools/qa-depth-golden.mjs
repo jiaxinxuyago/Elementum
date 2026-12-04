@@ -256,5 +256,17 @@ const reader = (birth, hu = false) => {
   eq('DOM-7.3 B095', 'bridge, switch on', bridge(b095, true), '-');
   eq('DOM-7.3 D074 chart', 'bridge, switch on', bridge(d074, true), 'TEMPLATED tpl_depth · bridge.season_structure');
 }
+{ // item 4 (B-005, B-023): an idle 建禄 or 月劫 takes its nearest officer, wealth or output decade; 财多身弱 takes peer decades
+  // too. 月刃 is held as it was (the question for the owner: 子平真诠 论阳刃 reads only 官杀 as the cure of a blade)
+  const rescue = (birth, dom7, hu = false) => { const { chart, opts } = reader(birth, hu); const x = resolveBlueprint(chart, resolvePositions(chart, hu), { ...opts, dom7 }).structure.rescue; return `${x.key.split('· ')[1]} | ${x.label}`; };
+  const b138 = { year: 1988, month: 5, day: 3, hour: 9, gender: 'male' }; // 戊辰 丙辰 戊午 丁巳, 建禄 idle, aged 38 in the Artisan decade
+  eq('DOM-7.4 B138', 'rescue, switch off', rescue(b138, false), 'rescue.officer | what protects it · General decade 2059 to 2068');
+  eq('DOM-7.4 B138', 'rescue, switch on', rescue(b138, true), 'rescue.output | what protects it · Artisan decade 2019 to 2028 · Virtuoso decade 2029 to 2038');
+  const b157 = { year: 1982, month: 7, day: 4, hour: 8, gender: 'female' }; // 壬戌 丙午 戊子 丙辰, 月刃 idle
+  eq('DOM-7.4 B157', 'rescue, switch on (月刃 held)', rescue(b157, true), rescue(b157, false));
+  const b016 = { year: 1982, month: 1, day: 13, hour: 16, gender: 'male' }; // 辛酉 辛丑 丙申, no hour, 正财 heavywealth, in the Twin decade
+  eq('DOM-7.4 B016', 'rescue, switch off', rescue(b016, false, true), 'rescue.seal | what protects it · Sage decade 2035 to 2044 · Alchemist decade 2045 to 2054');
+  eq('DOM-7.4 B016', 'rescue, switch on', rescue(b016, true, true), 'rescue.seal | what protects it · Rival decade 2015 to 2024 · Twin decade 2025 to 2034 · Sage decade 2035 to 2044 · Alchemist decade 2045 to 2054');
+}
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

@@ -51,7 +51,7 @@ function seatsOf(chart, hourUnknown) {
 }
 
 /** 格局 by the 子平真诠 revealed-stem rule, with a formed / strained / broken read. */
-export function structureOf(chart, { hourUnknown = false, strength = null, luck = chart.luckPillars || [], rules = 'v1' } = {}) {
+export function structureOf(chart, { hourUnknown = false, strength = null, luck = chart.luckPillars || [], rules = 'v1', dom7 = false } = {}) {
   const p = chart.pillars; const dm = p.day.stem; const mb = p.month.branch;
   const stems = GATES.filter((g) => g !== 'day' && !(hourUnknown && g === 'hour')).map((g) => p[g].stem);
   const hidden = HIDDEN_STEMS[mb] || [];
@@ -104,7 +104,7 @@ export function structureOf(chart, { hourUnknown = false, strength = null, luck 
   }
   // the dev-site rules (owner R1 A, 2026-11-14): strength, a cure already seated, the 伤官 exceptions
   let v2 = null;
-  if (rules === 'v2') { v2 = stateV2(key, chart, { hourUnknown, strength }); ({ status, breaker, rescue } = v2); }
+  if (rules === 'v2') { v2 = stateV2(key, chart, { hourUnknown, strength, dom7 }); ({ status, breaker, rescue } = v2); }
   // does a coming decade bring the rescue?
   const RESCUE_GODS = { officer: ['七杀', '正官'], output: ['食神', '伤官'], seal: ['正印', '偏印'], wealth: ['偏财', '正财'] };
   const gods = v2?.rescueGods || RESCUE_GODS[rescue];
@@ -119,7 +119,7 @@ export function structureOf(chart, { hourUnknown = false, strength = null, luck 
  * A breaker that sits only inside a branch strains a structure; only one on a stem (透) breaks it.
  * Returns { status, breakerId, breaker, rescue, rescueGods, source }.
  */
-export function stateV2(key, chart, { hourUnknown = false, strength = null } = {}) {
+export function stateV2(key, chart, { hourUnknown = false, strength = null, dom7 = false } = {}) {
   const seats = seatsOf(chart, hourUnknown).filter((x) => x.kind !== 'hidden');
   const S = new Set(seats.map((x) => x.god)); const T = new Set(seats.filter((x) => x.kind === 'stem').map((x) => x.god));
   const has = (...gs) => gs.some((g) => S.has(g)); const shows = (...gs) => gs.some((g) => T.has(g));
@@ -129,6 +129,10 @@ export function stateV2(key, chart, { hourUnknown = false, strength = null } = {
   // path (AU-7 A, owner 2026-11-29): which classical route reached a formed state, so its note can be keyed by the route
   const r = (status, breakerId, rescue = null, rescueGods = null, source = '', path = null) => ({ status, breakerId, breaker: breakerId, rescue, rescueGods, source, path });
   const soften = (x, gods) => (x.status === 'broken' && !shows(...gods) ? { ...x, status: 'strained' } : x);
+  // DOM-7 A (owner 2026-12-01, the dev site first; B-005, B-023): an idle 建禄 or 月劫 is rescued by officer, wealth or
+  // output (子平真诠 论建禄月劫: with no 财官 the strength drains through 食伤), and 财多身弱 by peers as well as the seal
+  // (子平真诠 论财; 滴天髓). The resolver names the family of the nearest such decade.
+  const IDLE = dom7 ? [...OFF, ...WEALTH, ...OUT] : OFF; const HEAVYWEALTH = dom7 ? [...SEAL, ...PEER] : SEAL;
   switch (key) {
     case '正官':
       if (has('伤官')) return has(...SEAL) ? r('formed', 'cured', null, null, '官逢伤而透印以解之', 'seal') : soften(r('broken', 'virtuoso', 'seal', SEAL, '官逢伤克'), ['伤官']);
@@ -143,7 +147,7 @@ export function stateV2(key, chart, { hourUnknown = false, strength = null } = {
       if (has('食神') && has('偏印') && !has(...WEALTH)) return r('strained', 'alchemist', 'wealth', WEALTH, '七杀用食制，不要透印');
       return r('formed', 'none', null, null, '七杀逢制 / 杀印相生', has(...OUT) ? 'output' : 'seal');
     case '正财': case '偏财':
-      if (weak) return has(...SEAL) || has(...PEER) ? r('formed', 'cured', null, null, '财格佩印 / 比劫帮身', has(...SEAL) ? 'seal' : 'peers') : r('strained', 'heavywealth', 'seal', SEAL, '财多身弱');
+      if (weak) return has(...SEAL) || has(...PEER) ? r('formed', 'cured', null, null, '财格佩印 / 比劫帮身', has(...SEAL) ? 'seal' : 'peers') : r('strained', 'heavywealth', 'seal', HEAVYWEALTH, '财多身弱');
       if (has(...PEER)) return has(...OFF) || has(...OUT) ? r('formed', 'cured', null, null, '财逢劫而透食以化之，生官以制之', 'guarded') : soften(r(strong ? 'broken' : 'strained', 'peers', 'officer', OFF, '财轻比重'), PEER);
       if (has('七杀')) return has(...OUT) ? r('formed', 'cured', null, null, '财逢杀而食神制杀以生财 / 伤官驾杀', 'output') : r('strained', 'general', 'output', OUT, '财透七杀');
       return r('formed', 'none', null, null, '财旺生官 / 财逢食生而身强', has(...OFF) ? 'officer' : has(...OUT) ? 'output' : null);
@@ -171,11 +175,11 @@ export function stateV2(key, chart, { hourUnknown = false, strength = null } = {
       if (shows('正官')) return r('formed', 'none', null, null, '透官而逢财印', 'officer');
       if (shows('七杀')) return has(...OUT) ? r('formed', 'none', null, null, '透煞而遇制', 'general') : r('strained', 'unchecked', 'output', ['食神'], '透煞而无制');
       if (has(...WEALTH) || has(...OUT) || has(...OFF)) return r('formed', 'none', null, null, '透财而逢食伤 / 官杀在支', has(...WEALTH) ? 'wealth' : 'branch');
-      return r('strained', 'idle', 'officer', OFF, '无财官');
+      return r('strained', 'idle', 'officer', IDLE, '无财官');
     case '月刃':
       if (has(...OFF)) return r('formed', 'none', null, null, '阳刃用官杀', 'officer');
       if (has(...WEALTH) && has(...OUT)) return r('formed', 'none', null, null, '阳刃用财，食伤生财', 'wealth');
-      return r('strained', 'idle', 'officer', OFF, '刃无官杀');
+      return r('strained', 'idle', 'officer', OFF, '刃无官杀'); // DOM-7 item 4 left open for 月刃: 子平真诠 论阳刃 (刃宜伏制) reads only 官杀
     default:
       return r('formed', 'none');
   }
