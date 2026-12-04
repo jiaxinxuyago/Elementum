@@ -1336,3 +1336,7 @@ Every period's energy on Life Chapters is now the painted ink dot under the swit
 - Gates on the whole tree: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean, the switch-off view shows the older pages.
 
 Note on the previous push, `d218b78` (the function icons): GitHub started only the Pages build for it, not the two deploy workflows, though both are active and watch `Elementum_App/**`. The deploys were not started by hand, under the rule against deploying by hand. This push touches the same folder and builds from the head, so it carries the function icons to the dev link with it.
+
+### App Map version 6, 2026-12-04, same link
+
+https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J (Version 6). 88 screens recaptured from `a087ae7`: the reading tab and the energy sheet, all five energies, the six Day Master pages, every Life Chapters page (Seeker, Advisor, Free) with the marks figure, the wheel loops and the decade tile's screen. "What changed" adds the function icons wherever a function is named and the ink dot for a period's energy. Measured: the two-tile energy page scrolls 122 px at 667 (it was 124). The owner's comment thread on Life Chapters was answered twice: when the change went into build, and when it was done and recaptured. The thread is left open for the owner to resolve.
