@@ -9,6 +9,8 @@ def page_id(rec):
     if lab.endswith('>pop'):
         pop = s.get('pop', ''); aria = s.get('aria', '') or ''; ph = s.get('h', '') or ''
         if 'mo-modal' in pop:
+            tx = ' '.join(i.get('t', '') for i in rec.get('items', []) if i.get('k') == 't')[:400]
+            if re.search(r'sign in', aria, re.I) or re.search(r'Create account|Continue with Google|Already have an account', tx): return 'profile.auth'
             if re.search(r'sign in|create (an |your )?account|password|magic link|email', ph, re.I) and not re.search(r'seeker|advisor', ph[:40], re.I): return 'profile.auth'
             return 'upgrade.sheet'
         if 'scov' in pop: return 'reading.share'

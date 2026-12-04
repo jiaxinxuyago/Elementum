@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 const S = '/home/user/elementum/Elementum_App/src/'; const J = '/home/user/elementum/Reading/Database/templates/by_axis/json/';
 const W = '/home/user/elementum/ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/1b/';
-const WORD = /[A-Za-z0-9'’%]+/g; const wc = (s) => (s.match(WORD) || []).length; const norm = (s) => s.replace(/\s+/g, ' ').trim();
+const WORD = /[A-Za-z0-9'’%]+/g; const wc = (s) => (s.match(WORD) || []).length + (/[\u3400-\u9fff]/.test(s) && !(s.match(WORD) || []).length ? 1 : 0); const norm = (s) => s.replace(/\s+/g, ' ').trim();
 const live = new Map(); const ore = new Map();
 const walk = (v, cb, p = []) => { if (typeof v === 'string') cb(v, p); else if (Array.isArray(v)) v.forEach((x, i) => walk(x, cb, p)); else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(x, cb, [...p, k]); };
 for (const ax of fs.readdirSync(J)) { const d = path.join(J, ax); if (!fs.statSync(d).isDirectory()) continue; for (const f of fs.readdirSync(d).filter((x) => x.endsWith('.json'))) { const doc = JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')); const { __ore: o2, ...cand } = doc.candidates || {};

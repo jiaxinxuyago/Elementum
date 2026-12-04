@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import textindex as T
 from pageid import page_id
 RAW, CONTENT, OUT = sys.argv[1:4]
+DROP_P1_DOORS = False   # pass 2 probes only what pass 1 did not, so nothing is counted twice
 ix = T.Index(CONTENT); sx = T.Source()
 STEMS = 'jia yi bing ding wu ji geng xin ren gui'.split(); ELS = 'wood fire earth metal water'.split()
 ANIMALS = 'rat ox tiger rabbit dragon snake horse goat sheep monkey rooster dog pig'.split()
@@ -49,6 +50,11 @@ for f in sorted(glob.glob(os.path.join(RAW, '*.jsonl'))):
         if not line.endswith('}'): continue
         try: r = json.loads(line)
         except Exception: continue
+        if not r['id'].endswith('>pop') and any('mo-modal' in it['p'] for it in r['items']):
+            m = {**r, 'id': r['id'] + '>pop', 'sig': {'pop': 'mo-modal / mo-modal-sheet', 'h': ' '.join(it['t'] for it in r['items'] if it['k'] == 't' and 'mo-modal' in it['p'])[:70], 'from': 'page snapshot'}, 'items': [it for it in r['items'] if 'mo-modal' in it['p']]}
+            r['items'] = [it for it in r['items'] if 'mo-modal' not in it['p']]
+            m['_pid'] = page_id(m); m['_job'] = base; snaps.append(m); n += 1
+        if DROP_P1_DOORS and not base.startswith('p2-') and (r['id'].endswith('>pop') and (r.get('sig') or {}).get('from') != 'page snapshot' or str((r.get('sig') or {}).get('st', '')).startswith('open:')): continue
         r['_pid'] = page_id(r); r['_job'] = base; snaps.append(r); n += 1
     lg = os.path.join(RAW, base + '.log.json')
     L = json.load(open(lg)) if os.path.exists(lg) else None
@@ -61,11 +67,16 @@ STATE = [(re.compile(r'\.d-(open|tested|mixed|quiet)(?![\w-])'), '.d-{state}'), 
 def normp(p):
     for rx, to in STATE: p = rx.sub(to, p)
     return p
+DISC = collections.defaultdict(collections.Counter)
 F = {}; SEGS = {}
 for si, r in enumerate(snaps):
     pid = r['_pid']; run = r['run']; tier = run['tier']; chart = run['chart']
     P = pages[pid]; P['snaps'] += 1; P['tiers'][tier] += 1; P['charts'].add(chart); P['dates'].add(run['date']); P['jobs'].add(r['_job'])
     if r.get('sub'): P['subs'].add(str(r['sub']).split('/')[0])
+    sg = r.get('sig') or {}
+    if sg.get('from') or str(sg.get('st', '')).startswith('open:'):
+        src_lab = r['id'][:-4] if r['id'].endswith('>pop') else r['id']
+        DISC[(src_lab, (sg.get('from') or sg.get('st') or '').split(' > ')[-1][:50], 'sheet ' + pid if r['id'].endswith('>pop') else 'opens in place')][tier] += 1
     st = (r.get('sig') or {}).get('st');
     if st: P['states'][str(st)[:40]] += 1
     seen = set()
@@ -97,17 +108,23 @@ for si, r in enumerate(snaps):
 snap_meta = [(r['run']['tier'], r['run']['chart'], r['_pid']) for r in snaps]
 page_tier_snaps = collections.Counter((m[2], m[0]) for m in snap_meta)
 # ---- classify ---------------------------------------------------------------
+FORMS = {'a', 'b', 'c', 'lived', 'now', 'coming', 'ahead', 'past', 'future', 'grow', 'release', 'keep', 'even', 'full', 'teaser', 'hidden', 'shown'}
 def fam(ref):
+    # the variable id of the rulings: <AXIS folder>.<key>, or <tpl file>.<AXIS word>:<field> for a templated unit. Built content with no station file: code:<file>:<export>
     src, f, kp = ref
-    kp2 = re.sub(r'\[\d+\]', '[]', kp)
     if src == 'st':
         ax, fn = f.split('/', 1)
-        top = kp2.split('.')
-        key = '.'.join(top[:2]) if top[0] in ('units', 'fn_reading', 'domain_climb', 'ladder', 'carry', 'edge') else top[0]
-        if top[0] == 'units': key = 'units.' + re.sub(r'\s+[a-z]$', '', re.sub(r'\.[a-z]$', '', top[1] if len(top) > 1 else ''))[:40] if len(top) > 1 else 'units'
-        return f"st:{fn if ax == 'TEMPLATED' else ax}:{key}"
-    top = kp2.split('.')
-    return f"ct:{os.path.basename(f)}:{'.'.join(top[:1])}"
+        if ax == 'TEMPLATED':
+            if kp.startswith('units.'):
+                uk = kp[6:]
+                if ' \u00b7 ' in uk:
+                    head, path = uk.split(' \u00b7 ', 1); segs = [s for s in re.sub(r'\[\d+\]', '', path).split('.') if s and s not in FORMS]
+                    return f"{fn[:-5]}.{head.split(' ')[0]}:{segs[0] if segs else ''}"
+                segs = [s for s in uk.split('.') if s and not re.search(r'[\u4e00-\u9fff]', s) and s not in FORMS]
+                return f"{fn[:-5]}.{'.'.join(segs[:2])}"
+            return f"{fn[:-5]}.{re.sub(r'\[\d+\]', '', kp).split('.')[0]}"
+        return f"{ax}.{re.sub(r'\[\d+\]', '', kp).split('.')[0]}"
+    return f"code:{os.path.basename(f)}:{re.sub(r'\[\d+\]', '', kp).split('.')[0]}"
 sub_cache = {}
 def subfind(v):
     if v not in sub_cache: sub_cache[v] = sx.find_sub(v)
@@ -138,7 +155,11 @@ def station(v):
             r2, g2, t2 = ix.match(sg)
             if r2 and len(T.words(sg)) >= 3: refs = refs + r2; hit += 1
         if hit: got = hit; tot = len(SEGS[v])
+    if got < tot or not refs:
+        cr = ix.contained(v)
+        if cr: refs = list(refs) + cr; got = max(got, 1)
     refs = sorted(set(refs), key=lambda x: (x[0] != 'st', x[1], x[2]))
+    if any(r[0] == 'st' for r in refs): refs = [r for r in refs if r[0] == 'st']
     match_cache[v] = (refs, got, tot); return match_cache[v]
 out = []; unclassified = collections.Counter(); uncl_where = {}
 for key, f in F.items():
@@ -232,7 +253,7 @@ cur = None; i = 0
 for r in out:
     if r['page'] != cur: cur = r['page']; i = 0
     i += 1; r['ord'] = i
-json.dump({'pages': {k: {'snaps': v['snaps'], 'tiers': dict(v['tiers']), 'charts': sorted(v['charts']), 'dates': sorted(v['dates']), 'subs': sorted(v['subs'])[:20], 'states': dict(v['states'].most_common(12)), 'jobs': len(v['jobs'])} for k, v in sorted(pages.items())}, 'runs': runs, 'unclassified': unclassified.most_common(400), 'noframe': noframe.most_common(400), 'n_noframe_distinct': len(noframe), 'uncl_where': {k: uncl_where[k] for k, _ in (unclassified.most_common(400) + noframe.most_common(400))}, 'n_unclassified_distinct': len(unclassified), 'index': {'station_strings': ix.nst, 'station_files': len(ix.files), 'content_strings': ix.nct, 'templates': len(ix.tpl), 'source_files': len(sx.lines)}}, open(os.path.join(OUT, 'stats.json'), 'w'), ensure_ascii=False)
+json.dump({'disclosures': [[a, b_, c, dict(v)] for (a, b_, c), v in sorted(DISC.items())], 'pages': {k: {'snaps': v['snaps'], 'tiers': dict(v['tiers']), 'charts': sorted(v['charts']), 'dates': sorted(v['dates']), 'subs': sorted(v['subs'])[:20], 'states': dict(v['states'].most_common(12)), 'jobs': len(v['jobs'])} for k, v in sorted(pages.items())}, 'runs': runs, 'unclassified': unclassified.most_common(400), 'noframe': noframe.most_common(400), 'n_noframe_distinct': len(noframe), 'uncl_where': {k: uncl_where[k] for k, _ in (unclassified.most_common(400) + noframe.most_common(400))}, 'n_unclassified_distinct': len(unclassified), 'index': {'station_strings': ix.nst, 'station_files': len(ix.files), 'content_strings': ix.nct, 'templates': len(ix.tpl), 'source_files': len(sx.lines)}}, open(os.path.join(OUT, 'stats.json'), 'w'), ensure_ascii=False)
 json.dump(out, open(os.path.join(OUT, 'fields_stage.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 print('fields', len(out), 'pages', len(pages), 'unclassified distinct', len(unclassified))
 print(collections.Counter(r['kind'] for r in out)); print(collections.Counter(r['cls'] for r in out))

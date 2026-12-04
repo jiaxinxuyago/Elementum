@@ -8,6 +8,8 @@ const S = await open({ date: dateArg || null }); await S.fresh();
 const W = fs.createWriteStream(out); const log = []; const missed = []; const doorLog = {}; let nsnap = 0;
 const run = { chart: chartName, tier, date: dateArg || 'today' };
 const DOORS = process.env.DOORS !== '0';
+const PASS2 = process.env.DOORS === '2';   // the disclosure pass: only what a tap reveals is written
+const ONLYRX = process.env.ONLYRX ? new RegExp(process.env.ONLYRX, 'i') : null;
 const say = (s) => { log.push(s); };
 // ---- in-page helpers -------------------------------------------------
 const cardSig = () => S.page.evaluate(() => {
@@ -24,9 +26,9 @@ const cardSig = () => S.page.evaluate(() => {
 const fingerprint = () => S.page.evaluate(() => { const V = window.__fc.vis; const lf = [...document.querySelectorAll('.lf')].find(V); const main = [...document.querySelectorAll('main, .cfb, .jscreen.active')].filter(V).map((e) => (e.getAttribute('class') || '') + (e.getAttribute('data-phase') || '') + (e.getAttribute('data-screen') || '')).join('|'); return [location.hash, window.__journeyScreen || '', window.__journeyElOpen || '', main, lf ? lf.getAttribute('data-leaf') + ':' + lf.querySelectorAll('.lf-prog i.on').length : '', document.querySelectorAll('.dpp-tab.on, [role="tab"][aria-selected="true"]').length ? [...document.querySelectorAll('.dpp-tab.on, [role="tab"][aria-selected="true"]')].map((e) => e.textContent.trim().slice(0, 12)).join(',') : ''].join(' # '); });
 const buttons = () => S.page.evaluate(() => { const V = window.__fc.vis; const out = []; const seen = {}; document.querySelectorAll('[data-fc-b]').forEach((e) => e.removeAttribute('data-fc-b')); for (const e of document.querySelectorAll('button, a, [role="button"], [role="tab"], summary')) { if (!V(e) || e.disabled) continue; if (e.closest('nav.tabbar')) continue; const p = window.__fc.pathOf(e); const t = ((e.getAttribute('aria-label') || '') + ' ' + (e.textContent || '')).replace(/\s+/g, ' ').trim().slice(0, 60); const k = p; const n = (seen[k] = (seen[k] || 0) + 1); e.setAttribute('data-fc-b', `${out.length}`); out.push({ p, t, n, i: out.length }); } return out; });
 // buttons the walker visits itself, or that leave the app or change stored data
-const NAV = /(backrow|al-back|cmp-back|cfb-back|cfb-prev|cfb-next|lf-nav|lf-next|alp-nextrow|alp-tocrow|gh-chev|gh-scene|gh-idx|gh-ask|gh-codex|v5-pager|ej-tile|adb-tile|yc-tile|ahb-tile|cmp-tile|dp-scroll|dp-scrollidx|dpp-tab|mg-seg|mg-bchart|v5-iddoor|center-seal|node\.n-|v5-askdot|v5-bt|mg-next|mg-grab|yr-switch|alp-guide|yc-bar|scp|scclose|wp-x|wp-codex|mg-skip|back-row|depth-door|cmp-lockgo|el-domsheet-cta|lc-full|gh-unroll|dmr-en|dmr-bplink|dmp-face|ej-door|v5-arow|dpp-door|lc-dom|dp-star|al-sc|cfb-link|cfb-opt)/;
-const DANGER = /(reset|start over|delete|sign out|log out|instagram|tiktok|share to|save image|copy link|checkout|subscribe|purchase|privacy policy|terms|refunds|contact|google|apple|not now|current plan|unlock|upgrade|become|seeker ·|advisor ·|\$\d)/i;
-const write = (rec) => { W.write(JSON.stringify(rec) + '\n'); nsnap++; };
+const NAV = /(backrow|al-back|cmp-back|cfb-back|cfb-prev|cfb-next|lf-nav|lf-next|alp-nextrow|alp-tocrow|gh-chev|gh-scene|gh-idx|gh-ask|gh-codex|v5-pager|ej-tile|adb-tile|yc-tile|ahb-tile|cmp-tile|dp-scroll|dp-scrollidx|dpp-tab|mg-seg|mg-bchart|v5-iddoor|center-seal|node\.n-|v5-askdot|v5-bt|mg-next|mg-grab|yr-switch|alp-guide|yc-bar|scp|scclose|wp-x|wp-codex|mg-skip|back-row|depth-door|el-domsheet-cta|lc-full|gh-unroll|dmr-en|dmr-bplink|dmp-face|ej-door|v5-arow|dpp-door|lc-dom|dp-star|al-sc|cfb-link|cfb-opt)/;
+const DANGER = /(reset|start over|delete|sign out|log out|instagram|tiktok|share to|save image|copy link|checkout|subscribe|purchase|privacy policy|terms|refunds|contact|google|apple)/i;
+const write = (rec, d = false) => { if (PASS2 && !d) return; W.write(JSON.stringify(rec) + '\n'); nsnap++; };
 const overlayNew = () => S.page.evaluate(() => { const V = window.__fc.vis; const marks = window.__fcOld; const news = [...document.body.querySelectorAll('*')].filter((e) => !marks.has(e) && V(e)); const roots = news.filter((e) => !e.parentElement || marks.has(e.parentElement)); let best = null; for (const r of roots) { const cs = getComputedStyle(r); const b = r.getBoundingClientRect(); if ((cs.position === 'fixed' || cs.position === 'absolute') && b.width * b.height > innerWidth * innerHeight * 0.12) { if (!best || b.width * b.height > best.a) best = { e: r, a: b.width * b.height }; } } document.querySelectorAll('[data-fc-scope]').forEach((e) => e.removeAttribute('data-fc-scope')); if (best) { best.e.setAttribute('data-fc-scope', '1'); const inner = best.e.querySelector('[role="dialog"]') || best.e; return { cls: (best.e.getAttribute('class') || '').trim() + ' / ' + (inner.getAttribute('class') || '').trim(), aria: inner.getAttribute('aria-label') || '', h: (inner.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 70) }; } const txt = news.reduce((a, e) => a + [...e.childNodes].filter((n) => n.nodeType === 3).reduce((x, n) => x + n.nodeValue.trim().length, 0), 0); const now = document.body.innerText; return { grow: Math.max(txt, now === window.__fcTxt ? 0 : Math.max(31, Math.abs(now.length - window.__fcTxt.length))), nroots: roots.length }; });
 const markOld = () => S.page.evaluate(() => { window.__fcOld = new WeakSet(document.body.querySelectorAll('*')); window.__fcTxt = document.body.innerText; });
 const closeOverlay = async () => { await S.esc(); let still = await S.page.evaluate(() => !!document.querySelector('[data-fc-scope]') && window.__fc.vis(document.querySelector('[data-fc-scope]'))); if (still) { await S.page.evaluate(() => { const r = document.querySelector('[data-fc-scope]'); const x = r.querySelector('.wp-x, .scclose, [aria-label="Close"], [aria-label="close"]') || r.querySelector('.wp-scrim'); if (x) x.click(); }); await sleep(450); still = await S.page.evaluate(() => !!document.querySelector('[data-fc-scope]') && window.__fc.vis(document.querySelector('[data-fc-scope]'))); } return !still; };
@@ -34,7 +36,8 @@ const probeDoors = async (label, sig, sub, reach) => {
   const capKey = (p) => `${label}|${sig?.ucls || ''}|${p}`;
   let bs = await buttons(); const fp0 = await fingerprint();
   for (let k = 0; k < bs.length; k++) {
-    const b = bs[k]; if (NAV.test(b.p) || DANGER.test(b.t) || b.n > 4) continue;
+    const b = bs[k]; const lockish = /lock/i.test(b.p.split(' > ').slice(-1)[0]); if ((NAV.test(b.p) && !lockish) || DANGER.test(b.t) || b.n > 8) continue;
+    if (ONLYRX && !ONLYRX.test(b.t + ' ' + b.p)) continue;
     const ck = capKey(b.p); const d = (doorLog[ck] ||= { label, p: b.p, t: b.t, eff: null, n: 0 });
     if (d.eff === 'nav' || d.eff === 'none' || d.n >= 4) continue;
     await markOld();
@@ -45,21 +48,19 @@ const probeDoors = async (label, sig, sub, reach) => {
     else if (ov.cls != null) {
       d.eff = 'overlay'; d.ov = ov.cls;
       const items = await S.page.evaluate(() => window.__fc.collect('[data-fc-scope]'));
-      write({ id: label + '>pop', run, sub, sig: { pop: ov.cls, aria: ov.aria, h: ov.h, from: b.p }, items });
+      write({ id: label + '>pop', run, sub, sig: { pop: ov.cls, aria: ov.aria, h: ov.h, from: b.p, tap: b.t.slice(0, 40) }, items }, true);
       const closed = await closeOverlay(); if (!closed || (await fingerprint()) !== fp0) { await reach(); bs = await buttons(); }
     } else if (ov.grow > 30) {
       d.eff = 'expand';
       const items = await S.collect(null);
-      write({ id: label, run, sub, sig: { ...(sig || {}), st: 'open:' + b.p.split(' > ').slice(-1)[0] }, items });
+      write({ id: label, run, sub, sig: { ...(sig || {}), st: 'open:' + b.p.split(' > ').slice(-1)[0], tap: b.t.slice(0, 40) }, items }, true);
       await S.page.evaluate((i) => { const e = document.querySelector(`[data-fc-b="${i}"]`); if (e && window.__fc.vis(e)) e.click(); }, b.i); await sleep(350);
       if ((await fingerprint()) !== fp0) { await reach(); } bs = await buttons();
     } else if (!d.eff) d.eff = 'none';
   }
 };
 const snap = async (label, { scope = null, sub = '', sig = null, reach = null, doors = true } = {}) => {
-  const items = await S.collect(scope);
-  const btn = (await buttons()).map((b) => [b.p, b.t.slice(0, 40)]);
-  write({ id: label, run, sub, sig, scope, items, btn });
+  if (!PASS2) { const items = await S.collect(scope); const btn = (await buttons()).map((b) => [b.p, b.t.slice(0, 40)]); write({ id: label, run, sub, sig, scope, items, btn }); } else await S.scrollAll();
   if (DOORS && doors && reach) { try { await probeDoors(label, sig, sub, reach); } catch (e) { missed.push(`doors ${label}: ${String(e).slice(0, 120)}`); } }
 };
 const cards = async (label, { sub = '', reach, max = 45, doors = true } = {}) => {
@@ -105,14 +106,14 @@ if (want('guidance')) {
     for (let t = 1; t < nt; t++) {
       const r = async () => { await r0(); await S.rewind(); await sleep(300); await markOld(); await S.click('.jscreen.active .dpp-tab', t, 900); };
       await r(); const ov = await overlayNew();
-      if (ov.cls != null) { const items = await S.page.evaluate(() => window.__fc.collect('[data-fc-scope]')); write({ id: 'guidance.domain>pop', run, sub: `${d}/t${t}`, sig: { pop: ov.cls, aria: ov.aria, h: ov.h, from: 'dpp-tab' }, items }); await closeOverlay(); continue; }
+      if (ov.cls != null) { const items = await S.page.evaluate(() => window.__fc.collect('[data-fc-scope]')); write({ id: 'guidance.domain>pop', run, sub: `${d}/t${t}`, sig: { pop: ov.cls, aria: ov.aria, h: ov.h, from: 'dpp-tab' }, items }, true); await closeOverlay(); continue; }
       await cards('guidance.domain', { sub: `${d}/t${t}`, reach: r });
     }
   });
   await step('chapters', async () => { const r = async () => { await jr('chapters'); }; await r(); await cards('guidance.chapters', { reach: r }); const r2 = async () => { await r(); await S.rewind(); await S.click('.lc-full', 0, 900); }; await r(); await S.rewind(); if (await S.click('.lc-full', 0, 900)) await cards('guidance.chapters', { sub: 'full', reach: r2 }); });
   await step('stars', async () => { const r = async () => { await jr('stars'); }; await r(); await cards('guidance.stars', { reach: r }); });
   await step('blueprint', async () => { const r = async () => { await jr('blueprint'); }; await r(); await cards('guidance.blueprint', { reach: r }); });
-  await step('codex', async () => { const r = async () => { await S.go('app-today', 400); await S.go('app-codex', 1200); }; await r(); await snap('codex.hub', { reach: r, doors: false }); const n = await S.count('.el-frame button'); for (let i = 1; i < Math.min(n, 30); i++) { await r(); const t = await S.page.evaluate((k) => { const v = [...document.querySelectorAll('.el-frame button')].filter((e) => window.__fc.vis(e)); return v[k] ? v[k].textContent.trim().slice(0, 40) : ''; }, i); if (!(await S.click('.el-frame button', i, 900))) break; const hh = await S.page.evaluate(() => location.hash); if (!/app-codex/.test(hh)) { say(`codex button ${i} "${t}" leaves the Codex: ${hh}`); continue; } await snap('codex.entry', { sub: t, sig: { entry: t, i }, doors: false }); } });
+  await step('codex', async () => { const r = async () => { await S.go('app-today', 400); await S.go('app-codex', 1200); }; await r(); await snap('codex.hub', { reach: r, doors: false }); const n = await S.count('.el-frame button'); for (let i = 1; i < Math.min(n, 30); i++) { await r(); const t = await S.page.evaluate((k) => { const v = [...document.querySelectorAll('.el-frame button')].filter((e) => window.__fc.vis(e)); return v[k] ? v[k].textContent.trim().slice(0, 40) : ''; }, i); if (!(await S.click('.el-frame button', i, 900))) break; const hh = await S.page.evaluate(() => location.hash); if (!/app-codex/.test(hh)) { say(`codex button ${i} "${t}" leaves the Codex: ${hh}`); continue; } await snap('codex.entry', { sub: t, sig: { entry: t, i }, doors: false }); if (PASS2) { await markOld(); const u = await S.page.evaluate(() => { const x = [...document.querySelectorAll('.el-frame button')].find((e) => /unlock with|open with/i.test(e.textContent) && window.__fc.vis(e)); if (!x) return null; const tt = x.textContent.trim().slice(0, 40); x.click(); return tt; }); if (u) { await sleep(700); const ov = await overlayNew(); if (ov.cls != null) { const items = await S.page.evaluate(() => window.__fc.collect('[data-fc-scope]')); write({ id: 'codex.entry>pop', run, sub: t, sig: { pop: ov.cls, aria: ov.aria, h: ov.h, from: 'button (the lock in a Codex entry)', tap: u }, items }, true); await closeOverlay(); } } } } });
   await step('mentor', async () => { const r = async () => { await S.go('app-today', 400); await S.go('app-consultant', 1400); }; await r(); await snap('guidance.mentor', { sig: { st: 'consent' }, reach: r }); const ok = await S.page.evaluate(() => { const x = [...document.querySelectorAll('button')].find((e) => /I understand|begin the conv/i.test(e.textContent) && window.__fc.vis(e)); if (!x) return false; x.click(); return true; }); await sleep(1200); await snap('guidance.mentor', { sig: { st: ok ? 'chat' : 'after-doors' }, doors: false }); const cx = await S.page.evaluate(() => { const x = [...document.querySelectorAll('button')].find((e) => /Context loaded/i.test(e.textContent) && window.__fc.vis(e)); if (!x) return false; x.click(); return true; }); await sleep(700); if (cx) await snap('guidance.mentor', { sig: { st: 'context' }, doors: false }); });
 }
 // ---- F. the upgrade sheet ---------------------------------------------

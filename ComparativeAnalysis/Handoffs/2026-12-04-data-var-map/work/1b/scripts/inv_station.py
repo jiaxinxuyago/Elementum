@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # Phase 1B: walk the station (by_axis/json) and the by_variable pivot. Read-only. Writes tmp/station.json.
 import json, os, re, collections, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import keygram as KG
 ROOT='/home/user/elementum/'; J=ROOT+'Reading/Database/templates/by_axis/json/'; V=ROOT+'Reading/Database/templates/by_variable/json/'
 W=ROOT+'ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/1b/'
 WORD=re.compile(r"[A-Za-z0-9'’%]+")
@@ -25,6 +27,19 @@ def count(v):
         if n>=4: u+=1; w+=n
         elif n>=1: l+=1; w+=n
     return u,w,l
+CJK=re.compile(r'[\u3400-\u9fff]+')
+def any_text(v):
+    return [s for _,s in leaves(v) if s.strip()]
+def cjk_only(v):
+    return sum(1 for _,s in leaves(v) if CJK.search(s) and not WORD.search(s))
+def levels(v,d=0,acc=None):
+    # sub keys by depth: dict keys only, list items are walked through
+    acc=acc if acc is not None else collections.defaultdict(set)
+    if isinstance(v,dict):
+        for k,x in v.items(): acc[d].add(k); levels(x,d+1,acc)
+    elif isinstance(v,list):
+        for x in v: levels(x,d,acc)
+    return acc
 SLOT=re.compile(r"\{([A-Za-z_][A-Za-z0-9_]*)\}")
 order=json.load(open(J+'_ORDER.json'))
 codemap=json.load(open(W+'tmp/codemap.json'))
@@ -73,6 +88,9 @@ for ax in sorted(os.listdir(J)):
                     else: head=segs[0]
                     fk=(ns+' · ' if ns else '')+head
                     g=fam.setdefault(fk,dict(family=fk,units=0,words=0,slots=collections.Counter(),keys=[]))
+                    mm=re.match(r'^(?:TEMPLATED tpl_\w+|(?:ENERGY|GOD|STAR|STRUCTURE|SEASON|TG_PATTERN|PUSH)(?: ([\w.]+))?) · ',key); nsv=mm.group(1) if mm else None
+                    tail=segs[2:] if (segs[0] in ('lived','title') and not (segs[0]=='lived' and segs[1]=='title')) else segs[3:] if segs[0]=='lived' and len(segs)>1 and segs[1]=='title' else segs[1:]
+                    g.setdefault('rows',[]).append((nsv.split('.') if nsv else [])+tail)
                     g['units']+=1; g['words']+=wc(s) if isinstance(s,str) else 0; g['keys'].append(key)
                     for sl in SLOT.findall(s if isinstance(s,str) else ''): g['slots'][sl]+=1
                 for fk,g in fam.items():
@@ -81,7 +99,8 @@ for ax in sorted(os.listdir(J)):
                     L=max(len(x) for x in parts); pos=[]
                     for i in range(L):
                         vals=sorted({x[i] for x in parts if len(x)>i}); pos.append(dict(n=len(vals),vals=vals if len(vals)<=12 else vals[:6]+['…']))
-                    t['templates'].append(dict(name=fk,units=g['units'],words=g['words'],slots=sorted(g['slots']),key_len=sorted({len(x) for x in parts}),key_positions=pos,example_key=g['keys'][0]))
+                    gram,bad=KG.family_grammar(f[:-5],fk,g['rows'])
+                    t['templates'].append(dict(name=fk,units=g['units'],words=g['words'],slots=sorted(g['slots']),key_len=sorted({len(x) for x in parts}),key_positions=pos,grammar=gram,unplaced_tokens=bad,example_key=g['keys'][0]))
             else:
                 for k,v in cand.items():
                     if k=='__ore': continue
@@ -95,8 +114,12 @@ for ax in sorted(os.listdir(J)):
             if k=='__ore': continue
             fd=fields.setdefault((ax,k),dict(id=ax+'.'+k,key=k,axis_folder=ax,files=0,with_text=0,units=0,labels=0,words=0,empty_slots=0,per_variant=[],kinds=collections.Counter(),shape=collections.Counter(),slots=collections.Counter(),null_files=[]))
             u,w,l=count(v); allstr=[s for _,s in leaves(v) if s.strip()]
-            fd['files']+=1; fd['units']+=u; fd['labels']+=l; fd['words']+=w; fd['empty_slots']+=nulls(v); fd['per_variant'].append(u+l); fd['kinds'][type(v).__name__]+=1
-            if u+l: fd['with_text']+=1
+            at=any_text(v); ck=cjk_only(v); fd['files']+=1; fd['units']+=u; fd['labels']+=l; fd['words']+=w; fd['empty_slots']+=nulls(v); fd['per_variant'].append(u+l+ck); fd['kinds'][type(v).__name__]+=1
+            fd['cjk_labels']=fd.get('cjk_labels',0)+ck
+            if at: fd['with_text']+=1
+            lv=levels(v)
+            for d,ks in lv.items():
+                L=fd.setdefault('levels',{}).setdefault(d,dict(members=set(),per_file=[])); L['members']|=ks; L['per_file'].append(len(ks))
             else: fd['null_files'].append(f[:-5])
             for pth,n in shape_of(v).items(): fd['shape'][pth]+=n
             for s in allstr:
@@ -106,6 +129,12 @@ for (ax,k),fd in fields.items():
     pv=fd.pop('per_variant'); c=collections.Counter(pv)
     fd['lines_per_variant']=dict(min=min(pv),max=max(pv),mode=c.most_common(1)[0][0],total=sum(pv))
     fd['value_kind']=dict(fd.pop('kinds')); sh=fd.pop('shape'); fd['leaf_paths']=len(sh); fd['shape_top']=[[p,n] for p,n in sh.most_common(14)]
+    inner=[]
+    for d,L in sorted((fd.pop('levels',{}) or {}).items()):
+        mem=sorted(L['members']); c=KG.strict_class(mem); pf=collections.Counter(L['per_file'])
+        role=KG.ROLE[c] if c else 'part'
+        inner.append(dict(depth=d,set=c or 'SUB_KEYS',n=len(mem),per_variant_max=max(L['per_file']),per_variant_mode=pf.most_common(1)[0][0],role=role,members=mem if len(mem)<=16 else mem[:12]+[f'… {len(mem)} in all']))
+    fd['inner']=inner
     fd['slots']=sorted(fd['slots']); fd['null_files']=fd['null_files'][:12] if len(fd['null_files'])<fd['files'] else 'all'
     fd['axis_files']=axes[ax]['files_json']; fd['code_mapped_files']=mapped.get((ax,k),0)
     bv=byvar.get(k); fd['by_variable_file']=bool(bv and ax in (bv.get('axes') or {})); fd['by_variable_variants']=len(bv['axes'][ax]) if fd['by_variable_file'] else 0

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 # Phase 1B: assemble the inventory files from the tmp/ products of the other scripts. Writes the six JSON outputs.
-import json, os, re, collections, glob
+import json, os, re, collections, glob, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import keygram as KG
 ROOT='/home/user/elementum/'; J=ROOT+'Reading/Database/templates/by_axis/json/'; W=ROOT+'ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/1b/'; APP=ROOT+'Elementum_App/'
 L=lambda f: json.load(open(W+'tmp/'+f))
 st=L('station.json'); code=L('code.json'); cmap=L('content_map.json'); imp=L('importers.json'); seen=L('seen.json'); assets=L('assets.json'); loose=L('loose_strings.json')
@@ -14,46 +16,6 @@ def reach_fam(file,fam):
     if ' · ' in fam: ns,tail=fam.split(' · '); key=f'{file}.units {ns} {tail}'; hits=[v for k,v in REACH.items() if k==key]
     else: hits=[v for k,v in REACH.items() if k.startswith(f'{file}.units {fam}.') or k==f'{file}.units {fam}']
     return dict(reached=sum(v['reached'] for v in hits),units=sum(v['units'] for v in hits),source='audit reach.mjs, 600 charts, 2026-12-03') if hits else None
-# ---------- class detector for inner keys ----------
-CLS={
- 'DOMAIN':set('Career Wealth Love Family Social Health Mind Growth'.split()),
- 'GATE':set('year month day hour'.split()),
- 'POLE':set('catalyst friction balanced grow release keep helping heavy'.split()),
- 'TENSE':set('lived now coming ahead lived_past early late teen'.split()),
- 'VOLUME':set('absent thin present abundant dominant'.split()),
- 'FUNCTION':set('body mind expression action order Body Mind Expression Action Order'.split()),
- 'CONDITION':set('Overfueled Underfueled Balanced overfueled underfueled'.split()),
- 'CARRY_STATE':set('wide missing spared excess unrooted'.split()),
- 'ELEMENT':set('wood fire earth metal water Wood Fire Earth Metal Water 木 火 土 金 水'.split()),
- 'GOD':set('bijian jiecai shishen shangguan piancai zhengcai qisha zhengguan pianyin zhengyin 比肩 劫财 食神 伤官 偏财 正财 七杀 正官 偏印 正印'.split()),
- 'STAR':set('tianyi wenchang tiande yuede lu jinyu jiangxing hongluan tianxi huagai yima taohua yangren jiesha wangshen guchen guasu kuigang kongwang'.split()),
- 'EVENT_KIND':set('clash punish harm bind frame repeat selfpunish'.split()),
- 'ENERGY_STATE':set('even need core_even core_over core_under'.split()),
- 'GROUND':set('feeds drains presses resists matches'.split()),
- 'STEM':set('jia yi bing ding wu ji geng xin ren gui 甲 乙 丙 丁 戊 己 庚 辛 壬 癸'.split()),
- 'BRANCH':set('zi chou yin mao chen si wei shen you xu hai'.split()),
- 'STRENGTH':set('strong weak'.split()),
- 'TIER':set('free seeker advisor'.split()),
- 'STATUS':set('formed strained broken'.split()),
- 'VARIANT':set('a b'.split()),
- 'SHOWN':set('hidden rooted shown inside plain'.split()),
- 'FAMILY_KEY':set('self output wealth officer seal resource'.split()),
-}
-HS='甲乙丙丁戊己庚辛壬癸'; EB='子丑寅卯辰巳午未申酉戌亥'
-def cls_of(vals):
-    vals=[v for v in vals if v!='…']
-    if not vals: return None
-    if all(re.fullmatch(r'\d+',v) for v in vals): return 'NUMBER'
-    if all(len(v)==2 and v[0] in HS and v[1] in EB for v in vals): return 'JIAZI'
-    hits=collections.Counter()
-    for c,s in CLS.items():
-        n=sum(1 for v in vals if v in s)
-        if n: hits[c]=n
-    if not hits: return None
-    c,n=hits.most_common(1)[0]
-    # 'grow' and 'heavy' sit in two classes: decide by company
-    if set(vals)<= (CLS['ENERGY_STATE']|{'grow','heavy'}) and (set(vals)&CLS['ENERGY_STATE']): c='ENERGY_STATE'
-    return c if n>=max(1,len(vals)//2) else None
 # ---------- REA_03 rows ----------
 rea=open(ROOT+'Reading/Documents/REA_03_Reading_Generation_Schema.md',encoding='utf8').read().split('\n')
 rea_rows=[]; sec=None
@@ -76,68 +38,162 @@ home=collections.defaultdict(set)
 for exp,r in cmap.items():
     for h,n in r['homes'].items():
         if n>=1: home[h].add(exp.replace('content/','').replace('components/journey/',''))
-# ---------- station strings for inner dims ----------
-def inner_dims(shape_top):
-    dims=collections.OrderedDict()
-    keys_at=collections.defaultdict(set)
-    for pth,n in shape_top:
-        for i,seg in enumerate(pth.split('.')): keys_at[i].add(seg)
-    for i,vals in keys_at.items():
-        vals={v for v in vals if v!='[]'}
-        c=cls_of(sorted(vals))
-        if c: dims[c]=max(dims.get(c,0),len(vals))
-    return [f'{k}×{v}' for k,v in dims.items()]
-STRUCT={'gate','slot_zh','slot_kind','trigger_gods','target_domains','gods','function','dm_element','kind','family_key','zh','term_zh','domains','ruling_domains','name_zh'}
-SCREEN_COMP={'Reading tab':'journey/JourneyStage.jsx + MergedViews.jsx','Energy sheet':'journey/MergedViews.jsx (sheet)','Energy page, two tiles':'journey/EnergyJourney.jsx',"The energy's own pages":'journey/EnergyJourney.jsx + LadderViews.jsx','The function pages':'journey/FunctionReading.jsx','Day Master reading':'journey/RunSequence.jsx','Share card':'share/ShareIdentityCard.jsx','Birth chart':'reading/ReadingPillarChartScreen.jsx','Guidance hub':'journey/GuidanceHub.jsx','Domains':'journey/DomainsViews.jsx','A domain':'journey/DepthViews.jsx + DomainsViews.jsx','Life Chapters':'journey/ChaptersViews.jsx','Stars':'journey/DepthViews.jsx (StarsPage)','Blueprint':'journey/DepthViews.jsx (BlueprintPage) + BlueprintFigures.jsx','Codex':'dashboard/CodexScreen.jsx','A Codex entry':'dashboard/CodexScreen.jsx','Your Mentor':'dashboard/AIConsultantScreen.jsx','Upgrade sheet':'dashboard/UpgradeModal.jsx','Almanac hub':'dashboard/almanac/AlmanacHubB1.jsx','Almanac day':'dashboard/almanac/AlmanacDayB1.jsx','Almanac day, a reading':'dashboard/almanac/AlmanacDayB1.jsx','Almanac month':'dashboard/almanac/AlmanacMonthB1.jsx','Almanac month, a reading':'dashboard/almanac/AlmanacMonthB1.jsx','Almanac year':'dashboard/almanac/AlmanacYearB2.jsx','Almanac year, a reading':'dashboard/almanac/AlmanacYearB2.jsx','Compatibility door':'dashboard/tabs/CompatB1.jsx','Adding a person':'dashboard/CompatFriendB1.jsx','Compatibility reveal':'dashboard/tabs/CompatB1.jsx','How you two fit':'dashboard/tabs/CompatB1.jsx','How you two measure':'dashboard/tabs/CompatB1.jsx','Profile':'dashboard/tabs/ProfileScreen.jsx','Finding your hour':'dashboard/ChartResonanceScreen.jsx','First run':'onboarding/OnboardingSteps.jsx','The revelation':'journey/JourneyStage.jsx (reveal) + LadderViews.jsx'}
-N_ON=sum(len(r['chart'].split(','))*len(r['tiers']) for r in RUNS if r['design']=='on')
-def verdict(vid, text_bearing=True, code_mapped=True, structural=False):
+# ---------- readers in code ----------
+SRC={}
+for dp,dn,fn in os.walk(APP+'src'):
+    for f in fn:
+        if f.endswith(('.js','.jsx')): SRC[os.path.join(dp,f)[len(APP)+4:]]=open(os.path.join(dp,f),encoding='utf8').read()
+NOT_A_SCREEN=lambda p: p.startswith(('content/','dev/','components/dev/','contract/')) or p.endswith('/index.js')
+def export_uses(exp):
+    """exp = 'file · NAME' as content_map names it. Returns the files outside the content folder that name it, and the count of uses inside its own file."""
+    f,name=exp.split(' · '); rx=re.compile(r'\b'+re.escape(name)+r'\b')
+    own=f if f in SRC else next((k for k in SRC if k.endswith(f)),None)
+    outside=sorted(p for p,t in SRC.items() if p!=own and not NOT_A_SCREEN(p) and rx.search(t))
+    inside=max(0,len(rx.findall(SRC.get(own,'')))-1) if own and not own.startswith('content/') else 0
+    return outside,inside
+USES={exp:export_uses(exp) for exp in cmap}
+home=collections.defaultdict(set)
+for exp,r in cmap.items():
+    for h,n in r['homes'].items():
+        if n>=1: home[h].add(exp)
+short=lambda exp: exp.replace('content/','').replace('components/journey/','')
+def camel(k): 
+    parts=k.split('_'); return parts[0]+''.join(x.capitalize() for x in parts[1:])
+READER_HINT={'POSITION.term_zh':dict(exists=True,tables=['positions.js · positionZh()'],files=['components/reading/positionsResolve.js','components/reading/ReadingPillarChartCard.jsx'],names_the_field=['components/reading/positionsResolve.js'])}
+def reader_of(vid,key):
+    """the code that can read a variable: its home tables, the files that use them, and whether one of them names the field."""
+    if vid in READER_HINT: return READER_HINT[vid]
+    hs=sorted(home.get(vid,[]))
+    if not hs: return dict(exists=False,why='no table in src holds its text')
+    files=set(); inside=0
+    for h in hs:
+        o,i=USES.get(h,([],0)); files|=set(o); inside+=i
+        own=h.split(' · ')[0]
+        if i and not own.startswith('content/'): files.add(own if own in SRC else 'components/journey/journeyData.js')
+    if not files and not inside: return dict(exists=False,why='its table ('+', '.join(short(h) for h in hs[:3])+') is used by no screen, resolver or engine file',tables=[short(h) for h in hs[:3]])
+    props={key,camel(key),key.replace('k2_',''),camel(key.replace('k2_','')),key.split('_')[-1]} if key else set()
+    named=[]
+    for f in sorted(files):
+        t=SRC.get(f,'')
+        for pr in props:
+            if len(pr)>=4 and re.search(r'(\.|\b)'+re.escape(pr)+r'\b',t): named.append(f); break
+    return dict(exists=True,tables=[short(h) for h in hs[:3]],files=sorted(files)[:6],names_the_field=named[:4])
+# rows settled from the code, after the buddy check. Used only where the walks did not draw the row.
+NO='no'; RX='reader_exists_not_drawn'; OFF='only-with-the-switch-off'
+SETTLED={
+ 'ELEMENT_GOD.structural_interaction':(NO,'no reader: K2_CELLS does not carry the field and no file names it'),
+ 'ELEMENT_GOD.k2_overview':(NO,'no reader: journeyData.js reads fnReading, adj, edge, functional and domain_readings of a cell, never overview'),
+ 'FAMILY.family_line':(NO,'no reader: FAMILY_LINE is defined in journeyData.js and used nowhere'),
+ 'FAMILY.shadow_noun':(NO,'no reader: SHADOW_NOUN (journeyData.js:46) has no importer. The label match was the domain measure named Weight (QA S3)'),
+ 'FAMILY.family_key':(NO,'a key (self, wealth, officer and so on), not text'),
+ 'GOD.charge':(NO,'no table in src holds it and no file reads it. The ten words are common words (QA S3)'),
+ 'FUNCTION_METRICS.element_note':(NO,'no reader: metrics.js carries element_note and no file names it'),
+ 'GOD.family_brief':(NO,'no reader: FAMILY_BRIEF is exported by content/reading and imported by no screen'),
+ 'GOD.family_clause':(NO,'no reader: FAMILY_CLAUSE is exported by content/reading and imported by no screen'),
+ 'GOD.family_element':(NO,'no reader: FAMILY_ELEMENT is exported by content/reading and imported by no screen'),
+ 'ELEMENT.energy_tile_hook':(NO,'no page reader: journeyData.js puts hook on the model row and only the dev bar prints it'),
+ 'ELEMENT.energy_tile_tag':(NO,'no page reader: journeyData.js puts tag on the model row and only the dev bar prints it'),
+ 'GOD.face_kw':(NO,'no page reader: the model row carries faceKw and no page prints it'),
+ 'GOD.pole_friction':(NO,'no page reader: the model carries it and only the dev bar prints it'),
+ 'TG_PATTERN.line':(NO,'no reader: TG_PATTERNS[].line is named by no screen or resolver'),
+ 'STEM.pinyin_display':(NO,'its one reader, share/ShareIdentityCard.jsx:37, sits under ShareCardOverlay, which nothing imports'),
+ 'GOD.adj_catalyst':(RX,'journeyData.js:450 reads it as a fallback where a cell has no chips of its own. All 50 cells have chips, so it cannot show today'),
+ 'GOD.adj_friction':(RX,'journeyData.js:450 reads it as a fallback where a cell has no chips of its own. All 50 cells have chips, so it cannot show today'),
+ 'GOD.face_teaser':(OFF,'static: its reader is the older energy page and its seats list (JourneyStage.jsx), which have no door with the switch on'),
+ 'POSITION.defline':(OFF,'static: its readers are JourneyStage.jsx:1138 and :1549, the older energy page and its seats list, which have no door with the switch on (the new energy page has two tiles, EP1)'),
+ 'POSITION.teaser':(OFF,'static: its reader is JourneyStage.jsx:1138, the older energy page, which has no door with the switch on'),
+ 'tpl_almanac.units::ENERGY · year':(RX,'almanacResolve.js:67 builds the key. Life Chapters holds a unit under the same key and is read first (L9 A), so these 19 do not show'),
+ 'tpl_depth.units::TEMPLATED · season_job':(NO,'no reader: no resolver builds a season_job key'),
+ 'tpl_carry_lead.Overfueled':(NO,'buildDiagnosisModel (journeyData.js:915) writes the sentence in code for ReadingDayMasterCard.jsx:205, the older Day Master card. Its route merges into the Reading tab (MERGE_V1), so no page prints it'),
+ 'tpl_carry_lead.Underfueled':(NO,'buildDiagnosisModel (journeyData.js:915) writes the sentence in code for ReadingDayMasterCard.jsx:205, the older Day Master card. Its route merges into the Reading tab (MERGE_V1), so no page prints it'),
+ 'tpl_carry_lead.Balanced':(NO,'buildDiagnosisModel (journeyData.js:915) writes the sentence in code for ReadingDayMasterCard.jsx:205, the older Day Master card. Its route merges into the Reading tab (MERGE_V1), so no page prints it'),
+ 'tpl_cast_line.pattern':(NO,'buildIdentity makes the cast line and puts it on the model (m.cast). The revelation and the share card no longer print it (QA N2)'),
+ 'tpl_cast_line.example':(NO,'an example of the pattern, not read'),'tpl_cast_line.hour_unknown_fallback':(NO,'part of the cast line, which no page prints'),'tpl_cast_line.tz_derivation':(NO,'a note on the pattern, not read'),
+ 'tpl_pill_title.pattern':(NO,'the shelf pills of the older catalogue. No page of the new design prints the sentence (QA N2)'),
+ 'tpl_core_energy_line.pattern':(NO,'the folio of the older catalogue. Not printed by the new design (QA N2)'),
+ 'tpl_core_own_element.pattern':(NO,'the folio of the older catalogue. Not printed by the new design (QA N2)'),
+ 'tpl_core_seal_explainer.pattern':(NO,'the folio of the older catalogue. Not printed by the new design (QA N2)'),
+ 'tpl_dx_line.pattern':(NO,'the model carries dx and no page of the new design prints the sentence (QA N2)'),'tpl_dx_line.clauses':(NO,'the model carries dx and no page of the new design prints the sentence (QA N2)'),
+ 'tpl_verdict_line.pattern':(OFF,'static: the pole and verb line of the older shelf pills'),'tpl_verdict_line.clauses':(OFF,'static: the pole and verb line of the older shelf pills'),
+ 'tpl_self_report.chapter_element':(NO,'parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it'),
+ 'tpl_self_report.domain_element':(NO,'parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it'),
+ 'tpl_self_report.catalyst_close':(NO,'parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it'),
+ 'tpl_elemental_draw.decks':(OFF,'static: the Elemental Draw shows only where the pass is off (DRAW_ON in designPass.js)'),
+}
+IN_DOUBT={'tpl_relation_row.pattern':'the sentence is drawn ("Metal is your Body", JourneyStage.jsx:560 and :1198). The code writes it in JSX and fills the slot with the function noun, not the relation noun, so the station pattern is not what the code reads. For the director (QA B1)'}
+STRUCT={'gate','slot_kind','trigger_gods','target_domains','gods','function','dm_element','kind','family_key','domains','ruling_domains'}
+SCREEN_COMP={'Reading tab':'journey/JourneyStage.jsx + MergedViews.jsx','Energy sheet':'journey/MergedViews.jsx (sheet)','Energy page, two tiles':'journey/EnergyJourney.jsx',"The energy's own pages":'journey/EnergyJourney.jsx + LadderViews.jsx','The function pages':'journey/FunctionReading.jsx','Day Master reading':'journey/RunSequence.jsx','Day Master page':'journey/V5Views.jsx + MergedViews.jsx','Share card':'share/ShareIdentityCard.jsx','Birth chart':'reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx','Guidance hub':'journey/GuidanceHub.jsx','Domains':'journey/DomainsViews.jsx','A domain':'journey/DepthViews.jsx + DomainsViews.jsx','Life Chapters':'journey/ChaptersViews.jsx','Stars':'journey/DepthViews.jsx (StarsPage)','Blueprint':'journey/DepthViews.jsx (BlueprintPage) + BlueprintFigures.jsx','Codex':'dashboard/CodexScreen.jsx','A Codex entry':'dashboard/CodexScreen.jsx','Your Mentor':'dashboard/AIConsultantScreen.jsx','Upgrade sheet':'dashboard/UpgradeModal.jsx','Almanac hub':'dashboard/almanac/AlmanacHubB1.jsx','Almanac day':'dashboard/almanac/AlmanacDayB1.jsx','Almanac day, a reading':'dashboard/almanac/AlmanacDayB1.jsx','Almanac month':'dashboard/almanac/AlmanacMonthB1.jsx','Almanac month, a reading':'dashboard/almanac/AlmanacMonthB1.jsx','Almanac year':'dashboard/almanac/AlmanacYearB2.jsx','Almanac year, a reading':'dashboard/almanac/AlmanacYearB2.jsx','Compatibility door':'dashboard/tabs/CompatB1.jsx','Adding a person':'dashboard/CompatFriendB1.jsx','Compatibility reveal':'dashboard/tabs/CompatB1.jsx','How you two fit':'dashboard/tabs/CompatB1.jsx','How you two measure':'dashboard/tabs/CompatB1.jsx','Profile':'dashboard/tabs/ProfileScreen.jsx','Finding your hour':'dashboard/ChartResonanceScreen.jsx','First run':'onboarding/OnboardingSteps.jsx','The revelation':'journey/JourneyStage.jsx (reveal) + LadderViews.jsx'}
+DEEP=[r for r in RUNS if r.get('walk')=='deep']; FIRST=[r for r in RUNS if r.get('walk')=='first']
+WALK_NOTE=f"{len(DEEP)} deep runs (every expander, tab and control opened) and {sum(len(r['chart'].split(','))*len(r['tiers']) for r in FIRST)} first runs"
+RESOLVERS=''.join(t for f,t in SRC.items() if f.endswith('Resolve.js') or f.startswith('engine/almanac/') or f.startswith('engine/depth/'))
+def verdict(vid, key=None, kind='registry', structural=False, has_text=True, resolver_tail=None):
     s=SEEN.get(vid)
-    if not s: return dict(read_by_new_design='no',basis='the field holds no text today (every variant is empty)')
+    if not has_text or not s: return dict(read_by_new_design='no',basis='the field holds no text today (every variant is empty)')
     scr=[('app start (first screen)' if x=='boot' else x) for x in s['screens'].keys()]
-    lab=s.get('labels',0); lon=s.get('labels_on',0); lbf=s.get('labels_before',0)
-    r=dict(seen_on=s['on'],probed=s['probed'],labels_seen_on=lon,labels_probed=lab,seen_only_before=s['only_before'])
-    if s.get('on_shared'): r['seen_only_through_text_shared_with']=s.get('shared_with')
+    lab=s['labels']; ld=s['labels_deep']; lf=s['labels_first']; lon=max(ld,lf); lbf=s['labels_before']
+    on=s['deep']+s['first']+s['pattern_on']
+    r=dict(seen_deep=s['deep'],seen_first_walk_only=s['first'],seen_by_pattern=s['pattern_on'],probed=s['probed']+ (s['pattern_probed'] if not s['probed'] else 0),labels_seen_on=lon,labels_probed=lab,seen_only_before=s['only_before'])
+    if s.get('pattern_hit'): r['pattern_hit']=s['pattern_hit']
+    if s.get('shared_on'): r['seen_only_through_text_shared_with']=s.get('shared_with')
+    rd=reader_of(vid,key) if kind!='unit' else dict(exists=bool(resolver_tail and re.search(r"[·'`.\s{]"+re.escape(resolver_tail)+r"[.`'$]",RESOLVERS)),why='no resolver builds this key')
+    def yes(basis,**kw): r.update(read_by_new_design='yes',basis=basis,screens=scr[:6],reader=sorted({SCREEN_COMP.get(x.replace(' (first walk)',''),x) for x in scr[:6]}),**kw)
     lab_ok=lab>=1 and lon>=max(1,0.6*lab) and (lab<=2 or lon>=3)
-    if 0<s['on']<=3 and s['only_before']>=3*s['on']:
-        r.update(read_by_new_design='only-with-the-switch-off',basis=f"text walk: {s['only_before']} variants drawn only with the switch off. {s['on']} seen with it on, which reads as a fallback or a chance match",rare_on=s['on'],screens_before=list(s['screens_before'].keys())[:5],confidence='medium')
-    elif s['on']>0:
-        r.update(read_by_new_design='yes',basis='text walk: text only this variable holds was drawn',screens=scr[:6],reader=sorted({SCREEN_COMP.get(x,x) for x in scr[:6]}))
-    elif s['only_before']>0:
-        r.update(read_by_new_design='only-with-the-switch-off',basis='text walk: drawn with the switch off, never with it on',screens_before=list(s['screens_before'].keys())[:5])
-    elif s['probed']==0 and lab_ok:
-        r.update(read_by_new_design='yes',basis=f'text walk, short labels only: {lon} of {lab} seen as whole words (weaker evidence: a short word matches by chance at times)',confidence='weak')
-    elif s['probed']==0 and lab>=1 and lbf>=max(1,0.6*lab) and (lab<=2 or lbf>=3):
-        r.update(read_by_new_design='only-with-the-switch-off',basis=f'text walk, short labels only: {lbf} of {lab} seen with the switch off, {lon} with it on',confidence='weak')
-    elif structural:
-        r.update(read_by_new_design='no',basis='structural key or metadata, not shown as text')
-    elif not code_mapped:
-        r.update(read_by_new_design='no',basis='station only: not transcribed into src/content, so no screen can read it')
-    elif s.get('on_shared') and s['probed'] and s['on_shared']/s['probed']>=0.3:
-        r.update(read_by_new_design='yes',basis='text walk: its text was drawn, and every drawn piece is shared word for word with another variable, so the walk cannot tell which of the two the page read',confidence='weak')
-    elif s.get('on_shared'):
-        r.update(read_by_new_design='no',basis='its own text was never drawn. Only a little text it shares word for word with another variable was seen',confidence='medium')
-    elif s['probed']==0 and lab:
-        r.update(read_by_new_design='no',basis=f'short labels only: {lon} of {lab} seen with the switch on, below the bar of 60 percent',confidence='weak')
+    if structural:
+        r.update(read_by_new_design='no',basis='a key or a list the code reads to pick other text. It is not printed as text of its own'+(' (reader: '+', '.join(rd.get('files',[])[:2])+')' if rd.get('exists') else ''),key_read_by_code=bool(rd.get('exists')))
+    elif vid in IN_DOUBT and on:
+        yes('pattern match by its fixed words',in_doubt=IN_DOUBT[vid])
+    elif 0<on<=3 and s['only_before']>=3*on and s['deep']==0:
+        r.update(read_by_new_design=OFF,basis=f"text walk: {s['only_before']} variants drawn only with the switch off. {on} seen with it on in the first walk, never in the deep walk",rare_on=on,screens_before=list(s['screens_before'].keys())[:5],confidence='medium')
+    elif s['deep']>0: yes('deep walk: text only this variable holds was drawn')
+    elif s['pattern_on']>0: yes('walk: the pattern was drawn, matched by its fixed words in order',confidence='medium')
+    elif s['first']>0: yes('first walk only: text only this variable holds was drawn. The first walk also read journey screens that were mounted and not active',confidence='medium')
+    elif s['only_before']>0: r.update(read_by_new_design=OFF,basis='text walk: drawn with the switch off, never with it on',screens_before=list(s['screens_before'].keys())[:5])
+    elif vid in SETTLED: r.update(read_by_new_design=SETTLED[vid][0],basis='settled from the code: '+SETTLED[vid][1])
+    elif s['probed']==0 and s['pattern_probed']==0 and lab_ok and rd.get('exists') and not structural:
+        yes(f"short labels: {lon} of {lab} seen as whole words, and a reader is named in code ({', '.join(rd.get('tables',[])[:2])} read by {', '.join(rd.get('files',[])[:3])})",confidence='medium')
+    elif s['probed']==0 and lab>=1 and lbf>=max(1,0.6*lab) and (lab<=2 or lbf>=3) and not lab_ok:
+        r.update(read_by_new_design=OFF,basis=f'short labels only: {lbf} of {lab} seen with the switch off, {lon} with it on',confidence='weak')
+    elif s.get('shared_on') and s['probed'] and s['shared_on']/s['probed']>=0.3 and rd.get('exists'):
+        yes('walk: its text was drawn, and every drawn piece is shared word for word with another variable. A reader is named in code ('+', '.join(rd.get('tables',[])[:2])+')',confidence='medium')
+    elif not rd.get('exists'): r.update(read_by_new_design='no',basis='no reader in code: '+rd.get('why',''))
     else:
-        r.update(read_by_new_design='no',basis=f'transcribed to code and not seen on any walked page, switch on ({N_ON} chart and tier runs) or off',unseen_sample=s.get('unseen_sample'))
+        r.update(read_by_new_design=RX,basis=('a resolver builds this key' if kind=='unit' else 'a reader exists in code ('+', '.join(rd.get('tables',[])[:2])+' used by '+', '.join(rd.get('files',[])[:3])+(', which names the field' if rd.get('names_the_field') else ', the field is not named there')+')')+f'. Not drawn in {WALK_NOTE}',unseen_sample=s.get('unseen_sample'))
+    if kind!='unit' and rd.get('exists'): r['code_reader']=dict(tables=rd.get('tables'),files=rd.get('files'),names_the_field=rd.get('names_the_field'))
     return r
+# ---------- axis of a registry variable (rulings B and D) ----------
+def axis_of(folder,files):
+    if folder=='POSITION': return 'GOD_POSITION',70
+    if folder=='TG_PATTERN': return 'TG_PAIRING',9
+    if folder=='FUNCTION_METRICS': return 'FAMILY',5
+    if folder=='CONDITION': return ('CONDITION',3) if files==3 else ('REMEDY',2) if files==2 else ('CONDITION + REMEDY',5)
+    return folder,{'STEM':10,'STEM_BAND':30,'ELEMENT':5,'GOD':10,'ELEMENT_GOD':50,'FAMILY':5,'ELEMENT_PAIR':25}.get(folder)
+def inner_summary(inner):
+    axes=[];forms=[];alts=[];parts=[]
+    for i in inner:
+        tag=f"{i['set']}×{i['n']}"+(f" ({i['per_variant_max']} a variant at most)" if i['per_variant_max']<i['n'] else '')
+        if i['role']=='form': forms.append(tag)
+        elif i['role']=='alternate': alts.append(tag)
+        elif i['role']=='part':
+            tf=[m for m in i['members'] if m in KG.SETS['TENSE']]
+            parts.append(f"{i['n']} parts ({', '.join(i['members'][:9])})"); 
+            if tf: forms.append(f"TENSE×{len(tf)} among the parts ({', '.join(tf)})")
+        else: axes.append(tag)
+    return dict(inner_axes=axes,forms=forms,alternates=alts,parts=parts)
 # ---------- registry variables ----------
 registry=[]
 for f in st['fields']:
     vid=f['id']; k=f['key']; ax=f['axis_folder']
-    rr=rea_names.get(k)
-    e=dict(id=vid,key=k,kind='registry',axis_folder=ax,axis_count=f['axis_files'],variant_files=f['files'],variants_with_text=f['with_text'],units=f['units'],labels=f['labels'],words=f['words'],empty_slots=f['empty_slots'],lines_per_variant=f['lines_per_variant'],value_kind=f['value_kind'],leaf_paths=f['leaf_paths'],sub_keys=[p for p,n in f['shape_top'][:10]],inner_dims=inner_dims(f['shape_top']),slots=f['slots'],station_path=f'by_axis/json/{ax}/*.json · candidates.{k}',by_variable_file=f'by_variable/json/{k}.json' if f['by_variable_file'] else None,code_mapped_files=f['code_mapped_files'],code_home=sorted(home.get(vid,[]))[:5],rea03=dict(listed=bool(rr),section=rr['sec'] if rr else None,line=rr['line'] if rr else None,axis_text=(rr['cells'][2][:80] if rr and len(rr['cells'])>2 else None),status=(re.sub(r'\*','',rr['cells'][-1])[:90] if rr else None)))
-    e['transcribed_to_code']=bool(f['code_mapped_files']>0 or home.get(vid)); e.update(verdict(vid,code_mapped=e['transcribed_to_code'],structural=(k in STRUCT)))
+    rr=rea_names.get(k); axis,axis_n=axis_of(ax,f['files'])
+    e=dict(id=vid,key=k,kind='registry',axis=axis,axis_count=axis_n,axis_folder=ax,folder_files=f['axis_files'],variant_files=f['files'],variants_with_text=f['with_text'],units=f['units'],labels=f['labels'],labels_in_chinese=f.get('cjk_labels',0),words=f['words'],empty_slots=f['empty_slots'],lines_per_variant=f['lines_per_variant'],value_kind=f['value_kind'],leaf_paths=f['leaf_paths'],inner=f['inner'],slots=f['slots'],station_path=f'by_axis/json/{ax}/*.json · candidates.{k}',by_variable_file=f'by_variable/json/{k}.json' if f['by_variable_file'] else None,code_mapped_files=f['code_mapped_files'],code_home=sorted(short(h) for h in home.get(vid,[]))[:5],rea03=dict(listed=bool(rr),section=rr['sec'] if rr else None,line=rr['line'] if rr else None,axis_text=(rr['cells'][2][:80] if rr and len(rr['cells'])>2 else None),status=(re.sub(r'\*','',rr['cells'][-1])[:90] if rr else None)))
+    e.update(inner_summary(f['inner']))
+    e['transcribed_to_code']=bool(f['code_mapped_files']>0 or home.get(vid))
+    e.update(verdict(vid,key=k,structural=(k in STRUCT),has_text=f['with_text']>0))
     if k in STRUCT: e['role']='key or taxonomy label: code reads it to pick or name other text'
     mr=reach_reg(vid)
-    if mr:
-        e['page_model_reach']=mr
-        if e['read_by_new_design']=='no' and mr['units']:
-            e['basis']+=('. A page model carries it ('+str(mr['reached'])+' of '+str(mr['units'])+' units), so it is carried and not printed' if mr['reached'] else '. No page model carries it (0 of '+str(mr['units'])+' units over 600 charts)')
-    subs={s.split('::')[1]:SEEN[s] for s in SEEN if s.startswith(vid+'::')}
-    if len(subs)>1: e['sub_key_seen']={kk:f"{v['on']}/{v['probed']}" for kk,v in subs.items() if v['probed']}
+    if mr: e['page_model_reach']=mr
+    subs={x.split('::')[1]:SEEN[x] for x in SEEN if x.startswith(vid+'::')}
+    if len(subs)>1: e['sub_key_seen']={kk:f"{v['deep']+v['first']}/{v['probed']}" for kk,v in subs.items() if v['probed']}
     registry.append(e)
-RESOLVERS=''.join(open(f,encoding='utf8').read() for f in glob.glob(APP+'src/components/reading/*Resolve.js')+glob.glob(APP+'src/components/dashboard/almanac/*Resolve.js')+glob.glob(APP+'src/engine/almanac/*.js')+glob.glob(APP+'src/engine/depth/*.js'))
 # ---------- templated ----------
 templated=[]
 for t in st['templated']:
@@ -147,50 +203,23 @@ for t in st['templated']:
     homes=set()
     for tp in t['templates']:
         if 'key_positions' in tp:
-            vid=f"{name}.units::{tp['name']}"; keyed=[]
-            fam=tp['name']
-            for pi,pos in enumerate(tp['key_positions']):
-                vals=[v.split(' ')[-1] if ' ' in v else v for v in pos['vals']]
-                c=cls_of(vals)
-                if set(vals)<= {'day','month','year','decade'} and name in ('tpl_almanac','tpl_chapters') and pi<=2 and 'land' not in fam and 'PUSH' not in fam and 'mark' not in fam and 'echo' not in fam: c='PERIOD'
-                if name=='tpl_year':
-                    if 'react' in fam and c is None and pos['n']>=9: c='YEAR_REACTION'
-                    if fam.endswith('hex') and c=='NUMBER': c='HEXAGRAM' if pos['n']>6 else 'LINE'
-                    if 'hexname' in fam: c='HEXAGRAM'
-                    if 'world' in fam and c is None and pos['n']>=6: c='WORLD_PART'
-                    if 'meet' in fam and c is None: c='MEET_KIND'
-                    if 'turn' in fam and c=='EVENT_KIND': c='TURN_KIND'
-                if name=='tpl_depth':
-                    if fam.startswith('SEASON') and c in ('STEM','GOD',None) and pos['n']==10: c='STEM'
-                    if fam.startswith('STRUCTURE') and pi==0: c='STRUCTURE (or its family)'
-                    if fam.startswith('TG_PATTERN'): c='TG_PATTERN'
-                    if 'bond' in fam and c is None and pos['n']>=6: c='GATE_SET'
-                    if 'season_job' in fam and c is None: c='SEASON_JOB'
-                if name=='tpl_stars' and pi==0 and pos['n']>=18: c='STAR'
-                if pos['n']>1: keyed.append(f"{c or 'KEY'}×{pos['n']}")
-            x=dict(name=tp['name'],units=tp['units'],words=tp['words'],slots=tp['slots'],keyed_by=keyed,key_positions=[dict(n=p['n'],vals=p['vals'][:8]) for p in tp['key_positions']],example_key=tp['example_key'])
-            homes|=home.get(f'{name}.units',set())
+            vid=f"{name}.units::{tp['name']}"; g=tp['grammar']
+            x=dict(name=tp['name'],units=tp['units'],words=tp['words'],slots=tp['slots'],keyed_by=[f"{c['set']}×{c['n']}" for c in g if c['role'].startswith('axis')],forms=[f"{c['set']}×{c['n']}" for c in g if c['role']=='form'],alternates=[f"{c['set']}×{c['n']}" for c in g if c['role']=='alternate'],other_key_tokens=[f"{c['set']}×{c['n']} ({', '.join(c['members'][:6])})" for c in g if c['role'] in ('part','gate, not an axis')],grammar=g,unplaced_tokens=tp.get('unplaced_tokens') or {},example_key=tp['example_key'])
+            homes|={short(h) for h in home.get(f'{name}.units',set())}
+            x.update(verdict(vid,kind='unit',resolver_tail=tp['name'].split(' · ')[-1].split('.')[-1]))
+            if tp['name'].startswith('PUSH') and x['read_by_new_design']!='yes': x.update(read_by_new_design='no',basis='push notification copy: read by the push worker (tools/build-push-copy.mjs), not by a page')
+            mr=reach_fam(name,tp['name'])
         else:
-            vid=f"{name}.{tp['name']}"
-            x=dict(name=tp['name'],strings=tp['strings'],words=tp['words'],slots=tp['slots'],value_kind=tp['value_kind'],first_level_keys=tp['first_level'],first_level_n=tp['first_level_n'],keyed_by=([f"{cls_of(tp['first_level']) or 'KEY'}×{tp['first_level_n']}"] if tp['first_level'] else []))
-            homes|=home.get(vid,set())
-        x.update(verdict(vid,code_mapped=True))
-        mr=reach_fam(name,tp['name']) if 'key_positions' in tp else reach_reg(f"{name}.{tp['name']}")
-        if mr:
-            x['page_model_reach']=mr
-            if x['read_by_new_design']=='no' and mr['reached']>0 and 'key_positions' in tp and not tp['name'].startswith('PUSH'):
-                x['read_by_new_design']='not-seen-in-walk'; x['basis']=f"a resolver selects these units ({mr['reached']} of {mr['units']} reached a page model over 600 charts in the audit). The walk met no chart or day that calls them"
-            elif x['read_by_new_design']=='no' and mr['units']:
-                x['basis']+=('. A page model carries it ('+str(mr['reached'])+' of '+str(mr['units'])+')' if mr['reached'] else '. No page model carries it (0 of '+str(mr['units'])+' over 600 charts)')
-        if x['read_by_new_design']=='no' and 'key_positions' in tp and not (mr and mr['units']) and not tp['name'].startswith('PUSH'):
-            tail=tp['name'].split(' · ')[-1].split('.')[-1]
-            if re.search(r"[·'`.\s{]"+re.escape(tail)+r"[.`'$]",RESOLVERS):
-                x['read_by_new_design']='not-seen-in-walk'; x['basis']='a resolver builds this key (found in the resolver source). The walk met no chart or day that calls it'
-        if tp['name'].startswith('PUSH') and x['read_by_new_design']=='no': x['basis']='push notification copy: read by the push worker (tools/build-push-copy.mjs), not by a page'
+            vid=f"{name}.{tp['name']}"; c=KG.strict_class(tp['first_level']) if tp['first_level'] and tp['first_level_n']==len(tp['first_level']) else None
+            x=dict(name=tp['name'],strings=tp['strings'],words=tp['words'],slots=tp['slots'],value_kind=tp['value_kind'],first_level_keys=tp['first_level'],first_level_n=tp['first_level_n'],keyed_by=([f"{c}×{tp['first_level_n']}"] if c else ([f"{tp['first_level_n']} named keys"] if tp['first_level'] else [])))
+            homes|={short(h) for h in home.get(vid,set())}
+            x.update(verdict(vid,key=tp['name'],kind='template',has_text=tp['strings']>0))
+            mr=reach_reg(vid)
+        if mr: x['page_model_reach']=mr
         e['templates'].append(x)
     e['code_home']=sorted(homes)[:6]
     vs=[x['read_by_new_design'] for x in e['templates']]
-    e['read_by_new_design']=('yes' if 'yes' in vs and all(v in('yes','not-seen-in-walk') for v in vs) else 'partly' if 'yes' in vs else 'only-with-the-switch-off' if 'only-with-the-switch-off' in vs else 'no' if vs else 'no (the file holds retired content only)')
+    e['read_by_new_design']=('yes' if vs and all(v=='yes' for v in vs) else 'partly' if 'yes' in vs else RX if RX in vs else OFF if OFF in vs else 'no' if vs else 'no (the file holds retired content only)')
     e['families_read']=f"{vs.count('yes')}/{len(vs)}"
     templated.append(e)
 # ---------- outside the station ----------
@@ -262,6 +291,10 @@ for dp,dn,fn in os.walk(APP+'src'):
 code_built.sort(key=lambda x:-x['sentence_literals'])
 CODE_TEXT_CLASSES=[
  dict(id='resolver_fallback_drafts',what='a draft sentence built in a resolver where a station unit is absent (the second argument of unit(key, draft))',files=['src/components/reading/depthResolve.js','src/components/reading/chaptersResolve.js','src/components/reading/domainsResolve.js','src/components/dashboard/almanac/almanacResolve.js','src/components/dashboard/almanac/yearResolve.js'],axis='the same keys as the unit it stands in for',station_file=None),
+ dict(id='words_sheet',what='the words sheet of the Reading tab ("The words on this page"): Core, the condition, Grow, Release, Seat, Gate, Decade, Star. Eight entries, one of them by CONDITION (it prints CONDITION.defline and, for Balanced, fold_verdict)',files=['src/components/journey/journeyData.js:260 to 283 (buildGlossary)','src/components/journey/JourneyStage.jsx:146 to 151'],axis='8 entries, 1 by CONDITION ×3',count=8,station_file=None,flag='NOT_IN_STATION',added='after the buddy check (QA N3)'),
+ dict(id='gloss',what='GLOSS: a short gloss of each god that reading lines print',files=['src/components/reading/depthResolve.js:43 · GLOSS'],axis='GOD ×10',count=10,station_file=None,flag='NOT_IN_STATION',added='after the buddy check (QA N3)'),
+ dict(id='stage_en',what='STAGE_EN: the English word of each life stage, printed in the facts of the day measures',files=['src/engine/dayMetrics.js:60 · STAGE_EN'],axis='LIFE_STAGE ×12',count=12,station_file=None,flag='NOT_IN_STATION',added='after the buddy check (QA N3)'),
+ dict(id='routes_with_no_door',what='the routes app-selfreport, app-manual and app-draw still open with the switch on. The Guidance hub has no door to them',files=['src/App.jsx'],axis='none',station_file=None,added='after the buddy check (QA N3)'),
  dict(id='codex_entries',what='the Codex: 8 entries, each with title, hanzi, tier and body',files=['src/components/dashboard/CodexScreen.jsx · ENTRIES'],axis='CODEX_ENTRY ×8 (no archetype axis: fixed teaching text, the Five Elements entry lists 5 elements)',count=8,station_file=None),
  dict(id='measure_facts_day',what='the facts behind each day measure (Advisor door)',files=['src/engine/dayMetrics.js'],axis='DAY_MEASURE ×5, sentence frames filled from the day and the chart',count='142 distinct sentences over 2,000 days (audit M5, not recounted)',station_file=None),
  dict(id='measure_facts_pair',what='the facts behind each pair measure',files=['src/engine/compatMetrics.js'],axis='PAIR_MEASURE ×7',count='53 distinct sentences over 1,797 pairs (audit M5, not recounted)',station_file=None),
@@ -274,7 +307,7 @@ CODE_TEXT_CLASSES=[
 ]
 tot=lambda xs,k: sum(x.get(k) or 0 for x in xs)
 vc=collections.Counter(e['read_by_new_design'] for e in registry); tc=collections.Counter(x['read_by_new_design'] for e in templated for x in e['templates'])
-variables=dict(generated='2026-12-04',method='scripts/inv_station.py (walk), codemap.mjs (the transcription checker’s own field map), map_content.mjs (text match between src/content and the station), textwalk.mjs + probe_walk.py (what the running build drew, design switch on and off), build_outputs.py',
+variables=dict(generated='2026-12-04',revised='after the buddy check of 2026-12-04',read_values=dict(yes='drawn by the new design in a walk',no='no reader in any switch-on code path, or the field holds no text',reader_exists_not_drawn='a reader exists in a switch-on code path and no walk drew it',**{'only-with-the-switch-off':'drawn or readable only where the design switch is off'}),method='scripts/inv_station.py (walk), codemap.mjs (the transcription checker’s own field map), map_content.mjs (text match between src/content and the station), textwalk.mjs + probe_walk.py (what the running build drew, design switch on and off), build_outputs.py',
  walk_runs=RUNS,
  totals=dict(station_json_files=sum(a['files_json'] for a in st['axes'].values()),registry_variables=len(registry),distinct_registry_keys=st['by_variable']['distinct_station_keys'],by_variable_files=st['by_variable']['files'],templated_files=len(templated),templated_templates=sum(len(e['templates']) for e in templated),registry_units=tot(registry,'units'),registry_labels=tot(registry,'labels'),registry_words=tot(registry,'words'),templated_units=tot(templated,'units'),templated_labels=tot(templated,'labels'),templated_words=tot(templated,'words'),registry_read=dict(vc),templated_templates_read=dict(tc),outside_station_tables=len(outside)),
  registry=registry,templated=templated,outside_station=outside,code_built_text=dict(classes=CODE_TEXT_CLASSES,files_by_sentence_literals=code_built[:30]),

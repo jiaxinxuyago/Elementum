@@ -72,6 +72,19 @@ class Index:
             rx, ref = self.tpl[t]
             if rx.match(k): out.append(ref)
         return out
+    def build_short(self):
+        self.short = collections.defaultdict(list)
+        for k, refs in self.exact.items():
+            w = words(k)
+            if 2 <= len(w) <= 9 and len(k) >= 12: self.short[(w[0], w[1])].append((k, refs))
+    def contained(self, text):
+        """station lines of two to nine words that sit whole inside a longer block"""
+        if not hasattr(self, 'short'): self.build_short()
+        kt = K(text); w = words(text); out = []
+        for i in range(len(w) - 1):
+            for k, refs in self.short.get((w[i], w[i + 1]), ()):
+                if k in kt and len(k) < len(kt): out.extend(r for r in refs if r[0] == 'st')
+        return out
     def match(self, text):
         """returns (refs, matched sentences, total sentences)"""
         refs = self.match_unit(text)
