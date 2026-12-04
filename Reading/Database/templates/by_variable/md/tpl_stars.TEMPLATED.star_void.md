@@ -36,7 +36,7 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `help` | written |   | `TEMPLATED tpl_stars · star_void.help` | You get a lighter share of this gift, because the Empty Seat stands beside it. |
+| `help` | written |   | `TEMPLATED tpl_stars · star_void.help` | You get a lighter share of this gift, beside the Empty Seat. |
 | `help` | written | `lived` | `TEMPLATED tpl_stars · star_void.help.lived` | This gift ran lighter for you in those years, with the Empty Seat beside it. |
-| `test` | written |   | `TEMPLATED tpl_stars · star_void.test` | This cost weighs less on you than it reads, since the Empty Seat shares its place. |
+| `test` | written |   | `TEMPLATED tpl_stars · star_void.test` | You carry this cost more lightly, alongside the Empty Seat. |
 | `test` | written | `lived` | `TEMPLATED tpl_stars · star_void.test.lived` | You carried this cost more lightly then, with the Empty Seat alongside it. |

@@ -66,7 +66,7 @@
       "lines": [
         {
           "key": "TEMPLATED tpl_stars · star_void.help",
-          "text": "You get a lighter share of this gift, because the Empty Seat stands beside it."
+          "text": "You get a lighter share of this gift, beside the Empty Seat."
         },
         {
           "key": "TEMPLATED tpl_stars · star_void.help.lived",
@@ -81,7 +81,7 @@
       "lines": [
         {
           "key": "TEMPLATED tpl_stars · star_void.test",
-          "text": "This cost weighs less on you than it reads, since the Empty Seat shares its place."
+          "text": "You carry this cost more lightly, alongside the Empty Seat."
         },
         {
           "key": "TEMPLATED tpl_stars · star_void.test.lived",

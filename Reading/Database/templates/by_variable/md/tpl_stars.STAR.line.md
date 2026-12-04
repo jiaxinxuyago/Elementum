@@ -36,40 +36,40 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `tianyi` | written |   | `STAR tianyi · line` | Help from people of standing reaches you before you have proved yourself. |
+| `tianyi` | written |   | `STAR tianyi · line` | You win the backing of people of standing before you have proved yourself. |
 | `tianyi` | written | `arriving` | `STAR tianyi · line.arriving` | You ask people of standing for help, plainly and without fuss. |
-| `wenchang` | written |   | `STAR wenchang · line` | You have a quick, lettered mind that works best in words. |
+| `wenchang` | written |   | `STAR wenchang · line` | Sharp with words, you think fastest on paper. |
 | `wenchang` | written | `arriving` | `STAR wenchang · line.arriving` | You read, write and argue with a sharper command of language. |
-| `tiande` | written |   | `STAR tiande · line` | Trouble reaches you, and passes over lightly. |
+| `tiande` | written |   | `STAR tiande · line` | Whatever the trouble, you come through with less harm than you braced for. |
 | `tiande` | written | `arriving` | `STAR tiande · line.arriving` | You take the hard turns lightly and recover fast. |
-| `yuede` | written |   | `STAR yuede · line` | You make something useful out of a bad turn, quietly. |
+| `yuede` | written |   | `STAR yuede · line` | Quietly, you make something useful out of a bad turn. |
 | `yuede` | written | `arriving` | `STAR yuede · line.arriving` | You mend what breaks and keep the gain. |
 | `lu` | written |   | `STAR lu · line` | You earn your living from a skill that is yours. |
 | `lu` | written | `arriving` | `STAR lu · line.arriving` | You rely on your own skill and add to it with every task. |
-| `jinyu` | written |   | `STAR jinyu · line` | You carry good taste and a gentle, easy manner. |
-| `jinyu` | written | `arriving` | `STAR jinyu · line.arriving` | You grow more polished, with a surer eye and an easier manner. |
-| `jiangxing` | written |   | `STAR jiangxing · line` | People rally to your lead and stay. |
-| `jiangxing` | written | `arriving` | `STAR jiangxing · line.arriving` | You take the lead, and a group forms behind you. |
-| `hongluan` | written |   | `STAR hongluan · line` | You draw romance and feel attraction strongly. |
+| `jinyu` | written |   | `STAR jinyu · line` | Gentle in manner, you carry good taste with ease. |
+| `jinyu` | written | `arriving` | `STAR jinyu · line.arriving` | Surer of eye and easier in manner, you grow more polished. |
+| `jiangxing` | written |   | `STAR jiangxing · line` | A natural lead, you hold a group together once it forms. |
+| `jiangxing` | written | `arriving` | `STAR jiangxing · line.arriving` | You take the lead and set the direction for a group. |
+| `hongluan` | written |   | `STAR hongluan · line` | You give your heart to one person and keep much of it unsaid. |
 | `hongluan` | written | `arriving` | `STAR hongluan · line.arriving` | You love one person warmly and say less than you feel. |
-| `tianxi` | written |   | `STAR tianxi · line` | A gift for marking occasions, with good news that finds you. |
-| `tianxi` | written | `arriving` | `STAR tianxi · line.arriving` | You mark every piece of good news and gather people for it. |
+| `tianxi` | written |   | `STAR tianxi · line` | You have a gift for occasions and are quick to share good news. |
+| `tianxi` | written | `arriving` | `STAR tianxi · line.arriving` | For every piece of good news, you gather people to mark it. |
 | `huagai` | written |   | `STAR huagai · line` | You have a deep inner life that feeds art, faith and quiet work. |
-| `huagai` | written | `arriving` | `STAR huagai · line.arriving` | You turn your attention inward, to art and solitary thought. |
-| `yima` | written |   | `STAR yima · line` | You carry a restless gift for new ground and movement. |
+| `huagai` | written | `arriving` | `STAR huagai · line.arriving` | Turned inward, you give your attention to art and solitary thought. |
+| `yima` | written |   | `STAR yima · line` | Drawn to new ground, you move more readily than most. |
 | `yima` | written | `arriving` | `STAR yima · line.arriving` | You move toward new ground and settle a little less. |
-| `taohua` | written |   | `STAR taohua · line` | You draw people in with an easy, warm charm. |
+| `taohua` | written |   | `STAR taohua · line` | Easy and warm, you draw people in without trying. |
 | `taohua` | written | `arriving` | `STAR taohua · line.arriving` | You charm people without trying, and you choose whose notice to answer. |
 | `yangren` | written |   | `STAR yangren · line` | You guard what is yours and refuse to bend. |
 | `yangren` | written | `arriving` | `STAR yangren · line.arriving` | You harden your will around the things you protect. |
 | `jiesha` | written |   | `STAR jiesha · line` | You take the chance before anyone else has decided. |
 | `jiesha` | written | `arriving` | `STAR jiesha · line.arriving` | You are quick to take each chance that passes. |
 | `wangshen` | written |   | `STAR wangshen · line` | You think several moves further than you show. |
-| `wangshen` | written | `arriving` | `STAR wangshen · line.arriving` | You plan further and keep the plan behind a calm face. |
-| `guchen` | written |   | `STAR guchen · line` | You keep an observer's eye and need quiet even inside closeness. |
-| `guchen` | written | `arriving` | `STAR guchen · line.arriving` | You watch more than you join, and you need your quiet. |
-| `guasu` | written |   | `STAR guasu · line` | Long seasons in your own company leave you steady and self-possessed. |
+| `wangshen` | written | `arriving` | `STAR wangshen · line.arriving` | Behind a calm face, you plan further than you show. |
+| `guchen` | written |   | `STAR guchen · line` | Watchful even inside closeness, you need your quiet. |
+| `guchen` | written | `arriving` | `STAR guchen · line.arriving` | More watcher than joiner, you keep a quiet space around you. |
+| `guasu` | written |   | `STAR guasu · line` | You grow steady and self-possessed through long seasons in your own company. |
 | `guasu` | written | `arriving` | `STAR guasu · line.arriving` | You keep long quiet spells and get a firmer hold on yourself. |
 | `kuigang` | written |   | `STAR kuigang · line` | You decide fast and all the way, with no middle ground. |
-| `kongwang` | written |   | `STAR kongwang · line` | What you push for here arrives late, or lighter than you hope. |
-| `kongwang` | written | `arriving` | `STAR kongwang · line.arriving` | You work beside an empty seat, and gains and hardships both land lighter. |
+| `kongwang` | written |   | `STAR kongwang · line` | You wait longer for what you work for and carry hardship more lightly. |
+| `kongwang` | written | `arriving` | `STAR kongwang · line.arriving` | You work beside an empty seat and take gains and hardships more lightly. |

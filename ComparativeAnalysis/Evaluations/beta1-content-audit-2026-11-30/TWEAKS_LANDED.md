@@ -297,6 +297,48 @@ Not verified: no re-score yet and no independent reading of the landed pages; th
 
 Reverse by: restore a unit from `__ore.retired` (search "Beta 1 content audit, ruling"), remove the two `.lived` keys, then rerun the generator and the twins. The resolver falls back to the present note when a `.lived` key is missing.
 
+## Stars corrective batch
+
+Landed 2026-12-04 by a landing session, under the owner's rulings of 2026-12-01 (option A on every Stars audit ruling; `RULINGS.md`). This is the corrective batch written after the Stars re-score (`stars/rescore/REPORT.md`, four sealed auditors, 120 pages), not a TWEAK set. The rows are not listed here: `stars/rescore/batch.json` holds the 169 rows (id, rule, finding, key, old, new, note) and `stars/rescore/batch-landed.json` the set exactly as it stands in the station.
+
+| | Rows |
+|---|---|
+| `rescore/batch.json`, landed | 169 of 169 |
+| `rescore/batch.json`, dropped | 0 |
+| Units replaced in the station | 169 of 287 (no new keys) |
+
+Rows per rule (a row often carries several, so the counts overlap):
+
+| Rule | What it holds | Rows |
+|---|---|---|
+| 1 | the joint ", and you" | 97 |
+| 2 | year units carry no time opener | 17 |
+| 3 | no forecasts in decade and year units and chips | 29 |
+| 4 | a span phrase is true at both ends of its gate | 48 |
+| 5 | no past pattern that reports an event or another person | 14 |
+| 6 | gate chips | 5 |
+| 7 | the Empty Seat notes (no reason clause, size not time) | 4 |
+| 8 | a filed TWEAK or MINOR | 55 |
+
+Measures, before and after (from `stars/rescore/REPORT.md` section 3 and `batch-measures.json`):
+- ", and you" in the station's sentences: 28.2% to 13.2%. Across the 120 assembled pages: 33.4% to 10.9% (pages above 25%: 106 to 0).
+- "You" openers across the pages: 39.5% to 45.2% (19 pages above 50%, 2 before). To check on the next re-score.
+- Pages where one opener leads more than a third: 6 to 1. Year units with a time opener: 17 to 0.
+
+How: `stars/rescore/batch_land.py --write` (adapted from `stars/batch_land.py`) asserted that every row's old text was the live text at its key, replaced each unit in place (the file's indent and key order kept; a re-dump reproduced the station byte for byte before the change), moved every old text to `candidates.__ore.retired` with `replaced_by` "Beta 1 content audit, re-score corrective, rule <n> (<row id>)", and added one `$provenance` row. Then `build-stars-content.mjs` and `build-template-twins.mjs`.
+
+The gate (`Prompts/out/handoff/2026-11-29-stars-humanized/gate.mjs`) now also holds what this batch establishes: a year unit carries none of the time openers "That year", "In a year it visits", "In a year like this", "During that time", "Over those months" (RS-2); within one unit at most one sentence holds ", and you" (RS-1); "late thirties" fails in a Day Gate reading and "fifties" in an Hour Gate reading (RS-4); "because" and "since" fail in `star_void.*` (RS-7). The new rules run on every Stars unit, with or without `--all`. No rule was loosened. On the texts as they stood before the batch (`rescore/live-units.json`) the updated gate reports 66 problems (RS-1 37, RS-2 17, RS-4 10, RS-7 2); the old gate passed them.
+
+Gates, all run with the landed set in place: Stars gate `--all` PASS, 287 units (`rescore/batch-landed-units.json`, the station in the gate's shape). `export-reading-templates.mjs --check` in sync. `voice-audit.mjs` clean. `npm run check` exit 0. `qa-reading-coverage.mjs --n 1200` PASS, 0 failing lines. `npm run build` exit 0. `qa-depth-golden.mjs` pins no Stars text, so no expectation changed.
+
+Second re-score pages: `stars/rescore2/` (`pages.json`, `pages/`, `groups/` from `pages.mjs --surface stars` and `rescore2/build.mjs`, a copy of `rescore/build.mjs`; `RESCORE_NOTE.md` copied unchanged; `audit/` empty). All 287 units appear on the 121 pages, each equal to the station, and no retired text is on a page.
+
+Left out (from REPORT section 3): owner-approved lines whose fix falls under no ruling (`jinyu · reading.year.lived`, `lu · reading.day.now`, `hongluan · reading.day.now`, `wenchang · reading.hour.now`, `hongluan · reading.month.lived`, `yima · arriving.decade.coming`, RD-029 on three units). REPORT section 4 (C1 to C8) needs a ruling or the engine and is not touched.
+
+Not verified: no second re-score yet and no independent reading of the landed pages; no screen was opened in a browser (no `.jsx` file or resolver was edited).
+
+Reverse by: restore a unit from `__ore.retired` (search "re-score corrective"), then rerun `build-stars-content.mjs` and the twins; revert the gate commit.
+
 ## Life Chapters batch
 
 Landed 2026-12-03 by the coordinator's landing session, under the owner's rulings of 2026-12-01 (CS-ALL A: P-1 to P-4, LC-1 to LC-6; `RULINGS.md`) after the audit closed on 2026-12-03. This is the rewrite batch for the MAJOR and MINOR findings, not a TWEAK set. The rows are not listed here: `life-chapters/batch.json` holds the writer's 313 rows on existing keys, `life-chapters/batch-new-keys.json` the 70 new lines, `life-chapters/batch-coordinator-rows.json` the 2 lines changed at landing, and `life-chapters/batch-landed.json` the set exactly as it stands in the station (383 rows, each with old, new and note). `life-chapters/BATCH_REPORT.md` is the writer's report. Every row is in `TEMPLATED/tpl_chapters.json`: the year landings named `TEMPLATED tpl_almanac · land.year.*` are stored there too.

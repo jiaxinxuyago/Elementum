@@ -1,3 +1,8 @@
+// The Stars re-score corrective batch (owner A on every Stars ruling, 2026-12-01; ComparativeAnalysis/Evaluations/
+// beta1-content-audit-2026-11-30/stars/rescore/REPORT.md, rules 1, 2, 4 and 7) adds: a year unit carries none of the time openers
+// "That year", "In a year it visits", "In a year like this", "During that time", "Over those months" (rule 2); within one unit at
+// most one sentence holds ", and you" (rule 1); "late thirties" fails in a Day Gate reading and "fifties" in an Hour Gate reading
+// (rule 4); no reason clause ("because", "since") in an Empty Seat note (rule 7).
 // The Beta 1 content audit (owner CS-ALL A, 2026-12-01; rules as listed in
 // ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/BATCH_REPORT.md part 4) adds: ST-2 (no "later years",
 // "working years" or "working life", and they no longer name a gate; no "your twenties" alone in a Month reading), P-2 (the reader
@@ -110,6 +115,12 @@ function starChecks({ key, kind, text: t }, F) {
     if (/^reading\.day\.(now|lived)$/.test(tail) && (m = t.match(/\b(partner|partnership|couples?)\b/i))) F(`P-1 "${m[0]}" in a now or lived Day reading`);
     if (id === 'hongluan' && tail !== 'line' && (m = t.match(/\b(admirers?|attention|who gets close|who comes near)\b/i))) F(`ST-1 "${m[0]}"`);
     if (/star_void/.test(key) && (m = t.match(/\b(late|later|early)\b/i))) F(`ST-3 time word "${m[0]}": the note speaks of size, not time`);
+    // re-score corrective batch (2026-12-04), rules 1, 2, 4 and 7
+    if (tail === 'arriving.year' && (m = t.match(/\b(that year|in a year it visits|in a year like this|during that time|over those months)\b/i))) F(`RS-2 time opener "${m[0]}" in a year unit`);
+    { const n = sents(t).filter((x) => /, and you\b/.test(x)).length; if (n > 1) F(`RS-1 ", and you" in ${n} sentences of one unit (max 1)`); }
+    if (/^reading\.day\./.test(tail) && (m = t.match(/\blate thirties\b/i))) F(`RS-4 "${m[0]}" in a Day Gate reading; the gate opens in the mid-thirties`);
+    if (/^reading\.hour\./.test(tail) && (m = t.match(/\bfifties\b/i))) F(`RS-4 "${m[0]}" in an Hour Gate reading; the gate opens in the late forties and has no upper end`);
+    if (/star_void/.test(key) && (m = t.match(/\b(because|since)\b/i))) F(`RS-7 reason clause "${m[0]}" in an Empty Seat note`);
   }
   const m = tail.match(/^reading\.(year|month|day|hour)\.(lived|now|coming)$/);
   if (m) {
