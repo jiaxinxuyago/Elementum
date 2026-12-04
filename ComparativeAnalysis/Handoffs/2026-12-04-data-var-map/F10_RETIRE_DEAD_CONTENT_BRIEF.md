@@ -57,9 +57,9 @@ Step 7. Bring the map's counts in step. Retiring units changes what `Reading/Dat
 
 - lower `written_unreachable` by the number of lines retired, and take the key out when it reaches 0 (on `tpl_depth · STRUCTURE · status` it goes from 30 to 19),
 - lower `station_units` by the same number where the variable has that key,
-- add one sentence to the end of `notes`: `<n> lines retired to __ore on <date> (ruling Q7, backlog F10).`
+- add one sentence to the end of `notes`: `<n> lines retired to __ore on <date> (ruling Q7, backlog F10).` Where n is 1 the sentence reads `1 line retired to __ore on <date> (ruling Q7, backlog F10).`
 
-Keep the key order and the two-space layout: the file reads back unchanged through `JSON.stringify(doc, null, 2) + "\n"`. Leave four variables as they are, because the loader refuses the plain edit and the map tool then exits 1: `tpl_almanac · ENERGY · year` and `tpl_depth · TEMPLATED · year_bond` (a dormant variable must have `written` equal to `units`), `tpl_year · animal` and `tpl_year · lived.animal` (every sign must stay whole). They go to the owner of the map (section 6). Then run the last four commands of step 6 again, in the same order, and the recount again. It then names those 4 variables and 9 retired sets with no obsolete row, 7 of which were there before. The map tool writes 7 more files that belong to the change: `variables.json` and `_generated.json` in `Reading/Database/datamap/`, `Reading/Database/REA_03_generation_schema.xlsx`, three documents in `Reading/Documents/` (`REA_01`, `REA_03`, `REA_03A`) and `Elementum_App/src/components/dev/dataVarMap.generated.json`.
+Keep the key order and the two-space layout: the file reads back unchanged through `JSON.stringify(doc, null, 2) + "\n"`. Leave four variables as they are, because the loader refuses the plain edit and the map tool then exits 1: `tpl_almanac · ENERGY · year` and `tpl_depth · TEMPLATED · year_bond` (a dormant variable must have `written` equal to `units`), `tpl_year · animal` and `tpl_year · lived.animal` (every sign must stay whole). They go to the owner of the map (section 6). Then run the last four commands of step 6 again, in the same order, and the recount again. It then names those 4 variables and 9 retired sets with no obsolete row, 7 of which were there before. 7 more files belong to the change. One is `variables.json`, which you edit by hand. The map tool writes the other six: `_generated.json` in `Reading/Database/datamap/`, `Reading/Database/REA_03_generation_schema.xlsx`, three documents in `Reading/Documents/` (`REA_01`, `REA_03`, `REA_03A`) and `Elementum_App/src/components/dev/dataVarMap.generated.json`.
 
 Step 8. Run `npm run check`, from `Elementum_App`. It starts with eslint and then runs 29 node steps.
 
@@ -140,7 +140,7 @@ The map lives in `Reading/Database/datamap/`. Step 7 brings 29 variables in step
 The proof of every unit of class A is a rule in code, cited in its row. Two runs stand beside the rules.
 
 - The before and after run. 76,200 charts, births 1900 to 2026 (every year the app offers), one day and 24 hours a month, both genders, one birth in twelve with no hour, through every resolver, with 2026-12-04 as today. Before and after the retirement on the scratch copy it drew the same 1,644 unit keys the same number of times, read the same 1,177 year keys, and gave the same hash of every string on all 13 page models. The 18 held star lines were drawn 6,956 times, written.
-- What that run cannot see. A chart it does not hold: the line of class E is reached by 10 charts in 413,101, and the first run of this brief (51,000 charts, births 1940 to 2024) missed the star lines of class D because of its years. A day other than 2026-12-04 as today. And the count of keys does not see the 137 lines of step 5 at all, because they are not keyed units.
+- What that run cannot see. A chart it does not hold: the line of class E is reached by 10 charts in 413,101, and the first run of this brief (51,000 charts, births 1940 to 2024) missed the star lines of class D because of its years. A day other than 2026-12-04 as today. A lead that falls on one day of a year: each chart reads the Almanac on one day, so a birthday that starts a decade is seldom met, and the two lines of the decade mark rest on the rule in code and on the 255,855 such birthdays the buddy check ran. And the count of keys does not see the 137 lines of step 5 at all, because they are not keyed units.
 - Step 5 rests on the code search: no file under `src` reads `carry.catalyst` or `carry.friction`, and the only reader of a carry cell takes six other states (`components/journey/journeyData.js:619` to 628). The hash of the page strings is the second witness. The buddy check showed that it moves when a carry line a reader sees is dropped.
 
 Not confirmed:
@@ -162,3 +162,9 @@ The buddy check is `work/11/CHECK.md`. What changed in this brief and in the lis
 - Step 7 is new: the recount and the edit of 29 variables of `variables.json`, with the four the loader does not let a session edit. Section 6 is cut down to what is left for the owner of the map.
 - Step 8: `npm run check` starts with eslint, it passes, and the node steps are 29.
 - Smaller: the time of the key check is one statement in both files. The line on the push worker says what it does for `mark.decade`.
+
+After the second check (`work/11/RECHECK.md`), the same day:
+
+- Step 7: the sentence added to `notes` reads "1 line retired" where one line is retired.
+- The list: the 162 rows whose proof cited the first run of 51,000 charts now cite the run of 76,200 charts (births 1900 to 2026) beside it. Each was checked against that run: 145 keys are drawn 0 times, and the 17 lines of the Almanac copy are proven by the before and after run. The two rows of the decade mark say what a run cannot show for them.
+- Step 7 says that `variables.json` is edited by hand and that the map tool writes the other six files. Section 7 names one more thing the run cannot see.
