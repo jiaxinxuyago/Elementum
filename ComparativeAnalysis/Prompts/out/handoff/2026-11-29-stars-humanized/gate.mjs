@@ -1,3 +1,6 @@
+// The Stars final corrective pass (owner A on every Stars ruling, 2026-12-01; ComparativeAnalysis/Evaluations/
+// beta1-content-audit-2026-11-30/stars/rescore3/batch_src.py, item 2) adds, with --all: at most three year units (arriving.year)
+// contain "than usual".
 // The Stars re-score corrective batch (owner A on every Stars ruling, 2026-12-01; ComparativeAnalysis/Evaluations/
 // beta1-content-audit-2026-11-30/stars/rescore/REPORT.md, rules 1, 2, 4 and 7) adds: a year unit carries none of the time openers
 // "That year", "In a year it visits", "In a year like this", "During that time", "Over those months" (rule 2); within one unit at
@@ -172,6 +175,9 @@ if (ALL) { const groups = {};
     for (const [o, v] of Object.entries(by)) if (v.length > lim) fails.push(`P-4 ${tl}: "${o}" opens ${v.length} of ${list.length} (max ${lim}): ${v.slice(0, 4).join(', ')}…`);
     if (tl === 'arriving.year' && Object.keys(by).length < 4) fails.push(`P-4 arriving.year: ${Object.keys(by).length} openers among the year units (four or more)`);
     if (/\.lived$/.test(tl)) { const ys = list.filter((u) => /^You still\b/.test(sents(u.text).pop() || '')); if (ys.length > lim) fails.push(`P-4 ${tl}: "You still" closes ${ys.length} of ${list.length} (max ${lim})`); } } }
+// Final pass item 2 (owner 2026-12-01), on the whole corpus (--all): at most three year units contain "than usual"
+if (ALL) { const yu = units.filter((u) => /^STAR [a-z]+ · arriving\.year$/.test(u.key) && /\bthan usual\b/i.test(u.text)).map((u) => u.key);
+  if (yu.length > 3) fails.push(`FP-2 arriving.year: "than usual" in ${yu.length} year units (max 3): ${yu.slice(0, 4).join(', ')}…`); }
 // no five-word run shared by two units of one page, or by a chapter unit and its seat's domain units
 const runs = (t) => { const ws = (t || '').toLowerCase().match(/[a-z']+/g) || []; const r = new Set(); for (let i = 0; i + 5 <= ws.length; i++) { const x = ws.slice(i, i + 5).join(' '); if (!/\b(teens|twenties|thirties|forties|fifties|sixteen)\b/.test(x)) r.add(x); } return r; };
 const byPage = {}; for (const u of units) (byPage[u.page] ||= []).push(u);

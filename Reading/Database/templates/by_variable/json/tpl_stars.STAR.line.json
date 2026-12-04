@@ -140,7 +140,7 @@
       "lines": [
         {
           "key": "STAR lu · line",
-          "text": "You earn your living from a skill that is yours."
+          "text": "You make your way with a skill that is yours."
         },
         {
           "key": "STAR lu · line.arriving",
@@ -290,7 +290,7 @@
       "lines": [
         {
           "key": "STAR wangshen · line",
-          "text": "You think several moves further than you show."
+          "text": "A quiet strategist, you keep your deepest plans to yourself."
         },
         {
           "key": "STAR wangshen · line.arriving",
@@ -350,7 +350,7 @@
         {
           "key": "STAR kongwang · line.arriving",
           "form": "arriving",
-          "text": "You work beside an empty seat and take gains and hardships more lightly."
+          "text": "You work beside an empty seat and feel both gains and hardships run lighter."
         }
       ]
     }

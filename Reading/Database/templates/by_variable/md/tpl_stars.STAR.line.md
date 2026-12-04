@@ -44,7 +44,7 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 | `tiande` | written | `arriving` | `STAR tiande · line.arriving` | You take the hard turns lightly and recover fast. |
 | `yuede` | written |   | `STAR yuede · line` | Quietly, you make something useful out of a bad turn. |
 | `yuede` | written | `arriving` | `STAR yuede · line.arriving` | You mend what breaks and keep the gain. |
-| `lu` | written |   | `STAR lu · line` | You earn your living from a skill that is yours. |
+| `lu` | written |   | `STAR lu · line` | You make your way with a skill that is yours. |
 | `lu` | written | `arriving` | `STAR lu · line.arriving` | You rely on your own skill and add to it with every task. |
 | `jinyu` | written |   | `STAR jinyu · line` | Gentle in manner, you carry good taste with ease. |
 | `jinyu` | written | `arriving` | `STAR jinyu · line.arriving` | Surer of eye and easier in manner, you grow more polished. |
@@ -64,7 +64,7 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 | `yangren` | written | `arriving` | `STAR yangren · line.arriving` | You harden your will around the things you protect. |
 | `jiesha` | written |   | `STAR jiesha · line` | You take the chance before anyone else has decided. |
 | `jiesha` | written | `arriving` | `STAR jiesha · line.arriving` | You are quick to take each chance that passes. |
-| `wangshen` | written |   | `STAR wangshen · line` | You think several moves further than you show. |
+| `wangshen` | written |   | `STAR wangshen · line` | A quiet strategist, you keep your deepest plans to yourself. |
 | `wangshen` | written | `arriving` | `STAR wangshen · line.arriving` | Behind a calm face, you plan further than you show. |
 | `guchen` | written |   | `STAR guchen · line` | Watchful even inside closeness, you need your quiet. |
 | `guchen` | written | `arriving` | `STAR guchen · line.arriving` | More watcher than joiner, you keep a quiet space around you. |
@@ -72,4 +72,4 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 | `guasu` | written | `arriving` | `STAR guasu · line.arriving` | You keep long quiet spells and get a firmer hold on yourself. |
 | `kuigang` | written |   | `STAR kuigang · line` | You decide fast and all the way, with no middle ground. |
 | `kongwang` | written |   | `STAR kongwang · line` | You wait longer for what you work for and carry hardship more lightly. |
-| `kongwang` | written | `arriving` | `STAR kongwang · line.arriving` | You work beside an empty seat and take gains and hardships more lightly. |
+| `kongwang` | written | `arriving` | `STAR kongwang · line.arriving` | You work beside an empty seat and feel both gains and hardships run lighter. |

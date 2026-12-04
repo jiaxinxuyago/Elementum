@@ -36,5 +36,5 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_stars.js
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|
-| `one` | written |   | `TEMPLATED tpl_stars · star_void.own` | You carry everything else in this part of your life more lightly too, good and hard. |
-| `one` | written | `lived` | `TEMPLATED tpl_stars · star_void.own.lived` | You carried the rest of those years more lightly as well, the kind and the hard. |
+| `one` | written |   | `TEMPLATED tpl_stars · star_void.own` | You feel every other gift and cost in this part of your life run lighter. |
+| `one` | written | `lived` | `TEMPLATED tpl_stars · star_void.own.lived` | You felt the other gifts and costs of those years run lighter as well. |

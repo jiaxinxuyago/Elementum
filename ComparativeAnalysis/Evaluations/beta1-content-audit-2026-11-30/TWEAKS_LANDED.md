@@ -339,6 +339,71 @@ Not verified: no second re-score yet and no independent reading of the landed pa
 
 Reverse by: restore a unit from `__ore.retired` (search "re-score corrective"), then rerun `build-stars-content.mjs` and the twins; revert the gate commit.
 
+## Stars final pass
+
+Landed 2026-12-04 by a landing session, under the owner's rulings of 2026-12-01 (option A on every Stars audit ruling; `RULINGS.md`). This is the last corrective pass after the second re-score (`stars/rescore2/audit/group-SA.md` and `group-SC.md`), scoped to seven items (`stars/rescore3/batch_src.py`); not a TWEAK set. The rows are not listed here: `stars/rescore3/batch.json` holds the 113 rows (id, item, key, file, old, new, note) and `stars/rescore3/batch-landed.json` the set exactly as it stands in the station. Every row is in `TEMPLATED/tpl_stars.json`.
+
+| | Rows |
+|---|---|
+| `rescore3/batch.json`, landed | 113 of 113 |
+| `rescore3/batch.json`, dropped | 0 |
+| Units replaced in the station | 113 of 287 (no new keys) |
+
+Rows per item (a row often carries several, so the counts overlap):
+
+| Item | What it holds | Rows |
+|---|---|---|
+| 1 | phrases a friend would not say | 27 |
+| 2 | "than usual" in at most three year units | 8 |
+| 3 | a guest's signature phrase said in one place only | 29 |
+| 4 | no forecasts in decade and year units; lived Day readings that need nobody else to have existed | 35 |
+| 5 | openers within one gate and tense, and span slips | 22 |
+| 6 | the named Empty Seat, Red Matchmaker, Rice Planter, Heavenly Guardian, Swift Hunter, close and hard-news units | 26 |
+| 7 | a filed TWEAK with an exact replacement | 6 |
+
+Item 4, read and changed: decade units 36 read, 26 changed; year units 18 read, 15 changed; lived Day readings 18 read, 15 changed; other lived readings 50 read, 10 changed (122 read, 66 changed).
+
+Measures, before and after (`stars/rescore3/measures.json`):
+- Station: units with "than usual" 10 to 3; year units with "than usual" 10 to 3 (`guasu`, `huagai`, `tianyi` keep it). "You" openers among the station's sentences 43.8% to 45.6%.
+- The 120 assembled pages (5,729 sentences): "than usual" on 118 pages to 103, mean 4.17 a page to 1.36, most on one page 10 to 3. "You" openers 45.2% to 47.3% (a page: mean 45.1% to 47.2%, lowest 31.9% to 35.3%, highest 57.6% to 57.7%); pages at half "You" openers or more 29 to 39. ", and you" 10.9% to 11.3% (highest on a page 22.0% to 19.5%).
+- Pages where one opener leads more than a third within a gate and tense (readings and year units): 75 to 61. Pages where a decade opener leads (the fixed openers, owner decision, not changed): 62 to 63.
+- Within one gate and tense across the corpus, the top opener: `reading.hour.coming` "from your late forties" 6 of 18 to "once you reach your late forties" 3; `reading.hour.now` "at this stage (of life)" and "from your late forties on" 6 each to "in your late forties and after" 4; `reading.month.now` "in study and at work" 6 to 3. The Month, Day and Hour lived groups and the Day and Month coming groups keep their leads (5 or 6 of 18; within the gate's cap).
+- To check on the next re-score: "You" openers rose again (39.5% before the corrective batch, 45.2% after it, 47.3% now), and 39 pages sit at half or more.
+
+The 15 owner-approved or sample lines that changed (each changed only where its item requires it; the reason is in its row's note in `rescore3/batch.json`):
+
+| Key | Kind | Item | What changed |
+|---|---|---|---|
+| `guasu · arriving.year` | sample | 4 | "You let some invitations go unanswered" (others inviting) to "Most evenings you are content to hear the house stay still"; "than usual" kept |
+| `guchen · reading.day.lived` | approved | 6 | the close "the right person lets you be quiet" to "your quiet hours made you warmer, not colder" |
+| `hongluan · arriving.decade.coming` | sample | 6 | "and you give that feeling to one person more than to a crowd" to "and give all of it to a single person" |
+| `hongluan · reading.day.now` | sample | 6, 3 | "whoever is closest to you hears less of it than you feel" to "You hold the tender part back longer than you mean to" |
+| `hongluan · reading.hour.now` | sample | 6, 3, 5 | off the "From your late forties on" opener; the second and third sentences rewritten (care shown in what you do) |
+| `huagai · arriving.year` | approved | 2, 3 | one "than usual" of two; "art, belief or a long piece of thinking" to "one long question of art or faith" |
+| `jiesha · arriving.decade.now` | approved | 4 | "while others are still weighing it up" to "without a second look" |
+| `kongwang · line.arriving` | sample | 6 | "take gains and hardships more lightly" to "feel both gains and hardships run lighter" |
+| `lu · arriving.year` | sample | 2, 1 | "In your own work ... ask for less help than usual" to "do more of your work alone" |
+| `lu · reading.day.now` | approved | 6 | the close "Your evenings at home go best" to "You do best at home in the evenings" |
+| `tiande · arriving.decade.coming` | sample | 4 | "get through hard turns" to "take hard turns"; "each narrow escape" to "each one" |
+| `tiande · reading.day.lived` | sample | 4, 1 | "quarrels under your roof" to "trouble under your roof" |
+| `wenchang · arriving.year` | sample | 2, 1 | "In reading and writing you move with more ease than usual" to "You read and write with ease"; "You do your clearest thinking" to "Your clearest thinking happens" |
+| `wenchang · reading.hour.now` | sample | 6 | "how the people after you remember your thinking" to "come to know your thinking" |
+| `yima · reading.year.lived` | sample | 4 | "a new street or a new class" to "new places and new faces" |
+
+How: `stars/rescore3/batch_land.py --write` (adapted from `stars/rescore/batch_land.py`) asserted that every row's old text was the live text at its key (all 113 matched), replaced each unit in place (the file's indent and key order kept; a re-dump reproduced the station byte for byte before the change), moved every old text to `candidates.__ore.retired` with `replaced_by` "Beta 1 content audit, final pass, item <n> (<row id>)", and added one `$provenance` row. Then `build-stars-content.mjs` (287 units) and `build-template-twins.mjs`. The landed station in the gate's shape (`rescore3/batch-landed-units.json`) equals the gated overlay (`rescore3/batch-overlay.json`) unit for unit.
+
+The gate (`Prompts/out/handoff/2026-11-29-stars-humanized/gate.mjs`) gains one rule and loses nothing: with `--all`, at most three year units (`arriving.year`) contain "than usual" (FP-2). The station before the pass (`rescore/batch-landed-units.json`) fails it with 10; the landed station passes.
+
+Gates, all run with the landed set in place: Stars gate `--all` PASS, 287 units. `export-reading-templates.mjs --check` in sync. `voice-audit.mjs` clean. `npm run check` exit 0. `qa-reading-coverage.mjs --n 1200` PASS (Stars 0 of 29,415 lines). `npm run build` exit 0. No golden pins a changed Stars text, so no expectation changed.
+
+Third re-score pages: `stars/rescore4/` (`pages.json`, `pages/`, `groups/` from `pages.mjs --surface stars` and `rescore4/build.mjs`, a copy of `rescore2/build.mjs`; `RESCORE_NOTE.md` copied unchanged; `audit/` empty). All 287 units appear on the 121 pages, each equal to the station, and no retired text of this pass is on a page.
+
+Left as they are (owner's decisions): the fixed decade openers, the year rows, guests that contradict each other in one slot, the page title and the page note.
+
+Not verified: no third re-score yet and no independent reading of the landed pages; no screen was opened in a browser (no `.jsx` file or resolver was edited).
+
+Reverse by: restore a unit from `__ore.retired` (search "final pass, item"), then rerun `build-stars-content.mjs` and the twins; revert the gate commit.
+
 ## Life Chapters batch
 
 Landed 2026-12-03 by the coordinator's landing session, under the owner's rulings of 2026-12-01 (CS-ALL A: P-1 to P-4, LC-1 to LC-6; `RULINGS.md`) after the audit closed on 2026-12-03. This is the rewrite batch for the MAJOR and MINOR findings, not a TWEAK set. The rows are not listed here: `life-chapters/batch.json` holds the writer's 313 rows on existing keys, `life-chapters/batch-new-keys.json` the 70 new lines, `life-chapters/batch-coordinator-rows.json` the 2 lines changed at landing, and `life-chapters/batch-landed.json` the set exactly as it stands in the station (383 rows, each with old, new and note). `life-chapters/BATCH_REPORT.md` is the writer's report. Every row is in `TEMPLATED/tpl_chapters.json`: the year landings named `TEMPLATED tpl_almanac · land.year.*` are stored there too.
