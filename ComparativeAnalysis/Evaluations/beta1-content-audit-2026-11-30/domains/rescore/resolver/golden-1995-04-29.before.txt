@@ -1,0 +1,17 @@
+1995-4-29 18h male, aged 31 (before: the code at HEAD)
+Wealth · 4 seats · Year, Day, Hour
+  (no note)
+Family · 4 seats · Year, Hour
+  (no note)
+Career · 2 seats · Month
+  note: Nothing in your later chapters rules your work, so your decades set its course from here.
+Social · 2 seats · Month, Day
+  (no note)
+Health · 1 seat · Year
+  note: Nothing in your later chapters rules your body, so your decades set its course from here.
+Love · 1 seat · Day
+  note: Love has no decade of its own, and you read it from your Home Chapter alone.
+Mind · 1 seat · Month
+  note: Nothing in your later chapters rules your mind, so your decades set its course from here.
+Growth · 1 seat · Month
+  note: Nothing in your later chapters rules your growth, so your decades set its course from here.

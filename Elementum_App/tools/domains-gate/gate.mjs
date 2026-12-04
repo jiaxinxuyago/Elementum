@@ -23,6 +23,14 @@
 //   DOM-2  an Hour-seat beat and an Hour gap row hold none of "affairs", "arrangement(s)", "set aside for", "learn only
 //          later", "go where you direct", "papers"
 //   DOM-6  a bond's .lived_past version is in the simple past (R13), and never prints beside its other versions
+// Added 2026-12-04 with the Domains corrective batch (the re-score corrective, owner option A, 2026-12-01). Always on:
+//   P-1    (re-score rule 1) a past or present Day-seat or Day Gate sentence (a Day-seat beat other than ahead, a bond line
+//          with the Day Gate other than its coming version, a Day gap row, a Day year-bond line; the Love domain excepted)
+//          that states a partner, a relationship or a household as the reader's fact (FACT, the pattern of
+//          domains/rescore/batch/measure.py) fails unless it opens on the conditional above
+//   DOM-3  (re-score rule 4) no domain unit (a seat beat, a pattern line) closes on a "you do best / at your best / stay
+//          well / last longest when" sentence (BEST, the pattern of measure.py; a past fact and a worst-when excepted)
+//   note   the Domains notes (tpl_domains domain_note.*, kind note), person first (re-score rule 6)
 import fs from 'node:fs'; import path from 'node:path';
 const HERE = path.dirname(new URL(import.meta.url).pathname) + '/';
 const files = process.argv.slice(2).filter((a) => a.endsWith('.json')); const C = { units: [], _approved: [] };
@@ -39,6 +47,8 @@ const BUDGET = {
   structure: [22, 50, 2, 3], structure_rule: [18, 45, 2, 2], status: [12, 36, 1, 2], rescue: [12, 30, 1, 1],
   strongest: [12, 32, 1, 1], missing: [22, 45, 2, 2], season: [30, 60, 2, 3], season_need: [14, 32, 1, 1], seen: [9, 22, 1, 1], seen_close: [6, 16, 1, 1],
   bond: [12, 30, 1, 1], bond_none: [12, 30, 1, 1], pattern_bp: [14, 32, 1, 1], year_domain: [14, 30, 1, 1],
+  // the Domains notes (re-score rule 6, 2026-12-04) and the Day year-bond lines walked for P-1
+  note: [6, 24, 1, 1], year_bond: [12, 30, 1, 1],
 };
 const HEADLIKE = new Set(['headline']);
 const BAN = [/[—–;]/, /\b(room|verdict|legitimate|institutional|destiny|destined|fate|fated|karma|cosmic|universe|palace|pillars?|ten gods?|bazi|day master|luck|lucky|luckily)\b/i,
@@ -56,6 +66,11 @@ const STRUCT_GOD = { zhengguan: '正官', qisha: '七杀', zhengcai: '正财', p
 const ownerOf = (key) => { const m = key.match(/^(?:POSITION|GOD) ([a-z]+)/); if (m) return PERSONAS[GOD_ID[m[1]]]; const s = key.match(/^STRUCTURE ([a-z]+)_ge\b/); return s ? PERSONAS[STRUCT_GOD[s[1]]] : null; };
 const has = (t, w) => new RegExp(`\\b${w.replace(/ /g, '\\s+')}`, 'i').test(t);
 const ANDYOU = (t) => /,\s+and\s+(\S+\s+){0,2}(you|your)\b/i.test(sents(t).slice(-1)[0] || '');
+// P-1 (re-score rule 1): FACT and the conditional openers are measure.py's (domains/rescore/batch), word for word
+const FACT = /\b(the relationship|inside the relationship|in a relationship|the romance|in the romance|for two|neither of you|either of you|the one you love|the person you love|(the )?people you (live|lived) with|the people at home|nobody at home|shared accounts|households?|home you share|home you made with|life you share with|your life with a partner|with a partner(?! who)|a partner (thinks|can|could|brings|backing|and the|and your)|kept a partner|keeping a partner|held a partner|holding a partner|give a partner|bring a partner|a partner met|your home life runs|home life fills|love and your money|in one pot)\b/i;
+const CONDITIONAL = /^(If|In a shared|With a partner|When you (have|share|live with)|Any home you share|Wherever you live)\b/;
+// DOM-3 close (re-score rule 4): measure.py's BEST
+const BEST = /\byou (\w+ ){0,3}?(do best|best|better|longest|strongest|sharpest|healthiest|steadiest|at your best|your best|your finest|stay well|keep well|well) (when|with|where|in|on|once|if|after|under|by|while|beside|among|around|as|through|whenever|at|from|for|inside)\b|\b(at (its|your) best|stays? well) (when|with|in|on|once|if|after)\b/i;
 const AUSET = new Set((process.env.DOMAINS_GATE_AU || '').split(',').map((x) => x.trim()).filter(Boolean));
 const au = (n) => AUSET.has('all') || AUSET.has(String(n));
 const fails = []; const units = C.units;
@@ -73,7 +88,9 @@ function check(u) {
   s.forEach((x, i) => { const c = (x.match(/,/g) || []).length; if (c > 2) F(`sentence ${i + 1} has ${c} commas`); if (IMP.test(x)) F(`sentence ${i + 1} reads as advice`); });
   const last = s[s.length - 1] || '';
   const readerLast = /^(\S+ ){0,3}you\b/i.test(last) || /^[^,]{0,45},\s+you\b/.test(last) || /^(Your|What you)\b/.test(last) || /,\s+(and|but)\s+(\S+ ){0,2}you\b/i.test(last);
-  if (!HEADLIKE.has(kind) && !readerLast && !(C._approved || []).includes(key)) F('the reader is not the subject of the last sentence');
+  // a Domains note (re-score rule 6) may also have the reader's own life as its subject ("From here your work goes …")
+  const noteLast = kind === 'note' && /^(\S+ ){0,3}your\b/i.test(last);
+  if (!HEADLIKE.has(kind) && !readerLast && !noteLast && !(C._approved || []).includes(key)) F('the reader is not the subject of the last sentence');
   if (!HEADLIKE.has(kind) && words(last) < 5) F('last sentence under five words');
   if (/\.(lived|lived_past)\b/.test(key) && /\bwill\b/i.test(tt)) F('"will" in a lived unit');
   if (/\.(ahead|coming)\b/.test(key) && /\bsince your\b/i.test(tt)) F('"since" in a coming unit');
@@ -85,6 +102,16 @@ function check(u) {
     const P1 = /\bhouseholds?\b(?!'s|’s| (bill|bills|chore|chores|job|jobs|budget|accounts?)\b)|\bhousehold['’]s\b|\byour home is\b|\bwith a partner\b(?! who\b)/i;
     const x = s.find((y) => P1.test(y) && !/^(If|In a shared|With a partner|When you (have|share|live with)|Any home you share|Wherever you live)\b/.test(y));
     if (x) F(`states a household or a partner as fact, "${x.match(P1)[0]}" (P-1)`);
+  }
+  // P-1 (re-score rule 1, 2026-12-04): a partner, a relationship or a household stated as fact, past or present, at the Day Gate
+  if (/^POSITION \w+_day_\w+ · domain_climb\.(?!Love\.)\w+\.(headline|recognition|lived|lived_past)$/.test(key) || /^TEMPLATED tpl_depth · bond\.\w+\.[a-z_]*day[a-z_]*(\.lived|\.lived_past)?$/.test(key)
+    || /^TEMPLATED tpl_depth · year_bond\.\w+\.day$/.test(key) || /domain_gaps\.(?!Love\.)\w+\.day$/.test(key)) {
+    const x = s.find((y) => FACT.test(y) && !CONDITIONAL.test(y));
+    if (x) F(`states a partner or a household as the reader's fact, "${x.match(FACT)[0]}" (P-1, re-score rule 1)`);
+  }
+  // DOM-3 (re-score rule 4, 2026-12-04): a domain unit never closes on the best-when shape
+  if (/· domain_climb\.\w+\.(recognition|lived|ahead|lived_past)$/.test(key) || /^TG_PATTERN \w+ · domain_lines\./.test(key)) {
+    const m = (last || '').match(BEST); if (m && !/\b(have|had|did|wear|wears|tire|tires)\b/i.test(m[0])) F(`closes on a best-when sentence, "${m[0]}" (DOM-3, re-score rule 4)`);
   }
   if (/^POSITION \w+_hour_\w+ · domain_climb\./.test(key) || /domain_gaps\.\w+\.hour$/.test(key)) { const m = tt.match(/\b(affairs|arrangements?|set(s|ting)? aside for|learn(s|ed)? only later|go(es)? where you direct|papers)\b/i); if (m) F(`settling for a time after, "${m[0]}" (DOM-2)`); }
   if (kind === 'gap' && /\b(less|fewer|lost|lose|missed|miss|neglect\w*|gave up|went without|cost|thinner|drifted)\b/i.test(tt)) F('a gap line claims no loss (R11)');

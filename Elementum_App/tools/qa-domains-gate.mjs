@@ -5,7 +5,8 @@
 // (ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/make-worklists.mjs):
 // the seat beats, the decade and year lines, the templated domain lines and pattern
 // lines, and the Blueprint's structures, missing, seen, season needs, bonds and pairing
-// lines (DOM-6: a bond's .lived_past version too; DOM-5: the season_job lines and the two riders). It then runs tools/domains-gate/gate.mjs (owner R1–R17, G1, MN all A, 2026-11-14:
+// lines (DOM-6: a bond's .lived_past version too; DOM-5: the season_job lines and the two riders; 2026-12-04: the Domains
+// notes, domain_note.*, and the Day year-bond lines). It then runs tools/domains-gate/gate.mjs (owner R1–R17, G1, MN all A, 2026-11-14:
 // budgets, punctuation and bans, the reader as subject, tense by key, R10–R16) over them.
 //   node tools/qa-domains-gate.mjs      exit 1 on any problem
 // Added 2026-11-29 (Domains open item 7), so a later edit to Domains content is gated.
@@ -53,6 +54,9 @@ for (const [d, t] of Object.entries(tpl.domain_unruled || {})) add({ key: `TEMPL
 for (const [d, t] of Object.entries(tpl.domain_unruled_headline || {})) add({ key: `TEMPLATED tpl_domains · domain_unruled_headline.${d}`, kind: 'headline', page: `tpl:${d}`, family: 'headline', text: t });
 for (const [d, t] of Object.entries(tpl.domain_waiting || {})) add({ key: `TEMPLATED tpl_domains · domain_waiting.${d}`, kind: 'unruled', page: `tpl:${d}`, family: 'waiting', text: t });
 for (const [d, t] of Object.entries(tpl.domain_waiting_headline || {})) add({ key: `TEMPLATED tpl_domains · domain_waiting_headline.${d}`, kind: 'headline', page: `tpl:${d}`, family: 'headline', text: t });
+// the Domains notes (re-score rule 6, person first, 2026-12-04): domain_note.ahead.<Domain> and domain_note.love.<before35|from35>.
+// A domain page prints one note (the Love page one of the two by age), so each is its own page; the nine are one family for R16.
+for (const [grp, m] of Object.entries(tpl.domain_note || {})) for (const [k, t] of Object.entries(m)) add({ key: `TEMPLATED tpl_domains · domain_note.${grp}.${k}`, kind: 'note', page: `note:${grp}.${k}`, family: 'note', text: t });
 for (const f of fs.readdirSync(ST + 'TG_PATTERN').filter((x) => x.endsWith('.json')).sort()) {
   const k = f.replace('.json', ''); const c = rd(ST + 'TG_PATTERN/' + f).candidates;
   for (const [d, t] of Object.entries(c.domain_lines || {})) add({ key: `TG_PATTERN ${k} · domain_lines.${d}`, kind: 'pattern', page: `pattern:${k}`, family: 'pattern', text: t });
@@ -83,6 +87,9 @@ add({ key: 'TEMPLATED tpl_depth · seen.close', kind: 'seen_close', page: 'bp-se
 for (const [k, t] of Object.entries(depth)) {
   if (/^TEMPLATED tpl_depth · bond\.none_hard$/.test(k)) add({ key: k, kind: 'bond_none', page: 'bp-bonds', family: 'bond', text: t });
   else if (/^TEMPLATED tpl_depth · bond\.\w+\.\w+(\.(lived|coming|lived_past))?$/.test(k)) add({ key: k, kind: 'bond', page: 'bp-bonds', family: 'bond', text: t });
+  // P-1 (re-score rule 1, 2026-12-04): the year-bond lines at the Day Gate are present lines read on the reader's own life. Walked
+  // for P-1 and their own unit checks; each is its own page (they were never gated for shared runs, and this batch adds no such rule)
+  else if (/^TEMPLATED tpl_depth · year_bond\.\w+\.day$/.test(k)) add({ key: k, kind: 'year_bond', page: `year_bond:${k}`, family: 'year_bond', text: t });
   else if (/^TG_PATTERN \w+ · blueprint_line$/.test(k)) add({ key: k, kind: 'pattern_bp', page: 'bp-pairs', family: 'pattern_bp', text: t });
 }
 

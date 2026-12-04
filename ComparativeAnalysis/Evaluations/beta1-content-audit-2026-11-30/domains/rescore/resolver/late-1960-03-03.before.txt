@@ -1,0 +1,17 @@
+1960-3-3 10h female, aged 66 (before: the code at HEAD)
+Wealth · 3 seats · Month, Day, Hour
+  (no note)
+Family · 3 seats · Year, Hour
+  (no note)
+Growth · 3 seats · Year, Hour
+  note: All four of your chapters have opened, so your growth moves with your decades from here.
+Career · 2 seats · Month
+  (no note)
+Social · 2 seats · Year, Day
+  (no note)
+Health · 1 seat · Hour
+  (no note)
+Love · 1 seat · Day
+  note: Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps.
+Mind · 1 seat · Month
+  note: All four of your chapters have opened, so your mind moves with your decades from here.

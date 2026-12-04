@@ -25,6 +25,13 @@
 //          sentence that opens on the condition, "If you share …", "In a shared …", "With a partner …", may)
 //   P-4    no sentence of a seat reading opens on Because or Since; of the shadow and the two turn lines of one card,
 //          at most one opens on When, If or Once
+// Added 2026-12-04 with the Domains corrective batch (the re-score corrective, owner option A, 2026-12-01):
+//   P-1    (re-score rule 1) a Day-seat field outside Love that states a partner, a relationship or a household as the
+//          reader's fact (FACT, the pattern of domains/rescore/batch/measure.py) fails unless the sentence opens on the
+//          conditional above; the defline is not gated here, and a seat card has no ahead line
+//   rule 9 a seat card has at most three ", and you" (the defline excepted) and a field at most one
+//   DOM-3  (re-score rule 4) a domain paragraph never closes on measure.py's wider best-when shape ("you do best", "at
+//          your best", "stay well", "last longest when" …)
 // ===================================================================
 import fs from 'node:fs';
 import path from 'node:path';
@@ -82,6 +89,13 @@ const bestWhen = (x) => { const m = x.match(BEST_WHEN); return !!m && !/\b(have|
 // P-1 (Day seats, outside Love): a household or a partner stated as fact. A sentence that opens on the condition may name them.
 const CONDITIONAL = /^(If|In a shared|With a partner|When you (have|share|live with)|Any home you share|Wherever you live)\b/;
 const P1 = /\bhouseholds?\b(?!’s| (bill|bills|chore|chores|job|jobs|budget|accounts?)\b)|\bhousehold’s\b|\byour home is\b|\bwith a partner\b(?! who\b)/i;
+// P-1 (re-score rule 1): measure.py's FACT, word for word
+const FACT = /\b(the relationship|inside the relationship|in a relationship|the romance|in the romance|for two|neither of you|either of you|the one you love|the person you love|(the )?people you (live|lived) with|the people at home|nobody at home|shared accounts|households?|home you share|home you made with|life you share with|your life with a partner|with a partner(?! who)|a partner (thinks|can|could|brings|backing|and the|and your)|kept a partner|keeping a partner|held a partner|holding a partner|give a partner|bring a partner|a partner met|your home life runs|home life fills|love and your money|in one pot)\b/i;
+// rule 9: the joint ", and you"
+const JOINT = /, and you\b/g;
+// DOM-3 close (re-score rule 4): measure.py's BEST
+const BEST = /\byou (\w+ ){0,3}?(do best|best|better|longest|strongest|sharpest|healthiest|steadiest|at your best|your best|your finest|stay well|keep well|well) (when|with|where|in|on|once|if|after|under|by|while|beside|among|around|as|through|whenever|at|from|for|inside)\b|\b(at (its|your) best|stays? well) (when|with|in|on|once|if|after)\b/i;
+const closesBest = (x) => { const m = (x || '').match(BEST); return !!m && !/\b(have|had|did|wear|wears|tire|tires)\b/i.test(m[0]); };
 // P-4
 const BECAUSE_OPEN = /^(Because|Since)\b/;
 const WHEN_OPEN = /^(When|Whenever|If|Once)\b/;
@@ -107,6 +121,9 @@ for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json')).sort()) {
     if (!['turn_catalyst', 'turn_friction'].includes(u.kind) && s.some((x) => IMPERATIVE.test(x) || OPEN_ORDER.test(x) || MID_ADVICE.test(x) || /\bshould\b/i.test(x))) F('advice outside the turn lines (AU-12)');
     if (seat.includes('_day_')) { const m = t.match(DAY_PARTNER); if (m) F(`a partner asserted, counted or ended at the Day Gate (AU-3) "${m[0]}"`); }
     if (seat.includes('_day_') && u.key !== `POSITION ${seat} · domain_readings.Love`) { const x = s.find((y) => P1.test(y) && !CONDITIONAL.test(y)); if (x) F(`a household or a partner stated as fact at the Day Gate outside Love (P-1) "${x.match(P1)[0]}"`); }
+    if (seat.includes('_day_') && u.key !== `POSITION ${seat} · domain_readings.Love`) { const x = s.find((y) => FACT.test(y) && !CONDITIONAL.test(y)); if (x) F(`a partner or a household stated as the reader's fact at the Day Gate (P-1, re-score rule 1) "${x.match(FACT)[0]}"`); }
+    { const j = (t.match(JOINT) || []).length; if (j > 1) F(`${j} ", and you" in one field (at most one, re-score rule 9)`); }
+    if (u.kind === 'domain_readings' && closesBest(s[s.length - 1])) F('a domain paragraph closes on a best-when sentence (DOM-3, re-score rule 4)');
     if (seat.includes('_hour_')) {
       const first = s[0] || ''; const era = ERA.test(first) && /\b(you|your)\b/i.test(first);
       const nt = t.match(NOT_THERE_YET); if (nt) F(`speaks only to a reader who is not there yet (DOM-1) "${nt[0]}"`);
@@ -124,6 +141,8 @@ for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json')).sort()) {
   const card = (m) => { if (!ONLY || units.some((u) => u.mine)) fails.push(`POSITION ${seat}: ${m}`); };
   const bw = units.flatMap((u) => sents(u.text || '').filter(bestWhen).map(() => u.key.split(' · ')[1]));
   if (bw.length > 1) card(`${bw.length} best-when sentences on one card (${bw.join(', ')}; at most one, DOM-3)`);
+  const jn = units.reduce((a, u) => a + ((u.text || '').match(JOINT) || []).length, 0);
+  if (jn > 3) card(`${jn} ", and you" on one card (at most three, re-score rule 9)`);
   const wo = units.filter((u) => ['shadow_line', 'turn_catalyst', 'turn_friction'].includes(u.kind) && WHEN_OPEN.test((u.text || '').trim())).map((u) => u.kind);
   if (wo.length > 1) card(`${wo.length} of the shadow and the two turn lines open on When, If or Once (${wo.join(', ')}; at most one, P-4)`);
   for (let i = 0; i < units.length; i++) for (let j = i + 1; j < units.length; j++) {

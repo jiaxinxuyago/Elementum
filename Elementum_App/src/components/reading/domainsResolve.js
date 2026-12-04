@@ -179,9 +179,13 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     const laterSeat = seats.some((p) => (p.gateKey === 'day' && age < 48) || (p.gateKey === 'hour' && age < 48));
     const notes = [];
     // the notes in plain words, no gate or seat inside a sentence (re-audit MINOR, owner AU-1 to AU-16 A, 2026-11-29)
-    if (!laterSeat && seats.length && age < 48 && !(hourUnknown && HOUR_DOMAINS.has(d))) notes.push(`Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`);
-    if (d === 'Love') notes.push(age < 35 ? 'Love has no decade of its own, and you read it from your Home Chapter alone.' : 'Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps.');
-    else if (!future.length && !notes.length && seats.length) notes.push(age >= 48 ? `All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.` : `Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`);
+    // re-score rule 6, person first (owner 2026-12-02; RD-003): the notes are station keys (tpl_domains domain_note.*), one
+    // ahead line per domain for both conditions and a Love line under and from 35; today's text where a key is missing
+    const N = content?.notes || {};
+    const aheadNote = (fallback) => N.ahead?.[d] || fallback;
+    if (!laterSeat && seats.length && age < 48 && !(hourUnknown && HOUR_DOMAINS.has(d))) notes.push(aheadNote(`Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`));
+    if (d === 'Love') notes.push(N.love?.[age < 35 ? 'before35' : 'from35'] || (age < 35 ? 'Love has no decade of its own, and you read it from your Home Chapter alone.' : 'Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps.'));
+    else if (!future.length && !notes.length && seats.length) notes.push(aheadNote(age >= 48 ? `All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.` : `Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`));
     if (hourUnknown && HOUR_DOMAINS.has(d)) notes.push(seats.length ? 'Your Late Chapter opens once you add your birth hour.' : `Your Late Chapter, and what it holds for ${OWN[d]}, opens once you add your birth hour.`);
 
     const gates = [...new Set(seats.map((p) => GATES[p.gateKey].replace(' Gate', '')))];

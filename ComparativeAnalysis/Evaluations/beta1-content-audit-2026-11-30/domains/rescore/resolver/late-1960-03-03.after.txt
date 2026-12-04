@@ -1,0 +1,17 @@
+1960-3-3 10h female, aged 66 (after)
+Wealth · 3 seats · Month, Day, Hour
+  (no note)
+Family · 3 seats · Year, Hour
+  (no note)
+Growth · 3 seats · Year, Hour
+  note: From here you grow through the choices you make, one year at a time.
+Career · 2 seats · Month
+  (no note)
+Social · 2 seats · Year, Day
+  (no note)
+Health · 1 seat · Hour
+  (no note)
+Love · 1 seat · Day
+  note: What you look for in love holds steady through the years.
+Mind · 1 seat · Month
+  note: From here your mind follows the questions your life puts to you.
