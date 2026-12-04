@@ -23,7 +23,7 @@ import {
   PIG_METAL, PIG_WOOD, PIG_WATER, PIG_FIRE, PIG_EARTH,
   ElementSign,
 } from '../../styles/tokens.jsx';
-import { OnboardingShell, ScrollPicker } from '../onboarding/OnboardingShell.jsx';
+import { OnboardingShell, ScrollPicker, daysInMonth, clampDay } from '../onboarding/OnboardingShell.jsx';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -44,7 +44,7 @@ export function FriendYear({ friend, update, onBack, onContinue }) {
       subtitle={<>“The year they arrived reveals what they carry<br />from those who came before.”</>}
       canContinue={sel >= 0}
       onBack={onBack}
-      onContinue={() => { update({ year: years[sel] }); onContinue(); }}
+      onContinue={() => { update({ year: years[sel], day: clampDay(friend.day, years[sel], friend.month) }); onContinue(); }}
     >
       <div style={{ padding: '12px 0' }}>
         <ScrollPicker values={years} selectedIndex={sel} onChange={setSel} />
@@ -64,7 +64,7 @@ export function FriendMonth({ friend, update, onBack, onContinue }) {
       subtitle={<>“Their month is the season their soul<br />chose to enter this world.”</>}
       canContinue={sel >= 0}
       onBack={onBack}
-      onContinue={() => { update({ month: sel + 1 }); onContinue(); }}
+      onContinue={() => { update({ month: sel + 1, day: clampDay(friend.day, friend.year, sel + 1) }); onContinue(); }}
     >
       <div style={{ padding: '12px 0' }}>
         <ScrollPicker values={MONTHS.map((_, i) => i)} selectedIndex={sel} onChange={setSel} formatter={(i) => MONTHS[i]} />
@@ -75,8 +75,9 @@ export function FriendMonth({ friend, update, onBack, onContinue }) {
 
 // ── 3 · DAY ────────────────────────────────────────────────────────
 export function FriendDay({ friend, update, onBack, onContinue }) {
-  const days = useMemo(() => Array.from({ length: 31 }, (_, i) => i + 1), []);
-  const [sel, setSel] = useState(friend.day ? friend.day - 1 : 0);
+  const days = useMemo(() => Array.from({ length: daysInMonth(friend.year, friend.month) }, (_, i) => i + 1), [friend.year, friend.month]);
+  const [picked, setSel] = useState(friend.day ? friend.day - 1 : 0);
+  const sel = Math.min(picked, days.length - 1);
   return (
     <OnboardingShell
       eyebrow="Their birth · 3 of 5"

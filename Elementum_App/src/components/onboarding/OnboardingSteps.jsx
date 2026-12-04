@@ -23,7 +23,7 @@ import {
   PIG_EARTH,
   ElementSign,
 } from '../../styles/tokens.jsx';
-import { OnboardingShell, ScrollPicker } from './OnboardingShell.jsx';
+import { OnboardingShell, ScrollPicker, daysInMonth, clampDay } from './OnboardingShell.jsx';
 import { useChart } from '../../store/chartContext.jsx';
 import { searchCities, formatCityForInput } from '../../services/geocoding.js';
 import { enablePush } from '../../infra/index.js';
@@ -61,7 +61,7 @@ export function Step1_Year({ onBack, onContinue }) {
       canContinue={sel >= 0}
       onBack={onBack}
       onContinue={() => {
-        updateBirthData({ year: years[sel] });
+        updateBirthData({ year: years[sel], day: clampDay(birthData.day, years[sel], birthData.month) });
         onContinue();
       }}
     >
@@ -105,7 +105,7 @@ export function Step2_Month({ onBack, onContinue }) {
       canContinue={sel >= 0}
       onBack={onBack}
       onContinue={() => {
-        updateBirthData({ month: sel + 1 });
+        updateBirthData({ month: sel + 1, day: clampDay(birthData.day, birthData.year, sel + 1) });
         onContinue();
       }}
     >
@@ -127,12 +127,14 @@ export function Step3_Day({ onBack, onContinue }) {
   const { birthData, updateBirthData } = useChart();
   const days = useMemo(() => {
     const arr = [];
-    for (let d = 1; d <= 31; d++) arr.push(d);
+    const last = daysInMonth(birthData.year, birthData.month);
+    for (let d = 1; d <= last; d++) arr.push(d);
     return arr;
-  }, []);
-  const [sel, setSel] = useState(
+  }, [birthData.year, birthData.month]);
+  const [picked, setSel] = useState(
     birthData.day != null ? birthData.day - 1 : 14
   );
+  const sel = Math.min(picked, days.length - 1);
 
   return (
     <OnboardingShell
@@ -178,6 +180,9 @@ export function Step4_Hour({ onBack, onContinue, onApproximate, onUnknown }) {
     return arr;
   }, []);
   const [sel, setSel] = useState(birthData.hour != null ? birthData.hour : 9);
+  // A reader who chose "I have no idea", came Back and taps Continue without
+  // moving the wheel keeps that choice: the 09:00 on show is only the default.
+  const [touched, setTouched] = useState(false);
   const fmt = (v) => `${v < 10 ? '0' : ''}${v}:00`;
 
   return (
@@ -196,11 +201,13 @@ export function Step4_Hour({ onBack, onContinue, onApproximate, onUnknown }) {
       canContinue={true}
       onBack={onBack}
       onContinue={() => {
-        updateBirthData({
-          hour: hours[sel],
-          hourWindow: null,
-          hourUnknown: false,
-        });
+        if (!(birthData.hourUnknown && !touched)) {
+          updateBirthData({
+            hour: hours[sel],
+            hourWindow: null,
+            hourUnknown: false,
+          });
+        }
         onContinue();
       }}
     >
@@ -208,7 +215,7 @@ export function Step4_Hour({ onBack, onContinue, onApproximate, onUnknown }) {
         <ScrollPicker
           values={hours}
           selectedIndex={sel}
-          onChange={setSel}
+          onChange={(i) => { if (i !== sel) setTouched(true); setSel(i); }}
           formatter={fmt}
         />
 
@@ -277,6 +284,8 @@ export function Step4_Hour({ onBack, onContinue, onApproximate, onUnknown }) {
 export function Step4A_HourWindow({ onBack, onContinue, onUnknown }) {
   const { birthData, updateBirthData } = useChart();
   const [sel, setSel] = useState(birthData.hourWindow || 'morning');
+  // As on step 4: "I have no idea" survives Back then Continue until a tile is tapped.
+  const [touched, setTouched] = useState(false);
 
   const windows = [
     { id: 'late-night', label: 'Late night',    range: '11 pm – 3 am',  branch: '子·丑', color: PIG_WATER, element: 'water' },
@@ -292,7 +301,7 @@ export function Step4A_HourWindow({ onBack, onContinue, onUnknown }) {
     return (
       <button
         key={w.id}
-        onClick={() => setSel(w.id)}
+        onClick={() => { setTouched(true); setSel(w.id); }}
         style={{
           position: 'relative',
           padding: '14px 12px 13px',
@@ -365,11 +374,13 @@ export function Step4A_HourWindow({ onBack, onContinue, onUnknown }) {
       canContinue={sel !== null}
       onBack={onBack}
       onContinue={() => {
-        updateBirthData({
-          hour: null,
-          hourWindow: sel,
-          hourUnknown: false,
-        });
+        if (!(birthData.hourUnknown && !touched)) {
+          updateBirthData({
+            hour: null,
+            hourWindow: sel,
+            hourUnknown: false,
+          });
+        }
         onContinue();
       }}
     >

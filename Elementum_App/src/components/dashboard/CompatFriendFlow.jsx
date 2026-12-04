@@ -9,7 +9,7 @@
 // Compatibility tab, which renders the result.
 // ===================================================================
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   useChart,
   resolveHourForCalc, resolveHourUnknownForCalc,
@@ -31,7 +31,14 @@ const archetypeOf = (stem, element) => STEM_CARD_DATA[stem]?.identity?.archetype
 
 // CMO1 (owner 2026-12-03, dev only): under the design switch the journey is the second seat (CompatFriendB1.jsx).
 // With the switch off, and on the live site, the flow below runs unchanged.
+// Without a chart there is nothing to join theirs to (a typed #/compat-friends link, or a device whose
+// chart was cleared), so the flow hands back to the Compatibility tab instead of collecting a birth it would drop.
 export default function CompatFriendFlow(props) {
+  const { chart } = useChart();
+  const { onExit } = props;
+  const chartless = !chart?.dayMaster;
+  useEffect(() => { if (chartless) onExit(); }, [chartless, onExit]);
+  if (chartless) return null;
   return DP2 ? <CompatFriendFlowB1 {...props} /> : <CompatFriendFlowLive {...props} />;
 }
 

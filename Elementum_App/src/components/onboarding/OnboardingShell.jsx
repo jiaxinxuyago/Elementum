@@ -19,6 +19,12 @@ import { INK, INK_SOFT, INK_LIGHT, SILK, SILK_FOLD, BRONZE_MID, BRONZE_DARK, Sta
 import { DP1, DP2 } from '../../designPass.js';
 import { Taichi } from '../journey/Taichi.jsx';
 
+// Days the day wheel offers: the real length of the chosen month, leap years
+// included. Before a month is chosen every day stays on offer.
+export const daysInMonth = (year, month) => (month ? new Date(year || 2000, month, 0).getDate() : 31);
+// A day kept from a longer month (31, then February) falls back to the last real day.
+export const clampDay = (day, year, month) => (day == null ? day : Math.min(day, daysInMonth(year, month)));
+
 // -------------------------------------------------------------
 // PickerRow — one wheel value. Opacity + scale fall off smoothly
 // with distance from the centre band, driven live off the strip's
@@ -116,7 +122,8 @@ export function ScrollPicker({
   });
 
   // External selection changes (carets, keyboard, parent reset) — spring the
-  // strip to the new row, unless the user is actively driving it.
+  // strip to the new row, unless the user is actively driving it. A list that
+  // gets shorter (N) re-runs this, so the strip never rests past the last row.
   useEffect(() => {
     const i = clampIdx(selectedIndex);
     if (!controlling.current && i !== liveIdx.current) {
@@ -125,7 +132,7 @@ export function ScrollPicker({
       animate(y, indexToY(i), { type: 'spring', stiffness: 340, damping: 36 });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selectedIndex]);
+  }, [selectedIndex, N]);
 
   // Step the selection by ±delta (carets / keyboard / wheel).
   const step = useCallback(
@@ -545,7 +552,12 @@ export function OnboardingShell({
           <button
             onClick={onBack}
             style={{
-              padding: '13px 22px',
+              // 104px is the pill at its designed 22px side padding. Beside the
+              // long final label on a 360 to 375 wide phone it gives up padding
+              // (down to 8px) instead of wrapping the arrow onto its own line.
+              flex: '0 1 104px',
+              padding: '13px 8px',
+              whiteSpace: 'nowrap',
               background: 'transparent',
               border: `1px solid #d9d3c8`,
               borderRadius: 999,
