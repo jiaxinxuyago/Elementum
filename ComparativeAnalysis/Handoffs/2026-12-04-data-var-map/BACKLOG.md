@@ -82,15 +82,16 @@ Recorded as each set came back, in the owner's own choice of option.
 | # | Item | Status |
 |---|---|---|
 | B10 | Rename `_AXES.md`, `_NEW_AXES/`, `_INDEX.md` (and the other generated names that start with an underscore) to `00_`, in the two tools and every citation | todo |
-| B11 | The 76 written axes: a row each in REA_01, as a one-page proposal first | todo |
+| B11 | The 76 written axes: a row each in REA_01, as a one-page proposal first | the proposal is written (`B11_AXES_HOMES_PROPOSAL.md`), waits on the owner's yes before the rows go in and the flag comes off |
 | B13 | Archive the April profile page, 18 prompt field cards and 23 rewrite stations. Correct the four documents that cite the page as a twin | todo |
 | B14 | Move the five dead templated files to a retired folder, with the tool changes | todo |
-| B15 | The one-page list of day and pair rules for a BaZi reader, with Q14 on it | todo |
+| B15 | The one-page list of day and pair rules for a BaZi reader, with Q14 on it | doing |
 | F1, F2 | The dead Codex link and Beijing on the profile, dev link only | todo |
 | F6 | A year with no reading: a plain "being written" page in the new layout | todo |
 | F7 | The hour finder names the hour by its sign and clock window | todo |
 | F8 | The Energy Manual and the Elemental Draw leave the wording of the upgrade sheet, the welcome-back screen and the Mentor's consent, dev link only | todo |
 | F9 | The Mentor no longer receives the Self-Report | todo |
-| F10 | A brief for a content session: retire the 741 dead units to `__ore` | todo |
+| F10 | A brief for a content session: retire the 741 dead units to `__ore` | doing |
 | F12 | One Day Master reading: the name and the seal both open the six-page reading | todo |
 | F14 | "Seek" and "Ease" become "Grow" and "Release" | todo |
+- Q19 The 45 other judgement calls: "A". They stand as taken. Each stays in `Reading/Database/datamap/JUDGEMENT_CALLS.md` with the choice not taken, and any one can be reopened by its number.
