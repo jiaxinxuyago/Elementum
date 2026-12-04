@@ -8901,7 +8901,9 @@
         "icons": [
           "tab-today",
           "tab-guidance",
-          "tab-reading"
+          "tab-reading",
+          "tab-compat",
+          "tab-profile"
         ],
         "images": [],
         "marks": []

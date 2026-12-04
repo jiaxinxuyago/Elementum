@@ -47,7 +47,8 @@ P('almanac.hub', {'route': 'app-today', 'selector': 'main.al.ahb'}, [
     F('Decade tile: the years of the decade', 'derived', ['derived.date'], R('ahb-decade.*span.ahb-ey'), note='"Life chapter · 2017 to 2026": the first and last year of the decade the reader is in, from the chart\'s decades (AlmanacHubB1.jsx:70, ' + AR + ':165).'),
     F('Decade tile: year of the decade, in words and as beads', 'metric', ['metric.decade_strip.position'], [R('ahb-drow > b.ahb-head'), R('ahb-drow > span.ink-count')],
       note='"Year k of 10" and BeadCount k of 10 (AlmanacHubB1.jsx:71). The census read the beads as a count of seats or stars, which is wrong (QA2 note 6).'),
-], note='Four tiles: the day, the month, the year and the decade. The last row is the reader\'s way back into a reading in progress (ContinueCard), not walked here.')
+], note='Four tiles: the day, the month, the year and the decade. Under them the hub draws one more row when a reading is in progress (ContinueCard, V5Reader.jsx:172): "Continue reading", the title of that section, "Card k of n · d of t sections read" and a progress line. The census did not meet it, so it has no raw row. It is reading progress, not chart content.',
+   labels_extra=['Continue reading'])
 
 # ───────────────────────── the day: catalogue ─────────────────────────
 def lead_vars(hor, portrait=True):

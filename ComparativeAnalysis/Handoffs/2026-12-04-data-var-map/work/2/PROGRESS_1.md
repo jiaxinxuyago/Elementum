@@ -1,6 +1,6 @@
 # 2P1 progress
 
-One line a page, in the order of work/1a/pages.json. The page definitions are scripts in the scratchpad folder 2p1 (lib.py and p_*.py), and build.py writes every output again from them.
+One line a page, in the order of work/1a/pages.json. The page definitions are scripts (lib.py, need.py and p_*.py, kept in work/2/scripts_1 and in the scratchpad folder 2p1), and build.py writes every output again from them.
 
 - firstrun.loading done 10:02 (1 fields, 4 raw)
 - firstrun.step1 done 10:02 (1 fields, 12 raw)
@@ -49,3 +49,6 @@ One line a page, in the order of work/1a/pages.json. The page definitions are sc
 - app.tabbar done 10:13 (0 fields, 1 raw)
 
 Left: none
+
+Other outputs: vars_needed_1.json, trace_1.json, obsolete_pages.json (the three legacy pages), disputes_1.md, check_1.py (run it, it must print PASS).
+To build again after a restart: python3 work/2/scripts_1/build.py (a copy of the scratchpad scripts. It reads work/1a and work/2/base and writes every 2P1 output but disputes_1.md and check_1.py).

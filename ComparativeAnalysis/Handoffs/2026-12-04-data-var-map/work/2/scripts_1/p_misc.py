@@ -25,4 +25,4 @@ P('reading.wordsheet','the words sheet: div.wordpop.open with a dialog labelled 
 ],fix_force=[5,6,7],labels_extra=['So {remedy} it:','Nothing to force'])
 P('app.error','the error boundary\'s fallback is on screen (ErrorBoundary.jsx, hasError). Not walked, read from code',[],
   labels_extra=['Adjust birth data →'])
-P('app.tabbar','nav.tabbar under every tab page (ReadingTabBar.jsx:27)',[])
+P('app.tabbar','nav.tabbar under every tab page (ReadingTabBar.jsx:27)',[],fixed_extra={'icons':['tab-today','tab-guidance','tab-reading','tab-compat','tab-profile']})

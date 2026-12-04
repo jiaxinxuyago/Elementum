@@ -2935,7 +2935,8 @@
       "fixed": {
         "labels": [
           "Your Almanac",
-          "Across time"
+          "Across time",
+          "Continue reading"
         ],
         "icons": [
           "jny-ico-arrow-r"
@@ -2945,7 +2946,7 @@
         ],
         "marks": []
       },
-      "note": "Four tiles: the day, the month, the year and the decade. The last row is the reader's way back into a reading in progress (ContinueCard), not walked here."
+      "note": "Four tiles: the day, the month, the year and the decade. Under them the hub draws one more row when a reading is in progress (ContinueCard, V5Reader.jsx:172): \"Continue reading\", the title of that section, \"Card k of n · d of t sections read\" and a progress line. The census did not meet it, so it has no raw row. It is reading progress, not chart content."
     },
     {
       "id": "almanac.month",
@@ -4853,9 +4854,9 @@
           "type": "text.vocab",
           "from": "free",
           "singleton": true,
-          "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > b~20/500",
+          "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66)."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5043,9 +5044,9 @@
           "type": "text.vocab",
           "from": "free",
           "singleton": true,
-          "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > b~20/500",
+          "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66)."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5208,9 +5209,9 @@
           "type": "text.vocab",
           "from": "free",
           "singleton": true,
-          "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > b~20/500",
+          "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66)."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5415,9 +5416,9 @@
           "type": "text.vocab",
           "from": "free",
           "singleton": true,
-          "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > b~20/500",
+          "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66)."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5639,9 +5640,9 @@
           "type": "text.vocab",
           "from": "free",
           "singleton": true,
-          "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > b~20/500",
+          "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66)."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5852,9 +5853,9 @@
           "type": "text.vocab",
           "from": "free",
           "singleton": true,
-          "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > b~20/500",
+          "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66)."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",

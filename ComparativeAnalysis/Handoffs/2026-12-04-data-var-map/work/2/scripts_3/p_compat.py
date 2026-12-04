@@ -63,7 +63,8 @@ def add_page(phase, name, dated, note, extra=(), labels_extra=()):
                     note='energyHero(other.element, other.stem) (' + CF + ':160): the painting of their Day Master\'s element and polarity. Before the date is in, the door painting stands here.'))
     fs += [
         F('Your seat: Day Master seal', 'image', ['image.stem_seal'], R('cfb-seat > span.cfb-ring > img'), singleton=True, note='StemSeal of the reader\'s Day Master (Seats, ' + CF + ':111).'),
-        F('Your seat: archetype name', 'text.vocab', ['STEM.archetype_name'], R('cfb-pair > div.cfb-seat > b'), singleton=True, note='archetypeOf(user.stem) (' + CF + ':66).'),
+        F('Your seat: archetype name', 'text.vocab', ['STEM.archetype_name'], [R('cfb-pair > div.cfb-seat > b'), R('div.cfb-pair$', 'mark')], singleton=True,
+          note='archetypeOf(user.stem) (' + CF + ':66). The two seats also carry one spoken label for a screen reader, "You, {archetype}. {name}, {archetype}." (line 107), which the census took as a mark.'),
         F('Your seat: sign in words', 'derived', ['derived.dm_name'], R('cfb-pair > div.cfb-seat > small'), singleton=True, note='Polarity and element of the reader\'s Day Master (' + CF + ':151).'),
         F('Their seat: name', 'derived', ['derived.reader_input'], R('cfb-seat.them > span.cfb-lab'), note='The name typed on the first step, or "Them" (' + CF + ':105).'),
     ]
@@ -80,7 +81,7 @@ def add_page(phase, name, dated, note, extra=(), labels_extra=()):
                     note=QNOTE[phase] + '. An interface sentence with one slot.'))
     fs += list(extra)
     P('compat.add.' + phase, dict(FLOW, phase=phase, selector='div.cfb[data-phase="' + phase + '"]'), fs,
-      fx=[FX([R('div.cfb-pair$', 'mark'), R('svg.cfb-ringsvg')], 'marks', 'Seat ring of the person being added (it fills as the steps are done)')],
+      fx=[FX(R('svg.cfb-ringsvg'), 'marks', 'Seat ring of the person being added (it fills as the steps are done)')],
       note=note, labels_extra=labels_extra, name=name)
 add_page('current', None, True, 'Shown only when the gender step was answered "Prefer not to specify". The answer sets which way their life chapters run.', labels_extra=['See the two of you'])
 add_page('date', None, False, 'The second step. Their sign takes its seat when the date is confirmed.', extra=[

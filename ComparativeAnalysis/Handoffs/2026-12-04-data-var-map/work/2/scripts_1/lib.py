@@ -28,7 +28,7 @@ def N(id,type,name,axis,count,source,proof,forms=1,form_axis=None,alternates=1,u
     if id in BASE: raise SystemExit('already in base: '+id)
     u=units if units is not None else count*forms*alternates
     r={'id':id,'type':type,'name':name,'axis':axis,'count':count,'forms':forms,'form_axis':form_axis,'alternates':alternates,'units':u,
-       'written':(u if written is None else written),'status':status,'source':source}
+       'written':((0 if type in ('derived','metric') else u) if written is None else written),'status':status,'source':source}
     if outcomes is not None: r['outcomes']=outcomes
     r.update({'pages':[],'flags':flags or [],'flag_note':flag_note or {},'notes':notes,'proof':proof})
     if id in OTHERS: r['also_proposed_by_another_builder']=True
@@ -156,13 +156,14 @@ def build():
             mm=re.match(r'- (\S+) done (\S+)',l)
             if mm: old[mm.group(1)]=mm.group(2)
     with open(OUT+'PROGRESS_1.md','w') as fh:
-        fh.write('# 2P1 progress\n\nOne line a page, in the order of work/1a/pages.json. The page definitions are scripts in the scratchpad folder 2p1 (lib.py and p_*.py), and build.py writes every output again from them.\n\n')
+        fh.write('# 2P1 progress\n\nOne line a page, in the order of work/1a/pages.json. The page definitions are scripts (lib.py, need.py and p_*.py, kept in work/2/scripts_1 and in the scratchpad folder 2p1), and build.py writes every output again from them.\n\n')
         for pid in ORDER:
             if pid in PAGES:
                 n=len([f for f in PAGES[pid]['fields']])
                 fh.write(f'- {pid} done {old.get(pid,stamp)} ({n} fields, {len(BYPAGE.get(pid,{}))} raw)\n')
         left=[p for p in ORDER if p not in PAGES]
         fh.write('\nLeft: '+(', '.join(left) if left else 'none')+'\n')
+        fh.write('\nOther outputs: vars_needed_1.json, trace_1.json, obsolete_pages.json (the three legacy pages), disputes_1.md, check_1.py (run it, it must print PASS).\nTo build again after a restart: python3 work/2/scripts_1/build.py (a copy of the scratchpad scripts. It reads work/1a and work/2/base and writes every 2P1 output but disputes_1.md and check_1.py).\n')
     nf=sum(len(p['fields']) for p in pages)
     print(f'pages {len(pages)}/{len(ORDER)} fields {nf} trace {len(trace)} need {len(NEED)} errors {len(errs)}')
     for e in errs[:60]: print('  ERR',e)

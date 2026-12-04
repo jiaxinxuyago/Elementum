@@ -3493,10 +3493,17 @@
   },
   {
    "page": "compat.add.current",
+   "ord": 5,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.current",
    "ord": 12,
    "to": "field",
    "field": "Your seat: archetype name",
-   "folded": false
+   "folded": true
   },
   {
    "page": "compat.add.current",
@@ -3581,12 +3588,6 @@
   },
   {
    "page": "compat.add.current",
-   "ord": 5,
-   "to": "fixed",
-   "list": "marks"
-  },
-  {
-   "page": "compat.add.current",
    "ord": 6,
    "to": "fixed",
    "list": "labels"
@@ -3648,10 +3649,17 @@
   },
   {
    "page": "compat.add.date",
+   "ord": 5,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.date",
    "ord": 11,
    "to": "field",
    "field": "Your seat: archetype name",
-   "folded": false
+   "folded": true
   },
   {
    "page": "compat.add.date",
@@ -3721,12 +3729,6 @@
   },
   {
    "page": "compat.add.date",
-   "ord": 5,
-   "to": "fixed",
-   "list": "marks"
-  },
-  {
-   "page": "compat.add.date",
    "ord": 6,
    "to": "fixed",
    "list": "labels"
@@ -3813,10 +3815,17 @@
   },
   {
    "page": "compat.add.gender",
+   "ord": 5,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.gender",
    "ord": 12,
    "to": "field",
    "field": "Your seat: archetype name",
-   "folded": false
+   "folded": true
   },
   {
    "page": "compat.add.gender",
@@ -3908,12 +3917,6 @@
   },
   {
    "page": "compat.add.gender",
-   "ord": 5,
-   "to": "fixed",
-   "list": "marks"
-  },
-  {
-   "page": "compat.add.gender",
    "ord": 6,
    "to": "fixed",
    "list": "labels"
@@ -3976,10 +3979,17 @@
   },
   {
    "page": "compat.add.hour",
+   "ord": 5,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.hour",
    "ord": 12,
    "to": "field",
    "field": "Your seat: archetype name",
-   "folded": false
+   "folded": true
   },
   {
    "page": "compat.add.hour",
@@ -4064,12 +4074,6 @@
   },
   {
    "page": "compat.add.hour",
-   "ord": 5,
-   "to": "fixed",
-   "list": "marks"
-  },
-  {
-   "page": "compat.add.hour",
    "ord": 6,
    "to": "fixed",
    "list": "labels"
@@ -4144,10 +4148,17 @@
   },
   {
    "page": "compat.add.hourwindow",
+   "ord": 5,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.hourwindow",
    "ord": 11,
    "to": "field",
    "field": "Your seat: archetype name",
-   "folded": false
+   "folded": true
   },
   {
    "page": "compat.add.hourwindow",
@@ -4208,12 +4219,6 @@
    "ord": 4,
    "to": "fixed",
    "list": "icons"
-  },
-  {
-   "page": "compat.add.hourwindow",
-   "ord": 5,
-   "to": "fixed",
-   "list": "marks"
   },
   {
    "page": "compat.add.hourwindow",
@@ -4308,10 +4313,17 @@
   },
   {
    "page": "compat.add.name",
+   "ord": 5,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.name",
    "ord": 11,
    "to": "field",
    "field": "Your seat: archetype name",
-   "folded": false
+   "folded": true
   },
   {
    "page": "compat.add.name",
@@ -4364,12 +4376,6 @@
    "ord": 4,
    "to": "fixed",
    "list": "icons"
-  },
-  {
-   "page": "compat.add.name",
-   "ord": 5,
-   "to": "fixed",
-   "list": "marks"
   },
   {
    "page": "compat.add.name",
