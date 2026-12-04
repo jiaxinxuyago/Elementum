@@ -1,0 +1,28 @@
+// Phase 1B: read the engine's own outputs for the reference chart (shapes only). Read-only.
+const A = '/home/user/elementum/Elementum_App/src/';
+const { calculateBaziChart } = await import(A + 'engine/calculator.js');
+const { buildEnergyChart } = await import(A + 'engine/buildEnergyChart.js');
+const { dayMetrics } = await import(A + 'engine/dayMetrics.js');
+const { compatMetrics, ringNumber } = await import(A + 'engine/compatMetrics.js');
+const { computeCompatibility } = await import(A + 'engine/compatibility.js');
+const fm = await import(A + 'engine/functionMetrics.js');
+const jd = await import(A + 'components/journey/journeyData.js');
+const { STEM_CARD_DATA } = await import(A + 'content/index.js');
+const alm = await import(A + 'engine/almanac/index.js');
+const chart = calculateBaziChart({ year: 1995, month: 4, day: 29, hour: 18, location: 'Beijing', gender: 'male' });
+const other = calculateBaziChart({ year: 1996, month: 12, day: 14, hour: 9, location: 'Beijing', gender: 'female' });
+const ec = buildEnergyChart(chart);
+const sh = (v, d = 0) => v == null ? v : typeof v === 'string' ? (v.length > 40 ? v.slice(0, 40) + '…' : v) : Array.isArray(v) ? (d > 2 ? `[${v.length}]` : v.slice(0, 3).map((x) => sh(x, d + 1)).concat(v.length > 3 ? [`…${v.length}`] : [])) : typeof v === 'object' ? (d > 2 ? `{${Object.keys(v).length}}` : Object.fromEntries(Object.entries(v).slice(0, 16).map(([k, x]) => [k, sh(x, d + 1)]))) : typeof v === 'function' ? 'fn' : v;
+console.log('chart keys', Object.keys(chart).join(','));
+console.log('ec', JSON.stringify(sh(ec)).slice(0, 900));
+const dm = dayMetrics(chart, { date: '2026-12-04' }); console.log('day', JSON.stringify(sh(dm)).slice(0, 700)); console.log('day bars', (dm.bars || dm.metrics || []).map((b) => `${b.key}|${b.label}|${b.kind}`).join(' ; '));
+const cm = compatMetrics(chart, other); console.log('compat', JSON.stringify(sh(cm)).slice(0, 500)); console.log('compat bars', (cm.bars || []).map((b) => `${b.key}|${b.label}|${b.kind}`).join(' ; '), 'ring', ringNumber(cm.bars));
+console.log('compatibility', JSON.stringify(sh(computeCompatibility(chart.dayMaster, other.dayMaster))).slice(0, 600));
+const m = jd.buildJourneyModel({ chart, ec, identity: {}, card: STEM_CARD_DATA[chart.pillars.day.stem] });
+console.log('model keys', Object.keys(m).join(','));
+console.log('byEl.metal keys', Object.keys(m.byEl.metal).join(','));
+const es = jd.buildElementScreen(m, 'wood'); console.log('elScreen keys', Object.keys(es).join(','));
+console.log('metrics', JSON.stringify(sh(es.metrics ?? fm.functionMetrics(m.byEl.wood, m.condition))).slice(0, 700));
+const g = jd.buildMergedModel(m, chart); console.log('merged keys', Object.keys(g).join(','), '| row keys', Object.keys(g.rows.metal).join(','));
+console.log('periodKeywords', JSON.stringify(fm.periodKeywords(chart.dayMaster.stem, '丙', '午')));
+const rp = alm.readPeriod ? Object.keys(alm).join(',') : ''; console.log('almanac exports', rp);

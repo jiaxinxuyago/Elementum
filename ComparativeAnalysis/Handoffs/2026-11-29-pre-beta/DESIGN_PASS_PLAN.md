@@ -1397,3 +1397,6 @@ Taken as the go. Decisions by the director, under the owner's leave to choose:
 
 Owner, verbatim, as the work began: "Can you do a buddy check from a different agent after each phase and proceed with the next phase after a buddy-check (QA check)? so that the full task can run auto-pilot"
 Adopted: every phase is built by one agent and checked by a different one, which re-derives a sample and writes PASS or FAIL with evidence. Blockers are fixed and rechecked before the next phase starts. The task runs through without waiting on the owner, and stops only for something only the owner can decide.
+
+Owner, verbatim, before logging off: "Make sure every phase will have a buddy-check. The result should specifically notify me any new axis needs to be created, any data field that needs to be flag since it homes to a special family. These needs to be specially flagged. Now give me a total estimate of how long this task will run in cloud? I am about of log off"
+Adopted in the brief (§4b): every axis and field carries flags (`NEW_AXIS`, `SPECIAL_FAMILY`, `COUNT_UNPROVEN`, `AXIS_CHANGED`), gathered at the top of the document, on their own sheet, as a dev bar filter, and in the final report. Estimate given: about 9 to 12 hours in the cloud with a buddy check on each of the six phases.

@@ -1,0 +1,5 @@
+- start 1B: brief read
+- read audit docs (COVERAGE/METHODS/ASSETS), station shapes surveyed
+- unit key grammars surveyed for 5 unit files
+- dev server 5191 up; textwalk.mjs (census clone, text sampler) started for ref
+- inv_station.py written: 98 registry fields, 34 templated, 115 ore sets

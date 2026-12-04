@@ -47,9 +47,9 @@ The owner also ruled: JSON is the source. The document and the spreadsheet are g
 
 The source is JSON in `Reading/Database/datamap/`. Split into files so each can be diffed:
 
-- `axes.json`: the axis family catalogue. Each axis: `id` (UPPER_SNAKE, compound axes joined with `·` in display and `_` in ids, following the station's folder names where one exists), `name`, `count`, `members` (the full list, in taxonomy order, or a rule when the list is long), `of` (the primitive axes a compound is made of), `basis` (one or two sentences: the BaZi reason this is a class of archetypes and why the count is what it is), `count_source` (the code constant or file that proves the count), `status` (`live`, `planned`, `obsolete`).
+- `axes.json`: the axis family catalogue. Each axis: `id` (UPPER_SNAKE, compound axes joined with `·` in display and `_` in ids, following the station's folder names where one exists), `name`, `count`, `members` (the full list, in taxonomy order, or a rule when the list is long), `of` (the primitive axes a compound is made of), `basis` (one or two sentences: the BaZi reason this is a class of archetypes and why the count is what it is), `count_source` (the code constant or file that proves the count), `status` (`live`, `planned`, `obsolete`), `flags` (see 4b).
 - `variables.json`: every variable. Each: `id` (snake_case, the station key where one exists), `type`, `axis`, `count` (variants in that axis family), `units` (count times lines per variant, where a variant holds more than one line), `source` (station path and key, or engine function, or icon id pattern, or asset path pattern), `written` (how many variants exist today), `status` (`live`, `partial`, `planned`, `obsolete`), `notes`.
-- `pages.json`: every page of the new design. Each page: `id` (dotted, see below), `name`, `kind` (`catalogue`, `art`, `reading`, `flow`, `utility`), `reach` (how a script gets there), `tiers`, and `fields`: each field with `field` (the UI field name, in plain words a designer would use), `vars` (variable ids), `axis`, `count`, `type`, `tier` (who sees it), `note`. A catalogue or art page lists only its singleton persistent data.
+- `pages.json`: every page of the new design. Each page: `id` (dotted, see below), `name`, `kind` (`catalogue`, `art`, `reading`, `flow`, `utility`), `reach` (how a script gets there), `tiers`, and `fields`: each field with `field` (the UI field name, in plain words a designer would use), `vars` (variable ids), `axis`, `count`, `type`, `tier` (who sees it), `flags` (see 4b), `note`. A catalogue or art page lists only its singleton persistent data.
 - `obsolete.json`: retired variables and fields: the variable, its axis and count, where its content still lives (station `__ore` path, or code), when and why it was retired, and what replaced it.
 
 Variable types (the `type` field), fixed:
@@ -66,6 +66,16 @@ Variable types (the `type` field), fixed:
 The display form everywhere (dev bar, document, spreadsheet): `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 Page ids are dotted and name a page TEMPLATE, not a numbered page (a reading whose page count varies by chart is one template per kind of page). Scheme: `firstrun.<step>`, `revelation.<part>`, `reading.catalogue`, `reading.sheet`, `reading.energy` (the two tiles), `reading.energy.own.<part>`, `reading.energy.fn.<part>`, `reading.dm.<part>`, `guidance.hub`, `guidance.domains`, `guidance.domain.<part>`, `guidance.chapters.<part>`, `guidance.stars.<part>`, `guidance.blueprint.<part>`, `guidance.mentor`, `codex.entry`, `almanac.hub`, `almanac.day`, `almanac.day.sits.<part>`, `almanac.day.cond.<part>`, `almanac.month...`, `almanac.year...`, `compat.door`, `compat.add.<step>`, `compat.reveal`, `compat.fit.<part>`, `compat.meas.<part>`, `profile`, `profile.chart`, `upgrade.sheet`, and whatever else the build shows.
+
+## 4b. Flags for the owner (owner's instruction, 2026-12-04)
+
+The owner, verbatim: "The result should specifically notify me any new axis needs to be created, any data field that needs to be flag since it homes to a special family. These needs to be specially flagged."
+
+So every axis and every field carries a `flags` list, and the flagged items are gathered in one place in every output (the top section of the document, a sheet of their own in the spreadsheet, a filter in the dev bar, and the final report):
+- `NEW_AXIS`: an axis family that does not exist in the station or in REA_01 today and must be created. Give its members, count, BaZi basis and the fields that need it.
+- `SPECIAL_FAMILY`: a field whose home is not one of the plain archetype families. For example: it is keyed by a calendar sign and not by the chart (a year or day sign), by two charts at once (a pair), by a computed outcome (a measure's level), by a set whose count can grow (one painting a year), by a compound no existing folder holds, or its true axis is a judgement call. Say why in one line.
+- `COUNT_UNPROVEN`: a count that could not be proven from the code.
+- `AXIS_CHANGED`: a variable whose axis in the old map differs from what the code now does.
 
 ## 5. The axis law (the director's starting catalogue, to be proven against the code)
 

@@ -1,0 +1,1 @@
+- 06:22 started 1A, read brief and the walkers

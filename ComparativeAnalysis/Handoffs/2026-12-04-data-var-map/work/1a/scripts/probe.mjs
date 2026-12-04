@@ -1,0 +1,21 @@
+// probe: print an outline of what a route or journey call shows. usage: node probe.mjs <chart> <tier> <js-steps>
+import { open, CHARTS, sleep } from './lib.mjs';
+const [chart = 'ref', tier = 'seeker', what = '', date = ''] = process.argv.slice(2);
+const S = await open({ date: date || null }); await S.fresh(); await S.seed(CHARTS[chart], tier);
+const outline = async (label, scope = null, full = false) => {
+  const items = await S.collect(scope);
+  const c = { t: 0, i: 0, g: 0, m: 0 }; for (const it of items) c[it.k]++;
+  console.log(`\n== ${label} | text ${c.t} icon ${c.i} img ${c.g} mark ${c.m} | hash ${await S.page.evaluate(() => location.hash)}`);
+  if (full) for (const it of items.sort((a, b) => a.b[1] - b.b[1] || a.b[0] - b.b[0])) console.log(` ${it.k} y${String(it.b[1]).padStart(5)} ${it.p.slice(-90).padEnd(90)} ${(it.t || it.u || (it.use || []).join(',') || it.a || it.c || it.fp || '').slice(0, 90)}`);
+  return items;
+};
+const unit = () => S.page.evaluate(() => { const lf = [...document.querySelectorAll('.lf')].find((e) => window.__fc.vis(e)); if (!lf) return null; const n = lf.querySelectorAll('.lf-prog i').length; const at = lf.querySelectorAll('.lf-prog i.on').length; const body = lf.querySelector('.lf-body'); const cand = [...body.querySelectorAll('*')].filter((e) => !e.closest('[data-lf-off]') && e.getAttribute('class')); const us = cand.filter((e) => /(^| )(dmr-page|dmp-sec|enp-page|fnp-page|dpp-page|cmp-leaf|alp|al-card|lc-[a-z]+|st-[a-z]+|bp-[a-z]+|dh-[a-z]+)( |$)/.test(e.getAttribute('class'))).slice(0, 3).map((e) => e.getAttribute('class') + ' ' + [...e.attributes].filter((a) => /^data-/.test(a.name)).map((a) => `${a.name}=${a.value}`).join(' ')); const h = [...body.querySelectorAll('h1,h2,h3,.paper-h,[class*="-h"],[class*="ey"]')].filter((e) => window.__fc.vis(e)).slice(0, 3).map((e) => e.textContent.trim().slice(0, 50)); return { leaf: lf.getAttribute('data-leaf'), n, at, us, h }; });
+const walk = async (label, full = false) => { await S.rewind(); for (let i = 1; i <= 45; i++) { await sleep(350); const u = await unit(); console.log(`-- ${label} card ${i}:`, JSON.stringify(u)); if (full) await outline(`${label} c${i}`, null, true); if (!(await S.next())) break; await sleep(500); } };
+const buttons = async (label) => { const b = await S.page.evaluate(() => { const o = {}; for (const e of document.querySelectorAll('button, a, [role="button"], [role="tab"], summary, [onclick]')) { if (!window.__fc.vis(e) || e.closest('nav.tabbar')) continue; const k = window.__fc.pathOf(e).split(' > ').slice(-2).join(' > '); (o[k] ||= []).push((e.getAttribute('aria-label') || e.textContent || '').trim().slice(0, 28)); } return o; }); console.log(`\n## buttons ${label} | ${await S.page.evaluate(() => location.hash)}`); for (const [k, v] of Object.entries(b)) console.log(`  ${k.padEnd(70)} x${v.length}  ${[...new Set(v)].slice(0, 6).join(' | ')}`); };
+const skel = async (label, depth = 3) => { const s = await S.page.evaluate((D) => { const lf = [...document.querySelectorAll('.lf')].find((e) => window.__fc.vis(e)); if (!lf) return 'no reader'; const body = lf.querySelector('.lf-body'); const f = (e, d) => { if (e.hasAttribute('data-lf-off')) return ''; const kids = [...e.children].map((c) => f(c, d + 1)).filter(Boolean); const c = (e.getAttribute('class') || '').trim().replace(/\s+/g, '.'); const me = e.tagName.toLowerCase() + (c ? '.' + c : ''); if (d >= D) return me; const own = [...e.childNodes].filter((n) => n.nodeType === 3 && n.nodeValue.trim()).map((n) => n.nodeValue.trim().slice(0, 24)).join(' '); return me + (own ? `"${own}"` : '') + (kids.length ? '[' + kids.join(', ') + ']' : ''); }; return f(body, 0); }, depth); console.log(`~~ ${label}: ${s}`); };
+const walkS = async (label, depth = 4) => { await S.rewind(); for (let i = 1; i <= 45; i++) { await sleep(350); await skel(`${label} c${i}`, depth); if (!(await S.next())) break; await sleep(500); } };
+const ctx = { skel, walkS, S, outline, walk, unit, sleep, CHARTS, buttons };
+const fn = new Function('ctx', `const { skel, walkS, S, outline, walk, unit, sleep, CHARTS, buttons } = ctx; return (async () => { ${what} })();`);
+try { await fn(ctx); } catch (e) { console.log('FAIL', String(e).slice(0, 400)); }
+console.log('errs', S.errs.length, S.errs.slice(0, 3));
+await S.close();
