@@ -7,12 +7,13 @@ Written by the housekeeping session (session_01YXTNNQz6xY3gk9hcikgD9t) on the ow
 | | Files | Size |
 |---|---|---|
 | Deleted, task 1 (handoffs) | 782 | 20.45 MB |
-| Deleted, task 2 (cleanup) | 0 | 0 |
-| Deleted, all | 782 | 20.45 MB |
+| Deleted, task 2 (cleanup) | 1 | 0 |
+| Deleted, all | 783 | 20.45 MB |
 | Moved to `Memory/handoffs/` | 49 | 0.44 MB |
+| Kept in `ComparativeAnalysis/Handoffs/` for now | 200 | 9 MB |
+| Kept in the cleanup scope after review | everything else | see task 2 |
 
-
-Every deleted file is still in git history. To read one: `git show <hash>:<path>`. To bring a folder back: `git checkout <hash> -- <path>`. The hash in each row is the last commit that changed the path, and the path is whole at that commit.
+Every deleted file is still in git history. To read one: `git show <hash>:<path>`. To bring a folder back: `git checkout <hash> -- <path>`. The hash in each row is a commit that holds the whole path as it was before deletion.
 
 ## Task 1, the handoffs
 
@@ -238,5 +239,71 @@ These lines name a package that was deleted. They read as history (what a writer
 
 ## Task 2, the cleanup
 
-Not done yet when this version was written. This file is updated when it is.
+### Deleted
+
+| Path | Files | Size | Last commit | Why |
+|---|---|---|---|---|
+| `ComparativeAnalysis/Reference/competitor-voice/owner-screenshots/.gitkeep` | 1 | 0 | 2f36c92 | Empty placeholder file. The folder holds ten screenshots, so the placeholder does nothing |
+
+### Why so little was deleted
+
+The rule for this task was strict: a file goes only if nothing reads or cites it, it is not the only record of a ruling or of measured results, its purpose has ended, and no tool needs it. I checked every folder in scope against that rule by script (citations, readers in code, byte-identical copies, generated pages and their builders, last commit dates). Outside the handoffs, almost every file failed at least one test, most often because a key document or a station file cites it as a record. The large savings that remain all need a decision the rule did not let me take. They are in the list for the owner below.
+
+The clone this session started from held only 50 commits, so every file looked as if it was committed on 2026-12-03. I fetched history back to 2026-11-01 to apply the 14 day rule properly.
+
+### What was checked and kept
+
+| Path | Size | Why it stays |
+|---|---|---|
+| `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/` | 45 MB | Committed to in the last 14 days (2026-12-03). Off limits. Not examined. |
+| `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/` | 27 MB | Committed to on 2026-11-29 (domains and life-chapters). Off limits. Its `almanac/` part was last changed on 2026-11-14 but sits in the same audit, so I left the whole folder. |
+| `ComparativeAnalysis/Evaluations/content-completion-2026-11-29/`, `humanized-2026-11-29/` | 1.5 MB | Committed to in the last 14 days. Off limits. |
+| `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/` | 5.9 MB | Rounds 2 to 4 are superseded by round 5, but four scripts read them: `Prompts/out/handoff/2026-10-17-r2-pairs/package.mjs`, `2026-10-17-r2-passages/package.mjs`, `2026-10-17-r3-minor/package.mjs`, `2026-10-17-r4-minor/package.mjs`. `RULINGS.md` is the record. Cited by PM documents. |
+| `ComparativeAnalysis/Evaluations/batch-1` to `batch-5` (five folders) | 2.7 MB | The record of each batch: the audits, the owner's picks, the adoption files. Cited by REA documents and BIZ. No builder can remake them. |
+| `ComparativeAnalysis/Evaluations/domains-audit-2026-10-17/` | 2.1 MB | Measured results. Cited by PM and by a brief in `Prompts/out`. |
+| `ComparativeAnalysis/Evaluations/revelation-2026-11-05/` | 2.1 MB | `EVAL.md` is the rubric the Beta 1 plan scores against. `ladder.js` in the app and the station cite the folder. The HTML pages have builders, but the builders point at a scratch folder that no longer exists, and a Design Library brief cites `blade-revelation.html` as the source of the storyboard. |
+| `ComparativeAnalysis/Evaluations/elementum-evaluation-2026-09-17/`, `elementum-review-pack/` | 1.1 MB | The reconciled evaluation and its cited snapshot. Cited by `Operations/README.md`, REA documents and BIZ. |
+| `ComparativeAnalysis/Evaluations/handoff-geng-golden-2026-09-23/`, `handoff-geng-golden-2026-10-01/` | 0.5 MB | The owner's read results of the first rounds. Cited by REA documents and the prompt backlog. `Prompts/deck.mjs` writes into the second. |
+| `ComparativeAnalysis/Evaluations/llm-ab-test-2026-09-21/`, `type-release-2026-11-14/`, the two loose files | 0.1 MB | Small records, each cited by a key document or a reference study. |
+| `ComparativeAnalysis/Prompts/` tools, `runs/`, `data/`, `audit/`, `reference/` | 0.5 MB | The station's tools and their inputs. |
+| `ComparativeAnalysis/Prompts/out/` | 37 MB, 1,559 files | The assembled prompts and the model outputs of every round. `compare.mjs` reads it, several `package.mjs` and `gate.mjs` scripts live in it, and hundreds of station files in `Reading/Database/templates/` name a path in it as `rewrite_station`. |
+| `ComparativeAnalysis/Reference/` | 10.7 MB | The owner's competitor screenshots (10.5 MB) and two studies. Source material. |
+| `archive/` | 0.6 MB | Kept for reference, as the owner asked for folders named archive. |
+| `tools/` (root) | 16 KB | Two live tools, named by the Design Library pages and `Design/Source/manifest.md`. |
+| `Marketing/` | 32 KB | Live content library, born 2026-10-23. |
+| `Memory/` older notes (six files) | 57 KB | See the list for the owner. |
+| `Design/Library/`, `Design/Assets/`, `Design/Source/`, `Design/Wireframes/` | 143 MB | No two files in these folders are byte-identical, and no file is a generated page that a script can remake without the app running. Nothing deleted. See the list below. |
+| Repository root | | Only `.gitignore`. Nothing loose. |
+
+### Design, outside Documents: what looks outdated (listed, not deleted)
+
+| Path | Size | Note |
+|---|---|---|
+| `Design/Library/Elementum Design Handoff_JourneyCatalogue/` | 53 MB, 9 files | A design handoff from before November (last commit 2026-11-05 or earlier). One file, `p6-breakdown-boards.html`, is 33 MB. Still cited by DES_13, the Library pages, `Design/Source/manifest.md` and `tokens.css`. The biggest single saving in the repository if the owner rules it finished. |
+| `Design/Library/Library_Screens/Reading_Journey.html` | 4.6 MB | Captures of the app dated 2026-07-28. The page itself says to re-run `tools/capture-reading-screens.mjs` after any UI change. The app has changed a great deal since. |
+| `Design/Library/Library_Backgrounds.html`, `Library_Components.html`, `Library_Iconography.html`, `Library_Primitives.html` | 14.7 MB | Each has a second copy in `Elementum_App/public/Library/` and the two copies are no longer identical. One of each pair is stale. |
+| `Design/Wireframes/` | 188 KB | The d13 wireframes. Cited by DES_13 and HANDOFF_PART1. Last commit 2026-11-05 or earlier. |
+| `Design/Assets/Backgrounds/` | 4.4 MB, 24 files | Every file is byte-identical to a file in `Elementum_App/public`. Kept because Design is the source side and the app's copy is off limits. |
+| `Design/Library/Design_Pass_2026-10/` | 22 MB | In use (last commit 2026-12-02). The `Ink_Painting_Artifacts/` pages are 1 to 2 MB each. Not outdated, listed for size only. |
+| `Design/Library/obsolete-icons/` | 164 KB | Kept, as instructed. |
+
+### Kept, for the owner to decide
+
+1. **`ComparativeAnalysis/Prompts/out/` (37 MB).** The outputs of rounds that landed weeks ago. Deleting them breaks the `rewrite_station` paths in the station files and a handful of scripts. Decide whether the station should keep pointing at them.
+2. **`Design/Library/Elementum Design Handoff_JourneyCatalogue/` (53 MB).** A handoff by name. If its work is in the app, it can go once DES_13 and the Library pages stop citing it.
+3. **The recent evaluations (73 MB together):** `beta1-content-audit-2026-11-30/` and `section-audit-2026-10-21/`. Off limits today. Both hold many `pages.json` snapshots and generated review pages beside their builders. Worth one pass when the Beta 1 audit closes.
+4. **`final-audit-2026-10-17/round-2` to `round-4` (3.8 MB).** Superseded by round 5. They stay only because four one-time `package.mjs` scripts read them. If those scripts are finished, both can go.
+5. **The four handoff folders a tool reads** (`2026-10-17-domains`, `2026-12-02-year-reading`, `2026-11-29-humanized-language`, `2026-10-01-geng-golden-v07`). To move them, the data the tools read (`research/qiongtong-tiaohou.json`, `research/shensha-rules.json`, the year `batch/`) would better live in `Reading/Database/`, and the tools would be changed to match. `2026-10-17-domains` also holds eight rounds of review pages (most of its 4 MB) that could be deleted then.
+6. **`ComparativeAnalysis/Prompts/handoff.mjs`** still writes new packages to `ComparativeAnalysis/Handoffs/`. Decide whether generated packages count as handoffs and should go to `Memory/handoffs/` too.
+7. **The five September notes in `Memory/`** (`2026-09-11` to `2026-09-23`). By the folder's own rule the newest note is the live one and older notes are history. They are cited only by each other and by dispatch prompts of landed work. I kept them because the README says old notes are never rewritten, and I could not prove that no ruling lives only there.
+8. **`ComparativeAnalysis/Reference/competitor-voice/owner-screenshots/` (10.5 MB).** Three of the screenshots are 3 MB each. They are the owner's own material.
+9. **The older evaluation records** (batches 1 to 5, the domains audit, the September evaluation, about 9 MB). All are cited as records. They could move to an archive if the owner wants `Evaluations/` to hold only current work.
+10. **The duplicated Design Library pages** in `Design/Library/` and `Elementum_App/public/Library/`. Decide which side is the source.
+11. **A citation that was already broken:** `2026-10-22-capacitor-shell/STEPS.md` is cited by DES_15 and PM_02 but exists only on the branch `capacitor-shell`.
+
+### Things worth knowing
+
+- The zips were not all plain copies of their folders. Eleven of the fifteen were an earlier seal of the package, with a few files that differ from the folder. Both versions are in history at commit 49a6937.
+- Some moved folders hold one-time builder scripts (`2026-10-19-life-chapters-content/round-1/build.mjs` and `round-2/build2.mjs`) written to run from the old place. They were not run or changed. If one is ever run again, check its paths first.
+- `npm run check` and `npm run build` passed before the work, after task 1 and after task 2.
 
