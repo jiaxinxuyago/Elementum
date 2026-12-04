@@ -116,3 +116,17 @@ ROWS = [
 ('read', P+'zhengyin_hour_branch · relations', "Your people are the ones you were kind to first, relatives, old students and neighbours you helped years ago. They turn up with news and stay for your stories, and you value the staying more than the news.",
  'S070: being looked after was in five fields; the people line no longer says it. It also carries item 2\'s change (QS-001).'),
 ]
+ROWS += [
+('read', P+'zhengcai_month_branch · reading', "You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
+ '"Your progress at work looks slow at first and surprises people later" was the Career paragraph\'s claim (a career that grows season by season).'),
+('read', P+'zhengyin_month_branch · domain_readings.Career', "At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise and get trusted with the questions that need a careful answer.",
+ '"What you study out of sight is what gets you noticed" was the teaser\'s claim (a name resting on what you know).'),
+('read', P+'qisha_year_stem · domain_readings.Career', "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins. You wear that armour in any field you enter and choose fields worth wearing it for.",
+ 'QS-032\'s TWEAK (item 8) without "because that early pressure became your qualification", which was the teaser\'s claim (pressure that forged you early).'),
+('read', P+'shishen_month_stem · domain_readings.Career', "Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in.",
+ '"you make your best things when you care about them" was the reading\'s claim (work you enjoy is the work you do).'),
+('read', P+'bijian_hour_branch · reading', "In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be.",
+ '"you lean on the few people you trust" was the teaser\'s claim (a few friends who turned into family). It also carries item 2\'s era change.'),
+('read', P+'zhengcai_hour_branch · domain_readings.Family', "You hold your family up with what you provide, the rent helped and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought.",
+ '"the bills met" was the reading\'s phrase. It also carries item 2\'s change.'),
+]

@@ -105,3 +105,38 @@ if __name__ == '__main__':
         print('\n# 2 era'); [print(' ', s, n) for s, n in era.items()]; print(thisyear)
         print('\n# 3 sample runs (before -> after)'); [print(' ', i, runs_before[sp[i]], '->', runs_after[sp[i]]) for i in sorted(sp)]
         print('\n# 4 restated'); [print(' ', s, v) for s, v in rest.items()]
+# 5 (pages) · on the rescore2 Blueprint pages: the most bond lines opening "In your … Chapter," on one page, and the longest
+# run of part 3 lines (seen, inside, close) opening on "You"
+bp = json.load(open(os.path.join(R2, 'blueprint/pages.json')))
+def bp_measure(src):
+    chap, run3 = [], []
+    for p in bp:
+        n = 0; best = cur = 0
+        for s in p['sections']:
+            t = s['text']; k = s['key']
+            if k in src and k in S0 and S0[k] == t: t = src[k]
+            if s['head'] == '4 · BOND' and re.match(r'In your \w+ Chapter,', t): n += 1
+            if s['head'].startswith('3 ·'):
+                if re.match(r'You\b', t): cur += 1; best = max(best, cur)
+                else: cur = 0
+        chap.append(n); run3.append(best)
+    return max(chap), sum(1 for x in chap if x >= 3), max(run3), round(sum(run3) / len(run3), 2)
+# 1 (read) · the lines read for item 1 and the rows that changed them
+def read_set(src):
+    out = set()
+    for k in src:
+        if k.endswith('· defline'): continue
+        if k.startswith('POSITION ') and '_day_branch' in k: out.add(k)
+        elif re.match(r'TEMPLATED tpl_depth · bond\.\w+\.[a-z_]*day', k) or re.match(r'TEMPLATED tpl_depth · year_bond\.\w+\.day$', k): out.add(k)
+        elif 'domain_gaps.' in k: out.add(k)
+        elif 'Family' in k and not k.endswith('.lived_past'): out.add(k)
+    return out
+if __name__ == '__main__':
+    print('5 Blueprint pages (161): most "In your … Chapter," bond openers on a page, pages with 3 or more, longest part 3 "You" run, mean run: before', bp_measure({}), 'after', bp_measure(OV))
+    rs = read_set(S0)
+    ch = []
+    bj = os.path.join(R3, 'batch.json')
+    if os.path.exists(bj): ch = [x for x in json.load(open(bj)) if x['key'] in rs and x['item'].startswith('1 ')]
+    from collections import Counter
+    grp = lambda k: 'Day seat' if '_day_branch' in k else 'Day Gate bond or year bond' if 'tpl_depth' in k else 'gap row' if 'domain_gaps' in k else 'Family (under 35)'
+    print('1 read for item 1:', len(rs), dict(Counter(grp(k) for k in rs)), '; changed by item 1 rows:', len(ch), dict(Counter(grp(x['key']) for x in ch)))

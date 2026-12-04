@@ -326,7 +326,7 @@
   },
   {
    "key": "POSITION bijian_hour_branch · reading",
-   "text": "In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, though you lean on the few people you trust more than you admit."
+   "text": "In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be."
   },
   {
    "key": "POSITION bijian_hour_branch · relations",
@@ -622,7 +622,7 @@
   },
   {
    "key": "POSITION zhengcai_hour_branch · domain_readings.Family",
-   "text": "You hold your family up with what you provide, the bills met and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought."
+   "text": "You hold your family up with what you provide, the rent helped and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought."
   },
   {
    "key": "POSITION zhengcai_hour_branch · domain_readings.Health",
@@ -1633,6 +1633,22 @@
    "text": "You take the love you are given as a service that will keep coming, and stop noticing what it costs."
   },
   {
+   "key": "POSITION zhengcai_month_branch · reading",
+   "text": "You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Career",
+   "text": "At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise and get trusted with the questions that need a careful answer."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_readings.Career",
+   "text": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for."
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_readings.Career",
+   "text": "Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in."
+  },
+  {
    "key": "TEMPLATED tpl_domains · domain_note.ahead.Career",
    "text": "From here your work moves with the rest of your life."
   },
@@ -1675,10 +1691,6 @@
   {
    "key": "POSITION zhengguan_year_branch · domain_readings.Growth",
    "text": "You grow within clear frameworks, finishing your courses and earning each step while raising the standards you took in young. You climb the way a vine climbs a trellis. You give each programme everything it asks for and leave any that gives nothing back."
-  },
-  {
-   "key": "POSITION qisha_year_stem · domain_readings.Career",
-   "text": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for."
   },
   {
    "key": "POSITION shishen_year_stem · relations",

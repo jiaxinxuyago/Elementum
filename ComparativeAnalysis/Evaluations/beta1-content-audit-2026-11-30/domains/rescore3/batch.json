@@ -730,12 +730,12 @@
  },
  {
   "id": "DR3-082",
-  "item": "2 · Hour seat cards",
+  "item": "2 · Hour seat cards + 6 · seat cards, one job per field",
   "key": "POSITION bijian_hour_branch · reading",
   "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_hour_branch.json",
   "old": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, though you lean on the few people you trust more than you admit.",
-  "new": "In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, though you lean on the few people you trust more than you admit.",
-  "note": "(QS-002) QS-002: the era form varied from the teaser's, with the reader as subject."
+  "new": "In your Late Chapter you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and some weeks are harder than they needed to be.",
+  "note": "(QS-002 · read) QS-002: the era form varied from the teaser's, with the reader as subject. \"you lean on the few people you trust\" was the teaser's claim (a few friends who turned into family). It also carries item 2's era change."
  },
  {
   "id": "DR3-083",
@@ -1396,12 +1396,12 @@
  },
  {
   "id": "DR3-156",
-  "item": "2 · Hour seat cards",
+  "item": "2 · Hour seat cards + 6 · seat cards, one job per field",
   "key": "POSITION zhengcai_hour_branch · domain_readings.Family",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_hour_branch.json",
   "old": "In your Late Chapter you hold your family up with what you provide, the bills met and the table full this month. You spend on the people after you now, on days you share with them, and you count a good week together as money well used.",
-  "new": "You hold your family up with what you provide, the bills met and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought.",
-  "note": "(QS-002) QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18. \"this month\" and \"now\" out."
+  "new": "You hold your family up with what you provide, the rent helped and the table full. You count a week of outings with them as money well used, and you spend on those days without a second thought.",
+  "note": "(QS-002 · read) QS-002: the era named only in the reading and the teaser; this field is now true at any age from 18. \"this month\" and \"now\" out. \"the bills met\" was the reading's phrase. It also carries item 2's change."
  },
  {
   "id": "DR3-157",
@@ -3673,6 +3673,42 @@
  },
  {
   "id": "DR3-409",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengcai_month_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_month_branch.json",
+  "old": "You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
+  "new": "You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, turning down quick gains that would ask you to become someone else. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
+  "note": "(read) \"Your progress at work looks slow at first and surprises people later\" was the Career paragraph's claim (a career that grows season by season)."
+ },
+ {
+  "id": "DR3-410",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION zhengyin_month_branch · domain_readings.Career",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_month_branch.json",
+  "old": "At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise. What you study out of sight is what gets you noticed in daylight, on its own slow schedule.",
+  "new": "At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise and get trusted with the questions that need a careful answer.",
+  "note": "(read) \"What you study out of sight is what gets you noticed\" was the teaser's claim (a name resting on what you know)."
+ },
+ {
+  "id": "DR3-411",
+  "item": "6 · seat cards, one job per field + 8 · TWEAKs from the three reports",
+  "key": "POSITION qisha_year_stem · domain_readings.Career",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
+  "old": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick and choose one worth wearing it for.",
+  "new": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for.",
+  "note": "(read · QS-032) QS-032's TWEAK (item 8) without \"because that early pressure became your qualification\", which was the teaser's claim (pressure that forged you early). QS-032's fix (its second \", and you\" folded, rule 9) (\"pick and choose\" parsed twice and read as an order)."
+ },
+ {
+  "id": "DR3-412",
+  "item": "6 · seat cards, one job per field",
+  "key": "POSITION shishen_month_stem · domain_readings.Career",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_month_stem.json",
+  "old": "At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design, a lesson or an event people enjoy.",
+  "new": "Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design or a lesson or an event people enjoy. Colleagues see the care in what you hand in.",
+  "note": "(read) \"you make your best things when you care about them\" was the reading's claim (work you enjoy is the work you do)."
+ },
+ {
+  "id": "DR3-413",
   "item": "8 · TWEAKs from the three reports",
   "key": "TEMPLATED tpl_domains · domain_note.ahead.Career",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
@@ -3681,7 +3717,7 @@
   "note": "(QD-022) QD-022: the note sat under gap rows that already say \"choosing\" and \"the life you have chosen\". The filed text (\"From here your work follows the life you lead.\") would copy the Social note (\"From here your circle follows the life you lead.\"), so the close differs; same meaning."
  },
  {
-  "id": "DR3-410",
+  "id": "DR3-414",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION qisha_hour_branch · domain_climb.Family.lived",
   "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_hour_branch.json",
@@ -3690,7 +3726,7 @@
   "note": "(QD-023) QD-023's fix as filed (\"the younger ones\" twice)."
  },
  {
-  "id": "DR3-411",
+  "id": "DR3-415",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION zhengyin_month_stem · domain_climb.Mind.recognition",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_month_stem.json",
@@ -3699,7 +3735,7 @@
   "note": "(QD-024) QD-024: \"until … before you do\" was redundant. The filed fix joins on \", so you forget\", which the Domains gate bars; \"which is why\" keeps it."
  },
  {
-  "id": "DR3-412",
+  "id": "DR3-416",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION zhengcai_day_branch · domain_climb.Love.recognition",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
@@ -3708,7 +3744,7 @@
   "note": "(QD-025) QD-025's fix as filed (a broken idiom, \"you let romance wait first\")."
  },
  {
-  "id": "DR3-413",
+  "id": "DR3-417",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION piancai_day_branch · domain_climb.Love.ahead",
   "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
@@ -3717,7 +3753,7 @@
   "note": "(QD-027) QD-027's fix as filed (it repeated the headline's \"widen your life\")."
  },
  {
-  "id": "DR3-414",
+  "id": "DR3-418",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION qisha_year_stem · domain_climb.Career.recognition",
   "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
@@ -3726,7 +3762,7 @@
   "note": "(QD-030) QD-030: \"as if\" attached to the wrong clause. The filed fix joins on \", so serious work\", which the Domains gate bars (\", so\"); the same sentence with the cause in front."
  },
  {
-  "id": "DR3-415",
+  "id": "DR3-419",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION shishen_month_branch · domain_climb.Career.recognition",
   "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_month_branch.json",
@@ -3735,7 +3771,7 @@
   "note": "(QD-031) QD-031's fix as filed (\"work\" four times in three sentences)."
  },
  {
-  "id": "DR3-416",
+  "id": "DR3-420",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION pianyin_day_branch · domain_climb.Mind.ahead",
   "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_day_branch.json",
@@ -3744,7 +3780,7 @@
   "note": "(QD-033) QD-033: the beat closed on \"the work\" as subject. The filed close (\"and you think better for it\") is the best-when shape the Domains gate bars as a close, so the thinking is the subject of the joined clause and the reader of the sentence."
  },
  {
-  "id": "DR3-417",
+  "id": "DR3-421",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION zhengcai_month_branch · domain_readings.Wealth",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_month_branch.json",
@@ -3753,7 +3789,7 @@
   "note": "(QS-029) QS-029's fix as filed (\"every pay\")."
  },
  {
-  "id": "DR3-418",
+  "id": "DR3-422",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION jiecai_year_stem · domain_readings.Social",
   "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_year_stem.json",
@@ -3762,7 +3798,7 @@
   "note": "(QS-030) QS-030's fix as filed (a grammar slip)."
  },
  {
-  "id": "DR3-419",
+  "id": "DR3-423",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION zhengguan_year_branch · domain_readings.Growth",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_year_branch.json",
@@ -3771,16 +3807,7 @@
   "note": "(QS-031) QS-031's fix as filed (a number slip)."
  },
  {
-  "id": "DR3-420",
-  "item": "8 · TWEAKs from the three reports",
-  "key": "POSITION qisha_year_stem · domain_readings.Career",
-  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_year_stem.json",
-  "old": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear your armour in whatever field you pick and choose one worth wearing it for.",
-  "new": "You knew authority first as a weight you carried and later as something you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. You wear that armour in any field you enter and choose fields worth wearing it for.",
-  "note": "(QS-032) QS-032's fix (its second \", and you\" folded, rule 9) (\"pick and choose\" parsed twice and read as an order)."
- },
- {
-  "id": "DR3-421",
+  "id": "DR3-424",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION shishen_year_stem · relations",
   "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_year_stem.json",
@@ -3789,7 +3816,7 @@
   "note": "(QS-033) QS-033's fix as filed (a broken apposition)."
  },
  {
-  "id": "DR3-422",
+  "id": "DR3-425",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION zhengguan_year_branch · health_line",
   "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_year_branch.json",
@@ -3798,7 +3825,7 @@
   "note": "(QS-034) QS-034's fix as filed (a six-word run shared with the Horizon Year health line)."
  },
  {
-  "id": "DR3-423",
+  "id": "DR3-426",
   "item": "8 · TWEAKs from the three reports",
   "key": "POSITION jiecai_day_branch · health_line",
   "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
@@ -3807,7 +3834,7 @@
   "note": "(QS-035) QS-035's fix as filed (both Rival health lines opened \"You burn energy in\")."
  },
  {
-  "id": "DR3-424",
+  "id": "DR3-427",
   "item": "8 · TWEAKs from the three reports",
   "key": "STRUCTURE yuejie_ge · status.strained.unchecked",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
@@ -3816,7 +3843,7 @@
   "note": "(QB-024) QB-024's fix as filed (\"win\" five times on the page)."
  },
  {
-  "id": "DR3-425",
+  "id": "DR3-428",
   "item": "8 · TWEAKs from the three reports",
   "key": "STRUCTURE shangguan_ge · status.formed.none.seal",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
@@ -3825,7 +3852,7 @@
   "note": "(QB-025) QB-025's fix as filed (\"study\" twice)."
  },
  {
-  "id": "DR3-426",
+  "id": "DR3-429",
   "item": "8 · TWEAKs from the three reports",
   "key": "TEMPLATED tpl_depth · bond.harm.year_hour",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
