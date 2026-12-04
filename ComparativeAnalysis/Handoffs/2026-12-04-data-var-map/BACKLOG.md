@@ -120,3 +120,16 @@ No must fix. Four should fix, and six notes. Each is now an item.
 | B20 | The sweep passes a page told by its route alone when the page draws nothing (the Mentor screen, the profile). Such a page must show one of its own fields | doing (the builder of B8) |
 | B21 | Six notes of the check, all in the map's tools: the new-axis warning does not see a file put in a card folder. `set-count` exits 0 when the loader still fails. The workbook's Flags sheet says 564 rows where the totals say 552 bindings. The cited-line warning catches only a line past the end of a file. A station file that is not JSON skips the whole recount with exit 0. No check keeps `_recount.json` | todo, after B16 (the same files) |
 
+
+## B10 and B16, the builder's first report (2026-12-04, 23:25 UTC). Not pushed: a change, then its buddy check, come first
+
+Built in a worktree of its own, gated there, nothing committed. Report: `work/9/SUMMARY.md`. Questions: `work/9/QUESTIONS.md`.
+
+- B10. `00_AXES.md`, `00_NEW_AXES/`, `00_INDEX.md`, `00_ORE_FILES.md`. Machine files keep their underscore.
+- B16. 122 live axes. All 115 classes have a folder. 121 of 122 list their members (23 lists added, each equal to its count. `PART` has none, by its nature). 359 templates, one a variable. 10,982 slots: 8,737 point at where the line lives today, 756 are worked out by the engine, 725 wait for a writer, 764 can never occur. The 725 equal the map's number to write. No station JSON changed. 363 new files, 3.6 MB.
+- Weak, in the builder's words: 4 templates list slots by station key and not by member. 11 code-held variables do not reconcile to the unit (152 fewer pointers than the map counts lines). A pointer to code names the file and the table, not a line a member. 141 of the 327 written lines out of reach are counted in a header, not marked on a slot. The year lines have no empty slots for the next year sign.
+- The production build: the code in every built file is the same, and 25 of 335 files get a new name, because the dev bar's chunk names the map copy by a hash. It was so before this work, with every map change.
+
+The director's rulings on the builder's questions: Q1 A (the 12 facts keyed by no axis sit in `00_NO_AXIS/`), Q3 A (`held_in`), Q4 A (the row of the removed icon stays, marked as gone). Q2 changed: a station key that another session adds, removes or renames must never fail that session's check, so a template behind the station is a warning with its cure, and the check still fails on a missing template, a missing or unknown slot and a hand-changed pointer. The builder is making that change.
+
+For the owner: Q5 (empty places for the next year sign, 戊申, about 210 slots) and Q6 (the renamed built files).
