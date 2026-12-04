@@ -1,0 +1,1588 @@
+{
+  "pages": [
+    {
+      "id": "guidance.blueprint.open",
+      "name": "Blueprint: the opening page",
+      "area": "guidance",
+      "kind": "reading",
+      "component": "BlueprintPage",
+      "file": "src/components/journey/DepthViews.jsx",
+      "reach": "__journeyGo('blueprint'), page 1",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": {
+        "route": "app-guidance",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "selector": "div.dpp-page.dpp-bpopen"
+      },
+      "fields": [
+        {
+          "field": "Opening painting",
+          "vars": [
+            {
+              "var": "image.dm_painting",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "locked_for": [],
+          "singleton": true,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page.dpp-open > div.dpp-arthead > img.paper-art",
+          "flags": [],
+          "note": "The first of the Day Master's three paintings: dmArt(dmStem, 1), JourneyStage.jsx:1649, drawn by PaperArt (DepthViews.jsx:47)."
+        },
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Structure name",
+          "vars": [
+            {
+              "var": "code.chartDepth.STRUCTURE_NAME",
+              "axis": "STRUCTURE",
+              "count": 11
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "locked_for": [],
+          "singleton": true,
+          "sel": "div.paper.dpp-page.dpp-open > div.dpp-arthead > div.dpp-arttitle > h2.paper-h",
+          "flags": [
+            "NEW_AXIS",
+            "NOT_IN_STATION"
+          ],
+          "note": "The headline \"A {name} structure\" and the Chinese name under it: B.title and B.zh from STRUCTURE_NAME (chartDepth.js:35), depthResolve.js:331 to 333. Free and Seeker read the name. The reading under it is Advisor. NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+        },
+        {
+          "field": "Structure reading",
+          "vars": [
+            {
+              "var": "tpl_depth · STRUCTURE · reading",
+              "axis": "STRUCTURE",
+              "count": 11
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.jstage > div.dpp.dpp-blueprint > div.paper.dpp-page.dpp-open > p.paper-p",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "B.structure.reading, the unit \"STRUCTURE {id} · reading\" (depthResolve.js:236). DepthViews.jsx:481 draws it for Advisor only. NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. 2 variables are keyed by it, so it must be created."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · ENERGY BLUEPRINT",
+          "Your energy blueprint",
+          "Your structure",
+          "What your chart runs on and lacks",
+          "Seen and unseen",
+          "Pairings and clashes",
+          "The shape your chart takes and the force that leads it.",
+          "The energy your chart needs most and the one it holds too much of.",
+          "What shows on the surface of your chart and what works underneath.",
+          "Where your gates join forces and where they pull against each other.",
+          "1",
+          "2",
+          "3",
+          "4",
+          "The four parts of your Blueprint open with Advisor.",
+          "Tap to go on",
+          "Open with Advisor",
+          "典",
+          "The terms, in the Codex"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-lock",
+          "jny-ico-arrow-r",
+          "jny-ico-chev-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "guidance.blueprint.pairings",
+      "name": "Blueprint: pairings",
+      "area": "guidance",
+      "kind": "reading",
+      "component": "BlueprintPage",
+      "file": "src/components/journey/DepthViews.jsx",
+      "reach": "__journeyGo('blueprint'), Next",
+      "tiers": [
+        "advisor"
+      ],
+      "signal": {
+        "route": "app-guidance",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "4 · Pairings and clashes"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Ties figure: a line for each bond between gates",
+          "vars": [
+            {
+              "var": "metric.blueprint_figures.marks",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b.fit-top > div.bpf.bpf-gates.m-ties",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "GatesFigure mode \"ties\" (BlueprintFigures.jsx:76, Arcs at line 51): the branches only, with an unbroken line for a join and a broken line for a clash, a punishment or a harm. From pairs.bonds. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Ties figure: sign of each tie",
+          "vars": [
+            {
+              "var": "code.BlueprintFigures.TIE_ZH",
+              "axis": "BOND",
+              "count": 6
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.bpf.bpf-gates.m-ties > div.bpf-arcs.{dir} > span.bpf-tie.soft > b~12/500/uc",
+          "flags": [
+            "NEW_AXIS",
+            "NOT_IN_STATION"
+          ],
+          "note": "The sign over each line: 合, 冲, 刑 or 害 (BlueprintFigures.jsx:27 and 67). NEW_AXIS: No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of BOND_GATE_SET."
+        },
+        {
+          "field": "Ties figure: element ink dots",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-branches > span.bpf-cell > span.bpf-pair > span.v5-dot.bpf-dot",
+          "flags": [],
+          "note": "One ink dot and mark behind each branch, by its element."
+        },
+        {
+          "field": "Ties figure: branch signs",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-branches > span.bpf-cell > span.bpf-pair > span.bpf-glyph",
+          "flags": [],
+          "note": "The three or four branches of the chart. An unknown hour draws \"?\"."
+        },
+        {
+          "field": "Pairing: name",
+          "vars": [
+            {
+              "var": "TG_PATTERN.name_en",
+              "axis": "TG_PAIRING",
+              "count": 9
+            },
+            {
+              "var": "TG_PATTERN.name_zh",
+              "axis": "TG_PAIRING",
+              "count": 9
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "\"{English name} · {Chinese name}\" of each pairing of gods the chart holds (tp.en and tp.zh of TG_PATTERNS, depthResolve.js:309). ×0 to several. AXIS_CHANGED: TG_PAIRING: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D)."
+        },
+        {
+          "field": "Bond: label",
+          "vars": [
+            {
+              "var": "code.depthResolve.bond_label",
+              "axis": "BOND",
+              "count": 6
+            },
+            {
+              "var": "code.positions.GATES",
+              "axis": "GATE",
+              "count": 4
+            },
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0,
+              "when": "the branch signs"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+          "flags": [
+            "NEW_AXIS",
+            "NOT_IN_STATION"
+          ],
+          "note": "One label a bond: the two gates, the verb and the classical spelling of the pair (depthResolve.js:324 to 325). NEW_AXIS: No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of BOND_GATE_SET."
+        },
+        {
+          "field": "Pairing: line",
+          "vars": [
+            {
+              "var": "tpl_depth · TG_PATTERN · blueprint_line",
+              "axis": "TG_PAIRING",
+              "count": 9
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The unit \"TG_PATTERN {key} · blueprint_line\" (depthResolve.js:309). A pairing shows only when its classical condition holds (pairingHolds). AXIS_CHANGED: TG_PAIRING: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D)."
+        },
+        {
+          "field": "Bond: line",
+          "vars": [
+            {
+              "var": "tpl_depth · TEMPLATED · bond",
+              "axis": "BOND_GATE_SET",
+              "count": 41
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "The unit \"bond.{kind}.{gates}\", in its lived, coming or past form by the reader's age (depthResolve.js:319 to 327). One line a pair of gates, the strongest bond first. NEW_AXIS: BOND_GATE_SET: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created. SPECIAL_FAMILY: BOND_GATE_SET: One of its parts is computed (GATE_SET)."
+        },
+        {
+          "field": "No hard bond line",
+          "vars": [
+            {
+              "var": "tpl_depth · TEMPLATED · bond",
+              "axis": "BOND_GATE_SET",
+              "count": 41
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p.dpp-note",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "The unit bond.none_hard, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:330). NEW_AXIS: BOND_GATE_SET: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created. SPECIAL_FAMILY: BOND_GATE_SET: One of its parts is computed (GATE_SET)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · ENERGY BLUEPRINT",
+          "4 · Pairings and clashes",
+          "?",
+          "Hour",
+          "Year",
+          "Month",
+          "Day",
+          "典",
+          "The terms, in the Codex",
+          "The end of this section",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-chev-r",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "guidance.blueprint.runs",
+      "name": "Blueprint: runs",
+      "area": "guidance",
+      "kind": "reading",
+      "component": "BlueprintPage",
+      "file": "src/components/journey/DepthViews.jsx",
+      "reach": "__journeyGo('blueprint'), Next",
+      "tiers": [
+        "advisor"
+      ],
+      "signal": {
+        "route": "app-guidance",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "2 · What your chart runs on and lacks"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Share figure: five ink dots sized by share",
+          "vars": [
+            {
+              "var": "metric.element_share.percent",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "metric.blueprint_figures.marks",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b.fit-top > div.bpf.bpf-share",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "ShareFigure (BlueprintFigures.jsx:118): the five element dots, each sized by its percent of the chart. The one or two leading elements are lit (B.fig.top). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Share figure: percent of each element",
+          "vars": [
+            {
+              "var": "metric.element_share.percent",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.fit-b.fit-top > div.bpf.bpf-share > span~9/400/uc > small~12/400",
+          "flags": [],
+          "note": "×5. The same shares the dominance wheel shows (bpShares, JourneyStage.jsx:585)."
+        },
+        {
+          "field": "Share figure: element names",
+          "vars": [
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.fit-b.fit-top > div.bpf.bpf-share > span~9/400/uc > span~9/400/uc",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "note": "All five names, always in the order wood, fire, earth, metal, water (BlueprintFigures.jsx:22 and 23)."
+        },
+        {
+          "field": "Strongest energies line",
+          "vars": [
+            {
+              "var": "tpl_depth · TEMPLATED · strongest",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills the slots {a} and {b}"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "The lead \"Strongest.\" is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:274 to 276), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:61). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Missing god: label",
+          "vars": [
+            {
+              "var": "code.depthResolve.missing_label",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "GOD.persona_name",
+              "axis": "GOD",
+              "count": 10,
+              "when": "fills the slot for a persona"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "One label for each god the chart holds no seat of (depthResolve.js:279 to 281). ×0 to several. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Missing god: line",
+          "vars": [
+            {
+              "var": "tpl_depth · GOD · missing",
+              "axis": "GOD",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [],
+          "note": "The unit \"GOD {god} · missing\" (depthResolve.js:284), under its label."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · ENERGY BLUEPRINT",
+          "2 · What your chart runs on and lacks",
+          "Missing.",
+          "Tap to go on",
+          "Strongest."
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "guidance.blueprint.season",
+      "name": "Blueprint: season",
+      "area": "guidance",
+      "kind": "reading",
+      "component": "BlueprintPage",
+      "file": "src/components/journey/DepthViews.jsx",
+      "reach": "__journeyGo('blueprint'), Next",
+      "tiers": [
+        "advisor"
+      ],
+      "signal": {
+        "route": "app-guidance",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "2 · What your season asks"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Season figure: what the birth month asks for",
+          "vars": [
+            {
+              "var": "metric.blueprint_figures.marks",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b.fit-top > div.bpf.bpf-season",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "SeasonFigure (BlueprintFigures.jsx:135): the birth month and one seal for each stem its season asks for (1 to 5), dimmed when the chart does not hold it. From B.fig.asks. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Season figure: birth month ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf.bpf-season > span.bpf-born > span.bpf-pair.lg > span.v5-dot.bpf-dot",
+          "flags": [],
+          "note": "The ink dot and mark of the month branch's element."
+        },
+        {
+          "field": "Season figure: birth month branch",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf.bpf-season > span.bpf-born > span.bpf-pair.lg > span.bpf-glyph",
+          "flags": [],
+          "note": "The branch of the month pillar."
+        },
+        {
+          "field": "Season figure: seals of the stems asked for",
+          "vars": [
+            {
+              "var": "image.stem_seal",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.bpf.bpf-season > span.bpf-asks > span.bpf-ask > img~16/400",
+          "flags": [],
+          "note": "StemSeal for each stem the season asks for (BlueprintFigures.jsx:146). Any of the ten stem seals, not only the Day Master's. ×1 to 5."
+        },
+        {
+          "field": "Season cell name",
+          "vars": [
+            {
+              "var": "derived.season_cell",
+              "axis": "STEM_MONTH",
+              "count": 120
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "\"{lunar month}{Day Master stem} · 穷通宝鉴\", for example 八月乙 (DepthViews.jsx:496). The second half is a label. NEW_AXIS: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        },
+        {
+          "field": "Season need: label",
+          "vars": [
+            {
+              "var": "code.depthResolve.need_label",
+              "axis": "SHOWN",
+              "count": 3
+            },
+            {
+              "var": "GOD.persona_name",
+              "axis": "GOD",
+              "count": 10,
+              "when": "fills the slot for a persona"
+            },
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0,
+              "when": "the stem the season asks for"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "note": "One label for each stem the season asks for that the chart holds (depthResolve.js:290). ×0 to 5. NEW_AXIS: No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of GOD_SHOWN. SPECIAL_FAMILY: A computed state."
+        },
+        {
+          "field": "Season figure: rank and state under each seal",
+          "vars": [
+            {
+              "var": "code.depthResolve.need_label",
+              "axis": "SHOWN",
+              "count": 3
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.bpf.bpf-season > span.bpf-asks > span.bpf-ask > small~9/400/uc",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "note": "Two short words under each seal: the rank (first need, second need, third need, need, support) and where the stem shows (on show, inside, hidden deep, not in your chart, not in your known gates). BlueprintFigures.jsx:134 to 149. NEW_AXIS: No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of GOD_SHOWN. SPECIAL_FAMILY: A computed state."
+        },
+        {
+          "field": "Season reading",
+          "vars": [
+            {
+              "var": "tpl_depth · SEASON · reading",
+              "axis": "STEM_MONTH",
+              "count": 120
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "The unit \"SEASON {stem}.{month branch} · reading\" (depthResolve.js:285). All 120 cells are written and reached. NEW_AXIS: STEM_MONTH: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        },
+        {
+          "field": "Season and structure bridge line",
+          "vars": [
+            {
+              "var": "tpl_depth · TEMPLATED · bridge",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills the slot {element}"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "Drawn only when the season warns against the god the structure is built on (depthResolve.js:288 to 289). One unit, bridge.season_structure, with the slot {element}. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Season need: line",
+          "vars": [
+            {
+              "var": "tpl_depth · GOD · season_need",
+              "axis": "GOD_SHOWN",
+              "count": 30
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "The unit \"GOD {god} · season_need.{shown|rooted|hidden}\" (depthResolve.js:291). NEW_AXIS: GOD_SHOWN: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created. SPECIAL_FAMILY: GOD_SHOWN: One of its parts is a computed state (SHOWN)."
+        },
+        {
+          "field": "Seek and Ease: ink dots",
+          "vars": [
+            {
+              "var": "metric.role.pole",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.fit-b > div.bpf-se > span.bpf-seside > span.v5-dot.bpf-dot",
+          "flags": [],
+          "note": "SeekEase (BlueprintFigures.jsx:157): the energies the chart grows under \"Seek\" and the ones it releases under \"Ease\", as ink dots. From m.seek and m.skip (JourneyStage.jsx:1649)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · ENERGY BLUEPRINT",
+          "2 · What your season asks",
+          "your birth month asks for",
+          "Your season · 调候.",
+          "Seek",
+          "Ease",
+          "Tap to go on",
+          "· 穷通宝鉴"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ar-up",
+          "jny-ar-down",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      },
+      "notes": "When the chart has no season cell this page does not exist and the Seek and Ease marks close the page before it."
+    },
+    {
+      "id": "guidance.blueprint.seen",
+      "name": "Blueprint: seen",
+      "area": "guidance",
+      "kind": "reading",
+      "component": "BlueprintPage",
+      "file": "src/components/journey/DepthViews.jsx",
+      "reach": "__journeyGo('blueprint'), Next",
+      "tiers": [
+        "advisor"
+      ],
+      "signal": {
+        "route": "app-guidance",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "3 · Seen"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Gates figure: which cells are lit and marked",
+          "vars": [
+            {
+              "var": "metric.blueprint_figures.marks",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b.fit-top > div.bpf.bpf-gates.m-plain",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "GatesFigure mode \"plain\" (BlueprintFigures.jsx:76): the stems lit and the branches dimmed. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Gates figure: element ink dots",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-stems > span.bpf-cell > span.bpf-pair > span.v5-dot.bpf-dot",
+          "flags": [],
+          "note": "One ink dot and one element mark behind each sign, chosen by the element of that stem or branch (Dot, BlueprintFigures.jsx:31). ×7 or ×8 cells."
+        },
+        {
+          "field": "Gates figure: stem and branch signs",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-stems > span.bpf-cell > span.bpf-pair > span.bpf-glyph",
+          "flags": [],
+          "note": "The reader's own four pillars: three or four stems over three or four branches (buildPillars, JourneyStage.jsx:584). An unknown hour draws \"?\"."
+        },
+        {
+          "field": "Seen: persona label",
+          "vars": [
+            {
+              "var": "GOD.persona_name",
+              "axis": "GOD",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+          "flags": [],
+          "note": "\"the {persona}\", with \", twice\" or \", three times\" when the god shows on more than one stem (depthResolve.js:298). One label a god."
+        },
+        {
+          "field": "Seen: line",
+          "vars": [
+            {
+              "var": "tpl_depth · GOD · seen",
+              "axis": "GOD_SEEN_KIND",
+              "count": 20
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "The unit \"GOD {god} · seen.plain\" (depthResolve.js:298). One line a god. NEW_AXIS: GOD_SEEN_KIND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · ENERGY BLUEPRINT",
+          "3 · Seen",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "in plain view",
+          "?",
+          "you",
+          "inside",
+          "In plain view.",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "guidance.blueprint.structure",
+      "name": "Blueprint: structure",
+      "area": "guidance",
+      "kind": "reading",
+      "component": "BlueprintPage",
+      "file": "src/components/journey/DepthViews.jsx",
+      "reach": "__journeyGo('blueprint'), Next",
+      "tiers": [
+        "advisor"
+      ],
+      "signal": {
+        "route": "app-guidance",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "1 · Your structure"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Gates figure: which cells are lit and marked",
+          "vars": [
+            {
+              "var": "metric.blueprint_figures.marks",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b.fit-top > div.bpf.bpf-gates.m-structure",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "GatesFigure mode \"structure\" (BlueprintFigures.jsx:76): the month branch marked as the strongest seat, your own stem marked \"you\", and \"shows here\" on the stems the hidden stem shows on. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Gates figure: element ink dots",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-stems > span.bpf-cell.shows > span.bpf-pair > span.v5-dot.bpf-dot",
+          "flags": [],
+          "note": "One ink dot and one element mark behind each sign, chosen by the element of that stem or branch (Dot, BlueprintFigures.jsx:31). ×7 or ×8 cells."
+        },
+        {
+          "field": "Gates figure: stem and branch signs",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-stems > span.bpf-cell.shows > span.bpf-pair > span.bpf-glyph",
+          "flags": [],
+          "note": "The reader's own four pillars: three or four stems over three or four branches (buildPillars, JourneyStage.jsx:584). An unknown hour draws \"?\"."
+        },
+        {
+          "field": "Hidden stems of the strongest seat",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            },
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf.bpf-gates.m-structure > div.bpf-hid > span.bpf-pair.sm > span.v5-dot.bpf-dot",
+          "flags": [],
+          "note": "The one to three stems hidden in the month branch, each with its ink dot. The one that names the structure stays lit (BlueprintFigures.jsx:109 to 113)."
+        },
+        {
+          "field": "Why this structure",
+          "vars": [
+            {
+              "var": "tpl_depth · TEMPLATED · structure_rule",
+              "axis": "STRUCTURE_RULE",
+              "count": 9
+            },
+            {
+              "var": "GOD.persona_name",
+              "axis": "GOD",
+              "count": 10,
+              "when": "fills the slot for a persona"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills the slot {element}"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "note": "s.rule: the unit \"structure_rule.{how}\" filled with {element}, {count}, {god} and {holder} (depthResolve.js:334). how is one of nine rules that can name a structure. NEW_AXIS: STRUCTURE_RULE: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created. SPECIAL_FAMILY: STRUCTURE_RULE: A computed outcome of the structure rule."
+        },
+        {
+          "field": "Structure state",
+          "vars": [
+            {
+              "var": "code.depthResolve.statusLabel",
+              "axis": "STRUCTURE_STATUS",
+              "count": 3
+            },
+            {
+              "var": "tpl_depth · STRUCTURE · status",
+              "axis": "STRUCTURE_STATE",
+              "count": 87
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "NOT_IN_STATION",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "One paragraph: the status word in bold, then the state note keyed by structure, status, breaker and the path that formed it (depthResolve.js:247 to 262, DepthViews.jsx:504). NEW_AXIS: No folder in the station and no name in REA_01. No variable is keyed by it alone: it is a part of STRUCTURE_STATE. SPECIAL_FAMILY: STRUCTURE_STATE: Keyed by a computed outcome of the structure rules."
+        },
+        {
+          "field": "What protects it",
+          "vars": [
+            {
+              "var": "code.depthResolve.rescue_label",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_depth · TEMPLATED · rescue",
+              "axis": "FAMILY",
+              "count": 5
+            },
+            {
+              "var": "GOD.persona_name",
+              "axis": "GOD",
+              "count": 10,
+              "when": "fills the slot for a persona"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp-blueprint div.fit-b > div.dpp-item",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "Drawn only for a strained or broken structure that something protects (s.rescue, depthResolve.js:268 to 271, DepthViews.jsx:505). No walked chart had one. The engine run drew all 12 units (work/2/base/counts.md, section 4). The label names each decade that brings the protection. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · ENERGY BLUEPRINT",
+          "1 · Your structure",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "in plain view",
+          "?",
+          "shows here",
+          "you",
+          "inside",
+          "strongest seat",
+          "Hidden in your strongest seat",
+          "why · the revealed-stem rule",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "guidance.blueprint.unseen",
+      "name": "Blueprint: unseen",
+      "area": "guidance",
+      "kind": "reading",
+      "component": "BlueprintPage",
+      "file": "src/components/journey/DepthViews.jsx",
+      "reach": "__journeyGo('blueprint'), Next",
+      "tiers": [
+        "advisor"
+      ],
+      "signal": {
+        "route": "app-guidance",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "3 · Unseen"
+      },
+      "fields": [
+        {
+          "field": "Reader progress (page k of n, minutes)",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+          "flags": [],
+          "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+        },
+        {
+          "field": "Gates figure: which cells are lit and marked",
+          "vars": [
+            {
+              "var": "metric.blueprint_figures.marks",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b.fit-top > div.bpf.bpf-gates.m-inside",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "GatesFigure mode \"inside\" (BlueprintFigures.jsx:76): the branches lit and the stems dimmed. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        },
+        {
+          "field": "Gates figure: element ink dots",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-stems > span.bpf-cell > span.bpf-pair > span.v5-dot.bpf-dot",
+          "flags": [],
+          "note": "One ink dot and one element mark behind each sign, chosen by the element of that stem or branch (Dot, BlueprintFigures.jsx:31). ×7 or ×8 cells."
+        },
+        {
+          "field": "Gates figure: stem and branch signs",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": true,
+          "sel": "div.bpf-row.bpf-stems > span.bpf-cell > span.bpf-pair > span.bpf-glyph",
+          "flags": [],
+          "note": "The reader's own four pillars: three or four stems over three or four branches (buildPillars, JourneyStage.jsx:584). An unknown hour draws \"?\"."
+        },
+        {
+          "field": "Unseen: persona label",
+          "vars": [
+            {
+              "var": "GOD.persona_name",
+              "axis": "GOD",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+          "flags": [],
+          "note": "\"the {persona}\" for each god held inside a branch (depthResolve.js:299). One label a god."
+        },
+        {
+          "field": "Unseen: line",
+          "vars": [
+            {
+              "var": "tpl_depth · GOD · seen",
+              "axis": "GOD_SEEN_KIND",
+              "count": 20
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "The unit \"GOD {god} · seen.inside\" (depthResolve.js:299). One line a god. NEW_AXIS: GOD_SEEN_KIND: No folder in the station and no name in REA_01. 1 variable is keyed by it, so it must be created."
+        },
+        {
+          "field": "Seen and unseen closing line",
+          "vars": [
+            {
+              "var": "tpl_depth · TEMPLATED · seen",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The unit seen.close, once, after the last inside line (depthResolve.js:300). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR READING · ENERGY BLUEPRINT",
+          "3 · Unseen",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "in plain view",
+          "?",
+          "you",
+          "inside",
+          "Inside.",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "ground plate (inline jpeg)"
+        ],
+        "marks": []
+      }
+    }
+  ]
+}

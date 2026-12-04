@@ -1,0 +1,261 @@
+{
+  "variables": [
+    {
+      "id": "derived.reader_progress",
+      "type": "derived",
+      "name": "Reader progress: page k of n and the minutes of reading",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/V5Reader.jsx",
+        "key": "LeafReader"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "Worked out on the page, never written.",
+      "proof": "V5Reader.jsx:141 draws one dot a page, line 142 prints `${cur + 1} of ${n} · ${min} min`. n is the count of pages the reading laid out for this chart and tier, min comes from the count of characters (minutesOf)."
+    },
+    {
+      "id": "code.archetypeSchema.ELEMENTS",
+      "type": "text.vocab",
+      "name": "Name of an element (Wood, Fire, Earth, Metal, Water)",
+      "axis": "ELEMENT",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 5,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "contract/archetypeSchema.js",
+        "key": "ELEMENTS"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "Five words. The same list is spelled in several files (BlueprintFigures.jsx NAME, depthResolve.js STEM_EL).",
+      "proof": "contract/archetypeSchema.js:52 ELEMENTS and engine/almanac/index.js:28 ELEMENTS hold the five names. BlueprintFigures.jsx:23 NAME prints them under the share figure. The chart carries the same words as chart.elements keys."
+    },
+    {
+      "id": "code.positions.DOMAIN_TAXONOMY",
+      "type": "text.vocab",
+      "name": "Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth)",
+      "axis": "DOMAIN",
+      "count": 8,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 8,
+      "written": 8,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "content/positions.js",
+        "key": "DOMAIN_TAXONOMY"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "",
+      "proof": "content/positions.js:32 DOMAIN_TAXONOMY and engine/almanac/index.js:29 DOMAINS hold the eight names. A domain page prints page.domain, which is one of them (domainsResolve.js resolveDomains)."
+    },
+    {
+      "id": "code.depthResolve.statusLabel",
+      "type": "text.vocab",
+      "name": "Status word of a structure (Formed. Formed, under strain. Broken.)",
+      "axis": "STRUCTURE_STATUS",
+      "count": 3,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveBlueprint · statusLabel"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "",
+      "proof": "depthResolve.js:247: { formed: \"Formed.\", strained: \"Formed, under strain.\", broken: \"Broken.\" }[s.status]. Drawn in bold before the state note at DepthViews.jsx:504."
+    },
+    {
+      "id": "code.depthResolve.rescue_label",
+      "type": "text.template",
+      "name": "Label over the line on what protects a structure",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveBlueprint · rescue.label"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "Slots: the persona name of the decade (GOD.persona_name) and its years.",
+      "proof": "depthResolve.js:269: \"what protects it\" alone, or \"what protects it · {persona} decade {start} to {end}\" for each decade that brings it. Drawn by item() at DepthViews.jsx:492."
+    },
+    {
+      "id": "code.depthResolve.missing_label",
+      "type": "text.template",
+      "name": "Label over a missing god line",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 7,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 7,
+      "written": 7,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveBlueprint · missing[].label"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "Seven clauses, joined by rule. Slots: the persona name (GOD.persona_name) and the years of a decade.",
+      "proof": "depthResolve.js:279 to 281 join up to three clauses with a middle dot: \"no {persona}\" (or \"not in your three known gates · your Hour Gate could hold it\" with no birth hour), \"your season asks for it too\", and one of four decade clauses (it comes with your decade now, it arrives with your decade, your {persona} decade is lived, no decade of yours brings it)."
+    },
+    {
+      "id": "code.depthResolve.need_label",
+      "type": "text.template",
+      "name": "Label of a season need (rank, stem, persona, where it shows)",
+      "axis": "SHOWN",
+      "count": 3,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 10,
+      "written": 10,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveBlueprint · needs[].label, STATE_WORD"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name).",
+      "proof": "depthResolve.js:287 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:134 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem."
+    },
+    {
+      "id": "derived.season_cell",
+      "type": "derived",
+      "name": "Name of the season cell (the lunar month and the Day Master stem, as the classic names it)",
+      "axis": "STEM_MONTH",
+      "count": 120,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 120,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/depth/season.js",
+        "key": "seasonOf · monthName"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {},
+      "notes": "Joined from the table, never written apart from it.",
+      "proof": "depthResolve.js:293: name = `${season.monthName}${dm}`, for example 八月乙. monthName is the cell.month of SEASON_TABLE (engine/depth/seasonTable.js), one of twelve, and dm one of ten stems. Drawn at DepthViews.jsx:496 before \"· 穷通宝鉴\"."
+    },
+    {
+      "id": "code.depthResolve.bond_label",
+      "type": "text.template",
+      "name": "Label of a bond between gates",
+      "axis": "BOND",
+      "count": 6,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 6,
+      "written": 6,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveBlueprint · bonds[].label, BOND_LABEL"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart.",
+      "proof": "depthResolve.js:56 BOND_LABEL holds six verbs (Binds with, Clashes with, Punishes, Harms, Joins, Repeats). Lines 324 and 325 build \"{Gate} {verb} {Gate} · {branches}{合|冲|害|刑}\", \"{Gate} and {Gate} share {branch} · 自刑\" and, for a full three-way punishment, \"{Gate}, {Gate} and {Gate} punish each other · {branches}刑\"."
+    },
+    {
+      "id": "code.BlueprintFigures.TIE_ZH",
+      "type": "text.vocab",
+      "name": "Sign of a tie on the gates figure (合, 冲, 刑, 害)",
+      "axis": "BOND",
+      "count": 6,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 4,
+      "written": 4,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/BlueprintFigures.jsx",
+        "key": "TIE_ZH"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {},
+      "notes": "Six kinds, four signs.",
+      "proof": "BlueprintFigures.jsx:27 TIE_ZH maps the six bond kinds to four signs (bind and frame 合, clash 冲, punish and selfpunish 刑, harm 害). Line 67 draws the sign over the line of each tie."
+    }
+  ]
+}
