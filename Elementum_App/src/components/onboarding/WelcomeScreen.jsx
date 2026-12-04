@@ -48,6 +48,10 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
   // redrawn through onboarding (unlocks intact). App.jsx's ReturningUserGate
   // takes the same path automatically on a cold open with a live session.
   const proceedSignedIn = () => (chart ? (onEnterApp || onContinue) : onContinue)();
+  // APP-ANON (owner A, 2026-12-04): a reader with a chart on this device and no
+  // account had only "Discover Yours" (all seven steps again) or sign in. For
+  // them the main button opens the reading, and a new chart is the quiet link.
+  const returning = !!chart && !user && !!onEnterApp;
 
   return (
     <div
@@ -161,7 +165,7 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
         }}
       >
         <button
-          onClick={onContinue}
+          onClick={returning ? onEnterApp : onContinue}
           style={{
             width: '100%',
             padding: '16px 22px',
@@ -187,7 +191,7 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
             e.currentTarget.style.transform = 'translateY(0)';
           }}
         >
-          Discover Yours
+          {returning ? 'Open Your Reading' : 'Discover Yours'}
           <span
             style={{
               fontFamily: "'EB Garamond', serif",
@@ -238,6 +242,20 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
                 </span>
                 <span style={{ color: BRONZE_DARK, fontWeight: 500 }}>→</span>
               </>
+            ) : returning ? (
+              <>
+                Have an account?
+                <span
+                  style={{
+                    color: BRONZE_DARK,
+                    fontStyle: 'normal',
+                    fontWeight: 500,
+                    letterSpacing: 0.3,
+                  }}
+                >
+                  Sign in
+                </span>
+              </>
             ) : (
               <>
                 Already mapped?
@@ -267,6 +285,18 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
             opacity: 0.75,
           }}
         >
+          {returning && (
+            <>
+              <button
+                type="button"
+                onClick={onContinue}
+                style={{ background: 'none', border: 0, padding: 0, font: 'inherit', color: 'inherit', cursor: 'pointer', textDecoration: 'underline', textUnderlineOffset: 2 }}
+              >
+                Start a new chart
+              </button>
+              <span style={{ margin: '0 6px' }}>·</span>
+            </>
+          )}
           <a href="/legal#terms" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'none' }}>Terms</a>
           <span style={{ margin: '0 6px' }}>·</span>
           <a href="/legal#privacy" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'none' }}>Privacy</a>
