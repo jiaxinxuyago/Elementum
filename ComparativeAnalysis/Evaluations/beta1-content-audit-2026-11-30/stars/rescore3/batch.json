@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "SF-001",
+  "item": "item 6",
+  "key": "TEMPLATED tpl_stars · star_void.own",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You carry everything else in this part of your life more lightly too, good and hard.",
+  "new": "You feel every other gift and cost in this part of your life run lighter.",
+  "note": "[QC-007] The auditor's text. The note now says size (\"run lighter\"), not an attitude, and no longer repeats the chip's \"more lightly\" on the Empty Seat's own card."
+ },
+ {
+  "id": "SF-002",
+  "item": "item 6",
+  "key": "TEMPLATED tpl_stars · star_void.own.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You carried the rest of those years more lightly as well, the kind and the hard.",
+  "new": "You felt the other gifts and costs of those years run lighter as well.",
+  "note": "[QC-008] The auditor's \"You felt every other gift and cost\" shares a five-word run with the present form, which the gate refuses (both notes sit on one gate page), so the lived form says \"the other gifts and costs\"."
+ },
+ {
+  "id": "SF-003",
+  "item": "item 4",
+  "key": "STAR guasu · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You keep more to yourself than usual and find that the calm suits you. You let some invitations go unanswered, content to hear the house stay still in the evenings.",
+  "new": "You keep more to yourself than usual and find that the calm suits you. Most evenings you are content to hear the house stay still.",
+  "note": "[QC-003] Sample line the owner saw. Changed only where the item requires it: item 4. \"You let some invitations go unanswered\" has other people inviting; the reader now clears the evenings. \"Than usual\" is kept: this is one of the three year units allowed it."
+ },
+ {
+  "id": "SF-004",
+  "item": "item 4",
+  "key": "STAR guasu · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In this decade you spend long stretches alone and you stand firmer inside yourself. On the evenings when nobody calls, you feel the cost, and you would choose the quiet again.",
+  "new": "In this decade you spend long stretches alone and stand firmer inside yourself. On the quiet evenings you feel the cost, and you would choose them again.",
+  "note": "[QC-018 QC-003] \"When nobody calls\" had a third person (nobody) act. The first joint is dropped so the unit keeps one \", and you\"."
+ },
+ {
+  "id": "SF-005",
+  "item": "item 4",
+  "key": "STAR guasu · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you spend long spells by yourself and come out of them steadier. You answer fewer invitations in the quiet, getting to know your own mind in the hours you keep free.",
+  "new": "In your next decade you spend long spells by yourself and come out of them steadier. In those years you make fewer plans with others and get to know your own mind in the hours you keep free.",
+  "note": "[item 4 read] \"You answer fewer invitations\" presupposed invitations arriving; the reader now makes fewer plans."
+ },
+ {
+  "id": "SF-006",
+  "item": "item 4",
+  "key": "STAR guasu · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your mid-thirties into your forties you kept long spells at home to yourself, choosing each one. You let some invitations lapse and kept the house stiller than visitors were used to. You still carry a calm that does not need a crowd around you.",
+  "new": "From your mid-thirties into your forties you kept long spells at home to yourself, choosing each one. You spent most evenings without company in a quiet house. You still carry a calm that does not need a crowd around you.",
+  "note": "[QC-002] Invitations and \"visitors\" had to have existed; the reader's own repeated act now."
+ },
+ {
+  "id": "SF-007",
+  "item": "item 5",
+  "key": "STAR guasu · reading.month.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Where you study or work you spend long seasons by yourself, and you hold steady through them. Colleagues and classmates stop asking after a few refusals, and your evenings go quiet. You do your steadiest work in the weeks you have to yourself.",
+  "new": "Much of your time in study and at work goes by alone, and you hold steady through it. Colleagues and classmates stop asking after a few refusals, and your evenings go quiet. You do your steadiest work in the weeks you have to yourself.",
+  "note": "[QC-001] Off the \"Where you study or work\" opener (month.now). \"Long seasons\" was the chip's phrase (item 3); \"long stretches\" here."
+ },
+ {
+  "id": "SF-008",
+  "item": "item 5 + item 3",
+  "key": "STAR guasu · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties you keep long seasons of your own and need little from the crowd. The people after you call less when they find you so self-contained. You are content in these years with a day that has nobody else in it.",
+  "new": "Long spells of your own suit you once you reach your late forties. The people after you call less when they find you so self-contained. You are content in those years with a day that has nobody else in it.",
+  "note": "[QC-001] Off the \"From your late forties\" opener (hour.coming). \"These years\" in a coming reading is now \"those years\"; \"long seasons\" left to the chip."
+ },
+ {
+  "id": "SF-009",
+  "item": "item 4 + item 1",
+  "key": "STAR guchen · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you feel a stronger pull to step back and watch, even with the people you love most. Without giving a reason you go quiet, and you need the people near you to know it is not about them.",
+  "new": "In your next decade you feel a stronger pull to step back and watch, even with the people you love most. When you go quiet, you make a point of saying it is not about them.",
+  "note": "[item 4 read] \"You need the people near you to know\" made the outcome theirs, and \"Without giving a reason you go quiet\" was fronted. The reader acts in both sentences."
+ },
+ {
+  "id": "SF-010",
+  "item": "item 6",
+  "key": "STAR guchen · reading.day.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At home these years you watch the people you love closely, needing some quiet even on a good evening. When nothing is wrong you still go silent and leave it unexplained. You feel closest to the one who lets you slip away for an hour and welcomes you back.",
+  "new": "At home these years you watch the people you love closely, needing some quiet even on a good evening. When nothing is wrong you still go silent and leave it unexplained. You feel closest to the people you love after an hour on your own.",
+  "note": "[QA-011 QC-024] QA-011's text: the close no longer rests on \"the one who lets you slip away\" (a partner in all but name)."
+ },
+ {
+  "id": "SF-011",
+  "item": "item 6",
+  "key": "STAR guchen · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through your mid-thirties and forties you kept part of yourself apart, even inside the home you had made. You watched from the edge and let it pass for coolness, which cost you some of the warmth you wanted. You know now that the right person lets you be quiet.",
+  "new": "Through your mid-thirties and forties you kept part of yourself apart, even inside the home you had made. You watched from the edge and let it pass for coolness, which cost you some of the warmth you wanted. You know now that your quiet hours made you warmer, not colder.",
+  "note": "[QA-012] Owner-approved line. Changed only where the item requires it: item 6 (a close that depends on someone else, QA-012): \"the right person lets you be quiet\" is now what the reader carries. QA-012's text."
+ },
+ {
+  "id": "SF-012",
+  "item": "item 6 + item 1 + item 2 + item 3",
+  "key": "STAR hongluan · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In love you feel more strongly than usual and give it all to one person. Slow to say it, you carry more of that love than you ever tell.",
+  "new": "You care deeply for one person and give that feeling everything you have. That person is on your mind all day, but you take a long time to say so.",
+  "note": "[QA-021 QC-011 QA-001 QA-003] Any age: \"In love\" made it romance for a reader of eight, and was a fronted phrase. \"Than usual\" dropped. \"More of that love than you ever tell\" restated the chip (\"say less than you feel\"); the cost is now said as the time it takes to tell."
+ },
+ {
+  "id": "SF-013",
+  "item": "item 1 + item 3",
+  "key": "STAR hongluan · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you love warmly and give your whole heart to a single person. Most of it you leave unspoken, holding more love inside than you show.",
+  "new": "This decade you give your whole heart to a single person and stay with that feeling for a long time. Each time you put it into words, you feel lighter.",
+  "note": "[QA-003] \"Most of it you leave unspoken\" was fronted and \"more love inside than you show\" restated the chip. The unsaid cost now shows in the close."
+ },
+ {
+  "id": "SF-014",
+  "item": "item 6",
+  "key": "STAR hongluan · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you feel love strongly, and you give that feeling to one person more than to a crowd. You keep most of it unspoken at first and are happiest in those years once you have told the person it is for.",
+  "new": "In your next decade you feel love strongly and give all of it to a single person. You keep most of it unspoken at first and are happiest in those years once you have told the person it is for.",
+  "note": "[QA-009] Sample line the owner saw. Changed only where the item requires it: item 6 (QA-009): \"more than to a crowd\" let some of the feeling go to many people. QA-009's text, with \"all of it to a single person\" for \"the whole of it to one person\", which shares a five-word run with the Day now reading."
+ },
+ {
+  "id": "SF-015",
+  "item": "item 6 + item 3",
+  "key": "STAR hongluan · reading.day.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Since your mid-thirties you have felt love strongly at home, and when you give your heart you give it to one person. You keep the tender part to yourself, and whoever is closest to you hears less of it than you feel. You want to be loved, and you come nearest to it on the days you say so.",
+  "new": "Since your mid-thirties you have felt love strongly at home, and when you give your heart you give it to one person. You hold the tender part back longer than you mean to. You want to be loved, and you come nearest to it on the days you say so.",
+  "note": "[QA-010 QA-003] Sample line the owner saw. Changed only where the item requires it: items 6 and 3: \"whoever is closest to you\" was a partner stand-in as the subject of a fact (QA-010), and \"less of it than you feel\" was the chip's phrase a second time on the card."
+ },
+ {
+  "id": "SF-016",
+  "item": "item 4",
+  "key": "STAR hongluan · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your mid-thirties into your forties you loved strongly at home, and your heart stayed with one person. You kept tender feelings to yourself more than you needed to, letting good moments to say them go by. You still love deeply, and you know now what the silence cost.",
+  "new": "From your mid-thirties into your forties you felt love strongly and saved your heart for one person. You kept tender feelings to yourself more than you needed to, letting good moments to say them go by. You still love deeply, and you know now what the silence cost.",
+  "note": "[item 4 read] \"Your heart stayed with one person\" needed a beloved to have existed; now the reader's own way of loving. The second and third sentences are as they were."
+ },
+ {
+  "id": "SF-017",
+  "item": "item 6 + item 3 + item 5",
+  "key": "STAR hongluan · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties on, love still runs warm in you, and you keep it for one person. The people after you see devotion in the way you love, though you tell them little of it. You are open to being loved at this stage and no longer wait for the right moment to show it.",
+  "new": "Love still runs warm in you at this stage of life, and you keep it for one person. Your care for that person shows in what you do more than in what you say, which the people after you see plainly. You are open to being loved in these years and no longer wait for the right moment to say so.",
+  "note": "[QA-007 QC-025 QC-001] Sample line the owner saw. Changed only where the item requires it: item 6 (QA-007, QC-025): the unsaid love went to \"the people after you\" (the wrong people) and the last \"it\" had no antecedent. Also off \"From your late forties on,\" (item 5) and without the chip's \"less than you feel\" (item 3)."
+ },
+ {
+  "id": "SF-018",
+  "item": "item 6 + item 3",
+  "key": "STAR hongluan · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your late forties and after, you keep romance alive in yourself and save it for a single person. By example you show the people after you how love is kept fresh, though you say little about it. You are as ready to be loved in those years as you ever were.",
+  "new": "In your late forties and after, you keep romance alive in yourself and save it for a single person. That person hears little of it in words, though the people after you learn from how you love. You are as ready to be loved in those years as you ever were.",
+  "note": "[QA-008] QA-008: the unspoken love now goes to the one person, not the people after you. \"By example you show\" was fronted; QA-008's \"less of it than you feel\" is the chip's phrase, so \"little of it in words\"."
+ },
+ {
+  "id": "SF-019",
+  "item": "item 7 + item 1",
+  "key": "STAR hongluan · reading.month.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Between study and work you feel the pull of romance strongly, and it settles on one person and stays there. You keep your strongest feelings quiet, and the person they are for is the last to hear. You love with nothing held back once you have said so.",
+  "new": "Among friends and at work you feel the pull of romance strongly, and it settles on one person and stays there. You keep your strongest feelings quiet, and the person they are for is the last to hear. You love with nothing held back once you have said so.",
+  "note": "[QA-040] QA-040's exact TWEAK (\"Between study and work\" read as a gap between the two)."
+ },
+ {
+  "id": "SF-020",
+  "item": "item 2 + item 3",
+  "key": "STAR huagai · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You go further into art, belief or a long piece of thinking than usual and care less for the crowd than for the work. You show what you make to fewer people than usual, and you make something nobody else could have.",
+  "new": "You go deeper than usual into one long question of art or faith and care less for the crowd than for the work. You show it to fewer people, and you make something nobody else could have.",
+  "note": "[QA-001 QC-022] Owner-approved line. Changed only where the item requires it: items 2 and 3: \"than usual\" twice in one unit, and \"art, belief or\" opened both decade units and this one. QC-022's text, which keeps \"than usual\" once (one of the three year units allowed it)."
+ },
+ {
+  "id": "SF-021",
+  "item": "item 1 + item 3",
+  "key": "STAR huagai · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you take art, belief or one long question further than anyone near you does. Alone for longer than you planned, you do your truest work in those hours.",
+  "new": "This decade you follow art, faith or one hard question further than anyone near you does. Your truest work happens in the hours you spend alone, and there are more of them than you planned.",
+  "note": "[QC-022] \"Alone for longer than you planned\" was a fronted phrase, and \"art, belief or\" said the coming unit's words again."
+ },
+ {
+  "id": "SF-022",
+  "item": "item 6",
+  "key": "STAR huagai · reading.day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your mid-thirties you keep a corner of your home for art, belief or long hours of thought. A partner shares the house with you easily and shares the solitude less easily. You and a partner do best when they see your quiet hours as part of who you are.",
+  "new": "From your mid-thirties you keep a corner of your home for art, belief or long hours of thought. A partner shares the house with you easily and shares the solitude less easily. You are most at home in those years when your quiet hours have a place of their own.",
+  "note": "[QA-014] QA-014's text: the close hung on the partner's view (\"when they see\")."
+ },
+ {
+  "id": "SF-023",
+  "item": "item 2 + item 4 + item 3",
+  "key": "STAR jiangxing · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In any group you step to the front sooner than usual and set the direction. Where nobody else makes the call, you make it and feel responsible for every person who follows.",
+  "new": "In any group you step to the front early and draw up the first plan. Whatever the call, you make it yourself and feel responsible for everyone you lead.",
+  "note": "[QA-001 QC-014] \"Than usual\" dropped; \"Where nobody else makes the call … every person who follows\" had third persons act; \"set the direction\" was the decade chip's words. QC-014's text with \"early\" for \"sooner than usual\"."
+ },
+ {
+  "id": "SF-024",
+  "item": "item 4 + item 1 + item 3",
+  "key": "STAR jiangxing · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you speak up first when a group needs a direction and stay at the front once you have. Carrying the weight of everyone who follows, you hold steady under it.",
+  "new": "In your next decade you speak up first in a group without a plan and stay at the front once you have. Even with the whole group's weight on you, you hold steady.",
+  "note": "[QC-003 QC-014] \"Everyone who follows\" acted, \"Carrying the weight … you hold steady\" was fronted, and \"a direction\" repeated the chip."
+ },
+ {
+  "id": "SF-025",
+  "item": "item 4",
+  "key": "STAR jiangxing · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At home in your mid-thirties and forties you were the one every household plan began with. You took each decision on yourself, the small ones with the large. You learned in those years how much one pair of hands is able to hold.",
+  "new": "At home in your mid-thirties and forties you started every plan and saw it through. You took each decision on yourself, the small ones with the large. You learned in those years how much one pair of hands is able to hold.",
+  "note": "[item 4 read] \"Every household plan began with\" you presupposed a household of others; the reader's own act now. The close is an auditor's best line and is kept."
+ },
+ {
+  "id": "SF-026",
+  "item": "item 4",
+  "key": "STAR jiesha · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you spot a chance quickly and take it while others are still weighing it up. You leave your own work open for anyone to claim, because what you want most is the next chance before it shuts.",
+  "new": "This decade you spot a chance quickly and take it without a second look. You leave your own work open for anyone to claim, because what you want most is the next chance before it shuts.",
+  "note": "[QC-003] Owner-approved line. Changed only where the item requires it: item 4 (QC-003): \"while others are still weighing it up\" let third persons act in a decade unit. Only that clause changes."
+ },
+ {
+  "id": "SF-027",
+  "item": "item 1",
+  "key": "STAR jiesha · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you see a good chance early and act on it the same day. Too fast to put your name on what you start, you mind afterwards that you left it unsigned.",
+  "new": "In your next decade you see a good chance early and act on it the same day. In your hurry you leave your name off what you start and mind it afterwards.",
+  "note": "[item 1 read] \"Too fast to put your name on what you start, you mind\" was a fronted phrase."
+ },
+ {
+  "id": "SF-028",
+  "item": "item 1 + item 4",
+  "key": "STAR jiesha · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through sheer speed you take each chance before most people have looked up. You move on before you have signed what you started, keeping more of it whenever you mark your work early.",
+  "new": "You take each chance the moment you see it and move on before you have signed what you started. Your work stays yours longer when you mark it early.",
+  "note": "[QC-013 QC-003] \"Through sheer speed\" was fronted, \"before most people have looked up\" let others act, and the participle said two opposite things in one sentence."
+ },
+ {
+  "id": "SF-029",
+  "item": "item 5 + item 3",
+  "key": "STAR jiesha · reading.day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In the home you build after your mid-thirties you spot a good chance for your household early, and you act on it before anyone else has made up their mind. While you chase the next thing, you give the home you already have less of your attention. You keep more of what you win when a partner hears the plan first.",
+  "new": "In the home you build from your mid-thirties you spot good chances for your household early and move on them at once. While you chase the next thing, you give the home you already have less of your attention. You keep more of what you win when you tell a partner the plan first.",
+  "note": "[QA-004 QA-003] Span: \"after your mid-thirties\" is false at thirty-five. \"Before anyone else has made up their mind\" was the chip's phrase; the close now rests on the reader telling, not on a partner hearing."
+ },
+ {
+  "id": "SF-030",
+  "item": "item 6",
+  "key": "STAR jiesha · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through your mid-thirties and forties you moved fast on every good chance for your home, settling things in a day. Some of those quick calls were the best you ever made, and you made most of them alone. You know now how much a shared decision means at home.",
+  "new": "Through your mid-thirties and forties you moved fast on every good chance for your home, settling things in a day. While you chased the next one, some of what you already had went unguarded. You know now that a chance pays most when you keep hold of what it brings.",
+  "note": "[QA-006] QA-006's text: deciding alone is the Thunder Champion's cost; the Swift Hunter's is leaving what is yours unguarded."
+ },
+ {
+  "id": "SF-031",
+  "item": "item 1",
+  "key": "STAR jiesha · reading.day.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Under your own roof you act on a good chance for the household the day it turns up. Before anyone at home has caught up you have decided, leaving what you already have unwatched. You do your best at home when the plan is spoken before the move is made.",
+  "new": "Under your own roof you act on a good chance for the household the day it turns up. Your mind is made up before anyone at home has caught on, which leaves what you already have unwatched. You do your best at home when the plan is spoken before the move is made.",
+  "note": "[item 1 read] \"Before anyone at home has caught up you have decided\" was fronted."
+ },
+ {
+  "id": "SF-032",
+  "item": "item 3 + item 5",
+  "key": "STAR jiesha · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At this stage of life you still see a chance first and act before anyone else has thought it through. You hand much of what you start to the people after you, and your part in it goes unnamed unless you name it yourself. You want to be the first to move, and you still are.",
+  "new": "A chance catches your eye first at this stage of life, and you act on it while it is fresh. You hand much of what you start to the people after you, and your part in it goes unnamed unless you name it yourself. You still want to be the first to move.",
+  "note": "[QA-003 QC-001] \"Before anyone else has thought it through\" was the chip's phrase; off the \"At this stage of life\" opener (hour.now)."
+ },
+ {
+  "id": "SF-033",
+  "item": "item 6",
+  "key": "STAR jiesha · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "When you come to your late forties you still spot a good chance quickly and move faster than people half your age. A lot of the work you begin passes to others to finish, and the credit goes with it. You are proudest of those years when the people after you know whose idea it was.",
+  "new": "When you come to your late forties you spot a good chance quickly and move faster than most people around you. Much of the work you begin passes to others to finish, and the credit goes with it. You want your ideas to travel with your name still on them.",
+  "note": "[QA-016 QC-027] \"Half your age\" pointed at ageing (hard news, QC-027); \"still\" assumed the trait for a coming reader, and the pride close hung on what others know (QA-016). QA-016's close, QC-027's first sentence."
+ },
+ {
+  "id": "SF-034",
+  "item": "item 7 + item 3",
+  "key": "STAR jiesha · reading.year.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In class and in your first home you grabbed a chance before anyone else had noticed it. On to the next idea before you had claimed the last, you left your part unsaid. You move first to this day and mind more now whose name is on the work.",
+  "new": "In class and in your first home you grabbed a chance the moment you saw it. Racing on to the next idea before you had claimed the last, you left your part unsaid. You move first to this day and mind more now whose name is on the work.",
+  "note": "[QC-035 QA-003] QC-035's exact TWEAK for the second sentence; the first no longer says the chip's \"before anyone else\"."
+ },
+ {
+  "id": "SF-035",
+  "item": "item 3",
+  "key": "STAR jiesha · reading.year.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At school and at home you spot a chance and take it before the others have decided. Classmates who speak first end up with credit for your ideas, and that stings. You are the first to move in your class, and that speed belongs to you.",
+  "new": "At school and at home you see a chance and grab it at once. Classmates who speak first end up with credit for your ideas, and that stings. You are the first to move in your class, and that speed belongs to you.",
+  "note": "[QA-003] \"Before the others have decided\" was the chip line nearly word for word."
+ },
+ {
+  "id": "SF-036",
+  "item": "item 7",
+  "key": "STAR jinyu · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you carry yourself with an easy polish and choose well without having to think about it. Enjoying the ease, you lose some of your hunger for hard work inside it.",
+  "new": "This decade you carry yourself with an easy polish and choose well without having to think about it. Enjoying the ease, you lose some of your hunger for hard work.",
+  "note": "[QA-038 QC-034] The exact TWEAK (QA-038, QC-034): \"inside it\" dropped."
+ },
+ {
+  "id": "SF-037",
+  "item": "item 3",
+  "key": "STAR jinyu · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you get a sharper eye for things that are well made, and you carry yourself with more ease. You earn trust with your taste in those years and find the easier life hard to push past.",
+  "new": "In your next decade you notice well-made things first and choose them for every part of your day. You earn trust with your taste in those years and push yourself less the more you enjoy the ease.",
+  "note": "[QC-020] QC-020's text: the first sentence restated the chip (\"Surer of eye and easier in manner\") and \"hard to push past\" was unclear."
+ },
+ {
+  "id": "SF-038",
+  "item": "item 1 + item 2",
+  "key": "STAR jinyu · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In company you bring more grace than usual to how you dress, speak and greet people. Relying on manner more than effort, you notice how little you have to push.",
+  "new": "You bring an easy grace to how you dress, speak and greet people. Your manner carries you further than effort does.",
+  "note": "[QA-001] \"In company\" was fronted, \"than usual\" dropped, and \"Relying on manner more than effort\" was a second fronted phrase."
+ },
+ {
+  "id": "SF-039",
+  "item": "item 5",
+  "key": "STAR jinyu · reading.month.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Where you study or work you dress well, keep good company and have a manner people trust. You find it easy to coast on that when you could be climbing. You want grace and ease, and you have more of both than most people your age.",
+  "new": "You dress well at work and in study, keep good company and have a manner people trust. You find it easy to coast on that when you could be climbing. You want grace and ease, and you have more of both than most people your age.",
+  "note": "[QC-001] Off the \"Where you study or work\" opener (month.now)."
+ },
+ {
+  "id": "SF-040",
+  "item": "item 6",
+  "key": "STAR kongwang · line.arriving",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You work beside an empty seat and take gains and hardships more lightly.",
+  "new": "You work beside an empty seat and feel both gains and hardships run lighter.",
+  "note": "[QC-004] Sample line the owner saw. Changed only where the item requires it: item 6 (QC-004): \"take gains and hardships more lightly\" turned a size into an attitude."
+ },
+ {
+  "id": "SF-041",
+  "item": "item 6",
+  "key": "STAR kongwang · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you work toward things with an empty seat at your side and get much of it slowly or small. Tired of the waiting, you take the rough stretches more lightly too.",
+  "new": "This decade you work toward what you want and get much of it late or small. With the rough stretches lighter too, you build on what is already in your hands.",
+  "note": "[QC-005 QA-026] \"Tired of the waiting\" credited the lightness to weariness, \"it\" had no referent, \"slowly or small\" did not match, and the seat image repeated its chip on one card."
+ },
+ {
+  "id": "SF-042",
+  "item": "item 6",
+  "key": "STAR kongwang · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you reach for things and get them late or thinner than you hope. You feel the rough stretches of those years less too, taking both more calmly than you used to.",
+  "new": "In your next decade you reach for things and get them later or smaller than you hope. You find the rough stretches of those years lighter too, and you lean on what you already have.",
+  "note": "[QC-006 QA-034] QC-006: \"late or thinner\" broke the parallel, and \"taking both more calmly\" made the void an attitude. \"Find … lighter\" for the auditor's \"feel … lighter\"."
+ },
+ {
+  "id": "SF-043",
+  "item": "item 1 + item 2",
+  "key": "STAR kongwang · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through all your chasing you get things later or lighter than you planned. The hard parts you feel less as well, carrying them with less strain than usual.",
+  "new": "You chase what you want with steady effort and get it in smaller pieces than you planned. Hard times cost you less as well.",
+  "note": "[QA-001] \"Through all your chasing\" and \"The hard parts you feel less\" were fronted; \"than usual\" dropped. \"Later or lighter\" would share a five-word run with the coming decade unit."
+ },
+ {
+  "id": "SF-044",
+  "item": "item 6 + item 5",
+  "key": "STAR kongwang · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties on, an empty seat stands beside what you plan to give the people after you, and what you push hardest for lands late or light. Hard weights sit more lightly on you at this stage too. You want something solid to leave them, and you look for it among the things you have made.",
+  "new": "What you push hardest to give the people after you lands late or light, with an empty seat beside you. The hard weights of this stage press on you less as well. You want something solid to leave them, and you look for it among the things you have made.",
+  "note": "[QC-009 QC-001] QC-009: the seat and the weights were the subjects of two of three sentences, and \"sit more lightly\" was the third \"more lightly\" on the card. Off \"From your late forties on,\" (item 5)."
+ },
+ {
+  "id": "SF-045",
+  "item": "item 6 + item 5",
+  "key": "STAR kongwang · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties an empty seat stands near what you hope to hand on, and the reward of it comes slowly. You wait longer than you planned for the people after you to take up your work, and the waiting wears on you. What you want in those years is one finished thing they keep using.",
+  "new": "In the years from your late forties you work with an empty seat at your side, and what you hope to hand on pays you back slowly. You wait longer than you planned for the people after you to take up your work, and the waiting wears on you. What you want in those years is one finished thing they keep using.",
+  "note": "[QC-010 QC-001] QC-010's text, off the \"From your late forties\" opener (item 5): the seat and \"the reward\" no longer act."
+ },
+ {
+  "id": "SF-046",
+  "item": "item 6 + item 5",
+  "key": "STAR kongwang · reading.month.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In study and at work you push for results that arrive late or light. You get little back for the hours you spend waiting on them. You take the knocks of these years more lightly as well, and you keep going.",
+  "new": "You push for results in study and at work that arrive late or light. You get little back for the hours you spend waiting on them. The knocks of these years feel smaller as well, and you keep going.",
+  "note": "[QC-007 QC-001] Off \"In study and at work\" (QC-001's own example). \"You take the knocks … more lightly\" was an attitude and a third \"more lightly\" on the Empty Seat's own card; now a size."
+ },
+ {
+  "id": "SF-047",
+  "item": "item 6",
+  "key": "STAR kongwang · reading.year.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your first home and at school you reached for things that came late or came small. You got through the hard days of those years more lightly too. You grew up wanting something solid to hold, and you still look for it first.",
+  "new": "In your first home and at school you reached for things that came late or came small. The hard days of those years weighed less on you too. You grew up wanting something solid to hold, and you still look for it first.",
+  "note": "[QC-007] \"Got through the hard days … more lightly\" was a third \"more lightly\" beside the chip and the note; now a size."
+ },
+ {
+  "id": "SF-048",
+  "item": "item 6",
+  "key": "STAR lu · line",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You earn your living from a skill that is yours.",
+  "new": "You make your way with a skill that is yours.",
+  "note": "[QA-022] The chip is shared by every gate, including the Year now reading for a child, who earns no living. QA-022's \"You trust what you earn\" keeps \"earn\", so the chip says \"make your way\"."
+ },
+ {
+  "id": "SF-049",
+  "item": "item 4",
+  "key": "STAR lu · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you take on work that stretches what you know and see it through yourself. You prefer to work alone in these years, even when help is offered freely.",
+  "new": "This decade you take on work that stretches what you know and see it through yourself. In these years you prefer to work alone and trust your own hands most.",
+  "note": "[QA-029 QC-015] \"Even when help is offered freely\" had a third party offer help; both auditors' fixes still turn down offered help, so the help is left out."
+ },
+ {
+  "id": "SF-050",
+  "item": "item 4",
+  "key": "STAR lu · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you lean on what your own hands know how to do, and you turn down more help than you take. You come to trust that skill in those years more than any shortcut.",
+  "new": "In your next decade you lean on what your own hands know how to do and ask for little help. You come to trust that skill in those years more than any shortcut.",
+  "note": "[item 4 read] \"Turn down more help than you take\" presupposed help being offered."
+ },
+ {
+  "id": "SF-051",
+  "item": "item 2 + item 1",
+  "key": "STAR lu · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your own work you rely on a skill you already have and ask for less help than usual. You feel steadier each time you finish a piece of work alone.",
+  "new": "You rely on a skill you already have and do more of your work alone. Each time you finish a piece of it on your own, you feel steadier.",
+  "note": "[QA-001] Sample line the owner saw. Changed only where the item requires it: item 2: \"than usual\" dropped (this is not one of the three kept), and \"In your own work\" was a fronted phrase."
+ },
+ {
+  "id": "SF-052",
+  "item": "item 7",
+  "key": "STAR lu · reading.day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your mid-thirties and forties you rest your home on what you earn with your own hands. A partner sees how much of your worth you tie to the work, and the long hours keep you from the people you live with. What you build in these years holds because you made every part of it.",
+  "new": "In your mid-thirties and forties you rest your home on what you earn with your own hands. A partner sees how much of your worth you tie to the work, and the long hours keep you from the people you live with. What you build in those years holds because you made every part of it.",
+  "note": "[QA-037] The exact TWEAK (QA-037): a coming reading says \"those years\"."
+ },
+ {
+  "id": "SF-053",
+  "item": "item 4",
+  "key": "STAR lu · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your mid-thirties into your forties you ran the household on what you earned, using skill nobody had handed you. You found it hard to let anyone else carry part of the load, even when the offer was made. You judge a good week even now by what your hands made.",
+  "new": "From your mid-thirties into your forties you ran the household on what you earned, using skill nobody had handed you. You carried the whole load yourself and found it harder to ask for help than to do the work. You judge a good week even now by what your hands made.",
+  "note": "[QC-002] \"Even when the offer was made\" needed someone to have offered."
+ },
+ {
+  "id": "SF-054",
+  "item": "item 6",
+  "key": "STAR lu · reading.day.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Since your mid-thirties you have run your home on a living you built yourself. That independence steadies you, and it makes asking anyone at home for help feel like losing ground. Your evenings at home go best when work and the household each get their own hours.",
+  "new": "Since your mid-thirties you have run your home on a living you built yourself. That independence steadies you, and it makes asking anyone at home for help feel like losing ground. You do best at home in the evenings when work and the household each get their own hours.",
+  "note": "[QA-015 QC-033] Owner-approved line. Changed only where the item requires it: item 6 (QA-015, a close whose subject was \"your evenings\"). QC-033's exact TWEAK. The line is also a sample line the owner saw."
+ },
+ {
+  "id": "SF-055",
+  "item": "item 6 + item 5",
+  "key": "STAR lu · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties you earn more from the craft you know best than from any employer. You get back the years you spent learning it and see them in everything you finish. You do best in those years at the work you already know.",
+  "new": "You live by the craft you know best from your late forties, more than by any employer. The years you spent learning it show in everything you finish, and handing any of it to others comes hard. You do best in those years at the work you already know.",
+  "note": "[QA-025 QC-001] QA-025's text (\"get back the years\" read as recovering lost time), off the \"From your late forties\" opener."
+ },
+ {
+  "id": "SF-056",
+  "item": "item 6 + item 5",
+  "key": "STAR lu · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties on, you earn from skill you spent decades sharpening, and people ask for you by name. The people after you watch how you work more than they listen to what you say. You stand on what you earned at this stage and ask for little.",
+  "new": "Skill you spent decades sharpening still carries you, and people come to you for it. The people after you watch how you work more than they listen to what you say. You stand on what you built at this stage and ask for little.",
+  "note": "[QA-027 QC-001] QA-027's text (\"you earn\" is not true from forty-eight to past eighty), off \"From your late forties on,\"."
+ },
+ {
+  "id": "SF-057",
+  "item": "item 1 + item 2 + item 4",
+  "key": "STAR taohua · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In every circle you join, you win people over more quickly than usual and are wanted in more places than you have evenings for. To notice you never asked for, you give less time than it wants.",
+  "new": "In every circle you join, you win people over quickly and say yes to more places than you have evenings for. Your time goes less to notice you never asked for and more to the people you chose.",
+  "note": "[QA-031 QC-012 QA-001] QC-012's text without \"than usual\": \"To notice you never asked for\" was fronted and \"are wanted\" had others act."
+ },
+ {
+  "id": "SF-058",
+  "item": "item 1",
+  "key": "STAR taohua · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you are easy to like and warm up a group within minutes of joining it. Drawing more eyes than you want, you tire of the ones you never asked for.",
+  "new": "This decade you are easy to like and warm up a group within minutes of joining it. You draw more eyes than you want and tire of the ones you never asked for.",
+  "note": "[item 1 read] \"Drawing more eyes than you want, you tire\" was fronted."
+ },
+ {
+  "id": "SF-059",
+  "item": "item 1",
+  "key": "STAR taohua · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you draw people in and make friends with less effort than before. With more notice than you have time for, you find it hard to turn a kind face away.",
+  "new": "In your next decade you draw people in and make friends with less effort than before. Even with no time left, you find it hard to turn a kind face away.",
+  "note": "[item 1 read] \"With more notice than you have time for, you find\" was fronted."
+ },
+ {
+  "id": "SF-060",
+  "item": "item 5",
+  "key": "STAR taohua · reading.day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In the home you build after your mid-thirties you bring your charm indoors, and you are easy to live with and easy to love. From outside the house you keep drawing notice as well, more of it than you want. You know in those years which smile is friendship and which is something else.",
+  "new": "In the home you build from your mid-thirties you bring your charm indoors, and you are easy to live with and easy to love. From outside the house you keep drawing notice as well, more of it than you want. You know in those years which smile is friendship and which is something else.",
+  "note": "[QA-004] Span (QA-004): the rest as it stands."
+ },
+ {
+  "id": "SF-061",
+  "item": "item 4",
+  "key": "STAR taohua · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Across your mid-thirties and forties you made a home people liked to visit and kept drawing others in with the same charm. Keeping that extra attention outside your door took more care than you had planned. You still know how to be liked, and you know now where that belongs.",
+  "new": "Across your mid-thirties and forties you kept the same easy charm at home and drew people in wherever you went. Keeping that extra attention outside your door took more care than you had planned. You still know how to be liked, and you know now where that belongs.",
+  "note": "[QC-002] \"A home people liked to visit\" needed visitors to have existed."
+ },
+ {
+  "id": "SF-062",
+  "item": "item 4",
+  "key": "STAR taohua · reading.hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your late forties and after, you kept your charm, and the people after you and the friends you made late in life sought your company. You drew more notice than you wanted. You still start conversations with ease wherever you go.",
+  "new": "In your late forties and after, you kept your charm and made new friends easily, and the people after you sought your company. You drew more notice than you wanted. You still start conversations with ease wherever you go.",
+  "note": "[item 4 read] \"The friends you made late in life sought\" had them act and leaned on \"late in life\"."
+ },
+ {
+  "id": "SF-063",
+  "item": "item 7",
+  "key": "STAR taohua · reading.year.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Growing up you made friends without trying and were at the middle of things at school and in your first home. You drew notice before you knew what to do with it. You read people fast to this day and know when you are being charmed in return.",
+  "new": "Growing up you made friends without trying and were in the middle of things at school and in your first home. You drew notice before you knew what to do with it. You read people fast to this day and know when you are being charmed in return.",
+  "note": "[QA-036] The exact TWEAK (QA-036)."
+ },
+ {
+  "id": "SF-064",
+  "item": "item 4",
+  "key": "STAR tiande · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In this decade you find a setback smaller than you feared and are back on your feet quickly. You feel safer in these years than you did before and show it in the risks you accept.",
+  "new": "In this decade you stay steady when things get hard and are back on your feet quickly. You feel safer in these years than you did before and show it in the risks you accept.",
+  "note": "[QC-003] \"You find a setback smaller than you feared\" presupposed a setback arriving."
+ },
+ {
+  "id": "SF-065",
+  "item": "item 4",
+  "key": "STAR tiande · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you get through hard turns more lightly than you brace for, and you stay calm while they pass. You learn the most in those years when you name what each narrow escape asked of you.",
+  "new": "In your next decade you take hard turns more lightly than you brace for, and you stay calm while they pass. You learn the most in those years when you name what each one asked of you.",
+  "note": "[QA-019] Sample line the owner saw. Changed only where the item requires it: item 4 (QA-019): \"each narrow escape\" forecast near misses. QA-019's text."
+ },
+ {
+  "id": "SF-066",
+  "item": "item 4 + item 1",
+  "key": "STAR tiande · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through a tight spot you keep steady, taking bad news more calmly than you thought you would. Without dwelling on what went wrong, you move on.",
+  "new": "You keep steady when something goes wrong and stay calmer than you thought you would. Once it is over, you move on without dwelling on the cause.",
+  "note": "[QA-018 QC-017 QC-003] \"Through a tight spot … taking bad news\" presupposed a tight spot and news arriving, and was fronted. QC-017's shape without \"bad news\" (an incoming event)."
+ },
+ {
+  "id": "SF-067",
+  "item": "item 4 + item 1",
+  "key": "STAR tiande · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Across your mid-thirties and forties you weathered the hard seasons at home better than you had reason to. You let quarrels under your roof pass quickly, and some of them you never looked at closely. You came away with the calm of knowing your home held through it.",
+  "new": "Across your mid-thirties and forties you weathered the hard seasons at home better than you had reason to. You let trouble under your roof pass quickly and never looked closely at some of it. You came away with the calm of knowing your home held through it.",
+  "note": "[QC-002] Sample line the owner saw. Changed only where the item requires it: item 4 (QC-002): \"quarrels under your roof\" needed someone to quarrel with. QC-002's \"trouble\", with its fronted \"some of it you never looked at\" put in plain order (item 1)."
+ },
+ {
+  "id": "SF-068",
+  "item": "item 6",
+  "key": "STAR tiande · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your late forties and after, you meet the hard turns in your work once they have lost their edge. Because you hardly feel those storms, you have little to teach the people after you about them. You pass the most on when you tell them how near each one came.",
+  "new": "Hard turns in your work leave barely a mark on you once you reach your late forties. Because each one passes you so lightly, you say little to the people after you about how near it came. You pass the most on when you tell them.",
+  "note": "[QA-005] QA-005's text with its opener varied (item 5, Hour coming): trouble that had \"lost its edge\" could not then come \"near\", and two images sat in a row."
+ },
+ {
+  "id": "SF-069",
+  "item": "item 1",
+  "key": "STAR tiande · reading.year.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "As a child you shook off upsets at home and at school faster than other children did. Back at play before you had thought about what went wrong, you felt no need to learn why. You grew into someone who trusts that things come right in the end.",
+  "new": "As a child you shook off upsets at home and at school faster than other children did. In no time you were back at play and felt no need to learn what went wrong. You grew into someone who trusts that things come right in the end.",
+  "note": "[item 1 read] \"Back at play before you had thought … you felt\" was fronted."
+ },
+ {
+  "id": "SF-070",
+  "item": "item 4",
+  "key": "STAR tianxi · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you give your days a festive edge, and you are quick to turn a friend's good news into an evening. What you lose in quiet weeks you gain in a circle that knows how to celebrate.",
+  "new": "This decade you give your days a festive edge and find a reason to celebrate in the smallest win. Some quiet weeks go to it, and you gather people around every occasion.",
+  "note": "[QA-030 QC-016] \"A circle that knows how to celebrate\" gave the gain to others; \"a friend's good news\" had a third person bring news. One \", and you\" a unit."
+ },
+ {
+  "id": "SF-071",
+  "item": "item 4",
+  "key": "STAR tianxi · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At home in your mid-thirties and forties you made your house the place where people gathered, and you were quick to find a reason to celebrate. Some quiet evenings that the household needed went to the visitors instead. You learned in those years how to make people feel welcome at your door.",
+  "new": "At home in your mid-thirties and forties you were quick to mark any good news and threw your door open for it. Quiet evenings you needed for yourself went to planning the next occasion. You learned in those years how to make anyone feel welcome.",
+  "note": "[QC-002 (read)] \"Where people gathered\" and \"went to the visitors\" needed a household and visitors to have existed."
+ },
+ {
+  "id": "SF-072",
+  "item": "item 4",
+  "key": "STAR tianxi · reading.hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your late forties and after, you gave the people after you a reason to come back, and the family gatherings centred on you. Planning the next one filled the time between more than you meant it to. You still know how to turn a plain day into an occasion.",
+  "new": "In your late forties and after, you gave the people after you a reason to come back and hosted every gathering yourself. Planning the next one filled the time between more than you meant it to. You still know how to turn a plain day into an occasion.",
+  "note": "[item 4 read] \"The family gatherings centred on you\" presupposed a family; the reader hosts now."
+ },
+ {
+  "id": "SF-073",
+  "item": "item 4",
+  "key": "STAR tianyi · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you are readier to approach people of standing, and you let a word from one of them carry you further than your record does. In those years you are tempted to let that backing stand in for work of your own.",
+  "new": "In your next decade you are readier to approach people of standing, and you lean on their word more than on your record. In those years you are tempted to let that backing stand in for work of your own.",
+  "note": "[QA-028 QC-019] QA-028's text: \"a word from one of them carry you\" had a third person's word act."
+ },
+ {
+  "id": "SF-074",
+  "item": "item 5",
+  "key": "STAR tianyi · reading.day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In the home you build after your mid-thirties you draw backing from people who speak up for you and open doors for your household quickly. Asking for that help comes easily to you. You lean on outside favour in those years more than on what you have built.",
+  "new": "In the home you build from your mid-thirties you draw backing from people who speak up for you and open doors for your household quickly. Asking for that help comes easily to you. You lean on outside favour in those years more than on what you have built.",
+  "note": "[QA-004] Span (QA-004): the rest as it stands."
+ },
+ {
+  "id": "SF-075",
+  "item": "item 4",
+  "key": "STAR tianyi · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At home in your mid-thirties and forties you asked people of standing plainly whenever your household needed help. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so.",
+  "new": "At home in your mid-thirties and forties you asked plainly for help from people of standing whenever you needed it. You settled faster that way than you would have alone, skipping some of the slow building. You are thankful to this day, and you say so.",
+  "note": "[QC-002] \"Whenever your household needed help\" needed a household of others."
+ },
+ {
+  "id": "SF-076",
+  "item": "item 7 + item 5",
+  "key": "STAR tianyi · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties on, you still ask people with reach for help and make one introduction from them carry real weight. If you lean on it too long, your own late work stays thin. You are most yourself now when you open doors for younger people.",
+  "new": "Even now you ask people with reach for help and make one introduction from them carry real weight. If you lean on that help too long, your own late work stays thin. You are most yourself now when you open doors for younger people.",
+  "note": "[QC-036] The exact TWEAK (QC-036), and the opener off \"From your late forties on,\" (item 5, Hour now)."
+ },
+ {
+  "id": "SF-077",
+  "item": "item 3",
+  "key": "STAR wangshen · line",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You think several moves further than you show.",
+  "new": "A quiet strategist, you keep your deepest plans to yourself.",
+  "note": "[QA-003 QC-021] The gate chip said \"further than you show\", which the approved Month now reading says too (\"three moves further than you let on\") and the decade chip says again. The approved reading is left as it is, so the chip takes another angle."
+ },
+ {
+  "id": "SF-078",
+  "item": "item 3",
+  "key": "STAR wangshen · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you think much further than you let people hear and keep your real plan to yourself until it is ready. You tell the people nearest you last, and you choose with care the one person you tell first.",
+  "new": "This decade you keep your real plan to yourself until it is ready. You tell the people nearest you last, and you choose with care the one person you tell first.",
+  "note": "[QA-003] \"Think much further than you let people hear\" restated the decade chip."
+ },
+ {
+  "id": "SF-079",
+  "item": "item 3 + item 1",
+  "key": "STAR wangshen · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you keep more of your thinking to yourself and plan well beyond what you show. Late in telling the people close to you, you find the silence harder on them than on you.",
+  "new": "In your next decade you keep more of your thinking to yourself and settle each plan long before you mention it. You let the people close to you in on your plans late and find the silence harder on them than on you.",
+  "note": "[QC-021] QC-021's first sentence; \"Late in telling the people close to you, you find\" was fronted."
+ },
+ {
+  "id": "SF-080",
+  "item": "item 1 + item 3",
+  "key": "STAR wangshen · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through long, quiet thinking you plan far past anything you say at the table. You hold your reasons back from the people closest to you and feel the distance the wait opens.",
+  "new": "You do your thinking alone and say little at the table until your plans are ready. With the people closest to you, you hold your reasons back and feel the distance the wait opens.",
+  "note": "[QA-003 QC-021] \"Through long, quiet thinking\" was fronted, and \"plan far past anything you say\" was the chip's phrase a third time."
+ },
+ {
+  "id": "SF-081",
+  "item": "item 3",
+  "key": "STAR wangshen · reading.day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your mid-thirties and forties you work out far more in the household than you ever say. A partner hears your thinking only once the choice is made, and the gap feels like distance to them. You plan best for a home when you have had time to think alone first.",
+  "new": "In your mid-thirties and forties you weigh every household choice on your own before you say a word. A partner hears your thinking only once the choice is made, and the gap feels like distance to them. You plan best for a home when you have had time to think alone first.",
+  "note": "[QA-003] \"Work out far more … than you ever say\" was the chip's frame."
+ },
+ {
+  "id": "SF-082",
+  "item": "item 4 + item 1",
+  "key": "STAR wangshen · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through your mid-thirties and forties you kept your plans close at home. Each decision you announced only after you had made it, leaving the household guessing until then. You tell the people at home sooner now, while a plan is still open.",
+  "new": "Through your mid-thirties and forties you kept your plans close at home. You announced each decision only after you had made it, with all the weighing done alone. You share a plan sooner now, while it is still open.",
+  "note": "[QC-002] QC-002's text: \"leaving the household guessing\" needed a household; \"Each decision you announced\" was fronted."
+ },
+ {
+  "id": "SF-083",
+  "item": "item 3",
+  "key": "STAR wangshen · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "With the people after you, you think further on than any of them guesses. Your reasons come last, after the plan has already landed. You have a mind built for the long view, and at this stage you trust it.",
+  "new": "With the people after you, you work out the long plan and keep most of it to yourself. You give your reasons last, once the plan is already under way. You have a mind built for the long view, and at this stage you trust it.",
+  "note": "[QC-029 QA-003] QC-029's second sentence; \"think further on than any of them guesses\" was the chip's phrase."
+ },
+ {
+  "id": "SF-084",
+  "item": "item 3",
+  "key": "STAR wangshen · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "When you come to your late forties you play a long game in your work and think several steps past what you show. The people after you hear your reasons late, and some of what you know stays unshared. You think furthest in those years on the plans you hold longest.",
+  "new": "You play a long game in your work once you reach your late forties and keep your plans close. The people after you hear your reasons late, and some of what you know stays unshared. You choose in those years which of them hears the whole plan.",
+  "note": "[QA-017 QC-030] Opener varied (item 5, Hour coming). QA-017's first two sentences (no chip restatement) and QC-030's close (the reader chooses; the old close was circular)."
+ },
+ {
+  "id": "SF-085",
+  "item": "item 3",
+  "key": "STAR wangshen · reading.hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties you thought further than you ever had, and you planned well past what you showed. The people after you learned your reasons late or pieced them together alone. What you hold from those years is a long-range mind and a careful choice about who sees it.",
+  "new": "From your late forties you thought further ahead than you ever had and kept much of it from view. The people after you learned your reasons late or pieced them together alone. What you hold from those years is a long-range mind and a careful choice about who sees it.",
+  "note": "[QA-003] \"Planned well past what you showed\" was the chip's phrase."
+ },
+ {
+  "id": "SF-086",
+  "item": "item 3",
+  "key": "STAR wangshen · reading.month.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Between your late teens and your early thirties you plan well past what you show at work and in study. Your colleagues learn what you were thinking only after you have moved. You do your sharpest work in those years when a plan needs to stay quiet for a long time.",
+  "new": "Between your late teens and your early thirties you work out your next moves at work and in study long before you share them. Your colleagues learn what you were thinking only after you have moved. You do your sharpest work in those years when a plan needs to stay quiet for a long time.",
+  "note": "[QA-003] \"Plan well past what you show\" was the chip's phrase."
+ },
+ {
+  "id": "SF-087",
+  "item": "item 1",
+  "key": "STAR wangshen · reading.month.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "As a student and then at work you kept your real plans behind a calm face. Only once it was done did you tell friends and colleagues what you meant to do. You have a strategist's patience from those years, and you use it daily.",
+  "new": "As a student and then at work you kept your real plans behind a calm face. Friends and colleagues heard what you meant to do only once it was done. You have a strategist's patience from those years, and you use it daily.",
+  "note": "[item 1 read] \"Only once it was done did you tell\" was an inverted, fronted phrase."
+ },
+ {
+  "id": "SF-088",
+  "item": "item 3",
+  "key": "STAR wangshen · reading.year.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your first home you thought much further than you said. You kept what you had worked out to yourself long after you knew it. You grew up with a private depth, and it is the part of you that plans.",
+  "new": "In your first home you worked things out quietly and said little about them. You kept what you knew to yourself long after you knew it. You grew up with a private depth, and it is the part of you that plans.",
+  "note": "[QA-003] \"Thought much further than you said\" was the chip's phrase."
+ },
+ {
+  "id": "SF-089",
+  "item": "item 3",
+  "key": "STAR wangshen · reading.year.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At school and at home your mind runs further than what you say, and you keep your plans quiet until they are ready. The adults around you hear about them late. You feel safest when not everything about you is on view.",
+  "new": "At school and at home you have plans of your own, and you keep them quiet until they are ready. The adults around you hear about them late. You feel safest when not everything about you is on view.",
+  "note": "[QA-003] \"Your mind runs further than what you say\" was the chip's phrase."
+ },
+ {
+  "id": "SF-090",
+  "item": "item 2 + item 1",
+  "key": "STAR wenchang · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In reading and writing you move with more ease than usual, whatever the page is for. You do your clearest thinking with a pen in your hand.",
+  "new": "You read and write with ease, whatever the page is for. Your clearest thinking happens with a pen in your hand.",
+  "note": "[QA-001] Sample line the owner saw. Changed only where the item requires it: item 2: \"than usual\" dropped (not one of the three kept), and \"In reading and writing you move\" was a fronted phrase."
+ },
+ {
+  "id": "SF-091",
+  "item": "item 5",
+  "key": "STAR wenchang · reading.day.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In the home you build after your mid-thirties you keep books, notes and long conversations close, and you work through family questions on paper. A partner gets your sharpest reasoning, and less of your attention than the page gets. You understand your home best when you talk a question through before you write it down.",
+  "new": "In the home you build from your mid-thirties you keep books, notes and long conversations close, and you work through family questions on paper. A partner gets your sharpest reasoning, and less of your attention than the page gets. You understand your home best when you talk a question through before you write it down.",
+  "note": "[QA-004] Span (QA-004): the rest as it stands."
+ },
+ {
+  "id": "SF-092",
+  "item": "item 4",
+  "key": "STAR wenchang · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your mid-thirties into your forties you settled most of what came up at home in words. When talking felt harder, you wrote things down, and you gave the page hours the household wanted. You kept a clear head from those years, and a habit of explaining yourself well.",
+  "new": "From your mid-thirties into your forties you settled most of what came up at home in words. When talking felt harder, you wrote things down, and you gave the page hours you had meant for home. You kept a clear head from those years, and a habit of explaining yourself well.",
+  "note": "[QC-002] \"The household wanted\" needed household members to have existed."
+ },
+ {
+  "id": "SF-093",
+  "item": "item 3",
+  "key": "STAR wenchang · reading.day.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "These days at home you solve household problems by writing them out, and you keep your mind sharp on paper. On evenings when the house wants you present, you slip into study. You think best at home when you say a thing aloud before you write it.",
+  "new": "These days at home you solve household problems by writing them out, and you keep notes on every question. On evenings when the house wants you present, you slip into study. You think best at home when you say a thing aloud before you write it.",
+  "note": "[item 3 read] \"Sharp on paper\" said the chip's \"on paper\" again on the card."
+ },
+ {
+  "id": "SF-094",
+  "item": "item 6",
+  "key": "STAR wenchang · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties on, you stay quick on paper and put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you remember your thinking.",
+  "new": "From your late forties on, you stay quick on paper and put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you come to know your thinking.",
+  "note": "[QC-026] Sample line the owner saw. Changed only where the item requires it: item 6 (hard news): \"remember your thinking\" read as being remembered after death. QC-026's text."
+ },
+ {
+  "id": "SF-095",
+  "item": "item 5",
+  "key": "STAR wenchang · reading.month.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In study and at work you get through exams and reports faster than most people around you. You trust what is written more than what colleagues tell you, and you miss what they know. You want to understand things, and language is how you get there.",
+  "new": "You get through exams and reports faster than most people around you. You trust what is written more than what colleagues tell you, and you miss what they know. You want to understand things, and language is how you get there.",
+  "note": "[QC-001] Off \"In study and at work\" (QC-001's own example)."
+ },
+ {
+  "id": "SF-096",
+  "item": "item 4 + item 3",
+  "key": "STAR yangren · arriving.decade.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "This decade you hold your ground where others give way and protect what matters to you with a fierce will. You do not move when you are pushed, and underneath it you want your own people kept safe.",
+  "new": "This decade you hold your ground and protect what matters to you with a fierce will. You do not give way, and underneath it you want your own people kept safe.",
+  "note": "[item 4 read] \"Where others give way\" and \"when you are pushed\" had others act."
+ },
+ {
+  "id": "SF-097",
+  "item": "item 4",
+  "key": "STAR yangren · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you dig in hard once you decide something is yours to protect. You push away some people who meant to help, and you choose which stands are worth taking.",
+  "new": "In your next decade you dig in hard once you decide something is yours to protect. You push back harder than you mean to, and you choose which stands are worth taking.",
+  "note": "[item 4 read] \"Some people who meant to help\" had third persons act."
+ },
+ {
+  "id": "SF-098",
+  "item": "item 1 + item 3",
+  "key": "STAR yangren · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through a fierce will you push back fast whenever something of yours feels at risk. You hold your ground best on the few things truly worth guarding.",
+  "new": "You push back fast whenever something of yours feels at risk. Your stand is strongest on the few things truly worth guarding.",
+  "note": "[QA-032] QA-032's TWEAK opens \"With a fierce will\", which the gate's year opener rule refuses; \"fierce will\" is also the decade unit's phrase. The first sentence is the TWEAK's; its close is said as \"Your stand is strongest\" so the unit does not open both sentences on \"You\"."
+ },
+ {
+  "id": "SF-099",
+  "item": "item 4",
+  "key": "STAR yangren · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through your mid-thirties and forties you were the one who stood guard over the household. When your home was pushed you held firm, and you were just as firm over small things at your own table. You are prouder of the home you guarded than of any single stand.",
+  "new": "Through your mid-thirties and forties you were the one who stood guard over the household. You held firm over the large things and were just as firm over small things at your own table. You are prouder of the home you guarded than of any single stand.",
+  "note": "[item 4 read] \"When your home was pushed\" needed someone to have pushed."
+ },
+ {
+  "id": "SF-100",
+  "item": "item 1",
+  "key": "STAR yima · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Through a restless streak you look for a new place or a new way of filling your days. You put off settling a little longer and are happier for the motion than you guessed.",
+  "new": "You look for a new place or a new way of filling your days. Settling down waits a little longer, and you are happier for the motion than you guessed.",
+  "note": "[QA-033] QA-033's TWEAK opens \"With a restless streak\", which the gate's year opener rule refuses, so the unit opens on the reader. The second sentence keeps the TWEAK's words with \"Settling down\" as its head, so both sentences do not open on \"You\"."
+ },
+ {
+  "id": "SF-101",
+  "item": "item 5",
+  "key": "STAR yima · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At this stage of life you keep moving into new places or new kinds of work, while others your age stay put. The people after you see you in the gaps between one move and the next. You pass on a readiness for new ground at any age.",
+  "new": "New places and new kinds of work keep drawing you at this stage of life, while others your age stay put. The people after you get less of your time than they would like, because you are seldom in one place for long. You pass on a readiness for new ground at any age.",
+  "note": "[QA-024 QC-001] Off the \"At this stage of life\" opener; QA-024's plain cost for \"the gaps between one move and the next\" (a riddle), worded apart from the lived reading."
+ },
+ {
+  "id": "SF-102",
+  "item": "item 4",
+  "key": "STAR yima · reading.year.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "As a child you were the restless one in your first home, and you took to a new street or a new class faster than other children did. You found staying put harder than starting again. You still have an ease with change that others have to work for.",
+  "new": "As a child you were the restless one in your first home, and you took to new places and new faces faster than other children did. You found staying put harder than starting again. You still have an ease with change that others have to work for.",
+  "note": "[QA-023 QC-023] Sample line the owner saw. Changed only where the item requires it: item 4 (QA-023): \"a new street\" assumed a house move. QA-023's text."
+ },
+ {
+  "id": "SF-103",
+  "item": "item 4",
+  "key": "STAR yima · reading.year.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In these early years you carry a restless streak and take to a new class or a new street sooner than other children do. You tire of a place sooner than they do as well. You are quick to find your footing wherever you land.",
+  "new": "In these early years you carry a restless streak and take to a new class or a new game sooner than other children do. You tire of a place sooner than they do as well. You are quick to find your footing wherever you land.",
+  "note": "[QA-023 (read)] \"A new street\" assumed a house move here too."
+ },
+ {
+  "id": "SF-104",
+  "item": "item 4",
+  "key": "STAR yuede · arriving.decade.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your next decade you put more things right than before and find a use for what goes wrong around you. From each loss you come away with something, though you also carry repairs that belong to others.",
+  "new": "In your next decade you put more things right than before and find a use in whatever goes wrong around you. You come away from a bad turn with something gained, though you also carry repairs that belong to others.",
+  "note": "[QA-020] QA-020's text: \"From each loss\" forecast losses."
+ },
+ {
+  "id": "SF-105",
+  "item": "item 1",
+  "key": "STAR yuede · arriving.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "You make something of whatever goes wrong and waste little of a bad patch. In kindness you go further than the moment asks, picking up a few repairs that are not yours.",
+  "new": "You make something of whatever goes wrong and waste little of a bad patch. Your kindness goes further than the moment asks, and you pick up a few repairs that are not yours.",
+  "note": "[item 1 read] \"In kindness you go further\" was fronted."
+ },
+ {
+  "id": "SF-106",
+  "item": "item 6",
+  "key": "STAR yuede · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In your late forties and after, you have a gift for salvage in your work and make failed plans the ground for new ones. The people after you bring you what they broke, and the load gets heavy. You do your best work in those years once they learn to mend it themselves.",
+  "new": "By your late forties you have a gift for salvage in your work and make failed plans the ground for new ones. The people after you bring you what they broke, and the load gets heavy. You give them the most in those years by showing them how you mend.",
+  "note": "[QA-013 QC-028] QA-013's text with its opener varied (item 5, Hour coming), its close reworded so it shares no five-word run with the Month coming reading: the old close waited on others learning to mend."
+ },
+ {
+  "id": "SF-107",
+  "item": "item 1",
+  "key": "STAR yuede · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Across your mid-thirties and forties you met each setback at home by finding a better way to run the household. Most of the mending you took on yourself, more than you let anyone see. You made a home in those years that came through its hard patches whole.",
+  "new": "Across your mid-thirties and forties you met each setback at home by finding a better way to run the household. Most of the mending fell to you, more than you let anyone see. You made a home in those years that came through its hard patches whole.",
+  "note": "[item 1 read] The fronted object (\"Most of the mending you took on yourself\") said plainly."
+ },
+ {
+  "id": "SF-108",
+  "item": "item 5",
+  "key": "STAR yuede · reading.month.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At work and in study you turn each setback into your next step. The kindness you give colleagues comes back to you, and so do the things they need mended. You want to make things whole, and you are good at it.",
+  "new": "Each setback at work and in study becomes your next step. The kindness you give colleagues comes back to you, and so do the things they need mended. You want to make things whole, and you are good at it.",
+  "note": "[QC-001] Off the \"In study and at work\" opener family (month.now)."
+ },
+ {
+  "id": "SF-109",
+  "item": "item 4",
+  "key": "STAR kuigang · reading.day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your mid-thirties into your forties you made choices at home fast and whole, all or nothing. By deciding first you ended most arguments before they began, and much of the give and take went quiet. You still have the nerve to make a hard call when others hold back.",
+  "new": "From your mid-thirties into your forties you made choices at home fast and whole, all or nothing. You settled each question the moment it came up and seldom changed course after. You still have the nerve to make the hard call yourself.",
+  "note": "[QC-002] \"You ended most arguments\" and \"when others hold back\" needed others to have existed."
+ },
+ {
+  "id": "SF-110",
+  "item": "item 5",
+  "key": "STAR taohua · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "Once you reach your late forties you stay easy to like and put the people after you at ease. You draw more attention than you ask for, answering less of it than you once did. You are good company in those years for people of every age.",
+  "new": "You stay easy to like once you reach your late forties and put the people after you at ease. You draw more attention than you ask for, answering less of it than you once did. You are good company in those years for people of every age.",
+  "note": "[QC-001] Opener varied (Hour coming): the rest as it stands."
+ },
+ {
+  "id": "SF-111",
+  "item": "item 5",
+  "key": "STAR jiangxing · reading.hour.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "At this stage of life you draw a group together when you lead. The people after you take their cue from how you hold it, and you feel the weight of carrying everyone more than you once did. You still like to lead and do it with a lighter hand now.",
+  "new": "When you lead at this stage of life, you draw a group together. The people after you take their cue from how you hold it, and you feel the weight of carrying everyone more than you once did. You still like to lead and do it with a lighter hand now.",
+  "note": "[QC-001] Opener varied (Hour now): the rest as it stands."
+ },
+ {
+  "id": "SF-112",
+  "item": "item 5",
+  "key": "STAR wenchang · reading.hour.coming",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "From your late forties you start handing on your gift for words. Letters, notes and lessons carry your thinking further than you do in person, and some days you vanish into them. You write in those years for the people after you to read and use.",
+  "new": "You start handing on your gift for words in your late forties. Letters, notes and lessons carry your thinking further than you do in person, and some days you vanish into them. You write in those years for the people after you to read and use.",
+  "note": "[QC-001] Opener varied (Hour coming): the rest as it stands."
+ },
+ {
+  "id": "SF-113",
+  "item": "item 5",
+  "key": "STAR lu · reading.month.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "In class or at work you run on skill, and every task you finish adds a little more to what you know how to do. You measure your worth in finished work, which makes slow weeks feel heavier than they are. You do best in these years with work that keeps teaching you.",
+  "new": "You run on skill in class and at work, and every task you finish adds a little more to what you know how to do. You measure your worth in finished work, which makes slow weeks feel heavier than they are. You do best in these years with work that keeps teaching you.",
+  "note": "[QC-001] Opener varied (Month now): the rest as it stands."
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "DR3-N1",
+  "item": "7 · the Love note",
+  "key": "TEMPLATED tpl_domains · domain_note.ahead.Love",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "",
+  "new": "From here your love life follows what you learn about yourself.",
+  "resolver": "No code. `domainsResolve.js` line 186 already pushes `aheadNote(...)`, which reads `N.ahead?.[d]` for every domain, Love included; the Love page falls back to \"Nothing in your later chapters rules your love life, so your decades set its course from here.\" only because this key is missing. Add `ahead.Love` under `candidates.domain_note` in tpl_domains.json and rerun `tools/build-domains-content.mjs` (it carries `notes: tpl.domain_note`). The Love page then prints this line and, after it, `domain_note.love.before35` (under 35) or `love.from35`, which say something else (what the reader looks for in love). A golden case in `qa-depth-golden.mjs` for a Love page under 48 with no later seat would pin it.",
+  "note": "Person first, in the voice of the other eight notes (\"From here your work goes where your own choices take it.\"): the reader's own life is the subject, no chart or chapter is named, no partner is stated. Shown to a reader under 48 with no later seat in Love. Gated with the nine live notes through domains-gate/gate.mjs as kind note (build.py --gate), since qa-domains-gate.mjs takes no new note key through --with."
+ },
+ {
+  "id": "DR3-N2",
+  "item": "7 · the no-hour bond line",
+  "key": "TEMPLATED tpl_depth · bond.none_hard.nohour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "You move between the stages of your life with no sharp break, because the three chapters your chart can read fit easily together.",
+  "resolver": "Code needed in `depthResolve.js` line 336: `const noneHard = hard ? null : unit(hu && UNITS['TEMPLATED tpl_depth · bond.none_hard.nohour'] ? 'TEMPLATED tpl_depth · bond.none_hard.nohour' : 'TEMPLATED tpl_depth · bond.none_hard', ...)`, with `hu` (hourUnknown) already in scope there; rerun `tools/build-depth-content.mjs`. Add a golden case with no birth hour and no hard bond (QB-007's pages B016, B022, B048). This is the ENGINE fix QB-007 names; the line is written here so the code has its text.",
+  "note": "The live bond.none_hard (\"You move from one chapter of your life to the next without a sharp break, because the four chapters of your chart sit easily beside each other.\") with \"the four chapters of your chart\" made \"the three chapters your chart can read\", so a reader with no birth hour is not told of a fourth. The Blueprint may name the chart (the Advisor reading). The wording around it differs from the live line because the gate reads every bond line as one page and bars a shared five-word run. Gate: kind bond (12 to 30 words, one sentence)."
+ }
+]

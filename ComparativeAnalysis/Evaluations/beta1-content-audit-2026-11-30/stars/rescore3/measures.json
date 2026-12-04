@@ -1,0 +1,3537 @@
+{
+ "station": {
+  "before": {
+   "units with \"than usual\"": 10,
+   "year units with \"than usual\"": [
+    "guasu",
+    "hongluan",
+    "huagai",
+    "jiangxing",
+    "jinyu",
+    "kongwang",
+    "lu",
+    "taohua",
+    "tianyi",
+    "wenchang"
+   ],
+   "\"You\" opener share, station sentences": 0.438
+  },
+  "after": {
+   "units with \"than usual\"": 3,
+   "year units with \"than usual\"": [
+    "guasu",
+    "huagai",
+    "tianyi"
+   ],
+   "\"You\" opener share, station sentences": 0.456
+  }
+ },
+ "openers within one gate and tense, corpus (top three)": {
+  "before": {
+   "arriving.year": {
+    "you keep more to": 1,
+    "you draw inward and": 1,
+    "in love you feel": 1,
+    "units": 18
+   },
+   "reading.day.coming": {
+    "from your mid-thirties": 6,
+    "once you reach your mid-thirties": 4,
+    "in your mid thirties": 4,
+    "units": 18
+   },
+   "reading.day.lived": {
+    "from your mid-thirties into your forties": 5,
+    "at home in your": 5,
+    "through your mid-thirties and forties": 4,
+    "units": 18
+   },
+   "reading.day.now": {
+    "since your mid-thirties": 6,
+    "at home (in )?these years": 5,
+    "these days at home": 4,
+    "units": 18
+   },
+   "reading.hour.coming": {
+    "from your late forties": 6,
+    "once you reach your late forties": 4,
+    "in your late forties and after": 4,
+    "units": 18
+   },
+   "reading.hour.lived": {
+    "from your late forties": 6,
+    "in your late forties and after": 6,
+    "once you reached your": 6,
+    "units": 18
+   },
+   "reading.hour.now": {
+    "at this stage( of life)?": 6,
+    "from your late forties on": 6,
+    "in your late forties and after": 4,
+    "units": 18
+   },
+   "reading.month.coming": {
+    "from your late teens": 6,
+    "between your late teens and your early thirties": 6,
+    "once you reach your late teens": 3,
+    "units": 18
+   },
+   "reading.month.lived": {
+    "from your late teens into your early thirties": 5,
+    "between your late teens and your early thirties": 5,
+    "as a student and": 4,
+    "units": 18
+   },
+   "reading.month.now": {
+    "in study and at work|at work and in study": 6,
+    "where you study or work": 4,
+    "in class or at work": 3,
+    "units": 18
+   },
+   "reading.year.lived": {
+    "growing up": 4,
+    "as a child": 4,
+    "in your first home": 3,
+    "units": 14
+   },
+   "reading.year.now": {
+    "as a child": 4,
+    "at school and at home|at home and at school": 4,
+    "right now": 3,
+    "units": 14
+   }
+  },
+  "after": {
+   "arriving.year": {
+    "you keep more to": 1,
+    "you draw inward and": 1,
+    "you care deeply for": 1,
+    "units": 18
+   },
+   "reading.day.coming": {
+    "from your mid-thirties": 6,
+    "once you reach your mid-thirties": 4,
+    "in your mid thirties": 4,
+    "units": 18
+   },
+   "reading.day.lived": {
+    "from your mid-thirties into your forties": 5,
+    "at home in your": 5,
+    "through your mid-thirties and forties": 4,
+    "units": 18
+   },
+   "reading.day.now": {
+    "since your mid-thirties": 6,
+    "at home (in )?these years": 5,
+    "these days at home": 4,
+    "units": 18
+   },
+   "reading.hour.coming": {
+    "once you reach your late forties": 3,
+    "when you come to your late forties": 3,
+    "in your late forties and after": 2,
+    "units": 18
+   },
+   "reading.hour.lived": {
+    "from your late forties": 6,
+    "in your late forties and after": 6,
+    "once you reached your": 6,
+    "units": 18
+   },
+   "reading.hour.now": {
+    "in your late forties and after": 4,
+    "at this stage( of life)?": 3,
+    "with the people after you": 2,
+    "units": 18
+   },
+   "reading.month.coming": {
+    "from your late teens": 6,
+    "between your late teens and your early thirties": 6,
+    "once you reach your late teens": 3,
+    "units": 18
+   },
+   "reading.month.lived": {
+    "from your late teens into your early thirties": 5,
+    "between your late teens and your early thirties": 5,
+    "as a student and": 4,
+    "units": 18
+   },
+   "reading.month.now": {
+    "in study and at work|at work and in study": 3,
+    "in class or at work": 2,
+    "where you study or work": 2,
+    "units": 18
+   },
+   "reading.year.lived": {
+    "growing up": 4,
+    "as a child": 4,
+    "in your first home": 3,
+    "units": 14
+   },
+   "reading.year.now": {
+    "as a child": 4,
+    "at school and at home|at home and at school": 4,
+    "right now": 3,
+    "units": 14
+   }
+  }
+ },
+ "pages": {
+  "before": {
+   "pages": 120,
+   "sentences": 5729,
+   "\"You\" opener share, all pages": 0.452,
+   "\"You\" opener share a page: mean, lowest, highest": [
+    0.451,
+    0.319,
+    0.576
+   ],
+   "pages at half \"You\" openers or more": 29,
+   "\", and you\" share, all pages": 0.109,
+   "\", and you\" share a page: mean, highest": [
+    0.108,
+    0.22
+   ],
+   "\"than usual\": pages carrying it, mean a page, most on one page": [
+    118,
+    4.17,
+    10
+   ],
+   "pages where one opener leads more than a third within a gate and tense (readings and year units)": 75,
+   "those pages": [
+    "T001",
+    "T002",
+    "T003",
+    "T004",
+    "T006",
+    "T007",
+    "T008",
+    "T009",
+    "T010",
+    "T011",
+    "T013",
+    "T014",
+    "T015",
+    "T016",
+    "T017",
+    "T018",
+    "T019",
+    "T020",
+    "T021",
+    "T022",
+    "T023",
+    "T027",
+    "T028",
+    "T031",
+    "T033",
+    "T036",
+    "T037",
+    "T039",
+    "T042",
+    "T043",
+    "T044",
+    "T045",
+    "T048",
+    "T051",
+    "T052",
+    "T055",
+    "T060",
+    "T062",
+    "T065",
+    "T066",
+    "T067",
+    "T068",
+    "T069",
+    "T070",
+    "T071",
+    "T072",
+    "T074",
+    "T075",
+    "T076",
+    "T078",
+    "T079",
+    "T082",
+    "T083",
+    "T084",
+    "T086",
+    "T087",
+    "T088",
+    "T089",
+    "T090",
+    "T091",
+    "T092",
+    "T096",
+    "T100",
+    "T102",
+    "T103",
+    "T104",
+    "T105",
+    "T107",
+    "T108",
+    "T109",
+    "T111",
+    "T113",
+    "T114",
+    "T115",
+    "T117"
+   ],
+   "the leading openers": {
+    "reading.month.lived \"from your late teens into your early thirties\"": 15,
+    "reading.month.now \"in study and at work|at work and in study\"": 8,
+    "reading.hour.now \"at this stage( of life)?\"": 6,
+    "reading.month.lived \"as a student and\"": 6,
+    "reading.hour.coming \"from your late forties\"": 5,
+    "reading.month.lived \"between your late teens and your early thirties\"": 5,
+    "reading.year.lived \"as a child\"": 5,
+    "reading.day.lived \"across your mid-thirties and forties\"": 5,
+    "reading.hour.now \"from your late forties on\"": 4,
+    "reading.hour.coming \"in your late forties and after\"": 4,
+    "reading.hour.coming \"when you come to your late forties\"": 4,
+    "reading.day.lived \"through your mid-thirties and forties\"": 4
+   },
+   "pages where a decade opener leads (fixed openers, owner decision, not changed)": 62
+  },
+  "after": {
+   "pages": 120,
+   "sentences": 5729,
+   "\"You\" opener share, all pages": 0.473,
+   "\"You\" opener share a page: mean, lowest, highest": [
+    0.472,
+    0.353,
+    0.577
+   ],
+   "pages at half \"You\" openers or more": 39,
+   "\", and you\" share, all pages": 0.113,
+   "\", and you\" share a page: mean, highest": [
+    0.113,
+    0.195
+   ],
+   "\"than usual\": pages carrying it, mean a page, most on one page": [
+    103,
+    1.36,
+    3
+   ],
+   "pages where one opener leads more than a third within a gate and tense (readings and year units)": 61,
+   "those pages": [
+    "T001",
+    "T002",
+    "T003",
+    "T004",
+    "T006",
+    "T007",
+    "T008",
+    "T009",
+    "T010",
+    "T011",
+    "T013",
+    "T014",
+    "T015",
+    "T016",
+    "T018",
+    "T019",
+    "T020",
+    "T021",
+    "T022",
+    "T023",
+    "T028",
+    "T031",
+    "T033",
+    "T036",
+    "T039",
+    "T043",
+    "T045",
+    "T051",
+    "T060",
+    "T065",
+    "T067",
+    "T068",
+    "T069",
+    "T071",
+    "T072",
+    "T074",
+    "T075",
+    "T076",
+    "T078",
+    "T079",
+    "T083",
+    "T084",
+    "T086",
+    "T088",
+    "T090",
+    "T091",
+    "T092",
+    "T096",
+    "T100",
+    "T102",
+    "T103",
+    "T104",
+    "T105",
+    "T107",
+    "T108",
+    "T109",
+    "T111",
+    "T113",
+    "T114",
+    "T115",
+    "T117"
+   ],
+   "the leading openers": {
+    "reading.month.lived \"from your late teens into your early thirties\"": 15,
+    "reading.month.lived \"as a student and\"": 6,
+    "reading.month.lived \"between your late teens and your early thirties\"": 5,
+    "reading.year.lived \"as a child\"": 5,
+    "reading.day.lived \"across your mid-thirties and forties\"": 5,
+    "reading.day.lived \"through your mid-thirties and forties\"": 4,
+    "reading.day.lived \"from your mid-thirties into your forties\"": 3,
+    "reading.day.now \"these days at home\"": 3,
+    "reading.year.lived \"in your first home\"": 3,
+    "reading.day.now \"since your mid-thirties\"": 2,
+    "reading.year.lived \"in your early years\"": 2,
+    "reading.day.coming \"from your mid-thirties\"": 2
+   },
+   "pages where a decade opener leads (fixed openers, owner decision, not changed)": 63
+  }
+ },
+ "item 4, read and changed": {
+  "decade units": {
+   "read": 36,
+   "changed": 26
+  },
+  "year units": {
+   "read": 18,
+   "changed": 15
+  },
+  "lived Day readings": {
+   "read": 18,
+   "changed": 15
+  },
+  "other lived readings": {
+   "read": 50,
+   "changed": 10
+  },
+  "total": {
+   "read": 122,
+   "changed": 66
+  }
+ },
+ "rows by item": {
+  "item 1": 27,
+  "item 2": 8,
+  "item 3": 29,
+  "item 4": 35,
+  "item 5": 22,
+  "item 6": 26,
+  "item 7": 6
+ },
+ "protected lines changed": [
+  "STAR guasu · arriving.year",
+  "STAR guchen · reading.day.lived",
+  "STAR hongluan · arriving.decade.coming",
+  "STAR hongluan · reading.day.now",
+  "STAR hongluan · reading.hour.now",
+  "STAR huagai · arriving.year",
+  "STAR jiesha · arriving.decade.now",
+  "STAR kongwang · line.arriving",
+  "STAR lu · arriving.year",
+  "STAR lu · reading.day.now",
+  "STAR tiande · arriving.decade.coming",
+  "STAR tiande · reading.day.lived",
+  "STAR wenchang · arriving.year",
+  "STAR wenchang · reading.hour.now",
+  "STAR yima · reading.year.lived"
+ ],
+ "per page": [
+  {
+   "id": "T001",
+   "before": {
+    "sentences": 74,
+    "you_open": 37,
+    "joint": 9,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.hour.coming: \"from your late forties\" 2 of 3",
+     "reading.day.now: \"since your mid-thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 74,
+    "you_open": 37,
+    "joint": 10,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.now: \"since your mid-thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T002",
+   "before": {
+    "sentences": 72,
+    "you_open": 31,
+    "joint": 8,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.year.lived: \"in your early years\" 2 of 2",
+     "reading.hour.now: \"at this stage( of life)?\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 72,
+    "you_open": 34,
+    "joint": 8,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.year.lived: \"in your early years\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T003",
+   "before": {
+    "sentences": 71,
+    "you_open": 37,
+    "joint": 11,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 3 of 4",
+     "reading.day.lived: \"from your mid-thirties into your forties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 71,
+    "you_open": 39,
+    "joint": 9,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 3 of 4",
+     "reading.day.lived: \"from your mid-thirties into your forties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T004",
+   "before": {
+    "sentences": 56,
+    "you_open": 29,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.hour.coming: \"from your late forties\" 2 of 4",
+     "reading.day.coming: \"from your mid-thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 56,
+    "you_open": 30,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.coming: \"from your mid-thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T005",
+   "before": {
+    "sentences": 66,
+    "you_open": 31,
+    "joint": 7,
+    "usual_units": 3,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 66,
+    "you_open": 31,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T006",
+   "before": {
+    "sentences": 70,
+    "you_open": 27,
+    "joint": 7,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 70,
+    "you_open": 30,
+    "joint": 5,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T007",
+   "before": {
+    "sentences": 65,
+    "you_open": 30,
+    "joint": 8,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 3",
+     "reading.hour.now: \"from your late forties on\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 65,
+    "you_open": 30,
+    "joint": 8,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T008",
+   "before": {
+    "sentences": 57,
+    "you_open": 25,
+    "joint": 12,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.coming: \"once you reach your mid-thirties\" 2 of 3",
+     "reading.month.now: \"in study and at work|at work and in study\" 3 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 57,
+    "you_open": 24,
+    "joint": 11,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.coming: \"once you reach your mid-thirties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T009",
+   "before": {
+    "sentences": 58,
+    "you_open": 28,
+    "joint": 10,
+    "usual_units": 3,
+    "usual_words": 4,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 58,
+    "you_open": 27,
+    "joint": 10,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T010",
+   "before": {
+    "sentences": 48,
+    "you_open": 23,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.day.now: \"at home (in )?these years\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 24,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.now: \"at home (in )?these years\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T011",
+   "before": {
+    "sentences": 56,
+    "you_open": 22,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.now: \"in study and at work|at work and in study\" 2 of 5",
+     "reading.day.coming: \"in the home you build after your mid-thirties\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 56,
+    "you_open": 23,
+    "joint": 7,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.month.now: \"in study and at work|at work and in study\" 2 of 5",
+     "reading.day.coming: \"in the home you\" 2 of 4"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T012",
+   "before": {
+    "sentences": 43,
+    "you_open": 16,
+    "joint": 3,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 43,
+    "you_open": 18,
+    "joint": 3,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T013",
+   "before": {
+    "sentences": 52,
+    "you_open": 26,
+    "joint": 7,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.now: \"these days at home\" 2 of 4",
+     "reading.hour.coming: \"in your late forties and after\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 52,
+    "you_open": 24,
+    "joint": 7,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.now: \"these days at home\" 2 of 4"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T014",
+   "before": {
+    "sentences": 56,
+    "you_open": 22,
+    "joint": 2,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.hour.coming: \"in your late forties and after\" 2 of 4",
+     "reading.month.now: \"in class or at work\" 2 of 2",
+     "reading.day.coming: \"in your mid thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 56,
+    "you_open": 23,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.coming: \"in your mid thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T015",
+   "before": {
+    "sentences": 52,
+    "you_open": 29,
+    "joint": 3,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.day.lived: \"from your mid-thirties into your forties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 52,
+    "you_open": 30,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.lived: \"from your mid-thirties into your forties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T016",
+   "before": {
+    "sentences": 49,
+    "you_open": 23,
+    "joint": 1,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 49,
+    "you_open": 27,
+    "joint": 1,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T017",
+   "before": {
+    "sentences": 49,
+    "you_open": 18,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.hour.coming: \"when you come to your late forties\" 2 of 3",
+     "reading.month.now: \"where you study or work\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 49,
+    "you_open": 20,
+    "joint": 7,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T018",
+   "before": {
+    "sentences": 52,
+    "you_open": 22,
+    "joint": 2,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 52,
+    "you_open": 24,
+    "joint": 3,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T019",
+   "before": {
+    "sentences": 53,
+    "you_open": 26,
+    "joint": 5,
+    "usual_units": 6,
+    "usual_words": 7,
+    "leads": [
+     "reading.day.coming: \"from your mid-thirties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 53,
+    "you_open": 26,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.coming: \"from your mid-thirties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T020",
+   "before": {
+    "sentences": 60,
+    "you_open": 24,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3",
+     "reading.day.now: \"since your mid-thirties\" 2 of 3",
+     "reading.hour.coming: \"once you reach your late forties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 60,
+    "you_open": 25,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3",
+     "reading.day.now: \"since your mid-thirties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T021",
+   "before": {
+    "sentences": 42,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.year.lived: \"in your first home\" 2 of 3",
+     "reading.hour.now: \"at this stage( of life)?\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 42,
+    "you_open": 19,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.year.lived: \"in your first home\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T022",
+   "before": {
+    "sentences": 39,
+    "you_open": 19,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.year.lived: \"in your first home\" 2 of 3",
+     "reading.month.now: \"in study and at work|at work and in study\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 39,
+    "you_open": 16,
+    "joint": 7,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.year.lived: \"in your first home\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.now: \"this decade you keep\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T023",
+   "before": {
+    "sentences": 60,
+    "you_open": 28,
+    "joint": 4,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.day.now: \"these days at home\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 60,
+    "you_open": 31,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.day.now: \"these days at home\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T024",
+   "before": {
+    "sentences": 32,
+    "you_open": 15,
+    "joint": 2,
+    "usual_units": 7,
+    "usual_words": 7,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 32,
+    "you_open": 16,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T025",
+   "before": {
+    "sentences": 55,
+    "you_open": 24,
+    "joint": 5,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.now: \"in this decade you\" 2 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 55,
+    "you_open": 26,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.now: \"in this decade you\" 2 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T026",
+   "before": {
+    "sentences": 49,
+    "you_open": 23,
+    "joint": 6,
+    "usual_units": 5,
+    "usual_words": 5,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 49,
+    "you_open": 23,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T027",
+   "before": {
+    "sentences": 55,
+    "you_open": 24,
+    "joint": 6,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.hour.coming: \"when you come to your late forties\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 55,
+    "you_open": 27,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T028",
+   "before": {
+    "sentences": 53,
+    "you_open": 27,
+    "joint": 7,
+    "usual_units": 3,
+    "usual_words": 4,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 2",
+     "reading.month.now: \"where you study or work\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 53,
+    "you_open": 27,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T029",
+   "before": {
+    "sentences": 41,
+    "you_open": 23,
+    "joint": 5,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 41,
+    "you_open": 22,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T030",
+   "before": {
+    "sentences": 48,
+    "you_open": 17,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.now: \"in this decade you\" 2 of 5",
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 20,
+    "joint": 6,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.now: \"in this decade you\" 2 of 5",
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T031",
+   "before": {
+    "sentences": 54,
+    "you_open": 26,
+    "joint": 7,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 3 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 54,
+    "you_open": 29,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 3 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T032",
+   "before": {
+    "sentences": 50,
+    "you_open": 17,
+    "joint": 5,
+    "usual_units": 5,
+    "usual_words": 5,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 50,
+    "you_open": 18,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T033",
+   "before": {
+    "sentences": 63,
+    "you_open": 31,
+    "joint": 9,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 4",
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 63,
+    "you_open": 33,
+    "joint": 9,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 4",
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T034",
+   "before": {
+    "sentences": 50,
+    "you_open": 26,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 50,
+    "you_open": 26,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T035",
+   "before": {
+    "sentences": 30,
+    "you_open": 13,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 30,
+    "you_open": 14,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T036",
+   "before": {
+    "sentences": 50,
+    "you_open": 23,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.lived: \"from your mid-thirties into your forties\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 50,
+    "you_open": 27,
+    "joint": 6,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.day.lived: \"from your mid-thirties into your forties\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T037",
+   "before": {
+    "sentences": 46,
+    "you_open": 23,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.hour.coming: \"from your late forties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 46,
+    "you_open": 26,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T038",
+   "before": {
+    "sentences": 41,
+    "you_open": 20,
+    "joint": 3,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 41,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T039",
+   "before": {
+    "sentences": 42,
+    "you_open": 20,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 4,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 42,
+    "you_open": 21,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T040",
+   "before": {
+    "sentences": 34,
+    "you_open": 14,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 34,
+    "you_open": 16,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T041",
+   "before": {
+    "sentences": 47,
+    "you_open": 15,
+    "joint": 4,
+    "usual_units": 7,
+    "usual_words": 7,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 47,
+    "you_open": 19,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T042",
+   "before": {
+    "sentences": 41,
+    "you_open": 16,
+    "joint": 9,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.now: \"in study and at work|at work and in study\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 41,
+    "you_open": 17,
+    "joint": 8,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T043",
+   "before": {
+    "sentences": 43,
+    "you_open": 20,
+    "joint": 7,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 5"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 43,
+    "you_open": 20,
+    "joint": 7,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 5"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T044",
+   "before": {
+    "sentences": 55,
+    "you_open": 23,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.hour.now: \"at this stage( of life)?\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 55,
+    "you_open": 23,
+    "joint": 7,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T045",
+   "before": {
+    "sentences": 64,
+    "you_open": 30,
+    "joint": 8,
+    "usual_units": 7,
+    "usual_words": 8,
+    "leads": [
+     "reading.hour.now: \"at this stage( of life)?\" 2 of 3",
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 64,
+    "you_open": 31,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T046",
+   "before": {
+    "sentences": 31,
+    "you_open": 13,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 31,
+    "you_open": 14,
+    "joint": 3,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T047",
+   "before": {
+    "sentences": 41,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 41,
+    "you_open": 21,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T048",
+   "before": {
+    "sentences": 45,
+    "you_open": 23,
+    "joint": 4,
+    "usual_units": 7,
+    "usual_words": 8,
+    "leads": [
+     "reading.month.now: \"in class or at work\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.now: \"this decade you think\" 2 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 45,
+    "you_open": 25,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T049",
+   "before": {
+    "sentences": 40,
+    "you_open": 16,
+    "joint": 3,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 40,
+    "you_open": 19,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T050",
+   "before": {
+    "sentences": 47,
+    "you_open": 19,
+    "joint": 7,
+    "usual_units": 7,
+    "usual_words": 7,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 47,
+    "you_open": 22,
+    "joint": 7,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T051",
+   "before": {
+    "sentences": 61,
+    "you_open": 31,
+    "joint": 10,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 61,
+    "you_open": 29,
+    "joint": 8,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T052",
+   "before": {
+    "sentences": 36,
+    "you_open": 15,
+    "joint": 3,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.hour.now: \"at this stage( of life)?\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.now: \"in this decade you\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 36,
+    "you_open": 15,
+    "joint": 3,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.now: \"in this decade you\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T053",
+   "before": {
+    "sentences": 44,
+    "you_open": 20,
+    "joint": 3,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 44,
+    "you_open": 21,
+    "joint": 2,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T054",
+   "before": {
+    "sentences": 23,
+    "you_open": 8,
+    "joint": 2,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 23,
+    "you_open": 10,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T055",
+   "before": {
+    "sentences": 48,
+    "you_open": 22,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.now: \"in study and at work|at work and in study\" 3 of 6"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 23,
+    "joint": 6,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T056",
+   "before": {
+    "sentences": 38,
+    "you_open": 17,
+    "joint": 6,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 38,
+    "you_open": 17,
+    "joint": 7,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T057",
+   "before": {
+    "sentences": 46,
+    "you_open": 19,
+    "joint": 6,
+    "usual_units": 5,
+    "usual_words": 5,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 46,
+    "you_open": 19,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T058",
+   "before": {
+    "sentences": 44,
+    "you_open": 18,
+    "joint": 3,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 44,
+    "you_open": 18,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T059",
+   "before": {
+    "sentences": 53,
+    "you_open": 24,
+    "joint": 9,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 53,
+    "you_open": 25,
+    "joint": 10,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T060",
+   "before": {
+    "sentences": 57,
+    "you_open": 24,
+    "joint": 8,
+    "usual_units": 6,
+    "usual_words": 7,
+    "leads": [
+     "reading.month.lived: \"in your years of\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 57,
+    "you_open": 28,
+    "joint": 7,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"in your years of\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T061",
+   "before": {
+    "sentences": 41,
+    "you_open": 18,
+    "joint": 4,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 41,
+    "you_open": 20,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T062",
+   "before": {
+    "sentences": 47,
+    "you_open": 16,
+    "joint": 6,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.hour.now: \"from your late forties on\" 3 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 47,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T063",
+   "before": {
+    "sentences": 35,
+    "you_open": 15,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 35,
+    "you_open": 16,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T064",
+   "before": {
+    "sentences": 44,
+    "you_open": 23,
+    "joint": 5,
+    "usual_units": 6,
+    "usual_words": 7,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 44,
+    "you_open": 22,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T065",
+   "before": {
+    "sentences": 45,
+    "you_open": 23,
+    "joint": 3,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 45,
+    "you_open": 24,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 4"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T066",
+   "before": {
+    "sentences": 49,
+    "you_open": 23,
+    "joint": 4,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.hour.coming: \"in your late forties and after\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 49,
+    "you_open": 20,
+    "joint": 3,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T067",
+   "before": {
+    "sentences": 61,
+    "you_open": 32,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 3",
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 61,
+    "you_open": 32,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 3",
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T068",
+   "before": {
+    "sentences": 54,
+    "you_open": 27,
+    "joint": 6,
+    "usual_units": 6,
+    "usual_words": 7,
+    "leads": [
+     "reading.hour.now: \"at this stage( of life)?\" 2 of 2",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 54,
+    "you_open": 28,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T069",
+   "before": {
+    "sentences": 61,
+    "you_open": 27,
+    "joint": 7,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.month.lived: \"between your late teens and your early thirties\" 3 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 61,
+    "you_open": 31,
+    "joint": 7,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"between your late teens and your early thirties\" 3 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T070",
+   "before": {
+    "sentences": 57,
+    "you_open": 24,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.hour.coming: \"once you reach your late forties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 57,
+    "you_open": 25,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T071",
+   "before": {
+    "sentences": 52,
+    "you_open": 21,
+    "joint": 7,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.coming: \"in the home you build after your mid-thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 5 of 5"
+    ]
+   },
+   "after": {
+    "sentences": 52,
+    "you_open": 24,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.coming: \"in the home you\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 5 of 5"
+    ]
+   }
+  },
+  {
+   "id": "T072",
+   "before": {
+    "sentences": 57,
+    "you_open": 26,
+    "joint": 7,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 4",
+     "reading.hour.now: \"from your late forties on\" 3 of 5"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 57,
+    "you_open": 26,
+    "joint": 8,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T073",
+   "before": {
+    "sentences": 34,
+    "you_open": 14,
+    "joint": 3,
+    "usual_units": 6,
+    "usual_words": 6,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 34,
+    "you_open": 17,
+    "joint": 3,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T074",
+   "before": {
+    "sentences": 44,
+    "you_open": 16,
+    "joint": 6,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.day.lived: \"at home in your\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 44,
+    "you_open": 18,
+    "joint": 5,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.day.lived: \"at home in your\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T075",
+   "before": {
+    "sentences": 43,
+    "you_open": 19,
+    "joint": 3,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 4",
+     "reading.year.lived: \"growing up\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 43,
+    "you_open": 19,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 4",
+     "reading.year.lived: \"growing up\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T076",
+   "before": {
+    "sentences": 39,
+    "you_open": 19,
+    "joint": 4,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 39,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T077",
+   "before": {
+    "sentences": 54,
+    "you_open": 27,
+    "joint": 8,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 54,
+    "you_open": 27,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T078",
+   "before": {
+    "sentences": 64,
+    "you_open": 27,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 3",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 64,
+    "you_open": 30,
+    "joint": 5,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 3",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T079",
+   "before": {
+    "sentences": 53,
+    "you_open": 28,
+    "joint": 9,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.month.now: \"in study and at work|at work and in study\" 3 of 4",
+     "reading.hour.coming: \"when you come to your late forties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 53,
+    "you_open": 28,
+    "joint": 9,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.now: \"in study and at work|at work and in study\" 2 of 4"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T080",
+   "before": {
+    "sentences": 55,
+    "you_open": 25,
+    "joint": 7,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 55,
+    "you_open": 26,
+    "joint": 7,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T081",
+   "before": {
+    "sentences": 36,
+    "you_open": 15,
+    "joint": 3,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 36,
+    "you_open": 16,
+    "joint": 4,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T082",
+   "before": {
+    "sentences": 39,
+    "you_open": 20,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.now: \"in study and at work|at work and in study\" 3 of 5"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 39,
+    "you_open": 20,
+    "joint": 7,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T083",
+   "before": {
+    "sentences": 56,
+    "you_open": 25,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.year.lived: \"in your early years\" 2 of 2",
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 56,
+    "you_open": 26,
+    "joint": 8,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.year.lived: \"in your early years\" 2 of 2",
+     "reading.month.lived: \"between your late teens and your early thirties\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.now: \"this decade you keep\" 2 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T084",
+   "before": {
+    "sentences": 54,
+    "you_open": 21,
+    "joint": 6,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.day.now: \"these days at home\" 2 of 3",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 54,
+    "you_open": 24,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.day.now: \"these days at home\" 2 of 3",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T085",
+   "before": {
+    "sentences": 53,
+    "you_open": 22,
+    "joint": 7,
+    "usual_units": 9,
+    "usual_words": 10,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 53,
+    "you_open": 24,
+    "joint": 7,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T086",
+   "before": {
+    "sentences": 52,
+    "you_open": 22,
+    "joint": 4,
+    "usual_units": 5,
+    "usual_words": 5,
+    "leads": [
+     "reading.day.coming: \"once you reach your mid-thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 52,
+    "you_open": 22,
+    "joint": 4,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.coming: \"once you reach your mid-thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T087",
+   "before": {
+    "sentences": 36,
+    "you_open": 16,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.hour.coming: \"in your late forties and after\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 36,
+    "you_open": 16,
+    "joint": 3,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T088",
+   "before": {
+    "sentences": 66,
+    "you_open": 31,
+    "joint": 5,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 3",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 66,
+    "you_open": 31,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.lived: \"through your mid-thirties and forties\" 2 of 3",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T089",
+   "before": {
+    "sentences": 49,
+    "you_open": 20,
+    "joint": 6,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.hour.coming: \"from your late forties\" 2 of 3",
+     "reading.month.now: \"in study and at work|at work and in study\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 49,
+    "you_open": 23,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T090",
+   "before": {
+    "sentences": 52,
+    "you_open": 18,
+    "joint": 5,
+    "usual_units": 6,
+    "usual_words": 6,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 52,
+    "you_open": 21,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.year.lived: \"as a child\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T091",
+   "before": {
+    "sentences": 38,
+    "you_open": 21,
+    "joint": 4,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.year.lived: \"growing up\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 38,
+    "you_open": 21,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.year.lived: \"growing up\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T092",
+   "before": {
+    "sentences": 40,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.year.lived: \"in your first home\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 40,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.year.lived: \"in your first home\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T093",
+   "before": {
+    "sentences": 27,
+    "you_open": 10,
+    "joint": 1,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 27,
+    "you_open": 12,
+    "joint": 1,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T094",
+   "before": {
+    "sentences": 57,
+    "you_open": 24,
+    "joint": 4,
+    "usual_units": 6,
+    "usual_words": 6,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.now: \"this decade you think\" 2 of 3",
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 57,
+    "you_open": 27,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T095",
+   "before": {
+    "sentences": 36,
+    "you_open": 15,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 36,
+    "you_open": 16,
+    "joint": 6,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T096",
+   "before": {
+    "sentences": 38,
+    "you_open": 17,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.coming: \"in your mid thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 38,
+    "you_open": 18,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.day.coming: \"in your mid thirties\" 2 of 2"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T097",
+   "before": {
+    "sentences": 33,
+    "you_open": 12,
+    "joint": 2,
+    "usual_units": 5,
+    "usual_words": 5,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 33,
+    "you_open": 14,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T098",
+   "before": {
+    "sentences": 45,
+    "you_open": 19,
+    "joint": 6,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 45,
+    "you_open": 20,
+    "joint": 8,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T099",
+   "before": {
+    "sentences": 45,
+    "you_open": 18,
+    "joint": 8,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   },
+   "after": {
+    "sentences": 45,
+    "you_open": 19,
+    "joint": 8,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 4 of 4"
+    ]
+   }
+  },
+  {
+   "id": "T100",
+   "before": {
+    "sentences": 41,
+    "you_open": 19,
+    "joint": 3,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 41,
+    "you_open": 21,
+    "joint": 2,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T101",
+   "before": {
+    "sentences": 33,
+    "you_open": 19,
+    "joint": 5,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 33,
+    "you_open": 18,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T102",
+   "before": {
+    "sentences": 45,
+    "you_open": 23,
+    "joint": 5,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.hour.now: \"from your late forties on\" 2 of 3",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 45,
+    "you_open": 23,
+    "joint": 5,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T103",
+   "before": {
+    "sentences": 48,
+    "you_open": 24,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 24,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T104",
+   "before": {
+    "sentences": 46,
+    "you_open": 23,
+    "joint": 3,
+    "usual_units": 5,
+    "usual_words": 5,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 4",
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 2"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 46,
+    "you_open": 22,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 4",
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 2"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T105",
+   "before": {
+    "sentences": 48,
+    "you_open": 20,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.hour.coming: \"when you come to your late forties\" 2 of 2",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 19,
+    "joint": 3,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T106",
+   "before": {
+    "sentences": 37,
+    "you_open": 18,
+    "joint": 1,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 37,
+    "you_open": 19,
+    "joint": 3,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T107",
+   "before": {
+    "sentences": 38,
+    "you_open": 18,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 38,
+    "you_open": 17,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"as a student and\" 2 of 4"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T108",
+   "before": {
+    "sentences": 45,
+    "you_open": 22,
+    "joint": 6,
+    "usual_units": 6,
+    "usual_words": 7,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 2",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 45,
+    "you_open": 21,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 2 of 2",
+     "reading.month.lived: \"from your late teens into your early thirties\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T109",
+   "before": {
+    "sentences": 47,
+    "you_open": 23,
+    "joint": 4,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 3 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 47,
+    "you_open": 23,
+    "joint": 4,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [
+     "reading.day.lived: \"across your mid-thirties and forties\" 3 of 3"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T110",
+   "before": {
+    "sentences": 43,
+    "you_open": 17,
+    "joint": 6,
+    "usual_units": 3,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 43,
+    "you_open": 20,
+    "joint": 7,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T111",
+   "before": {
+    "sentences": 39,
+    "you_open": 16,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.lived: \"in your years of\" 2 of 3"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 39,
+    "you_open": 18,
+    "joint": 4,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.lived: \"in your years of\" 2 of 3"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T112",
+   "before": {
+    "sentences": 34,
+    "you_open": 12,
+    "joint": 4,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 34,
+    "you_open": 12,
+    "joint": 4,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T113",
+   "before": {
+    "sentences": 55,
+    "you_open": 27,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.coming: \"from your late teens\" 3 of 7"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 55,
+    "you_open": 27,
+    "joint": 5,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.month.coming: \"from your late teens\" 3 of 7"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T114",
+   "before": {
+    "sentences": 48,
+    "you_open": 24,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.year.now: \"right now\" 2 of 4",
+     "reading.month.coming: \"between your late teens and your early thirties\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 24,
+    "joint": 3,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [
+     "reading.year.now: \"right now\" 2 of 4",
+     "reading.month.coming: \"between your late teens and your early thirties\" 2 of 4"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T115",
+   "before": {
+    "sentences": 55,
+    "you_open": 28,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.hour.coming: \"from your late forties\" 3 of 5",
+     "reading.year.now: \"at school and at home|at home and at school\" 2 of 4"
+    ],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 55,
+    "you_open": 28,
+    "joint": 2,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [
+     "reading.year.now: \"at school and at home|at home and at school\" 2 of 4"
+    ],
+    "decade_leads": []
+   }
+  },
+  {
+   "id": "T116",
+   "before": {
+    "sentences": 48,
+    "you_open": 21,
+    "joint": 5,
+    "usual_units": 5,
+    "usual_words": 6,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 23,
+    "joint": 5,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T117",
+   "before": {
+    "sentences": 43,
+    "you_open": 22,
+    "joint": 4,
+    "usual_units": 4,
+    "usual_words": 5,
+    "leads": [
+     "reading.month.coming: \"from your late teens\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 43,
+    "you_open": 20,
+    "joint": 5,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [
+     "reading.month.coming: \"from your late teens\" 2 of 4"
+    ],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T118",
+   "before": {
+    "sentences": 25,
+    "you_open": 13,
+    "joint": 4,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   },
+   "after": {
+    "sentences": 25,
+    "you_open": 13,
+    "joint": 4,
+    "usual_units": 0,
+    "usual_words": 0,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 3 of 3"
+    ]
+   }
+  },
+  {
+   "id": "T119",
+   "before": {
+    "sentences": 48,
+    "you_open": 24,
+    "joint": 1,
+    "usual_units": 3,
+    "usual_words": 3,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   },
+   "after": {
+    "sentences": 48,
+    "you_open": 24,
+    "joint": 1,
+    "usual_units": 1,
+    "usual_words": 1,
+    "leads": [],
+    "decade_leads": [
+     "arriving.decade.coming: \"in your next decade\" 2 of 2"
+    ]
+   }
+  },
+  {
+   "id": "T120",
+   "before": {
+    "sentences": 25,
+    "you_open": 10,
+    "joint": 0,
+    "usual_units": 4,
+    "usual_words": 4,
+    "leads": [],
+    "decade_leads": []
+   },
+   "after": {
+    "sentences": 25,
+    "you_open": 11,
+    "joint": 0,
+    "usual_units": 2,
+    "usual_words": 2,
+    "leads": [],
+    "decade_leads": []
+   }
+  }
+ ]
+}
