@@ -14,5 +14,11 @@ One line a page, in the order of work/1a/pages.json. The page definitions are sc
 - firstrun.step7 done 10:02 (0 fields, 12 raw)
 - firstrun.step7a done 10:02 (1 fields, 10 raw)
 - firstrun.welcome done 10:02 (2 fields, 10 raw)
+- revelation.naming done 10:05 (10 fields, 14 raw)
+- revelation.story.cond done 10:05 (5 fields, 7 raw)
+- revelation.story.energy done 10:05 (13 fields, 21 raw)
+- revelation.story.model done 10:05 (10 fields, 12 raw)
+- revelation.story.rx done 10:05 (7 fields, 15 raw)
+- revelation.story.who done 10:05 (10 fields, 13 raw)
 
-Left: revelation.naming, revelation.story.cond, revelation.story.energy, revelation.story.model, revelation.story.rx, revelation.story.who, reading.catalogue, reading.daymaster.claims, reading.daymaster.edge, reading.daymaster.five, reading.daymaster.head, reading.daymaster.run, reading.daymaster.sign, reading.daymaster.type, reading.dm.condition, reading.dm.core, reading.dm.energies, reading.dm.run, reading.dm.who, reading.energy, reading.energy.fn.keywords, reading.energy.fn.measures, reading.energy.fn.open, reading.energy.fn.remedy, reading.energy.fn.where, reading.energy.own.hold, reading.energy.own.nature, reading.energy.own.why, reading.share, reading.sheet, reading.wordsheet, app.error, app.tabbar
+Left: reading.catalogue, reading.daymaster.claims, reading.daymaster.edge, reading.daymaster.five, reading.daymaster.head, reading.daymaster.run, reading.daymaster.sign, reading.daymaster.type, reading.dm.condition, reading.dm.core, reading.dm.energies, reading.dm.run, reading.dm.who, reading.energy, reading.energy.fn.keywords, reading.energy.fn.measures, reading.energy.fn.open, reading.energy.fn.remedy, reading.energy.fn.where, reading.energy.own.hold, reading.energy.own.nature, reading.energy.own.why, reading.share, reading.sheet, reading.wordsheet, app.error, app.tabbar

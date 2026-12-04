@@ -864,6 +864,559 @@
    "ord": 10,
    "to": "fixed",
    "list": "labels"
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 4,
+   "to": "field",
+   "field": "Stage painting behind the name",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 2,
+   "to": "field",
+   "field": "Day Master plate",
+   "folded": true
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 3,
+   "to": "field",
+   "field": "Day Master plate",
+   "folded": true
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 5,
+   "to": "field",
+   "field": "Day Master name",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 6,
+   "to": "field",
+   "field": "Element line under the name",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 7,
+   "to": "field",
+   "field": "Taichi mark: the yin or yang side",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 8,
+   "to": "field",
+   "field": "Recognition line",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 9,
+   "to": "field",
+   "field": "Five energies: ink dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 10,
+   "to": "field",
+   "field": "Five energies: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 11,
+   "to": "field",
+   "field": "Five energies: element name",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 12,
+   "to": "field",
+   "field": "Foot line: what a Day Master is",
+   "folded": false
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 13,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "revelation.naming",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.cond",
+   "ord": 3,
+   "to": "field",
+   "field": "Run dial",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.cond",
+   "ord": 4,
+   "to": "field",
+   "field": "Headline: how you run",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.cond",
+   "ord": 5,
+   "to": "field",
+   "field": "Body",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.cond",
+   "ord": 6,
+   "to": "field",
+   "field": "Try line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.cond",
+   "ord": 7,
+   "to": "field",
+   "field": "Day Master painting behind the card",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.cond",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.cond",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 1,
+   "to": "field",
+   "field": "Scroll strip painting",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 3,
+   "to": "field",
+   "field": "Energy: ink dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 4,
+   "to": "field",
+   "field": "Energy: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 5,
+   "to": "field",
+   "field": "Energy kicker: element and its function",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 6,
+   "to": "field",
+   "field": "Function line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 7,
+   "to": "field",
+   "field": "Three words",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 9,
+   "to": "field",
+   "field": "In you: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 10,
+   "to": "field",
+   "field": "In you: dominance bar, this energy lit",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 11,
+   "to": "field",
+   "field": "Measure row: name",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 12,
+   "to": "field",
+   "field": "Measure row: level mark",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 13,
+   "to": "field",
+   "field": "Measure row: level mark",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 15,
+   "to": "field",
+   "field": "Measure row: thread and bead",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 17,
+   "to": "field",
+   "field": "Measure row: thread and bead",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 18,
+   "to": "field",
+   "field": "Measure row: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 19,
+   "to": "field",
+   "field": "Measure row: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 20,
+   "to": "field",
+   "field": "Measure row: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 21,
+   "to": "field",
+   "field": "Teaser line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 14,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "revelation.story.energy",
+   "ord": 16,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 2,
+   "to": "field",
+   "field": "Day Master plate",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 4,
+   "to": "field",
+   "field": "Day Master name and stem sign",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 5,
+   "to": "field",
+   "field": "Headline: the five elements as one model",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 8,
+   "to": "field",
+   "field": "Energy row: ink dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 9,
+   "to": "field",
+   "field": "Energy row: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 6,
+   "to": "field",
+   "field": "Energy row: element and its function",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 7,
+   "to": "field",
+   "field": "Energy row: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 10,
+   "to": "field",
+   "field": "Energy row: the function in a line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 11,
+   "to": "field",
+   "field": "Dominance bar",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 12,
+   "to": "field",
+   "field": "Closing line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.model",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 3,
+   "to": "field",
+   "field": "Type name",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 4,
+   "to": "field",
+   "field": "Mode line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 5,
+   "to": "field",
+   "field": "Need line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 6,
+   "to": "field",
+   "field": "Start here: the step",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 9,
+   "to": "field",
+   "field": "Circle: plates of the Day Masters who carry the needed energy",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 10,
+   "to": "field",
+   "field": "Circle line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 13,
+   "to": "field",
+   "field": "Stage painting behind the card",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 8,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 12,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.rx",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 1,
+   "to": "field",
+   "field": "Day Master painting behind the card",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 3,
+   "to": "field",
+   "field": "Core energy: ink dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 4,
+   "to": "field",
+   "field": "Core energy: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 5,
+   "to": "field",
+   "field": "Core energy kicker",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 6,
+   "to": "field",
+   "field": "Day Master name kicker",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 7,
+   "to": "field",
+   "field": "Headline: what the core element is",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 8,
+   "to": "field",
+   "field": "As line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 9,
+   "to": "field",
+   "field": "You might notice: three lines",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 10,
+   "to": "field",
+   "field": "You might notice: three lines",
+   "folded": true
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 11,
+   "to": "field",
+   "field": "Contrast line",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 12,
+   "to": "field",
+   "field": "Inscription",
+   "folded": false
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "revelation.story.who",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
   }
  ]
 }

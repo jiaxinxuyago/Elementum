@@ -641,6 +641,1235 @@
         ],
         "marks": []
       }
+    },
+    {
+      "id": "revelation.naming",
+      "name": "The revelation: the Naming",
+      "area": "revelation",
+      "kind": "art",
+      "component": "JourneyStage (the rvl-overlay block)",
+      "file": "src/components/journey/JourneyStage.jsx",
+      "reach": "__goto('reveal'), the first seconds",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey stage, the reveal is playing (div.rvl-overlay on screen). The block div.rvl-inner.ladder. __goto('reveal')",
+      "fields": [
+        {
+          "field": "Stage painting behind the name",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.scr2 > div.jstage > div.rvl-overlay > img.rvl-stage",
+          "flags": [],
+          "note": "dmStage(m.stem), JourneyStage.jsx:717."
+        },
+        {
+          "field": "Day Master plate",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.rvl-overlay > div.rvl-inner.ladder > div.rvl-plate > span.rvl-img",
+          "flags": [],
+          "note": "One file drawn twice, as the plate and as its wash (JourneyStage.jsx:451, :729, :730)."
+        },
+        {
+          "field": "Day Master name",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.rvl-overlay > div.rvl-inner.ladder > h2.rvl-name",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Element line under the name",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.rvl-overlay > div.rvl-inner.ladder > p.rvl-kick",
+          "flags": [],
+          "note": "The row element_line of the stem's ladder (JourneyStage.jsx:733)."
+        },
+        {
+          "field": "Taichi mark: the yin or yang side",
+          "vars": [
+            {
+              "var": "icon.inline-yy",
+              "axis": "POLARITY",
+              "count": 2
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.rvl-overlay > div.rvl-inner.ladder > p.rvl-kick > svg.taichi.{pol}",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "Taichi.jsx: the light half for a yang stem, the dark half for a yin stem. Flags: NEW_AXIS: POLARITY: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Recognition line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.rvl-overlay > div.rvl-inner.ladder > p.rvl-recog",
+          "flags": [],
+          "note": "The row recognition of the stem's ladder."
+        },
+        {
+          "field": "Five energies: ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.rvl-inner.ladder > div.rvl-dist > span.rvl-dot > span.v5-dot",
+          "flags": [],
+          "note": "×5, one a element, in the reading order of the chart (rvlOrder, JourneyStage.jsx:453)."
+        },
+        {
+          "field": "Five energies: element mark on the dot",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.rvl-dist > span.rvl-dot > span.v5-dot > svg",
+          "flags": [],
+          "note": "×5. InkDot draws the mark el-{element} on the painted dot."
+        },
+        {
+          "field": "Five energies: element name",
+          "vars": [
+            {
+              "var": "code.journeyData.EL_NAME",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.rvl-inner.ladder > div.rvl-dist > span.rvl-dot > span~9/400/uc",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "note": "×5. Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Foot line: what a Day Master is",
+          "vars": [
+            {
+              "var": "tpl_ladder · naming_footnote",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.rvl-overlay > div.rvl-inner.ladder > p.rvl-foot",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "One line for every reader. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR DAY MASTER",
+          "Swipe up",
+          "YOU ARE (switch off)",
+          "YOUR FIVE ENERGIES (switch off)"
+        ],
+        "icons": [
+          "jny-ico-chev-r"
+        ],
+        "images": [],
+        "marks": []
+      }
+    },
+    {
+      "id": "revelation.story.cond",
+      "name": "The revelation: first reading card (cond)",
+      "area": "revelation",
+      "kind": "reading",
+      "component": "LadderReading",
+      "file": "src/components/journey/LadderViews.jsx",
+      "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey stage, the reveal is playing (div.rvl-overlay on screen). The first reading card div.mg-fr.ladder.t-cond. __journeyGo('story', n)",
+      "fields": [
+        {
+          "field": "Run dial",
+          "vars": [
+            {
+              "var": "metric.dm_strength.score",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "metric.condition.band",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > svg.mg-dial",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The needle stands at the strength score, 0 to 7, over three zones (Dial, MergedViews.jsx:31). With no score it stands at a fixed place for the condition. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Headline: how you run",
+          "vars": [
+            {
+              "var": "tpl_ladder · condition",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > h3~24/600",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form heading. Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        },
+        {
+          "field": "Body",
+          "vars": [
+            {
+              "var": "tpl_ladder · condition",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p~15/400",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form body. Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        },
+        {
+          "field": "Try line",
+          "vars": [
+            {
+              "var": "tpl_ladder · condition",
+              "axis": "CONDITION",
+              "count": 3
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.ld-try",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "The form try, after the fixed words \"Try this:\". Flags: AXIS_CHANGED: CONDITION: REA_01 and REA_03 give CONDITION ×3 (+2)."
+        },
+        {
+          "field": "Day Master painting behind the card",
+          "vars": [
+            {
+              "var": "image.dm_painting",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-frg > img.mg-frd3",
+          "flags": [],
+          "note": "The third of the three paintings (dmArt(stem, 3))."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Skip",
+          "How you run",
+          "Try this:"
+        ],
+        "icons": [],
+        "images": [],
+        "marks": []
+      }
+    },
+    {
+      "id": "revelation.story.energy",
+      "name": "The revelation: first reading card (energy)",
+      "area": "revelation",
+      "kind": "reading",
+      "component": "LadderReading",
+      "file": "src/components/journey/LadderViews.jsx",
+      "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey stage, the reveal is playing (div.rvl-overlay on screen). The first reading card div.mg-fr.ladder.t-energy. __journeyGo('story', n)",
+      "fields": [
+        {
+          "field": "Scroll strip painting",
+          "vars": [
+            {
+              "var": "image.scroll_strip",
+              "axis": "STEM_ELEMENT",
+              "count": 50
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-frg > img.mg-frstrip",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "One card an energy, five cards. stripArt(stem, element), LadderViews.jsx:55. Flags: NEW_AXIS: STEM_ELEMENT: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Energy: ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.mg-signrow > span.v5-dot",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Energy: element mark on the dot",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-card > span.mg-signrow > span.v5-dot > svg",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Energy kicker: element and its function",
+          "vars": [
+            {
+              "var": "code.journeyData.EL_NAME",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.mg-signrow > span.mg-sk",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "\"{Element} · your {Function}\" written in JSX (LadderViews.jsx:120). Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Function line",
+          "vars": [
+            {
+              "var": "tpl_relation_row · pattern",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.journeyData.EL_NAME",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills the slot for the element"
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills the slot for the function"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.ld-fn",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "\"{Element} is your {Function}.\" written in JSX at LadderViews.jsx:125, the same sentence as JourneyStage.jsx:560 (ruling 21). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The page writes the sentence in JSX and reads no station text. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Three words",
+          "vars": [
+            {
+              "var": "ELEMENT_GOD.fn_reading",
+              "axis": "ELEMENT_GOD_POLE",
+              "count": 100,
+              "when": "the three ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers"
+            },
+            {
+              "var": "ELEMENT_GOD.adj_chips",
+              "axis": "ELEMENT_GOD_POLE",
+              "count": 100,
+              "when": "when the cell has no ledger"
+            },
+            {
+              "var": "GOD.adj_catalyst",
+              "axis": "GOD",
+              "count": 10,
+              "when": "when the cell has no chips, an energy to grow or keep"
+            },
+            {
+              "var": "GOD.adj_friction",
+              "axis": "GOD",
+              "count": 10,
+              "when": "when the cell has no chips, an energy to release"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.ld-words > i~17/500",
+          "flags": [],
+          "note": "journeyData.js:466 to 488: r.fnRows words replace r.adj. All 100 cells are written, so the fallbacks do not fire today."
+        },
+        {
+          "field": "In you: share of the chart",
+          "vars": [
+            {
+              "var": "derived.percent_of_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.ld-measure > span.ld-inyou > span.ld-lab > em~13/400",
+          "flags": [],
+          "note": "\"{n}% of your chart\" after the label In you."
+        },
+        {
+          "field": "In you: dominance bar, this energy lit",
+          "vars": [
+            {
+              "var": "metric.element_share.percent",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-card > div.ld-measure > span.ld-inyou > span.mg-dbar",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Measure row: name",
+          "vars": [
+            {
+              "var": "FUNCTION_METRICS.bars",
+              "axis": "FUNCTION_MEASURE",
+              "count": 15
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.ld-measure > div.el-metrics.el-measure.ink-rows > div.ink-row > span.ink-lab.el-metric-lab",
+          "flags": [],
+          "note": "×3 rows, the three measures of the energy's function (MetricBars.jsx:19). The label of a bar."
+        },
+        {
+          "field": "Measure row: level mark",
+          "vars": [
+            {
+              "var": "metric.function_measure.level",
+              "axis": "FUNCTION_MEASURE",
+              "count": 15
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-card > div.ld-measure > div.el-metrics.el-measure.ink-rows > div.ink-row",
+          "flags": [],
+          "note": "×2 trait rows. A brush stroke, level 1 to 5 (BrushLevel)."
+        },
+        {
+          "field": "Measure row: thread and bead",
+          "vars": [
+            {
+              "var": "metric.function_measure.level",
+              "axis": "FUNCTION_MEASURE",
+              "count": 15
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-card > div.ld-measure > div.el-metrics.el-measure.ink-rows > div.ink-row.style",
+          "flags": [],
+          "note": "The style row. A bead at step 1 to 5 between two ends (ThreadEnds)."
+        },
+        {
+          "field": "Measure row: the two ends of the thread",
+          "vars": [
+            {
+              "var": "FUNCTION_METRICS.bars",
+              "axis": "FUNCTION_MEASURE",
+              "count": 15
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.ink-row.style > span.ink-ended > span.ink-ends > span~10/400/uc",
+          "flags": [],
+          "note": "bars[].ends of the function (work/1a/QA2.md note 2). The census split the slot in three by matcher."
+        },
+        {
+          "field": "Teaser line",
+          "vars": [
+            {
+              "var": "ELEMENT_PAIR.cta_verdict",
+              "axis": "ELEMENT_PAIR",
+              "count": 25
+            }
+          ],
+          "type": "text.teaser",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.ld-tease",
+          "flags": [],
+          "note": "es.verdict, the pair's cta_verdict (journeyData.js:671)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Skip",
+          "In you",
+          "{Element} · your {Function}",
+          "of your chart"
+        ],
+        "icons": [],
+        "images": [],
+        "marks": [
+          "Brush level track",
+          "Thread track"
+        ]
+      }
+    },
+    {
+      "id": "revelation.story.model",
+      "name": "The revelation: first reading card (model)",
+      "area": "revelation",
+      "kind": "reading",
+      "component": "LadderReading",
+      "file": "src/components/journey/LadderViews.jsx",
+      "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey stage, the reveal is playing (div.rvl-overlay on screen). The first reading card div.mg-fr.ladder.t-model. __journeyGo('story', n)",
+      "fields": [
+        {
+          "field": "Day Master plate",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.ld-you > img~16/400",
+          "flags": [],
+          "note": "plateOf(m.stem), MergedViews.jsx:55."
+        },
+        {
+          "field": "Day Master name and stem sign",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            },
+            {
+              "var": "derived.dm_name",
+              "axis": "STEM",
+              "count": 10,
+              "when": "the stem character after the dot"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.ld-you > b~22/600",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Headline: the five elements as one model",
+          "vars": [
+            {
+              "var": "tpl_ladder · model_heading",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > h3~24/600",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "One line for every reader. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Energy row: ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-card > div.ld-rows > span.ld-row > span.v5-dot",
+          "flags": [],
+          "note": "×5 rows, heaviest first, the energy to grow last."
+        },
+        {
+          "field": "Energy row: element mark on the dot",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.ld-rows > span.ld-row > span.v5-dot > svg",
+          "flags": [],
+          "note": "×5 rows."
+        },
+        {
+          "field": "Energy row: element and its function",
+          "vars": [
+            {
+              "var": "code.journeyData.EL_NAME",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.ld-rows > span.ld-row > span.ld-rn > b~16/600",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "×5 rows. \"{Element}, your {Function}\" written in JSX (LadderViews.jsx:100). Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Energy row: share of the chart",
+          "vars": [
+            {
+              "var": "derived.percent_of_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.ld-rows > span.ld-row > span.ld-rn > em~13/400",
+          "flags": [],
+          "note": "×5 rows."
+        },
+        {
+          "field": "Energy row: the function in a line",
+          "vars": [
+            {
+              "var": "tpl_ladder · function_short",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-card > div.ld-rows > span.ld-row > span.ld-rd",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "×5 rows. Flags: AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Dominance bar",
+          "vars": [
+            {
+              "var": "metric.element_share.percent",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > span.mg-dbar",
+          "flags": [],
+          "note": "Five segments, each as wide as its element's share (LadderViews.jsx:58). The census took its measure name from a label beside it."
+        },
+        {
+          "field": "Closing line",
+          "vars": [
+            {
+              "var": "tpl_ladder · model_close",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.mg-quiet",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "One line for every reader. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Skip",
+          "What you're made of",
+          "{Element}, your {Function}"
+        ],
+        "icons": [],
+        "images": [],
+        "marks": []
+      }
+    },
+    {
+      "id": "revelation.story.rx",
+      "name": "The revelation: first reading card (rx)",
+      "area": "revelation",
+      "kind": "reading",
+      "component": "LadderReading",
+      "file": "src/components/journey/LadderViews.jsx",
+      "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey stage, the reveal is playing (div.rvl-overlay on screen). The first reading card div.mg-fr.ladder.t-rx. __journeyGo('story', n)",
+      "fields": [
+        {
+          "field": "Type name",
+          "vars": [
+            {
+              "var": "tpl_type · name",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10,
+              "when": "fills {Archetype}"
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {Fn}, the function the chart holds most of"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > h3.mg-tyname",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "\"{Archetype} · {Fn} mode\" (journeyData.js:1031). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Mode line",
+          "vars": [
+            {
+              "var": "tpl_ladder · mode_plain",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.ld-mode",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "By the function the chart holds most of. Flags: AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Need line",
+          "vars": [
+            {
+              "var": "tpl_ladder · need_pattern",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {Mode}"
+            },
+            {
+              "var": "code.journeyData.EL_NAME",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills {El}, the energy to grow first"
+            },
+            {
+              "var": "tpl_ladder · need_phrase",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "fills {phrase}, by the function of that energy"
+            },
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10,
+              "when": "fills {phrase} where the stem has its own row (overrides need_phrase.<function>)"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p~15/400",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "Not drawn on a Balanced chart (LadderViews.jsx:158). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Start here: the step",
+          "vars": [
+            {
+              "var": "tpl_ladder · try",
+              "axis": "FAMILY_POLE",
+              "count": 15,
+              "when": "the step to grow the function of the needed energy"
+            },
+            {
+              "var": "tpl_ladder · try_bridged",
+              "axis": "FAMILY_BRIDGE",
+              "count": 10,
+              "when": "when the needed energy is already abundant or dominant"
+            },
+            {
+              "var": "tpl_ladder · bridge",
+              "axis": "BRIDGE",
+              "count": 2,
+              "when": "the bridging line that comes before a bridged step"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.ld-try",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "ladderTry(need.fn, catalyst, volume), content/ladder.js:323. Not drawn on a Balanced chart. Flags: NEW_AXIS: FAMILY_POLE: No folder in the station and no name in REA_01. NEW_AXIS: FAMILY_BRIDGE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE). NEW_AXIS: BRIDGE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: BRIDGE: A computed case (ruling 23)."
+        },
+        {
+          "field": "Circle: plates of the Day Masters who carry the needed energy",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-card > span.ld-circ > span.ld-cp > img~15/400",
+          "flags": [],
+          "note": "Two plates, the two stems of the needed element. One plate, the bond stem, on a Balanced chart."
+        },
+        {
+          "field": "Circle line",
+          "vars": [
+            {
+              "var": "tpl_type · circle",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10,
+              "when": "fills {Fuel} and {Bond}, in the plural for {Fuel}"
+            },
+            {
+              "var": "code.journeyData.EL_NAME",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "fills {El}"
+            },
+            {
+              "var": "tpl_ladder · circle_close",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "the closing question, when the chart has a need"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.ld-circ > span~15/400",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "The form head, or the form balanced on a Balanced chart (journeyData.js:1043). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Stage painting behind the card",
+          "vars": [
+            {
+              "var": "image.dm_stage",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-frg > img.mg-frstage.s#",
+          "flags": [],
+          "note": ""
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Skip",
+          "Your type",
+          "Start here",
+          "Enter your reading",
+          "Share your type"
+        ],
+        "icons": [
+          "jny-ar-up",
+          "jny-ico-arrow-r",
+          "jny-ico-share"
+        ],
+        "images": [],
+        "marks": []
+      }
+    },
+    {
+      "id": "revelation.story.who",
+      "name": "The revelation: first reading card (who)",
+      "area": "revelation",
+      "kind": "reading",
+      "component": "LadderReading",
+      "file": "src/components/journey/LadderViews.jsx",
+      "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "journey stage, the reveal is playing (div.rvl-overlay on screen). The first reading card div.mg-fr.ladder.t-who. __journeyGo('story', n)",
+      "fields": [
+        {
+          "field": "Day Master painting behind the card",
+          "vars": [
+            {
+              "var": "image.dm_painting",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-frg > img.mg-frsign",
+          "flags": [],
+          "note": "The first of the three paintings of the stem (dmArt(stem, 1), LadderViews.jsx:66)."
+        },
+        {
+          "field": "Core energy: ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.ld-coresign > span.v5-dot",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Core energy: element mark on the dot",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.mg-card > span.ld-coresign > span.v5-dot > svg",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Core energy kicker",
+          "vars": [
+            {
+              "var": "code.journeyData.EL_NAME",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-fr.ladder > div.mg-card > span.ld-coresign > span.mg-sk",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "note": "The element name, then the fixed words \"· your core energy\" (LadderViews.jsx:77). Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12)."
+        },
+        {
+          "field": "Day Master name kicker",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > span.mg-sk",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Headline: what the core element is",
+          "vars": [
+            {
+              "var": "tpl_ladder · element_heading",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > h3~27/600",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "As line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p~15/400",
+          "flags": [],
+          "note": "The row as_line, then the fixed words \"You might notice:\"."
+        },
+        {
+          "field": "You might notice: three lines",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10,
+              "when": "the first line, the row behaviour"
+            },
+            {
+              "var": "STEM.dm_claims",
+              "axis": "STEM",
+              "count": 10,
+              "when": "the second and third lines, the two claims"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.mg-fr.ladder > div.mg-card > ul.ld-list > li~15/400",
+          "flags": [],
+          "note": "×3 list rows (LadderViews.jsx:81). The claims come in from DM_READING[stem].claims (JourneyStage.jsx:777)."
+        },
+        {
+          "field": "Contrast line",
+          "vars": [
+            {
+              "var": "STEM.ladder",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.ld-contrast",
+          "flags": [],
+          "note": "The row contrast."
+        },
+        {
+          "field": "Inscription",
+          "vars": [
+            {
+              "var": "STEM.inscription",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.jstage > div.mg-fr.ladder > div.mg-card > p.ld-seal",
+          "flags": [],
+          "note": ""
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Skip",
+          "Tap to continue",
+          "· your core energy",
+          "You might notice:"
+        ],
+        "icons": [],
+        "images": [],
+        "marks": []
+      }
     }
   ]
 }
