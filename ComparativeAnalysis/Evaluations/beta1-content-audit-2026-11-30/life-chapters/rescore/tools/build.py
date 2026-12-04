@@ -67,13 +67,18 @@ for k, v in st.items():
         if k in samples: kept.append({'key': k, 'finding': 'rule 10; R4-017', 'note': 'Owner sample, kept: "these years" stays (rule 10 does not change samples).'}); continue
         others = set().union(*[runs(t) for kk, t in cur.items() if kk != k and grp(kk) == grp(k) and '· favours.' not in kk] + [set()])
         pick = None
-        for i in range(len(VAR)):
+        order = [1, 2, 0, 3, 4] if re.match(r'^(In|Through) these years', v) else [0, 1, 2, 3, 4]
+        for i in order:
             cand = variant(v, i)
             if not (runs(cand) & others): pick = cand; break
         if pick is None: warn.append('R4-017: no variant clears the runs for ' + k); continue
         cur[k] = pick
         add(k, 'rule 10; R4-017', pick, 'A lived decade line in the past deixis ("these years" no longer); no other change.')
 
+RULE_IDS = {'rule 1': ['R1-002', 'R2-004', 'R4-003'], 'rule 2': ['R3-005'], 'rule 3': ['R4-004'], 'rule 6': ['R1-001'], 'rule 7': ['R1-004'], 'rule 8': [], 'rule 9': []}
+for r in rows:
+    have = set(re.findall(r'R\d-\d{3}', r['finding'])); add_ids = [i for ru, ids in RULE_IDS.items() if re.search(ru + r'\b', r['finding']) for i in ids if i not in have]
+    if add_ids: r['finding'] += ('; ' if re.search(r'R\d-', r['finding']) else '; ') + ', '.join(dict.fromkeys(add_ids))
 for i, r in enumerate(rows): r['id'] = 'LC-RS%03d' % (i + 1)
 RESOLVER_YEAR = ('A reader under 16 in that year reads this child line in place of the year energy line ({base}); the resolver appends ".early" to the key it picks (the first or the second year of a pair) and falls back to it when the child key is missing. Your Almanac\'s Year page reads the same key for a reader under 16.')
 for k, t in YEAR_EARLY:

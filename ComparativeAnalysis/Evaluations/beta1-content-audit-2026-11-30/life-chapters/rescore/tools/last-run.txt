@@ -1,0 +1,105 @@
+batch.json 223 rows, batch-new-keys.json 48 rows, kept as live 25
+{"rule 1": 82, "rule 10": 92, "rule 2": 11, "rule 3": 38, "rule 6": 25, "rule 7": 7, "rule 8": 7, "rule 9": 2}
+== section gate, the landing set over the live station
+PASS: 554 units clean.
+== section gate, the landing set and the new keys
+PASS: 602 units clean.
+== section gate, the same with --all (the polish rules on every unit)
+PASS: 602 units clean.
+== Almanac gate, every year landing as it stands after the batch
+✓ 66 units pass the gate
+== law check
+✓ laws: hedge, "you can", fate word, banned mark, italic (written units): 0
+✓ WM8: the nouns catalyst and friction (written units): 0
+✓ written units that changed nothing: 0
+✓ LC-4: "on {el}" (draw on and lean on excepted), "under {el}", "bring {el}", "shaped by {el}", "the whole of the {el}" (whole station): 0
+✓ rule 8 (proposed gate rule): no element name after "on" at all, "draw on" and "lean on" no longer excepted (whole station, ground lines included): 0
+✓ rule 3: "in that decade" or "that decade" inside a coming decade line (two owner samples open "In that decade" and are kept): 0
+✓ P-1: "partner" in a lived or now Home Chapter line: 0
+✓ P-4: "this chapter" in a domain line: 0
+✓ P-4: "this decade" in a coming decade line: 0
+✓ rule 4: an adult word in a child line (job, boss, career, partner, salary, wage, office, colleague, pay, paid, earn, money, bills): 0
+✓ P-4: "<verb> {el} … as" (the wider frame: {el} then "as" within four words) in 23 of 120 decade lines, "meet/face {el} as" in 3 (cap one in four)
+  P-4: year lines with "whole year": action · year.need, body · year.core_under, mind · year.grow
+  P-4: year lines with "second year running": mind · year.grow.b, mind · year.need.b
+  P-4: lines with "than your chart can use": expression · chapter_manual.release, order · chapter_manual.release, order · year.heavy
+✓ P-2 (gate rule to add): the last sentence of a year line opens on "You": 0
+✓ LC-5: amount pictures in a Body release line: 0
+✓ LC-6: "hour" in 0 of 38 action release lines (cap one in five)
+✓ LC-6: "walk" in 0 of 38 action release lines (cap one in five)
+✓ LC-6: "hand" in 1 of 38 action release lines (cap one in five): year.heavy
+✓ LC-6: "hour" in 3 of 38 body release lines (cap one in five): chapter.day.release.now, decade.release.early.a, chapter.day.release.coming.early
+✓ LC-6: "walk" in 0 of 38 body release lines (cap one in five)
+✓ LC-6: "hand" in 6 of 38 body release lines (cap one in five): chapter.hour.release.coming, chapter.hour.release.now, decade.release.late.coming.a, decade.release.late.now, decade.release.lived.b, decade.release.early.now
+✓ LC-6: "hour" in 0 of 38 expression release lines (cap one in five)
+✓ LC-6: "walk" in 1 of 38 expression release lines (cap one in five): chapter_domain.Social.release
+✓ LC-6: "hand" in 2 of 38 expression release lines (cap one in five): chapter_domain.Career.release, decade.release.early.now
+✓ LC-6: "hour" in 0 of 38 mind release lines (cap one in five)
+✓ LC-6: "walk" in 0 of 38 mind release lines (cap one in five)
+✓ LC-6: "hand" in 1 of 38 mind release lines (cap one in five): chapter.hour.release.now
+✓ LC-6: "hour" in 4 of 38 order release lines (cap one in five): chapter.year.release.lived, chapter.year.release.now, year.heavy.b, decade.release.teen.a
+✓ LC-6: "walk" in 0 of 38 order release lines (cap one in five)
+✓ LC-6: "hand" in 0 of 38 order release lines (cap one in five)
+✓ LC-6: "one finished over several begun" outside Action: 0
+== per-page check, the 120 re-score pages, BEFORE (live)
+L002 (Underfueled · age 35): carry "pace" ×5
+L017 (Underfueled · age 31): carry "pace" ×3
+L038 (Underfueled · age 25): carry "pace" ×4
+L045 (Underfueled · age 21): carry "pace" ×3
+L049 (Underfueled · age 68): carry "pace" ×3
+L054 (Underfueled · age 67): carry "pace" ×4; opener "in these years" ×3
+L061 (Underfueled · age 65): carry "pace" ×4
+L062 (Underfueled · age 65): carry "pace" ×5
+L072 (Underfueled · age 59): carry "pace" ×3
+L104 (Underfueled · age 12): frame "your chart does better without" ×3
+L119 (Underfueled · age 71): carry "pace" ×3
+
+120 pages, 4045 prose units; 109 pages clean, 11 with a third use.
+    10 pages  carry "pace"
+     1 pages  opener "in these years"
+     1 pages  frame "your chart does better without"
+Pages with one unit shown twice (the .b work, needs the resolver): 6; keys: ground.presses.grow ×2, ground.matches.release ×2, ground.resists.grow ×1, ground.feeds.release ×1
+== per-page check, AFTER (batch laid over each section)
+L002 (Underfueled · age 35): carry "pace" ×5
+L017 (Underfueled · age 31): carry "pace" ×3
+L038 (Underfueled · age 25): carry "pace" ×4
+L045 (Underfueled · age 21): carry "pace" ×3
+L049 (Underfueled · age 68): carry "pace" ×3
+L054 (Underfueled · age 67): carry "pace" ×4
+L061 (Underfueled · age 65): carry "pace" ×4
+L062 (Underfueled · age 65): carry "pace" ×5
+L072 (Underfueled · age 59): carry "pace" ×3
+L119 (Underfueled · age 71): carry "pace" ×3
+
+120 pages, 4045 prose units; 110 pages clean, 10 with a third use.
+    10 pages  carry "pace"
+Pages with one unit shown twice (the .b work, needs the resolver): 6; keys: ground.presses.grow ×2, ground.matches.release ×2, ground.resists.grow ×1, ground.feeds.release ×1
+== measures (rules 1 and 6)
+STATION before
+  landings (66): 66 sentences, 5 builds, top "You … and … (two verbs)" 85%, open on "You" 100%
+      You … and … (two verbs) 56 · You … (one verb) 5 · You …, then … 3 · You … when/as/until … 1 · You …, doing 1
+      "this year": {"middle":64,"opening":2}
+  year lines (38): 76 sentences, 7 builds, top "You … and … (two verbs)" 38%, open on "You" 71%
+      You … and … (two verbs) 29 · time phrase first 18 · You … (one verb) 14 · You … when/as/until … 7 · You …, then … 4 · place or other phrase first 3 · subordinate clause first 1
+  year lines, second sentence: 38 sentences, 4 builds, top "You … and … (two verbs)" 76%, open on "You" 100%
+      You … and … (two verbs) 29 · You …, then … 4 · You … (one verb) 3 · You … when/as/until … 2
+  whole year block: 142 sentences, 8 builds, top "You … and … (two verbs)" 60%, open on "You" 85%
+      You … and … (two verbs) 85 · You … (one verb) 19 · time phrase first 18 · You … when/as/until … 8 · You …, then … 7 · place or other phrase first 3 · You …, doing 1 · subordinate clause first 1
+STATION after
+  landings (66): 66 sentences, 10 builds, top "You … and … (two verbs)" 24%, open on "You" 68%
+      You … and … (two verbs) 16 · You …, then … 10 · You … when/as/until … 9 · place or other phrase first 8 · You … by doing 6 · time phrase first 6 · participle first 5 · You …, doing 3 · subordinate clause first 2 · You … (one verb) 1
+      "this year": {"opening":16,"middle":46,"close":4}
+  year lines (38): 76 sentences, 9 builds, top "time phrase first" 32%, open on "You" 65%
+      time phrase first 24 · You … (one verb) 12 · You …, doing 10 · You …, then … 10 · You … and … (two verbs) 9 · You … by doing 4 · You … when/as/until … 4 · place or other phrase first 2 · subordinate clause first 1
+  year lines, second sentence: 38 sentences, 6 builds, top "You …, doing" 26%, open on "You" 100%
+      You …, doing 10 · You …, then … 10 · You … and … (two verbs) 9 · You … by doing 4 · You … (one verb) 3 · You … when/as/until … 2
+  child year lines (38): 76 sentences, 7 builds, top "time phrase first" 29%, open on "You" 71%
+      time phrase first 22 · You … (one verb) 19 · You …, doing 11 · You …, then … 9 · You … and … (two verbs) 9 · You … when/as/until … 3 · You … by doing 3
+  whole year block: 218 sentences, 10 builds, top "time phrase first" 24%, open on "You" 68%
+      time phrase first 52 · You … and … (two verbs) 34 · You … (one verb) 32 · You …, then … 29 · You …, doing 24 · You … when/as/until … 16 · You … by doing 13 · place or other phrase first 10 · participle first 5 · subordinate clause first 3
+PAGES (120, year block as composed)
+  before: 2064 sentences, 8 builds, top "You … and … (two verbs)" 52%, open on "You" 80%
+      You … and … (two verbs) 1079 · time phrase first 368 · You … (one verb) 312 · You …, then … 138 · You … when/as/until … 103 · place or other phrase first 50 · You …, doing 8 · subordinate clause first 6
+  after:  2064 sentences, 10 builds, top "time phrase first" 26%, open on "You" 61%
+      time phrase first 544 · You … and … (two verbs) 312 · You …, then … 278 · You …, doing 216 · You … (one verb) 215 · place or other phrase first 183 · You … by doing 153 · You … when/as/until … 88 · participle first 57 · subordinate clause first 18
+FORMULA per page (lines everyone reads): "the energy of" before {"mean":8.22,"min":5,"max":10} after {"mean":6.16,"min":3,"max":8}; "your chart" before {"mean":10.63,"min":8,"max":14} after {"mean":8.1,"min":5,"max":12}; most "your chart" in one unit: before 1, after 1

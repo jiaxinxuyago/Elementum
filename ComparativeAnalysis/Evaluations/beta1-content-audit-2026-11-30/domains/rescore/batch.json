@@ -1,0 +1,802 @@
+[
+ {
+  "id": "DRC-001",
+  "finding": "RS-001",
+  "rule": "1 · P-1",
+  "key": "POSITION bijian_day_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json",
+  "old": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Equality is how you feel respected, and you notice at once when someone close starts deciding for you, though you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
+  "new": "With anyone close you want two people deciding and neither one in charge, and you lose patience with someone who leans on you for every choice. Equality is how you feel respected, which is why you notice at once when someone starts deciding for you, though you rarely say so. Your friendships run on the same level terms. You grow easier about being looked after once someone has proved they stand level with you.",
+  "note": "RS-001's rewrite, with its second joint turned on \"which is why\" (rule 9)."
+ },
+ {
+  "id": "DRC-002",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION bijian_day_branch · domain_climb.Love.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json",
+  "old": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. You feel respected only when you stand level, and you keep your own friends, money and plans inside the relationship to stay that way. You find it harder to be carried, even for a day, than to carry yourself.",
+  "new": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. You feel respected only when you stand level, keeping your own friends, money and plans to stay that way. You find it harder to be carried, even for a day, than to carry yourself.",
+  "note": "RD-001: \"inside the relationship\" out. A partner stays as a want."
+ },
+ {
+  "id": "DRC-003",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION bijian_day_branch · domain_climb.Love.lived",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json",
+  "old": "In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have built a way of loving side by side, with neither of you walking behind.",
+  "new": "In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have learned to say early what you take on and what you leave to them.",
+  "note": "RD-001: \"with neither of you walking behind\" stated a bond. The second sentence now says what the years built (AU-2)."
+ },
+ {
+  "id": "DRC-004",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION bijian_day_branch · domain_climb.Love.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json",
+  "old": "From your mid-thirties to your late forties you loved as an equal, rescuing no one and asking no one to rescue you. From those years you built a way of loving side by side, with neither of you walking behind.",
+  "new": "From your mid-thirties to your late forties you loved as an equal, rescuing no one and asking no one to rescue you. You kept from those years a clear sense of what level love asks of you, and you noticed at once whenever it tipped.",
+  "note": "RD-001's rewrite as filed."
+ },
+ {
+  "id": "DRC-005",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION bijian_day_branch · domain_readings.Love",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_day_branch.json",
+  "old": "A love built on leaning does not hold you, and you step back from anyone who needs you to decide for two. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest.",
+  "new": "A love built on leaning does not hold you, and you step back from anyone who needs you to make every call. Letting someone you love carry you now and then is the hardest move you make, and the one that brings you closest.",
+  "note": "\"decide for two\" read as a couple already formed. Love keeps the want, not the fact."
+ },
+ {
+  "id": "DRC-006",
+  "finding": "RS-016",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you each keep friends and plans of your own, and you argue about them openly. In a shared household you keep the peace by taking turns as the one who handles the money.",
+  "new": "The partner who suits you runs their own life and has plans of their own, and you want it that way. In a bond like that you each keep your own friends and argue openly instead of sulking. You are drawn to someone who pushes back and still stays.",
+  "note": "RS-016's rewrite (the \"shared household\" line out); its second joint folded into one subject (rule 9)."
+ },
+ {
+  "id": "DRC-007",
+  "finding": "RS-001",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "When the arguing stops at home, you let love cool from passion into politeness. Have one honest argument this week with someone you love.",
+  "new": "When this side of you runs low, you let closeness cool from passion into politeness. Have one honest argument this week with someone close.",
+  "note": "RS-001: \"When the arguing stops at home\" set a romance at home as fact."
+ },
+ {
+  "id": "DRC-008",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · shadow_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "You turn passion into rivalry, win the argument and lose the evening with the person you love.",
+  "new": "You turn passion into rivalry, win the argument and lose the evening with someone you love.",
+  "note": "\"the person you love\" named one person as the reader's fact. Not in RS-001's list; the rest of the line (one of the auditor's best) stands."
+ },
+ {
+  "id": "DRC-009",
+  "finding": "RS-001",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · domain_readings.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "If you share a household with a partner, money is where your two strong wills meet head on. You let shared accounts blur out of fondness, and later it costs you. You see the muddle clearly each time, and you argue about the money before you sort it out.",
+  "new": "When you share money with someone close, it is where your two strong wills meet head on. You let joint spending blur out of fondness and pay for it later. You see the muddle clearly each time, and you argue about the money before you sort it out.",
+  "note": "RS-001's rewrite; its middle joint folded (rule 9)."
+ },
+ {
+  "id": "DRC-010",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · domain_climb.Love.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. You measure yourself against the person you love, and small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
+  "new": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. When you love someone you measure yourself against them, and small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
+  "note": "\"the person you love\" stated one person as fact. Now a condition."
+ },
+ {
+  "id": "DRC-011",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · domain_climb.Wealth.headline",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "Your money at home is shared, and contested.",
+  "new": "You share money freely, and you keep count.",
+  "note": "\"Your money at home is shared\" stated a shared household."
+ },
+ {
+  "id": "DRC-012",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · domain_climb.Wealth.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Sharing and competing feel like one thing to you, which is why you match every gift and every bill and argue about it later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
+  "new": "Among the people you love, money goes into one pot, and you give freely when one of them wants something. Sharing and competing feel like one thing to you, which is why you match every gift and every bill and argue about it later. You are calmest about money when each share is kept apart, a split you seldom manage.",
+  "note": "\"money in a relationship\" and \"when a partner wants something\" stated a partner as fact."
+ },
+ {
+  "id": "DRC-013",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION jiecai_day_branch · domain_climb.Wealth.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/jiecai_day_branch.json",
+  "old": "Between your mid-thirties and your late forties you treated money at home as a quiet contest over who earned more and who spent faster. You won most of those contests by giving more than you took, which is why your spending swung between generous seasons and tight ones.",
+  "new": "Between your mid-thirties and your late forties you treated money with the people closest to you as a quiet contest over who earned more and who gave more. You tried to win it by giving, which is why your spending swung between generous seasons and tight ones.",
+  "note": "\"money at home\" read as a shared household. Brought in line with its .lived twin, the owner's P-1 sample, in the simple past."
+ },
+ {
+  "id": "DRC-014",
+  "finding": "RS-001",
+  "rule": "1 · P-1",
+  "key": "POSITION piancai_day_branch · domain_readings.Wealth",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
+  "old": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, and your love and your money end up in one pot.",
+  "new": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, until your affections and your money run together.",
+  "note": "The owner's DOM-3 sample, changed only where rule 1 requires it (RS-001: \"your love and your money end up in one pot\" stated a shared purse). The close also leaves its \", and your\" joint."
+ },
+ {
+  "id": "DRC-015",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION piancai_day_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
+  "old": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it.",
+  "new": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts the people around you bring, and you check each one kindly before you rely on it.",
+  "note": "\"the contacts a partner brings\" stated a partner as fact. The opening want stays."
+ },
+ {
+  "id": "DRC-016",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION piancai_day_branch · domain_climb.Love.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/piancai_day_branch.json",
+  "old": "In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and you lose interest within months in a partner who only offers closeness. You want someone who brings the world home and grow restless with anyone who shuts it out.",
+  "new": "In love you fall for the one with plans and friends and somewhere to be. Range is what draws you, and closeness on its own soon leaves you restless. You want someone who brings the world home, and anyone who shuts it out loses you.",
+  "note": "RD-001: \"you lose interest within months in a partner\" counted and ended partners."
+ },
+ {
+  "id": "DRC-017",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION pianyin_day_branch · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_day_branch.json",
+  "old": "When your private side runs low, you give every hour at home to others and lose the quiet you think in. Keep one hour a day for yourself.",
+  "new": "When your private side runs low, you give every free hour to others and lose the quiet you think in. Keep one hour a day for yourself.",
+  "note": "\"every hour at home to others\" assumed a household."
+ },
+ {
+  "id": "DRC-018",
+  "finding": "RS-001",
+  "rule": "1 · P-1",
+  "key": "POSITION pianyin_day_branch · turn_friction",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_day_branch.json",
+  "old": "You shut yourself away once privacy takes over, and the people at home live beside you, not with you. Come out first this week with one thing to share.",
+  "new": "You shut yourself away once privacy takes over, and anyone close to you sees you without reaching you. Come out first this week with one thing to share.",
+  "note": "\"the people at home live beside you\" stated a household (in RS-001's class; not in its list)."
+ },
+ {
+  "id": "DRC-019",
+  "finding": "RS-001",
+  "rule": "1 · P-1",
+  "key": "POSITION pianyin_day_branch · domain_readings.Mind",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_day_branch.json",
+  "old": "Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring a partner the finished thought rather than the first reaction, so a question asked over dinner gets its full answer from you a week later.",
+  "new": "Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring the people closest to you the finished thought rather than the first reaction, which is why a question asked over dinner gets its full answer a week later.",
+  "note": "RS-001's rewrite, with \", so\" turned (the domains law bars it)."
+ },
+ {
+  "id": "DRC-020",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION pianyin_day_branch · domain_climb.Mind.lived",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_day_branch.json",
+  "old": "Your clearest thinking so far has happened alone with a subject, late at night or on long walks away from the people you live with. From those hours you have built a command of one unusual field that nobody at home can follow.",
+  "new": "Your clearest thinking so far has happened alone with a subject, late at night or on long walks by yourself. From those hours you have built a command of one unusual field that almost nobody near you follows.",
+  "note": "RD-001: \"away from the people you live with\" and \"nobody at home\" stated a household."
+ },
+ {
+  "id": "DRC-021",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION pianyin_day_branch · domain_climb.Mind.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/pianyin_day_branch.json",
+  "old": "From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. In those hours you built a command of one unusual field that nobody at home could follow.",
+  "new": "From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks by yourself. In those hours you built a command of one unusual field that almost nobody near you followed.",
+  "note": "RD-001, the past twin."
+ },
+ {
+  "id": "DRC-022",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION qisha_day_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_day_branch.json",
+  "old": "You are drawn to a partner whose will is as strong as yours, and a calm, easy match leaves you restless. You feel most alive under pressure, and you run hot with the people closest to you, holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at home, where you give a partner your full force and want theirs back.",
+  "new": "You are drawn to a partner whose will is as strong as yours, and a calm, easy match leaves you restless. You feel most alive under pressure, running hot with the people closest to you and holding on to a fight for days before you let it go. From your mid-thirties this side of you shows most at close range, where you give your full force and want it back.",
+  "note": "RD-001: \"where you give a partner your full force\" stated a partner (shown at 68). The want in the first sentence stays. Second joint turned (rule 9)."
+ },
+ {
+  "id": "DRC-023",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION qisha_day_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/qisha_day_branch.json",
+  "old": "A partner who suits you brings force of their own, an authority that is unimpressed by yours. With a partner like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole.",
+  "new": "A partner who suits you brings force of their own, an authority that is unimpressed by yours. With someone like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole.",
+  "note": "\"With a partner like that\" is a condition and passes, but read beside the first sentence it set a pair in place. Small change."
+ },
+ {
+  "id": "DRC-024",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION shangguan_day_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "old": "You want a partner quick enough to argue with and warm enough to praise you, and you lose interest in anyone who only agrees. Being understood is how you feel loved, and you say exactly what you notice, with the sharpest of it landing on the person you care about most. From your mid-thirties your home life runs on these talks, and you trust a partner who answers your honesty with their own.",
+  "new": "You want a partner quick enough to argue with and warm enough to praise you, and anyone who only agrees soon bores you. Being understood is how you feel loved, and you say exactly what you notice, with the sharpest of it landing on the person you care about most. From your mid-thirties your closest bonds run on these talks, and you trust anyone who answers your honesty with their own.",
+  "note": "\"your home life runs on these talks\" and \"you trust a partner who answers\" read as a partner at home."
+ },
+ {
+  "id": "DRC-025",
+  "finding": "RS-001",
+  "rule": "1 · P-1",
+  "key": "POSITION shangguan_day_branch · turn_friction",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "old": "You cross-examine the one you love every night once your wit takes over at home. Call off the questioning, because your affection needs no proof.",
+  "new": "You cross-examine whoever is closest to you once your wit takes over at home. Call off the questioning, because your affection needs no proof.",
+  "note": "RS-001's rewrite as filed."
+ },
+ {
+  "id": "DRC-026",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION shangguan_day_branch · shadow_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "old": "Your critical eye takes over, and you stop enjoying the person you love and start marking their work.",
+  "new": "Your critical eye takes over, and you stop enjoying someone you love and start marking their work.",
+  "note": "\"the person you love\" stated one person as fact."
+ },
+ {
+  "id": "DRC-027",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION shangguan_day_branch · domain_climb.Love.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "old": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. You feel close only when your mind is met, and you pick arguments for the thrill of the reply until some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half.",
+  "new": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. You feel close only when your mind is met, picking arguments for the thrill of the reply until some evenings end colder than you meant. You want praise and honesty in the same person and rarely settle for half.",
+  "note": "\"than either of you meant\" stated a couple. Second joint turned (domains R16 close cap is untouched: the close is unchanged)."
+ },
+ {
+  "id": "DRC-028",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION shangguan_day_branch · domain_climb.Love.lived",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "old": "So far you have fallen for quick wit, for someone who argues well and laughs at the right moments. You have learned which of your true words a partner can take, and that a cold spell starts when the truth comes before the warmth.",
+  "new": "So far you have fallen for quick wit, for someone who argues well and laughs at the right moments. You have learned how much of your honesty love can take, and that a cold spell starts when the truth comes before the warmth.",
+  "note": "RD-001: \"which of your true words a partner can take\" assumed a partner."
+ },
+ {
+  "id": "DRC-029",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION shangguan_day_branch · domain_climb.Love.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "old": "From your mid-thirties to your late forties you fell for quick wit, for someone who argued well and laughed at the right moments. You learned which of your true words a partner could take, and that a cold spell started when the truth came before the warmth.",
+  "new": "From your mid-thirties to your late forties you fell for quick wit, for someone who argued well and laughed at the right moments. You learned how much of your honesty love could take, and that a cold spell started when the truth came before the warmth.",
+  "note": "RD-001, the past twin."
+ },
+ {
+  "id": "DRC-030",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION shishen_day_branch · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_day_branch.json",
+  "old": "You make a warm table the centre of your home, and a gentle partner who shares it with you feeds you in more ways than one.",
+  "new": "You make a warm table the centre of your home, and anyone gentle who shares it with you feeds you in more ways than one.",
+  "note": "\"a gentle partner who shares it with you\" stated a partner at the table."
+ },
+ {
+  "id": "DRC-031",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION shishen_day_branch · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_day_branch.json",
+  "old": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, and you look after the people you live with through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.",
+  "new": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, which is why you look after the people close to you through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.",
+  "note": "RD-001: \"the people you live with\" stated a household. The want in the first sentence stays."
+ },
+ {
+  "id": "DRC-032",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Love.headline",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "You love by keeping a life running for two.",
+  "new": "You love by keeping everyday life running.",
+  "note": "RD-001: \"a life running for two\" stated a couple."
+ },
+ {
+  "id": "DRC-033",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Love.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening.",
+  "new": "You show love by providing, the rent covered and the car serviced before anyone thinks to ask. Steady provision is how you feel secure, and you trust a partner who treats shared money as carefully as you do. When the accounts fill your evenings, you let romance wait first.",
+  "note": "RD-001's rewrite as filed."
+ },
+ {
+  "id": "DRC-034",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Love.lived",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "So far you have felt safest with someone who cares about upkeep and careful money as much as you do. You have kept the everyday running so smoothly that a quiet spell in the romance has crept up on you.",
+  "new": "So far you have felt safest with someone who cares about upkeep and careful money as much as you do. You have learned to keep the everyday running smoothly, and to notice when the upkeep starts to crowd out the warmth.",
+  "note": "RD-001: \"a quiet spell in the romance\" stated a romance. Now says what the years built (AU-2)."
+ },
+ {
+  "id": "DRC-035",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Love.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "From your mid-thirties to your late forties you felt safest with someone who cared about upkeep and careful money as much as you did. You kept the everyday running so smoothly that a quiet spell in the romance crept up on you.",
+  "new": "From your mid-thirties to your late forties you felt safest with someone who cared about upkeep and careful money as much as you did. You learned to keep the everyday running smoothly, and to notice when the upkeep began to crowd out the warmth.",
+  "note": "RD-001, the past twin."
+ },
+ {
+  "id": "DRC-036",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Family.headline",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "You keep a household that never runs short.",
+  "new": "You make sure your family never runs short.",
+  "note": "\"You keep a household\" stated a household."
+ },
+ {
+  "id": "DRC-037",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengcai_day_branch · domain_readings.Love",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept for two at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let a partner feel it.",
+  "new": "You are made for steady love, and for you romance is reliability with warmth in it, like a free evening kept clear at the end of a busy week. You show love through upkeep. The treats you plan alongside the chores are what let someone you love feel it.",
+  "note": "\"kept for two\" and \"let a partner feel it\" read as a couple already formed."
+ },
+ {
+  "id": "DRC-038",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengcai_day_branch · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengcai_day_branch.json",
+  "old": "When you hold back on looking after money and the house, home feels unsteady and you worry in silence. Sort out one household bill this week.",
+  "new": "When you hold back on looking after money and the house, the place feels unsteady and you worry in silence. Sort out one overdue bill this week.",
+  "note": "\"one household bill\" passes the gate's exception, but beside \"home feels unsteady\" it set a household. Small change."
+ },
+ {
+  "id": "DRC-039",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengguan_day_branch · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_day_branch.json",
+  "old": "You are made for committed love, with a principled partner and promises kept. You steady once a bond is clear and settled, and you want romance with weight that stays.",
+  "new": "You are made for committed love, with promises kept on both sides. You steady once a bond is clear and settled, and you want romance with weight that stays.",
+  "note": "\"with a principled partner\" stated a partner as fact."
+ },
+ {
+  "id": "DRC-040",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengguan_day_branch · domain_readings.Family",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_day_branch.json",
+  "old": "You bring clear standards and shared duties to the people you live with, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most.",
+  "new": "You bring clear standards and shared duties to the people close to you, and others point to the way you run things as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness off the schedule comes to you less easily, and it is what the people around you want most.",
+  "note": "\"the people you live with\" stated a household."
+ },
+ {
+  "id": "DRC-041",
+  "finding": "RD-019",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengguan_day_branch · domain_climb.Love.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_day_branch.json",
+  "old": "You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner to count on for life and give the same in return.",
+  "new": "You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Reliability is what love means to you, and you trust slowly, commit fully and find casual romance empty. You want a partner whose word you never have to check, and you give the same in return.",
+  "note": "RD-019's rewrite: \"to count on for life\" read as vows."
+ },
+ {
+  "id": "DRC-042",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengguan_day_branch · domain_climb.Love.lived",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_day_branch.json",
+  "old": "So far in love you have made plans early and stood by every promise. You have built a quiet standing at home as the one who follows through, and you have learned that a promise holds best with warmth inside it.",
+  "new": "So far in love you have made plans early and stood by every promise. You have become known as the one who follows through, and you have learned that a promise holds best with warmth inside it.",
+  "note": "RD-001: \"a quiet standing at home\" assumed a household."
+ },
+ {
+  "id": "DRC-043",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengguan_day_branch · domain_climb.Love.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_day_branch.json",
+  "old": "From your mid-thirties to your late forties you made plans early in love and stood by every promise. You built a quiet standing at home in those years as the one who followed through, and you learned that a promise held best with warmth inside it.",
+  "new": "From your mid-thirties to your late forties you made plans early in love and stood by every promise. You became known in those years as the one who followed through, and you learned that a promise held best with warmth inside it.",
+  "note": "RD-001, the past twin."
+ },
+ {
+  "id": "DRC-044",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengyin_day_branch · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_day_branch.json",
+  "old": "You thrive when someone cares for you up close and you trust it. You find shelter with a steady partner, and you rest more deeply for it.",
+  "new": "You thrive when someone cares for you up close and you trust it. You find shelter in steady people, and you rest more deeply for it.",
+  "note": "\"with a steady partner\" stated a partner as fact."
+ },
+ {
+  "id": "DRC-045",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengyin_day_branch · domain_readings.Family",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_day_branch.json",
+  "old": "You bring everyday kindness to the people you live with, as a rule rather than a special occasion. In time your door is where the whole family comes to recover, and you recover there first. You protect that softness more fiercely than anyone guesses, because gentleness gives you a real edge in a hard world.",
+  "new": "You bring everyday kindness to the people close to you, as a rule rather than a special occasion. In time your door is where the whole family comes to recover, and you recover there first. You protect that softness more fiercely than anyone guesses, because gentleness gives you a real edge in a hard world.",
+  "note": "\"the people you live with\" stated a household."
+ },
+ {
+  "id": "DRC-046",
+  "finding": "RD-001",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengyin_day_branch · domain_climb.Family.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_day_branch.json",
+  "old": "You make the place you live gentle, with voices kept low and nobody left out. Calm is what steadies you, and you protect it among the people you live with before anything else, smoothing over some arguments without ever settling them. You meet the rest of your life from that safety and guard it from whatever would shake it.",
+  "new": "You make any place you live gentle, with voices kept low and nobody left out. Calm is what steadies you, and you protect it before anything else, smoothing over some arguments without ever settling them. You meet the rest of your life from that safety and guard it from whatever would shake it.",
+  "note": "RD-001's rewrite as filed."
+ },
+ {
+  "id": "DRC-047",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengyin_day_branch · domain_climb.Health.recognition",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_day_branch.json",
+  "old": "You sleep well and eat well when someone at home takes care of you, and both slip in the weeks you are left to cope alone. Being cared for is how your body settles, and you mend soonest after a rough patch with a person you trust close by. You are strongest in the seasons you feel most looked after.",
+  "new": "You sleep well and eat well when someone close takes care of you, and both slip in the weeks you are left to cope alone. Being cared for is how your body settles, and you mend soonest after a rough patch with a person you trust close by. You notice the change in yourself within days of feeling looked after again.",
+  "note": "\"someone at home\" assumed a household. The close also leaves the stay-well shape (rule 4, RD-004)."
+ },
+ {
+  "id": "DRC-048",
+  "finding": "RD-021",
+  "rule": "1 · P-1",
+  "key": "POSITION zhengyin_day_branch · domain_climb.Family.ahead",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_day_branch.json",
+  "old": "From your mid-thirties you start returning the care you have been given, looking after the people at home as closely as they look after you. You hold the household together in these years and speak up more than you used to.",
+  "new": "From your mid-thirties you start giving back the shelter you were given, and the place you live becomes somewhere people come to rest. You speak up more than you used to, and you defend that calm in words as well as in care.",
+  "note": "RD-021's rewrite: the forward beat no longer presumes a household that looks after the reader."
+ },
+ {
+  "id": "DRC-049",
+  "finding": "RB-001",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.bind.day_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have drawn younger people into the home you made with a partner, and that household has become the centre of your later years.",
+  "new": "In your Late Chapter, you have drawn younger people into the home you made and turned it into the centre of your later years.",
+  "note": "RB-001: \"the home you made with a partner\" and \"that household\"."
+ },
+ {
+  "id": "DRC-050",
+  "finding": "RB-001",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.clash.day_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have felt the people after you pull against the home you share with a partner, and kept both by moving house or reworking your days.",
+  "new": "You have felt the ones who came up behind you pull against the life you built, and kept both by moving house or reworking your days.",
+  "note": "RB-001's rewrite, opened on the act (RB-004) and with the Hour people phrase varied."
+ },
+ {
+  "id": "DRC-051",
+  "finding": "RB-001",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.clash.year_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you have made a household that breaks sharply from the home of your childhood and kept a partner and your first family carefully apart.",
+  "new": "In your Home Chapter, you have made a life that breaks sharply from the home of your childhood and kept your closest bond and your first family carefully apart.",
+  "note": "RB-001's rewrite as filed."
+ },
+ {
+  "id": "DRC-052",
+  "finding": "RB-001",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.day_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have pulled together with a partner and the young ones you raised or trained around one shared aim and watched your household grow stronger.",
+  "new": "In your Late Chapter, you have pulled the people close to you and the young ones you trained around one shared aim, and watched that circle grow stronger.",
+  "note": "RB-001's rewrite, with \"the people at home\" made \"the people close to you\"."
+ },
+ {
+  "id": "DRC-053",
+  "finding": "RB-001",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.month_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you have fed your work straight into your household, with a partner backing the same plan or running something with you.",
+  "new": "In your Home Chapter, you have fed your work straight into your home life and built both around the same plan.",
+  "note": "RB-001's rewrite as filed."
+ },
+ {
+  "id": "DRC-054",
+  "finding": "RB-001",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you have built a household with a partner and had your first family standing behind you with help close at hand.",
+  "new": "In your Home Chapter, you have built a life of your own with your first family standing behind you and help close at hand.",
+  "note": "RB-001's rewrite as filed."
+ },
+ {
+  "id": "DRC-055",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.month_day_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "What you started in your rising years has grown through your Home Chapter into your later life, with work, a partner and the next generation adding to it.",
+  "new": "What you started in your rising years has grown through your Home Chapter into your later life, with your work, your closest people and the next generation adding to it.",
+  "note": "\"a partner\" stated as fact in a lived line."
+ },
+ {
+  "id": "DRC-056",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Late Chapter, you have watched one story gather weight across your whole life, from your first home through work and partnership to the people after you.",
+  "new": "In your Late Chapter, you have watched one story gather weight across your whole life, from your first home through work and love to the people after you.",
+  "note": "\"partnership\" stated as fact; the Hour people phrase varied (RB-004)."
+ },
+ {
+  "id": "DRC-057",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.harm.day_hour.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You have spent years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud.",
+  "new": "You have spent years smoothing over a quiet strain between your home life and the younger ones you guide, the complaints nobody says out loud.",
+  "note": "\"a partner\" stated as fact; the noun \"friction\" out, as RB-019 asks of the coming line."
+ },
+ {
+  "id": "DRC-058",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you have settled an old irritation from your first home one small argument at a time, after it followed you into your life with a partner.",
+  "new": "You have settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond.",
+  "note": "\"your life with a partner\" stated a partner; opened on the act (RB-004), as its past twin reads."
+ },
+ {
+  "id": "DRC-059",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.punish.month_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you have brought your work standards home and held a partner to what you asked of colleagues until you drew a line where the job stopped.",
+  "new": "You have brought your work standards home and held the people closest to you to them, until you drew a line where the job stopped.",
+  "note": "\"held a partner to what you asked of colleagues\" stated a partner; opened on the act (RB-004), as the owner's DOM-6 past twin reads."
+ },
+ {
+  "id": "DRC-060",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.punish.year_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You have heard old house rules from your childhood in your own voice with a partner, and rewritten them one at a time as they came back.",
+  "new": "You have heard old house rules from your childhood in your own voice with someone close, and rewritten them one at a time as they came back.",
+  "note": "\"with a partner\" stated a partner (its past twin already reads \"someone close\")."
+ },
+ {
+  "id": "DRC-061",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "In your Home Chapter, you have met the quarrel you grew up around again in your own home with a partner and ended it by changing your part in it.",
+  "new": "You have met the quarrel you grew up around again in your own home and ended it by changing your part in it.",
+  "note": "\"with a partner\" stated a partner; opened on the act (RB-004)."
+ },
+ {
+  "id": "DRC-062",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.bind.day_hour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Your home with a partner pulls the younger people in your life close, and that household anchors your later years.",
+  "new": "You draw the younger people in your life into your home, and it becomes the anchor of your later years.",
+  "note": "RB-015: an unversioned unit (unread by the Blueprint since the .lived and .coming versions exist) that stated \"your home with a partner\" and \"that household\". Rewritten tense-neutral rather than retired, so any fallback reads clean."
+ },
+ {
+  "id": "DRC-063",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.bind.month_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin.",
+  "new": "Your job and your home draw on the same circle of people, colleagues and old family friends among them, and you keep only a thin line between them.",
+  "note": "RB-015: \"a partner met through work\"."
+ },
+ {
+  "id": "DRC-064",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.clash.day_hour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "The people after you pull against the life you share with a partner, but you keep both by moving house or reworking your days.",
+  "new": "The people after you pull against the life you have built, and you keep both by moving house or reworking your days.",
+  "note": "RB-015: \"the life you share with a partner\"."
+ },
+ {
+  "id": "DRC-065",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.clash.year_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other.",
+  "new": "You make a life that breaks sharply from the home of your childhood, keeping your closest bond and your first family at a careful distance from each other.",
+  "note": "RB-015: \"a household\" and \"a partner\"."
+ },
+ {
+  "id": "DRC-066",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.day_hour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You, a partner and the young ones you raise or train pull together around one shared aim, your household growing stronger with each passing year.",
+  "new": "You and the young ones you raise or train pull together around one shared aim, and the circle around you grows stronger each year.",
+  "note": "RB-015: \"a partner\" and \"your household\"."
+ },
+ {
+  "id": "DRC-067",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.month_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Your work feeds straight into your household, with you and a partner backing the same plan or running something together.",
+  "new": "Your work feeds straight into your home life, with both built around the same plan.",
+  "note": "RB-015: \"your household\" and \"a partner\"."
+ },
+ {
+  "id": "DRC-068",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Your first family stands behind the home you make, keeping their help close at hand while you build a household with a partner.",
+  "new": "Your first family stands behind the life you make, and you keep their help close at hand while you build it.",
+  "note": "RB-015: \"a household with a partner\"."
+ },
+ {
+  "id": "DRC-069",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You watch one story gather weight across every part of your life, from your first home through work and partnership to the people after you.",
+  "new": "You watch one story gather weight across every part of your life, from your first home through work and love to the people after you.",
+  "note": "RB-015: \"partnership\"."
+ },
+ {
+  "id": "DRC-070",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.harm.day_hour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You spend years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud.",
+  "new": "You spend years smoothing over a quiet strain between your home life and the younger ones you guide, the complaints nobody says out loud.",
+  "note": "RB-015: \"a partner\"; the noun \"friction\" out."
+ },
+ {
+  "id": "DRC-071",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You settle an old irritation from your first home one small argument at a time, after it follows you into your life with a partner.",
+  "new": "You settle an old irritation from your first home one small argument at a time, after it follows you into your own home.",
+  "note": "RB-015: \"your life with a partner\"."
+ },
+ {
+  "id": "DRC-072",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.punish.month_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You bring the standards of your work home, holding a partner to the demands you make of colleagues until you draw a line where the job stops.",
+  "new": "You bring the standards of your work home and hold the people closest to you to them, until you draw a line where the job stops.",
+  "note": "RB-015: \"holding a partner\"."
+ },
+ {
+  "id": "DRC-073",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.punish.year_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You hear old house rules from your childhood in your own voice with a partner, and rewrite them one at a time as they come back.",
+  "new": "You hear old house rules from your childhood in your own voice, and you rewrite them one at a time as they come back.",
+  "note": "RB-015: \"with a partner\"."
+ },
+ {
+  "id": "DRC-074",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "The quarrel you grew up around repeats in your own home with a partner, and you end it by changing your own part in it.",
+  "new": "The quarrel you grew up around comes back in your own home, and you end it by changing your own part in it.",
+  "note": "RB-015: \"with a partner\"."
+ },
+ {
+  "id": "DRC-075",
+  "finding": "RB-015",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "Your working life starts at a run from the household you grew up in, through doors your parents or siblings open for you.",
+  "new": "Your working life starts at a run from the home you grew up in, through doors your parents or siblings open for you.",
+  "note": "Not a Day bond, but an unversioned unit in RB-015's class: \"the household you grew up in\" made \"the home\"."
+ },
+ {
+  "id": "DRC-076",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · year_bond.bind.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You draw a partner or a household closer this year, and the life you share takes on a firmer shape.",
+  "new": "You draw the people closest to you nearer this year, and the life you are building takes on a firmer shape.",
+  "note": "A year line (Your Almanac, W4) shown at any age: \"a partner or a household\" and \"the life you share\" stated as fact."
+ },
+ {
+  "id": "DRC-077",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · year_bond.clash.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You change something at home this year, an address or the way you share your life with a partner.",
+  "new": "You change something at home this year, an address or the way you share your days with the people closest to you.",
+  "note": "A year line shown at any age: \"share your life with a partner\"."
+ },
+ {
+  "id": "DRC-078",
+  "finding": "P-1 sweep",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_depth · year_bond.frame.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "You make a decision about home or partnership this year that you have been circling for a while.",
+  "new": "You make a decision about home or love this year that you have been circling for a while.",
+  "note": "A year line shown at any age: \"partnership\" read as a partner in place."
+ },
+ {
+  "id": "DRC-079",
+  "finding": "RD-016",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Social.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings.",
+  "new": "From your mid-thirties you see your friends by plan more than by chance, guarding the evenings you set aside for them.",
+  "note": "RD-016's rewrite: \"because home life fills most of your evenings\" stated a home life as fact."
+ },
+ {
+  "id": "DRC-080",
+  "finding": "RD-016",
+  "rule": "1 · P-1",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Career.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json",
+  "old": "From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match.",
+  "new": "From your mid-thirties you fit work around the life you have chosen, setting your ambitions to match it.",
+  "note": "RD-016 names this row as leaning the same way: \"around your home\" out."
+ }
+]

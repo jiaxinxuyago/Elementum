@@ -1,0 +1,3609 @@
+{
+ "stationSet": {
+  "before": {
+   "landings": {
+    "units": 66,
+    "sentences": 66,
+    "builds": 5,
+    "top": {
+     "build": "You … and … (two verbs)",
+     "count": 56,
+     "share": 0.848
+    },
+    "rows": [
+     {
+      "build": "You … and … (two verbs)",
+      "count": 56,
+      "share": 0.848
+     },
+     {
+      "build": "You … (one verb)",
+      "count": 5,
+      "share": 0.076
+     },
+     {
+      "build": "You …, then …",
+      "count": 3,
+      "share": 0.045
+     },
+     {
+      "build": "You … when/as/until …",
+      "count": 1,
+      "share": 0.015
+     },
+     {
+      "build": "You …, doing",
+      "count": 1,
+      "share": 0.015
+     }
+    ],
+    "youOpen": 1,
+    "thisYear": {
+     "middle": 64,
+     "opening": 2
+    }
+   },
+   "yearLines": {
+    "units": 38,
+    "sentences": 76,
+    "builds": 7,
+    "top": {
+     "build": "You … and … (two verbs)",
+     "count": 29,
+     "share": 0.382
+    },
+    "rows": [
+     {
+      "build": "You … and … (two verbs)",
+      "count": 29,
+      "share": 0.382
+     },
+     {
+      "build": "time phrase first",
+      "count": 18,
+      "share": 0.237
+     },
+     {
+      "build": "You … (one verb)",
+      "count": 14,
+      "share": 0.184
+     },
+     {
+      "build": "You … when/as/until …",
+      "count": 7,
+      "share": 0.092
+     },
+     {
+      "build": "You …, then …",
+      "count": 4,
+      "share": 0.053
+     },
+     {
+      "build": "place or other phrase first",
+      "count": 3,
+      "share": 0.039
+     },
+     {
+      "build": "subordinate clause first",
+      "count": 1,
+      "share": 0.013
+     }
+    ],
+    "youOpen": 0.711,
+    "secondSentence": {
+     "sentences": 38,
+     "builds": 4,
+     "top": {
+      "build": "You … and … (two verbs)",
+      "count": 29,
+      "share": 0.763
+     },
+     "rows": [
+      {
+       "build": "You … and … (two verbs)",
+       "count": 29,
+       "share": 0.763
+      },
+      {
+       "build": "You …, then …",
+       "count": 4,
+       "share": 0.105
+      },
+      {
+       "build": "You … (one verb)",
+       "count": 3,
+       "share": 0.079
+      },
+      {
+       "build": "You … when/as/until …",
+       "count": 2,
+       "share": 0.053
+      }
+     ],
+     "youOpen": 1
+    }
+   },
+   "childYearLines": null,
+   "wholeYearBlock": {
+    "sentences": 142,
+    "builds": 8,
+    "top": {
+     "build": "You … and … (two verbs)",
+     "count": 85,
+     "share": 0.599
+    },
+    "rows": [
+     {
+      "build": "You … and … (two verbs)",
+      "count": 85,
+      "share": 0.599
+     },
+     {
+      "build": "You … (one verb)",
+      "count": 19,
+      "share": 0.134
+     },
+     {
+      "build": "time phrase first",
+      "count": 18,
+      "share": 0.127
+     },
+     {
+      "build": "You … when/as/until …",
+      "count": 8,
+      "share": 0.056
+     },
+     {
+      "build": "You …, then …",
+      "count": 7,
+      "share": 0.049
+     },
+     {
+      "build": "place or other phrase first",
+      "count": 3,
+      "share": 0.021
+     },
+     {
+      "build": "You …, doing",
+      "count": 1,
+      "share": 0.007
+     },
+     {
+      "build": "subordinate clause first",
+      "count": 1,
+      "share": 0.007
+     }
+    ],
+    "youOpen": 0.845
+   }
+  },
+  "after": {
+   "landings": {
+    "units": 66,
+    "sentences": 66,
+    "builds": 10,
+    "top": {
+     "build": "You … and … (two verbs)",
+     "count": 16,
+     "share": 0.242
+    },
+    "rows": [
+     {
+      "build": "You … and … (two verbs)",
+      "count": 16,
+      "share": 0.242
+     },
+     {
+      "build": "You …, then …",
+      "count": 10,
+      "share": 0.152
+     },
+     {
+      "build": "You … when/as/until …",
+      "count": 9,
+      "share": 0.136
+     },
+     {
+      "build": "place or other phrase first",
+      "count": 8,
+      "share": 0.121
+     },
+     {
+      "build": "You … by doing",
+      "count": 6,
+      "share": 0.091
+     },
+     {
+      "build": "time phrase first",
+      "count": 6,
+      "share": 0.091
+     },
+     {
+      "build": "participle first",
+      "count": 5,
+      "share": 0.076
+     },
+     {
+      "build": "You …, doing",
+      "count": 3,
+      "share": 0.045
+     },
+     {
+      "build": "subordinate clause first",
+      "count": 2,
+      "share": 0.03
+     },
+     {
+      "build": "You … (one verb)",
+      "count": 1,
+      "share": 0.015
+     }
+    ],
+    "youOpen": 0.682,
+    "thisYear": {
+     "opening": 16,
+     "middle": 46,
+     "close": 4
+    }
+   },
+   "yearLines": {
+    "units": 38,
+    "sentences": 76,
+    "builds": 9,
+    "top": {
+     "build": "time phrase first",
+     "count": 24,
+     "share": 0.316
+    },
+    "rows": [
+     {
+      "build": "time phrase first",
+      "count": 24,
+      "share": 0.316
+     },
+     {
+      "build": "You … (one verb)",
+      "count": 12,
+      "share": 0.158
+     },
+     {
+      "build": "You …, doing",
+      "count": 10,
+      "share": 0.132
+     },
+     {
+      "build": "You …, then …",
+      "count": 10,
+      "share": 0.132
+     },
+     {
+      "build": "You … and … (two verbs)",
+      "count": 9,
+      "share": 0.118
+     },
+     {
+      "build": "You … by doing",
+      "count": 4,
+      "share": 0.053
+     },
+     {
+      "build": "You … when/as/until …",
+      "count": 4,
+      "share": 0.053
+     },
+     {
+      "build": "place or other phrase first",
+      "count": 2,
+      "share": 0.026
+     },
+     {
+      "build": "subordinate clause first",
+      "count": 1,
+      "share": 0.013
+     }
+    ],
+    "youOpen": 0.645,
+    "secondSentence": {
+     "sentences": 38,
+     "builds": 6,
+     "top": {
+      "build": "You …, doing",
+      "count": 10,
+      "share": 0.263
+     },
+     "rows": [
+      {
+       "build": "You …, doing",
+       "count": 10,
+       "share": 0.263
+      },
+      {
+       "build": "You …, then …",
+       "count": 10,
+       "share": 0.263
+      },
+      {
+       "build": "You … and … (two verbs)",
+       "count": 9,
+       "share": 0.237
+      },
+      {
+       "build": "You … by doing",
+       "count": 4,
+       "share": 0.105
+      },
+      {
+       "build": "You … (one verb)",
+       "count": 3,
+       "share": 0.079
+      },
+      {
+       "build": "You … when/as/until …",
+       "count": 2,
+       "share": 0.053
+      }
+     ],
+     "youOpen": 1
+    }
+   },
+   "childYearLines": {
+    "units": 38,
+    "sentences": 76,
+    "builds": 7,
+    "top": {
+     "build": "time phrase first",
+     "count": 22,
+     "share": 0.289
+    },
+    "rows": [
+     {
+      "build": "time phrase first",
+      "count": 22,
+      "share": 0.289
+     },
+     {
+      "build": "You … (one verb)",
+      "count": 19,
+      "share": 0.25
+     },
+     {
+      "build": "You …, doing",
+      "count": 11,
+      "share": 0.145
+     },
+     {
+      "build": "You …, then …",
+      "count": 9,
+      "share": 0.118
+     },
+     {
+      "build": "You … and … (two verbs)",
+      "count": 9,
+      "share": 0.118
+     },
+     {
+      "build": "You … when/as/until …",
+      "count": 3,
+      "share": 0.039
+     },
+     {
+      "build": "You … by doing",
+      "count": 3,
+      "share": 0.039
+     }
+    ],
+    "youOpen": 0.711
+   },
+   "wholeYearBlock": {
+    "sentences": 218,
+    "builds": 10,
+    "top": {
+     "build": "time phrase first",
+     "count": 52,
+     "share": 0.239
+    },
+    "rows": [
+     {
+      "build": "time phrase first",
+      "count": 52,
+      "share": 0.239
+     },
+     {
+      "build": "You … and … (two verbs)",
+      "count": 34,
+      "share": 0.156
+     },
+     {
+      "build": "You … (one verb)",
+      "count": 32,
+      "share": 0.147
+     },
+     {
+      "build": "You …, then …",
+      "count": 29,
+      "share": 0.133
+     },
+     {
+      "build": "You …, doing",
+      "count": 24,
+      "share": 0.11
+     },
+     {
+      "build": "You … when/as/until …",
+      "count": 16,
+      "share": 0.073
+     },
+     {
+      "build": "You … by doing",
+      "count": 13,
+      "share": 0.06
+     },
+     {
+      "build": "place or other phrase first",
+      "count": 10,
+      "share": 0.046
+     },
+     {
+      "build": "participle first",
+      "count": 5,
+      "share": 0.023
+     },
+     {
+      "build": "subordinate clause first",
+      "count": 3,
+      "share": 0.014
+     }
+    ],
+    "youOpen": 0.679
+   }
+  }
+ },
+ "pages": {
+  "yearBlockBefore": {
+   "sentences": 2064,
+   "builds": 8,
+   "top": {
+    "build": "You … and … (two verbs)",
+    "count": 1079,
+    "share": 0.523
+   },
+   "rows": [
+    {
+     "build": "You … and … (two verbs)",
+     "count": 1079,
+     "share": 0.523
+    },
+    {
+     "build": "time phrase first",
+     "count": 368,
+     "share": 0.178
+    },
+    {
+     "build": "You … (one verb)",
+     "count": 312,
+     "share": 0.151
+    },
+    {
+     "build": "You …, then …",
+     "count": 138,
+     "share": 0.067
+    },
+    {
+     "build": "You … when/as/until …",
+     "count": 103,
+     "share": 0.05
+    },
+    {
+     "build": "place or other phrase first",
+     "count": 50,
+     "share": 0.024
+    },
+    {
+     "build": "You …, doing",
+     "count": 8,
+     "share": 0.004
+    },
+    {
+     "build": "subordinate clause first",
+     "count": 6,
+     "share": 0.003
+    }
+   ],
+   "youOpen": 0.795
+  },
+  "yearBlockAfter": {
+   "sentences": 2064,
+   "builds": 10,
+   "top": {
+    "build": "time phrase first",
+    "count": 544,
+    "share": 0.264
+   },
+   "rows": [
+    {
+     "build": "time phrase first",
+     "count": 544,
+     "share": 0.264
+    },
+    {
+     "build": "You … and … (two verbs)",
+     "count": 312,
+     "share": 0.151
+    },
+    {
+     "build": "You …, then …",
+     "count": 278,
+     "share": 0.135
+    },
+    {
+     "build": "You …, doing",
+     "count": 216,
+     "share": 0.105
+    },
+    {
+     "build": "You … (one verb)",
+     "count": 215,
+     "share": 0.104
+    },
+    {
+     "build": "place or other phrase first",
+     "count": 183,
+     "share": 0.089
+    },
+    {
+     "build": "You … by doing",
+     "count": 153,
+     "share": 0.074
+    },
+    {
+     "build": "You … when/as/until …",
+     "count": 88,
+     "share": 0.043
+    },
+    {
+     "build": "participle first",
+     "count": 57,
+     "share": 0.028
+    },
+    {
+     "build": "subordinate clause first",
+     "count": 18,
+     "share": 0.009
+    }
+   ],
+   "youOpen": 0.611
+  }
+ },
+ "formula": {
+  "energyOf": {
+   "before": {
+    "mean": 8.22,
+    "min": 5,
+    "max": 10
+   },
+   "after": {
+    "mean": 6.16,
+    "min": 3,
+    "max": 8
+   }
+  },
+  "yourChart": {
+   "before": {
+    "mean": 10.63,
+    "min": 8,
+    "max": 14
+   },
+   "after": {
+    "mean": 8.1,
+    "min": 5,
+    "max": 12
+   }
+  },
+  "maxYourChartInAUnit": {
+   "before": 1,
+   "after": 1
+  }
+ },
+ "perPage": [
+  {
+   "page": "L001",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L002",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.471",
+     "twoVerbYou": 0.471
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L003",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.75,
+     "top": "You … and … (two verbs) 0.563",
+     "twoVerbYou": 0.563
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.5,
+     "top": "time phrase first 0.25",
+     "twoVerbYou": 0.125
+    }
+   }
+  },
+  {
+   "page": "L004",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "You … and … (two verbs) 0.278",
+     "twoVerbYou": 0.278
+    }
+   }
+  },
+  {
+   "page": "L005",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L006",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.5,
+     "top": "place or other phrase first 0.278",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L007",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.667,
+     "top": "You … and … (two verbs) 0.6",
+     "twoVerbYou": 0.6
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.533,
+     "top": "time phrase first 0.4",
+     "twoVerbYou": 0.2
+    }
+   }
+  },
+  {
+   "page": "L008",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.438",
+     "twoVerbYou": 0.438
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.688,
+     "top": "time phrase first 0.25",
+     "twoVerbYou": 0.063
+    }
+   }
+  },
+  {
+   "page": "L009",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You …, doing 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L010",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L011",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L012",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "You …, then … 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L013",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "You … by doing 0.167",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L014",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 13,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "time phrase first 0.167",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L015",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 5,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L016",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L017",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.75,
+     "top": "You … and … (two verbs) 0.438",
+     "twoVerbYou": 0.438
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.75,
+     "top": "time phrase first 0.25",
+     "twoVerbYou": 0.25
+    }
+   }
+  },
+  {
+   "page": "L018",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.667,
+     "top": "You … and … (two verbs) 0.6",
+     "twoVerbYou": 0.6
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.533,
+     "top": "time phrase first 0.4",
+     "twoVerbYou": 0.2
+    }
+   }
+  },
+  {
+   "page": "L019",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.889,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You …, doing 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L020",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.588",
+     "twoVerbYou": 0.588
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L021",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L022",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.389",
+     "twoVerbYou": 0.389
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L023",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.75,
+     "top": "You … and … (two verbs) 0.563",
+     "twoVerbYou": 0.563
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.5,
+     "top": "time phrase first 0.313",
+     "twoVerbYou": 0.125
+    }
+   }
+  },
+  {
+   "page": "L024",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.056
+    }
+   }
+  },
+  {
+   "page": "L025",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "You … and … (two verbs) 0.222",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L026",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.471,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L027",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.056
+    }
+   }
+  },
+  {
+   "page": "L028",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L029",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L030",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.688,
+     "top": "You … and … (two verbs) 0.625",
+     "twoVerbYou": 0.625
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.5,
+     "top": "time phrase first 0.375",
+     "twoVerbYou": 0.188
+    }
+   }
+  },
+  {
+   "page": "L031",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.867,
+     "top": "You … and … (two verbs) 0.4",
+     "twoVerbYou": 0.4
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.533,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.067
+    }
+   }
+  },
+  {
+   "page": "L032",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L033",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 13,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L034",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L035",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.588",
+     "twoVerbYou": 0.588
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L036",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.412",
+     "twoVerbYou": 0.412
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L037",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L038",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L039",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L040",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 14,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.471",
+     "twoVerbYou": 0.471
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "time phrase first 0.176",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L041",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "time phrase first 0.167",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L042",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.941,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You …, doing 0.235",
+     "twoVerbYou": 0.059
+    }
+   }
+  },
+  {
+   "page": "L043",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 14,
+     "youOpen": 0.786,
+     "top": "You … and … (two verbs) 0.429",
+     "twoVerbYou": 0.429
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 14,
+     "youOpen": 0.643,
+     "top": "time phrase first 0.286",
+     "twoVerbYou": 0
+    }
+   }
+  },
+  {
+   "page": "L044",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.412",
+     "twoVerbYou": 0.412
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.294",
+     "twoVerbYou": 0.294
+    }
+   }
+  },
+  {
+   "page": "L045",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.563",
+     "twoVerbYou": 0.563
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.625,
+     "top": "You …, then … 0.25",
+     "twoVerbYou": 0.125
+    }
+   }
+  },
+  {
+   "page": "L046",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.059
+    }
+   }
+  },
+  {
+   "page": "L047",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.889,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L048",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.667",
+     "twoVerbYou": 0.667
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.444,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.056
+    }
+   }
+  },
+  {
+   "page": "L049",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L050",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L051",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.059
+    }
+   }
+  },
+  {
+   "page": "L052",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L053",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.353",
+     "twoVerbYou": 0.353
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L054",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.5,
+     "top": "time phrase first 0.25",
+     "twoVerbYou": 0.063
+    }
+   }
+  },
+  {
+   "page": "L055",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.313",
+     "twoVerbYou": 0.313
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.625,
+     "top": "time phrase first 0.313",
+     "twoVerbYou": 0.063
+    }
+   }
+  },
+  {
+   "page": "L056",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.563",
+     "twoVerbYou": 0.563
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.625,
+     "top": "time phrase first 0.25",
+     "twoVerbYou": 0.063
+    }
+   }
+  },
+  {
+   "page": "L057",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 5,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L058",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.471",
+     "twoVerbYou": 0.471
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.176",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L059",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.889,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L060",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.688,
+     "top": "You … and … (two verbs) 0.625",
+     "twoVerbYou": 0.625
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.5,
+     "top": "time phrase first 0.375",
+     "twoVerbYou": 0.188
+    }
+   }
+  },
+  {
+   "page": "L061",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L062",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L063",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.733,
+     "top": "You … and … (two verbs) 0.333",
+     "twoVerbYou": 0.333
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.533,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.2
+    }
+   }
+  },
+  {
+   "page": "L064",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.471",
+     "twoVerbYou": 0.471
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.176",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L065",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.588",
+     "twoVerbYou": 0.588
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.412,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L066",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.056
+    }
+   }
+  },
+  {
+   "page": "L067",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L068",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.294",
+     "twoVerbYou": 0.294
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L069",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.438",
+     "twoVerbYou": 0.438
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.625,
+     "top": "time phrase first 0.313",
+     "twoVerbYou": 0.188
+    }
+   }
+  },
+  {
+   "page": "L070",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L071",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "You …, then … 0.278",
+     "twoVerbYou": 0.056
+    }
+   }
+  },
+  {
+   "page": "L072",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.5,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.056
+    }
+   }
+  },
+  {
+   "page": "L073",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.353",
+     "twoVerbYou": 0.353
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L074",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L075",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L076",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.733,
+     "top": "You … and … (two verbs) 0.6",
+     "twoVerbYou": 0.6
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.467,
+     "top": "time phrase first 0.4",
+     "twoVerbYou": 0.133
+    }
+   }
+  },
+  {
+   "page": "L077",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L078",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L079",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "You …, then … 0.235",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L080",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 13,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.471",
+     "twoVerbYou": 0.471
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.059
+    }
+   }
+  },
+  {
+   "page": "L081",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.059
+    }
+   }
+  },
+  {
+   "page": "L082",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L083",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.412",
+     "twoVerbYou": 0.412
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.235",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L084",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L085",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.5,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L086",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.389",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L087",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L088",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.733,
+     "top": "You … and … (two verbs) 0.533",
+     "twoVerbYou": 0.533
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 15,
+     "youOpen": 0.6,
+     "top": "time phrase first 0.267",
+     "twoVerbYou": 0.2
+    }
+   }
+  },
+  {
+   "page": "L089",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L090",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L091",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L092",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.471,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.059
+    }
+   }
+  },
+  {
+   "page": "L093",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L094",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.588",
+     "twoVerbYou": 0.588
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L095",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.563,
+     "top": "time phrase first 0.313",
+     "twoVerbYou": 0.063
+    }
+   }
+  },
+  {
+   "page": "L096",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.667",
+     "twoVerbYou": 0.667
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.444,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L097",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L098",
+   "before": {
+    "energyOf": 7,
+    "yourChart": 14,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.438",
+     "twoVerbYou": 0.438
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.25",
+     "twoVerbYou": 0.25
+    }
+   }
+  },
+  {
+   "page": "L099",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L100",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.588",
+     "twoVerbYou": 0.588
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L101",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 13,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You …, then … 0.278",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L102",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L103",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L104",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.222
+    }
+   }
+  },
+  {
+   "page": "L105",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.688,
+     "top": "You … and … (two verbs) 0.625",
+     "twoVerbYou": 0.625
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.563,
+     "top": "time phrase first 0.375",
+     "twoVerbYou": 0.188
+    }
+   }
+  },
+  {
+   "page": "L106",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.889,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You …, doing 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L107",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.471",
+     "twoVerbYou": 0.471
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.235",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L108",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.333",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L109",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.824,
+     "top": "You … and … (two verbs) 0.412",
+     "twoVerbYou": 0.412
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L110",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 8,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.167",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L111",
+   "before": {
+    "energyOf": 10,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.529",
+     "twoVerbYou": 0.529
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.647,
+     "top": "time phrase first 0.235",
+     "twoVerbYou": 0.176
+    }
+   }
+  },
+  {
+   "page": "L112",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.611",
+     "twoVerbYou": 0.611
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.667,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L113",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.778,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 7,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.556,
+     "top": "time phrase first 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L114",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.588,
+     "top": "time phrase first 0.353",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L115",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.556",
+     "twoVerbYou": 0.556
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 6,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.722,
+     "top": "You … (one verb) 0.222",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L116",
+   "before": {
+    "energyOf": 5,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.444",
+     "twoVerbYou": 0.444
+    }
+   },
+   "after": {
+    "energyOf": 3,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.167
+    }
+   }
+  },
+  {
+   "page": "L117",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 12,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.706,
+     "top": "You … and … (two verbs) 0.647",
+     "twoVerbYou": 0.647
+    }
+   },
+   "after": {
+    "energyOf": 5,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.471,
+     "top": "time phrase first 0.412",
+     "twoVerbYou": 0.235
+    }
+   }
+  },
+  {
+   "page": "L118",
+   "before": {
+    "energyOf": 8,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.833,
+     "top": "You … and … (two verbs) 0.5",
+     "twoVerbYou": 0.5
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 7,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 18,
+     "youOpen": 0.611,
+     "top": "time phrase first 0.278",
+     "twoVerbYou": 0.111
+    }
+   }
+  },
+  {
+   "page": "L119",
+   "before": {
+    "energyOf": 9,
+    "yourChart": 11,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.765,
+     "top": "You … and … (two verbs) 0.412",
+     "twoVerbYou": 0.412
+    }
+   },
+   "after": {
+    "energyOf": 6,
+    "yourChart": 9,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 17,
+     "youOpen": 0.529,
+     "top": "time phrase first 0.294",
+     "twoVerbYou": 0.118
+    }
+   }
+  },
+  {
+   "page": "L120",
+   "before": {
+    "energyOf": 6,
+    "yourChart": 10,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.813,
+     "top": "You … and … (two verbs) 0.375",
+     "twoVerbYou": 0.375
+    }
+   },
+   "after": {
+    "energyOf": 4,
+    "yourChart": 8,
+    "maxYourChartInAUnit": 1,
+    "yearBlock": {
+     "sentences": 16,
+     "youOpen": 0.688,
+     "top": "time phrase first 0.25",
+     "twoVerbYou": 0.125
+    }
+   }
+  }
+ ]
+}

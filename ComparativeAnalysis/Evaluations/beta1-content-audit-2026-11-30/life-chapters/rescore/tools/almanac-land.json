@@ -18,12 +18,12 @@
   {
    "key": "TEMPLATED tpl_almanac · land.year.bind.month.late",
    "kind": "land",
-   "text": "Through this year you are drawn deeper into the work you choose and weigh how much to promise the people beside you."
+   "text": "Through this year you are pulled deeper into the work you choose and weigh how much to promise the people beside you."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.bind.year",
    "kind": "land",
-   "text": "Pulled closer to an older relative this year, you give the time you spend together more of your attention."
+   "text": "Pulled closer to an older relative, you give the time you spend together more of your attention this year."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.bind.year.late",
@@ -93,7 +93,7 @@
   {
    "key": "TEMPLATED tpl_almanac · land.year.harm.day",
    "kind": "land",
-   "text": "At home this year, you notice a small resentment growing unspoken and give the place you rest more care."
+   "text": "Inside your home this year, you notice a small resentment growing unspoken and give the place you rest more care."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.harm.hour",
@@ -148,17 +148,17 @@
   {
    "key": "TEMPLATED tpl_almanac · land.year.punish.year.late",
    "kind": "land",
-   "text": "You give a calm answer this year to an old standard that was set long ago in your first home."
+   "text": "You give a calm answer to an old standard this year, one that was set long ago in your first home."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.repeat.day",
    "kind": "land",
-   "text": "At home this year, you return to a habit or a plan set aside and give it an evening or two."
+   "text": "Around the house this year, you return to a habit or a plan set aside and give it an evening or two."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.repeat.hour",
    "kind": "land",
-   "text": "You pick up something left unfinished with the people after you this year, then go over it piece by piece."
+   "text": "You pick up something you left unfinished alongside the people after you this year, then go over it piece by piece."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.repeat.month",
@@ -208,7 +208,7 @@
   {
    "key": "TEMPLATED tpl_almanac · land.year.clash.day.early",
    "kind": "land",
-   "text": "At home this year, you meet a push for change in your daily life and give yourself time to get used to it."
+   "text": "You meet a push this year to change your daily life at home and give yourself time to get used to it."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.punish.year.early",
@@ -223,7 +223,7 @@
   {
    "key": "TEMPLATED tpl_almanac · land.year.punish.day.early",
    "kind": "land",
-   "text": "You run into the same small rubs with the people at home this year, then cool off before you answer."
+   "text": "You run into the same small rubs with your family this year, then cool off before you answer."
   },
   {
    "key": "TEMPLATED tpl_almanac · land.year.harm.year.early",

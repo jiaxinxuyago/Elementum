@@ -3,22 +3,22 @@
   {
    "key": "ENERGY action · year.even.early",
    "kind": "year_energy",
-   "text": "You go through this year with {el}, the energy of Action, at an easy level. You get chores and homework done at your usual speed and notice how much happens without a push."
+   "text": "You go through this year with {el}, the energy of Action, at an easy level. You get chores and homework done at your usual speed, noticing how much happens without a push."
   },
   {
    "key": "ENERGY action · year.even.b.early",
    "kind": "year_energy",
-   "text": "Again this year you keep a steady pace with {el} in the busy part of your week. You finish clubs and chores as you did last year, then spend the spare time however you like."
+   "text": "For another year you keep a steady pace with {el} in the busy part of your week. You finish clubs and chores as you did last year, then spend the spare time however you like."
   },
   {
    "key": "ENERGY action · year.grow.early",
    "kind": "year_energy",
-   "text": "Through the year you get things moving with {el}, the energy of Action, and it suits you. You turn plans with friends into real outings and see each one through before starting another."
+   "text": "Through the year you get things moving with {el}, the energy of Action, and it suits you. You turn plans with friends into real outings, following them through before starting another."
   },
   {
    "key": "ENERGY action · year.grow.b.early",
    "kind": "year_energy",
-   "text": "You keep your plans moving through a second year of {el}. You add one new club or skill each term while keeping the old ones going."
+   "text": "You keep your plans moving for another year with {el}. You add one new club or skill each term while keeping the old ones going."
   },
   {
    "key": "ENERGY action · year.need.early",
@@ -28,22 +28,22 @@
   {
    "key": "ENERGY action · year.need.b.early",
    "kind": "year_energy",
-   "text": "You stay with {el} for a second year, a push you still want. You return to the projects you began last year and give each one a regular afternoon."
+   "text": "You stay with {el} for a second year, a push you still want. You return to the projects you began last year, giving each one a regular afternoon."
   },
   {
    "key": "ENERGY action · year.heavy.early",
    "kind": "year_energy",
-   "text": "Week by week this year you meet {el}, the energy of Action, as more to do than you want. You face more plans than afternoons, then make the week fit by dropping one and finishing another."
+   "text": "Week by week this year you find {el}, the energy of Action, filling your days with more to do than you want. You face more plans than afternoons, then make the week fit by dropping one and finishing another."
   },
   {
    "key": "ENERGY action · year.heavy.b.early",
    "kind": "year_energy",
-   "text": "You live another busy year with {el}, with clubs and plans pulling at the same week. You cross off whatever matters least and keep one free afternoon for doing nothing much."
+   "text": "You live another busy year with {el}, with clubs and plans all wanting the same afternoons. You keep one free afternoon for doing nothing much by crossing off whatever matters least."
   },
   {
    "key": "ENERGY body · year.core_even.early",
    "kind": "year_energy",
-   "text": "You spend the year with {el}, the energy of Body, at an even strength. You keep up with friends as an equal and let the small arguments go unwon."
+   "text": "You spend the year with {el}, the energy of Body, at an even strength. You keep up with friends as an equal, letting the small arguments go unwon."
   },
   {
    "key": "ENERGY body · year.core_even.b.early",
@@ -53,7 +53,7 @@
   {
    "key": "ENERGY body · year.core_over.early",
    "kind": "year_energy",
-   "text": "This year you meet {el}, your own energy, as more push than your chart needs. You want to win each game and each argument, then find it goes better when you let someone else choose first."
+   "text": "This year you meet {el}, your own energy, as extra fight your chart does not need. You want to win each game and each argument, then find it goes better when you let someone else choose first."
   },
   {
    "key": "ENERGY body · year.core_over.b.early",
@@ -63,22 +63,22 @@
   {
    "key": "ENERGY body · year.core_under.early",
    "kind": "year_energy",
-   "text": "All year you grow stronger with {el}, the energy of Body, a strength you welcome. You speak up in class and among friends before anyone has to ask you."
+   "text": "All year you grow stronger with {el}, your own energy, which you welcome. You speak up in class and among friends before anyone has to ask you."
   },
   {
    "key": "ENERGY body · year.core_under.b.early",
    "kind": "year_energy",
-   "text": "For a second year you stand firmer with {el}. You keep your place in the group and say what you think more often than last year."
+   "text": "For a second year you stand firmer with {el}. You keep your place in the group, speaking your mind more readily than last year."
   },
   {
    "key": "ENERGY expression · year.even.early",
    "kind": "year_energy",
-   "text": "Across this year you meet {el}, the energy of Expression, at an easy level. You say what you think and draw, write or build whenever the mood takes you."
+   "text": "Across this year you live with {el}, the energy of Expression, without much push either way. You speak your mind, drawing, writing or building whenever the mood takes you."
   },
   {
    "key": "ENERGY expression · year.even.b.early",
    "kind": "year_energy",
-   "text": "You keep {el} at an even level for another year. You talk and make things at last year's pace and notice which hobbies keep pulling you back."
+   "text": "You keep {el} steady for another year. You talk and make things at last year's pace, noticing which hobbies keep pulling you back."
   },
   {
    "key": "ENERGY expression · year.grow.early",
@@ -88,37 +88,37 @@
   {
    "key": "ENERGY expression · year.grow.b.early",
    "kind": "year_energy",
-   "text": "You keep up your drawing, music or making for another year of {el}. You take one skill a step further and show it to a few more people than last year."
+   "text": "You keep up your drawing, music or making for another year of {el}. You take one skill a step further before you show it to a few more friends this time."
   },
   {
    "key": "ENERGY expression · year.heavy.early",
    "kind": "year_energy",
-   "text": "All year you live with {el}, the energy of Expression, as a quick tongue that gets in first. You catch yourself answering back before you have thought, then hear your friend out before you reply."
+   "text": "All year you live with {el}, the energy of Expression, and speak before you think. You catch yourself answering back before you have thought, then hear your friend out before you reply."
   },
   {
    "key": "ENERGY expression · year.heavy.b.early",
    "kind": "year_energy",
-   "text": "You go into a second year of {el} with words that come out quicker than you mean. You weigh what you say before you send it and listen more than you talk."
+   "text": "You go into another year of {el} with words that come out quicker than you mean. You weigh what you say before you send it and hear others out before you talk."
   },
   {
    "key": "ENERGY expression · year.need.early",
    "kind": "year_energy",
-   "text": "This year you reach for {el}, the energy of Expression, as an outlet you could use more of. You share the drawings, songs or stories you kept to yourself and let friends see them."
+   "text": "This year you reach for {el}, the energy of Expression, an outlet you could use more of. You share the drawings, songs or stories you kept to yourself and let friends see them."
   },
   {
    "key": "ENERGY expression · year.need.b.early",
    "kind": "year_energy",
-   "text": "You stay with {el} for another year, an outlet you still want. You show what you made last year to friends who missed it, then start the next piece."
+   "text": "You stay with {el} for another year, a voice you still want to use. You show what you made last year to friends who missed it, then start the next piece."
   },
   {
    "key": "ENERGY mind · year.even.early",
    "kind": "year_energy",
-   "text": "You go through this year with {el}, the energy of Mind, at an even level. You take help and rest as they come and notice which homework questions you work out alone."
+   "text": "You go through this year with {el}, the energy of Mind, at an even level. You take help and rest when they come and notice which homework questions you work out alone."
   },
   {
    "key": "ENERGY mind · year.even.b.early",
    "kind": "year_energy",
-   "text": "For a second year you keep {el} as steady support. You keep last year's books, helpers and habits and pick one of them to give more time."
+   "text": "For a second year you keep {el} as steady support. You keep last year's books, helpers and habits, giving the best of them extra time."
   },
   {
    "key": "ENERGY mind · year.grow.early",
@@ -128,7 +128,7 @@
   {
    "key": "ENERGY mind · year.grow.b.early",
    "kind": "year_energy",
-   "text": "Into a second year with {el}, you keep the help you found. You stay close to someone you trust and give a question from last year the time it needs."
+   "text": "Into a second year with {el}, you keep the help you found. You give an old question the time it needs, with a trusted friend beside you."
   },
   {
    "key": "ENERGY mind · year.heavy.early",
@@ -138,22 +138,22 @@
   {
    "key": "ENERGY mind · year.heavy.b.early",
    "kind": "year_energy",
-   "text": "You spend a second year with {el}, with worries that keep you thinking. You talk them through with a friend, then go outside and build or climb something."
+   "text": "You go into another year of {el} with worries going round your head. You talk them over with a friend, then go outside and build or climb something."
   },
   {
    "key": "ENERGY mind · year.need.early",
    "kind": "year_energy",
-   "text": "This year you take in {el}, the energy of Mind, a support you could use more of. You bring your questions to a teacher or someone at home and keep asking until it makes sense."
+   "text": "This year you look to {el}, the energy of Mind, for help you could use more of. You bring your questions to a teacher or someone at home and keep asking until it makes sense."
   },
   {
    "key": "ENERGY mind · year.need.b.early",
    "kind": "year_energy",
-   "text": "Again this year you look to {el} for help you still want. You build on last year's learning and check your answers with a teacher or a friend."
+   "text": "Again this year you turn to {el} for help you still want. You build on last year's learning by checking your answers with someone who knows more."
   },
   {
    "key": "ENERGY order · year.even.early",
    "kind": "year_energy",
-   "text": "Across this year you keep to {el}, the energy of Order, at its usual weight. You keep up with homework and chores as before and notice which of them you like doing."
+   "text": "Across this year you live by {el}, the energy of Order, at its usual weight. You keep up with homework and chores as before, finding out which ones you like doing."
   },
   {
    "key": "ENERGY order · year.even.b.early",
@@ -163,7 +163,7 @@
   {
    "key": "ENERGY order · year.grow.early",
    "kind": "year_energy",
-   "text": "This year you work well with {el}, the energy of Order, a frame that suits you. You like clear rules at school and at home and know what is expected of you."
+   "text": "This year you work well with {el}, the energy of Order, a frame that suits you. You are happy knowing the rules at school and at home and what is expected of you."
   },
   {
    "key": "ENERGY order · year.grow.b.early",
@@ -173,52 +173,52 @@
   {
    "key": "ENERGY order · year.heavy.early",
    "kind": "year_energy",
-   "text": "This year you meet strict rules and high marks to aim for, with {el} as the energy of Order. You try hard to get things right, then let go of it with a friend who makes you laugh."
+   "text": "This year you work under strict rules and high marks with {el}, the energy of Order. You do your best to get things right, then let go of it with a friend who makes you laugh."
   },
   {
    "key": "ENERGY order · year.heavy.b.early",
    "kind": "year_energy",
-   "text": "You go into a second year of {el} with the same strict rules. You keep one afternoon a week that belongs to you and nobody else."
+   "text": "You go into another year of {el} with the same strict rules. You keep one afternoon a week that belongs to you and nobody else."
   },
   {
    "key": "ENERGY order · year.need.early",
    "kind": "year_energy",
-   "text": "This year you look for {el}, the energy of Order, a frame you could use more of. You give your week a shape with a set time for homework and keep your word in small things."
+   "text": "This year you look for {el}, the energy of Order, a shape you could use more of. You give your week a shape with a set time for homework, sticking to what you promise."
   },
   {
    "key": "ENERGY order · year.need.b.early",
    "kind": "year_energy",
-   "text": "You hold on to {el} for another year, the shape your days still want. You stay with last year's habits and take care over your work."
+   "text": "You keep {el} for another year, the shape your days still want. You stay with last year's habits, taking care over your work."
   },
   {
    "key": "ENERGY action · chapter.day.grow.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you make a home of your own with {el}, the energy of Action, and your chart takes to it. You fill it with projects and practical plans, and the busy days suit you. You treat the house as something to build on, one corner at a time."
+   "text": "From your mid-thirties you make a home of your own with {el}, the energy of Action, and your chart likes it. You fill it with projects and practical plans, and the busy days suit you. You treat the house as something to build on, one corner at a time."
   },
   {
    "key": "ENERGY action · chapter.day.release.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you keep a busy home of your own with {el}, the energy of Action, more than your chart wants. The house keeps asking for one more errand and one more plan. You do fewer of them, share the rest with the people you live with and keep your weekends free."
+   "text": "From your mid-thirties you keep a full and busy home with {el}, the energy of Action, more than your chart wants. The house keeps asking for one more errand and one more plan. You do fewer of them, share the rest with the people you live with and keep your weekends free."
   },
   {
    "key": "ENERGY body · chapter.day.grow.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you build a home of your own with {el}, your own energy, and your chart grows stronger for it. You stand on your own feet there and say what you want for the place. You meet those years surer of what is yours."
+   "text": "From your mid-thirties you build a home of your own with {el}, your own energy, and your chart grows stronger for it. You run things your own way there and say what you want for the place. You meet those years surer of what is yours."
   },
   {
    "key": "ENERGY body · chapter.day.release.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you meet {el}, your own energy, in the home you make, with more of it than your chart needs. You like things done your way at home and dig in over small points. You keep the peace when you let the small points go and take an hour to yourself."
+   "text": "From your mid-thirties you meet {el}, your own energy, as more push at home than your chart needs. You like things done your way at home and dig in over small points. You keep the peace when you let the small points go and take an hour to yourself."
   },
   {
    "key": "ENERGY expression · chapter.day.grow.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you fill a home of your own with {el}, the energy of Expression, and your chart takes to it gladly. You cook, make music and have friends round, and the house feels lively. You make it a place people like coming back to."
+   "text": "From your mid-thirties you fill a home of your own with {el}, the energy of Expression, and your chart warms to it. You cook, make music and have friends round, and the house feels lively. You make it a place people like coming back to."
   },
   {
    "key": "ENERGY expression · chapter.day.release.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you live in your own home with {el}, the energy of Expression, one your chart does better without. You say a lot there, quickly, and the people you live with hear plenty of your opinions. You keep it warm by asking a question and listening to the whole answer."
+   "text": "From your mid-thirties you live in your own home with {el}, the energy of Expression, a little more of it than your chart wants. You say a lot there, quickly, and the people you live with hear plenty of your opinions. You keep it warm by asking a question and listening to the whole answer."
   },
   {
    "key": "ENERGY mind · chapter.day.grow.coming.early",
@@ -228,7 +228,7 @@
   {
    "key": "ENERGY mind · chapter.day.release.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you keep a quiet home with {el}, the energy of Mind, one your chart does better without. You turn things over in your head there for a long time before you act. You get things moving by fixing one small thing before you plan another."
+   "text": "From your mid-thirties you keep a quiet home with {el}, the energy of Mind, more of it than your chart wants. You turn things over in your head there and take your time before you act. You get things moving by mending one thing first and planning after."
   },
   {
    "key": "ENERGY order · chapter.day.grow.coming.early",
@@ -238,7 +238,7 @@
   {
    "key": "ENERGY order · chapter.day.release.coming.early",
    "kind": "chapter_energy",
-   "text": "From your mid-thirties you run a busy home with {el}, the energy of Order, which your chart does better without. The home asks a lot of you, with a full calendar and plenty of rules to keep. You stay calm by keeping one day a week for yourself."
+   "text": "From your mid-thirties you run a busy home with {el}, the energy of Order, more of it than your chart wants. The home asks a lot of you, with a full calendar and plenty of rules to keep. You stay calm by keeping a day each week that nobody else plans."
   }
  ]
 }
