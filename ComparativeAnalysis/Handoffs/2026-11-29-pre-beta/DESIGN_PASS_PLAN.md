@@ -1326,3 +1326,13 @@ The function icons appear wherever a function is named in a heading, label or li
 - Fit: nothing moved at 844. At 667 the energy reading page 3 and the function reading page 1 overflow 15 to 16 px less, the two-tile page 2 px less. No tile grew.
 - Files: `journey/FnMark.jsx` and `fnMark.css` (new), `EnergyJourney.jsx`, `FunctionReading.jsx`, `JourneyStage.jsx`, `MergedViews.jsx`, `RunSequence.jsx`.
 - Gates in a clean checkout: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean, the switch-off view shows the older pages, the tap-out still closes.
+
+### INK1 built, gated and pushed, 2026-12-04, dev only
+
+Every period's energy on Life Chapters is now the painted ink dot under the switch, with its lift badge: the chapter heads (44 px), the decade heads, the age row and the year rows (22 px), and the lived-year chips (raised from 14 to the 20 px floor). The Seek chips keep their line signs: they name energies to look for, not a period's own energy. The Almanac needed no change: a census of the dev site found every period energy there already drawn as an ink dot.
+- Census: before, on the dev site, 232 line signs on Life Chapters. After, 216 ink dots and the 16 Seek chips. No page error.
+- Fit: no number moved, at 844 or 667.
+- The ink dot now lives in its own file, `journey/inkDot.jsx`, so Life Chapters uses it without an import loop through the reading views. `V5Views.jsx` re-exports it, so every other import is unchanged.
+- Gates on the whole tree: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean, the switch-off view shows the older pages.
+
+Note on the previous push, `d218b78` (the function icons): GitHub started only the Pages build for it, not the two deploy workflows, though both are active and watch `Elementum_App/**`. The deploys were not started by hand, under the rule against deploying by hand. This push touches the same folder and builds from the head, so it carries the function icons to the dev link with it.

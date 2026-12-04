@@ -27,19 +27,11 @@ import { DP2 } from '../../designPass.js';
 
 import { markRead, markSeenReading, V5_SECTIONS } from './v5State.js';
 import { LeafReader, ContinueCard, SECTION_ART, minutesOf, useReadMap } from './V5Reader.jsx';
+import { InkDot } from './inkDot.jsx';
 
-export { LeafReader, ContinueCard, SECTION_ART, markRead };
+export { LeafReader, ContinueCard, SECTION_ART, markRead, InkDot };
 
 // ── the album hub ──────────────────────────────────────────────────
-const DOT = (el) => `/concept-arts/dots/dotf-${el}.png`;
-
-export function InkDot({ el, size = 40, Use, label }) {
-  return (
-    <span className="v5-dot" style={{ width: size, height: size, backgroundImage: `url('${DOT(el)}')` }} aria-label={label}>
-      <Use id={`el-${el}`} />
-    </span>
-  );
-}
 
 // one tappable energy in the Grow and Release row: the ink dot with its function under it; a tap opens its card
 function AskDot({ el, g, onEnergy, Use, need = false }) {

@@ -20,6 +20,7 @@ import './chapters.css';
 import { DP1, DP2, SectionArt } from './inkArt.jsx';
 import { FitPages } from './paperFit.jsx';
 import { LiftArrows, BeadCount } from '../shared/InkMarks.jsx';
+import { InkDot } from './inkDot.jsx';
 
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const FNI = { Body: 'fn-body', Mind: 'fn-mind', Expression: 'fn-expression', Action: 'fn-action', Order: 'fn-order' };
@@ -27,7 +28,18 @@ const LIFT_COL = ['#9e5540', '#c08a6f', '#cdbe9e', '#8fa982', '#587a4d'];
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 const an = (w) => (/^[AEIOU]/.test(w) ? 'an' : 'a');
 
-function El({ el, dir, size = 'm', Use }) {
+// INK1 (owner 2026-12-04, dev only): "When an energy is introduced on a page as a dominant character, use the ink dot
+// image icon ... For life chapter, year, month and day energies, we need to use the ink dot icon". So a chapter's, a
+// decade's and a year's energy is its ink dot, as on the energy pages and in the Almanac, with the lift badge kept.
+// No dot is drawn under 20 px. `ink={false}` keeps the line sign where an energy is not the period's own (Seek).
+const INK_PX = { xs: 20, s: 22, m: 30, l: 44 };
+function El({ el, dir, size = 'm', Use, ink = true }) {
+  if (DP2 && ink) return (
+    <span className={`lc-ink lc-ink-${size}`} aria-label={el}>
+      <InkDot el={el.toLowerCase()} size={INK_PX[size] || 22} Use={Use} />
+      {dir ? <span className={`lc-dir ${dir}`}><Use id={dir === 'grow' ? 'ar-up' : 'ar-down'} /></span> : null}
+    </span>
+  );
   return (
     <span className={`lc-el lc-${size}`} style={{ '--c': `var(--${el.toLowerCase()}Deep)` }} aria-label={el}>
       <Use id={`el-${el.toLowerCase()}`} />
@@ -155,7 +167,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
             ))}
             {seeker && c.manual ? <>
               <Sec>Working with it</Sec><U u={c.manual} />
-              {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((s) => <span key={s.el} className="lc-seekel"><El el={s.el} size="s" Use={Use} />{s.el}, {s.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
+              {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((s) => <span key={s.el} className="lc-seekel"><El el={s.el} size="s" Use={Use} ink={false} />{s.el}, {s.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
             </> : null}
             </LandPage> : null}
           </>)}
@@ -238,7 +250,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
         if (seeker && c.manual) out.push({ key: k('manual'), group: g, c, node: (
           <>
             <Sec>Working with it</Sec><U u={c.manual} />
-            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
+            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} ink={false} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
           </>
         ) });
       }

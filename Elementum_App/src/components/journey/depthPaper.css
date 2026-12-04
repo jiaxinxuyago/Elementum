@@ -259,3 +259,11 @@
 .jny .dpp-chapters .lc-yc > .ink-lift{ margin-left:2px; }
 .jny .dpp-chapters .lc-ages.many .lc-age > b{ font-size:10.5px; letter-spacing:-.2px; }
 .jny .dpp-chapters .lc-ages.many .lc-age > small{ font-size:9.5px; }
+
+/* INK1 (owner 2026-12-04, dev only): a period's energy on Life Chapters is its ink dot, as on the energy pages,
+   with the lift badge kept where the ring had one. Sizes are the ring's own, and never under 20 px. */
+.jny .lc-ink{ position:relative; display:inline-flex; flex:none; vertical-align:middle; line-height:0; }
+.jny .lc-ink-s .lc-dir{ width:12px; height:12px; right:-4px; bottom:-4px; }
+.jny .lc-ink-s .lc-dir svg{ width:8px; height:8px; }
+.jny .lc-ink-xs .lc-dir{ width:10px; height:10px; right:-3px; bottom:-3px; }
+.jny .lc-ink-xs .lc-dir svg{ width:7px; height:7px; }
