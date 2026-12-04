@@ -14,15 +14,15 @@ for f in sorted(glob.glob(os.path.join(H, 'rows', 'r*.py'))):
     name = os.path.basename(f)[:-3]
     spec = importlib.util.spec_from_file_location(name, f); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     for r in m.ROWS:
-        fid, key, new, note = r
+        fid, key, new, note = r[:4]; extra = [RULE[x] for x in (r[4] if len(r) > 4 else [])]
         if key not in ST: sys.exit(f'not in the station: {key}')
         if key in rows:
             # one unit, two rules: the later file's text must build on the earlier (it replaces it), and both rules are named
             prev = rows[key]
             if getattr(m, 'REPLACES', False) or True:
-                prev['rules'].append(RULE[name]); prev['finding'] += ' · ' + fid; prev['new'] = new; prev['note'] += ' ' + note
+                prev['rules'] += [RULE[name]] + extra; prev['finding'] += ' · ' + fid; prev['new'] = new; prev['note'] += ' ' + note
             continue
-        rows[key] = {'finding': fid, 'rules': [RULE[name]], 'key': key, 'new': new, 'note': note}; order.append(key)
+        rows[key] = {'finding': fid, 'rules': [RULE[name]] + extra, 'key': key, 'new': new, 'note': note}; order.append(key)
 out = []
 for i, k in enumerate(order, 1):
     r = rows[k]; f, old = ST[k]

@@ -319,6 +319,242 @@
   {
    "key": "TEMPLATED tpl_domains · domain_gaps.Career.day",
    "text": "From your mid-thirties you fit work around the life you have chosen, setting your ambitions to match it."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · reading",
+   "text": "In your Late Chapter you give care and knowledge freely to anyone younger who will listen, in the family or out of it. Teaching keeps you useful, which is why you are the person others call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings."
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · reading",
+   "text": "In later life you keep saying what you think and look for younger people who will take you on. Being heard has always kept you well, and the ones who stand up to you become your favourites. You give them your sharpest wit and your newest plans. The cost is that only the few who also get your warmth stay close to you."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · reading",
+   "text": "Through your Late Chapter you keep taking risks in public after most people your age have stopped. Being in the contest keeps you feeling alive, and you learn from the young people you back as much as they learn from you. You say yes to them more than you planned. You lose part of what you give, because you agree before you know what the money is for."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · reading",
+   "text": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Demanding work is how you know you matter, and stopping feels like losing your place, though you keep growing in how calmly you handle strain. Through your later years you set the pace for the younger people around you and for anyone you train, and they respect you more than they relax around you."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · reading",
+   "text": "As you grow older you are still asked for your judgement after a job has ended, and the requests grow with each year. You earn your place by doing things properly, taking on roles of trust and filling them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · reading",
+   "text": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. As you age you protect the people coming up after you more than you hold them close."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · reading",
+   "text": "In later life you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. In those years you also give the people coming up behind you more of your time and money than you planned. You care more about what you start than about what you keep."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · reading",
+   "text": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. You trust what you have worked out alone, following your own questions further each year instead of chasing the views of others. With age you pass your thinking to the younger people around you slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · reading",
+   "text": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. As you age you teach the young people who seek you out a method you built alone, one no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows."
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · reading",
+   "text": "From your late forties you speak more freely each year, at a point when most people expect you to ease off. Saying the true thing matters more to you than a title, and you say it in public while some who hold rank resent it. In your Late Chapter you pass your talent to the people after you, along with your dislike of being told what to do."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · reading",
+   "text": "In later life you cook, mend and teach for the younger ones around you, and your generosity shows in all of it. Being useful puts you at ease, and you keep making things for the pleasure of it. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · reading",
+   "text": "In later life you want your word kept and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once a promise is met, and one still open weighs on you more than a full day of work. As you age you turn up when you said you would for the younger people who count on you, though few of them see what that certainty costs you."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · teaser",
+   "text": "In later life you pass your boldness on to those who follow you, and you enjoy it most when they turn it into ideas of their own."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · relations",
+   "text": "In later life you draw headstrong people after you, from the young in your family to the newcomers with nerve you meet at work. You love them by matching their spirit, and they respect you more for keeping your own keys."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · relations",
+   "text": "In later life the young people near you are bold, from younger relatives to the newcomers you mentor. They bring their plans to you before anyone else, and they want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · turn_friction",
+   "text": "When your authority takes over, you keep giving orders and run every meeting like a garrison. Let one decision go to someone else this month without checking it."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · teaser",
+   "text": "In later life you count on a few friends who turned into family, and you treat them as equals rather than as help. That small circle gets your best hours."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · reading",
+   "text": "In later life you want your money steady, with the bills met and little left to chance. Providing is how you love, and you pay for what the people around you need before anyone asks. In these years you keep things so steady that the younger people around you, at home or at work, come to count on it. Enjoying what you have earned is the part that comes to you last."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · teaser",
+   "text": "You grow calmer with age, seeing to everyone’s needs before your own. You teach the people who come after you thrift by how you live."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · turn_catalyst",
+   "text": "You let money slip through small gaps when this side of you runs low. Check this month’s spending against what you meant to spend."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · turn_friction",
+   "text": "You put the balance before living once keeping takes over, and you postpone every comfort. Book the trip, since what you have can spare it."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_readings.Health",
+   "text": "As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your money does, and it leaves you the energy to enjoy the weeks you have now."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_climb.Wealth.headline",
+   "text": "Your money stays steady and calm."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_climb.Wealth.recognition",
+   "text": "You like your money steady, and a full account calms you more than any purchase. You work for security, spending on others easily and on yourself with reluctance. You let yourself enjoy far less than you have."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_climb.Wealth.lived",
+   "text": "In your Late Chapter you have kept your money steady while hard times went on around you. You have built a calm about money that the people near you lean on whenever a lean month comes."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · teaser",
+   "text": "In your later years you trust slow saving over quick wins, and you still enjoy watching what you built grow. You share it with the people you care for."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · turn_catalyst",
+   "text": "When this side of you runs low, you let small sums slip away without noticing where they went. Write down what you spend for one week this month."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · reading",
+   "text": "In later life you pay your own way and owe nobody, and that gives you a calm you value more than any purchase. Careful saving is how you look after people, and you cover what they need this year without being asked. The cost is that you find it hard to ask for help with money, even from those you have helped."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_readings.Wealth",
+   "text": "In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up. You let yourself enjoy part of what you have, a trip or a good dinner, without guilt."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.lived",
+   "text": "In your Late Chapter you have paid your own way, with no debts and money enough for what you want. You have become the one in your family with enough, quietly paying for more than you mention."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_readings.Career",
+   "text": "Later in your working life you move toward governing, and you are drawn to the committee, the review and the rulebook more than the front line. You make decisions other people can follow, and you explain your reasons so that the people you train learn to judge for themselves."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · reading",
+   "text": "As you grow older you keep a house that people like to visit, and help reaches you from the people after you without your asking. Being looked after is how you refill, and others take on jobs you once did alone. The cost is that you hand over more than you need to, and an idle week leaves you flat. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Health",
+   "text": "Through your later years you stay healthy on visits and shared meals more than on routines. You look after your health alongside the people close to you, and they look after it with you. You get more energy from an afternoon visit than from a whole quiet day of rest."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · relations",
+   "text": "Later on you are looked after by the younger ones in your family, your old students and the neighbours you were kind to years ago. They turn up with news and stay for your stories, and you value the staying more than the news."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Health.recognition",
+   "text": "You sleep and eat well in company, and a week alone shows first in your energy. Being looked after restores you, though you let others slow you down for longer than it helps. You come back to yourself in a week that holds one small challenge."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Health.lived",
+   "text": "In your Late Chapter you have found a gentler daily rhythm, shaped around the relatives and friends you see each week. With that support behind you, you have bounced back from each tired spell sooner than you once did."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_climb.Wealth.recognition",
+   "text": "You treat money as something shared, and you find it hard to say no when someone close asks for help. You put loyalty before a full account, giving first and counting later, and the counting rarely feels good. The limit you fix before anyone asks is the one you keep."
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Health.ahead",
+   "text": "From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. In these years you notice at once whether the people closest to you pull with you or against you."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Health.recognition",
+   "text": "You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. You gain energy from a week that asks something hard of you."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_climb.Family.recognition",
+   "text": "You protect your family by making them strong, the hard lesson given early and the risk faced together. You trust pressure to build people, and you push the young ones harder than outsiders and stand closest to them in a crisis. In a storm you know exactly what to do for them, and the calm days leave you less sure of yourself."
+  },
+  {
+   "key": "POSITION shangguan_month_branch · domain_climb.Mind.recognition",
+   "text": "You think in revisions, turning over a plan or an idea or your own opinion until it is better, and nothing feels quite finished to you. You carry a fault you have noticed until it is mended, and your mind keeps working when the day is over. You take one hard problem to bed with you and wake with the next draft of it."
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Health.headline",
+   "text": "Good food and rest keep your body steady."
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Health.recognition",
+   "text": "Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You come back to yourself through ordinary comfort, a shared meal and an early night."
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Health.ahead",
+   "text": "From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. Your body shows how much you enjoy the fullest of these years."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Health.headline",
+   "text": "Enjoying your days keeps your body strong."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Health.recognition",
+   "text": "You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. You rest easily, and you let a good week of it stretch into a slow month before you notice. A forced regime wears you out faster than an idle week, and you keep going on pleasure instead."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Health.ahead",
+   "text": "From your mid-thirties you let care run both ways in your closest bond, and looking after someone steadies you as surely as being looked after. In your forties you draw as much strength from the support you give as from the support you get."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Mind.recognition",
+   "text": "You keep your thinking clear with reading, routine and conversation with people who are kind to you. Calm is where your mind does its learning, and you avoid arguments and noise. A year with nothing new to study leaves you restless, and you settle again over one good question with a patient hour to answer it."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_climb.Career.recognition",
+   "text": "You pick up a new role fastest with someone senior beside you, and within weeks you know what took them years. You learn best under someone's wing and rarely have to sell yourself, while open competition puts you off. You let your record speak for you and stay out of any scramble for attention."
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Career.recognition",
+   "text": "Your best work comes when you like it, and everyone around you sees the difference within a week. You keep going on pleasure, and a joyless job empties you out faster than a demanding one. You set your own pace and rest between pieces of work, whatever the schedule says."
+  },
+  {
+   "key": "TG_PATTERN shang_guan_pei_yin · domain_lines.Mind",
+   "text": "You also learn by showing what you learn, turning every course you finish into something you say out loud."
+  },
+  {
+   "key": "TG_PATTERN guan_yin_xiang_sheng · domain_lines.Mind",
+   "text": "You also take to the frame of a school or a discipline, studying on long after the course has ended."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.heavy.ahead",
+   "text": "You run up against authority, and a frank remark costs you more than it used to. You stay in demand through work done in your own voice, outside a strict chain of command."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Wealth",
+   "text": "When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round and to back their plans before your own. Splitting fairly still matters more to you than keeping more, and you speak up first when a shared bill arrives."
+  },
+  {
+   "key": "POSITION shangguan_month_branch · domain_readings.Mind",
+   "text": "You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. You start more revisions than you finish, and the ones you carry all the way through are the ones that make your name."
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_readings.Career",
+   "text": "You are wired like a fine machine, built to perform and costly to run. You do your sharpest work on tight deadlines and hard briefs, taking the assignment others have turned down. Colleagues learn to send you the impossible job, and you finish it and win the standing to choose the next one."
+  },
+  {
+   "key": "POSITION piancai_year_stem · health_line",
+   "text": "You feel lively in motion, and your energy pools when you sit still for long. A day indoors leaves you heavier than a long walk does."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · reading",
+   "text": "Rules in your first home were felt more than spoken, and you took them in before you could name them. Order meant safety to you when you were small, and you formed a firm sense of right early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · health_line",
+   "text": "A working rhythm and regular hours suit your body. When your weekends stay free of the working week, you feel better in both."
   }
  ]
 }
