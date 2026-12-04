@@ -99,6 +99,16 @@ export const ENG1_LIVE = false;
 // (setLegacyChapterTurn in engine/calculator.js).
 export const ENG5_LIVE = false;
 
+// ENG6_LIVE — the birth instant (owner ENG3 A and ENG4 A, 2026-12-03; ENG6 A, 2026-12-04: "build ENG6 with ENG3 and
+// ENG4"). One instant of true solar time gives all four pillars: the date moves with the hour when the correction
+// crosses midnight (ENG6), the birth clock is read in the birthplace's own zone, summer time included (ENG4), and
+// the day is counted in calendar days, the same on every device (ENG3). This CHANGES the Day Master or the hour
+// pillar of some readers, so the owner sees the list of charts that change before it is released
+// (tools/qa-birth-instant-impact.mjs). Off here means the dev link's new version only (ENG6 in designPass.js).
+// Flip to true only on the owner's word, raise ENGINE_VERSION in the same commit so stored charts are computed
+// again, then delete the older reading (setLegacyBirthInstant in engine/calculator.js).
+export const ENG6_LIVE = false;
+
 // DOM7_LIVE — the five Blueprint and Domains composer fixes (owner DOM-7 A, 2026-12-01: "Fix all five, each with a test
 // chart, on the dev site first"): two seats in one gate read the lead seat's beat; a pairing the state already names as a
 // cure, or overrules, is not printed beside it; the season bridge is held where the season asks for the same element

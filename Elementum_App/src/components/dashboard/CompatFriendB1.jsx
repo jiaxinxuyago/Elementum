@@ -36,7 +36,7 @@ import {
   useChart,
   resolveHourForCalc, resolveHourUnknownForCalc,
   resolveGenderForCalc,
-  resolveLongitudeForCalc,
+  resolveLongitudeForCalc, resolveUtcOffsetForCalc,
   resolveLocationName,
 } from '../../store/chartContext.jsx';
 import { calculateBaziChart, computeCompatibility, compatMetrics } from '../../engine/index.js';
@@ -75,7 +75,7 @@ function pairOf(chart, f) {
     year: f.year, month: f.month, day: f.day,
     hour: resolveHourForCalc(f), hourUnknown: resolveHourUnknownForCalc(f),
     gender: resolveGenderForCalc(f),
-    longitude: resolveLongitudeForCalc(f),
+    longitude: resolveLongitudeForCalc(f), utcOffsetMinutes: resolveUtcOffsetForCalc(f),
     location: resolveLocationName(f),
   });
   const res = computeCompatibility(

@@ -23,7 +23,7 @@
 // ENG5 the chart's current chapter turns at the birthday, not on 1 January (the same release, ENG5_LIVE).
 // ===================================================================
 import { IS_DEV_TOOLS } from './devtools.js';
-import { DP2_LIVE, DRAW_LIVE, ENG1_LIVE, ENG5_LIVE } from './liveFlags.js';
+import { DP2_LIVE, DRAW_LIVE, ENG1_LIVE, ENG5_LIVE, ENG6_LIVE } from './liveFlags.js';
 
 export const DESIGN_KEY = 'elm.dev.design';
 const stored = () => { try { return localStorage.getItem(DESIGN_KEY); } catch { return null; } };
@@ -36,6 +36,9 @@ export const DRAW_ON = DRAW_LIVE && !DP2;
 export const ENG1 = (ENG1_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
 // ENG5 the chart's current chapter turns at the birthday (owner ENG5 A, 2026-12-03). Released as ENG1 is.
 export const ENG5 = (ENG5_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
+// ENG6 the birth instant: one solar time for all four pillars, the clock read in the birthplace's zone, the day
+// counted in calendar days (owner ENG3 A, ENG4 A, ENG6 A). Released as ENG1 is.
+export const ENG6 = (ENG6_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
 if (typeof document !== 'undefined') {
   const c = document.documentElement.classList;
   c.toggle('dp1', DP1); c.toggle('dp2', DP2); c.toggle('dp-before', DESIGN_BEFORE);

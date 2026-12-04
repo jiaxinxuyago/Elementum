@@ -11,7 +11,7 @@
 
 import { useState } from 'react';
 import {
-  useChart, resolveLongitudeForCalc, resolveLocationName, resolveGenderForCalc,
+  useChart, resolveLongitudeForCalc, resolveUtcOffsetForCalc, resolveLocationName, resolveGenderForCalc,
 } from '../../store/chartContext.jsx';
 import { calculateBaziChart } from '../../engine/index.js';
 import { Icon } from '../shared/icons';
@@ -85,7 +85,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
     try {
       const chart = calculateBaziChart({
         year: clean.year, month: clean.month, day: clean.day, hour: top.h,
-        gender: resolveGenderForCalc(clean), longitude: resolveLongitudeForCalc(clean), location: resolveLocationName(clean),
+        gender: resolveGenderForCalc(clean), longitude: resolveLongitudeForCalc(clean), utcOffsetMinutes: resolveUtcOffsetForCalc(clean), location: resolveLocationName(clean),
       });
       setChart(chart);
     } catch { /* ErrorBoundary covers */ }

@@ -7,8 +7,9 @@
 // ===================================================================
 
 import { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
-import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow, setLegacyChapterTurn } from '../engine/index.js';
-import { ENG1, ENG5 } from '../designPass.js';
+import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow, setLegacyChapterTurn, setLegacyBirthInstant } from '../engine/index.js';
+import { ENG1, ENG5, ENG6 } from '../designPass.js';
+import { utcOffsetMinutesAt } from '../lib/birthZone.js';
 import { supabase } from '../infra/supabase.js';
 import { effectiveTier } from '../infra/entitlement.js';
 import { useAuth } from './authContext.jsx';
@@ -85,7 +86,7 @@ function computeChart(b) {
       hour: resolveHourForCalc(b),
       hourUnknown: resolveHourUnknownForCalc(b),
       gender: resolveGenderForCalc(b),
-      longitude: resolveLongitudeForCalc(b),
+      longitude: resolveLongitudeForCalc(b), utcOffsetMinutes: resolveUtcOffsetForCalc(b),
       location: resolveLocationName(b),
     });
   } catch (err) {
@@ -101,7 +102,10 @@ setLegacyCurrentFlow(!ENG1);
 // ENG5 (owner 2026-12-03): the current chapter turns at the birthday on the dev link's new version. Where it is
 // off the cache key is unchanged, so elementum.life keeps its cached chart.
 setLegacyChapterTurn(!ENG5);
-const FLOW_MODE = `${ENG1 ? 'terms' : 'older'}${ENG5 ? '+birthday' : ''}`;
+// ENG6 with ENG3 and ENG4 (owner 2026-12-04): the birth instant is read once, in the birthplace's zone, on the
+// dev link's new version. Where it is off the cache key is unchanged, so elementum.life keeps its cached chart.
+setLegacyBirthInstant(!ENG6);
+const FLOW_MODE = `${ENG1 ? 'terms' : 'older'}${ENG5 ? '+birthday' : ''}${ENG6 ? '+instant' : ''}`;
 
 // Returns the chart to seed state with: the cached chart if its engine version
 // matches AND it was computed today; otherwise a fresh recompute from birthData
@@ -349,6 +353,29 @@ const WELL_KNOWN_CITIES = {
   toronto:    -79.4,
   singapore:  103.8,
 };
+
+// ── LOCATION → the birth clock's offset from UTC (ENG4, owner 2026-12-03) ────
+// The calculator reads the birth clock in the birthplace's own zone. A geocoded place carries its time zone
+// (services/geocoding.js), and the offset is read for the birth date itself, so summer time and a country's
+// older offsets are counted. Returns minutes east of UTC, or undefined when the zone is not known: the
+// calculator then reads the clock as UTC+8, as it always did. The offset is worked out here and passed in,
+// so the engine stays free of the device's clock and zone data (DEV_03 C4).
+const WELL_KNOWN_ZONES = {
+  beijing: 'Asia/Shanghai', shanghai: 'Asia/Shanghai', guangzhou: 'Asia/Shanghai', chengdu: 'Asia/Shanghai',
+  hongkong: 'Asia/Hong_Kong', newyork: 'America/New_York', 'new york': 'America/New_York',
+  losangeles: 'America/Los_Angeles', london: 'Europe/London', tokyo: 'Asia/Tokyo', paris: 'Europe/Paris',
+  sydney: 'Australia/Sydney', berlin: 'Europe/Berlin', toronto: 'America/Toronto', singapore: 'Asia/Singapore',
+};
+export function resolveUtcOffsetForCalc(birthData) {
+  const loc = birthData?.location;
+  if (!loc) return undefined;
+  let zone = typeof loc === 'object' ? loc.timezone : null;
+  if (!zone) {
+    const str = (typeof loc === 'string' ? loc : loc.name || '').toLowerCase();
+    zone = Object.entries(WELL_KNOWN_ZONES).find(([key]) => str.includes(key))?.[1];
+  }
+  return utcOffsetMinutesAt(zone, birthData.year, birthData.month, birthData.day, resolveHourForCalc(birthData));
+}
 
 /**
  * Returns a numeric longitude (negative west of Greenwich) for the calculator,

@@ -237,6 +237,28 @@ Who reads these entries: the AI Consultant's context (`components/dashboard/cons
 
 ---
 
+### 2.9 The Birth Instant: one solar time for all four pillars [HARD]
+
+Added 2026-12-04 on the owner's rulings ENG3 A and ENG4 A (2026-12-03) and ENG6 A (2026-12-04), `PM_04` §3. It replaces the arithmetic of §2.5 where the two differ.
+
+**Release state.** This is the engine's default and what the dev link's new version shows. elementum.life and the dev bar's "before" view keep the older reading until `ENG6_LIVE` (`liveFlags.js`) is set to `true`: the app calls `setLegacyBirthInstant(true)` where `ENG6` (`designPass.js`) is off. The owner sees the list of charts that change first (`tools/qa-birth-instant-impact.mjs`, record in `Memory/handoffs/2026-12-04-qa-and-code-review/BIRTH_INSTANT_IMPACT.md`).
+
+```
+solar minutes = clock hour × 60 + 经度 × 4 − (the clock's offset from UTC, in minutes)
+day shift     = floor(solar minutes / 1440)          the DATE moves with the hour
+solar time    = solar minutes − day shift × 1440
+solar date    = birth date + day shift
+Day pillar    = calendar days from 1 January 1900 (甲戌) to the solar date, plus one
+                when the solar time is 23:00 or later (晚子时 is not split, as §2.3)
+Hour pillar   = from the solar time, as §2.4
+Month, Year   = the exact 节 compared with the solar date and time, as §2.2
+```
+
+- **The clock's offset (ENG4).** The birth clock is read in the birthplace's own zone, summer time included. The app works the offset out from the place's time zone for the birth date (`src/lib/birthZone.js`, called by `resolveUtcOffsetForCalc` in the store) and passes `utcOffsetMinutes` in. The engine never reads the device's zone data. With no offset the clock is UTC+8, the 120°E meridian, as before. A birthplace typed by hand and not recognised has no zone and reads as UTC+8.
+- **The date moves with the hour (ENG6).** Before, the hour wrapped past midnight and the date stayed. A birth at 00:00 in Beijing (116.4°E) is 23:46 the evening before in solar time, 晚子时, so its day is the birth date. The older reading added a day to the birth date and gave the day after.
+- **Calendar days (ENG3).** The day count uses dates, not elapsed milliseconds between two local midnights, so a device's summer time or its offset in 1900 cannot shift it.
+- **The check.** `node tools/qa-birth-instant.mjs` (in `npm run check`): eight births worked by hand, 371,520 births against a derivation from Julian day numbers that shares no code with the engine, the same sweep under six device time zones, and the zone offsets for known dates.
+
 ## §3 — Strength & Element Composition
 
 ### 3.1 Hybrid Algorithm Overview (C+D+B+A)

@@ -561,6 +561,11 @@ export function setLegacyCurrentFlow(on) { legacyCurrentFlow = !!on; }
 // shows (elementum.life until ENG5_LIVE, and the dev bar's "before" view). Delete with ENG5_LIVE.
 let legacyChapterTurn = false;
 export function setLegacyChapterTurn(on) { legacyChapterTurn = !!on; }
+// ENG6, with ENG3 and ENG4 (owner A, 2026-12-03 and 2026-12-04): the older reading of the birth instant. The
+// app's store sets it wherever the older version shows (elementum.life until ENG6_LIVE, and the dev bar's
+// "before" view). Delete with ENG6_LIVE, and legacyBirthInstantOf with it.
+let legacyBirthInstant = false;
+export function setLegacyBirthInstant(on) { legacyBirthInstant = !!on; }
 function legacyCurrentFlowAt(now, anchor, exact) {
   const cy=now.getFullYear();
   const fysi=((cy-4)%10+10)%10, fybi=((cy-4)%12+12)%12;
@@ -573,11 +578,45 @@ function legacyCurrentFlowAt(now, anchor, exact) {
   };
 }
 
+// ── The birth instant (真太阳时, DEV_01 §2.9) ─────────────────────────────────
+// One instant of true solar time, date and hour together, and every pillar is read from it.
+//   solar = clock + 4 min × 经度 − the clock's own offset from UTC
+// ENG4: the clock is read in the birthplace's zone (utcOffsetMinutes, summer time included, worked out by the
+//   caller from the place's time zone). Without one it is UTC+8, the 120°E meridian, as before.
+// ENG6: when the correction crosses midnight the DATE moves with the hour. Before, the hour wrapped and the
+//   date stayed, so 00:00 in Beijing (116.4°E, 23:46 the evening before) took the day after the right one.
+// ENG3: the day is counted in calendar days from 1 January 1900 (甲戌), the same on every device. Before, it
+//   was elapsed milliseconds between two local midnights, which a device's summer time or its 1900 offset shifted.
+// The 23:00 rule is unchanged: 子时 from 23:00 belongs to the next day (晚子时 is not split).
+const DAY_MIN = 1440;
+function birthInstantOf({ year, month, day, hour }, lon, utcOffsetMinutes) {
+  const clock = (Number.isFinite(hour) ? hour : 12) * 60;
+  const total = clock + lon * 4 - utcOffsetMinutes;
+  const dayShift = Math.floor(total / DAY_MIN);
+  const trueSolarHour = (total - dayShift * DAY_MIN) / 60;
+  const solarDate = new Date(Date.UTC(year, month - 1, day + dayShift));
+  const sy = solarDate.getUTCFullYear(), sm = solarDate.getUTCMonth(), sd = solarDate.getUTCDate();
+  const daysElapsed = Math.round((Date.UTC(sy, sm, sd) - Date.UTC(1900, 0, 1)) / 86400000) + (trueSolarHour >= 23 ? 1 : 0);
+  // local fields carry the solar date and time, the frame termAtLon answers in
+  const birthSolar = new Date(sy, sm, sd, Math.floor(trueSolarHour), Math.round((trueSolarHour % 1) * 60));
+  return { trueSolarHour, daysElapsed, birthSolar, civil: new Date(sy, sm, sd) };
+}
+// The older reading, as it was: every clock taken as UTC+8, the hour wrapped without the date, the day in
+// elapsed milliseconds. Kept only while elementum.life stays on it (setLegacyBirthInstant).
+function legacyBirthInstantOf({ year, month, day, hour }, lon) {
+  const trueSolarHour = (((hour + (lon - 120) / 15) % 24) + 24) % 24;
+  const dateForDay = new Date(year, month-1, day, trueSolarHour);
+  if (trueSolarHour >= 23) dateForDay.setDate(dateForDay.getDate() + 1);
+  const birthSolar = new Date(year, month-1, day, Number.isFinite(trueSolarHour) ? Math.floor(trueSolarHour) : 12, Number.isFinite(trueSolarHour) ? Math.round((trueSolarHour % 1) * 60) : 0);
+  return { trueSolarHour, daysElapsed: Math.floor((dateForDay - new Date(1900,0,1)) / 86400000), birthSolar, civil: new Date(year, month-1, day) };
+}
+
 // ── MAIN ENTRY POINT ────────────────────────────────────────────────────────
 // input: {
 //   year, month, day, hour, gender,
-//   longitude?: number,      // preferred — from geocoding service
-//   location?: string,       // legacy string fallback (well-known cities)
+//   longitude?: number,          // preferred — from geocoding service
+//   utcOffsetMinutes?: number,   // the birth clock's offset from UTC (ENG4); UTC+8 when absent
+//   location?: string,           // legacy string fallback (well-known cities)
 // }
 // If neither longitude nor a recognised location string is provided,
 // the calc falls back silently to Beijing longitude (120°E) per DES_04 §22.
@@ -592,18 +631,17 @@ export function calculateBaziChart(input) {
     typeof longitude === 'number' && !Number.isNaN(longitude)
       ? longitude
       : (cityLongitudes[location?.toLowerCase?.()] ?? 120);
-  // 真太阳时 = clock + 4min × (经度 − 120°): east of the meridian the sun is
-  // AHEAD of the clock, west it lags. (Sign was inverted until 2026-07-09 —
-  // found by tools/qa-pillar-crosscheck.mjs; invisible near 120°E.)
-  const trueSolarHour = (((hour + (lon - 120) / 15) % 24) + 24) % 24;
-  const dateForDay = new Date(year, month-1, day, trueSolarHour);
-  if (trueSolarHour >= 23) dateForDay.setDate(dateForDay.getDate() + 1);
+  // 真太阳时: east of the clock's meridian the sun is AHEAD of the clock, west it lags. (Sign was inverted
+  // until 2026-07-09 — found by tools/qa-pillar-crosscheck.mjs; invisible near 120°E.)
+  const utcOffsetMinutes = Number.isFinite(input.utcOffsetMinutes) ? input.utcOffsetMinutes : 480;
+  const { trueSolarHour, daysElapsed, birthSolar, civil } = legacyBirthInstant
+    ? legacyBirthInstantOf(input, lon)
+    : birthInstantOf(input, lon, utcOffsetMinutes);
 
   const exactTerms = input.exactTerms ?? EXACT_TERMS;
-  const birthSolar = new Date(year, month-1, day, Number.isFinite(trueSolarHour) ? Math.floor(trueSolarHour) : 12, Number.isFinite(trueSolarHour) ? Math.round((trueSolarHour % 1) * 60) : 0);
   const exact = exactTerms ? exactMonthAndYear(birthSolar, lon) : null;
-  const baziYear = exact ? exact.baziYear : getBaziYear(new Date(year, month-1, day));
-  const solarMonthIdx = exact ? exact.idx : getSolarMonthIndex(new Date(year, month-1, day));
+  const baziYear = exact ? exact.baziYear : getBaziYear(civil);
+  const solarMonthIdx = exact ? exact.idx : getSolarMonthIndex(civil);
   // the luck start still counts whole days (3 days = 1 year); only the term's date comes from the exact table
   const termDate = exact ? (yy, ti) => { const t = termAtLon(yy, ti, lon); return new Date(t.getFullYear(), t.getMonth(), t.getDate()); } : getSolarTermDate;
   const ysi = ((baziYear-4)%10+10)%10, ybi = ((baziYear-4)%12+12)%12;
@@ -618,8 +656,8 @@ export function calculateBaziChart(input) {
   const msi = (((ysi%5)*2+2)%10 + monthOffsetFromYin) % 10;
   const monthStem = HS[msi];
   const anchor = new Date(1900,0,1);
-  const daysElapsed = Math.floor((dateForDay - anchor) / 86400000);
-  const dayStem = HS[daysElapsed%10], dayBranch = EB[(daysElapsed+10)%12];
+  // the solar date of a 1 January 1900 birth can fall in 1899, so the count can be negative
+  const dayStem = HS[((daysElapsed%10)+10)%10], dayBranch = EB[(((daysElapsed+10)%12)+12)%12];
   const hourBranchIdx = Math.floor((trueSolarHour+1)/2)%12;
   const hourBranch = EB[hourBranchIdx];
   const hourStem = HS[(HS.indexOf(dayStem)*2+hourBranchIdx)%10];

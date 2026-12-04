@@ -25,7 +25,7 @@ import {
   useChart,
   resolveGenderForCalc,
   resolveHourForCalc, resolveHourUnknownForCalc,
-  resolveLongitudeForCalc,
+  resolveLongitudeForCalc, resolveUtcOffsetForCalc,
   resolveLocationName,
 } from '../store/chartContext.jsx';
 import { calculateBaziChart } from '../engine/index.js';
@@ -87,7 +87,7 @@ export default function LoadingScreen({ onComplete }) {
           day: birthData.day,
           hour: resolveHourForCalc(birthData), hourUnknown: resolveHourUnknownForCalc(birthData),
           gender: resolveGenderForCalc(birthData),
-          longitude: resolveLongitudeForCalc(birthData), // exact numeric longitude (Open-Meteo or well-known fallback)
+          longitude: resolveLongitudeForCalc(birthData), utcOffsetMinutes: resolveUtcOffsetForCalc(birthData), // exact numeric longitude (Open-Meteo or well-known fallback)
           location: resolveLocationName(birthData),       // display name only — preserved in chart.meta.location
         });
         if (!cancelled) setChart(chart);
