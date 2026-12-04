@@ -1403,3 +1403,18 @@ Adopted in the brief (§4b): every axis and field carries flags (`NEW_AXIS`, `SP
 
 Owner, verbatim, logging off: "I am logging off, show me the time stamp and short deliverable report after each phase and I look forward to a full completion when I get up, good night"
 Adopted: after each phase and its buddy check, a short report with its UTC time stamp is posted in the session and appended to `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/PHASE_LOG.md`.
+
+### Owner instruction, 2026-12-04: handoff documents move to the memory folder, and a repository cleanup (HK1)
+
+Owner, verbatim:
+"Now another task: so many handoff documents are stored in the comparative analysis folder, they shouldn't be, they should be stored in memory folder with a designated handoff folder in it. Also, handoff documents are one-time documents most of the time, please delete any outdated handoff documents that do not have any uses or purposes.
+Deploy another agent or a session dedicated to this task. After this, please also do a thorough folder cleanup for any outdated documents that serves no purposes or severely outdated. Delete all files that are safe to remove."
+
+Owner, verbatim, a minute later: "Do not touch any files that is related to the app's code, database and key documentations"
+
+HK1 started 2026-12-04 06:39 UTC as its own session: session_01YXTNNQz6xY3gk9hcikgD9t ("Elementum · housekeeping: handoffs to Memory, and cleanup"). Its rules:
+- Off limits: `Elementum_App/`, `Reading/`, `Design/Documents/`, `Operations/`, anything a tool reads, anything in Evaluations committed in the last 14 days, and the three handoff folders in active use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`). The design pass moves those three itself when the data variable map is done.
+- Handoffs: delete one-time ones whose work landed and nothing reads, and zips that duplicate a folder. Move the ones still in use to `Memory/handoffs/`. When in doubt, move.
+- Cleanup: a file is removed only if nothing reads or cites it, it is not the only record of a ruling or result, and its purpose has ended. Unsure means keep and list.
+- Stale citations in the off-limits files are listed, not fixed, for a later documentation pass.
+- Its report: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md`, with every deleted path and the commit that last held it.

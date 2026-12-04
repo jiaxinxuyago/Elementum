@@ -1,1 +1,2 @@
 - 06:22 started 1A, read brief and the walkers
+- 06:39 collector.js, lib.mjs, walk.mjs written and tested on the reading tab. index-content.mjs built. Test walks t3-a/b/c running (raw in scratchpad 1a-raw)

@@ -5,3 +5,5 @@
 - inv_station.py written: 98 registry fields, 34 templated, 115 ore sets
 - textwalk runs started in parallel: bal, nohour, x1-4, x5-8 (on), ref advisor (before); outputs tmp/tw-*.json
 - inv_code.mjs (axes), map_content.mjs, inv_icons.mjs, assets.py rerun done
+- probe_walk.py + build_outputs.py work end to end on the before run; waiting for the 5 switch-on runs
+- build_outputs2.py (metrics, images, axes) and build_outputs3.py (retired) written and tested; ore sets 112 (audit) + 3 new = 115 verified against the audit's inventory.json

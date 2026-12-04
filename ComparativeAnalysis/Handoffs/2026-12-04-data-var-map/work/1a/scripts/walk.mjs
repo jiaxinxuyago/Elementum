@@ -21,7 +21,7 @@ const cardSig = () => S.page.evaluate(() => {
   return { leaf: (lf.getAttribute('data-leaf') || '').replace(/\d{4}-\d{2}-\d{2}/, 'DATE'), n: lf.querySelectorAll('.lf-prog i').length, at: lf.querySelectorAll('.lf-prog i.on').length, ucls: (u.getAttribute('class') || '').trim(), guide, ey: tx(first('.paper-ey, .dp-stepey, .al-l, .dmr-ey, .enp-ey, .fnp-ey')), h: tx(first('h1, h2, .paper-h, .paper-h2')), kids, tab: tab ? tx(tab) : '' };
 });
 const fingerprint = () => S.page.evaluate(() => { const V = window.__fc.vis; const lf = [...document.querySelectorAll('.lf')].find(V); const main = [...document.querySelectorAll('main, .cfb, .jscreen.active')].filter(V).map((e) => (e.getAttribute('class') || '') + (e.getAttribute('data-phase') || '') + (e.getAttribute('data-screen') || '')).join('|'); return [location.hash, window.__journeyScreen || '', window.__journeyElOpen || '', main, lf ? lf.getAttribute('data-leaf') + ':' + lf.querySelectorAll('.lf-prog i.on').length : '', document.querySelectorAll('.dpp-tab.on, [role="tab"][aria-selected="true"]').length ? [...document.querySelectorAll('.dpp-tab.on, [role="tab"][aria-selected="true"]')].map((e) => e.textContent.trim().slice(0, 12)).join(',') : ''].join(' # '); });
-const buttons = () => S.page.evaluate(() => { const V = window.__fc.vis; const out = []; const seen = new Set(); for (const e of document.querySelectorAll('button, a, [role="button"], [role="tab"], summary')) { if (!V(e) || e.disabled) continue; if (e.closest('nav.tabbar')) continue; const p = window.__fc.pathOf(e); const t = ((e.getAttribute('aria-label') || '') + ' ' + (e.textContent || '')).replace(/\s+/g, ' ').trim().slice(0, 60); const k = p; const n = (seen[k] = (seen[k] || 0) + 1); e.setAttribute('data-fc-b', `${out.length}`); out.push({ p, t, n, i: out.length }); } return out; });
+const buttons = () => S.page.evaluate(() => { const V = window.__fc.vis; const out = []; const seen = {}; document.querySelectorAll('[data-fc-b]').forEach((e) => e.removeAttribute('data-fc-b')); for (const e of document.querySelectorAll('button, a, [role="button"], [role="tab"], summary')) { if (!V(e) || e.disabled) continue; if (e.closest('nav.tabbar')) continue; const p = window.__fc.pathOf(e); const t = ((e.getAttribute('aria-label') || '') + ' ' + (e.textContent || '')).replace(/\s+/g, ' ').trim().slice(0, 60); const k = p; const n = (seen[k] = (seen[k] || 0) + 1); e.setAttribute('data-fc-b', `${out.length}`); out.push({ p, t, n, i: out.length }); } return out; });
 // buttons the walker visits itself, or that leave the app or change stored data
 const NAV = /(backrow|al-back|cmp-back|cfb-back|cfb-prev|cfb-next|lf-nav|lf-next|alp-nextrow|alp-tocrow|gh-chev|gh-scene|gh-idx|gh-ask|gh-codex|v5-pager|ej-tile|adb-tile|yc-tile|ahb-tile|cmp-tile|dp-scroll|dp-scrollidx|dpp-tab|mg-seg|mg-bchart|v5-iddoor|center-seal|node\.n-|v5-askdot|v5-bt|mg-next|mg-grab|yr-switch|alp-guide|yc-bar|scp|scclose|wp-x|wp-codex|mg-skip|back-row|depth-door|cmp-lockgo|el-domsheet-cta|lc-full)/;
 const DANGER = /(reset|start over|delete|sign out|log out|instagram|tiktok|share to|save image|copy link|checkout|subscribe|purchase|privacy policy|terms|refunds|contact|google|apple|not now|current plan|unlock|upgrade|become|seeker ·|advisor ·|\$\d)/i;
@@ -40,13 +40,13 @@ const probeDoors = async (label, sig, sub, reach) => {
     const ok = await S.page.evaluate((i) => { const e = document.querySelector(`[data-fc-b="${i}"]`); if (!e || !window.__fc.vis(e)) return false; e.click(); return true; }, b.i);
     if (!ok) continue; await sleep(520);
     const fp1 = await fingerprint(); const ov = await overlayNew(); d.n++;
-    if (ov.cls != null) {
+    if (fp1 !== fp0) { d.eff = 'nav'; d.to = fp1.slice(0, 160); await reach(); bs = await buttons(); }
+    else if (ov.cls != null) {
       d.eff = 'overlay'; d.ov = ov.cls;
       const items = await S.page.evaluate(() => window.__fc.collect('[data-fc-scope]'));
       write({ id: label + '>pop', run, sub, sig: { pop: ov.cls, aria: ov.aria, from: b.p }, items });
       const closed = await closeOverlay(); if (!closed || (await fingerprint()) !== fp0) { await reach(); bs = await buttons(); }
-    } else if (fp1 !== fp0) { d.eff = 'nav'; d.to = fp1.slice(0, 160); await reach(); bs = await buttons(); }
-    else if (ov.grow > 30) {
+    } else if (ov.grow > 30) {
       d.eff = 'expand';
       const items = await S.collect(null);
       write({ id: label, run, sub, sig: { ...(sig || {}), st: 'open:' + b.p.split(' > ').slice(-1)[0] }, items });
@@ -72,7 +72,8 @@ const cards = async (label, { sub = '', reach, max = 45, doors = true } = {}) =>
   say(`${label.padEnd(26)} ${String(sub).padEnd(10)} pages ${i + 1}`);
   return i + 1;
 };
-const step = async (name, fn) => { try { await fn(); } catch (e) { missed.push(`${name}: ${String(e).slice(0, 160)}`); } await S.esc(); };
+const STEP = process.env.STEP ? new RegExp(process.env.STEP) : null;
+const step = async (name, fn) => { if (STEP && !STEP.test(name)) return; try { await fn(); } catch (e) { missed.push(`${name}: ${String(e).slice(0, 160)}`); } await S.esc(); };
 const jwait = async () => { await S.page.waitForFunction(() => typeof window.__journeyGo === 'function', null, { timeout: 8000 }).catch(() => {}); };
 const jr = async (...a) => { await S.go('app-reading', 900); await jwait(); await S.page.evaluate((x) => window.__journeyGo(...x), a); await sleep(1100); };
 const alm = async (r, tile, yr = 1) => { await S.go('app-today', 800); await S.go(r, 1000); if (r === 'app-year' && yr !== 1) { await S.click('.yr-switch button', yr, 700); } if (tile) await S.click(tile, 0, 900); };
