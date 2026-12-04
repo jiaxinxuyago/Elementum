@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:5199/",
- "map": "a2d67a70e8a41828e0ef514dfc5f0863fc24f1d20bbf435236dff84a236115aa",
+ "map": "acde7dd0acbea398c5cebb87a7515dcf575b61929def89dfb3dd5ade7c5e4c40",
  "total": {
   "pages": 135,
   "pass": 131,
@@ -15,7 +15,7 @@
    "profile",
    "profile.auth"
   ],
-  "stops": 3861,
+  "stops": 3868,
   "stray_fails": 0,
   "runs": [
    "fixed",
@@ -47,22 +47,22 @@
    "b:seeker:600",
    "bal:advisor:600"
   ],
-  "seconds": 1092
+  "seconds": 1096
  },
  "by_height": [
   {
    "frame": 844,
-   "stops": 1668,
+   "stops": 1676,
    "failed": 0
   },
   {
    "frame": 667,
-   "stops": 1488,
+   "stops": 1486,
    "failed": 0
   },
   {
    "frame": 600,
-   "stops": 705,
+   "stops": 706,
    "failed": 0
   }
  ],
@@ -617,7 +617,7 @@
    "id": "reading.catalogue",
    "state": "pass",
    "from_code": false,
-   "stops": 16,
+   "stops": 26,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -1407,7 +1407,7 @@
    "id": "guidance.blueprint.pairings",
    "state": "pass",
    "from_code": false,
-   "stops": 16,
+   "stops": 15,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -1641,7 +1641,7 @@
    "id": "guidance.chapters.close",
    "state": "pass",
    "from_code": false,
-   "stops": 21,
+   "stops": 23,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -1674,7 +1674,7 @@
    "id": "guidance.chapters.decade",
    "state": "pass",
    "from_code": false,
-   "stops": 164,
+   "stops": 161,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -1769,12 +1769,11 @@
    "id": "guidance.chapters.sections",
    "state": "pass",
    "from_code": false,
-   "stops": 169,
-   "as_second_block": 36,
+   "stops": 134,
+   "as_second_block": 0,
    "charts": [
     "b",
     "bal",
-    "nohour2",
     "nohour",
     "ref"
    ],
@@ -1792,15 +1791,15 @@
     844
    ],
    "short": false,
-   "fields": 14,
-   "lit": 100,
+   "fields": 17,
+   "lit": 47,
    "fails": []
   },
   {
    "id": "guidance.chapters.years",
    "state": "pass",
    "from_code": false,
-   "stops": 112,
+   "stops": 110,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -2037,7 +2036,7 @@
    "id": "guidance.hub",
    "state": "pass",
    "from_code": false,
-   "stops": 12,
+   "stops": 13,
    "as_second_block": 0,
    "charts": [
     "b",
@@ -2190,7 +2189,7 @@
    "id": "guidance.stars.years",
    "state": "pass",
    "from_code": false,
-   "stops": 37,
+   "stops": 36,
    "as_second_block": 0,
    "charts": [
     "b",

@@ -478,3 +478,68 @@ upgrade.welcome                    pass          6        b,ref      f,s,a  844 
 app.error                          not walked    0                                   no field  (from code)
 app.tabbar                         bar           0                                   no field
 ```
+
+## Round 3: after the second check (work/5/QA2.md, FAIL: 2 blockers, 5 should-fix, 10 notes)
+
+This section is the true one where it differs from the two before it. Two things changed under this round, by the director: the source now carries both edits of round 2 (`pages.json`: the advice line in the tests of `almanac.month.sits.open` and `almanac.day.sits.open`, the three run-on fields on `guidance.chapters.sections`, 1,045 fields, slim copy `acde7dd0acbe`), and the director approved one effect in `App.jsx`.
+
+Files touched this round: `src/App.jsx` (one effect), `src/components/dev/schemaPage.js`, `SchemaTab.jsx`, `DevBar.jsx` (one comment line), `tools/qa-schema-sweep.mjs`.
+
+### The sweep first, then the fixes
+
+The sweep was extended before any fix, and run against the code as it stood (the same five runs before and after: `fixed, tab, ref:advisor, bal:advisor:667, b:seeker:667`, 719 stops):
+
+| | Last line |
+|---|---|
+| Before this round's fixes (`work/5/sweep-before-round3.log`) | `SCHEMA SWEEP FAIL: 135 pages. 126 pass, 2 fail, 2 missed, 4 not walked (from code), 1 a bar and never a page. 52 thin. 8 second blocks met. Frame 844: 346 stops, 3 failed. Frame 667: 373 stops, 6 failed. Frame 600: 0 stops, 0 failed. 0 continuation cards. 194 rows read in the tab. 0 steps not made, 0 page errors. 719 stops on 5 runs` |
+| After (`work/5/sweep-after-round3-same-runs.log`) | `SCHEMA SWEEP FAIL: 135 pages. 128 pass, 0 fail, 2 missed, 4 not walked (from code), 1 a bar and never a page. 53 thin. 0 second blocks met. Frame 844: 346 stops, 0 failed. Frame 667: 373 stops, 0 failed. Frame 600: 0 stops, 0 failed. 0 continuation cards. 194 rows read in the tab. 0 steps not made, 0 page errors. 719 stops on 5 runs in 330s.` (a short form: the word FAIL is for the 2 pages it does not walk. Read "failed") |
+
+The 9 failed stops before: 1 for B4 (`the address #/app-draw, a reader with a chart: guidance.hub and also firstrun.welcome`) and 8 for B5 (`a second block lists "Underneath heading of the chapter" and the card holds no such section of a chapter`, and the same for "Chapter ground line", on the 1995-04-29 chart at 844 short and in full, and on two charts at 667).
+
+The full sweep on the fixed code, 28 runs, frames 844, 667 and 600 (`work/5/sweep-final.log`, `work/5/sweep-final.report.json`), its last line:
+
+`SCHEMA SWEEP PASS: 135 pages. 131 pass, 0 fail, 0 missed, 3 not walked (from code), 1 a bar and never a page. 0 thin. 2 second blocks met. Frame 844: 1676 stops, 0 failed. Frame 667: 1486 stops, 0 failed. Frame 600: 706 stops, 0 failed. 5 continuation cards. 194 rows read in the tab. 0 steps not made, 0 page errors. 3868 stops on 28 runs in 1096s.`
+
+The 5 continuation cards are the same card as in round 2 (the lock of `almanac.month.lands` for a Free reader, at 667 on three charts and at 600 on two). Second blocks fell from 38 to 2: the others were the chapter rows of B5 and the three fields the source now lists on the sections page.
+
+### Each item of QA2.md
+
+- **B4, fixed the clean way.** `App.jsx` has one effect beside the dev helper, `useEffect(() => { if (IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);`. `schemaPage.js` reads `window.__screen`. Its copy of the alias table is gone. For the one frame before the effect has run it reads the hash: a name of the app's own route list, or the Welcome screen. `git diff -- src/App.jsx` shows that effect and its comment line, nothing else. In the tab, `#/app-draw` opened cold names `guidance.hub` alone.
+- **B5, fixed.** The checker's line in `find()`: a field told apart by its heading answers to its own chain of ancestors only. Proof: the checker's own `qa/b3light.r2.mjs`, run from a scratch copy on 5199 so its result files are not written over: A Advisor 667 (47 cards, 95 taps), B Advisor 844 (34, 63), B Seeker 667 (36, 97), A Advisor 844 (32, 55): 0 fault lines on each, where the checker had 4, 2 and 4. The run-on cards are still named and lit: 5 on A at 667, 6 on B Seeker at 667.
+- **The lock card.** Cured before this round. Nothing to do. The notice's words changed (note 4).
+- **R1, closed.** The source holds both edits, so `mend()` is deleted with everything that reported it (`mended` in the hook, the foot line, the run-on list). B2 and B3 pass from the source alone: the fixed cases of the sweep (the month reading and Life Chapters at 667 on the pinned date) have 0 failed stops, and the b3light runs above list and light the chapter's reading on every run-on card.
+- **R2, done.** The sweep reads the keys of `ROUTE_ALIAS` out of `src/App.jsx` (12 today, `app-draw` among them) and opens each cold. A second block may list no row whose element is not on the card: by the hook's count, and for a chapter's reading by the sweep's own eyes (a chapter's heading, not a decade's). At the tab stops each row's words in the tab are held against the hook's, row for row (the count is on the last line: "rows read in the tab"). The head comment says a short form always exits 1 and to read "failed".
+- **R3, done.** "Show every field" ends when the page shown changes or Follow is turned on or off. Catalogue, every field, away and back: singletons. A jump opens its page in full, and Follow after it shows singletons.
+- **R4, done.** Five more lines in the legend: the kinds of a page, the tier chips at its head, "from code, not walked", the kinds of an axis, the three tiers of a new axis.
+- **R5, done.** `lightField` clears the old outline before anything else. A found row then a row not on screen: 1 box, then 0.
+- Note 1 (the tree moved under the check): nothing to do. This round's changes are in ledger line 15.
+- Note 2: nothing to do.
+- Note 3 (16 paths that do not resolve): the census's and the source's. None is the reader's.
+- Note 4, done: "This card holds a lock and no reading of its own."
+- Note 5, done: an empty object reads "The map did not load: the map file holds no pages, axes or variables."
+- Note 6 (lag): no correction named.
+- Note 7 (the frame moves 25 px): left, on the director's word.
+- Note 8, done: the one comment line of this task in `DevBar.jsx` with a dash is plain now.
+- Note 9: nothing to do. This round's sweep report in the repo's ignored folder is mine.
+- Note 10: the app's own errors with no chart. Not the tab.
+
+One thing the fix of the tab's word check taught: the row's words are marked by attributes on the elements that were already there (`data-schema-line` on the line, `data-w` on its three parts). A wrapper would have changed the DOM the checker's reader walks.
+
+### The gates, round 3 (port 5199, server stopped)
+
+| Gate | Result |
+|---|---|
+| Schema sweep, all runs, frames 844, 667 and 600 | `SCHEMA SWEEP PASS: 135 pages. 131 pass, 0 fail, 0 missed, 3 not walked (from code), 1 a bar and never a page. 0 thin. 2 second blocks met. Frame 844: 1676 stops, 0 failed. Frame 667: 1486 stops, 0 failed. Frame 600: 706 stops, 0 failed. 5 continuation cards. 194 rows read in the tab. 0 steps not made, 0 page errors. 3868 stops on 28 runs in 1096s.` |
+| The sweep against the code before this round | fails on B4 (1 stop) and on B5 (8 stops), see the table above |
+| Journey sweep | 17 of 17 steps passed |
+| Route sweep | clean: every count 0 |
+| `npx eslint .` | 0 errors (86 warnings, older) |
+| `npm run check` | exit 0 |
+| `npm run build -- --outDir <scratch>` | passes |
+
+The entry chunk of the build without dev tools is **1,752,051 bytes**. HEAD's number of this morning (1,750,585) no longer holds for today's tree: other sessions pushed app code since (`chaptersResolve.js`, `depthResolve.js`, `almanacResolve.js`, `chartDepth.js`). Built from the same tree with `App.jsx` as at HEAD the entry chunk is 1,751,981 bytes, so the effect costs 70 bytes.
+
+**The effect is in the built entry chunk of a build without dev tools**: `grep` finds `__screen` once, as `rz&&typeof window<"u"&&(window.__screen=e)`. It is guarded by `IS_DEV` and never runs there, the same as `window.__goto` and `window.__screens` beside it, which are in that chunk too. `IS_DEV` is not folded away at build time (it reads `import.meta.env` through `?.`), so "dead code" here means code that does not run, not code that is not shipped. `__schemaPage` is not in that chunk (0 hits). Precache of that build: 36 entries, 4,468.61 KiB. The dev bar's chunk is 63.05 kB and stays out of it.
+
+The six screenshots in `work/5/shots/` are those of round 2. The look changed this round only inside the legend fold (five lines) and in the words of one notice.
+
