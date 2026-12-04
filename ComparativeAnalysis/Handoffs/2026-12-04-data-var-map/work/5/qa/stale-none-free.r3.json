@@ -1,0 +1,320 @@
+{
+ "sum": {
+  "run": "none:free",
+  "route_changes": 34,
+  "tab_differs_from_the_hook_at_400": 2,
+  "at_1200": 2,
+  "at_3000": 2,
+  "errs": [
+   "pageerror TypeError: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'."
+  ]
+ },
+ "out": [
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "",
+   "last_dom_change_ms_after_goto": -2092,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step1",
+   "screen_now": "step1",
+   "screen_set_ms_after_goto": "step1@119",
+   "last_dom_change_ms_after_goto": -5138,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step2",
+   "screen_now": "step2",
+   "screen_set_ms_after_goto": "step2@56",
+   "last_dom_change_ms_after_goto": -8186,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@73",
+   "last_dom_change_ms_after_goto": -11234,
+   "at_400": "tab firstrun.step2 hook codex.entry+codex.hub",
+   "at_1200": "tab firstrun.step2 hook codex.entry+codex.hub",
+   "at_3000": "tab firstrun.step2 hook codex.entry+codex.hub"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@46",
+   "last_dom_change_ms_after_goto": -14273,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "chart-resonance",
+   "screen_now": "chart-resonance",
+   "screen_set_ms_after_goto": "chart-resonance@56",
+   "last_dom_change_ms_after_goto": -17313,
+   "at_400": "tab profile hook profile.hour.intro",
+   "at_1200": "tab profile hook profile.hour.intro",
+   "at_3000": "tab profile hook profile.hour.intro"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@79",
+   "last_dom_change_ms_after_goto": -20356,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step3",
+   "screen_now": "step3",
+   "screen_set_ms_after_goto": "step3@76",
+   "last_dom_change_ms_after_goto": -23402,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4",
+   "screen_now": "step4",
+   "screen_set_ms_after_goto": "step4@43",
+   "last_dom_change_ms_after_goto": -26443,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "welcome@52",
+   "last_dom_change_ms_after_goto": -29487,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@53",
+   "last_dom_change_ms_after_goto": -32529,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step5",
+   "screen_now": "step5",
+   "screen_set_ms_after_goto": "step5@64",
+   "last_dom_change_ms_after_goto": -35589,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@40",
+   "last_dom_change_ms_after_goto": -38631,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step6",
+   "screen_now": "step6",
+   "screen_set_ms_after_goto": "step6@55",
+   "last_dom_change_ms_after_goto": -41673,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step7",
+   "screen_now": "step7",
+   "screen_set_ms_after_goto": "step7@31",
+   "last_dom_change_ms_after_goto": -44708,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@39",
+   "last_dom_change_ms_after_goto": -47736,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "welcome@51",
+   "last_dom_change_ms_after_goto": -50774,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "",
+   "last_dom_change_ms_after_goto": -53806,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step1",
+   "screen_now": "step1",
+   "screen_set_ms_after_goto": "step1@60",
+   "last_dom_change_ms_after_goto": -56839,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step2",
+   "screen_now": "step2",
+   "screen_set_ms_after_goto": "step2@76",
+   "last_dom_change_ms_after_goto": -59870,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@44",
+   "last_dom_change_ms_after_goto": -62911,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@66",
+   "last_dom_change_ms_after_goto": -65954,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "chart-resonance",
+   "screen_now": "chart-resonance",
+   "screen_set_ms_after_goto": "chart-resonance@43",
+   "last_dom_change_ms_after_goto": -69002,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@44",
+   "last_dom_change_ms_after_goto": -72037,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step3",
+   "screen_now": "step3",
+   "screen_set_ms_after_goto": "step3@74",
+   "last_dom_change_ms_after_goto": -75076,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4",
+   "screen_now": "step4",
+   "screen_set_ms_after_goto": "step4@50",
+   "last_dom_change_ms_after_goto": -78119,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "welcome@57",
+   "last_dom_change_ms_after_goto": -81160,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@41",
+   "last_dom_change_ms_after_goto": -84202,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step5",
+   "screen_now": "step5",
+   "screen_set_ms_after_goto": "step5@73",
+   "last_dom_change_ms_after_goto": -87239,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@39",
+   "last_dom_change_ms_after_goto": -90285,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step6",
+   "screen_now": "step6",
+   "screen_set_ms_after_goto": "step6@37",
+   "last_dom_change_ms_after_goto": -93318,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step7",
+   "screen_now": "step7",
+   "screen_set_ms_after_goto": "step7@45",
+   "last_dom_change_ms_after_goto": -96350,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@43",
+   "last_dom_change_ms_after_goto": -99386,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "welcome@46",
+   "last_dom_change_ms_after_goto": -102424,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  }
+ ]
+}

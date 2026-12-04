@@ -1,0 +1,1343 @@
+{
+ "sum": {
+  "run": "A:advisor:667",
+  "cards": 47,
+  "cards_with_the_energy": 6,
+  "with_underneath": 4,
+  "with_working_with_it": 2,
+  "run_on_cards_named_sections": [
+   "short-5",
+   "full-3",
+   "full-7",
+   "full-20",
+   "full-24"
+  ],
+  "taps": 95,
+  "faults": [],
+  "errs": []
+ },
+ "out": [
+  {
+   "card": "short-1",
+   "prog": "1 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.open"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "short-2",
+   "prog": "2 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-3",
+   "prog": "3 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {
+     "energy": {
+      "head": "The energy",
+      "txt": "In your first fifteen years you met Wood, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You ended those years steadier on your own feet than when you started."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "On the page now: In your first fifteen years you met Wood, your own energy, and your chart grew s",
+     "boxes": 1,
+     "under": "In your first fifteen years you met Wood, your own energy, a"
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-4",
+   "prog": "4 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-5",
+   "prog": "5 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "energy": {
+      "head": "The energy",
+      "txt": "Since your late teens you have lived with Metal, the energy of Order, and you do your best work inside its clear lines. You take on set tasks at work and in study, and answer to people who hold you to account. You learn a little more of who you are with each role you take on."
+     },
+     "under": {
+      "head": "Underneath · Fire, Expression",
+      "txt": "You work for that help before it reaches you, because the Fire underneath pushes back against the Metal."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "On the page now: Since your late teens you have lived with Metal, the energy of Order, and you do",
+     "boxes": 1,
+     "under": "Since your late teens you have lived with Metal, the energy "
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "On the page now: You work for that help before it reaches you, because the Fire underneath pushes",
+     "boxes": 1,
+     "under": "You work for that help before it reaches you, because the Fi"
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "On the page now: Underneath · Fire, Expression",
+     "boxes": 1,
+     "under": "Underneath · Fire, Expression"
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-6",
+   "prog": "6 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.board"
+   ],
+   "mine": {
+    "chapter": {
+     "Where it lands": {
+      "head": "Where it lands",
+      "txt": "The beads count how much of this chapter lands in each part of your life."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.board#3",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.board#4",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.board#2",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-7",
+   "prog": "7 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "working": {
+      "head": "Working with it",
+      "txt": "You have Order to work inside this chapter, a frame your chart is glad of. You get the most from it when you take one defined role and hold to firm dates."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "On the page now: You have Order to work inside this chapter, a frame your chart is glad of. You g",
+     "boxes": 1,
+     "under": "You have Order to work inside this chapter, a frame your cha"
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-8",
+   "prog": "8 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": [
+     {
+      "head": "Underneath · Wood",
+      "txt": "You push a little for that help here too, since the Earth meets the Wood underneath pushing back."
+     }
+    ]
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-9",
+   "prog": "9 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "This decade favours": {
+      "head": "This decade favours",
+      "txt": null
+     },
+     "The years of this decade": {
+      "head": "The years of this decade",
+      "txt": null
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-10",
+   "prog": "10 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "short-11",
+   "prog": "11 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "short-12",
+   "prog": "12 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "short-13",
+   "prog": "13 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "short-14",
+   "prog": "14 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "short-15",
+   "prog": "15 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "short-16",
+   "prog": "16 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-17",
+   "prog": "17 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-18",
+   "prog": "18 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "short-19",
+   "prog": "19 of 19 · 4 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-1",
+   "prog": "1 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.open"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "full-2",
+   "prog": "2 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-3",
+   "prog": "3 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "energy": {
+      "head": "The energy",
+      "txt": "In your first fifteen years you met Wood, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You ended those years steadier on your own feet than when you started."
+     },
+     "under": {
+      "head": "Underneath · Water, Mind",
+      "txt": "You had that help to hand all the way through, because the Water underneath kept feeding the Wood."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "On the page now: In your first fifteen years you met Wood, your own energy, and your chart grew s",
+     "boxes": 1,
+     "under": "In your first fifteen years you met Wood, your own energy, a"
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "On the page now: You had that help to hand all the way through, because the Water underneath kept",
+     "boxes": 1,
+     "under": "You had that help to hand all the way through, because the W"
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "On the page now: Underneath · Water, Mind",
+     "boxes": 1,
+     "under": "Underneath · Water, Mind"
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-4",
+   "prog": "4 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.board"
+   ],
+   "mine": {
+    "chapter": {
+     "Where it lands": {
+      "head": "Where it lands",
+      "txt": "The beads count how much of this chapter lands in each part of your life."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.board#3",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.board#4",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.board#2",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-5",
+   "prog": "5 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-6",
+   "prog": "6 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-7",
+   "prog": "7 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "energy": {
+      "head": "The energy",
+      "txt": "Since your late teens you have lived with Metal, the energy of Order, and you do your best work inside its clear lines. You take on set tasks at work and in study, and answer to people who hold you to account. You learn a little more of who you are with each role you take on."
+     },
+     "under": {
+      "head": "Underneath · Fire, Expression",
+      "txt": "You work for that help before it reaches you, because the Fire underneath pushes back against the Metal."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "On the page now: Since your late teens you have lived with Metal, the energy of Order, and you do",
+     "boxes": 1,
+     "under": "Since your late teens you have lived with Metal, the energy "
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "On the page now: You work for that help before it reaches you, because the Fire underneath pushes",
+     "boxes": 1,
+     "under": "You work for that help before it reaches you, because the Fi"
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "On the page now: Underneath · Fire, Expression",
+     "boxes": 1,
+     "under": "Underneath · Fire, Expression"
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-8",
+   "prog": "8 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.board"
+   ],
+   "mine": {
+    "chapter": {
+     "Where it lands": {
+      "head": "Where it lands",
+      "txt": "The beads count how much of this chapter lands in each part of your life."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.board#3",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.board#4",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.board#2",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-9",
+   "prog": "9 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "working": {
+      "head": "Working with it",
+      "txt": "You have Order to work inside this chapter, a frame your chart is glad of. You get the most from it when you take one defined role and hold to firm dates."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "On the page now: You have Order to work inside this chapter, a frame your chart is glad of. You g",
+     "boxes": 1,
+     "under": "You have Order to work inside this chapter, a frame your cha"
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-10",
+   "prog": "10 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": [
+     {
+      "head": "Underneath · Wood",
+      "txt": "You push a little for that help here too, since the Earth meets the Wood underneath pushing back."
+     }
+    ]
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-11",
+   "prog": "11 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "This decade favours": {
+      "head": "This decade favours",
+      "txt": null
+     },
+     "The years of this decade": {
+      "head": "The years of this decade",
+      "txt": null
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-12",
+   "prog": "12 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "full-13",
+   "prog": "13 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "full-14",
+   "prog": "14 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "full-15",
+   "prog": "15 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "full-16",
+   "prog": "16 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "full-17",
+   "prog": "17 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.years"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  },
+  {
+   "card": "full-18",
+   "prog": "18 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-19",
+   "prog": "19 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-20",
+   "prog": "20 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "energy": {
+      "head": "The energy",
+      "txt": "From your mid-thirties you make your home with Earth, the energy of Action, and your chart is glad of it. You and a partner widen your reach together, with more to look after. You take on the house as a shared project, and the effort shows in every corner of it."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "On the page now: From your mid-thirties you make your home with Earth, the energy of Action, and",
+     "boxes": 1,
+     "under": "From your mid-thirties you make your home with Earth, the en"
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-21",
+   "prog": "21 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.board"
+   ],
+   "mine": {
+    "chapter": {
+     "Where it lands": {
+      "head": "Where it lands",
+      "txt": "The beads count how much of this chapter lands in each part of your life."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.board#3",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.board#4",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.board#2",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-22",
+   "prog": "22 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-23",
+   "prog": "23 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.chapter"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.chapter#11",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.chapter#12",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.chapter#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-24",
+   "prog": "24 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.sections"
+   ],
+   "mine": {
+    "chapter": {
+     "energy": {
+      "head": "The energy",
+      "txt": "From your late forties you take in Water, the energy of Mind, and your chart opens to it. You learn for the pleasure of it, and the people after you come to you for advice. You become the one others think things through with."
+     },
+     "under": {
+      "head": "Underneath · Metal, Order",
+      "txt": "You find that help still there each time you reach for it, because the Metal underneath keeps feeding the Water."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.sections#15",
+     "line": "On the page now: From your late forties you take in Water, the energy of Mind, and your chart ope",
+     "boxes": 1,
+     "under": "From your late forties you take in Water, the energy of Mind"
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.sections#16",
+     "line": "On the page now: You find that help still there each time you reach for it, because the Metal und",
+     "boxes": 1,
+     "under": "You find that help still there each time you reach for it, b"
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.sections#10",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.sections#14",
+     "line": "On the page now: Underneath · Metal, Order",
+     "boxes": 1,
+     "under": "Underneath · Metal, Order"
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-25",
+   "prog": "25 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.board"
+   ],
+   "mine": {
+    "chapter": {
+     "Where it lands": {
+      "head": "Where it lands",
+      "txt": "The beads count how much of this chapter lands in each part of your life."
+     }
+    },
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.board#3",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Chapter ground line": {
+     "key": "guidance.chapters.board#4",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Underneath heading of the chapter": {
+     "key": "guidance.chapters.board#2",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-26",
+   "prog": "26 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-27",
+   "prog": "27 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.decade"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {
+    "Chapter energy reading": {
+     "key": "guidance.chapters.decade#8",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    },
+    "Working with it line": {
+     "key": "guidance.chapters.decade#9",
+     "line": "not on screen",
+     "boxes": 0,
+     "under": null
+    }
+   },
+   "faults": []
+  },
+  {
+   "card": "full-28",
+   "prog": "28 of 28 · 6 min",
+   "tab": [
+    "guidance.chapters.close"
+   ],
+   "mine": {
+    "chapter": {},
+    "decade": []
+   },
+   "taps": {},
+   "faults": []
+  }
+ ]
+}

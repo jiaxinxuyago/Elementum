@@ -1,0 +1,164 @@
+{
+ "stops": 137,
+ "pages": {
+  "almanac.year": 9,
+  "firstrun.welcome": 2,
+  "firstrun.step1": 2,
+  "firstrun.step2": 2,
+  "firstrun.step3": 3,
+  "firstrun.step4a": 2,
+  "firstrun.step5": 2,
+  "firstrun.step6": 2,
+  "firstrun.step6a": 2,
+  "firstrun.step7": 2,
+  "firstrun.step7a": 2,
+  "firstrun.loading": 2,
+  "revelation.naming": 2,
+  "revelation.story.who": 2,
+  "revelation.story.model": 2,
+  "revelation.story.cond": 2,
+  "revelation.story.energy": 10,
+  "revelation.story.rx": 2,
+  "reading.catalogue": 6,
+  "reading.share": 2,
+  "reading.wordsheet": 2,
+  "upgrade.sheet": 4,
+  "reading.sheet": 10,
+  "reading.energy": 10,
+  "profile.chart": 4,
+  "guidance.hub": 4,
+  "guidance.domains": 2,
+  "codex.entry": 4,
+  "codex.hub": 6,
+  "guidance.mentor": 2,
+  "almanac.hub": 2,
+  "almanac.day": 2,
+  "almanac.month": 2,
+  "compat.door": 4,
+  "compat.add.current": 2,
+  "compat.add.leave": 2,
+  "compat.reveal": 2,
+  "profile": 2,
+  "profile.auth": 2,
+  "profile.hour.intro": 2,
+  "profile.hour.question": 6,
+  "profile.hour.result": 2,
+  "upgrade.welcome": 2,
+  "firstrun.step4": 1
+ },
+ "changed": [
+  {
+   "stop": "B:advisor:844 | firstrun.step4",
+   "pages_then": "firstrun.step4",
+   "pages_now": "firstrun.step3",
+   "diffs": [
+    "the tab names other pages",
+    "field found now, not then: firstrun.step3 · Day wheel: the day picked"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.catalogue",
+   "pages_then": "reading.catalogue",
+   "pages_now": "reading.catalogue",
+   "diffs": [
+    "text gone: 12 min left. new: 11 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.catalogue, relations",
+   "pages_then": "reading.catalogue",
+   "pages_now": "reading.catalogue",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.share",
+   "pages_then": "reading.share",
+   "pages_now": "reading.share",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.wordsheet",
+   "pages_then": "reading.wordsheet",
+   "pages_now": "reading.wordsheet",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | upgrade.sheet over the catalogue",
+   "pages_then": "upgrade.sheet",
+   "pages_now": "upgrade.sheet",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.sheet water",
+   "pages_then": "reading.sheet",
+   "pages_now": "reading.sheet",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.sheet metal",
+   "pages_then": "reading.sheet",
+   "pages_now": "reading.sheet",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.sheet earth",
+   "pages_then": "reading.sheet",
+   "pages_now": "reading.sheet",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.sheet fire",
+   "pages_then": "reading.sheet",
+   "pages_now": "reading.sheet",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | reading.sheet wood",
+   "pages_then": "reading.sheet",
+   "pages_now": "reading.sheet",
+   "diffs": [
+    "text gone: 14 min left. new: 13 min left"
+   ]
+  },
+  {
+   "stop": "B:advisor:844 | guidance.domains",
+   "pages_then": "guidance.domains",
+   "pages_now": "guidance.domains",
+   "diffs": [
+    "text gone: Your home shelters everyone who walks into it. / You are in your . new: Wherever you live, people come to rest. / You are in your Late Ch"
+   ]
+  },
+  {
+   "stop": "E:free:844 | guidance.domains",
+   "pages_then": "guidance.domains",
+   "pages_now": "guidance.domains",
+   "diffs": [
+    "text gone: Your growth keeps time with the decades for now. / · Your life chapte. new: Your growth comes from what you take on. / · Your life chapters / You"
+   ]
+  },
+  {
+   "stop": "E:free:844 | guidance.mentor",
+   "pages_then": "guidance.mentor",
+   "pages_now": "guidance.mentor",
+   "diffs": [
+    "text gone: I've read your chart and your Manual. I know what the chart says. Tell me what's actually on your / ▍. new: I've read your chart and your Manual. I know what the chart says. Tell me what's actually on your mind."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "totals": {
+  "stops_matched": 908,
+  "same_card": 749,
+  "fields_compared": 7217,
+  "both": 5550,
+  "lost": 7,
+  "gained": 4,
+  "neither": 1656
+ },
+ "found_before_and_not_now": {
+  "guidance.domain.how · Life line: your age on the four chapters": {
+   "stops": 1,
+   "eg": "B:advisor:844 | domain Wealth tab 0 card 2",
+   "sel": "div.paper-data.dpp-lifebox > div.dp-life.dp-life-lg > span.dp-you > span~8/400"
+  },
+  "guidance.domain.how · Life line: seat dots, lit for this domain": {
+   "stops": 1,
+   "eg": "B:advisor:844 | domain Wealth tab 0 card 2",
+   "sel": "div.dp-life.dp-life-lg > span.dp-gate > span.dp-gseats > span.node.n-{el}.dp-mini"
+  },
+  "guidance.domain.seats · Seat: name": {
+   "stops": 1,
+   "eg": "E:seeker:667 | domain Career tab 0 card 3",
+   "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > h3.paper-h2"
+  },
+  "guidance.domain.seats · Seat: chapter, ages and tense": {
+   "stops": 1,
+   "eg": "E:seeker:667 | domain Career tab 0 card 3",
+   "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > span.dpp-meta"
+  },
+  "guidance.domain.seats · Seat: reading": {
+   "stops": 1,
+   "eg": "E:seeker:667 | domain Career tab 0 card 3",
+   "sel": "div.paper.dpp-page.dpp-ruled > div.fit-b > div.dpp-seat > p.paper-p"
+  },
+  "guidance.domain.seats · Gap row": {
+   "stops": 1,
+   "eg": "E:seeker:667 | domain Career tab 0 card 3",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > p.paper-p.dpp-gap"
+  },
+  "guidance.domain.seats · Closing note": {
+   "stops": 1,
+   "eg": "E:seeker:667 | domain Career tab 0 card 3",
+   "sel": "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note"
+  }
+ },
+ "found_now_and_not_before": {
+  "guidance.chapters.board · Part-of-life line of the chapter": {
+   "stops": 2,
+   "eg": "A:advisor:667 | chapters card 6",
+   "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-line > p.elpos-domread.dp-text"
+  },
+  "guidance.chapters.board · Part-of-life line: mark": {
+   "stops": 2,
+   "eg": "A:advisor:667 | chapters card 6",
+   "sel": "div.fit-b > div.lc-line > span.lc-ring.sm > svg"
+  }
+ }
+}

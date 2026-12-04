@@ -1,0 +1,597 @@
+{
+ "nochart": {
+  "steps": [
+   {
+    "step": "loaded, no chart, Chart tab",
+    "hash": "",
+    "mo": {
+     "made": 0,
+     "live": 0,
+     "calls": 0,
+     "ms": 0
+    },
+    "map_requests": 1
+   },
+   {
+    "step": "Schema tab opened, no chart",
+    "ids": [
+     "firstrun.welcome"
+    ],
+    "rows": 2,
+    "msg": {},
+    "select": "firstrun.welcome",
+    "mo": {
+     "made": 1,
+     "live": 1,
+     "calls": 1,
+     "ms": 0
+    },
+    "map_requests": 2
+   },
+   {
+    "step": "no chart, step1",
+    "ids": [
+     "firstrun.step1"
+    ],
+    "rows": 1,
+    "msg": {},
+    "select": "firstrun.step1"
+   },
+   {
+    "step": "no chart, step3",
+    "ids": [
+     "firstrun.step3"
+    ],
+    "rows": 1,
+    "msg": {},
+    "select": "firstrun.step3"
+   },
+   {
+    "step": "no chart, step5",
+    "ids": [
+     "firstrun.step5"
+    ],
+    "rows": 2,
+    "msg": {},
+    "select": "firstrun.step5"
+   },
+   {
+    "step": "no chart, step7",
+    "ids": [
+     "firstrun.step7"
+    ],
+    "rows": 0,
+    "msg": {},
+    "select": "firstrun.step7"
+   },
+   {
+    "step": "no chart, loading",
+    "ids": [
+     "firstrun.welcome"
+    ],
+    "rows": 2,
+    "msg": {},
+    "select": "firstrun.welcome"
+   },
+   {
+    "step": "no chart, after the loading screen",
+    "hash": "welcome",
+    "ids": [
+     "firstrun.welcome"
+    ],
+    "rows": 2,
+    "msg": {},
+    "select": "firstrun.welcome"
+   },
+   {
+    "step": "no chart, app-reading",
+    "hash": "welcome",
+    "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Whi",
+    "ids": [
+     "firstrun.welcome"
+    ],
+    "rows": 2,
+    "msg": {},
+    "select": "firstrun.welcome"
+   },
+   {
+    "step": "no chart, app-today",
+    "hash": "app-today",
+    "card": "Your Readings · Across time · Today · Fri Dec 4 · Metal Day ",
+    "ids": [
+     "firstrun.welcome"
+    ],
+    "rows": 2,
+    "msg": {},
+    "select": "firstrun.welcome"
+   },
+   {
+    "step": "no chart, app-day",
+    "hash": "app-day",
+    "card": "Readings · Day · Seed a chart to see today's reading.",
+    "ids": [],
+    "rows": 0,
+    "msg": {
+     "none": "No page of the map is on screen (route app-day)."
+    },
+    "select": ""
+   },
+   {
+    "step": "no chart, app-guidance",
+    "hash": "app-guidance",
+    "card": "",
+    "ids": [],
+    "rows": 0,
+    "msg": {
+     "none": "No page of the map is on screen (route app-guidance, screen gcat)."
+    },
+    "select": ""
+   },
+   {
+    "step": "no chart, app-compat",
+    "hash": "app-compat",
+    "card": "Your Circle · Who completes · your chart? · In the old rite ",
+    "ids": [
+     "compat.door"
+    ],
+    "rows": 3,
+    "msg": {},
+    "select": "compat.door"
+   },
+   {
+    "step": "no chart, app-profile",
+    "hash": "app-profile",
+    "card": "Your Profile · Account & Settings · Birth Data · Birth date ",
+    "ids": [
+     "profile"
+    ],
+    "rows": 5,
+    "msg": {},
+    "select": "profile"
+   },
+   {
+    "step": "no chart, app-manual",
+    "hash": "app-manual",
+    "card": "Your Living Manual · Energy Manual · A reading across your f",
+    "ids": [
+     "profile"
+    ],
+    "rows": 5,
+    "msg": {},
+    "select": "profile"
+   },
+   {
+    "step": "no chart, app-selfreport",
+    "hash": "app-selfreport",
+    "card": "A Quiet Reckoning · Self-Report · Tell your readings who you",
+    "ids": [],
+    "rows": 0,
+    "msg": {
+     "none": "No page of the map is on screen (route app-selfreport)."
+    },
+    "select": ""
+   },
+   {
+    "step": "no chart, chart-resonance",
+    "hash": "chart-resonance",
+    "card": "Back · Chart Resonance · Discover your birth hour · Traditio",
+    "ids": [
+     "profile.hour.intro"
+    ],
+    "rows": 0,
+    "msg": {},
+    "select": "profile.hour.intro"
+   },
+   {
+    "step": "no chart, app-codex",
+    "hash": "app-codex",
+    "card": "The Reference · The Codex · The eight characters, explained ",
+    "ids": [
+     "profile.hour.intro"
+    ],
+    "rows": 0,
+    "msg": {},
+    "select": "profile.hour.intro"
+   },
+   {
+    "step": "welcome, tapped \"null\"",
+    "hash": "welcome",
+    "ids": [
+     "firstrun.welcome"
+    ],
+    "rows": 2,
+    "msg": {},
+    "select": "firstrun.welcome"
+   }
+  ],
+  "errs": []
+ },
+ "mapfail": [
+  {
+   "how": "aborted",
+   "text": "DEV ONLY · NOT SHIPPED Chart Schema The map did not load: Failed to fetch. Run node tools/build-data-var-map.mjs in Elementum_App.",
+   "hook": {
+    "ok": false,
+    "error": "TypeError: Failed to fetch"
+   },
+   "appAlive": true,
+   "appMoves": "app-today",
+   "after_the_file_is_back": {
+    "ids": [
+     "almanac.hub"
+    ],
+    "rows": 18,
+    "msg": {},
+    "select": "almanac.hub"
+   },
+   "errs": [
+    {
+     "k": "console",
+     "t": "Failed to load resource: net::ERR_FAILED",
+     "at": ""
+    },
+    {
+     "k": "console",
+     "t": "Failed to load resource: net::ERR_FAILED",
+     "at": ""
+    }
+   ]
+  },
+  {
+   "how": "404",
+   "text": "DEV ONLY · NOT SHIPPED Chart Schema The map did not load: map 404. Run node tools/build-data-var-map.mjs in Elementum_App.",
+   "hook": {
+    "ok": false,
+    "error": "Error: map 404"
+   },
+   "appAlive": true,
+   "appMoves": "app-today",
+   "after_the_file_is_back": {
+    "ids": [
+     "almanac.hub"
+    ],
+    "rows": 18,
+    "msg": {},
+    "select": "almanac.hub"
+   },
+   "errs": [
+    {
+     "k": "console",
+     "t": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "at": ""
+    },
+    {
+     "k": "console",
+     "t": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+     "at": ""
+    }
+   ]
+  },
+  {
+   "how": "broken json",
+   "text": "DEV ONLY · NOT SHIPPED Chart Schema The map did not load: Unexpected end of JSON input. Run node tools/build-data-var-map.mjs in Elementum_App.",
+   "hook": {
+    "ok": false,
+    "error": "SyntaxError: Unexpected end of JSON input"
+   },
+   "appAlive": true,
+   "appMoves": "app-today",
+   "after_the_file_is_back": {
+    "ids": [
+     "almanac.hub"
+    ],
+    "rows": 18,
+    "msg": {},
+    "select": "almanac.hub"
+   },
+   "errs": []
+  },
+  {
+   "how": "an empty object",
+   "text": "DEV ONLY · NOT SHIPPED Chart Schema The map did not load: the map file holds no pages, axes or variables. Run node tools/build-data-var-map.mjs in Elementum_App.",
+   "hook": {
+    "ok": false,
+    "error": "Error: the map file holds no pages, axes or variables"
+   },
+   "appAlive": true,
+   "appMoves": "app-today",
+   "after_the_file_is_back": {
+    "ids": [
+     "almanac.hub"
+    ],
+    "rows": 18,
+    "msg": {},
+    "select": "almanac.hub"
+   },
+   "errs": []
+  }
+ ],
+ "designoff": {
+  "html_class": "dp-before",
+  "steps": [
+   {
+    "route": "app-reading",
+    "ids": [
+     "reading.catalogue"
+    ],
+    "rows": 18,
+    "msg": {},
+    "select": "reading.catalogue",
+    "card": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Oa",
+    "frame_pixels_same_with_the_tab_open": true
+   },
+   {
+    "route": "app-today",
+    "ids": [],
+    "rows": 0,
+    "msg": {
+     "none": "No page of the map is on screen (route app-today)."
+    },
+    "select": "",
+    "card": "Your Almanac · Across time · Today · · Fri · 4 Dec",
+    "frame_pixels_same_with_the_tab_open": false
+   },
+   {
+    "route": "app-day",
+    "ids": [],
+    "rows": 0,
+    "msg": {},
+    "select": "",
+    "card": "Almanac · Day · Friday 4 Dec · a Water day · Water",
+    "frame_pixels_same_with_the_tab_open": false
+   },
+   {
+    "route": "app-month",
+    "ids": [],
+    "rows": 0,
+    "msg": {},
+    "select": "",
+    "card": "Almanac · Month · 7 Nov to 6 Dec · an Earth month ",
+    "frame_pixels_same_with_the_tab_open": false
+   },
+   {
+    "route": "app-year",
+    "ids": [],
+    "rows": 0,
+    "msg": {},
+    "select": "",
+    "card": "Almanac · Year · 3 Feb 2026 to 3 Feb 2027 · Fire l",
+    "frame_pixels_same_with_the_tab_open": false
+   },
+   {
+    "route": "app-guidance",
+    "ids": [],
+    "rows": 0,
+    "msg": {
+     "none": "No page of the map is on screen (route app-guidance)."
+    },
+    "select": "",
+    "card": "Your Guidance · Paths Forward · Five ways to walk ",
+    "frame_pixels_same_with_the_tab_open": false
+   },
+   {
+    "route": "app-compat",
+    "ids": [],
+    "rows": 0,
+    "msg": {
+     "none": "No page of the map is on screen (route app-compat)."
+    },
+    "select": "",
+    "card": "Your Circle · Who completes · your chart? · In the",
+    "frame_pixels_same_with_the_tab_open": false
+   },
+   {
+    "route": "app-profile",
+    "ids": [
+     "profile"
+    ],
+    "rows": 5,
+    "msg": {},
+    "select": "profile",
+    "card": "Your Profile · Account & Settings · Birth Data · B",
+    "frame_pixels_same_with_the_tab_open": false
+   },
+   {
+    "route": "app-pillars",
+    "ids": [
+     "profile.chart"
+    ],
+    "rows": 11,
+    "msg": {},
+    "select": "profile.chart",
+    "card": "9:41 · ●●●  ⌃  ▮ · YOUR ENERGIES · PILLAR CHART · ",
+    "frame_pixels_same_with_the_tab_open": true
+   },
+   {
+    "route": "app-codex",
+    "ids": [
+     "codex.entry",
+     "codex.hub"
+    ],
+    "rows": 5,
+    "msg": {},
+    "select": "codex.entry",
+    "card": "The Reference · The Codex · The eight characters, ",
+    "frame_pixels_same_with_the_tab_open": true
+   },
+   {
+    "route": "app-manual",
+    "ids": [],
+    "rows": 0,
+    "msg": {
+     "none": "No page of the map is on screen (route app-manual)."
+    },
+    "select": "",
+    "card": "Your Living Manual · Energy Manual · A reading acr",
+    "frame_pixels_same_with_the_tab_open": false
+   }
+  ],
+  "taps": [
+   {
+    "tapped": "mg-bchart :: Birth chart ›",
+    "ids": [
+     "profile.chart"
+    ],
+    "rows": 11,
+    "msg": {},
+    "select": "profile.chart"
+   },
+   {
+    "tapped": "ty-chip door  :: ModeExpressionFire 32%",
+    "ids": [
+     "reading.catalogue"
+    ],
+    "rows": 18,
+    "msg": {},
+    "select": "reading.catalogue"
+   },
+   {
+    "tapped": "sharebtn iconly mg-wshare :: ",
+    "ids": [
+     "reading.share"
+    ],
+    "rows": 11,
+    "msg": {
+     "sheet": "A sheet is open. Under it: reading.catalogue"
+    },
+    "select": "reading.share"
+   },
+   {
+    "tapped": "node n-metal :: 21%Ordershapes you",
+    "ids": [
+     "reading.catalogue"
+    ],
+    "rows": 18,
+    "msg": {},
+    "select": "reading.catalogue"
+   }
+  ],
+  "rowTap": "tapped",
+  "rowText": "On the page now: jia.png",
+  "errs": []
+ },
+ "frame_same_design_on": [
+  {
+   "route": "app-reading",
+   "chart_tab": "8ea921869f",
+   "schema_tab": "8ea921869f",
+   "chart_again": "8ea921869f",
+   "same": true
+  },
+  {
+   "route": "app-today",
+   "chart_tab": "75931bdba3",
+   "schema_tab": "59324f27e0",
+   "chart_again": "59324f27e0",
+   "same": false
+  },
+  {
+   "route": "app-day",
+   "chart_tab": "ed04cd24fe",
+   "schema_tab": "92558f67c3",
+   "chart_again": "92558f67c3",
+   "same": false
+  },
+  {
+   "route": "app-guidance",
+   "chart_tab": "3d09c55748",
+   "schema_tab": "36160bc8d9",
+   "chart_again": "36160bc8d9",
+   "same": false
+  },
+  {
+   "route": "app-pillars",
+   "chart_tab": "b87793f004",
+   "schema_tab": "b87793f004",
+   "chart_again": "b87793f004",
+   "same": true
+  }
+ ],
+ "frame_errs": [],
+ "observer": {
+  "life": [
+   {
+    "step": "Chart tab, as loaded",
+    "made": 0,
+    "live": 0,
+    "calls": 0,
+    "ms": 0,
+    "map_requests": 1
+   },
+   {
+    "step": "Schema tab open",
+    "made": 1,
+    "live": 1,
+    "calls": 1,
+    "ms": 0,
+    "map_requests": 2
+   },
+   {
+    "step": "Axes view (Schema tab still open)",
+    "made": 1,
+    "live": 1,
+    "calls": 25,
+    "ms": 0.2
+   },
+   {
+    "step": "back on the Chart tab",
+    "made": 1,
+    "live": 0,
+    "calls": 25,
+    "ms": 0.2,
+    "map_requests": 2
+   }
+  ],
+  "turns": [
+   {
+    "label": "Chart tab (the Schema tab closed)",
+    "cards_turned": 12,
+    "ms": 4925,
+    "observer_calls": 0,
+    "observer_callback_ms": 0,
+    "long_tasks": 0,
+    "longest_task_ms": 0
+   },
+   {
+    "label": "Schema tab open, following the screen",
+    "cards_turned": 12,
+    "ms": 4923,
+    "observer_calls": 20,
+    "observer_callback_ms": 0.4,
+    "long_tasks": 0,
+    "longest_task_ms": 0
+   },
+   {
+    "label": "Schema tab open, a second time",
+    "cards_turned": 12,
+    "ms": 4924,
+    "observer_calls": 20,
+    "observer_callback_ms": 0.2,
+    "long_tasks": 0,
+    "longest_task_ms": 0
+   },
+   {
+    "label": "Chart tab again",
+    "cards_turned": 12,
+    "ms": 4922,
+    "observer_calls": 0,
+    "observer_callback_ms": 0,
+    "long_tasks": 0,
+    "longest_task_ms": 0
+   }
+  ],
+  "one_pass_on_a_chapter_page": {
+   "median_ms": 3.2,
+   "worst_ms": 4.7
+  },
+  "one_pass_with_the_probe": {
+   "median_ms": 3.1,
+   "worst_ms": 3.5
+  },
+  "one_pass_on_the_catalogue": {
+   "median_ms": 1.8,
+   "worst_ms": 3.1
+  },
+  "errs": []
+ }
+}

@@ -1,0 +1,4356 @@
+{
+ "stat": {
+  "stops": 954,
+  "right": 937,
+  "wrong": 17,
+  "untold": 0,
+  "rowdiff": 0,
+  "hookdiff": 1,
+  "earlyStale": 57,
+  "lateStale": 0,
+  "slow": 0,
+  "none": 4,
+  "changes": 687,
+  "inherited": 5,
+  "changesEarlyStale": 58
+ },
+ "runs": {
+  "A:advisor:667": {
+   "stops": 203
+  },
+  "B:advisor:844": {
+   "stops": 343
+  },
+  "B:seeker:667": {
+   "stops": 97
+  },
+  "E:free:844:2026-08-17": {
+   "stops": 213
+  },
+  "E:seeker:667": {
+   "stops": 98
+  }
+ },
+ "pagesReached": 129,
+ "pagesNeverReached": [
+  "guidance.chapters.gap",
+  "almanac.year.zodiac.meetings",
+  "profile.recovery",
+  "upgrade.ceremony",
+  "app.error",
+  "app.tabbar"
+ ],
+ "perPage": {
+  "guidance.domain.open": {
+   "stops": 42,
+   "right": 42,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.domain.how": {
+   "stops": 14,
+   "right": 14,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.domain.seats": {
+   "stops": 16,
+   "right": 16,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "guidance.domain.decade": {
+   "stops": 8,
+   "right": 8,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.domain.year": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.chapters.open": {
+   "stops": 9,
+   "right": 9,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.chapters.chapter": {
+   "stops": 36,
+   "right": 36,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.chapters.decade": {
+   "stops": 36,
+   "right": 36,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "guidance.chapters.sections": {
+   "stops": 32,
+   "right": 16,
+   "wrong": 16,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "guidance.chapters.board": {
+   "stops": 21,
+   "right": 21,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.chapters.years": {
+   "stops": 20,
+   "right": 20,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.chapters.close": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.stars.open": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.stars.guests": {
+   "stops": 42,
+   "right": 42,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.stars.years": {
+   "stops": 8,
+   "right": 8,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.blueprint.open": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.blueprint.structure": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.blueprint.runs": {
+   "stops": 3,
+   "right": 3,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.blueprint.season": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.blueprint.seen": {
+   "stops": 3,
+   "right": 3,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.blueprint.unseen": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "guidance.blueprint.pairings": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.day.sits.open": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.day.sits.lands": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "almanac.day.sits.week": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "almanac.day.sits.behind": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.day.sits.work.energy": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.day.sits.work.land": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.day.sits.work.five": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.day.cond.open": {
+   "stops": 7,
+   "right": 7,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.day.cond.measures": {
+   "stops": 12,
+   "right": 12,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.day.cond.why.1": {
+   "stops": 3,
+   "right": 3,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.day.cond.why.2": {
+   "stops": 1,
+   "right": 1,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.month.sits.open": {
+   "stops": 8,
+   "right": 8,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.month.sits.behind": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.month.sits.work.energy": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.month.sits.work.land": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.month.sits.work.five": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.month.lands.open": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.month.lands.domains": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "almanac.year": {
+   "stops": 9,
+   "right": 9,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.energy.open": {
+   "stops": 9,
+   "right": 9,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.energy.portrait": {
+   "stops": 27,
+   "right": 27,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.energy.reactions": {
+   "stops": 22,
+   "right": 22,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.energy.close": {
+   "stops": 9,
+   "right": 9,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.energy.signs": {
+   "stops": 59,
+   "right": 59,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.zodiac.open": {
+   "stops": 11,
+   "right": 11,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.zodiac.animal": {
+   "stops": 22,
+   "right": 22,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.zodiac.turns": {
+   "stops": 9,
+   "right": 9,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "almanac.year.zodiac.months": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844"
+   ],
+   "tiers": [
+    "advisor"
+   ]
+  },
+  "almanac.year.measures.open": {
+   "stops": 9,
+   "right": 9,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "almanac.year.measures.domain": {
+   "stops": 35,
+   "right": 35,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker"
+   ]
+  },
+  "almanac.year.zodiac.stars": {
+   "stops": 15,
+   "right": 15,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "A:advisor:667",
+    "B:advisor:844",
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "advisor",
+    "seeker",
+    "free"
+   ]
+  },
+  "firstrun.welcome": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step1": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step2": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step3": {
+   "stops": 3,
+   "right": 2,
+   "wrong": 1,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step4a": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step5": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step6": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step6a": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step7": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.step7a": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "firstrun.loading": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "revelation.naming": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "revelation.story.who": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "revelation.story.model": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "revelation.story.cond": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "revelation.story.energy": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "revelation.story.rx": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.catalogue": {
+   "stops": 8,
+   "right": 8,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.share": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.wordsheet": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "upgrade.sheet": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.sheet": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.own.nature": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.own.hold": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.own.why": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.fn.open": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.fn.keywords": {
+   "stops": 20,
+   "right": 20,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.fn.measures": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.fn.remedy": {
+   "stops": 10,
+   "right": 10,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.energy.fn.where": {
+   "stops": 5,
+   "right": 5,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.dm.who": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.dm.core": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.dm.run": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.dm.condition": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.dm.energies": {
+   "stops": 8,
+   "right": 8,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.daymaster.head": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.daymaster.sign": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.daymaster.claims": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.daymaster.five": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.daymaster.run": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.daymaster.edge": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "reading.daymaster.type": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "profile.chart": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "guidance.hub": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "guidance.domains": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "codex.entry": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "codex.hub": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "guidance.mentor": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "almanac.hub": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "almanac.day": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "almanac.month": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.door": {
+   "stops": 4,
+   "right": 4,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.add.name": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.add.date": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.add.hour": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.add.hourwindow": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.add.gender": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.add.current": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.add.leave": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.reveal": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.fit.open": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.fit.reading": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.meas.open": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.meas.measure": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "compat.meas.behind": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "profile": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "profile.auth": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "profile.hour.intro": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "profile.hour.question": {
+   "stops": 6,
+   "right": 6,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "profile.hour.result": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "upgrade.welcome": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:advisor:844",
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "advisor",
+    "free"
+   ]
+  },
+  "guidance.domain.locked": {
+   "stops": 20,
+   "right": 20,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "seeker",
+    "free"
+   ]
+  },
+  "guidance.stars.close": {
+   "stops": 3,
+   "right": 3,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "B:seeker:667",
+    "E:free:844:2026-08-17",
+    "E:seeker:667"
+   ],
+   "tiers": [
+    "seeker",
+    "free"
+   ]
+  },
+  "firstrun.step4": {
+   "stops": 1,
+   "right": 1,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "free"
+   ]
+  },
+  "almanac.day.cond.behind": {
+   "stops": 2,
+   "right": 2,
+   "wrong": 0,
+   "second": 0,
+   "runs": [
+    "E:free:844:2026-08-17"
+   ],
+   "tiers": [
+    "free"
+   ]
+  }
+ },
+ "wrong": [
+  "A:advisor:667 chapters card 5 (app-reading/chapters/chapters 5 of 19 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "A:advisor:667 chapters in full card 3 (app-reading/chapters/chapters 3 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "A:advisor:667 chapters in full card 7 (app-reading/chapters/chapters 7 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "A:advisor:667 chapters in full card 20 (app-reading/chapters/chapters 20 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "A:advisor:667 chapters in full card 24 (app-reading/chapters/chapters 24 of 28 · 6 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "B:advisor:844 firstrun.step4 (step4// ): the tab shows firstrun.step3, the checker sees firstrun.step4",
+  "B:seeker:667 chapters card 7 (app-reading/chapters/chapters 7 of 15 · 3 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "B:seeker:667 chapters card 9 (app-reading/chapters/chapters 9 of 15 · 3 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "B:seeker:667 chapters in full card 3 (app-reading/chapters/chapters 3 of 20 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "B:seeker:667 chapters in full card 7 (app-reading/chapters/chapters 7 of 20 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "B:seeker:667 chapters in full card 11 (app-reading/chapters/chapters 11 of 20 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "B:seeker:667 chapters in full card 14 (app-reading/chapters/chapters 14 of 20 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "E:seeker:667 chapters card 7 (app-reading/chapters/chapters 7 of 15 · 3 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "E:seeker:667 chapters in full card 3 (app-reading/chapters/chapters 3 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "E:seeker:667 chapters in full card 7 (app-reading/chapters/chapters 7 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "E:seeker:667 chapters in full card 11 (app-reading/chapters/chapters 11 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter",
+  "E:seeker:667 chapters in full card 18 (app-reading/chapters/chapters 18 of 22 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter"
+ ],
+ "untold": [],
+ "diffs": [
+  "B:advisor:844 firstrun.step4: ids: tab firstrun.step3 hook firstrun.step4 || rows: tab 1 hook 1, first difference firstrun.step3#0|Day wheel: the day picked - derived.reader_input - no axis"
+ ],
+ "slow": [],
+ "stale": [
+  {
+   "run": "B:advisor:844",
+   "label": "revelation.naming",
+   "dt": 412,
+   "early": "reading.catalogue",
+   "late": "revelation.naming",
+   "sameAsPrev": false
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "profile.chart",
+   "dt": 355,
+   "early": "reading.daymaster.type",
+   "late": "profile.chart",
+   "sameAsPrev": true
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "profile.chart",
+   "dt": 335,
+   "early": "reading.dm.energies",
+   "late": "profile.chart",
+   "sameAsPrev": true
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "guidance.hub",
+   "dt": 354,
+   "early": "almanac.hub",
+   "late": "guidance.hub",
+   "sameAsPrev": false
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "almanac.hub",
+   "dt": 354,
+   "early": "reading.catalogue",
+   "late": "almanac.hub",
+   "sameAsPrev": false
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "almanac.day",
+   "dt": 296,
+   "early": "almanac.hub",
+   "late": "almanac.day",
+   "sameAsPrev": true
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "almanac.month",
+   "dt": 282,
+   "early": "almanac.hub",
+   "late": "almanac.month",
+   "sameAsPrev": false
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "profile",
+   "dt": 281,
+   "early": "almanac.hub",
+   "late": "profile",
+   "sameAsPrev": false
+  },
+  {
+   "run": "B:advisor:844",
+   "label": "the welcome back screen, tapped away",
+   "dt": 329,
+   "early": "almanac.hub",
+   "late": "reading.catalogue",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "revelation.naming",
+   "dt": 356,
+   "early": "reading.catalogue",
+   "late": "revelation.naming",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "revelation story card 1",
+   "dt": 258,
+   "early": "revelation.naming",
+   "late": "revelation.story.who",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "revelation story card 4",
+   "dt": 258,
+   "early": "revelation.story.cond",
+   "late": "revelation.story.energy",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "revelation story card 9",
+   "dt": 256,
+   "early": "revelation.story.energy",
+   "late": "revelation.story.rx",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.wordsheet",
+   "dt": 308,
+   "early": "reading.catalogue",
+   "late": "reading.wordsheet",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "upgrade.sheet over the catalogue",
+   "dt": 261,
+   "early": "reading.catalogue",
+   "late": "upgrade.sheet",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.sheet water",
+   "dt": 257,
+   "early": "reading.catalogue",
+   "late": "reading.sheet",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.energy water",
+   "dt": 255,
+   "early": "reading.catalogue",
+   "late": "reading.energy",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "fn water card 2",
+   "dt": 257,
+   "early": "reading.energy.fn.open",
+   "late": "reading.energy.fn.keywords",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "fn water card 4",
+   "dt": 257,
+   "early": "reading.energy.fn.keywords",
+   "late": "reading.energy.fn.measures",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.sheet metal",
+   "dt": 255,
+   "early": "reading.energy.fn.remedy",
+   "late": "reading.sheet",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.energy metal",
+   "dt": 257,
+   "early": "reading.catalogue",
+   "late": "reading.energy",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "en metal card 3",
+   "dt": 258,
+   "early": "reading.energy.own.hold",
+   "late": "reading.energy.own.why",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "fn metal card 5",
+   "dt": 258,
+   "early": "reading.energy.fn.measures",
+   "late": "reading.energy.fn.remedy",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.sheet earth",
+   "dt": 255,
+   "early": "reading.energy.fn.where",
+   "late": "reading.sheet",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.energy earth",
+   "dt": 257,
+   "early": "reading.catalogue",
+   "late": "reading.energy",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "en earth card 2",
+   "dt": 257,
+   "early": "reading.energy.own.nature",
+   "late": "reading.energy.own.hold",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "en earth card 3",
+   "dt": 256,
+   "early": "reading.energy.own.hold",
+   "late": "reading.energy.own.why",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "fn earth card 2",
+   "dt": 258,
+   "early": "reading.energy.fn.open",
+   "late": "reading.energy.fn.keywords",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "fn earth card 6",
+   "dt": 258,
+   "early": "reading.energy.fn.remedy",
+   "late": "reading.energy.fn.where",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.sheet fire",
+   "dt": 254,
+   "early": "reading.energy.fn.where",
+   "late": "reading.sheet",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.energy fire",
+   "dt": 256,
+   "early": "reading.catalogue",
+   "late": "reading.energy",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "en fire card 3",
+   "dt": 256,
+   "early": "reading.energy.own.hold",
+   "late": "reading.energy.own.why",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.sheet wood",
+   "dt": 255,
+   "early": "reading.energy.fn.remedy",
+   "late": "reading.sheet",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "reading.energy wood",
+   "dt": 257,
+   "early": "reading.catalogue",
+   "late": "reading.energy",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "fn wood card 2",
+   "dt": 259,
+   "early": "reading.energy.fn.open",
+   "late": "reading.energy.fn.keywords",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "dm card 2",
+   "dt": 258,
+   "early": "reading.dm.who",
+   "late": "reading.dm.core",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "daymaster card 4",
+   "dt": 257,
+   "early": "reading.daymaster.claims",
+   "late": "reading.daymaster.five",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "daymaster card 5",
+   "dt": 262,
+   "early": "reading.daymaster.five",
+   "late": "reading.daymaster.run",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "daymaster card 6",
+   "dt": 257,
+   "early": "reading.daymaster.run",
+   "late": "reading.daymaster.edge",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "guidance.hub",
+   "dt": 281,
+   "early": "almanac.hub",
+   "late": "guidance.hub",
+   "sameAsPrev": false
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "upgrade.sheet over the Guidance hub",
+   "dt": 259,
+   "early": "guidance.hub",
+   "late": "upgrade.sheet",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "domain Love tab 0 card 3",
+   "dt": 259,
+   "early": "guidance.domain.how",
+   "late": "guidance.domain.locked",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "domain Love tab 1 card 2",
+   "dt": 258,
+   "early": "guidance.domain.open",
+   "late": "guidance.domain.locked",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "domain Love tab 2 card 2",
+   "dt": 259,
+   "early": "guidance.domain.open",
+   "late": "guidance.domain.locked",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "domain Health tab 0 card 2",
+   "dt": 260,
+   "early": "guidance.domain.open",
+   "late": "guidance.domain.how",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "domain Health tab 2 card 2",
+   "dt": 259,
+   "early": "guidance.domain.open",
+   "late": "guidance.domain.locked",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "domain Career tab 0 card 2",
+   "dt": 257,
+   "early": "guidance.domain.open",
+   "late": "guidance.domain.how",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "domain Wealth tab 2 card 2",
+   "dt": 259,
+   "early": "guidance.domain.open",
+   "late": "guidance.domain.locked",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "chapters card 2",
+   "dt": 259,
+   "early": "guidance.chapters.open",
+   "late": "guidance.chapters.chapter",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "chapters card 5",
+   "dt": 262,
+   "early": "guidance.chapters.chapter",
+   "late": "guidance.chapters.board",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "chapters card 6",
+   "dt": 262,
+   "early": "guidance.chapters.board",
+   "late": "guidance.chapters.chapter",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "chapters card 7",
+   "dt": 263,
+   "early": "guidance.chapters.chapter",
+   "late": "guidance.chapters.close",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "stars card 8",
+   "dt": 260,
+   "early": "guidance.stars.guests",
+   "late": "guidance.stars.close",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "day cond card 3",
+   "dt": 258,
+   "early": "almanac.day.cond.measures",
+   "late": "almanac.day.cond.behind",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "day cond card 2",
+   "dt": 259,
+   "early": "almanac.day.cond.open",
+   "late": "almanac.day.cond.measures",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "year zodiac now card 2",
+   "dt": 258,
+   "early": "almanac.year.zodiac.open",
+   "late": "almanac.year.zodiac.animal",
+   "sameAsPrev": true
+  },
+  {
+   "run": "E:free:844:2026-08-17",
+   "label": "the welcome back screen, tapped away",
+   "dt": 312,
+   "early": "upgrade.welcome",
+   "late": "reading.catalogue",
+   "sameAsPrev": true
+  }
+ ],
+ "lost": [],
+ "shownNotThere": [],
+ "uncovered": {
+  "guidance.domain.locked <- guidance.domain.decade": {
+   "stops": 8,
+   "fields": {
+    "Empty tab line": 8
+   },
+   "example": "B:seeker:667 domain Love tab 1 card 2"
+  },
+  "guidance.domain.locked <- guidance.domain.year": {
+   "stops": 8,
+   "fields": {
+    "Empty tab line": 8
+   },
+   "example": "B:seeker:667 domain Love tab 2 card 2"
+  }
+ },
+ "errs": [],
+ "walkLogs": [],
+ "mapReqs": [
+  "A:advisor:667: 2",
+  "B:advisor:844: 2",
+  "B:seeker:667: 2",
+  "E:free:844:2026-08-17: 2",
+  "E:seeker:667: 2"
+ ],
+ "sel": {
+  "fields": 1045,
+  "walked": 1029,
+  "found": 924,
+  "notFound": 102,
+  "noSel": 3,
+  "disagree": [
+   "revelation.naming \"Element line under the name\": the tab's reader null, the checker's 1 | div.jstage > div.rvl-overlay > div.rvl-inner.ladder > p.rvl-kick",
+   "revelation.naming \"Recognition line\": the tab's reader null, the checker's 1 | div.jstage > div.rvl-overlay > div.rvl-inner.ladder > p.rvl-recog",
+   "revelation.naming \"Five energies: element name\": the tab's reader null, the checker's 10 | div.rvl-inner.ladder > div.rvl-dist > span.rvl-dot > span~9/400/uc",
+   "revelation.naming \"Foot line: what a Day Master is\": the tab's reader null, the checker's 1 | div.jstage > div.rvl-overlay > div.rvl-inner.ladder > p.rvl-foot",
+   "reading.catalogue \"Wheel centre: Day Master seal\": the tab's reader 1, the checker's 0 | div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
+   "reading.catalogue \"Read count line\": the tab's reader null, the checker's 3 | div.jstage > div.v5-hub > div.v5-readline > span~12/400",
+   "reading.catalogue \"Circle tile: headline\": the tab's reader null, the checker's 1 | div.v5-hub > div.v5-bento > button.v5-bt.wide.v5-circle > b.v5-cl.sm",
+   "reading.catalogue \"Circle tile: plates\": the tab's reader null, the checker's 4 | button.v5-bt.wide.v5-circle > span.v5-cir > span.cp > img~16/400",
+   "reading.catalogue \"Circle tile: names under the plates\": the tab's reader null, the checker's 3 | div.v5-bento > button.v5-bt.wide.v5-circle > span.v5-cir > em~14/600",
+   "reading.catalogue \"Circle tile: foot question\": the tab's reader null, the checker's 1 | div.v5-hub > div.v5-bento > button.v5-bt.wide.v5-circle > span.v5-ft",
+   "reading.energy \"Back row: element name\": the tab's reader null, the checker's 1 | div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+   "reading.energy \"Pager: the energy before and the energy after\": the tab's reader null, the checker's 2 | div.scr2 > div.jstage > div.v5-pager > button~13/400",
+   "reading.energy \"Energy tile: scroll strip painting\": the tab's reader null, the checker's 1 | div.scr2 > div.jstage > div.cardstock.ej-tile.ej-tile-energy > div.sec-art.strip.ej-tstrip",
+   "reading.energy \"Energy tile: headline\": the tab's reader null, the checker's 1 | div.jstage > div.cardstock.ej-tile.ej-tile-energy > span.ej-tbody > span.ej-thead",
+   "reading.energy \"Energy tile: nature line\": the tab's reader null, the checker's 1 | div.jstage > div.cardstock.ej-tile.ej-tile-energy > span.ej-tbody > span.ej-tover",
+   "reading.energy \"Energy tile: caption of the mark\": the tab's reader null, the checker's 1 | span.ej-tmarkrow > span.rm.rmB.rm-md > span.rm-cap > b~12/500",
+   "reading.energy \"Function tile: three words\": the tab's reader null, the checker's 3 | div.jstage > div.cardstock.ej-tile.ej-tile-fn > span.ej-twords > i~18/500",
+   "reading.energy \"Function tile: measure name\": the tab's reader null, the checker's 3 | div.cardstock.ej-tile.ej-tile-fn > div.el-metrics.el-measure.ink-rows > div.ink-row > span.ink-lab.el-metric-lab",
+   "reading.energy \"Function tile: level mark\": the tab's reader null, the checker's 3 | div.jstage > div.cardstock.ej-tile.ej-tile-fn > div.el-metrics.el-measure.ink-rows > div.ink-row",
+   "reading.energy \"Function tile: thread and bead\": the tab's reader null, the checker's 1 | div.jstage > div.cardstock.ej-tile.ej-tile-fn > div.el-metrics.el-measure.ink-rows > div.ink-row.style",
+   "reading.energy \"Function tile: the two ends of the thread\": the tab's reader null, the checker's 2 | div.ink-row.style > span.ink-ended > span.ink-ends > span~10/400/uc",
+   "reading.energy \"Function tile: teaser line\": the tab's reader null, the checker's 3 | div.jstage > div.cardstock.ej-tile.ej-tile-fn > span.ej-ttease > span~16/400",
+   "reading.energy \"Function tile: function mark inside the teaser\": the tab's reader null, the checker's 1 | span.ej-ttease > span.fnt-w > span.fnm.fnm-inline > svg",
+   "reading.share \"Circle: plates\": the tab's reader null, the checker's 4 | div.ty-circle > button.ty-cc > span.ty-cp > img~16/400",
+   "reading.share \"Circle: names under the plates\": the tab's reader null, the checker's 3 | div.sn-panel > div.ty-circle > button.ty-cc > span.ty-cn",
+   "reading.sheet \"Raised wheel: Day Master seal at the centre\": the tab's reader 1, the checker's 0 | div.wm-focusbox > div.wm-rise > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
+   "guidance.blueprint.pairings \"No hard bond line\": the tab's reader 3, the checker's 0 | div.dpp.dpp-blueprint > div.paper.dpp-page > div.fit-b > p.paper-p.dpp-note",
+   "guidance.chapters.chapter \"Underneath heading of the chapter\": the tab's reader 0, the checker's 1 | div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec",
+   "guidance.chapters.chapter \"Chapter ground line\": the tab's reader 0, the checker's 1 | div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
+   "guidance.chapters.decade \"Working with it line\": the tab's reader 0, the checker's 3 | div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
+   "guidance.domain.how \"Closing note\": the tab's reader 2, the checker's 0 | div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > p.paper-p.dpp-note",
+   "guidance.domain.locked \"Seats heading\": the tab's reader 1, the checker's 0 | div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b > span.paper-ey.dpp-ownhead",
+   "guidance.domains \"Scroll: domain painting\": the tab's reader null, the checker's 8 | div.jstage > div.dp-scrolls > button.dp-scroll > div.sec-art.scroll",
+   "guidance.domains \"Scroll: domain name\": the tab's reader null, the checker's 8 | div.dp-scrolls > button.dp-scroll > span.dp-scrollfoot > span.dp-scrollname",
+   "guidance.domains \"Scroll: domain mark\": the tab's reader null, the checker's 8 | span.dp-scrollfoot > span.dp-scrollname > span.dp-domring > svg",
+   "guidance.domains \"Scroll: read button\": the tab's reader null, the checker's 8 | div.dp-scrolls > button.dp-scroll > span.dp-scrollfoot > span.dp-scrollgo",
+   "guidance.domains \"Index of the eight domains\": the tab's reader null, the checker's 8 | div.jstage > div.dp-scrollidx > button~16/400 > svg",
+   "guidance.domains \"Next card: headline of Your life chapters\": the tab's reader null, the checker's 1 | div.jstage > button.lf-next > span.lf-ntx > b~18/500",
+   "codex.hub \"Entry title and sign\": the tab's reader null, the checker's 8 | div.el-shell > div.el-frame > span~19/500",
+   "codex.hub \"Entry definition\": the tab's reader null, the checker's 1 | div.el-shell > div.el-frame > div~16/400 > p~15/400",
+   "codex.hub \"Entry explanation\": the tab's reader null, the checker's 2 | div.el-shell > div.el-frame > div~16/400 > p~14/400",
+   "almanac.day.sits.work.land \"Landing map: the reader's age on the gate they live in\": the tab's reader 1, the checker's 0 | div.al-land > div.al-landrow > span.al-landgate.hit > em~9/400",
+   "almanac.month.sits.work.five \"Birth season slots: the elements the season asks for\": the tab's reader 3, the checker's 0 | div.al-card.al-work > div.al-slots > span.al-slot.wash.s-met > svg",
+   "almanac.month.sits.work.land \"Landing map: sign on each line\": the tab's reader 3, the checker's 0 | div.al-land > div.al-landlines > span.al-landsign.soft > svg",
+   "compat.door \"Door headline\": the tab's reader null, the checker's 1 | div.el-frame > main.cmp.cmp-door.has > div.cmp-doorhead > h1~33/500",
+   "compat.door \"Person tile: their Day Master seal\": the tab's reader null, the checker's 1 | div.el-frame > main.cmp.cmp-door.has > div.cmp-tile.cmp-person > img~16/400",
+   "compat.door \"Person tile: eyebrow (their name, their sign, their seat in the circle)\": the tab's reader null, the checker's 1 | main.cmp.cmp-door.has > div.cmp-tile.cmp-person > span.cmp-ptxt > span.cmp-ey",
+   "compat.door \"Person tile: their archetype name\": the tab's reader null, the checker's 1 | main.cmp.cmp-door.has > div.cmp-tile.cmp-person > span.cmp-ptxt > b~24/500",
+   "compat.door \"Person tile: the name of the bond\": the tab's reader null, the checker's 1 | main.cmp.cmp-door.has > div.cmp-tile.cmp-person > span.cmp-ptxt > small~14/400",
+   "compat.door \"Person tile: the pair's number in the ring\": the tab's reader null, the checker's 1 | div.el-frame > main.cmp.cmp-door.has > div.cmp-tile.cmp-person > span.ink-ring",
+   "compat.reveal \"The pair's number in the ring\": the tab's reader null, the checker's 1 | div.el-frame > main.cmp.cmp-cat > div.cmp-pair > span.ink-ring",
+   "compat.reveal \"Them: name\": the tab's reader null, the checker's 2 | main.cmp.cmp-cat > div.cmp-pair > div.cmp-who > span.cmp-lab",
+   "compat.reveal \"Them: Day Master seal\": the tab's reader null, the checker's 2 | main.cmp.cmp-cat > div.cmp-pair > div.cmp-who > img~16/400",
+   "compat.reveal \"Them: archetype name\": the tab's reader null, the checker's 2 | main.cmp.cmp-cat > div.cmp-pair > div.cmp-who > b~20/500",
+   "compat.reveal \"Them: sign in words\": the tab's reader null, the checker's 2 | main.cmp.cmp-cat > div.cmp-pair > div.cmp-who > small~10/400/uc",
+   "compat.reveal \"Bond: the two elements\": the tab's reader null, the checker's 1 | div.el-shell > div.el-frame > main.cmp.cmp-cat > div.cmp-bond",
+   "compat.reveal \"Bond: name\": the tab's reader null, the checker's 1 | div.el-frame > main.cmp.cmp-cat > div.cmp-bond > h1~28/500",
+   "compat.reveal \"Tile \"How you two fit\": painting of the pair\": the tab's reader null, the checker's 1 | div.el-frame > main.cmp.cmp-cat > div.cmp-tile.cmp-tile-fit > span.cmp-thumb",
+   "compat.reveal \"Tile \"How you two fit\": headline of the bond\": the tab's reader null, the checker's 1 | main.cmp.cmp-cat > div.cmp-tile.cmp-tile-fit > span.cmp-tbody > b.cmp-thead",
+   "compat.reveal \"Tile \"How you two fit\": tie mark: how the two Day Masters stand\": the tab's reader null, the checker's 1 | main.cmp.cmp-cat > div.cmp-tile.cmp-tile-fit > span.cmp-tbody > span.rm.rmB.rm-sm",
+   "compat.reveal \"Tile \"How you two fit\": tie mark: the two Day Master seals\": the tab's reader null, the checker's 2 | span.rmB-pair > span.rm-breath > span.rm-sign.you > img~16/400",
+   "compat.reveal \"Tile \"How you two fit\": tie mark: caption (the sign and the sentence)\": the tab's reader null, the checker's 1 | span.cmp-tbody > span.rm.rmB.rm-sm > span.rm-cap > b~12/500",
+   "compat.reveal \"Tile \"How you two measure\": headline\": the tab's reader null, the checker's 1 | div.el-frame > main.cmp.cmp-cat > div.cmp-tile.cmp-tile-meas > b.cmp-thead.sm",
+   "compat.reveal \"Tile \"How you two measure\": level stroke of each of the five measures\": the tab's reader null, the checker's 7 | main.cmp.cmp-cat > div.cmp-tile.cmp-tile-meas > div.cmp-bars.ink-rows > div.ink-row",
+   "compat.reveal \"Tile \"How you two measure\": bead on each of the two threads\": the tab's reader null, the checker's 1 | main.cmp.cmp-cat > div.cmp-tile.cmp-tile-meas > div.cmp-bars.ink-rows > div.ink-row.style.first"
+  ],
+  "byPage": {
+   "firstrun.loading": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "firstrun.step1": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "firstrun.step2": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "firstrun.step3": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "firstrun.step4": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "firstrun.step4a": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "firstrun.step5": {
+    "fields": 2,
+    "walked": 2,
+    "found": 2,
+    "not": []
+   },
+   "firstrun.step7a": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "firstrun.welcome": {
+    "fields": 2,
+    "walked": 2,
+    "found": 2,
+    "not": []
+   },
+   "revelation.naming": {
+    "fields": 10,
+    "walked": 10,
+    "found": 6,
+    "not": [
+     "Element line under the name",
+     "Recognition line",
+     "Five energies: element name",
+     "Foot line: what a Day Master is"
+    ]
+   },
+   "revelation.story.cond": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "revelation.story.energy": {
+    "fields": 13,
+    "walked": 13,
+    "found": 13,
+    "not": []
+   },
+   "revelation.story.model": {
+    "fields": 10,
+    "walked": 10,
+    "found": 10,
+    "not": []
+   },
+   "revelation.story.rx": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "revelation.story.who": {
+    "fields": 10,
+    "walked": 10,
+    "found": 10,
+    "not": []
+   },
+   "reading.catalogue": {
+    "fields": 23,
+    "walked": 23,
+    "found": 18,
+    "not": [
+     "Read count line",
+     "Circle tile: headline",
+     "Circle tile: plates",
+     "Circle tile: names under the plates",
+     "Circle tile: foot question"
+    ]
+   },
+   "reading.daymaster.claims": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "reading.daymaster.edge": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "reading.daymaster.five": {
+    "fields": 14,
+    "walked": 14,
+    "found": 14,
+    "not": []
+   },
+   "reading.daymaster.head": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "reading.daymaster.run": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "reading.daymaster.sign": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "reading.daymaster.type": {
+    "fields": 11,
+    "walked": 11,
+    "found": 10,
+    "not": [
+     "Type line (a Balanced chart)"
+    ]
+   },
+   "reading.dm.condition": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "reading.dm.core": {
+    "fields": 12,
+    "walked": 12,
+    "found": 12,
+    "not": []
+   },
+   "reading.dm.energies": {
+    "fields": 16,
+    "walked": 16,
+    "found": 16,
+    "not": []
+   },
+   "reading.dm.run": {
+    "fields": 17,
+    "walked": 17,
+    "found": 12,
+    "not": [
+     "Codex: how the condition works",
+     "Codex: which element is Body and which is Mind",
+     "Codex: score line",
+     "Codex: test row, passed or not and its points",
+     "Codex: test row, the line"
+    ]
+   },
+   "reading.dm.who": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "reading.energy": {
+    "fields": 24,
+    "walked": 24,
+    "found": 11,
+    "not": [
+     "Back row: element name",
+     "Pager: the energy before and the energy after",
+     "Energy tile: scroll strip painting",
+     "Energy tile: headline",
+     "Energy tile: nature line",
+     "Energy tile: caption of the mark",
+     "Function tile: three words",
+     "Function tile: measure name",
+     "Function tile: level mark",
+     "Function tile: thread and bead",
+     "Function tile: the two ends of the thread",
+     "Function tile: teaser line",
+     "Function tile: function mark inside the teaser"
+    ]
+   },
+   "reading.energy.fn.keywords": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "reading.energy.fn.measures": {
+    "fields": 11,
+    "walked": 11,
+    "found": 11,
+    "not": []
+   },
+   "reading.energy.fn.open": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "reading.energy.fn.remedy": {
+    "fields": 11,
+    "walked": 11,
+    "found": 11,
+    "not": []
+   },
+   "reading.energy.fn.where": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "reading.energy.own.hold": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "reading.energy.own.nature": {
+    "fields": 11,
+    "walked": 11,
+    "found": 11,
+    "not": []
+   },
+   "reading.energy.own.why": {
+    "fields": 11,
+    "walked": 11,
+    "found": 11,
+    "not": []
+   },
+   "reading.share": {
+    "fields": 13,
+    "walked": 13,
+    "found": 11,
+    "not": [
+     "Circle: plates",
+     "Circle: names under the plates"
+    ]
+   },
+   "reading.sheet": {
+    "fields": 24,
+    "walked": 24,
+    "found": 22,
+    "not": [
+     "Raised wheel: role pip of each node",
+     "Raised wheel: function name of each node"
+    ]
+   },
+   "reading.wordsheet": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "guidance.blueprint.open": {
+    "fields": 4,
+    "walked": 4,
+    "found": 4,
+    "not": []
+   },
+   "guidance.blueprint.pairings": {
+    "fields": 10,
+    "walked": 10,
+    "found": 10,
+    "not": []
+   },
+   "guidance.blueprint.runs": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "guidance.blueprint.season": {
+    "fields": 12,
+    "walked": 12,
+    "found": 12,
+    "not": []
+   },
+   "guidance.blueprint.seen": {
+    "fields": 6,
+    "walked": 6,
+    "found": 6,
+    "not": []
+   },
+   "guidance.blueprint.structure": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "guidance.blueprint.unseen": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "guidance.chapters.board": {
+    "fields": 19,
+    "walked": 19,
+    "found": 18,
+    "not": [
+     "Decade line"
+    ]
+   },
+   "guidance.chapters.chapter": {
+    "fields": 19,
+    "walked": 19,
+    "found": 15,
+    "not": [
+     "Underneath heading of the chapter",
+     "Chapter ground line",
+     "Decade line",
+     "Next card: headline of Your stars"
+    ]
+   },
+   "guidance.chapters.close": {
+    "fields": 2,
+    "walked": 2,
+    "found": 2,
+    "not": []
+   },
+   "guidance.chapters.decade": {
+    "fields": 33,
+    "walked": 33,
+    "found": 15,
+    "not": [
+     "Year card: head",
+     "Year card: ink dot",
+     "Year card: new decade line",
+     "Year card: function",
+     "Year card: lift arrows",
+     "Year card: grow or release arrow",
+     "Working with it line",
+     "Years of this decade: year",
+     "Years of this decade: ink dot",
+     "Years of this decade: lift arrows",
+     "Lock line of the years",
+     "Year card: energy line",
+     "Year card: landing line",
+     "Year card: landing label",
+     "Seek: element and function",
+     "Seek: element sign",
+     "Seek: which decade brings it",
+     "Year card: arriving stars"
+    ]
+   },
+   "guidance.chapters.gap": {
+    "fields": 10,
+    "walked": 0,
+    "found": 0,
+    "not": []
+   },
+   "guidance.chapters.open": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "guidance.chapters.sections": {
+    "fields": 17,
+    "walked": 17,
+    "found": 17,
+    "not": []
+   },
+   "guidance.chapters.years": {
+    "fields": 17,
+    "walked": 17,
+    "found": 15,
+    "not": [
+     "This decade favours: lean into and over",
+     "This decade favours: part-of-life mark"
+    ]
+   },
+   "guidance.domain.decade": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "guidance.domain.how": {
+    "fields": 12,
+    "walked": 12,
+    "found": 8,
+    "not": [
+     "Door to Life Chapters",
+     "Seat: name",
+     "Seat: chapter, ages and tense",
+     "Seat: reading"
+    ]
+   },
+   "guidance.domain.locked": {
+    "fields": 10,
+    "walked": 10,
+    "found": 8,
+    "not": [
+     "Life line: your age on the four chapters",
+     "Life line: seat dots, lit for this domain"
+    ]
+   },
+   "guidance.domain.open": {
+    "fields": 13,
+    "walked": 13,
+    "found": 13,
+    "not": []
+   },
+   "guidance.domain.seats": {
+    "fields": 11,
+    "walked": 11,
+    "found": 11,
+    "not": []
+   },
+   "guidance.domain.year": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "guidance.domains": {
+    "fields": 8,
+    "walked": 8,
+    "found": 2,
+    "not": [
+     "Scroll: domain painting",
+     "Scroll: domain name",
+     "Scroll: domain mark",
+     "Scroll: read button",
+     "Index of the eight domains",
+     "Next card: headline of Your life chapters"
+    ]
+   },
+   "guidance.hub": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "guidance.mentor": {
+    "fields": 3,
+    "walked": 3,
+    "found": 1,
+    "not": [
+     "Conversation: your messages",
+     "Mentor context (sent to the model, never drawn) (no selector)"
+    ]
+   },
+   "guidance.stars.close": {
+    "fields": 3,
+    "walked": 3,
+    "found": 3,
+    "not": []
+   },
+   "guidance.stars.guests": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "guidance.stars.open": {
+    "fields": 3,
+    "walked": 3,
+    "found": 3,
+    "not": []
+   },
+   "guidance.stars.years": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "codex.entry": {
+    "fields": 4,
+    "walked": 4,
+    "found": 4,
+    "not": []
+   },
+   "codex.hub": {
+    "fields": 4,
+    "walked": 4,
+    "found": 1,
+    "not": [
+     "Entry title and sign",
+     "Entry definition",
+     "Entry explanation"
+    ]
+   },
+   "almanac.day": {
+    "fields": 11,
+    "walked": 11,
+    "found": 11,
+    "not": []
+   },
+   "almanac.day.cond.behind": {
+    "fields": 1,
+    "walked": 1,
+    "found": 1,
+    "not": []
+   },
+   "almanac.day.cond.measures": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "almanac.day.cond.open": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "almanac.day.cond.why.1": {
+    "fields": 3,
+    "walked": 3,
+    "found": 3,
+    "not": []
+   },
+   "almanac.day.cond.why.2": {
+    "fields": 2,
+    "walked": 2,
+    "found": 2,
+    "not": []
+   },
+   "almanac.day.sits.behind": {
+    "fields": 2,
+    "walked": 2,
+    "found": 2,
+    "not": []
+   },
+   "almanac.day.sits.lands": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "almanac.day.sits.open": {
+    "fields": 9,
+    "walked": 9,
+    "found": 8,
+    "not": [
+     "Void day line"
+    ]
+   },
+   "almanac.day.sits.week": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "almanac.day.sits.work.energy": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "almanac.day.sits.work.five": {
+    "fields": 4,
+    "walked": 4,
+    "found": 4,
+    "not": []
+   },
+   "almanac.day.sits.work.land": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "almanac.hub": {
+    "fields": 18,
+    "walked": 18,
+    "found": 18,
+    "not": []
+   },
+   "almanac.month": {
+    "fields": 13,
+    "walked": 13,
+    "found": 13,
+    "not": []
+   },
+   "almanac.month.lands.domains": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "almanac.month.lands.open": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "almanac.month.sits.behind": {
+    "fields": 6,
+    "walked": 6,
+    "found": 6,
+    "not": []
+   },
+   "almanac.month.sits.open": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "almanac.month.sits.work.energy": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "almanac.month.sits.work.five": {
+    "fields": 6,
+    "walked": 6,
+    "found": 6,
+    "not": []
+   },
+   "almanac.month.sits.work.land": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "almanac.year": {
+    "fields": 16,
+    "walked": 16,
+    "found": 16,
+    "not": []
+   },
+   "almanac.year.energy.close": {
+    "fields": 4,
+    "walked": 4,
+    "found": 3,
+    "not": [
+     "Next row: headline of the zodiac reading"
+    ]
+   },
+   "almanac.year.energy.open": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "almanac.year.energy.portrait": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "almanac.year.energy.reactions": {
+    "fields": 6,
+    "walked": 6,
+    "found": 6,
+    "not": []
+   },
+   "almanac.year.energy.signs": {
+    "fields": 13,
+    "walked": 13,
+    "found": 13,
+    "not": []
+   },
+   "almanac.year.measures.domain": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "almanac.year.measures.open": {
+    "fields": 12,
+    "walked": 12,
+    "found": 12,
+    "not": []
+   },
+   "almanac.year.zodiac.animal": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "almanac.year.zodiac.months": {
+    "fields": 10,
+    "walked": 10,
+    "found": 10,
+    "not": []
+   },
+   "almanac.year.zodiac.open": {
+    "fields": 7,
+    "walked": 7,
+    "found": 7,
+    "not": []
+   },
+   "almanac.year.zodiac.stars": {
+    "fields": 6,
+    "walked": 6,
+    "found": 6,
+    "not": []
+   },
+   "almanac.year.zodiac.meetings": {
+    "fields": 4,
+    "walked": 0,
+    "found": 0,
+    "not": []
+   },
+   "almanac.year.zodiac.turns": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "compat.add.current": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "compat.add.date": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "compat.add.gender": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "compat.add.hour": {
+    "fields": 10,
+    "walked": 10,
+    "found": 9,
+    "not": [
+     "Their seat: birth hour"
+    ]
+   },
+   "compat.add.hourwindow": {
+    "fields": 9,
+    "walked": 9,
+    "found": 8,
+    "not": [
+     "Their seat: birth hour"
+    ]
+   },
+   "compat.add.name": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "compat.door": {
+    "fields": 9,
+    "walked": 9,
+    "found": 3,
+    "not": [
+     "Door headline",
+     "Person tile: their Day Master seal",
+     "Person tile: eyebrow (their name, their sign, their seat in the circle)",
+     "Person tile: their archetype name",
+     "Person tile: the name of the bond",
+     "Person tile: the pair's number in the ring"
+    ]
+   },
+   "compat.fit.open": {
+    "fields": 9,
+    "walked": 9,
+    "found": 9,
+    "not": []
+   },
+   "compat.fit.reading": {
+    "fields": 5,
+    "walked": 5,
+    "found": 5,
+    "not": []
+   },
+   "compat.meas.behind": {
+    "fields": 5,
+    "walked": 5,
+    "found": 3,
+    "not": [
+     "Eyebrow of the facts: the two Day Master stems",
+     "Facts each measure was read from"
+    ]
+   },
+   "compat.meas.measure": {
+    "fields": 8,
+    "walked": 8,
+    "found": 8,
+    "not": []
+   },
+   "compat.meas.open": {
+    "fields": 6,
+    "walked": 6,
+    "found": 6,
+    "not": []
+   },
+   "compat.reveal": {
+    "fields": 18,
+    "walked": 18,
+    "found": 3,
+    "not": [
+     "The pair's number in the ring",
+     "Them: name",
+     "Them: Day Master seal",
+     "Them: archetype name",
+     "Them: sign in words",
+     "Bond: the two elements",
+     "Bond: name",
+     "Tile \"How you two fit\": painting of the pair",
+     "Tile \"How you two fit\": headline of the bond",
+     "Tile \"How you two fit\": tie mark: how the two Day Masters stand",
+     "Tile \"How you two fit\": tie mark: the two Day Master seals",
+     "Tile \"How you two fit\": tie mark: caption (the sign and the sentence)",
+     "Tile \"How you two measure\": headline",
+     "Tile \"How you two measure\": level stroke of each of the five measures",
+     "Tile \"How you two measure\": bead on each of the two threads"
+    ]
+   },
+   "profile": {
+    "fields": 5,
+    "walked": 5,
+    "found": 4,
+    "not": [
+     "Signed in line: the account email (no selector)"
+    ]
+   },
+   "profile.auth": {
+    "fields": 1,
+    "walked": 1,
+    "found": 0,
+    "not": [
+     "Email in the confirm and reset lines (no selector)"
+    ]
+   },
+   "profile.chart": {
+    "fields": 11,
+    "walked": 11,
+    "found": 10,
+    "not": [
+     "Hour chip"
+    ]
+   },
+   "profile.hour.question": {
+    "fields": 2,
+    "walked": 2,
+    "found": 2,
+    "not": []
+   },
+   "profile.hour.result": {
+    "fields": 6,
+    "walked": 6,
+    "found": 6,
+    "not": []
+   },
+   "upgrade.ceremony": {
+    "fields": 2,
+    "walked": 0,
+    "found": 0,
+    "not": []
+   },
+   "upgrade.sheet": {
+    "fields": 2,
+    "walked": 2,
+    "found": 1,
+    "not": [
+     "Resume card: the account email"
+    ]
+   },
+   "upgrade.welcome": {
+    "fields": 3,
+    "walked": 3,
+    "found": 3,
+    "not": []
+   }
+  }
+ },
+ "coverage": {
+  "shown_and_equal": {
+   "fields": 975,
+   "bindings": 1508,
+   "to_write": 47,
+   "per_year_sign": 12,
+   "no_axis": 222,
+   "flagged": 790,
+   "locked": 55,
+   "all_shown": 8,
+   "singleton": 237
+  },
+  "source": {
+   "fields": 1045,
+   "bindings": 1606,
+   "to_write": 47,
+   "per_year_sign": 12,
+   "no_axis": 235,
+   "flagged": 843,
+   "locked": 57,
+   "all_shown": 9,
+   "singleton": 239
+  }
+ },
+ "early": {
+  "changes": 687,
+  "still_old_at_the_early_read": 58,
+  "early_read_ms": [
+   254,
+   412
+  ]
+ },
+ "selByPage": {
+  "firstrun.loading": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step1": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step2": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step3": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step4": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step4a": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.step5": {
+   "fields": 2,
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "firstrun.step7a": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "firstrun.welcome": {
+   "fields": 2,
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "revelation.naming": {
+   "fields": 10,
+   "walked": 10,
+   "found": 6,
+   "not_found": [
+    "Element line under the name",
+    "Recognition line",
+    "Five energies: element name",
+    "Foot line: what a Day Master is"
+   ]
+  },
+  "revelation.story.cond": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "revelation.story.energy": {
+   "fields": 13,
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "revelation.story.model": {
+   "fields": 10,
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "revelation.story.rx": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "revelation.story.who": {
+   "fields": 10,
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "reading.catalogue": {
+   "fields": 23,
+   "walked": 23,
+   "found": 18,
+   "not_found": [
+    "Read count line",
+    "Circle tile: headline",
+    "Circle tile: plates",
+    "Circle tile: names under the plates",
+    "Circle tile: foot question"
+   ]
+  },
+  "reading.daymaster.claims": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "reading.daymaster.edge": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "reading.daymaster.five": {
+   "fields": 14,
+   "walked": 14,
+   "found": 14,
+   "not_found": []
+  },
+  "reading.daymaster.head": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "reading.daymaster.run": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "reading.daymaster.sign": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "reading.daymaster.type": {
+   "fields": 11,
+   "walked": 11,
+   "found": 10,
+   "not_found": [
+    "Type line (a Balanced chart)"
+   ]
+  },
+  "reading.dm.condition": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.dm.core": {
+   "fields": 12,
+   "walked": 12,
+   "found": 12,
+   "not_found": []
+  },
+  "reading.dm.energies": {
+   "fields": 16,
+   "walked": 16,
+   "found": 16,
+   "not_found": []
+  },
+  "reading.dm.run": {
+   "fields": 17,
+   "walked": 17,
+   "found": 12,
+   "not_found": [
+    "Codex: how the condition works",
+    "Codex: which element is Body and which is Mind",
+    "Codex: score line",
+    "Codex: test row, passed or not and its points",
+    "Codex: test row, the line"
+   ]
+  },
+  "reading.dm.who": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy": {
+   "fields": 24,
+   "walked": 24,
+   "found": 11,
+   "not_found": [
+    "Back row: element name",
+    "Pager: the energy before and the energy after",
+    "Energy tile: scroll strip painting",
+    "Energy tile: headline",
+    "Energy tile: nature line",
+    "Energy tile: caption of the mark",
+    "Function tile: three words",
+    "Function tile: measure name",
+    "Function tile: level mark",
+    "Function tile: thread and bead",
+    "Function tile: the two ends of the thread",
+    "Function tile: teaser line",
+    "Function tile: function mark inside the teaser"
+   ]
+  },
+  "reading.energy.fn.keywords": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "reading.energy.fn.measures": {
+   "fields": 11,
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.energy.fn.open": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy.fn.remedy": {
+   "fields": 11,
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.energy.fn.where": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy.own.hold": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "reading.energy.own.nature": {
+   "fields": 11,
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.energy.own.why": {
+   "fields": 11,
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "reading.share": {
+   "fields": 13,
+   "walked": 13,
+   "found": 11,
+   "not_found": [
+    "Circle: plates",
+    "Circle: names under the plates"
+   ]
+  },
+  "reading.sheet": {
+   "fields": 24,
+   "walked": 24,
+   "found": 22,
+   "not_found": [
+    "Raised wheel: role pip of each node",
+    "Raised wheel: function name of each node"
+   ]
+  },
+  "reading.wordsheet": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "guidance.blueprint.open": {
+   "fields": 4,
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
+  "guidance.blueprint.pairings": {
+   "fields": 10,
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "guidance.blueprint.runs": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "guidance.blueprint.season": {
+   "fields": 12,
+   "walked": 12,
+   "found": 12,
+   "not_found": []
+  },
+  "guidance.blueprint.seen": {
+   "fields": 6,
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "guidance.blueprint.structure": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "guidance.blueprint.unseen": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "guidance.chapters.board": {
+   "fields": 19,
+   "walked": 19,
+   "found": 18,
+   "not_found": [
+    "Decade line"
+   ]
+  },
+  "guidance.chapters.chapter": {
+   "fields": 19,
+   "walked": 19,
+   "found": 15,
+   "not_found": [
+    "Underneath heading of the chapter",
+    "Chapter ground line",
+    "Decade line",
+    "Next card: headline of Your stars"
+   ]
+  },
+  "guidance.chapters.close": {
+   "fields": 2,
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "guidance.chapters.decade": {
+   "fields": 33,
+   "walked": 33,
+   "found": 15,
+   "not_found": [
+    "Year card: head",
+    "Year card: ink dot",
+    "Year card: new decade line",
+    "Year card: function",
+    "Year card: lift arrows",
+    "Year card: grow or release arrow",
+    "Working with it line",
+    "Years of this decade: year",
+    "Years of this decade: ink dot",
+    "Years of this decade: lift arrows",
+    "Lock line of the years",
+    "Year card: energy line",
+    "Year card: landing line",
+    "Year card: landing label",
+    "Seek: element and function",
+    "Seek: element sign",
+    "Seek: which decade brings it",
+    "Year card: arriving stars"
+   ]
+  },
+  "guidance.chapters.gap": {
+   "fields": 10,
+   "walked": 0,
+   "found": 0,
+   "not_found": []
+  },
+  "guidance.chapters.open": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "guidance.chapters.sections": {
+   "fields": 17,
+   "walked": 17,
+   "found": 17,
+   "not_found": []
+  },
+  "guidance.chapters.years": {
+   "fields": 17,
+   "walked": 17,
+   "found": 15,
+   "not_found": [
+    "This decade favours: lean into and over",
+    "This decade favours: part-of-life mark"
+   ]
+  },
+  "guidance.domain.decade": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "guidance.domain.how": {
+   "fields": 12,
+   "walked": 12,
+   "found": 8,
+   "not_found": [
+    "Door to Life Chapters",
+    "Seat: name",
+    "Seat: chapter, ages and tense",
+    "Seat: reading"
+   ]
+  },
+  "guidance.domain.locked": {
+   "fields": 10,
+   "walked": 10,
+   "found": 8,
+   "not_found": [
+    "Life line: your age on the four chapters",
+    "Life line: seat dots, lit for this domain"
+   ]
+  },
+  "guidance.domain.open": {
+   "fields": 13,
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "guidance.domain.seats": {
+   "fields": 11,
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "guidance.domain.year": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "guidance.domains": {
+   "fields": 8,
+   "walked": 8,
+   "found": 2,
+   "not_found": [
+    "Scroll: domain painting",
+    "Scroll: domain name",
+    "Scroll: domain mark",
+    "Scroll: read button",
+    "Index of the eight domains",
+    "Next card: headline of Your life chapters"
+   ]
+  },
+  "guidance.hub": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "guidance.mentor": {
+   "fields": 3,
+   "walked": 3,
+   "found": 1,
+   "not_found": [
+    "Conversation: your messages",
+    "Mentor context (sent to the model, never drawn) (no selector)"
+   ]
+  },
+  "guidance.stars.close": {
+   "fields": 3,
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  },
+  "guidance.stars.guests": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "guidance.stars.open": {
+   "fields": 3,
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  },
+  "guidance.stars.years": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "codex.entry": {
+   "fields": 4,
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
+  "codex.hub": {
+   "fields": 4,
+   "walked": 4,
+   "found": 1,
+   "not_found": [
+    "Entry title and sign",
+    "Entry definition",
+    "Entry explanation"
+   ]
+  },
+  "almanac.day": {
+   "fields": 11,
+   "walked": 11,
+   "found": 11,
+   "not_found": []
+  },
+  "almanac.day.cond.behind": {
+   "fields": 1,
+   "walked": 1,
+   "found": 1,
+   "not_found": []
+  },
+  "almanac.day.cond.measures": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.day.cond.open": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "almanac.day.cond.why.1": {
+   "fields": 3,
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  },
+  "almanac.day.cond.why.2": {
+   "fields": 2,
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "almanac.day.sits.behind": {
+   "fields": 2,
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "almanac.day.sits.lands": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.day.sits.open": {
+   "fields": 9,
+   "walked": 9,
+   "found": 8,
+   "not_found": [
+    "Void day line"
+   ]
+  },
+  "almanac.day.sits.week": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.day.sits.work.energy": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.day.sits.work.five": {
+   "fields": 4,
+   "walked": 4,
+   "found": 4,
+   "not_found": []
+  },
+  "almanac.day.sits.work.land": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.hub": {
+   "fields": 18,
+   "walked": 18,
+   "found": 18,
+   "not_found": []
+  },
+  "almanac.month": {
+   "fields": 13,
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "almanac.month.lands.domains": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.month.lands.open": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.month.sits.behind": {
+   "fields": 6,
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.month.sits.open": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.month.sits.work.energy": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.month.sits.work.five": {
+   "fields": 6,
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.month.sits.work.land": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.year": {
+   "fields": 16,
+   "walked": 16,
+   "found": 16,
+   "not_found": []
+  },
+  "almanac.year.energy.close": {
+   "fields": 4,
+   "walked": 4,
+   "found": 3,
+   "not_found": [
+    "Next row: headline of the zodiac reading"
+   ]
+  },
+  "almanac.year.energy.open": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.year.energy.portrait": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "almanac.year.energy.reactions": {
+   "fields": 6,
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.year.energy.signs": {
+   "fields": 13,
+   "walked": 13,
+   "found": 13,
+   "not_found": []
+  },
+  "almanac.year.measures.domain": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "almanac.year.measures.open": {
+   "fields": 12,
+   "walked": 12,
+   "found": 12,
+   "not_found": []
+  },
+  "almanac.year.zodiac.animal": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "almanac.year.zodiac.months": {
+   "fields": 10,
+   "walked": 10,
+   "found": 10,
+   "not_found": []
+  },
+  "almanac.year.zodiac.open": {
+   "fields": 7,
+   "walked": 7,
+   "found": 7,
+   "not_found": []
+  },
+  "almanac.year.zodiac.stars": {
+   "fields": 6,
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "almanac.year.zodiac.meetings": {
+   "fields": 4,
+   "walked": 0,
+   "found": 0,
+   "not_found": []
+  },
+  "almanac.year.zodiac.turns": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.add.current": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "compat.add.date": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.add.gender": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "compat.add.hour": {
+   "fields": 10,
+   "walked": 10,
+   "found": 9,
+   "not_found": [
+    "Their seat: birth hour"
+   ]
+  },
+  "compat.add.hourwindow": {
+   "fields": 9,
+   "walked": 9,
+   "found": 8,
+   "not_found": [
+    "Their seat: birth hour"
+   ]
+  },
+  "compat.add.name": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.door": {
+   "fields": 9,
+   "walked": 9,
+   "found": 3,
+   "not_found": [
+    "Door headline",
+    "Person tile: their Day Master seal",
+    "Person tile: eyebrow (their name, their sign, their seat in the circle)",
+    "Person tile: their archetype name",
+    "Person tile: the name of the bond",
+    "Person tile: the pair's number in the ring"
+   ]
+  },
+  "compat.fit.open": {
+   "fields": 9,
+   "walked": 9,
+   "found": 9,
+   "not_found": []
+  },
+  "compat.fit.reading": {
+   "fields": 5,
+   "walked": 5,
+   "found": 5,
+   "not_found": []
+  },
+  "compat.meas.behind": {
+   "fields": 5,
+   "walked": 5,
+   "found": 3,
+   "not_found": [
+    "Eyebrow of the facts: the two Day Master stems",
+    "Facts each measure was read from"
+   ]
+  },
+  "compat.meas.measure": {
+   "fields": 8,
+   "walked": 8,
+   "found": 8,
+   "not_found": []
+  },
+  "compat.meas.open": {
+   "fields": 6,
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "compat.reveal": {
+   "fields": 18,
+   "walked": 18,
+   "found": 3,
+   "not_found": [
+    "The pair's number in the ring",
+    "Them: name",
+    "Them: Day Master seal",
+    "Them: archetype name",
+    "Them: sign in words",
+    "Bond: the two elements",
+    "Bond: name",
+    "Tile \"How you two fit\": painting of the pair",
+    "Tile \"How you two fit\": headline of the bond",
+    "Tile \"How you two fit\": tie mark: how the two Day Masters stand",
+    "Tile \"How you two fit\": tie mark: the two Day Master seals",
+    "Tile \"How you two fit\": tie mark: caption (the sign and the sentence)",
+    "Tile \"How you two measure\": headline",
+    "Tile \"How you two measure\": level stroke of each of the five measures",
+    "Tile \"How you two measure\": bead on each of the two threads"
+   ]
+  },
+  "profile": {
+   "fields": 5,
+   "walked": 5,
+   "found": 4,
+   "not_found": [
+    "Signed in line: the account email (no selector)"
+   ]
+  },
+  "profile.auth": {
+   "fields": 1,
+   "walked": 1,
+   "found": 0,
+   "not_found": [
+    "Email in the confirm and reset lines (no selector)"
+   ]
+  },
+  "profile.chart": {
+   "fields": 11,
+   "walked": 11,
+   "found": 10,
+   "not_found": [
+    "Hour chip"
+   ]
+  },
+  "profile.hour.question": {
+   "fields": 2,
+   "walked": 2,
+   "found": 2,
+   "not_found": []
+  },
+  "profile.hour.result": {
+   "fields": 6,
+   "walked": 6,
+   "found": 6,
+   "not_found": []
+  },
+  "upgrade.ceremony": {
+   "fields": 2,
+   "walked": 0,
+   "found": 0,
+   "not_found": []
+  },
+  "upgrade.sheet": {
+   "fields": 2,
+   "walked": 2,
+   "found": 1,
+   "not_found": [
+    "Resume card: the account email"
+   ]
+  },
+  "upgrade.welcome": {
+   "fields": 3,
+   "walked": 3,
+   "found": 3,
+   "not_found": []
+  }
+ }
+}

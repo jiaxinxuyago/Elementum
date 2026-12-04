@@ -1,0 +1,182 @@
+[
+ {
+  "label": "day sits",
+  "card": 1,
+  "prog": "1 of 2 · 1 min",
+  "tab": [
+   "almanac.day.sits.open"
+  ],
+  "hook": [
+   "almanac.day.sits.open"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-flow adb-page al-advice al-back al-brush al-l al-lift al-meterl al-t al-use al-use-t",
+  "text": "Day · How it sits with you · 1 of 2 · 1 min · Friday 4 Dec · a Water day · How · today · sits with you · weighs · Weighs on you · lifts · Friction at work comes"
+ },
+ {
+  "label": "day sits",
+  "card": 2,
+  "prog": "2 of 2 · 1 min",
+  "tab": [
+   "almanac.day.sits.behind"
+  ],
+  "hook": [
+   "almanac.day.sits.behind"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-page al-back al-behind al-card al-door al-doorgo al-doorseal al-doortxt al-l al-lock al-t",
+  "text": "Day · How it sits with you · 2 of 2 · 1 min · The two parts of your life today touches most, and your week, open with Seeker. · Open with · Seeker · Behind this"
+ },
+ {
+  "label": "day cond",
+  "card": 1,
+  "prog": "1 of 4 · 1 min",
+  "tab": [
+   "almanac.day.cond.open"
+  ],
+  "hook": [
+   "almanac.day.cond.open"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-bars adb-mic adb-page al-back",
+  "text": "Day · Your condition · 1 of 4 · 1 min · Friday 4 Dec · a Water day · Your condition · today · Intimacy runs highest, Drive lowest · Drive · Mood · Stamina · Int"
+ },
+ {
+  "label": "day cond",
+  "card": 2,
+  "prog": "2 of 4 · 1 min",
+  "tab": [
+   "almanac.day.cond.measures"
+  ],
+  "hook": [
+   "almanac.day.cond.measures"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-m adb-mhead adb-page adb-with al-back",
+  "text": "Day · Your condition · 2 of 4 · 1 min · Drive · 3 of 5 · Bit by bit you spend your energy on chatter and small chores today. · Mood · 3 of 5 · Stamina · 3 of 5 "
+ },
+ {
+  "label": "day cond",
+  "card": 3,
+  "prog": "3 of 4 · 1 min",
+  "tab": [
+   "almanac.day.cond.measures"
+  ],
+  "hook": [
+   "almanac.day.cond.measures"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-m adb-mhead adb-page adb-with al-back al-card al-lock al-t",
+  "text": "Day · Your condition · 3 of 4 · 1 min · Instinct vs Intellect · Between the two · Instinct · Intellect · A line for this measure, with Seeker · What each measur"
+ },
+ {
+  "label": "day cond",
+  "card": 4,
+  "prog": "4 of 4 · 1 min",
+  "tab": [
+   "almanac.day.cond.behind"
+  ],
+  "hook": [
+   "almanac.day.cond.behind"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-page al-back al-behind al-door al-doorgo al-doorseal al-doortxt al-l",
+  "text": "Day · Your condition · 4 of 4 · 1 min · Behind these measures · 解 · How each measure was read from your chart · The seats, the gods and the stars behind the fiv"
+ },
+ {
+  "label": "month sits",
+  "card": 1,
+  "prog": "1 of 2 · 1 min",
+  "tab": [
+   "almanac.month.sits.open"
+  ],
+  "hook": [
+   "almanac.month.sits.open"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-page al-advice al-back al-brush al-l al-lift al-meterl al-t al-use al-use-t amb-art",
+  "text": "Month · How it sits with you · 1 of 2 · 1 min · 7 Nov to 6 Dec · an Earth month · How this month sits with you · weighs · Even · lifts · Advice · Use your Mind "
+ },
+ {
+  "label": "month sits",
+  "card": 2,
+  "prog": "2 of 2 · 1 min",
+  "tab": [
+   "almanac.month.sits.behind"
+  ],
+  "hook": [
+   "almanac.month.sits.behind"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-page al-back al-behind al-card al-door al-doorgo al-doorseal al-doortxt al-l al-lock al-t",
+  "text": "Month · How it sits with you · 2 of 2 · 1 min · What this month brings you, and the parts of your life it touches most, open with Seeker. · Open with · Seeker ·"
+ },
+ {
+  "label": "month lands",
+  "card": 1,
+  "prog": "1 of 2 · 1 min",
+  "tab": [
+   "almanac.month.lands.open"
+  ],
+  "hook": [
+   "almanac.month.lands.open"
+  ],
+  "orphan": null,
+  "continued": false,
+  "lock": false,
+  "says": "",
+  "classes": "adb-page al-back amb-bar amb-barlab amb-bars",
+  "text": "Month · Where it lands · 1 of 2 · 1 min · 7 Nov to 6 Dec · an Earth month · Where this month lands in your life · Career and Family carry the most weight · Care"
+ },
+ {
+  "label": "month lands",
+  "card": 2,
+  "prog": "2 of 2 · 1 min",
+  "tab": [
+   "almanac.month.lands.open"
+  ],
+  "hook": [
+   "almanac.month.lands.open"
+  ],
+  "orphan": [
+   "almanac.month.lands.domains",
+   "almanac.month.lands.open"
+  ],
+  "continued": true,
+  "lock": true,
+  "hook_rows": [
+   "Reader progress (page k of n, minutes) on 1"
+  ],
+  "tab_rows": [
+   "Reader progress (page k of n, minutes)"
+  ],
+  "notice": null,
+  "says": "",
+  "classes": "adb-page al-back al-card al-lock al-t",
+  "text": "Month · Where it lands · 2 of 2 · 1 min · What the month asks of each part it touches opens with Seeker. · Open with · Seeker · The end of this section"
+ }
+]
