@@ -1,0 +1,11 @@
+import { launch, session, sleep, GOLD } from './lib.mjs';
+const base = process.argv[2]; const b = await launch();
+const P = await session(b, base, { tier: 'advisor' }); await P.hash('app-reading', 2500);
+console.log(await P.page.evaluate(() => [...document.querySelectorAll('button, [role="button"]')].filter((e) => e.offsetParent && /Blueprint|Chapters/i.test(e.textContent)).map((e) => e.tagName + '.' + e.className + ' :: ' + e.textContent.trim().slice(0, 80))));
+console.log('seek pills', await P.page.evaluate(() => [...document.querySelectorAll('.role-pill')].map((e) => e.textContent + ' @' + (e.closest('.jscreen')?.dataset.screen || '?') + ' vis ' + !!e.offsetParent)));
+const ok = await P.clickText(/Blueprint/i, 'button, [role="button"]'); await sleep(1800);
+console.log('clicked', ok, await P.page.evaluate(() => ({ scr: document.querySelector('.jscreen.active')?.dataset.screen, se: [...document.querySelectorAll('.dp-seekease, .bpf-se')].map((e) => e.className + ':' + e.textContent + ' vis ' + !!e.offsetParent) })));
+await P.hash('app-pillars'); await P.clickText(/Life Chapters/, 'button'); await sleep(1800);
+console.log('chapters', await P.page.evaluate(() => ({ h: location.hash, scr: document.querySelector('.jscreen.active')?.dataset.screen, seek: [...document.querySelectorAll('.lc-seek')].map((e) => e.textContent.slice(0, 60) + ' vis ' + !!e.offsetParent) })));
+console.log(P.errs);
+await b.close();

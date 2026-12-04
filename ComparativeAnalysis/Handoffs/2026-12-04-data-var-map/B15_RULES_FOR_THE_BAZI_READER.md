@@ -26,7 +26,7 @@ Nine readings sit under the twelve measures. S1 to S4 are already in use across 
 
 S1. The chart. Four pillars by true solar time (真太阳时), the month from its 节, the year from 立春. A birth hour that is not known leaves the Hour pillar out of every rule.
 
-S2. The share of each element (五行). Seat weights: 年干 0.05, 年支 0.05, 月干 0.15, 月支 0.40, 日支 0.20, 时干 0.10, 时支 0.05. The Day stem (日主) itself is not counted. A stem counts its weight times 1.30 when it is rooted (通根) in the branch of its own pillar, 1.15 when rooted in another branch, 0.85 with no root, and times a season factor from 0.6 to 1.3 set by the month branch. A branch's weight is split over its hidden stems (藏干): 0.6, 0.3 and 0.1 for 本气, 中气 and 余气. 子, 卯 and 酉 hold one stem at 1.0. 午 and 亥 hold two at 0.7 and 0.3. A combination (合) moves weight only when it truly transforms (合化): the two sit in neighbouring pillars, the month branch commands the new element, and no clash breaks the month branch. The five scores are shown as percents that add to 100.
+S2. The share of each element (五行). Seat weights: 年干 0.05, 年支 0.05, 月干 0.15, 月支 0.40, 日支 0.20, 时干 0.10, 时支 0.05. The Day stem (日主) itself is not counted. A stem counts its weight times 1.30 when it is rooted (通根) in the branch of its own pillar, 1.15 when rooted in another branch, 0.85 with no root, and times a season factor from 0.6 to 1.3 set by the month branch. A branch's weight is split over its hidden stems (藏干): 0.6, 0.3 and 0.1 for 本气, 中气 and 余气. 子, 卯 and 酉 hold one stem at 1.0. 午 and 亥 hold two at 0.7 and 0.3. A combination (合) moves weight only when it truly transforms (合化): the two sit in neighbouring pillars, the month branch commands the new element, and no clash breaks the month branch. A full 三合 of three branches needs only the last of these. The five scores are shown as percents that add to 100.
 
 S3. Strength (旺衰). Three tests. 得令, 4 points: the 本气 of the month branch is the Day Master's element or the element that feeds it. 得地, 2 points: a branch hides the Day Master's element and is not clashed (冲) by a heavier seat. 得势, 1 point: among the Year, Month and Hour stems, 比劫 and 印 outnumber the rest. 7 points is very strong, 5 or 6 strong, 3 or 4 balanced, 1 or 2 weak, 0 very weak. The app names three conditions: Overfueled (身强, 5 points or more), Balanced (中和, 3 or 4) and Underfueled (身弱, 2 or fewer). A chart of 3 or 4 points stays Balanced only when no element other than the Day Master's own holds 40 percent or more. With such an element it reads Overfueled when that element is 印, and Underfueled otherwise.
 
@@ -131,7 +131,7 @@ Each is worked out for one person and one day, from the day's pillar (流日) ag
 
 - On screen: "Instinct vs Intellect", a thread with five places between the two ends. Places 1 and 2 read "Leans Instinct", place 3 "Between the two", places 4 and 5 "Leans Intellect".
 - It claims to tell the person whether they act on quick instinct or on measured thought on this day.
-- Rule: the ten gods are split into two sides. Measured, +1: 正印, 食神, 正官, 正财, 比肩. Quick, -1: 偏印, 伤官, 七杀, 偏财, 劫财. The sum is the side of the day's god times 1.0, plus the side of the hidden stems of the day's branch (their average by the weights of S2) times 0.8, plus the lean of the person's own chart times 0.4, plus 0.5 when the day's branch is 文昌. The lean is the average side over the natal Year, Month and Hour stems (weight 1 each) and every hidden stem of the four branches (by the weights of S2).
+- Rule: the ten gods are split into two sides. Measured, +1: 正印, 食神, 正官, 正财, 比肩. Quick, -1: 偏印, 伤官, 七杀, 偏财, 劫财. The sum is the side of the day's god times 1.0, plus the side of the hidden stems of the day's branch (their average by the weights of S2) times 0.8, plus the lean of the person's own chart times 0.4, plus 0.5 when the day's branch is 文昌. The lean is the average side over the natal Year, Month and Hour stems (weight 1 each) and every hidden stem of the four branches (by the weights of S2). The Day stem is not counted.
 - Places: 1 at -1.2 or below, 2 at -0.4 or below, 3 between -0.4 and 0.4, 4 below 1.2, 5 from 1.2. Spread: 22, 15, 28, 13, 23 percent.
 - Example: 食神 is measured, +1.0. The hidden 癸 is 伤官, quick, -1 times 0.8 is -0.8. The natal lean is +1.0 over a weight of 7, which is 0.14, times 0.4 is 0.06. No 文昌. Sum 0.26. Place 3, "Between the two".
 - 5a. Is the split of the ten gods into 正 and 偏 a sound base for measured against quick? 食神 and 比肩 are placed with the 正 gods, 伤官 and 劫财 with the 偏 gods.
@@ -176,7 +176,7 @@ The facts of the example pair, A with B: 庚 and 丙, Fire checks Metal, so thei
 - Levels: 2 from 0.5, 3 from 1.5, 4 from 3, 5 from 4. Spread: 9, 9, 48, 17, 16 percent.
 - Example: 1.5. The Day branches 寅 and 申 are 冲 and 刑, -3. No 五合. Mutual 38, under 45. Sum -1.5. Level 1.
 - 8a. Is the pair of Day branches the right place to read trust between two people?
-- 8b. With no relation between the two Day branches the measure reads level 3, which is close to half of all pairs. 冲 alone gives level 1. 刑 or 害 alone gives level 2. Which is arbitrary?
+- 8b. With no relation between the two Day branches and no 五合 of the Day stems the measure reads level 3, which is close to half of all pairs. 冲 alone gives level 1. 刑 or 害 alone gives level 2. Which is arbitrary?
 - 8c. What would you change?
 
 ### 9. Growth
@@ -205,7 +205,7 @@ The facts of the example pair, A with B: 庚 and 丙, Fire checks Metal, so thei
 
 - On screen: "Who gives", a thread from "You" to "Them" with five places.
 - It claims to tell the two whose chart carries more of what the other needs.
-- Rule: take the supply you carry for them, less the supply they carry for you, in percent points. 20 or more is place 1, clearly You. 8 or more is place 2. Between -8 and 8 is place 3, even. Down to -20 is place 4. Below that is place 5, clearly Them.
+- Rule: take the supply you carry for them, less the supply they carry for you, in percent points. 20 or more is place 1, clearly You. 8 or more is place 2. Between -8 and 8 is place 3, even. -8 or below is place 4. -20 or below is place 5, clearly Them.
 - Spread: 27, 14, 20, 13, 27 percent.
 - Example: 39 less 37 is 2. Place 3, even.
 - 11a. Is the one who carries the other's 喜用 soundly read as the one who gives?
@@ -216,7 +216,7 @@ The facts of the example pair, A with B: 庚 and 丙, Fire checks Metal, so thei
 
 - On screen: "Who leads", a thread from "You" to "Them" with five places.
 - It claims to tell the two who sets the direction between them.
-- Rule: the sum is +14 when your Day Master element checks theirs and -14 when theirs checks yours. Plus half the gap in fuel, yours less theirs, where fuel is the percent share of the Day Master's own element and of the element that feeds it (比劫 and 印 together, by S2). Plus 3 when you are yang and they are yin, minus 3 the other way. 15 or more is place 1, clearly You. 6 or more is place 2. Between -6 and 6 is place 3, even. Down to -15 is place 4. Below that is place 5, clearly Them.
+- Rule: the sum is +14 when your Day Master element checks theirs and -14 when theirs checks yours. Plus half the gap in fuel, yours less theirs, where fuel is the percent share of the Day Master's own element and of the element that feeds it (比劫 and 印 together, by S2). Plus 3 when you are yang and they are yin, minus 3 the other way. 15 or more is place 1, clearly You. 6 or more is place 2. Between -6 and 6 is place 3, even. -6 or below is place 4. -15 or below is place 5, clearly Them.
 - Spread: 23, 15, 22, 17, 23 percent.
 - Example: their Fire checks your Metal, -14. Fuel is 56 for A (Metal 23, Earth 33) and 27 for B (Fire 3, Wood 24). Half the gap is +14.5. Both yang, 0. Sum 0.5. Place 3, even.
 - 12a. Is it sound that the one whose element 克 the other leads, and that the stronger chart leads?
