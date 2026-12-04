@@ -28,7 +28,7 @@ function probeCached(url) {
 // Accepts EITHER:
 //   · src + opacity  — an image at the given opacity. `src` may be a bare
 //     filename (resolved under /backgrounds/) or an absolute path (starts
-//     with "/"), e.g. "/concept-arts/atmospheric/atmospheric-5-layer.png".
+//     with "/"), e.g. "/concept-arts/sections/guide_manual.png".
 //   · gradient       — a CSS background value (carries its own alpha; opacity 1)
 // `size` = background-size (default cover), `pos` = background-position.
 // A `gradient` may be combined with `src` to lay a wash over the image.
