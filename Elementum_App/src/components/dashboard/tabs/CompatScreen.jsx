@@ -21,6 +21,9 @@ import StemSeal, { stemSealSrc } from '../../shared/StemSeal.jsx';
 import { stemArt, elementArt } from '../../../styles/backgrounds.js';
 import { DP2, SectionArt, compatArt } from '../../journey/inkArt.jsx';
 import CompatB1 from './CompatB1.jsx';
+// the build-time door of the design pass (vite.config.js define). A dev server still running an older
+// configuration has no such constant, and there the door stays open.
+const DP_DOOR = typeof __DP_BUILD__ === 'undefined' || __DP_BUILD__;
 import '../../shared/paperPage.css';
 import './compatPaper.css';
 import {
@@ -38,7 +41,7 @@ export default function CompatScreen({ onStartCompare, onCompareAgain, onOpenCod
 
   // PR1 · UI-A (owner 2026-12-03, dev only): the door is a hub of tiles, the reveal a catalogue of two tiles, the
   // readings paper pages. Adding someone does not clear the one already joined: leaving the steps keeps them.
-  if (DP2) return <CompatB1 key={result ? `${result.other?.stem}-${result.score}-${result.metrics?.bars?.map((b) => b.level).join('')}` : 'door'} result={result} tier={tier} onAdd={() => (result ? onCompareAgain : onStartCompare)?.()} onUnlock={() => openUpgrade('the full relationship reading')} onUpgradeAdvisor={() => openUpgrade('Advisor')} onOpenCodex={onOpenCodex} />;
+  if (DP_DOOR && DP2) return <CompatB1 key={result ? `${result.other?.stem}-${result.score}-${result.metrics?.bars?.map((b) => b.level).join('')}` : 'door'} result={result} tier={tier} onAdd={() => (result ? onCompareAgain : onStartCompare)?.()} onUnlock={() => openUpgrade('the full relationship reading')} onUpgradeAdvisor={() => openUpgrade('Advisor')} onOpenCodex={onOpenCodex} />;
 
   // ── INTRO ─ ceremonial compat-hero invitation ──────────────────
   if (!result) {

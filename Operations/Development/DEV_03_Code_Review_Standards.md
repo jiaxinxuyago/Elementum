@@ -208,8 +208,13 @@ without reading git history?*
 
 ## §5 Performance and optimization
 
-Budgets are measured against `npm run build` output. Baselines (2026-07-07):
-**main chunk 864 KB · total JS 1,281 KB** (pre-gzip, dist/assets).
+Budgets are measured against `npm run build` output (the product build, no `VITE_DEVTOOLS`).
+Baselines (2026-12-04, owner ruling PERF-1 A, after the three steps of that ruling):
+**main chunk 703 KB · first-load JS 752 KB (main + engine + runtime) · total JS 3,170 KB ·
+first-load CSS 55 KB** (pre-gzip, dist/assets). The reading content (1,290 KB) and the app
+core (315 KB JS, 209 KB CSS) load beside the first paint, not before it.
+Earlier baseline (2026-07-07): main chunk 864 KB · total JS 1,281 KB. On 2026-12-04, before
+PERF-1, the main chunk had grown to 1,751 KB and the stylesheet to 888 KB.
 
 - **P1 — Bundle budget.** A single change growing the main chunk > 5% or total JS
   > 8% must justify itself in the commit message (new capability, not accident):
@@ -218,11 +223,19 @@ Budgets are measured against `npm run build` output. Baselines (2026-07-07):
   demonstrates: (a) non-trivial to hand-roll, (b) tree-shakeable or small, (c) actively
   maintained. Duplicating an existing dep's capability (e.g., a second animation lib
   next to framer-motion): HIGH.
-- **P3 — Code-splitting contract.** Heavy/secondary screens stay lazy (`lazy()` +
-  `prefetchScreens()` warm-up); nav-bar destinations + reveal stay eager (no Suspense
-  blink). Moving a screen between tiers requires updating BOTH the lazy() list and the
-  prefetch list — one-sided: MEDIUM (it reintroduces the white blink or bloats first
-  paint).
+- **P3 — Code-splitting contract.** Three tiers (PERF-1, 2026-12-04). The shell (Welcome,
+  onboarding, Loading, the stores) is the main bundle and imports no reading content.
+  The app core (the reveal + the nav-bar destinations, `components/appCore.js`) is ONE
+  chunk: `prefetchScreens()` asks for it first, and Loading waits for it, so the reveal
+  and every tab tap still swap with no Suspense blink. Heavy/secondary screens stay
+  lazy (`lazy()` + `prefetchScreens()` warm-up). Moving a screen between tiers requires
+  updating BOTH its import site and the prefetch list — one-sided: MEDIUM (it
+  reintroduces the white blink or bloats first paint). A shell file that imports
+  `src/content/` or an app-core screen puts 1.3 MB back in front of Welcome: MEDIUM.
+- **P3b — Build-time doors.** A build that cannot show an unreleased design drops its
+  pages: the few places where the pass's heavy modules come in are written
+  `DP_DOOR && DP2 ? … : …`, where `DP_DOOR` reads `__DP_BUILD__` (`vite.config.js` define). A new heavy module behind a
+  dev-only switch without that door: MEDIUM.
 - **P4 — Render hygiene.** No new: setState-in-render, effects with missing/unstable
   deps that re-fire per render, unthrottled scroll/resize listeners, object/array
   literals passed as props to memoized children in hot paths. MEDIUM. Memoization the

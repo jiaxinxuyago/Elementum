@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { defineConfig } from 'vite';
+import { DP2_LIVE } from './src/liveFlags.js';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
@@ -105,7 +106,15 @@ function devToolsBuild() {
 }
 
 // https://vite.dev/config/
-export default defineConfig({
+// __DP_BUILD__ — whether this build can show the Beta 1 design pass at all: the dev server, the dev
+// site's build (VITE_DEVTOOLS=1) or a released pass (DP2_LIVE). It is the build-time half of DP2
+// (src/designPass.js), written as a literal so the bundler can drop the pass's pages and content
+// from a build that never shows them (PERF-1, owner 2026-12-04: about 430 KB off elementum.life's
+// first load). Used only at the few doors where the pass's heavy modules come in.
+const dpBuild = (command) => command === 'serve' || process.env.VITE_DEVTOOLS === '1' || DP2_LIVE;
+
+export default defineConfig(({ command }) => ({
+  define: { __DP_BUILD__: JSON.stringify(dpBuild(command)) },
   // Subpath-hosting override (e.g. GitHub Pages: ELEMENTUM_BASE=/Elementum/).
   // elementum.life and dev.elementum.life both serve from '/'.
   base: process.env.ELEMENTUM_BASE || '/',
@@ -163,7 +172,7 @@ export default defineConfig({
         runtimeCaching: [
           {
             // Painted art (plates, library tiles, seals) — immutable PNGs.
-            urlPattern: /\/(art|assets|backgrounds|concept-arts|icons)\/.*\.png$/i,
+            urlPattern: /\/(art|assets|backgrounds|concept-arts|icons)\/.*\.(png|jpe?g)$/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'elementum-art',
@@ -189,4 +198,4 @@ export default defineConfig({
       },
     }),
   ],
-});
+}));

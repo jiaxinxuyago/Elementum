@@ -33,6 +33,9 @@ import { V5_LIVE } from '../../../liveFlags.js';
 import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
 import { elementArt } from '../../../styles/backgrounds.js';
 import { DP2, SectionArt, sectionArt, stripArt, useArtSrc } from '../../journey/inkArt.jsx';
+// the build-time door of the design pass (vite.config.js define). A dev server still running an older
+// configuration has no such constant, and there the door stays open.
+const DP_DOOR = typeof __DP_BUILD__ === 'undefined' || __DP_BUILD__;
 import { periodKeywords } from '../../../engine/functionMetrics.js';
 import { BrushLevel, ThreadBead, BeadCount, Ripples } from '../../shared/InkMarks.jsx';
 
@@ -431,7 +434,7 @@ function MonthFlow({ m, tier, onOpenCodex }) {
 // AD (owner 2026-12-03, dev only): the Day page as a catalogue of two tiles, each opening a page of reading
 // (AlmanacDayB1.jsx). It takes the Almanac's own pieces as a kit, so nothing is drawn twice.
 const DAY_KIT = { Use, Sprite, T, Dot, Sign, Meter, Ribbon, Lock, Back, useModel, Hero, Advice, TopAreas, Behind, Workings, fmt, atNoon, isSeeker, WDL };
-export function AlmanacDay(props) { return DP2 ? <AlmanacDayB1 {...props} kit={DAY_KIT} /> : <AlmanacDayOld {...props} />; }
+export function AlmanacDay(props) { return DP_DOOR && DP2 ? <AlmanacDayB1 {...props} kit={DAY_KIT} /> : <AlmanacDayOld {...props} />; }
 function AlmanacDayOld({ onBack, onOpenCodex }) {
   const { tier } = useChart(); const [date, setDate] = React.useState(() => isoDay(new Date()));
   const m = useModel('day', date); if (!m) return <main className="al"><Back label="Almanac · Day" onBack={onBack} /></main>;
@@ -461,7 +464,7 @@ function AlmanacDayOld({ onBack, onOpenCodex }) {
 // PR1 (owner 2026-12-03, dev only): the Month page as a catalogue of two tiles, each opening a paper page
 // (AlmanacMonthB1.jsx), in the shape of the Day page. It takes the Almanac's own pieces as a kit.
 const MONTH_KIT = { Use, Sprite, T, Dot, Meter, Lock, Back, useModel, Hero, Advice, Behind, Workings, fmt, isSeeker, DOMI, CUE };
-export function AlmanacMonth(props) { return DP2 ? <AlmanacMonthB1 {...props} kit={MONTH_KIT} /> : <AlmanacMonthOld {...props} />; }
+export function AlmanacMonth(props) { return DP_DOOR && DP2 ? <AlmanacMonthB1 {...props} kit={MONTH_KIT} /> : <AlmanacMonthOld {...props} />; }
 function AlmanacMonthOld({ onBack, onOpenCodex }) {
   const { tier } = useChart(); const m = useModel('month', isoDay(new Date()));
   if (!m) return <main className="al"><Back label="Almanac · Month" onBack={onBack} /></main>;
@@ -573,8 +576,10 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
 }
 // YC (owner 2026-12-03, dev only): the Year page as a catalogue of three tiles (AlmanacYearB2.jsx). It takes the Almanac's
 // pieces as a kit, so the two files do not import each other. A year whose words are not written falls back to the page before.
+// __DP_BUILD__ (vite.config.js) is a literal false in a build that cannot show the pass, so that build drops these
+// pages and the year's words (content/year.js, 381 KB) instead of shipping what no reader can open (PERF-1).
 const YEAR_KIT = { Use, Sprite, Dot, Back, Leaves, Words, Meter, YearArt, Hexagram, YearSwitch, Lock, Ribbon, useModel, Fallback: AlmanacYearB1, YEAR_ANIMAL, HEX_LINES, fmt, DOMI, CUE };
-export function AlmanacYear(props) { return DP2 ? <AlmanacYearB2 {...props} kit={YEAR_KIT} /> : <AlmanacYearOld {...props} />; }
+export function AlmanacYear(props) { return DP_DOOR && DP2 ? <AlmanacYearB2 {...props} kit={YEAR_KIT} /> : <AlmanacYearOld {...props} />; }
 function AlmanacYearOld({ onBack }) {
   const { tier } = useChart(); const m = useModel('year', isoDay(new Date()));
   if (!m) return <main className="al"><Back label="Almanac · Year" onBack={onBack} /></main>;
@@ -613,7 +618,7 @@ function usePushSchedule() {
 
 // PR1 and AH1 (owner 2026-12-03, dev only): the hub as four tiles with one picture collection (AlmanacHubB1.jsx)
 const HUB_KIT = { Use, Sprite, Dot, Words, useModel, usePushSchedule, fmt, WDL, YEAR_ANIMAL };
-export function AlmanacHub(props) { return DP2 ? <AlmanacHubB1 {...props} kit={HUB_KIT} /> : <AlmanacHubOld {...props} />; }
+export function AlmanacHub(props) { return DP_DOOR && DP2 ? <AlmanacHubB1 {...props} kit={HUB_KIT} /> : <AlmanacHubOld {...props} />; }
 function AlmanacHubOld({ onOpen }) {
   usePushSchedule();
   const { tier } = useChart();

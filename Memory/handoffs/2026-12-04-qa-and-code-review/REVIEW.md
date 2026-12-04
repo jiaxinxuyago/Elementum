@@ -168,3 +168,20 @@ Measured on the build of head 9a06878, before gzip:
 | P-8 | Medium | 36 images, 6.2 MB, ship and are read by nothing: 11 backgrounds, 15 portraits `t_*_{3,4,5}_p.png`, 5 `fan_geng_*`, 3 `guide_*`, 2 `atmospheric-*` | CR-1 j |
 | P-9 | Low | The service worker's cache pattern missed `/art/`, so 13 images were never cached offline | Fixed |
 | P-10 to P-17 | Low | Supabase client larger than used, a tool with a missing dependency, framer-motion for two files, resolvers not memoized in `JourneyStage` (0.7 ms a render), effects without dependency lists in `V5Reader`, small layout-property transitions, a prefetched screen no route reaches, duplicate inline icons | CR-1 |
+
+## 6 · The owner's rulings of 2026-12-04 and what was built
+
+The owner ruled all nine queued items A and asked for them to be built in order. State at the end of the day:
+
+| Ruling | Built | Live on elementum.life | Waits on |
+|---|---|---|---|
+| ENG6 with ENG3 and ENG4, the birth instant | Yes, `DEV_01` §2.9 | No, behind `ENG6_LIVE` | The owner: read `BIRTH_INSTANT_IMPACT.md`, then ENG6-LIVE in `PM_04` |
+| ENG7, a window is three pillars | Yes | No, behind `ENG7_LIVE` | Released with ENG6-LIVE |
+| PAY-1 and PAY-2, the Stripe webhook | Yes, migration 0006 | No | The owner's migration and deploy, `OWNER_STEPS.md` §1 |
+| LLM-1, the Consultant's caps | Yes, migration 0007 | No | The owner's migration and deploy, `OWNER_STEPS.md` §2 |
+| PUSH-1, the push endpoint | Yes | No | The owner's deploy, `OWNER_STEPS.md` §3 |
+| DEV-ACCESS | Steps written | | The owner, `OWNER_STEPS.md` §4 |
+| APP-ANON, Welcome for a returning reader | Yes | Yes | The wording is the owner's to change |
+| PERF-1, the first load | Yes, three steps | Yes | Nothing |
+
+Three worker tests and one engine test joined `npm run check`: `qa-stripe-webhook.mjs`, `qa-llm-worker.mjs`, `qa-push-worker.mjs`, `qa-birth-instant.mjs`.

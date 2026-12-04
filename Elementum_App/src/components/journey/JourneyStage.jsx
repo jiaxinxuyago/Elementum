@@ -56,6 +56,9 @@ import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
 import { EnergyLadder, EnergyMeasure, EnergyTile, FunctionTile, RemedyDeep, remedyTease, RelationMark, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
 import { WheelMotion, WheelFocus, wheelSeat } from './WheelMotion.jsx';
+// the build-time door of the design pass (vite.config.js define). A dev server still running an older
+// configuration has no such constant, and there the door stays open.
+const DP_DOOR = typeof __DP_BUILD__ === 'undefined' || __DP_BUILD__;
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
 import { resolveAlmanac } from '../dashboard/almanac/almanacResolve.js';
@@ -651,7 +654,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   // the wheel with its arrows (THE MERGE), shared by the merged beats and the V5 album
   // PROTOTYPE (owner 2026-12-01, dev only): the wheel in motion, no arrows; see WheelMotion.jsx
   const wheelProps = merged ? { m, g: merged, view: wheelView, centerCls, centerSrc, onSeal: () => goScreen('run'), onDot: (el) => setSheetEl(el), fnNoun, Use, Disc } : null;
-  const mergedWheel = merged && DP2 ? (
+  const mergedWheel = merged && DP_DOOR && DP2 ? (
     <WheelMotion {...wheelProps} wheelRef={wheelRef} hidden={!!sheetEl && screen === 'catalogue'} />
   ) : merged ? (
                       <div className={`wheel mg-wheel${wheelView === 'do' ? ' mg-do' : ''}`} ref={wheelRef} aria-label="Dominance wheel: tap any energy to open its sheet">
@@ -1677,7 +1680,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
           behind an energy page or a domain reading and is there on back */}
       {MERGE_V1 && merged && sheetEl && screen === 'catalogue' && (
         <EnergySheet row={merged.rows[sheetEl]} first={merged.first === sheetEl} Use={Use} DOM={DOM} cover={EJ_LIVE}
-          focus={DP2 ? <WheelFocus {...wheelProps} focus={sheetEl} fromRef={wheelRef} onSeal={() => document.querySelector('.jny .mg-sheetwrap .mg-scrim')?.click()} onDot={(el) => { if (el === sheetEl) document.querySelector('.jny .mg-sheetwrap .mg-scrim')?.click(); else setSheetEl(el); }} /> : null}
+          focus={DP_DOOR && DP2 ? <WheelFocus {...wheelProps} focus={sheetEl} fromRef={wheelRef} onSeal={() => document.querySelector('.jny .mg-sheetwrap .mg-scrim')?.click()} onDot={(el) => { if (el === sheetEl) document.querySelector('.jny .mg-sheetwrap .mg-scrim')?.click(); else setSheetEl(el); }} /> : null}
           relation={DP2 ? (() => { const es = buildElementScreen(m, sheetEl); return merged.rows[sheetEl].isCore || !es.mech ? <RelationMark core el={sheetEl} sealSrc={sealSrc} size="sm" Use={Use} InkDot={InkDot} /> : <RelationMark a={es.mech.a} b={es.mech.b} verb={es.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="sm" Use={Use} InkDot={InkDot} />; })() : null}
           art={V5_LIVE ? heroSheet.src : IS_DEV_TOOLS} artTodo={heroSheet.painted || stripSheet.painted ? null : energyHero(sheetEl, dmStem)} strip={stripSheet.painted ? stripSheet.src : null}
           onClose={() => setSheetEl(null)}
@@ -1870,7 +1873,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   <div className="wheel">
                     <span className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-hidden="true" />
                     {m.els.map((r) => (
-                      <span key={r.el} className={`node n-${r.el}`} style={DP2 && merged ? wheelSeat(m, merged, r.el) : { width: r.size, height: r.size, left: r.seat.left, top: r.seat.top }} aria-hidden="true">
+                      <span key={r.el} className={`node n-${r.el}`} style={DP_DOOR && DP2 && merged ? wheelSeat(m, merged, r.el) : { width: r.size, height: r.size, left: r.seat.left, top: r.seat.top }} aria-hidden="true">
                         <Use id={`el-${r.el}`} className="elmark" />
                         <span className="pc">{r.presence}%</span>
                         {r.isCore ? <span className="pip who"><Disc /></span> : r.role === 'friction' ? <span className="pip down"><Use id="ar-down" /></span> : <span className={`pip up${r.major ? ' major' : ''}`}><Use id="ar-up" /></span>}

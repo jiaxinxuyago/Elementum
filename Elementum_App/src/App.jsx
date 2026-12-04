@@ -37,18 +37,23 @@ import PasswordRecoveryModal from './components/dashboard/PasswordRecoveryModal.
 import ReadingTabBar from './components/reading/ReadingTabBar.jsx';
 import ReadingSprite from './components/reading/ReadingSprite.jsx';
 
-// ── Eager core (no Suspense flash) ──────────────────────────────────────────
-// The reveal + the five nav-bar destinations are loaded into the main bundle
-// so tapping a tab, and the reveal handing off to the catalogue, NEVER fetches
-// a chunk — the swap is synchronous with no Suspense fallback (the "white
-// blink"). These pull in the reading content (archetypeSource) which the reveal
-// needs the moment it plays anyway; the long onboarding flow gives the bundle
-// plenty of time to arrive before first paint of any of them.
-import JourneyStage from './components/journey/JourneyStage.jsx';
-import TodayScreen from './components/dashboard/tabs/TodayScreen.jsx';
-import GuidanceScreen from './components/dashboard/tabs/GuidanceScreen.jsx';
-import CompatScreen from './components/dashboard/tabs/CompatScreen.jsx';
-import ProfileScreen from './components/dashboard/tabs/ProfileScreen.jsx';
+// ── The app core (one chunk, warmed early; PERF-1, owner 2026-12-04) ────────
+// The reveal and the nav-bar destinations pull in the reading content, about
+// 1.3 MB. They were in the main bundle, so Welcome waited on all of it. Now
+// they are one chunk (components/appCore.js) that loads beside the first paint:
+// prefetchScreens() asks for it on idle, and Loading waits for it before the
+// reveal, so the hand-off to the catalogue and every tab tap still swap with no
+// Suspense fallback (the "white blink"). Once loaded, a lazy component renders
+// in the same pass as an eager one. Navigation runs in a transition (setScreen),
+// so a tap made before the chunk lands keeps the current screen until it does.
+// Only a cold open straight onto an app route shows the fallback.
+const loadAppCore = () => import('./components/appCore.js');
+const core = (name) => lazy(() => loadAppCore().then((m) => ({ default: m[name] })));
+const JourneyStage = core('JourneyStage');
+const TodayScreen = core('TodayScreen');
+const GuidanceScreen = core('GuidanceScreen');
+const CompatScreen = core('CompatScreen');
+const ProfileScreen = core('ProfileScreen');
 
 // ── Code-split (Group E) ────────────────────────────────────────────────────
 // Secondary / heavier screens still load on demand, but are warmed by
@@ -88,6 +93,7 @@ function prefetchScreens() {
     // allSettled, so the flag stays up until the last chunk has answered
     _prefetchingScreens = true;
     Promise.allSettled([
+      loadAppCore(), // first: the reveal and the tabs wait on it
       import('./components/dashboard/CodexScreen.jsx'),
       import('./components/dashboard/ChartResonanceScreen.jsx'),
       import('./components/dashboard/ElementalDrawScreen.jsx'),
@@ -134,6 +140,19 @@ function prefetchBackgrounds() {
     '/backgrounds/bg-reading-01-side-margins.png',
     // Onboarding shell
     '/backgrounds/bg-onboarding-04-quiet-paper.png',
+    // The journey's paintings, files since PERF-1 (they were embedded in journey.css)
+    '/concept-arts/journey/plate-rice.jpg',
+    '/concept-arts/journey/seal.png',
+    '/concept-arts/journey/fire.jpg',
+    '/concept-arts/journey/water.jpg',
+    '/concept-arts/journey/wood.jpg',
+    '/concept-arts/journey/earth.jpg',
+    '/concept-arts/journey/metal.jpg',
+    '/concept-arts/journey/node-metal.png',
+    '/concept-arts/journey/node-earth.png',
+    '/concept-arts/journey/node-wood.png',
+    '/concept-arts/journey/node-water.png',
+    '/concept-arts/journey/node-fire.png',
   ];
   const warm = () => urls.forEach((u) => {
     const img = new Image();
@@ -631,7 +650,10 @@ export default function App() {
       break;
     case 'loading':
       // motion pass (2026-12-02): the loading screen ends on full white, and that white now melts off the next page
-      rendered = <LoadingScreen onComplete={() => { if (DP2) setWhiteOut((n) => n + 1); setScreen(loadingNextRef.current); }} />;
+      // PERF-1: the next page lives in the app core. Loading holds its last frame until the chunk is in, so the
+      // reveal never opens on a fallback. A chunk that fails still moves on: the lazy screen then takes the
+      // stale-chunk path (ScreenFallback and reloadForChunk above).
+      rendered = <LoadingScreen onComplete={() => loadAppCore().catch(() => {}).then(() => { if (DP2) setWhiteOut((n) => n + 1); setScreen(loadingNextRef.current); })} />;
       break;
     case 'reveal':
       // P6 journey: the Naming ceremony ink-dissolves, the seal descends into
