@@ -21,3 +21,14 @@ Dev server: port 5213. Preview of the build before: 5214. Preview of the build a
 - Baseline sweeps on the untouched tree run in the background, logs in scratchpad/h/base. NO code edit in wtH until they end (the dev server would hot reload under them).
 - Code is in. Next: update_source.py (map source), map tools in order, build after to scratchpad/h/dist_after on 5215, capture live B, cmp.py live A vs B, gates, SUMMARY.md.
 - DONE 2026-12-04 about 23:40 UTC. To pick up: read SUMMARY.md. The worktree holds the code (uncommitted). To redo the proof: start the dev server on 5213, previews of scratchpad/h/dist_before (5214) and dist_after (5215), then capture.mjs and cmp.py as in the summary.
+
+## Second round (the director's rulings, 4 December)
+
+- [x] F7: clock window as the title, small line dropped, pinyin.js folded back (depthResolve.js as committed)
+- [x] F6: the line names the year
+- [x] update_source.py changed for both, source put back to its committed text, script run twice (second run 0 changes), map tool, twins, map tool (wrote 0), --check (exit 0)
+- [x] F6 and F7 before screens retaken from a clean copy of the committed tree (identical to the first set), after screens retaken, F15 after retaken
+- [x] build after again (scratchpad/h/dist_after2), live compare one build at a time: 14 touched screens and 62 route screens identical, both payloads identical
+- [x] gates: npm run check exit 0, journey 17 of 17, route sweep all zero, schema short form 0 failed
+- [x] SUMMARY.md, QUESTIONS.md (one new question, Q6: the figures of the clock title), code.diff
+- DONE. Servers stopped. Nothing committed. Lesson kept in SUMMARY item 6: take one build at a time.

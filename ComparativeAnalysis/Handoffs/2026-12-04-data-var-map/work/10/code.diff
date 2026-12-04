@@ -50,7 +50,7 @@ index 608ec30..0123ddf 100644
          )}
        </div>
 diff --git a/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx b/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
-index f615d5a..5d7a9de 100644
+index f615d5a..dddc472 100644
 --- a/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
 +++ b/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
 @@ -16,7 +16,7 @@ import {
@@ -58,7 +58,7 @@ index f615d5a..5d7a9de 100644
  import { Icon } from '../shared/icons';
  import { ink, inkSoft, inkLight, bronzeDark, silk, paperHair, cardstockBg } from '../../styles/tokens';
 -
-+import { DP2 } from '../../designPass.js'; import { PINYIN } from '../reading/pinyin.js';   // F7, see hourName at the foot of this file
++import { DP2 } from '../../designPass.js';   // F7 (owner Q9, 2026-12-04: "Sign and clock, no animal"): on the design pass no animal names the reader's hour. elementum.life keeps the animal
  // 12 时辰 — branch · animal · clock window · representative hour · tags.
  const HOURS = [
    { br: '子', animal: 'Rat',     win: '11pm–1am', h: 0,  tags: ['night', 'still', 'inward'] },
@@ -67,10 +67,10 @@ index f615d5a..5d7a9de 100644
          <div style={{ fontFamily: "'Noto Serif SC', serif", fontSize: 56, color: bronzeDark, lineHeight: 1 }}>{top.br}</div>
          <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6 }}>
 -          The {top.animal} Hour
-+          {DP2 ? (hourName(top) ? `The ${hourName(top)} Hour` : top.win) : <>The {top.animal} Hour</>}
++          {DP2 ? top.win : <>The {top.animal} Hour</>}
          </div>
 -        <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>
-+        {DP2 && !hourName(top) ? null : <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>}
++        {DP2 ? null : <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>}
        </div>
        <section style={{ background: cardstockBg, border: `1px solid ${paperHair}`, borderRadius: 16, padding: '16px 18px', marginBottom: 12 }}>
          <p style={{ ...pStyle, margin: 0 }}>{confNote}</p>
@@ -83,17 +83,6 @@ index f615d5a..5d7a9de 100644
          ))}
        </div>
        <button type="button" onClick={apply} style={cta}>
-@@ -186,3 +186,10 @@ const Eyebrow = ({ children }) => <div style={{ fontFamily: "'EB Garamond', Geor
- const Title = ({ children }) => <h1 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 28, fontWeight: 400, lineHeight: 1.2, color: ink, margin: 0, textAlign: 'center' }}>{children}</h1>;
- const pStyle = { fontFamily: "'EB Garamond', Georgia, serif", fontSize: 15, lineHeight: 1.7, color: inkSoft, margin: '16px 0 22px', textAlign: 'center' };
- const cta = { appearance: 'none', cursor: 'pointer', border: 'none', borderRadius: 12, background: bronzeDark, color: silk, padding: '14px 24px', width: '100%', marginTop: 'auto', fontFamily: "'EB Garamond', Georgia, serif", fontSize: 15, fontWeight: 500, letterSpacing: 0.4 };
-+
-+// F7 (owner Q9, 2026-12-04: "Sign and clock, no animal"). On the design pass no animal names the reader's hour. The
-+// hour is named by its branch in the romanised spelling the app already holds ("Si" for 巳, reading/pinyin.js), with the
-+// clock window under it. A branch with no such name is named by its clock window alone. The two runner chips read by
-+// sign and clock ("酉 5–7pm"): a chip has no second line for the window. elementum.life keeps the animal.
-+// At the foot of the file so that no line above moves.
-+function hourName(h) { const p = PINYIN[h.br]; return p ? p.charAt(0).toUpperCase() + p.slice(1) : null; }
 diff --git a/Elementum_App/src/components/dashboard/UpgradeModal.jsx b/Elementum_App/src/components/dashboard/UpgradeModal.jsx
 index 98c498b..0f6242e 100644
 --- a/Elementum_App/src/components/dashboard/UpgradeModal.jsx
@@ -139,7 +128,7 @@ index 98c498b..0f6242e 100644
      'Life Chapters: your decade-by-decade arc',
    ];
 diff --git a/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx b/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx
-index 452121b..5cb3461 100644
+index 452121b..600c1ae 100644
 --- a/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx
 +++ b/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx
 @@ -26,7 +26,7 @@
@@ -194,7 +183,7 @@ index 452121b..5cb3461 100644
 +          <span className="paper-ey">{fmt(sign.start)} {sign.start.slice(0, 4)} to {fmt(sign.end)} {sign.end.slice(0, 4)}</span>
 +          <h1 className="paper-h">The {sign.element} {sign.animal} year</h1>
 +          <span className="yc-pfn"><Dot el={sign.element} size={30} />{m ? `${m.energy.el} is your ${m.energy.fn}` : null}</span>
-+          <p className="paper-p">This year’s reading is being written.</p>
++          <p className="paper-p">The reading for the {sign.element} {sign.animal} year is being written.</p>
 +        </div>
 +      </section>
 +    </main>
@@ -419,34 +408,3 @@ index 528cd16..c78eada 100644
        />
      </div>
    );
-diff --git a/Elementum_App/src/components/reading/depthResolve.js b/Elementum_App/src/components/reading/depthResolve.js
-index 8adc1a0..5062bb9 100644
---- a/Elementum_App/src/components/reading/depthResolve.js
-+++ b/Elementum_App/src/components/reading/depthResolve.js
-@@ -30,7 +30,7 @@ import { resolveEnergyChapters } from './chaptersResolve.js';
- 
- const GOD_ID = { 比肩: 'bijian', 劫财: 'jiecai', 食神: 'shishen', 伤官: 'shangguan', 偏财: 'piancai', 正财: 'zhengcai', 七杀: 'qisha', 正官: 'zhengguan', 偏印: 'pianyin', 正印: 'zhengyin' };
- const STEM_EL = { 甲: 'Wood', 乙: 'Wood', 丙: 'Fire', 丁: 'Fire', 戊: 'Earth', 己: 'Earth', 庚: 'Metal', 辛: 'Metal', 壬: 'Water', 癸: 'Water' };
--const PINYIN = { 甲: 'jia', 乙: 'yi', 丙: 'bing', 丁: 'ding', 戊: 'wu', 己: 'ji', 庚: 'geng', 辛: 'xin', 壬: 'ren', 癸: 'gui', 子: 'zi', 丑: 'chou', 寅: 'yin', 卯: 'mao', 辰: 'chen', 巳: 'si', 午: 'wu', 未: 'wei', 申: 'shen', 酉: 'you', 戌: 'xu', 亥: 'hai' };
-+import { PINYIN } from './pinyin.js';   // the romanised name of each stem and branch, as the station's keys spell them
- export const CHAPTER = { year: 'Early Chapter', month: 'Rising Chapter', day: 'Home Chapter', hour: 'Late Chapter' };
- const GATE_END = { year: 15, month: 34, day: 47, hour: 120 };
- const NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
-diff --git a/Elementum_App/src/components/reading/pinyin.js b/Elementum_App/src/components/reading/pinyin.js
-new file mode 100644
-index 0000000..dfe74b1
---- /dev/null
-+++ b/Elementum_App/src/components/reading/pinyin.js
-@@ -0,0 +1,12 @@
-+// ===================================================================
-+// ELEMENTUM · the romanised name of each stem and branch
-+// ===================================================================
-+// One table, moved here from depthResolve.js on 2026-12-04 so that a small
-+// screen can read it without loading the Blueprint's content. It is the
-+// spelling the station's keys use (`SEASON jia.chou · reading`), so do not
-+// change a value: a key would stop matching.
-+//   depthResolve.js           the season keys of the Blueprint
-+//   ChartResonanceScreen.jsx  the name of the found hour on the design pass
-+//                             (F7, owner Q9: no animal names the reader's hour)
-+// ===================================================================
-+export const PINYIN = { 甲: 'jia', 乙: 'yi', 丙: 'bing', 丁: 'ding', 戊: 'wu', 己: 'ji', 庚: 'geng', 辛: 'xin', 壬: 'ren', 癸: 'gui', 子: 'zi', 丑: 'chou', 寅: 'yin', 卯: 'mao', 辰: 'chen', 巳: 'si', 午: 'wu', 未: 'wei', 申: 'shen', 酉: 'you', 戌: 'xu', 亥: 'hai' };
