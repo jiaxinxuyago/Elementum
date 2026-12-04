@@ -30,7 +30,7 @@ Record: `Operations/Business/BIZ_05_Launch_Strategy.md`; report with the rulings
 - **Ruled 2026-10-22:** S1 B (the section rulings close first, then the freeze), every other S row A, S3 = the July first-party analytics, E1 A, E2 A, E3 A (= S13 A), D1–D3 A. Progress table: `BIZ_05` §8.1.
 
 - **Backlog at the pause (2026-10-23), resume in this order:**
-  1. Redeploy `elementum-llm` (L1 A settings committed; task card "Redeploy the Elementum AI consultant worker") and set the Anthropic console limit to at least $150 (HK-3).
+  1. ✅ `elementum-llm` redeployed by the owner 2026-12-04 with the LLM-1 fix, so the L1 A settings are live (every Advisor, 10 messages a day, $150 a month). Still to do: set the Anthropic console limit to at least $150 (HK-3).
   2. One real test purchase with the 100%-off coupon on a monthly link: checkout → webhook → unlock → portal.
   3. The test sign-up: confirmation email from `hello@mail.elementum.life`; check Supabase Auth → URL Configuration (Site URL `https://elementum.life`).
   4. Part C: duplicate the $9 Founding link with a 300 limit, swap the URL in `src/infra/links.js`, deactivate the old link (`INF_02` §1.8).
