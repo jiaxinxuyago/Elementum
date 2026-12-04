@@ -1,0 +1,5516 @@
+{
+  "axes": [
+    {
+      "id": "ELEMENT",
+      "display": "ELEMENT",
+      "name": "The five elements",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "wood",
+        "fire",
+        "earth",
+        "metal",
+        "water"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "五行: wood, fire, earth, metal, water. Every stem and branch belongs to one of them, so five is the whole class.",
+      "count_source": "src/contract/archetypeSchema.js · ELEMENTS:52. the map order is the generating cycle: wood, fire, earth, metal, water (ruling D). engine/almanac/index.js ELEMENTS holds the same. engine/dominanceWheel.js EL_ORDER is the wheel’s drawing order, a layout fact",
+      "station_folder": "ELEMENT",
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": "ELEMENT",
+        "rea01_line": 34
+      },
+      "used_by": {
+        "variables": 14,
+        "as_form": 0,
+        "part_of": [
+          "ELEMENT_GOD",
+          "ELEMENT_PAIR",
+          "ELEMENT_PAIR",
+          "ELEMENT_PAIR_OTHER",
+          "ELEMENT_PAIR_OTHER",
+          "ELEMENT_GOD_DIRECTION",
+          "STEM_ELEMENT",
+          "ELEMENT_POLARITY",
+          "ELEMENT_PAIR_UNORDERED",
+          "ELEMENT_PAIR_UNORDERED",
+          "COMPAT_ART",
+          "COMPAT_ART",
+          "SELF_REPORT_CHAPTER_ELEMENT",
+          "SELF_REPORT_DOMAIN_ELEMENT"
+        ]
+      }
+    },
+    {
+      "id": "POLARITY",
+      "display": "POLARITY",
+      "name": "Yang and yin",
+      "kind": "primitive",
+      "count": 2,
+      "members": [
+        "yang",
+        "yin"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "陰陽: each element comes as yang or yin. This splits the five elements into the ten stems and each function into its two gods.",
+      "count_source": "src/engine/calculator.js · STEM_YIN:32. two values, 0 yang and 1 yin. VARY_CARDINALITY.polarity = 2",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "ELEMENT_POLARITY"
+        ]
+      }
+    },
+    {
+      "id": "STEM",
+      "display": "STEM",
+      "name": "The ten Day Masters",
+      "kind": "primitive",
+      "count": 10,
+      "members": [
+        "甲",
+        "乙",
+        "丙",
+        "丁",
+        "戊",
+        "己",
+        "庚",
+        "辛",
+        "壬",
+        "癸"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "天干: the ten heavenly stems, five elements by two polarities. The day stem is the Day Master (日主), so there are ten Day Master archetypes.",
+      "count_source": "src/engine/calculator.js · HS:28. STEM_ELEM maps each to one of 5 elements, STEM_YIN to a polarity: 5 x 2 = 10",
+      "station_folder": "STEM",
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": "STEM",
+        "rea01_line": 17
+      },
+      "used_by": {
+        "variables": 17,
+        "as_form": 0,
+        "part_of": [
+          "STEM_BAND",
+          "STEM_ELEMENT",
+          "STEM_MONTH",
+          "JIAZI",
+          "STEM_BAND_PATTERN"
+        ]
+      }
+    },
+    {
+      "id": "BRANCH",
+      "display": "BRANCH",
+      "name": "The twelve branches",
+      "kind": "primitive",
+      "count": 12,
+      "members": [
+        "子",
+        "丑",
+        "寅",
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "地支: the twelve earthly branches. Every pillar stands on one, and the month branch sets the season of birth.",
+      "count_source": "src/engine/calculator.js · EB:29. YEAR_ANIMAL (engine/almanac/yearSign.js) names the 12 animals",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "STEM_MONTH",
+          "JIAZI"
+        ]
+      },
+      "note": "Keyed alone by the hour finder's twelve hours (code.ChartResonanceScreen.HOURS)."
+    },
+    {
+      "id": "GOD",
+      "display": "GOD",
+      "name": "The ten gods",
+      "kind": "primitive",
+      "count": 10,
+      "members": [
+        "比肩",
+        "劫财",
+        "食神",
+        "伤官",
+        "偏财",
+        "正财",
+        "七杀",
+        "正官",
+        "偏印",
+        "正印"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "十神: what a stem is to the Day Master, by the relation of the two elements and by polarity. 比肩, 劫财, 食神, 伤官, 偏财, 正财, 七杀, 正官, 偏印, 正印.",
+      "count_source": "src/engine/almanac/index.js · GOD_ID:36. also content/k2.js GOD_FN (10 keys), content/tgNames.js TG_PERSONA (10). calculator.js getTenGod returns one of the 10",
+      "station_folder": "GOD",
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": "GOD",
+        "rea01_line": 20
+      },
+      "used_by": {
+        "variables": 6,
+        "as_form": 0,
+        "part_of": [
+          "ELEMENT_GOD",
+          "GOD_POSITION",
+          "ELEMENT_GOD_DIRECTION",
+          "GOD_DOMAIN",
+          "GOD_SHOWN",
+          "GOD_SEEN_KIND"
+        ]
+      }
+    },
+    {
+      "id": "FAMILY",
+      "display": "FAMILY",
+      "name": "Function (the five families of the ten gods)",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "body",
+        "mind",
+        "expression",
+        "action",
+        "order"
+      ],
+      "aliases": {
+        "body": [
+          "self",
+          "own",
+          "比劫",
+          "Core"
+        ],
+        "mind": [
+          "resource",
+          "seal",
+          "feeds you",
+          "印",
+          "Root"
+        ],
+        "expression": [
+          "output",
+          "you feed",
+          "食傷",
+          "Voice"
+        ],
+        "action": [
+          "wealth",
+          "you shape",
+          "財",
+          "Drive"
+        ],
+        "order": [
+          "officer",
+          "shapes you",
+          "官殺",
+          "Duty"
+        ]
+      },
+      "of": [],
+      "unreachable": null,
+      "basis": "The ten gods in their five families (比劫, 印, 食傷, 財, 官殺). It is the same class as the five relations an element can hold to the Day Master. The app names them the five functions: Body, Mind, Expression, Action, Order.",
+      "count_source": "src/content/k2.js · K2_FUNCTIONS:33. aliases (ruling 3): body = self = own = 比劫. mind = resource = seal = feeds you = 印. expression = output = you feed = 食傷. action = wealth = you shape = 財. order = officer = shapes you = 官殺. journeyData.js FAMILY_FN keys: self, resource, output, wealth, officer. mergedReading.js RELATION_LABELS keys: own, feeds, tames, you_feed, you_tame. engine/almanac/index.js FN_OF_FAMILY uses seal for resource. The station folders FAMILY and FUNCTION_METRICS are both keyed by it",
+      "station_folder": "FAMILY",
+      "status": "live",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+      },
+      "new_axis_check": {
+        "station_folder": "FAMILY",
+        "rea01_line": 19
+      },
+      "used_by": {
+        "variables": 14,
+        "as_form": 0,
+        "part_of": [
+          "FAMILY_VOLUME",
+          "FAMILY_LEVEL_BAND",
+          "FAMILY_POLE",
+          "FAMILY_BRIDGE",
+          "FAMILY_DIRECTION",
+          "FAMILY_GATE_DIRECTION",
+          "FAMILY_DOMAIN_DIRECTION",
+          "CONDITION_FAMILY",
+          "FAMILY_ENERGY_STATE",
+          "FAMILY_PERIOD_POLE",
+          "YEAR_REACTION_FAMILY",
+          "FUNCTION_MEASURE"
+        ]
+      },
+      "note": "The station folder FUNCTION_METRICS is keyed by this axis too."
+    },
+    {
+      "id": "CONDITION",
+      "display": "CONDITION",
+      "name": "The condition of the Day Master",
+      "kind": "primitive",
+      "count": 3,
+      "members": [
+        "Overfueled",
+        "Balanced",
+        "Underfueled"
+      ],
+      "aliases": {
+        "Overfueled": [
+          "concentrated"
+        ],
+        "Balanced": [
+          "balanced"
+        ],
+        "Underfueled": [
+          "open"
+        ]
+      },
+      "alias_sets": [
+        {
+          "id": "BAND",
+          "name": "The condition under the engine keys",
+          "members": [
+            "concentrated",
+            "balanced",
+            "open"
+          ],
+          "count_source": "src/contract/archetypeSchema.js · BANDS:50",
+          "note": "An alias set of CONDITION. REA_01 names it as the second part of STEM·BAND."
+        }
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "身强 身弱: whether the Day Master takes in more than it spends. The strength test gives three readings: Overfueled, Balanced, Underfueled.",
+      "count_source": "src/components/journey/journeyData.js · CONDITION:123. keyed by band: concentrated, balanced, open (contract BANDS). APPROACH adds 2 remedy terms: Channel, Refill. The station folder CONDITION holds 5 files = 3 conditions + 2 remedies",
+      "station_folder": "CONDITION",
+      "status": "live",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2)."
+      },
+      "new_axis_check": {
+        "station_folder": "CONDITION",
+        "rea01_line": 18
+      },
+      "used_by": {
+        "variables": 10,
+        "as_form": 0,
+        "part_of": [
+          "STEM_BAND",
+          "CONDITION_FAMILY",
+          "STEM_BAND_PATTERN"
+        ]
+      }
+    },
+    {
+      "id": "REMEDY",
+      "display": "REMEDY",
+      "name": "The remedy",
+      "kind": "primitive",
+      "count": 2,
+      "members": [
+        "Channel",
+        "Refill"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The cure for a Day Master out of balance: a strong one is drained or checked (Channel), a weak one is fed (Refill). A Balanced chart needs neither, so the class has two members.",
+      "count_source": "src/components/journey/journeyData.js · APPROACH:124. APPROACH has 3 keys by band. The balanced one is null, so 2 terms",
+      "station_folder": "CONDITION",
+      "status": "live",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2)."
+      },
+      "new_axis_check": {
+        "station_folder": "CONDITION",
+        "rea01_line": 37
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Held in the folder CONDITION as channel.json and refill.json (ruling 2)."
+    },
+    {
+      "id": "STRENGTH",
+      "display": "STRENGTH",
+      "name": "Strong or weak",
+      "kind": "primitive",
+      "count": 2,
+      "members": [
+        "strong",
+        "weak"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "身强 or 身弱 read as two sides, as the classical reactions of a year read the Day Master.",
+      "count_source": "src/engine/almanac/yearReactions.js · isStrong:24",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of YEAR_REACTION_FAMILY_STRENGTH."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "YEAR_REACTION_FAMILY_STRENGTH"
+        ]
+      }
+    },
+    {
+      "id": "POLE",
+      "display": "POLE",
+      "name": "Grow, release, keep",
+      "kind": "primitive",
+      "count": 3,
+      "members": [
+        "grow",
+        "release",
+        "keep"
+      ],
+      "aliases": {
+        "grow": [
+          "catalyst"
+        ],
+        "release": [
+          "friction"
+        ],
+        "keep": [
+          "balanced",
+          "even"
+        ]
+      },
+      "of": [],
+      "unreachable": null,
+      "basis": "喜忌: what the chart does with an energy. It grows what helps the Day Master (喜), releases what weighs on it (忌), and keeps an energy that is even.",
+      "count_source": "src/content/ladder.js · LADDER_TRY_POLE:318. LADDER_TRY_POLE maps catalyst to grow, friction to release, balanced to keep. Aliases (ruling 20): catalyst = grow, friction = release, balanced = even = keep",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 4,
+        "as_form": 0,
+        "part_of": [
+          "FAMILY_POLE",
+          "FAMILY_PERIOD_POLE",
+          "TURN_KIND_POLE"
+        ]
+      }
+    },
+    {
+      "id": "DIRECTION",
+      "display": "DIRECTION",
+      "name": "Grow or release",
+      "kind": "primitive",
+      "count": 2,
+      "members": [
+        "grow",
+        "release"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The same 喜忌 judgement where no line is written or drawn for an energy held even: an energy to grow or an energy to release. A rare even energy reads with grow.",
+      "count_source": "src/components/reading/chaptersResolve.js · readEnergy:52",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "ELEMENT_GOD_DIRECTION",
+          "FAMILY_DIRECTION",
+          "FAMILY_GATE_DIRECTION",
+          "FAMILY_DOMAIN_DIRECTION",
+          "GROUND_DIRECTION",
+          "FUNCTION_MEASURE_BAND"
+        ]
+      },
+      "note": "POLE without keep (ruling 28). Every compound whose side has two members names DIRECTION, and every one with three names POLE. Keyed alone by the grow and release arrows (icon.ar) and by the advice line of a period (tpl_almanac · TEMPLATED · rule), where nothing is drawn or written for an energy held even."
+    },
+    {
+      "id": "ROLE",
+      "display": "ROLE",
+      "name": "The role of an energy",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "core",
+        "missing",
+        "catalyst",
+        "friction",
+        "ally"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The part an element plays for this chart: the core (the Day Master's own element), an element it grows on, one that weighs on it, an ally, or one that is missing.",
+      "count_source": "src/engine/energyRoles.js · ROLE_ORDER:80. content/reading/surfaceContent.js ROLE_CFG has the same 5 keys: core, catalyst, friction, missing, ally",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "The run met core, catalyst and friction as the first role. Ally and missing ride beside another role, and the page folds all five to POLE."
+    },
+    {
+      "id": "VOLUME",
+      "display": "VOLUME",
+      "name": "How much of an energy",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "absent",
+        "thin",
+        "present",
+        "abundant",
+        "dominant"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "How much of an element the chart holds, in five bands cut at fixed shares: absent, thin, present, abundant, dominant.",
+      "count_source": "src/engine/energyRoles.js · volumeOf:23. 4 thresholds in VOLUME ({\"absent\":0.5,\"thin\":10,\"abundant\":20,\"dominant\":40}) make 5 bands. content/ladder.js LADDER_NOTICE_BAND has the same 5 keys: absent, thin, present, abundant, dominant",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "FAMILY_VOLUME"
+        ]
+      }
+    },
+    {
+      "id": "POSITION",
+      "display": "POSITION",
+      "name": "The seven seats",
+      "kind": "primitive",
+      "count": 7,
+      "members": [
+        "year_stem",
+        "year_branch",
+        "month_stem",
+        "month_branch",
+        "day_branch",
+        "hour_stem",
+        "hour_branch"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "宫位: the seven seats a god can hold. The stems of the year, month and hour, and the four branches. The day stem is the Day Master and holds no god.",
+      "count_source": "src/content/positions.js · SLOTS:37. engine/calculator.js POS_WEIGHTS has the same 7: yearStem, yearBranch, monthStem, monthBranch, dayBranch, hourStem, hourBranch",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": 21
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "GOD_POSITION"
+        ]
+      }
+    },
+    {
+      "id": "GATE",
+      "display": "GATE",
+      "name": "The four gates (life chapters)",
+      "kind": "primitive",
+      "count": 4,
+      "members": [
+        "year",
+        "month",
+        "day",
+        "hour"
+      ],
+      "member_names": {
+        "year": "Year Gate · The Early Chapter",
+        "month": "Month Gate · The Rising Chapter",
+        "day": "Day Gate · The Home Chapter",
+        "hour": "Hour Gate · The Late Chapter"
+      },
+      "of": [],
+      "unreachable": null,
+      "basis": "四柱: the four pillars read as four gates and four chapters of a life. Year (roots, to 15), month (work, 16 to 34), day (home and partner, 35 to 47), hour (what comes after, 48 on).",
+      "count_source": "src/content/positions.js · GATES:12. CHAPTERS: The Early Chapter | The Rising Chapter | The Home Chapter | The Late Chapter. engine/almanac/index.js GATE_KEYS",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 7,
+        "as_form": 0,
+        "part_of": [
+          "STAR_GATE",
+          "DOMAIN_GATE",
+          "FAMILY_GATE_DIRECTION",
+          "EVENT_KIND_GATE",
+          "PERIOD_LEAD"
+        ]
+      }
+    },
+    {
+      "id": "DOMAIN",
+      "display": "DOMAIN",
+      "name": "The eight parts of life",
+      "kind": "primitive",
+      "count": 8,
+      "members": [
+        "Career",
+        "Wealth",
+        "Love",
+        "Family",
+        "Social",
+        "Health",
+        "Mind",
+        "Growth"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The eight parts of life a reading speaks to. Each god rules three of them (正财 rules Wealth, Family, Career) and each gate carries one, so a seat, a decade or a year can be read part by part.",
+      "count_source": "src/engine/almanac/index.js · DOMAINS:29. content/positions.js DOMAIN_TAXONOMY: Wealth, Health, Career, Love, Family, Social, Mind, Growth",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "AXIS_CHANGED": "The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 11,
+        "as_form": 0,
+        "part_of": [
+          "GOD_DOMAIN",
+          "GOD_POSITION_DOMAIN",
+          "TG_PAIRING_DOMAIN",
+          "DOMAIN_GATE",
+          "FAMILY_DOMAIN_DIRECTION",
+          "DOMAIN_MEASURE"
+        ]
+      }
+    },
+    {
+      "id": "STAR",
+      "display": "STAR",
+      "name": "The nineteen stars",
+      "kind": "primitive",
+      "count": 19,
+      "members": [
+        "tianyi",
+        "wenchang",
+        "tiande",
+        "yuede",
+        "lu",
+        "jinyu",
+        "jiangxing",
+        "hongluan",
+        "tianxi",
+        "huagai",
+        "yima",
+        "taohua",
+        "yangren",
+        "jiesha",
+        "wangshen",
+        "guchen",
+        "guasu",
+        "kuigang",
+        "kongwang"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "神煞: the nineteen stars the app reads in a chart, from 天乙贵人 to 空亡. Seventeen are read from the year or day branch, 魁罡 from the day pillar, 空亡 from the day's decade of signs (旬).",
+      "count_source": "src/engine/depth/stars.js · STARS:27. STARS (line 27) holds 17. DAY_PILLAR_STARS (line 66) adds 1. The Void, kongwang, comes from voidOf (line 72) and adds 1",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 8,
+        "as_form": 0,
+        "part_of": [
+          "STAR_GATE"
+        ]
+      }
+    },
+    {
+      "id": "STAR_KIND",
+      "display": "STAR_KIND",
+      "name": "Helping and testing stars",
+      "kind": "primitive",
+      "count": 2,
+      "members": [
+        "help",
+        "test"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "吉神 and 凶煞: a star helps or it tests.",
+      "count_source": "src/engine/depth/stars.js · STARS:27",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STAR_FAMILY",
+      "display": "STAR_FAMILY",
+      "name": "The painting families of the stars",
+      "kind": "primitive",
+      "count": 8,
+      "members": [
+        "protectors",
+        "learned",
+        "providers",
+        "heart",
+        "movers",
+        "fierce",
+        "solitary",
+        "empty"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The nineteen stars grouped by what they do, for one painting a group: protectors, learned, providers, heart, movers, fierce, solitary, and the empty seat. A grouping for pictures, not a classical class.",
+      "count_source": "src/components/journey/inkArt.jsx · STAR_FAMILY:74. 19 stars mapped",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STRUCTURE",
+      "display": "STRUCTURE",
+      "name": "The eleven structures",
+      "kind": "primitive",
+      "count": 11,
+      "members": [
+        "正官",
+        "七杀",
+        "正财",
+        "偏财",
+        "正印",
+        "偏印",
+        "食神",
+        "伤官",
+        "建禄",
+        "月刃",
+        "月劫"
+      ],
+      "member_names": {
+        "正官": "Magistrate structure",
+        "七杀": "General structure",
+        "正财": "Steward structure",
+        "偏财": "Horizon structure",
+        "正印": "Sage structure",
+        "偏印": "Alchemist structure",
+        "食神": "Artisan structure",
+        "伤官": "Virtuoso structure",
+        "建禄": "Self-made structure",
+        "月刃": "Rival structure",
+        "月劫": "Rival structure"
+      },
+      "of": [],
+      "unreachable": null,
+      "basis": "格局 by 子平真诠: the stem the month branch reveals names the structure. Eight god structures, and 建禄, 月刃, 月劫 when the month branch is the Day Master's own.",
+      "count_source": "src/engine/depth/chartDepth.js · STRUCTURE_NAME:35. 8 god structures + 建禄 + 月刃 + 月劫. Two share the English name Rival structure",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "STRUCTURE_STATE"
+        ]
+      }
+    },
+    {
+      "id": "STRUCTURE_STATUS",
+      "display": "STRUCTURE_STATUS",
+      "name": "Formed, strained, broken",
+      "kind": "primitive",
+      "count": 3,
+      "members": [
+        "formed",
+        "strained",
+        "broken"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "成格 and 破格: a structure stands formed, stands under strain, or is broken.",
+      "count_source": "src/engine/depth/chartDepth.js · structureOf:54",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "STRUCTURE_STATE"
+        ]
+      }
+    },
+    {
+      "id": "BOND",
+      "display": "BOND",
+      "name": "The bonds between branches",
+      "kind": "primitive",
+      "count": 6,
+      "members": [
+        "bind",
+        "clash",
+        "punish",
+        "harm",
+        "frame",
+        "selfpunish"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The bonds two or three branches of one chart can hold: 六合 bind, 六冲 clash, 刑 punish, 六害 harm, 三合 and 半合 frame, 自刑 self-punish.",
+      "count_source": "src/components/reading/depthResolve.js · BOND_KEY:55. 7 classical bonds map onto 6 keys",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "BOND_GATE_SET"
+        ]
+      }
+    },
+    {
+      "id": "TG_PAIRING",
+      "display": "TG_PAIRING",
+      "name": "The nine pairings of gods",
+      "kind": "primitive",
+      "count": 9,
+      "members": [
+        "shishen_zhi_sha",
+        "shang_guan_pei_yin",
+        "xiao_shen_duo_shi",
+        "shang_guan_jian_guan",
+        "sha_yin_xiang_sheng",
+        "bi_jie_duo_cai",
+        "shi_shang_sheng_cai",
+        "cai_guan_xiang_sheng",
+        "guan_yin_xiang_sheng"
+      ],
+      "member_names": {
+        "shishen_zhi_sha": "食神制杀",
+        "shang_guan_pei_yin": "伤官配印",
+        "xiao_shen_duo_shi": "枭神夺食",
+        "shang_guan_jian_guan": "伤官见官",
+        "sha_yin_xiang_sheng": "杀印相生",
+        "bi_jie_duo_cai": "比劫夺财",
+        "shi_shang_sheng_cai": "食伤生财",
+        "cai_guan_xiang_sheng": "财官相生",
+        "guan_yin_xiang_sheng": "官印相生"
+      },
+      "alias_sets": [
+        {
+          "id": "PAIRING_RULE",
+          "name": "The pairing rules of the engine",
+          "members": [
+            "shishen_zhi_sha",
+            "shang_guan_pei_yin",
+            "xiao_shen_duo_shi",
+            "shang_guan_jian_guan",
+            "sha_yin_xiang_sheng",
+            "bi_jie_duo_cai",
+            "shi_shang_sheng_cai",
+            "cai_guan_xiang_sheng",
+            "guan_yin_xiang_sheng"
+          ],
+          "count_source": "src/engine/depth/pairings.js · PAIRING_RULES:13",
+          "note": "The same nine members as TG_PAIRING. Kept so the engine constant has a row."
+        }
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "Nine named pairings of gods from the classics: 食神制杀, 伤官配印, 枭神夺食, 伤官见官, 杀印相生, 比劫夺财, 食伤生财, 财官相生, 官印相生. Each holds only under its classical condition.",
+      "count_source": "src/content/tgPatterns.js · TG_PATTERNS:20. engine/depth/pairings.js PAIRING_RULES keys: 9",
+      "station_folder": "TG_PATTERN",
+      "status": "live",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D)."
+      },
+      "new_axis_check": {
+        "station_folder": "TG_PATTERN",
+        "rea01_line": 41
+      },
+      "used_by": {
+        "variables": 4,
+        "as_form": 0,
+        "part_of": [
+          "TG_PAIRING_DOMAIN"
+        ]
+      }
+    },
+    {
+      "id": "LIFE_STAGE",
+      "display": "LIFE_STAGE",
+      "name": "The twelve life stages",
+      "kind": "primitive",
+      "count": 12,
+      "members": [
+        "长生",
+        "沐浴",
+        "冠带",
+        "临官",
+        "帝旺",
+        "衰",
+        "病",
+        "死",
+        "墓",
+        "绝",
+        "胎",
+        "养"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "十二长生: the twelve stages a stem passes through across the twelve branches, from 长生 to 养.",
+      "count_source": "src/engine/dayMetrics.js · STAGES:55",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "TRIGRAM",
+      "display": "TRIGRAM",
+      "name": "The eight trigrams",
+      "kind": "primitive",
+      "count": 8,
+      "members": [
+        "乾",
+        "兑",
+        "离",
+        "震",
+        "巽",
+        "坎",
+        "艮",
+        "坤"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "八卦: the eight trigrams. Two of them stacked make a hexagram.",
+      "count_source": "src/engine/almanac/heluo.js · TRI:30",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "HEXAGRAM",
+      "display": "HEXAGRAM",
+      "name": "The sixty-four hexagrams",
+      "kind": "computed",
+      "count": 64,
+      "members_rule": "64 members: HEXAGRAM",
+      "members_sample": [
+        "1",
+        "2",
+        "3",
+        "64"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "六十四卦: eight trigrams squared. The year reading gives the reader one hexagram a year by 河洛理数, worked from the chart and the year, with one of its six lines.",
+      "count_source": "src/engine/almanac/heluo.js · GRID:40. 8 trigrams (TRI) squared. Each has 6 lines: 384 line units",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 4,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STEM_BAND",
+      "display": "STEM·BAND",
+      "name": "Day Master by condition",
+      "kind": "compound",
+      "count": 30,
+      "members": [
+        "甲_concentrated",
+        "甲_balanced",
+        "甲_open",
+        "乙_concentrated",
+        "乙_balanced",
+        "乙_open",
+        "丙_concentrated",
+        "丙_balanced",
+        "丙_open",
+        "丁_concentrated",
+        "丁_balanced",
+        "丁_open",
+        "戊_concentrated",
+        "戊_balanced",
+        "戊_open",
+        "己_concentrated",
+        "己_balanced",
+        "己_open",
+        "庚_concentrated",
+        "庚_balanced",
+        "庚_open",
+        "辛_concentrated",
+        "辛_balanced",
+        "辛_open",
+        "壬_concentrated",
+        "壬_balanced",
+        "壬_open",
+        "癸_concentrated",
+        "癸_balanced",
+        "癸_open"
+      ],
+      "of": [
+        "STEM",
+        "CONDITION"
+      ],
+      "unreachable": null,
+      "basis": "日主 by 身强弱: each of the ten Day Masters in each of the three conditions.",
+      "count_source": "src/content/stemVariants.js · STEM_VARIANTS:18",
+      "station_folder": "STEM_BAND",
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": "STEM_BAND",
+        "rea01_line": 32
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "REA_03 section 1 marks STEM·BAND Planned. It is written 30 of 30 and drawn."
+    },
+    {
+      "id": "ELEMENT_GOD",
+      "display": "ELEMENT·GOD",
+      "name": "God by the Day Master's element",
+      "kind": "compound",
+      "count": 50,
+      "members_rule": "50 members: ELEMENT × GOD",
+      "members_sample": [
+        "木_比肩",
+        "木_劫财",
+        "木_食神",
+        "水_正印"
+      ],
+      "of": [
+        "ELEMENT",
+        "GOD"
+      ],
+      "unreachable": null,
+      "basis": "十神 by 日主五行: the element a god takes is fixed by the Day Master's element, so each god is written once for each of the five.",
+      "count_source": "src/content/k2.js · K2_CELLS:77",
+      "station_folder": "ELEMENT_GOD",
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": "ELEMENT_GOD",
+        "rea01_line": 20
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "REA_03 section 1 marks ELEMENT·GOD Planned. It is written 50 of 50 and drawn."
+    },
+    {
+      "id": "ELEMENT_PAIR",
+      "display": "ELEMENT·PAIR",
+      "name": "Day Master element by energy element",
+      "kind": "compound",
+      "count": 25,
+      "members": [
+        "木_木",
+        "木_火",
+        "木_土",
+        "木_金",
+        "木_水",
+        "火_木",
+        "火_火",
+        "火_土",
+        "火_金",
+        "火_水",
+        "土_木",
+        "土_火",
+        "土_土",
+        "土_金",
+        "土_水",
+        "金_木",
+        "金_火",
+        "金_土",
+        "金_金",
+        "金_水",
+        "水_木",
+        "水_火",
+        "水_土",
+        "水_金",
+        "水_水"
+      ],
+      "of": [
+        "ELEMENT",
+        "ELEMENT"
+      ],
+      "unreachable": null,
+      "basis": "生克 between two of the five elements: the Day Master's element against an energy's element, in order. Twenty relations and the five same pairs.",
+      "count_source": "src/content/pairs.js · PAIR_CELLS:20. mergedReading.js PAIR_HEAD 25, PAIR_HEAD_YIN 25",
+      "station_folder": "ELEMENT_PAIR",
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": "ELEMENT_PAIR",
+        "rea01_line": 34
+      },
+      "used_by": {
+        "variables": 8,
+        "as_form": 0,
+        "part_of": [
+          "ELEMENT_PAIR_CARRY_STATE"
+        ]
+      },
+      "note": "REA_03 section 1 has no row for ELEMENT·PAIR ×25. REA_01 has it."
+    },
+    {
+      "id": "GOD_POSITION",
+      "display": "GOD·POSITION",
+      "name": "God by seat",
+      "kind": "compound",
+      "count": 70,
+      "members_rule": "70 members: GOD × POSITION",
+      "members_sample": [
+        "bijian_year_stem",
+        "bijian_year_branch",
+        "bijian_month_stem",
+        "zhengyin_hour_branch"
+      ],
+      "of": [
+        "GOD",
+        "POSITION"
+      ],
+      "unreachable": null,
+      "basis": "十神 by 宫位: the same god reads differently in each seat (the day branch speaks of the partner, the month pillar of work, the year pillar of roots, the hour pillar of what comes after). Ten gods by seven seats.",
+      "count_source": "src/content/positions.js · POSITION_READINGS:57. 10 gods x 7 seats = 70",
+      "station_folder": "POSITION",
+      "status": "live",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1)."
+      },
+      "new_axis_check": {
+        "station_folder": "POSITION",
+        "rea01_line": 39
+      },
+      "used_by": {
+        "variables": 3,
+        "as_form": 0,
+        "part_of": [
+          "GOD_POSITION_DOMAIN"
+        ]
+      }
+    },
+    {
+      "id": "ELEMENT_PAIR_OTHER",
+      "display": "ELEMENT_PAIR_OTHER",
+      "name": "Two different elements, in order",
+      "kind": "compound",
+      "count": 20,
+      "members_rule": "ELEMENT × ELEMENT, less the cells cut",
+      "of": [
+        "ELEMENT",
+        "ELEMENT"
+      ],
+      "unreachable": "5 cut: the five same pairs have no relation to name",
+      "basis": "ELEMENT_PAIR without the five same pairs: the twenty 生克 relations between two different elements.",
+      "count_source": "src/content/ladder.js · LADDER:19",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "ELEMENT_GOD_DIRECTION",
+      "display": "ELEMENT·GOD·DIRECTION",
+      "name": "God by Day Master element, to grow or to release",
+      "kind": "compound",
+      "count": 100,
+      "members_rule": "100 members: ELEMENT × GOD × DIRECTION",
+      "members_sample": [
+        "wood_比肩_grow",
+        "wood_比肩_release",
+        "wood_劫财_grow",
+        "water_正印_release"
+      ],
+      "of": [
+        "ELEMENT",
+        "GOD",
+        "DIRECTION"
+      ],
+      "unreachable": null,
+      "basis": "十神 by 日主五行, read as 喜 or 忌: the same god is a gift where the chart grows its element and a cost where the chart must release it.",
+      "count_source": "src/content/k2.js · K2_CELLS:77. Engine: dense run: 100 of 100 cells met (catalyst and friction)",
+      "station_folder": "ELEMENT_GOD",
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": "ELEMENT_GOD",
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Held inside the ELEMENT_GOD files as the two keys catalyst and friction. Named ELEMENT_GOD_POLE before ruling 28."
+    },
+    {
+      "id": "ELEMENT_PAIR_CARRY_STATE",
+      "display": "ELEMENT·PAIR·CARRY_STATE",
+      "name": "Element pair by carry state",
+      "kind": "compound",
+      "count": 115,
+      "members_rule": "ELEMENT_PAIR × CARRY_STATE, less the cells cut",
+      "of": [
+        "ELEMENT_PAIR",
+        "CARRY_STATE"
+      ],
+      "unreachable": "85 cut of 200: 35 cells do not exist (unrooted is the core's alone, and wide, missing and spared belong to another element), and the 50 catalyst and friction cells have no reader (journeyData.js stateTurn reads six states)",
+      "basis": "A pair of elements read by how the chart holds the energy: too little of one it wants, too much of one it does not, or a core with no root.",
+      "count_source": "src/components/journey/journeyData.js · CARRY_POLES:306. Engine: dense run: 115 of 115 cells met",
+      "station_folder": "ELEMENT_PAIR",
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "SPECIAL_FAMILY": "One of its parts is a computed state (CARRY_STATE).",
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": "ELEMENT_PAIR",
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STEM_ELEMENT",
+      "display": "STEM·ELEMENT",
+      "name": "Day Master by energy element",
+      "kind": "compound",
+      "count": 50,
+      "members_rule": "50 members: STEM × ELEMENT",
+      "members_sample": [
+        "jia_wood",
+        "jia_fire",
+        "jia_earth",
+        "gui_water"
+      ],
+      "of": [
+        "STEM",
+        "ELEMENT"
+      ],
+      "unreachable": null,
+      "basis": "日主 by 五行: each Day Master with each of the five elements as an energy of its chart. One scroll painting each.",
+      "count_source": "src/components/journey/inkArt.jsx · stripArt:31. 10 stems x 5 elements. 50 files on disk. Engine: dense run: 50 of 50 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "ELEMENT_POLARITY",
+      "display": "ELEMENT·POLARITY",
+      "name": "Element by polarity",
+      "kind": "compound",
+      "count": 10,
+      "members": [
+        "wood_yang",
+        "wood_yin",
+        "fire_yang",
+        "fire_yin",
+        "earth_yang",
+        "earth_yin",
+        "metal_yang",
+        "metal_yin",
+        "water_yang",
+        "water_yin"
+      ],
+      "of": [
+        "ELEMENT",
+        "POLARITY"
+      ],
+      "unreachable": null,
+      "basis": "An element in its yang or yin form: the ten stems seen as energies. One hero painting each.",
+      "count_source": "src/components/journey/inkArt.jsx · energyHero:32. 10 files on disk",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STEM_MONTH",
+      "display": "STEM·MONTH",
+      "name": "Day Master by birth month",
+      "kind": "compound",
+      "count": 120,
+      "members_rule": "10 stems x 12 month branches",
+      "members_sample": [
+        "甲_子",
+        "甲_丑",
+        "甲_寅",
+        "癸_亥"
+      ],
+      "of": [
+        "STEM",
+        "BRANCH"
+      ],
+      "unreachable": null,
+      "basis": "調候 by 穷通宝鉴: what each Day Master needs in each month of birth. Ten stems by twelve month branches.",
+      "count_source": "src/engine/depth/seasonTable.js · SEASON_TABLE:3. 10 stems x 12 month branches. Engine: main run: 120 of 120 cells met. dense run: 120 of 120, the rarest cell 2,698 charts",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "GOD_DOMAIN",
+      "display": "GOD·DOMAIN",
+      "name": "God by the part of life it rules",
+      "kind": "compound",
+      "count": 30,
+      "members_rule": "GOD × DOMAIN, less the cells cut",
+      "of": [
+        "GOD",
+        "DOMAIN"
+      ],
+      "unreachable": "50 cut of 80: a god rules three of the eight parts of life",
+      "basis": "Each god rules three parts of life (偏财 rules Wealth, Family, Social). Love is carried by the Day Gate and by no god, so it never appears here.",
+      "count_source": "src/engine/almanac/index.js · RULING:35. Engine: calendar run: 30 of 30 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 3,
+        "as_form": 0,
+        "part_of": [
+          "GOD_DOMAIN_PERIOD_SIDE"
+        ]
+      }
+    },
+    {
+      "id": "GOD_DOMAIN_PERIOD_SIDE",
+      "display": "GOD·DOMAIN·PERIOD_SIDE",
+      "name": "God by part of life, helping or heavy",
+      "kind": "compound",
+      "count": 60,
+      "members_rule": "GOD_DOMAIN × PERIOD_SIDE",
+      "of": [
+        "GOD_DOMAIN",
+        "PERIOD_SIDE"
+      ],
+      "unreachable": null,
+      "basis": "A god's period (a decade, a month, a day) read for one part of life it rules, as a period the chart welcomes or one that weighs on it.",
+      "count_source": "src/components/reading/domainsResolve.js · decadePole:74. Engine: main run: all 120 decade lines met (60 cells in two tenses), and all 120 day and month pairs",
+      "station_folder": "GOD",
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "SPECIAL_FAMILY": "One of its parts is computed for the period (PERIOD_SIDE).",
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A)."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": "GOD",
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 3,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "GOD_POSITION_DOMAIN",
+      "display": "GOD·POSITION·DOMAIN",
+      "name": "Seat by the part of life it rules",
+      "kind": "compound",
+      "count": 160,
+      "members_rule": "GOD_POSITION × DOMAIN, less the cells cut",
+      "of": [
+        "GOD_POSITION",
+        "DOMAIN"
+      ],
+      "unreachable": "400 cut of 560: a seat rules two or three of the eight parts of life (POSITION.domains holds 160 names)",
+      "basis": "A god in a seat speaks to two or three parts of life: those the god rules that the seat can carry.",
+      "count_source": "src/content/positions.js · POSITION_READINGS:57",
+      "station_folder": "POSITION",
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": "POSITION",
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "TG_PAIRING_DOMAIN",
+      "display": "TG_PAIRING·DOMAIN",
+      "name": "Pairing by the part of life it touches",
+      "kind": "compound",
+      "count": 18,
+      "members_rule": "TG_PAIRING × DOMAIN, less the cells cut",
+      "of": [
+        "TG_PAIRING",
+        "DOMAIN"
+      ],
+      "unreachable": "54 cut of 72: a pairing targets one to three parts of life",
+      "basis": "Each classical pairing is filed under the one to three parts of life it bears on (食伤生财 under Wealth).",
+      "count_source": "src/content/tgPatterns.js · TG_PATTERNS:20",
+      "station_folder": "TG_PATTERN",
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder TG_PATTERN (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": "TG_PATTERN",
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STAR_GATE",
+      "display": "STAR·GATE",
+      "name": "Star by the gate it sits in",
+      "kind": "compound",
+      "count": 68,
+      "members_rule": "STAR × GATE, less the cells cut",
+      "of": [
+        "STAR",
+        "GATE"
+      ],
+      "unreachable": "8 cut of 76: 魁罡 is read from the day pillar alone, 空亡 never falls on the Day Gate, and 孤辰, 寡宿, 红鸾, 天喜 are read from the year branch and never sit on it",
+      "basis": "神煞 by 宫位: a star reads by the pillar it sits in. 天乙 at the Day Gate speaks of the partner, at the Month Gate of work.",
+      "count_source": "src/content/depthStars.js · STAR_UNITS:3. Engine: main and young runs: 68 of 68 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "GOD_SHOWN",
+      "display": "GOD·SHOWN",
+      "name": "God by how it shows",
+      "kind": "compound",
+      "count": 30,
+      "members": [
+        "比肩_hidden",
+        "比肩_rooted",
+        "比肩_shown",
+        "劫财_hidden",
+        "劫财_rooted",
+        "劫财_shown",
+        "食神_hidden",
+        "食神_rooted",
+        "食神_shown",
+        "伤官_hidden",
+        "伤官_rooted",
+        "伤官_shown",
+        "偏财_hidden",
+        "偏财_rooted",
+        "偏财_shown",
+        "正财_hidden",
+        "正财_rooted",
+        "正财_shown",
+        "七杀_hidden",
+        "七杀_rooted",
+        "七杀_shown",
+        "正官_hidden",
+        "正官_rooted",
+        "正官_shown",
+        "偏印_hidden",
+        "偏印_rooted",
+        "偏印_shown",
+        "正印_hidden",
+        "正印_rooted",
+        "正印_shown"
+      ],
+      "of": [
+        "GOD",
+        "SHOWN"
+      ],
+      "unreachable": null,
+      "basis": "透干: a god the season asks for shows on a stem, is rooted as a branch's main stem, or hides as a lesser stem.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. Engine: dense run: 30 of 30 cells met (and 10 absent cells, which read no line)",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "One of its parts is a computed state (SHOWN)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "GOD_SEEN_KIND",
+      "display": "GOD·SEEN_KIND",
+      "name": "God seen plainly or carried inside",
+      "kind": "compound",
+      "count": 20,
+      "members": [
+        "比肩_inside",
+        "比肩_plain",
+        "劫财_inside",
+        "劫财_plain",
+        "食神_inside",
+        "食神_plain",
+        "伤官_inside",
+        "伤官_plain",
+        "偏财_inside",
+        "偏财_plain",
+        "正财_inside",
+        "正财_plain",
+        "七杀_inside",
+        "七杀_plain",
+        "正官_inside",
+        "正官_plain",
+        "偏印_inside",
+        "偏印_plain",
+        "正印_inside",
+        "正印_plain"
+      ],
+      "of": [
+        "GOD",
+        "SEEN_KIND"
+      ],
+      "unreachable": null,
+      "basis": "A god on a stem is what others see. A god held as a branch's main stem is carried inside.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "DOMAIN_GATE",
+      "display": "DOMAIN·GATE",
+      "name": "Part of life by a gate with no seat for it",
+      "kind": "compound",
+      "count": 21,
+      "members_rule": "DOMAIN × GATE, less the cells cut",
+      "of": [
+        "DOMAIN",
+        "GATE"
+      ],
+      "unreachable": "11 cut of 32: seven parts of life by three gates are written",
+      "basis": "A part of life with no seat in a gate reads a gap line for that chapter of life.",
+      "count_source": "src/content/domains.js · DOMAINS_CONTENT:3",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_VOLUME",
+      "display": "FAMILY·VOLUME",
+      "name": "Function by amount",
+      "kind": "compound",
+      "count": 25,
+      "members": [
+        "body_absent",
+        "body_thin",
+        "body_present",
+        "body_abundant",
+        "body_dominant",
+        "mind_absent",
+        "mind_thin",
+        "mind_present",
+        "mind_abundant",
+        "mind_dominant",
+        "expression_absent",
+        "expression_thin",
+        "expression_present",
+        "expression_abundant",
+        "expression_dominant",
+        "action_absent",
+        "action_thin",
+        "action_present",
+        "action_abundant",
+        "action_dominant",
+        "order_absent",
+        "order_thin",
+        "order_present",
+        "order_abundant",
+        "order_dominant"
+      ],
+      "of": [
+        "FAMILY",
+        "VOLUME"
+      ],
+      "unreachable": null,
+      "basis": "Each of the five functions at each of the five amounts the chart can hold of it.",
+      "count_source": "src/content/ladder.js · LADDER:19. Engine: dense run: 25 of 25 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_LEVEL_BAND",
+      "display": "FAMILY·LEVEL_BAND",
+      "name": "Function by low, middle, high",
+      "kind": "compound",
+      "count": 15,
+      "members": [
+        "body_low",
+        "body_mid",
+        "body_high",
+        "mind_low",
+        "mind_mid",
+        "mind_high",
+        "expression_low",
+        "expression_mid",
+        "expression_high",
+        "action_low",
+        "action_mid",
+        "action_high",
+        "order_low",
+        "order_mid",
+        "order_high"
+      ],
+      "of": [
+        "FAMILY",
+        "LEVEL_BAND"
+      ],
+      "unreachable": null,
+      "basis": "Each function at the three bands the amount folds to: low, middle, high.",
+      "count_source": "src/content/ladder.js · LADDER_NOTICE_BAND:317. Engine: dense run: 15 of 15 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "One of its parts is a computed outcome (LEVEL_BAND)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_POLE",
+      "display": "FAMILY·POLE",
+      "name": "Function by grow, release, keep",
+      "kind": "compound",
+      "count": 15,
+      "members": [
+        "body_grow",
+        "body_release",
+        "body_keep",
+        "mind_grow",
+        "mind_release",
+        "mind_keep",
+        "expression_grow",
+        "expression_release",
+        "expression_keep",
+        "action_grow",
+        "action_release",
+        "action_keep",
+        "order_grow",
+        "order_release",
+        "order_keep"
+      ],
+      "of": [
+        "FAMILY",
+        "POLE"
+      ],
+      "unreachable": null,
+      "basis": "Each function as an energy to grow, to release or to keep.",
+      "count_source": "src/content/ladder.js · LADDER_TRY_POLE:318. Engine: dense run: 15 of 15 cells met (keep in a Balanced chart only)",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_BRIDGE",
+      "display": "FAMILY·BRIDGE",
+      "name": "Function by a bridging case",
+      "kind": "compound",
+      "count": 10,
+      "members": [
+        "body_low_release",
+        "body_high_grow",
+        "mind_low_release",
+        "mind_high_grow",
+        "expression_low_release",
+        "expression_high_grow",
+        "action_low_release",
+        "action_high_grow",
+        "order_low_release",
+        "order_high_grow"
+      ],
+      "of": [
+        "FAMILY",
+        "BRIDGE"
+      ],
+      "unreachable": null,
+      "basis": "Each function in the two cases where the amount and the step pull apart: little of an energy to release, much of an energy to grow.",
+      "count_source": "src/content/ladder.js · ladderTry:323. Engine: dense run: 10 of 10 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "One of its parts is a computed case (BRIDGE)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_DIRECTION",
+      "display": "FAMILY·DIRECTION",
+      "name": "Function by grow or release",
+      "kind": "compound",
+      "count": 10,
+      "members": [
+        "body_grow",
+        "body_release",
+        "mind_grow",
+        "mind_release",
+        "expression_grow",
+        "expression_release",
+        "action_grow",
+        "action_release",
+        "order_grow",
+        "order_release"
+      ],
+      "of": [
+        "FAMILY",
+        "DIRECTION"
+      ],
+      "unreachable": null,
+      "basis": "Each function as an energy the chart grows or one it releases.",
+      "count_source": "src/components/reading/chaptersResolve.js · readEnergy:52",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 3,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_GATE_DIRECTION",
+      "display": "FAMILY·GATE·DIRECTION",
+      "name": "Function by gate, to grow or to release",
+      "kind": "compound",
+      "count": 40,
+      "members_rule": "40 members: FAMILY × GATE × DIRECTION",
+      "members_sample": [
+        "body_year_grow",
+        "body_year_release",
+        "body_month_grow",
+        "order_hour_release"
+      ],
+      "of": [
+        "FAMILY",
+        "GATE",
+        "DIRECTION"
+      ],
+      "unreachable": null,
+      "basis": "The function a gate's pillar carries, in each of the four chapters of life, as an energy the chart grows or releases.",
+      "count_source": "src/components/reading/chaptersResolve.js · resolveEnergyChapters:80. Engine: main and young runs: all 100 written units met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_DOMAIN_DIRECTION",
+      "display": "FAMILY·DOMAIN·DIRECTION",
+      "name": "Function by part of life, to grow or to release",
+      "kind": "compound",
+      "count": 80,
+      "members_rule": "80 members: FAMILY × DOMAIN × DIRECTION",
+      "members_sample": [
+        "body_Career_grow",
+        "body_Career_release",
+        "body_Wealth_grow",
+        "order_Growth_release"
+      ],
+      "of": [
+        "FAMILY",
+        "DOMAIN",
+        "DIRECTION"
+      ],
+      "unreachable": null,
+      "basis": "What a function brings to each part of life, as an energy the chart grows or releases.",
+      "count_source": "src/components/reading/chaptersResolve.js · resolveEnergyChapters:80. Engine: main run: 80 of 80 chapter lines met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "CONDITION_FAMILY",
+      "display": "CONDITION·FAMILY",
+      "name": "Condition by function (not the core)",
+      "kind": "compound",
+      "count": 12,
+      "members_rule": "CONDITION × FAMILY, less the cells cut",
+      "of": [
+        "CONDITION",
+        "FAMILY"
+      ],
+      "unreachable": "3 cut of 15: the core (Body) reads tpl_now_line · core",
+      "basis": "What each of the four other functions does for a Day Master in each condition. The core reads its own line.",
+      "count_source": "src/content/mergedReading.js · NOW_LINE:135. Engine: dense run: 12 of 12 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "LEVEL",
+      "display": "LEVEL",
+      "name": "The five levels of a measure",
+      "kind": "computed",
+      "count": 5,
+      "members": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "A measure reads on five steps. The steps are cut by fixed thresholds in the engine.",
+      "count_source": "src/engine/functionMetrics.js · traitLevel:24. trait_share_steps [0,6,14,24] make 5 levels. dayMetrics.js and compatMetrics.js return level 1 to 5",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed outcome: the level a measure takes for this chart, this day or this pair."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "LEVEL_BAND",
+      "display": "LEVEL_BAND",
+      "name": "Low, middle, high",
+      "kind": "computed",
+      "count": 3,
+      "members": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The five levels folded to the three a line is written for: low (1, 2), middle (3), high (4, 5).",
+      "count_source": "src/content/metrics.js · FUNCTION_METRIC_SCALE:18. the constant has 4 keys. The 3 bands are its key bands. engine/functionMetrics.js bandOf returns one of the 3",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of FAMILY_LEVEL_BAND, FUNCTION_MEASURE_BAND, DAY_MEASURE_BAND, PAIR_MEASURE_BAND, DOMAIN_MEASURE_BAND.",
+        "SPECIAL_FAMILY": "A computed outcome: the band a measure's level falls in."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "FAMILY_LEVEL_BAND",
+          "FUNCTION_MEASURE_BAND",
+          "DAY_MEASURE_BAND",
+          "PAIR_MEASURE_BAND",
+          "DOMAIN_MEASURE_BAND"
+        ]
+      }
+    },
+    {
+      "id": "THREAD_STAND",
+      "display": "THREAD_STAND",
+      "name": "The five stands on a thread",
+      "kind": "computed",
+      "count": 5,
+      "members": [
+        "You, clearly",
+        "You, a little",
+        "Even",
+        "Them, a little",
+        "Them, clearly"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "A measure between two ends reads as one of five stands: clearly one end, a little that way, even, a little the other way, clearly the other end.",
+      "count_source": "src/components/dashboard/tabs/CompatB1.jsx · WHERE:71",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed outcome: where a thread measure stands."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "LIFT",
+      "display": "LIFT",
+      "name": "The lift of a period",
+      "kind": "computed",
+      "count": 5,
+      "members": [
+        "Weighs on you",
+        "Leans against you",
+        "Even",
+        "Leans with you",
+        "Lifts you"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "How a period's mix of elements sits with the chart's 喜忌, in five steps from weighs on you to lifts you.",
+      "count_source": "src/components/dashboard/almanac/almanacResolve.js · LIFT_WORD:35. engine/almanac/index.js liftOf returns step 0 to 4. Engine: calendar run: 5 of 5 steps met for a day and for a month",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed outcome of a period read against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "ENERGY_STATE",
+      "display": "ENERGY_STATE",
+      "name": "The state of a period's energy",
+      "kind": "computed",
+      "count": 7,
+      "members": [
+        "grow",
+        "need",
+        "heavy",
+        "even",
+        "core_over",
+        "core_under",
+        "core_even"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "How a period's element stands to the chart: wanted and scarce (need), wanted and held (grow), unwanted (heavy), even, and for the Day Master's own element over, under or even.",
+      "count_source": "src/engine/almanac/index.js · energyState:153. read from the function body: need, grow, heavy, even, and three for the core element. Engine: main and calendar runs: 7 of 7 states met for a day, a month and a year",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of FAMILY_ENERGY_STATE.",
+        "SPECIAL_FAMILY": "A computed class joined from POLE, VOLUME and CONDITION (ruling 6)."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "FAMILY_ENERGY_STATE"
+        ]
+      }
+    },
+    {
+      "id": "FAMILY_ENERGY_STATE",
+      "display": "FAMILY·ENERGY_STATE",
+      "name": "Function by the state of its energy",
+      "kind": "computed",
+      "count": 17,
+      "members_rule": "FAMILY × ENERGY_STATE, less the cells cut",
+      "of": [
+        "FAMILY",
+        "ENERGY_STATE"
+      ],
+      "unreachable": "18 cut of 35: Body takes only the three core states and the others never take them (16), and Mind and Order are never even (2). In a Balanced chart the officer and resource elements are the two the chart grows (calculator.js CATALYST_MAP)",
+      "basis": "A period's energy read by the function it is to the Day Master and by its state. The Day Master's own element takes its own three states, and the other four take the rest.",
+      "count_source": "src/engine/almanac/index.js · energyState:153. Engine: main run and calendar run: 17 cells met for a day, a month and a year. The station writes 19 a period",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A).",
+        "SPECIAL_FAMILY": "Keyed by a computed state of a period (ENERGY_STATE)."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 12,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FAMILY_PERIOD_POLE",
+      "display": "FAMILY·PERIOD·POLE",
+      "name": "Function of a period's energy by grow, release, even",
+      "kind": "computed",
+      "count": 13,
+      "members_rule": "FAMILY × POLE, less the cells cut",
+      "of": [
+        "FAMILY",
+        "POLE"
+      ],
+      "unreachable": "2 cut of 15: Mind and Order are never even",
+      "basis": "A period's energy by its function and by what the chart does with it: grow, release, or even.",
+      "count_source": "src/components/dashboard/almanac/almanacResolve.js · SIGN_WORD:34. Engine: calendar run: 13 cells met for a day and for a year",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed for a period, not a standing class of the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 3,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "PERIOD_SIDE",
+      "display": "PERIOD_SIDE",
+      "name": "A period that helps or weighs",
+      "kind": "computed",
+      "count": 2,
+      "members": [
+        "helping",
+        "heavy"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "喜忌 of a passing period: heavy when its element is one the chart releases, helping otherwise. Two sides.",
+      "count_source": "src/components/reading/domainsResolve.js · decadePole:74 to 79: heavy for an energy to release and for the core of a chart that is not Underfueled, helping for every other energy, one held even or absent included. components/dashboard/almanac/almanacResolve.js:102 with engine/almanac/index.js:225: helping whenever the sign is zero or above. The two homes disagree on the own element of a Balanced chart (see FOUND_ON_THE_WAY.md). REA_01 does not name it",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_DOMAIN_PERIOD_SIDE.",
+        "SPECIAL_FAMILY": "Computed for a period against the chart (ruling 20)."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "GOD_DOMAIN_PERIOD_SIDE"
+        ]
+      }
+    },
+    {
+      "id": "GROUND",
+      "display": "GROUND",
+      "name": "The ground under a period's energy",
+      "kind": "computed",
+      "count": 5,
+      "members": [
+        "feeds",
+        "drains",
+        "presses",
+        "resists",
+        "matches"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "生克 inside one pillar: how the branch's element stands to the stem's. It feeds it, drains it, presses it, resists it, or matches it.",
+      "count_source": "src/engine/almanac/index.js · groundRelation:145. Engine: calendar run: 5 of 5 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a period's own stem and branch."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "GROUND_DIRECTION"
+        ]
+      }
+    },
+    {
+      "id": "GROUND_DIRECTION",
+      "display": "GROUND·DIRECTION",
+      "name": "Ground by grow or release",
+      "kind": "computed",
+      "count": 10,
+      "members": [
+        "feeds_grow",
+        "feeds_release",
+        "drains_grow",
+        "drains_release",
+        "presses_grow",
+        "presses_release",
+        "resists_grow",
+        "resists_release",
+        "matches_grow",
+        "matches_release"
+      ],
+      "of": [
+        "GROUND",
+        "DIRECTION"
+      ],
+      "unreachable": null,
+      "basis": "The ground under a chapter's or a decade's energy, read for an energy the chart grows or one it releases.",
+      "count_source": "src/components/reading/chaptersResolve.js · groundKeys:46",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "One of its parts is computed (GROUND)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "CARRY_STATE",
+      "display": "CARRY_STATE",
+      "name": "The carry states of an energy",
+      "kind": "computed",
+      "count": 8,
+      "members": [
+        "catalyst",
+        "friction",
+        "wide",
+        "missing",
+        "spared",
+        "thin",
+        "excess",
+        "unrooted"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "How the chart holds an energy, by its side and its amount: catalyst, friction, wide, missing, spared, thin, excess, unrooted.",
+      "count_source": "src/components/journey/journeyData.js · CARRY_POLES:306. Engine: dense run: the six states the page reads were all met. catalyst and friction are written and never read",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of ELEMENT_PAIR_CARRY_STATE.",
+        "SPECIAL_FAMILY": "A computed state joined from POLE and VOLUME."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "ELEMENT_PAIR_CARRY_STATE"
+        ]
+      }
+    },
+    {
+      "id": "NEED_STATE",
+      "display": "NEED_STATE",
+      "name": "What the chart needs",
+      "kind": "computed",
+      "count": 7,
+      "members": [
+        "absent",
+        "thin",
+        "present",
+        "abundant",
+        "dominant",
+        "same",
+        "balanced"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The state of the energy a chart most needs, as the type line names it: the five amounts, the same element as the mode, or a balanced chart that needs none.",
+      "count_source": "src/content/mergedReading.js · TYPE_LINE:189",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed state (ruling 23)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "BRIDGE",
+      "display": "BRIDGE",
+      "name": "The two bridging cases",
+      "kind": "computed",
+      "count": 2,
+      "members": [
+        "low_release",
+        "high_grow"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The two cases where amount and step pull apart: a low amount of an energy to release, a high amount of an energy to grow.",
+      "count_source": "src/content/ladder.js · ladderTry:323",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed case (ruling 23)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "FAMILY_BRIDGE"
+        ]
+      }
+    },
+    {
+      "id": "STRENGTH_TEST_OUTCOME",
+      "display": "STRENGTH_TEST_OUTCOME",
+      "name": "The outcomes of the strength score",
+      "kind": "computed",
+      "count": 4,
+      "members": [
+        "season_and_root",
+        "neither",
+        "season_only",
+        "root_only"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The four ways the 得令 得地 得势 score reads out on the Codex panel.",
+      "count_source": "src/content/mergedReading.js · CODEX_TESTS:209",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed outcome (ruling 23)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "TEST_RESULT",
+      "display": "TEST_RESULT",
+      "name": "The result of one strength test",
+      "kind": "computed",
+      "count": 3,
+      "members": [
+        "pass",
+        "pass_same",
+        "fail"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "How one of the three strength tests (得令 season, 得地 root, 得势 allies) comes out: passed, passed because the season is the Day Master's own element, or failed.",
+      "count_source": "src/content/mergedReading.js · CODEX_TESTS:209. Engine: main run: each of the three tests met passed and failed",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed outcome (ruling 23)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 3,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STRUCTURE_RULE",
+      "display": "STRUCTURE_RULE",
+      "name": "The rule that named the structure",
+      "kind": "computed",
+      "count": 9,
+      "members": [
+        "jie",
+        "lu",
+        "main",
+        "middle",
+        "none",
+        "own",
+        "passed",
+        "ren",
+        "residual"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "Which rule of 子平真诠 named the structure: 建禄, 月刃, 月劫, the main, middle or residual hidden stem showing on a stem (透), the main stem deciding when none shows, or the Day Master's own element passed over.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. read from the keys structure_rule.<rule>. Engine: dense run: 9 of 9 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed outcome of the structure rule."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "BREAKER",
+      "display": "BREAKER",
+      "name": "What breaks or strains a structure",
+      "kind": "computed",
+      "count": 16,
+      "members": [
+        "alchemist",
+        "cured",
+        "drained",
+        "excess",
+        "general",
+        "heavy",
+        "heavywealth",
+        "idle",
+        "magistrate",
+        "mixed",
+        "money",
+        "none",
+        "peers",
+        "starved",
+        "unchecked",
+        "virtuoso"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "破格 and 救应: what stands against a structure (官杀混杂, 枭神夺食, 财多身弱 and the like), or none, or cured.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. read from the third token of the keys STRUCTURE <id> · status.<status>.<breaker>. depthResolve.js builds it from structureOf’s breaker (BREAKER_ID, line 210). Engine: dense run: 16 of 16 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE.",
+        "SPECIAL_FAMILY": "A computed outcome of the structure rules."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "STRUCTURE_STATE"
+        ]
+      }
+    },
+    {
+      "id": "BREAKER_DETAIL",
+      "display": "BREAKER_DETAIL",
+      "name": "The path that formed a structure",
+      "kind": "computed",
+      "count": 12,
+      "members": [
+        "branch",
+        "drained",
+        "general",
+        "guarded",
+        "jinshui",
+        "officer",
+        "output",
+        "peers",
+        "seal",
+        "shielded",
+        "shuimu",
+        "wealth"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The classical route by which a structure stands formed: the helper that completes it or the cure that answers what stood against it.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. read from the keys STRUCTURE <id> · status.<status>.<breaker>.<detail>. Engine: dense run: 12 of 12 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE.",
+        "SPECIAL_FAMILY": "A computed outcome of the structure rules."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "STRUCTURE_STATE"
+        ]
+      }
+    },
+    {
+      "id": "STRUCTURE_STATE",
+      "display": "STRUCTURE_STATE",
+      "name": "The state of a structure",
+      "kind": "computed",
+      "count": 87,
+      "members_rule": "STRUCTURE × STRUCTURE_STATUS × BREAKER × BREAKER_DETAIL, less the cells cut",
+      "of": [
+        "STRUCTURE",
+        "STRUCTURE_STATUS",
+        "BREAKER",
+        "BREAKER_DETAIL"
+      ],
+      "unreachable": "the full product is 11 × 3 × 16 × 13. The code allows 88 states and the run met 87",
+      "basis": "格局成败: each structure with its status, what breaks it, and the path that formed it. The status rides inside the cell, because a breaker fixes whether the structure is strained or broken.",
+      "count_source": "src/engine/depth/chartDepth.js · stateV2:122. Engine: dense run, 337,129 charts: 87 states met (55 by structure, status and breaker). The code allows one more, a Horizon structure formed with nothing against it and no helper, which was not met. Main run, 42,600 charts: 85",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Keyed by a computed outcome of the structure rules."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Ruling 27: the count stands at 87 and replaces the reading of ruling 10 that made the status a form."
+    },
+    {
+      "id": "SHOWN",
+      "display": "SHOWN",
+      "name": "Shown, rooted, hidden",
+      "kind": "computed",
+      "count": 3,
+      "members": [
+        "hidden",
+        "rooted",
+        "shown"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "透 and 藏: a stem the season asks for shows on a stem, is the main stem of a branch, or hides as a lesser stem.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. read from the keys GOD <id> · season_need.<shown>. No constant",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A computed state."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "GOD_SHOWN"
+        ]
+      }
+    },
+    {
+      "id": "SEEN_KIND",
+      "display": "SEEN_KIND",
+      "name": "Seen plainly or carried inside",
+      "kind": "computed",
+      "count": 2,
+      "members": [
+        "inside",
+        "plain"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "A god on a stem is seen plainly. A god held in a branch is carried inside.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. read from the keys GOD <id> · seen.<kind>",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_SEEN_KIND.",
+        "SPECIAL_FAMILY": "A computed state."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "GOD_SEEN_KIND"
+        ]
+      }
+    },
+    {
+      "id": "GATE_SET",
+      "display": "GATE_SET",
+      "name": "The gates a bond joins",
+      "kind": "computed",
+      "count": 11,
+      "members": [
+        "day_hour",
+        "month_day",
+        "month_day_hour",
+        "month_hour",
+        "year_day",
+        "year_day_hour",
+        "year_hour",
+        "year_month",
+        "year_month_day",
+        "year_month_day_hour",
+        "year_month_hour"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "Which two, three or four gates a bond between branches joins.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. read from the keys bond.<bond>.<gates>",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of BOND_GATE_SET.",
+        "SPECIAL_FAMILY": "A computed set."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "BOND_GATE_SET"
+        ]
+      }
+    },
+    {
+      "id": "BOND_GATE_SET",
+      "display": "BOND·GATE_SET",
+      "name": "Bond by the gates it joins",
+      "kind": "computed",
+      "count": 41,
+      "members_rule": "BOND × GATE_SET, less the cells cut",
+      "of": [
+        "BOND",
+        "GATE_SET"
+      ],
+      "unreachable": "25 cut of 66: a two-branch bond joins two gates, a frame or a three-way punishment joins up to four",
+      "basis": "A bond read by the gates it joins: a clash between the Month and Day Gates sets work against home.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "One of its parts is computed (GATE_SET)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "YEAR_REACTION",
+      "display": "YEAR_REACTION",
+      "name": "The reactions of a year",
+      "kind": "computed",
+      "count": 14,
+      "members": [
+        "yangren_qisha",
+        "shishen_qisha",
+        "sha_yin",
+        "guansha",
+        "cai_guansha",
+        "shangguan_guan",
+        "guan_yin",
+        "xiao_shi",
+        "shishang_cai",
+        "shangguan_yin",
+        "bijie_cai",
+        "cai_yin",
+        "bijie_bang",
+        "feeds_heavy"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "What the year's god does on meeting a god of the chart or of the decade, by the named classical reactions (羊刃驾杀, 食神制杀, 杀印相生, 官杀混杂, 财生官杀, 伤官见官, 官印相生, 枭神夺食, 食伤生财, 伤官配印, 比劫夺财, 财坏印, 比劫帮身), and the year that feeds an energy already too strong.",
+      "count_source": "src/engine/almanac/yearReactions.js · REACTION_ID:37. Engine: main run: 14 of 14 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from the year's stem against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "YEAR_REACTION_FAMILY"
+        ]
+      }
+    },
+    {
+      "id": "YEAR_REACTION_FAMILY",
+      "display": "YEAR_REACTION·FAMILY",
+      "name": "Reaction by the function of the year's god",
+      "kind": "computed",
+      "count": 22,
+      "members_rule": "YEAR_REACTION × FAMILY, less the cells cut",
+      "of": [
+        "YEAR_REACTION",
+        "FAMILY"
+      ],
+      "unreachable": "48 cut of 70: each reaction belongs to one or two functions of the year's god",
+      "basis": "A reaction as it reads from the side of the year's god: 食神制杀 reads one way in a 七杀 year and another in a 食神 year.",
+      "count_source": "src/engine/almanac/yearReactions.js · TABLE:39. Engine: main and calendar runs: 22 of 22 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from the year against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "YEAR_REACTION_FAMILY_STRENGTH"
+        ]
+      }
+    },
+    {
+      "id": "YEAR_REACTION_FAMILY_STRENGTH",
+      "display": "YEAR_REACTION·FAMILY·STRENGTH",
+      "name": "Reaction by function and strength",
+      "kind": "computed",
+      "count": 42,
+      "members_rule": "YEAR_REACTION_FAMILY × STRENGTH, less the cells cut",
+      "of": [
+        "YEAR_REACTION_FAMILY",
+        "STRENGTH"
+      ],
+      "unreachable": "2 cut of 44: 羊刃驾杀 needs a strong Day Master and 比劫帮身 a weak one",
+      "basis": "The same reaction read for a strong and for a weak Day Master.",
+      "count_source": "src/engine/almanac/yearReactions.js · reactions:56. Engine: main and calendar runs: 42 met. The station writes 44",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from the year against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "MEET_KIND",
+      "display": "MEET_KIND",
+      "name": "Rare meetings of a year sign",
+      "kind": "computed",
+      "count": 4,
+      "members": [
+        "birth_same",
+        "day_opposed",
+        "day_same",
+        "decade_same"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The year's sign repeats the day pillar (伏吟), opposes it (反吟, 天克地冲), repeats the decade's pillar, or repeats the sign of the birth year.",
+      "count_source": "src/content/year.js · YEAR_UNITS:3. read from the keys meet.<kind>. engine/almanac/yearSign.js builds them. Engine: main run: 4 of 4 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from the year's sign against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 4,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "TURN_KIND",
+      "display": "TURN_KIND",
+      "name": "The three turning months of a year",
+      "kind": "computed",
+      "count": 3,
+      "members": [
+        "clash",
+        "double",
+        "loud"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The month that doubles the year's branch, the month that clashes it (冲太岁), and the loudest of the other ten for this chart.",
+      "count_source": "src/content/year.js · YEAR_UNITS:3. read from the keys turn.<kind>.<pole>",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of TURN_KIND_POLE.",
+        "SPECIAL_FAMILY": "Computed for a year."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "TURN_KIND_POLE"
+        ]
+      }
+    },
+    {
+      "id": "TURN_KIND_POLE",
+      "display": "TURN_KIND·POLE",
+      "name": "Turning month by grow, release, even",
+      "kind": "computed",
+      "count": 9,
+      "members": [
+        "clash_grow",
+        "clash_release",
+        "clash_keep",
+        "double_grow",
+        "double_release",
+        "double_keep",
+        "loud_grow",
+        "loud_release",
+        "loud_keep"
+      ],
+      "of": [
+        "TURN_KIND",
+        "POLE"
+      ],
+      "unreachable": null,
+      "basis": "Each turning month read by what the chart does with that month's energy.",
+      "count_source": "src/engine/almanac/yearReactions.js · turningPoints:84. Engine: calendar run: 9 of 9 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed for a year."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "DOMAIN_STATE",
+      "display": "DOMAIN_STATE",
+      "name": "How a period touches a part of life",
+      "kind": "computed",
+      "count": 4,
+      "members": [
+        "quiet",
+        "open",
+        "tested",
+        "mixed"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "What a day, a month or a year does to one of the eight parts of life: nothing (quiet), a helping touch (open), a hard touch (tested), or both at once (mixed). The engine sums the period's energy, its landings and its star days on each part and reads the sign of the sum.",
+      "count_source": "src/engine/almanac/index.js · readPeriod:230 (r.dir). The words are CUE in components/dashboard/almanac/AlmanacViews.jsx:171",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a period against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "EVENT_KIND",
+      "display": "EVENT_KIND",
+      "name": "The six landings",
+      "kind": "computed",
+      "count": 6,
+      "members": [
+        "clash",
+        "punish",
+        "harm",
+        "bind",
+        "frame",
+        "repeat"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The ways a passing branch meets a branch of the chart: 六冲 clash, 刑 punish, 六害 harm, 六合 bind, 三合 and 半合 frame, 自刑 repeat.",
+      "count_source": "src/engine/almanac/index.js · KIND:43. BOND_KIND maps 7 classical bonds onto the 6: {\"六合\":\"bind\",\"六冲\":\"clash\",\"刑\":\"punish\",\"六害\":\"harm\",\"半合\":\"frame\",\"三合\":\"frame\",\"自刑\":\"repeat\"}",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a period's branch against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "EVENT_KIND_GATE"
+        ]
+      }
+    },
+    {
+      "id": "EVENT_KIND_GATE",
+      "display": "EVENT_KIND·GATE",
+      "name": "Landing by the gate it lands on",
+      "kind": "computed",
+      "count": 24,
+      "members": [
+        "clash_year",
+        "clash_month",
+        "clash_day",
+        "clash_hour",
+        "punish_year",
+        "punish_month",
+        "punish_day",
+        "punish_hour",
+        "harm_year",
+        "harm_month",
+        "harm_day",
+        "harm_hour",
+        "bind_year",
+        "bind_month",
+        "bind_day",
+        "bind_hour",
+        "frame_year",
+        "frame_month",
+        "frame_day",
+        "frame_hour",
+        "repeat_year",
+        "repeat_month",
+        "repeat_day",
+        "repeat_hour"
+      ],
+      "of": [
+        "EVENT_KIND",
+        "GATE"
+      ],
+      "unreachable": null,
+      "basis": "A landing read by the gate it lands on: a clash on the Month Gate shakes work, on the Day Gate home.",
+      "count_source": "src/engine/almanac/index.js · readPeriod:178. Engine: calendar run: 24 of 24 met as the lead of a day. A month or a year leads with 20 (a repeat scores under the lead line) and lands all 24",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a period against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 6,
+        "as_form": 0,
+        "part_of": [
+          "LANDING"
+        ]
+      }
+    },
+    {
+      "id": "LANDING",
+      "display": "LANDING",
+      "name": "The lead landing of a period, or none",
+      "kind": "computed",
+      "count": 25,
+      "members_rule": "the 24 cells of EVENT_KIND_GATE, and none",
+      "of": [
+        "EVENT_KIND_GATE"
+      ],
+      "unreachable": null,
+      "basis": "How a period lands on a chart: the landing that leads it and the gate it lands on, or no landing. The year's animal reads by it.",
+      "count_source": "src/engine/almanac/index.js · readPeriod:178. Engine: calendar run, 20,448 charts over the sixty years 2024 to 2083: a year leads with 21 of the 25 at most (a repeat scores under the lead line), and with 13 to 21 by sign, since each branch has landings another outranks (a Snake year leads with 13). 1,180 sign by landing cells met of 1,500",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a period against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "LEAD_KIND",
+      "display": "LEAD_KIND",
+      "name": "What leads a period",
+      "kind": "computed",
+      "count": 12,
+      "members": [
+        "clash",
+        "punish",
+        "harm",
+        "bind",
+        "frame",
+        "repeat",
+        "star",
+        "void",
+        "return",
+        "turned",
+        "mark",
+        "quiet"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "What leads a day: one of the six landings, a star day, a Void day (空亡), the day pillar returning (伏吟) or turned over (反吟), a calendar mark, or nothing.",
+      "count_source": "src/engine/almanac/index.js · RARITY:47. 12 for a day. A month or a year takes 8 of them (clash, punish, harm, bind, frame, repeat, void, quiet). Engine: calendar run: 12 of 12 met for a day, 6 for a month and for a year (the five landings that can lead, and quiet)",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a period against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "PERIOD_LEAD"
+        ]
+      }
+    },
+    {
+      "id": "PILLAR_ECHO",
+      "display": "PILLAR_ECHO",
+      "name": "The reader's own day comes back",
+      "kind": "computed",
+      "count": 2,
+      "members": [
+        "return",
+        "turned"
+      ],
+      "member_names": {
+        "return": "伏吟, the day pillar returns",
+        "turned": "反吟, the day pillar turned over"
+      },
+      "of": [],
+      "unreachable": null,
+      "basis": "伏吟 and 反吟: a day whose pillar is the reader's own day pillar again, or its opposite in both stem and branch. Two of the twelve leads of a day, and the only two that read the pillar line.",
+      "count_source": "components/dashboard/almanac/almanacResolve.js · landing:96 reads pillar.return or pillar.turned. The station holds the two units (TEMPLATED/tpl_almanac.json). The other ten leads read other variables",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a day against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "PERIOD_LEAD",
+      "display": "PERIOD_LEAD",
+      "name": "The lead of a period, in full",
+      "kind": "computed",
+      "count": 37,
+      "members_rule": "LEAD_KIND × GATE × MARK × STAR_DAY, less the cells cut",
+      "of": [
+        "LEAD_KIND",
+        "GATE",
+        "MARK",
+        "STAR_DAY"
+      ],
+      "unreachable": "a new decade never leads (the birthday mark of the same day comes first), and 文昌, 红鸾 score under the lead line",
+      "basis": "Every lead a day can take: 24 landings by gate, four marks, five star days, return, turned, Void, and a quiet day.",
+      "count_source": "src/engine/almanac/index.js · readPeriod:178. Engine: main and calendar runs: 37 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a day against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "MARK",
+      "display": "MARK",
+      "name": "The marks of a reader's calendar",
+      "kind": "computed",
+      "count": 5,
+      "members": [
+        "year",
+        "month",
+        "birthday",
+        "gate",
+        "decade"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The dated turns of a reader's calendar: a new 立春 year, a new solar month, the birthday, a new gate, a new decade (大运).",
+      "count_source": "src/engine/almanac/index.js · MARK_SCORE:46. Engine: main and calendar runs: 4 of 5 lead a day. A new decade falls on the birthday and the birthday mark leads",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A calendar event of one reader."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "PERIOD_LEAD"
+        ]
+      }
+    },
+    {
+      "id": "STAR_DAY",
+      "display": "STAR_DAY",
+      "name": "The stars of a passing day",
+      "kind": "computed",
+      "count": 8,
+      "members": [
+        "tianyi",
+        "kongwang",
+        "taohua",
+        "yima",
+        "tiande",
+        "yuede",
+        "wenchang",
+        "hongluan"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The eight stars the engine reads on a passing day: 天乙, 空亡, 桃花, 驿马, 天德, 月德, 文昌, 红鸾.",
+      "count_source": "src/engine/almanac/index.js · STAR_DAY:45. Engine: calendar run: 5 lead a day (天乙, 桃花, 驿马, 天德, 月德). 空亡 leads as the Void day. 文昌 and 红鸾 never lead",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Computed from a day against the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": [
+          "PERIOD_LEAD"
+        ]
+      }
+    },
+    {
+      "id": "DAY_SIGN",
+      "display": "DAY_SIGN",
+      "name": "The signs of a day's lead",
+      "kind": "computed",
+      "count": 8,
+      "members": [
+        "sign-bind",
+        "sign-clash",
+        "sign-frame",
+        "sign-harm",
+        "sign-punish",
+        "sign-repeat",
+        "sign-star",
+        "sign-void"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The eight icon signs of a day: six landings, a star day, a Void day.",
+      "count_source": "src/icons/readingIcons.js · READING_ICONS:26. 6 landing kinds + star + void. This is the icon list. The engine’s own class is LEAD_KIND",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Keyed by a day's computed lead."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "TIE",
+      "display": "TIE",
+      "name": "How two branches stand",
+      "kind": "pair",
+      "count": 7,
+      "members": [
+        "bind",
+        "join",
+        "clash",
+        "punish",
+        "harm",
+        "repeat",
+        "same"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "How two people's branches of the same pillar stand: 六合 bind, 三合 join, 六冲 clash, 刑 punish, 六害 harm, 自刑 repeat, or the same branch.",
+      "count_source": "src/engine/compatMetrics.js · TIE_WORD:79. Engine: main run: 7 of 7 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Its home is two charts at once."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "FUNCTION_MEASURE",
+      "display": "FUNCTION_MEASURE",
+      "name": "The fifteen function measures",
+      "kind": "primitive",
+      "count": 15,
+      "members": [
+        "Body.independence",
+        "Body.competitiveness",
+        "Body.solo_team",
+        "Mind.intuition",
+        "Mind.stability",
+        "Mind.instinct_research",
+        "Expression.warmth",
+        "Expression.creativity",
+        "Expression.reserved_expressive",
+        "Action.ambition",
+        "Action.discipline",
+        "Action.focused_multitasking",
+        "Order.leadership",
+        "Order.responsibility",
+        "Order.flexible_structured"
+      ],
+      "of": [
+        "FAMILY"
+      ],
+      "unreachable": null,
+      "basis": "Three measures for each of the five functions: one for each of its two gods (Independence for 比肩, Competitiveness for 劫财) and one style thread.",
+      "count_source": "src/content/metrics.js · FUNCTION_METRICS:53. station FUNCTION_METRICS/*.json bars",
+      "station_folder": "FUNCTION_METRICS",
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": "FUNCTION_METRICS",
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "FUNCTION_MEASURE_BAND"
+        ]
+      },
+      "note": "The folder FUNCTION_METRICS holds one file a function, three measures in each."
+    },
+    {
+      "id": "DAY_MEASURE",
+      "display": "DAY_MEASURE",
+      "name": "The five day measures",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "drive",
+        "mood",
+        "stamina",
+        "closeness",
+        "mind"
+      ],
+      "member_names": {
+        "drive": "Drive",
+        "mood": "Mood",
+        "stamina": "Stamina",
+        "closeness": "Intimacy",
+        "mind": "Instinct vs Intellect"
+      },
+      "of": [],
+      "unreachable": null,
+      "basis": "Five measures of a day for this chart: Drive, Mood, Stamina, Intimacy, and the thread Instinct against Intellect. Read from the day's gods, its 十二长生 stage and its landings.",
+      "count_source": "src/engine/dayMetrics.js · dayMetrics:95",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "A measure of a day against the chart, not a standing class of the chart."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 5,
+        "as_form": 0,
+        "part_of": [
+          "DAY_MEASURE_BAND"
+        ]
+      }
+    },
+    {
+      "id": "PAIR_MEASURE",
+      "display": "PAIR_MEASURE",
+      "name": "The seven pair measures",
+      "kind": "pair",
+      "count": 7,
+      "members": [
+        "chemistry",
+        "comfort",
+        "trust",
+        "growth",
+        "lasting",
+        "gives",
+        "leads"
+      ],
+      "member_names": {
+        "chemistry": "Chemistry",
+        "comfort": "Comfort",
+        "trust": "Trust",
+        "growth": "Growth",
+        "lasting": "Lasting",
+        "gives": "Who gives",
+        "leads": "Who leads"
+      },
+      "of": [],
+      "unreachable": null,
+      "basis": "Seven measures of two charts together: Chemistry, Comfort, Trust, Growth, Lasting, and the threads Who gives and Who leads.",
+      "count_source": "src/engine/compatMetrics.js · compatMetrics:97",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "Its home is two charts at once."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 5,
+        "as_form": 0,
+        "part_of": [
+          "PAIR_MEASURE_BAND"
+        ]
+      }
+    },
+    {
+      "id": "DOMAIN_MEASURE",
+      "display": "DOMAIN_MEASURE",
+      "name": "The three measures of a part of life",
+      "kind": "primitive",
+      "count": 3,
+      "members": [
+        "weight",
+        "year",
+        "effort"
+      ],
+      "member_names": {
+        "weight": "Weight",
+        "year": "This year",
+        "effort": "How it comes"
+      },
+      "of": [
+        "DOMAIN"
+      ],
+      "unreachable": null,
+      "basis": "Three measures of one part of life: its weight (how many seats rule it), this year, and how it comes (the share of its seats held by energies to grow).",
+      "count_source": "src/components/journey/JourneyStage.jsx · domMeasure:605. read from the function body, not a constant",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "Read from a function body, and one member is a reading of the year in progress."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": [
+          "DOMAIN_MEASURE_BAND"
+        ]
+      }
+    },
+    {
+      "id": "FUNCTION_MEASURE_BAND",
+      "display": "FUNCTION_MEASURE·BAND",
+      "name": "Function measure by band (and side, for a trait)",
+      "kind": "computed",
+      "count": 75,
+      "members_rule": "FUNCTION_MEASURE × LEVEL_BAND × DIRECTION, less the cells cut",
+      "of": [
+        "FUNCTION_MEASURE",
+        "LEVEL_BAND",
+        "DIRECTION"
+      ],
+      "unreachable": "15 cut of 90: the five style threads are not written by side",
+      "basis": "The grain of a written line for a function measure: a trait by its band and by whether the energy is one to grow or to release, a style thread by its three stands.",
+      "count_source": "src/content/metrics.js · FUNCTION_METRICS:53. Engine: dense run: 75 of 75 cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "Keyed by a computed outcome (ruling 9)."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "The 75 retired drafts sit in FUNCTION_METRICS/*.json under retired_gloss, outside the live fields."
+    },
+    {
+      "id": "DAY_MEASURE_BAND",
+      "display": "DAY_MEASURE·BAND",
+      "name": "Day measure by band",
+      "kind": "computed",
+      "count": 15,
+      "members": [
+        "drive=Drive_low",
+        "drive=Drive_mid",
+        "drive=Drive_high",
+        "mood=Mood_low",
+        "mood=Mood_mid",
+        "mood=Mood_high",
+        "stamina=Stamina_low",
+        "stamina=Stamina_mid",
+        "stamina=Stamina_high",
+        "closeness=Intimacy_low",
+        "closeness=Intimacy_mid",
+        "closeness=Intimacy_high",
+        "mind=Instinct vs Intellect_low",
+        "mind=Instinct vs Intellect_mid",
+        "mind=Instinct vs Intellect_high"
+      ],
+      "of": [
+        "DAY_MEASURE",
+        "LEVEL_BAND"
+      ],
+      "unreachable": null,
+      "basis": "The grain of a written line for a day measure: four level measures by low, middle, high, and the thread by its three stands.",
+      "count_source": "src/engine/dayMetrics.js · dayMetrics:95. Engine: main run: 25 of 25 measure by level cells met, so all 15 bands",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "Keyed by a computed outcome of a day (ruling 9)."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "PAIR_MEASURE_BAND",
+      "display": "PAIR_MEASURE·BAND",
+      "name": "Pair measure by band",
+      "kind": "pair",
+      "count": 21,
+      "members": [
+        "chemistry=Chemistry_low",
+        "chemistry=Chemistry_mid",
+        "chemistry=Chemistry_high",
+        "comfort=Comfort_low",
+        "comfort=Comfort_mid",
+        "comfort=Comfort_high",
+        "trust=Trust_low",
+        "trust=Trust_mid",
+        "trust=Trust_high",
+        "growth=Growth_low",
+        "growth=Growth_mid",
+        "growth=Growth_high",
+        "lasting=Lasting_low",
+        "lasting=Lasting_mid",
+        "lasting=Lasting_high",
+        "gives=Who gives_low",
+        "gives=Who gives_mid",
+        "gives=Who gives_high",
+        "leads=Who leads_low",
+        "leads=Who leads_mid",
+        "leads=Who leads_high"
+      ],
+      "of": [
+        "PAIR_MEASURE",
+        "LEVEL_BAND"
+      ],
+      "unreachable": null,
+      "basis": "The grain of a written line for a pair measure: five level measures by low, middle, high, and two threads by their three stands.",
+      "count_source": "src/engine/compatMetrics.js · compatMetrics:97. Engine: main run: 35 of 35 measure by level cells met, so all 21 bands",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "Keyed by a computed outcome of two charts (rulings 8 and 9)."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "DOMAIN_MEASURE_BAND",
+      "display": "DOMAIN_MEASURE·BAND",
+      "name": "Domain measure by band",
+      "kind": "computed",
+      "count": 9,
+      "members": [
+        "weight=Weight_low",
+        "weight=Weight_mid",
+        "weight=Weight_high",
+        "year=This year_low",
+        "year=This year_mid",
+        "year=This year_high",
+        "effort=How it comes_low",
+        "effort=How it comes_mid",
+        "effort=How it comes_high"
+      ],
+      "of": [
+        "DOMAIN_MEASURE",
+        "LEVEL_BAND"
+      ],
+      "unreachable": null,
+      "basis": "The grain of a written line for a measure of a part of life: three measures by three bands.",
+      "count_source": "src/components/journey/JourneyStage.jsx · domMeasure:605. Engine: main run: weight met at 1 to 5, how it comes at 1 to 5 and not shown",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 1 of its 1 variable wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "Keyed by a computed outcome (ruling 9)."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "JIAZI",
+      "display": "JIAZI",
+      "name": "The sixty signs",
+      "kind": "calendar",
+      "count": 60,
+      "members_rule": "no list constant in code. The count is lcm(10, 12) = 60. VARY_CARDINALITY.annualPillar = 60. tpl_year holds written units for these year signs: (丁未, 丙午, 乙巳)",
+      "of": [
+        "STEM",
+        "BRANCH"
+      ],
+      "unreachable": "60 cut of 120: a yang stem pairs with a yang branch only",
+      "basis": "六十甲子: stems and branches step together, so a year, a month, a day or an hour carries one of sixty signs. The year reading is written once a year sign.",
+      "count_source": "src/engine/calculator.js · HS:28. no list constant in code. The count is lcm(10, 12) = 60. VARY_CARDINALITY.annualPillar = 60. tpl_year holds written units for these year signs: (丁未, 丙午, 乙巳). Engine: dense run: 60 of 60 met as day, month, year and hour signs. calendar run: the sixty years 2024 to 2083 carry each sign once",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 17,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "The contract file lists annualPillar 60 as available. No list of the sixty stands in code: the count is the least common multiple of 10 and 12."
+    },
+    {
+      "id": "ANIMAL",
+      "display": "ANIMAL",
+      "name": "The twelve animals",
+      "kind": "calendar",
+      "count": 12,
+      "members": [
+        "Rat",
+        "Ox",
+        "Tiger",
+        "Rabbit",
+        "Dragon",
+        "Snake",
+        "Horse",
+        "Goat",
+        "Monkey",
+        "Rooster",
+        "Dog",
+        "Pig"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "生肖: the twelve animals name the twelve branches of a year. A year's animal is its branch.",
+      "count_source": "src/engine/almanac/yearSign.js · YEAR_ANIMAL:19. Engine: calendar run: 12 of 12 met over 2024 to 2035",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A calendar sign of the year, not of the chart."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "WORLD_YEAR",
+      "display": "WORLD_YEAR",
+      "name": "The years with a world hexagram",
+      "kind": "calendar",
+      "count": 9,
+      "members": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031",
+        "2032"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The world's hexagram for a year, entered by hand for 2024 to 2032. One a year.",
+      "count_source": "src/engine/almanac/yearReactions.js · WORLD:94",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 4 of its 5 variables wait for content a ruling asks for (ruling 24).",
+        "SPECIAL_FAMILY": "A calendar class that grows: one entry a year, nine entered."
+      },
+      "new_axis_tier": "to_write",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 5,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "SOLAR_TERM",
+      "display": "SOLAR_TERM",
+      "name": "The twelve month-opening terms",
+      "kind": "calendar",
+      "count": 12,
+      "members": [
+        "小寒",
+        "立春",
+        "惊蛰",
+        "清明",
+        "立夏",
+        "芒种",
+        "小暑",
+        "立秋",
+        "白露",
+        "寒露",
+        "立冬",
+        "大雪"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "节: the twelve solar terms that open the twelve months of the 立春 year, 小寒 to 大雪.",
+      "count_source": "src/engine/almanac/solarTerms.js · TERM_NAMES:5",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads.",
+        "SPECIAL_FAMILY": "A calendar class."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "PERIOD",
+      "display": "PERIOD",
+      "name": "Day, month, year",
+      "kind": "calendar",
+      "count": 3,
+      "members": [
+        "day",
+        "month",
+        "year"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The three horizons of the Almanac. Life Chapters and Stars add the decade (大运) in their own keys.",
+      "count_source": "src/engine/almanac/index.js · RARITY:47. resolveAlmanac takes four kinds (day, hub, month, year): the hub is a view over the three. Life Chapters and Stars add decade as a fourth period in their keys",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 3,
+        "part_of": []
+      },
+      "note": "A part of TIME_SPAN (chapter, decade, year, month, day), which the lift is measured over."
+    },
+    {
+      "id": "TIME_SPAN",
+      "display": "TIME_SPAN",
+      "name": "Chapter, decade, year, month, day",
+      "kind": "calendar",
+      "count": 5,
+      "members": [
+        "chapter",
+        "decade",
+        "year",
+        "month",
+        "day"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The five spans a pillar is set against the chart for: a gate's own pillar (a life chapter, 四柱), a decade (大运), a year (流年), a month (流月) and a day (流日). The lift of each is measured the same way.",
+      "count_source": "components/reading/chaptersResolve.js · liftOf at lines 63 (chapter), 85 (decade), 173 and 193 (year). components/dashboard/almanac/almanacResolve.js reads it for a day, a month and a year. PERIOD (day, month, year) is the Almanac's own set and is a part of this one",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STAR_ARRIVAL_PERIOD",
+      "display": "STAR_ARRIVAL_PERIOD",
+      "name": "A star that arrives with a decade or a year",
+      "kind": "calendar",
+      "count": 2,
+      "members": [
+        "decade",
+        "year"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "A star not in the chart can arrive with a decade (大运) or with a year (流年).",
+      "count_source": "src/content/depthStars.js · STAR_UNITS:3. read from the keys STAR <id> · arriving.<decade|year>",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a set of outcomes the engine or a page reads.",
+        "SPECIAL_FAMILY": "A calendar horizon."
+      },
+      "new_axis_tier": "part_only",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "LUNAR_SIDE",
+      "display": "LUNAR_SIDE",
+      "name": "Lunar New Year before or after 立春",
+      "kind": "calendar",
+      "count": 2,
+      "members": [
+        "after",
+        "before"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The reading year runs from 立春. The Lunar New Year falls before it in some years and after it in others, and the page says which.",
+      "count_source": "src/components/dashboard/almanac/yearResolve.js · lunarUnit:74. yearResolve.js builds lunar.before or lunar.after. Engine: calendar run: both sides met over 2024 to 2035",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A calendar fact of the year."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "ELEMENT_PAIR_UNORDERED",
+      "display": "ELEMENT_PAIR_UNORDERED",
+      "name": "Two Day Master elements, in either order",
+      "kind": "pair",
+      "count": 15,
+      "members": [
+        "Metal×Metal",
+        "Wood×Wood",
+        "Fire×Fire",
+        "Earth×Earth",
+        "Water×Water",
+        "Metal×Fire",
+        "Metal×Wood",
+        "Metal×Water",
+        "Earth×Metal",
+        "Fire×Wood",
+        "Earth×Wood",
+        "Water×Wood",
+        "Earth×Fire",
+        "Fire×Water",
+        "Earth×Water"
+      ],
+      "of": [
+        "ELEMENT",
+        "ELEMENT"
+      ],
+      "unreachable": "10 cut of 25: a pair reads the same in either order",
+      "basis": "Two people's Day Master elements: the five same pairs and the ten mixed ones. The pair reading is written once a pair (owner ruling CBR-4 A).",
+      "count_source": "src/content/compatContent.js · COMPAT_PAIR_TEXT:3. engine/compatibility.js SCORES has the same 15 keys. Engine: main run: 15 of 15 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "PAIR_RELATION",
+      "display": "PAIR_RELATION",
+      "name": "How one element stands to the other",
+      "kind": "pair",
+      "count": 5,
+      "members": [
+        "same",
+        "you-generate",
+        "they-generate",
+        "you-control",
+        "they-control"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "生克 between two Day Masters: the same element, you feed them, they feed you, you check them, they check you.",
+      "count_source": "src/content/compatContent.js · COMPAT_TEASER:81. Engine: main run: 5 of 5 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "COMPAT_ART",
+      "display": "COMPAT_ART",
+      "name": "The picture class of a pair",
+      "kind": "pair",
+      "count": 11,
+      "members": [
+        "same",
+        "water_wood",
+        "wood_fire",
+        "fire_earth",
+        "earth_metal",
+        "metal_water",
+        "fire_metal",
+        "metal_wood",
+        "wood_earth",
+        "earth_water",
+        "water_fire"
+      ],
+      "of": [
+        "ELEMENT",
+        "ELEMENT"
+      ],
+      "unreachable": "14 cut of 25: the five same pairs share one painting, and a feeding or checking pair shares one in either order",
+      "basis": "The painting of a pair: the two Day Master elements are the same (1), one feeds the other (相生, 5), or one checks the other (相克, 5).",
+      "count_source": "src/components/journey/inkArt.jsx · compatArt:80. 1 + 5 + 5. 11 files on disk. Engine: compatArt run over all 25 ordered pairs: 11 pictures, 11 on disk. main run: 11 met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 1,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "TENSE",
+      "display": "TENSE",
+      "name": "Tense",
+      "kind": "form",
+      "count": 3,
+      "members": [
+        "coming",
+        "now",
+        "lived"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "A line written for the same archetype at different moments of a life: lived, now, coming. The station also writes ahead, lived_past, early, late and teen for some lines.",
+      "count_source": "src/components/reading/depthResolve.js · gateTense:77",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 12,
+        "part_of": []
+      },
+      "note": "A form, not an axis (ruling 5)."
+    },
+    {
+      "id": "HEXAGRAM_LINE",
+      "display": "HEXAGRAM_LINE",
+      "name": "The six lines of a hexagram",
+      "kind": "form",
+      "count": 6,
+      "members": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "六爻: the six lines of a hexagram. A reader meets one line a year, so the six are forms of one hexagram.",
+      "count_source": "src/content/year.js · YEAR_UNITS:3. Engine: main run: 384 of 384 hexagram by line cells met",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 2,
+        "part_of": []
+      },
+      "note": "A form of HEXAGRAM (ruling 7)."
+    },
+    {
+      "id": "WORLD_PART",
+      "display": "WORLD_PART",
+      "name": "The ten parts of the world reading",
+      "kind": "form",
+      "count": 10,
+      "members": [
+        "asks",
+        "body",
+        "ends",
+        "gathers",
+        "heard",
+        "light",
+        "mood",
+        "sign",
+        "turns",
+        "work"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The ten fixed parts one world hexagram is read in: its sign, mood, light, ends, work, what gathers, what is heard, the body, what turns, and what it asks.",
+      "count_source": "src/content/year.js · YEAR_UNITS:3",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 4,
+        "part_of": []
+      },
+      "note": "The parts of one reading are a form (ruling 17)."
+    },
+    {
+      "id": "PART",
+      "display": "PART",
+      "name": "The parts of one reading",
+      "kind": "form",
+      "count": 0,
+      "members_rule": "named on each variable",
+      "of": [],
+      "unreachable": null,
+      "basis": "A fixed set of parts one variant is written in (a heading, a body and a step. A phrase and a description). The number of parts is given on each variable as its forms.",
+      "count_source": "no constant: named on each variable",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": 39
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 58,
+        "part_of": []
+      },
+      "note": "A form, not an axis (ruling 17). The count is 0 here because it differs by variable."
+    },
+    {
+      "id": "TIER",
+      "display": "TIER",
+      "name": "The three tiers",
+      "kind": "form",
+      "count": 3,
+      "members": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "Not a chart class: the three membership tiers. A line written once a tier is a form of the same archetype.",
+      "count_source": "src/infra/pricing.js · TIERS:9",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 1,
+        "part_of": []
+      },
+      "note": "The contract file lists free, pro, internal, mixed. The pricing code has free, seeker, advisor."
+    },
+    {
+      "id": "ALTERNATE",
+      "display": "ALTERNATE",
+      "name": "Alternates a and b",
+      "kind": "alternate",
+      "count": 2,
+      "members": [
+        "a",
+        "b"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "Two versions of the same line, so a daily reader does not meet the same sentence twice running. Not an archetype.",
+      "count_source": "src/components/reading/chaptersResolve.js · second:163",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "An alternate, not an axis (ruling 5)."
+    },
+    {
+      "id": "TEMPLATED",
+      "display": "TEMPLATED",
+      "name": "Written once",
+      "kind": "primitive",
+      "count": 1,
+      "members": [
+        "one"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "A line or a sentence pattern written once for every reader. No archetype varies it. Its slots fill from other variables.",
+      "count_source": "no constant: The folder TEMPLATED also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains and the year. Each of those is keyed by its own axis in this catalogue.",
+      "station_folder": "TEMPLATED",
+      "status": "live",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "new_axis_check": {
+        "station_folder": "TEMPLATED",
+        "rea01_line": 42
+      },
+      "used_by": {
+        "variables": 75,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "The folder TEMPLATED also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains and the year. Each of those is keyed by its own axis in this catalogue."
+    },
+    {
+      "id": "CHART",
+      "display": "CHART",
+      "name": "The whole chart",
+      "kind": "primitive",
+      "count": 1,
+      "members": [
+        "chart"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "命局: a measure or a fact of the whole chart has one value a reader (the condition, the strength score, what the chart takes in and spends). It is no class of archetypes. The classes are its outcomes, named on each metric.",
+      "count_source": "ruling 41. No constant: one chart a reader (store/chartContext.jsx). The outcomes are counted on each metric (CONDITION 3, the strength score 0 to 7)",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 7,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Kept apart from TEMPLATED, which is for text written once for every reader. Nothing is written for CHART: every variable on it is a metric."
+    },
+    {
+      "id": "PAIR",
+      "display": "PAIR",
+      "name": "The pair of charts",
+      "kind": "pair",
+      "count": 1,
+      "members": [
+        "pair"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "合盘: one number or fact of two charts read together (the ring number, the tie of the two Day Masters). The mirror of CHART for a pair. Its outcomes are named on each metric.",
+      "count_source": "ruling 46. No constant: one pair at a time (engine/compatMetrics.js ringNumber:172, engine/compatibility.js computeCompatibility)",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "Its home is two charts at once (rulings 8 and 46)."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 2,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Nothing is written for PAIR: every variable on it is a metric."
+    },
+    {
+      "id": "NONE",
+      "display": "NONE",
+      "name": "No class",
+      "kind": "primitive",
+      "count": 0,
+      "members": [],
+      "of": [],
+      "unreachable": null,
+      "basis": "A free number, date or name worked out from the chart. It ranges over no class.",
+      "count_source": "no constant: the station folder",
+      "station_folder": null,
+      "status": "live",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 12,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "CODEX_ENTRY",
+      "display": "CODEX_ENTRY",
+      "name": "The entries of the Codex",
+      "kind": "primitive",
+      "count": 8,
+      "members": [
+        "What is BaZi?",
+        "Day Master",
+        "The Five Elements",
+        "The Council",
+        "Life Chapters",
+        "Clashes & Combinations",
+        "Void & Empty Branch",
+        "Yin / Yang Polarity"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "Not a chart class: the eight teaching entries of the Codex, each a fixed text.",
+      "count_source": "src/components/dashboard/CodexScreen.jsx · ENTRIES:29",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "SPECIAL_FAMILY": "A fixed list of entries that can grow, not a class of archetypes."
+      },
+      "new_axis_tier": "to_home",
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 3,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "STEM_BAND_PATTERN",
+      "display": "STEM·BAND·PATTERN",
+      "name": "Day Master by condition by chart pattern",
+      "kind": "compound",
+      "count": 150,
+      "members_rule": "150 members: STEM × CONDITION × CHART_PATTERN",
+      "members_sample": [
+        "甲_Overfueled_pure",
+        "甲_Overfueled_rooted",
+        "甲_Overfueled_flowing",
+        "癸_Underfueled_tested"
+      ],
+      "of": [
+        "STEM",
+        "CONDITION",
+        "CHART_PATTERN"
+      ],
+      "unreachable": null,
+      "basis": "The older first-layer grain: each Day Master in each condition in each of five chart patterns.",
+      "count_source": "src/contract/archetypeSchema.js · PATTERNS:51",
+      "station_folder": "STEM_BAND_PATTERN",
+      "status": "obsolete",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 and REA_03 still name STEM·BAND·PATTERN ×150. The folder is held and empty, no pattern grain is left in code and nothing reads it (ruling 13)."
+      },
+      "new_axis_check": {
+        "station_folder": "STEM_BAND_PATTERN",
+        "rea01_line": 33
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "CHART_PATTERN",
+      "display": "CHART_PATTERN",
+      "name": "The five chart patterns of the contract",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "pure",
+        "rooted",
+        "flowing",
+        "forging",
+        "tested"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The contract file's five patterns of a chart: pure, rooted, flowing, forging, tested.",
+      "count_source": "src/contract/archetypeSchema.js · PATTERNS:51. engine/calculator.js TG_PATTERN_LABELS keys: pure, rooted, flowing, forging, tested",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "The contract file calls it tgPattern ×5. No content is keyed by it. It is not TG_PAIRING."
+      },
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "STEM_BAND_PATTERN"
+        ]
+      }
+    },
+    {
+      "id": "SCHEMA_LIFE_DOMAIN",
+      "display": "SCHEMA_LIFE_DOMAIN",
+      "name": "The four life domains of the contract",
+      "kind": "primitive",
+      "count": 4,
+      "members": [
+        "career",
+        "relationships",
+        "wealth",
+        "health"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The contract file's four parts of life: career, relationships, wealth, health.",
+      "count_source": "src/contract/archetypeSchema.js · VARY_CARDINALITY:97. the count is VARY_CARDINALITY.lifeDomain = 4. The four names are in the comment of VARY_DIMENSIONS at line 91",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "The contract file gives lifeDomain 4. The engine has DOMAIN 8."
+      },
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      }
+    },
+    {
+      "id": "SELF_REPORT_CHAPTER",
+      "display": "SELF_REPORT_CHAPTER",
+      "name": "The five chapters of the Self-Report",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "Transition",
+        "Building",
+        "Thriving",
+        "Challenging",
+        "Exploring"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The Self-Report's own five life chapters.",
+      "count_source": "src/content/selfReportContent.js · CHAPTER_ELEMENT:24. each cell is also by ELEMENT: 5 x 5 = 25 cells",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "SELF_REPORT_CHAPTER_ELEMENT"
+        ]
+      },
+      "note": "Parked by ruling GD14: the Self-Report has no door."
+    },
+    {
+      "id": "SELF_REPORT_DOMAIN",
+      "display": "SELF_REPORT_DOMAIN",
+      "name": "The five domains of the Self-Report",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "Career",
+        "Relationships",
+        "Wealth",
+        "Health",
+        "Purpose"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The Self-Report's own five parts of life.",
+      "count_source": "src/content/selfReportContent.js · DOMAIN_ELEMENT:63. each cell is also by ELEMENT: 5 x 5 = 25 cells",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": [
+          "SELF_REPORT_DOMAIN_ELEMENT"
+        ]
+      },
+      "note": "Parked by ruling GD14."
+    },
+    {
+      "id": "SELF_REPORT_CHAPTER_ELEMENT",
+      "display": "SELF_REPORT_CHAPTER·ELEMENT",
+      "name": "Self-Report chapter by element",
+      "kind": "compound",
+      "count": 25,
+      "members": [
+        "Transition_wood",
+        "Transition_fire",
+        "Transition_earth",
+        "Transition_metal",
+        "Transition_water",
+        "Building_wood",
+        "Building_fire",
+        "Building_earth",
+        "Building_metal",
+        "Building_water",
+        "Thriving_wood",
+        "Thriving_fire",
+        "Thriving_earth",
+        "Thriving_metal",
+        "Thriving_water",
+        "Challenging_wood",
+        "Challenging_fire",
+        "Challenging_earth",
+        "Challenging_metal",
+        "Challenging_water",
+        "Exploring_wood",
+        "Exploring_fire",
+        "Exploring_earth",
+        "Exploring_metal",
+        "Exploring_water"
+      ],
+      "of": [
+        "SELF_REPORT_CHAPTER",
+        "ELEMENT"
+      ],
+      "unreachable": null,
+      "basis": "The Self-Report's chapter lines, one an element.",
+      "count_source": "src/content/selfReportContent.js · CHAPTER_ELEMENT:24",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Parked by ruling GD14."
+    },
+    {
+      "id": "SELF_REPORT_DOMAIN_ELEMENT",
+      "display": "SELF_REPORT_DOMAIN·ELEMENT",
+      "name": "Self-Report domain by element",
+      "kind": "compound",
+      "count": 25,
+      "members": [
+        "Career_wood",
+        "Career_fire",
+        "Career_earth",
+        "Career_metal",
+        "Career_water",
+        "Relationships_wood",
+        "Relationships_fire",
+        "Relationships_earth",
+        "Relationships_metal",
+        "Relationships_water",
+        "Wealth_wood",
+        "Wealth_fire",
+        "Wealth_earth",
+        "Wealth_metal",
+        "Wealth_water",
+        "Health_wood",
+        "Health_fire",
+        "Health_earth",
+        "Health_metal",
+        "Health_water",
+        "Purpose_wood",
+        "Purpose_fire",
+        "Purpose_earth",
+        "Purpose_metal",
+        "Purpose_water"
+      ],
+      "of": [
+        "SELF_REPORT_DOMAIN",
+        "ELEMENT"
+      ],
+      "unreachable": null,
+      "basis": "The Self-Report's domain lines, one an element.",
+      "count_source": "src/content/selfReportContent.js · DOMAIN_ELEMENT:63",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Parked by ruling GD14."
+    },
+    {
+      "id": "DRAW_DECK",
+      "display": "DRAW_DECK",
+      "name": "The five decks of the Elemental Draw",
+      "kind": "primitive",
+      "count": 5,
+      "members": [
+        "Wood",
+        "Fire",
+        "Earth",
+        "Metal",
+        "Water"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "The Elemental Draw's five decks, one an element.",
+      "count_source": "src/content/elementalDraw.js · DRAW_DECKS:4. retired where the design switch is on (DRAW_ON)",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Drawn only where the design switch is off. To be deleted on release."
+    },
+    {
+      "id": "ROLE_STATE",
+      "display": "ROLE_STATE",
+      "name": "The role states of the older lines",
+      "kind": "computed",
+      "count": 8,
+      "members_rule": "read from the keys of tpl_verdict_line · clauses (8) and tpl_element_verdict · clauses (6)",
+      "of": [],
+      "unreachable": null,
+      "basis": "The states the older element lines were keyed by: a role joined with an amount.",
+      "count_source": "no constant: read from the keys of tpl_verdict_line · clauses (8) and tpl_element_verdict · clauses (6)",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Used only by two templates that no page of the new design draws (ruling 23)."
+    },
+    {
+      "id": "PRESENCE",
+      "display": "PRESENCE",
+      "name": "The presence frames",
+      "kind": "computed",
+      "count": 4,
+      "members": [
+        "dominant",
+        "present",
+        "scarce",
+        "absent"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "Four frames for how much of an energy is present. Planned in REA_03 and never written.",
+      "count_source": "no constant: Empty in the station and read by nothing (ruling 23).",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "Empty in the station and read by nothing (ruling 23)."
+    },
+    {
+      "id": "SEASON_JOB",
+      "display": "SEASON_JOB",
+      "name": "What the season's stem does",
+      "kind": "computed",
+      "count": 6,
+      "members": [
+        "banks",
+        "cools",
+        "cuts",
+        "loosens",
+        "moistens",
+        "warms"
+      ],
+      "of": [],
+      "unreachable": null,
+      "basis": "調候 read as a job: the stem the season asks for warms, cools, moistens, banks, cuts or loosens.",
+      "count_source": "src/content/depth.js · DEPTH_UNITS:3. read from the keys season_job.<job>.<shown>. No resolver builds these keys today",
+      "station_folder": null,
+      "status": "obsolete",
+      "flags": [],
+      "flag_note": {},
+      "new_axis_check": {
+        "station_folder": null,
+        "rea01_line": null
+      },
+      "used_by": {
+        "variables": 0,
+        "as_form": 0,
+        "part_of": []
+      },
+      "note": "18 units are written by this set and no resolver builds their keys. main run: 0 of 18 met."
+    }
+  ],
+  "aliases": {
+    "JIAZI_LANDING": {
+      "axis": "LANDING",
+      "per": "JIAZI"
+    },
+    "JIAZI_FAMILY_ENERGY_STATE": {
+      "axis": "FAMILY_ENERGY_STATE",
+      "per": "JIAZI"
+    },
+    "JIAZI_FAMILY_PERIOD_POLE": {
+      "axis": "FAMILY_PERIOD_POLE",
+      "per": "JIAZI"
+    },
+    "JIAZI_POLE": {
+      "axis": "POLE",
+      "per": "JIAZI"
+    },
+    "ELEMENT_GOD_POLE": {
+      "axis": "ELEMENT_GOD_DIRECTION"
+    },
+    "BAND": {
+      "axis": "CONDITION"
+    },
+    "PAIRING_RULE": {
+      "axis": "TG_PAIRING"
+    }
+  }
+}

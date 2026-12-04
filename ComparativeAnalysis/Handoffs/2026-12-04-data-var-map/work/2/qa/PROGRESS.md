@@ -7,3 +7,4 @@
 - 11:26 second batch done: working signals exact on 125 of 127 pages (the two are the Codex, one screen). sigextra rerun with the final file. vite 5198 stopped. Writing QA.md
 - 11:28 QA.md written: FAIL, 2 blockers (7 fields, tiers), 9 should-fix, 12 notes. DONE
 - 11:40 re-check asked: confirm the applied corrections against the files (QA2.md)
+- 11:44 re-check done: recheck.py and diffmap.py run on the corrected map, complete.py and own_validate.py rerun, validate.py passes. QA2.md written: PASS, two small items left (R1 RARITY units, R2 a to_write note). DONE
