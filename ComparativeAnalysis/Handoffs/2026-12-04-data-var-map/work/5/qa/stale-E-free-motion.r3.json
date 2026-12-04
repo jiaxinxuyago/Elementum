@@ -1,0 +1,572 @@
+{
+ "sum": {
+  "run": "E:free, motion on",
+  "route_changes": 62,
+  "tab_differs_from_the_hook_at_400": 10,
+  "at_1200": 10,
+  "at_3000": 10,
+  "errs": [
+   "pageerror TypeError: Failed to execute 'observe' on 'MutationObserver': parameter 1 is not of type 'Node'."
+  ]
+ },
+ "out": [
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "",
+   "last_dom_change_ms_after_goto": -2653,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step1",
+   "screen_now": "step1",
+   "screen_set_ms_after_goto": "step1@58",
+   "last_dom_change_ms_after_goto": -5694,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step2",
+   "screen_now": "step2",
+   "screen_set_ms_after_goto": "step2@52",
+   "last_dom_change_ms_after_goto": -8722,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step3",
+   "screen_now": "step3",
+   "screen_set_ms_after_goto": "step3@39",
+   "last_dom_change_ms_after_goto": -11745,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4",
+   "screen_now": "step4",
+   "screen_set_ms_after_goto": "step4@61",
+   "last_dom_change_ms_after_goto": -14767,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4a",
+   "screen_now": "step4a",
+   "screen_set_ms_after_goto": "step4a@55",
+   "last_dom_change_ms_after_goto": -17793,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step5",
+   "screen_now": "step5",
+   "screen_set_ms_after_goto": "step5@57",
+   "last_dom_change_ms_after_goto": -20819,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step6",
+   "screen_now": "step6",
+   "screen_set_ms_after_goto": "step6@51",
+   "last_dom_change_ms_after_goto": -23847,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step6a",
+   "screen_now": "step6a",
+   "screen_set_ms_after_goto": "step6a@57",
+   "last_dom_change_ms_after_goto": -26871,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step7",
+   "screen_now": "step7",
+   "screen_set_ms_after_goto": "step7@54",
+   "last_dom_change_ms_after_goto": -29900,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step7a",
+   "screen_now": "step7a",
+   "screen_set_ms_after_goto": "step7a@69",
+   "last_dom_change_ms_after_goto": -32930,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@74",
+   "last_dom_change_ms_after_goto": -35955,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-pillars",
+   "screen_now": "app-pillars",
+   "screen_set_ms_after_goto": "app-pillars@79",
+   "last_dom_change_ms_after_goto": -38982,
+   "at_400": "tab profile hook profile.chart",
+   "at_1200": "tab profile hook profile.chart",
+   "at_3000": "tab profile hook profile.chart"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@88",
+   "last_dom_change_ms_after_goto": -42010,
+   "at_400": "tab profile.chart hook codex.entry+codex.hub",
+   "at_1200": "tab profile.chart hook codex.entry+codex.hub",
+   "at_3000": "tab profile.chart hook codex.entry+codex.hub"
+  },
+  {
+   "goto": "chart-resonance",
+   "screen_now": "chart-resonance",
+   "screen_set_ms_after_goto": "chart-resonance@134",
+   "last_dom_change_ms_after_goto": -45038,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@69",
+   "last_dom_change_ms_after_goto": -48063,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@92",
+   "last_dom_change_ms_after_goto": -51090,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "welcome@47",
+   "last_dom_change_ms_after_goto": -54114,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step3",
+   "screen_now": "step3",
+   "screen_set_ms_after_goto": "step3@53",
+   "last_dom_change_ms_after_goto": -57148,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-pillars",
+   "screen_now": "app-pillars",
+   "screen_set_ms_after_goto": "app-pillars@87",
+   "last_dom_change_ms_after_goto": -60176,
+   "at_400": "tab firstrun.step3 hook profile.chart",
+   "at_1200": "tab firstrun.step3 hook profile.chart",
+   "at_3000": "tab firstrun.step3 hook profile.chart"
+  },
+  {
+   "goto": "step5",
+   "screen_now": "step5",
+   "screen_set_ms_after_goto": "step5@43",
+   "last_dom_change_ms_after_goto": -63198,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@49",
+   "last_dom_change_ms_after_goto": -66231,
+   "at_400": "tab codex.hub hook codex.entry+codex.hub",
+   "at_1200": "tab codex.hub hook codex.entry+codex.hub",
+   "at_3000": "tab codex.hub hook codex.entry+codex.hub"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@48",
+   "last_dom_change_ms_after_goto": -69259,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step1",
+   "screen_now": "step1",
+   "screen_set_ms_after_goto": "step1@75",
+   "last_dom_change_ms_after_goto": -72283,
+   "at_400": "tab guidance.mentor hook firstrun.step1",
+   "at_1200": "tab guidance.mentor hook firstrun.step1",
+   "at_3000": "tab guidance.mentor hook firstrun.step1"
+  },
+  {
+   "goto": "app-reading",
+   "screen_now": "app-reading",
+   "screen_set_ms_after_goto": "app-reading@306",
+   "last_dom_change_ms_after_goto": -75308,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-today",
+   "screen_now": "app-today",
+   "screen_set_ms_after_goto": "app-today@164",
+   "last_dom_change_ms_after_goto": -78388,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-guidance",
+   "screen_now": "app-guidance",
+   "screen_set_ms_after_goto": "app-guidance@272",
+   "last_dom_change_ms_after_goto": -81439,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-compat",
+   "screen_now": "app-compat",
+   "screen_set_ms_after_goto": "app-compat@106",
+   "last_dom_change_ms_after_goto": -84476,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@86",
+   "last_dom_change_ms_after_goto": -87503,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step2",
+   "screen_now": "step2",
+   "screen_set_ms_after_goto": "step2@43",
+   "last_dom_change_ms_after_goto": -90532,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4",
+   "screen_now": "step4",
+   "screen_set_ms_after_goto": "step4@74",
+   "last_dom_change_ms_after_goto": -93557,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "welcome@61",
+   "last_dom_change_ms_after_goto": -96584,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step1",
+   "screen_now": "step1",
+   "screen_set_ms_after_goto": "step1@41",
+   "last_dom_change_ms_after_goto": -99632,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step2",
+   "screen_now": "step2",
+   "screen_set_ms_after_goto": "step2@75",
+   "last_dom_change_ms_after_goto": -102662,
+   "at_400": "tab firstrun.step1 hook firstrun.step2",
+   "at_1200": "tab firstrun.step1 hook firstrun.step2",
+   "at_3000": "tab firstrun.step1 hook firstrun.step2"
+  },
+  {
+   "goto": "step3",
+   "screen_now": "step3",
+   "screen_set_ms_after_goto": "step3@47",
+   "last_dom_change_ms_after_goto": -105687,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4",
+   "screen_now": "step4",
+   "screen_set_ms_after_goto": "step4@60",
+   "last_dom_change_ms_after_goto": -108712,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4a",
+   "screen_now": "step4a",
+   "screen_set_ms_after_goto": "step4a@42",
+   "last_dom_change_ms_after_goto": -111734,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step5",
+   "screen_now": "step5",
+   "screen_set_ms_after_goto": "step5@44",
+   "last_dom_change_ms_after_goto": -114757,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step6",
+   "screen_now": "step6",
+   "screen_set_ms_after_goto": "step6@38",
+   "last_dom_change_ms_after_goto": -117780,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step6a",
+   "screen_now": "step6a",
+   "screen_set_ms_after_goto": "step6a@46",
+   "last_dom_change_ms_after_goto": -120799,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step7",
+   "screen_now": "step7",
+   "screen_set_ms_after_goto": "step7@33",
+   "last_dom_change_ms_after_goto": -123820,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step7a",
+   "screen_now": "step7a",
+   "screen_set_ms_after_goto": "step7a@46",
+   "last_dom_change_ms_after_goto": -126848,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@69",
+   "last_dom_change_ms_after_goto": -129869,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-pillars",
+   "screen_now": "app-pillars",
+   "screen_set_ms_after_goto": "app-pillars@67",
+   "last_dom_change_ms_after_goto": -132895,
+   "at_400": "tab profile hook profile.chart",
+   "at_1200": "tab profile hook profile.chart",
+   "at_3000": "tab profile hook profile.chart"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@93",
+   "last_dom_change_ms_after_goto": -135923,
+   "at_400": "tab profile.chart hook codex.entry+codex.hub",
+   "at_1200": "tab profile.chart hook codex.entry+codex.hub",
+   "at_3000": "tab profile.chart hook codex.entry+codex.hub"
+  },
+  {
+   "goto": "chart-resonance",
+   "screen_now": "chart-resonance",
+   "screen_set_ms_after_goto": "chart-resonance@85",
+   "last_dom_change_ms_after_goto": -138954,
+   "at_400": "tab codex.hub hook profile.hour.intro",
+   "at_1200": "tab codex.hub hook profile.hour.intro",
+   "at_3000": "tab codex.hub hook profile.hour.intro"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@38",
+   "last_dom_change_ms_after_goto": -141977,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@41",
+   "last_dom_change_ms_after_goto": -145002,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "welcome",
+   "screen_now": "welcome",
+   "screen_set_ms_after_goto": "welcome@55",
+   "last_dom_change_ms_after_goto": -148029,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step3",
+   "screen_now": "step3",
+   "screen_set_ms_after_goto": "step3@45",
+   "last_dom_change_ms_after_goto": -151064,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-pillars",
+   "screen_now": "app-pillars",
+   "screen_set_ms_after_goto": "app-pillars@48",
+   "last_dom_change_ms_after_goto": -154085,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step5",
+   "screen_now": "step5",
+   "screen_set_ms_after_goto": "step5@64",
+   "last_dom_change_ms_after_goto": -157109,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-codex",
+   "screen_now": "app-codex",
+   "screen_set_ms_after_goto": "app-codex@38",
+   "last_dom_change_ms_after_goto": -160135,
+   "at_400": "tab codex.hub hook codex.entry+codex.hub",
+   "at_1200": "tab codex.hub hook codex.entry+codex.hub",
+   "at_3000": "tab codex.hub hook codex.entry+codex.hub"
+  },
+  {
+   "goto": "app-consultant",
+   "screen_now": "app-consultant",
+   "screen_set_ms_after_goto": "app-consultant@50",
+   "last_dom_change_ms_after_goto": -163159,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step1",
+   "screen_now": "step1",
+   "screen_set_ms_after_goto": "step1@43",
+   "last_dom_change_ms_after_goto": -166187,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-reading",
+   "screen_now": "app-reading",
+   "screen_set_ms_after_goto": "app-reading@282",
+   "last_dom_change_ms_after_goto": -169218,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-today",
+   "screen_now": "app-today",
+   "screen_set_ms_after_goto": "app-today@169",
+   "last_dom_change_ms_after_goto": -172257,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-guidance",
+   "screen_now": "app-guidance",
+   "screen_set_ms_after_goto": "app-guidance@248",
+   "last_dom_change_ms_after_goto": -175306,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-compat",
+   "screen_now": "app-compat",
+   "screen_set_ms_after_goto": "app-compat@104",
+   "last_dom_change_ms_after_goto": -178340,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "app-profile",
+   "screen_now": "app-profile",
+   "screen_set_ms_after_goto": "app-profile@61",
+   "last_dom_change_ms_after_goto": -181364,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step2",
+   "screen_now": "step2",
+   "screen_set_ms_after_goto": "step2@43",
+   "last_dom_change_ms_after_goto": -184386,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  },
+  {
+   "goto": "step4",
+   "screen_now": "step4",
+   "screen_set_ms_after_goto": "step4@53",
+   "last_dom_change_ms_after_goto": -187408,
+   "at_400": "same",
+   "at_1200": "same",
+   "at_3000": "same"
+  }
+ ]
+}

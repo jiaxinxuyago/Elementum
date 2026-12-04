@@ -1,0 +1,204 @@
+[
+ {
+  "width": 1280,
+  "service_worker": "allow",
+  "stops": 7,
+  "dev_bar_anywhere": false,
+  "schemaHook": [
+   "undefined"
+  ],
+  "screenVar": [
+   "undefined"
+  ],
+  "screensVar": [
+   "undefined"
+  ],
+  "gotoHook": [
+   "undefined"
+  ],
+  "screens_seen": 5,
+  "requests": 219,
+  "dev_file_requests": [],
+  "errs": [],
+  "rows": [
+   {
+    "step": "cold open",
+    "hash": "",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " @keyframes welcomeFadeUp { from { opaci"
+   },
+   {
+    "step": "hash set to app-reading",
+    "hash": "#/app-reading",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe Field"
+   },
+   {
+    "step": "hash set to app-today",
+    "hash": "#/app-today",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " Your AlmanacAcross timeToday · Fri 4 De"
+   },
+   {
+    "step": "hash set to app-guidance",
+    "hash": "#/app-guidance",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": "Your GuidancePaths ForwardFive ways to w"
+   },
+   {
+    "step": "hash set to app-profile",
+    "hash": "#/app-profile",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": "Your ProfileAccount & SettingsBirth Data"
+   },
+   {
+    "step": "a tap on the tab bar (5 buttons)",
+    "hash": "#/app-reading",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe Field"
+   },
+   {
+    "step": "a tap on the catalogue: ty-chip door ",
+    "hash": "#/app-reading",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe Field"
+   }
+  ]
+ },
+ {
+  "width": 390,
+  "service_worker": "block",
+  "stops": 7,
+  "dev_bar_anywhere": false,
+  "schemaHook": [
+   "undefined"
+  ],
+  "screenVar": [
+   "undefined"
+  ],
+  "screensVar": [
+   "undefined"
+  ],
+  "gotoHook": [
+   "undefined"
+  ],
+  "screens_seen": 5,
+  "requests": 112,
+  "dev_file_requests": [],
+  "errs": [],
+  "rows": [
+   {
+    "step": "cold open",
+    "hash": "",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " @keyframes welcomeFadeUp { from { opaci"
+   },
+   {
+    "step": "hash set to app-reading",
+    "hash": "#/app-reading",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe Field"
+   },
+   {
+    "step": "hash set to app-today",
+    "hash": "#/app-today",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " Your AlmanacAcross timeToday · Fri 4 De"
+   },
+   {
+    "step": "hash set to app-guidance",
+    "hash": "#/app-guidance",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": "Your GuidancePaths ForwardFive ways to w"
+   },
+   {
+    "step": "hash set to app-profile",
+    "hash": "#/app-profile",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": "Your ProfileAccount & SettingsBirth Data"
+   },
+   {
+    "step": "a tap on the tab bar (5 buttons)",
+    "hash": "#/app-reading",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe Field"
+   },
+   {
+    "step": "a tap on the catalogue: ty-chip door ",
+    "hash": "#/app-reading",
+    "devbar": 0,
+    "devText": false,
+    "schemaHook": "undefined",
+    "screenVar": "undefined",
+    "screens": "undefined",
+    "gotoHook": "undefined",
+    "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe Field"
+   }
+  ]
+ }
+]
