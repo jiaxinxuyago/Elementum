@@ -1309,3 +1309,10 @@ The emblem sizes are tried at 40, 44 and 48 on the real pages and the clearest i
 **Fit.** No reading page may start to scroll at 844. On the two-tile energy page and the tiles, the emblem goes into space already there, and no tile grows taller by more than 6 px. Short phones (667) must not get worse than the numbers on the App Map.
 
 **Proof.** A census of the running build lists every place on the energy and Day Master pages where a function is named in a heading, eyebrow, label or list, before and after. After, every one of them must carry the icon at its size.
+
+### Owner comment on the App Map, 2026-12-04: the ink dot for a period's energy (INK1)
+
+Owner, verbatim, in a comment on the App Map's Life Chapters journey, anchored on the page "The Early Chapter" (the chapter's energy "Wood over Water" drawn as a line sign in a white ring with a lift badge):
+"When an energy is introduced on a page as a dominant character, use the ink dot image icon not this one. For life chapter, year, month and day energies, we need to use the ink dot icon"
+
+Recorded as: wherever a page introduces an energy as its main character, it is drawn as the painted ink dot (`InkDot`, the `dotf-{el}` paintings with the sign on them), as on the energy pages, not as the line sign in a ring. This covers the energy of a life chapter, a decade, a year, a month and a day, wherever each is shown as that period's energy: Life Chapters (the chapter's head, the decade rows, the age row, the years of a decade), and the Almanac (the hub's tiles, the day, the month, the year and the decade). The lift badge stays on the dot. The line signs stay where they label something small that is not a period's energy (the five-element marks, signs inside figures). Dev only, behind the switch.
