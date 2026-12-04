@@ -15,6 +15,8 @@ import { useState } from 'react';
 import { FEEDS, TAMES, CYCLE_IMAGE_LINES } from '../../content/cycles.js';
 import { ArtTodo, SectionArt } from './inkArt.jsx';
 import { ThreadEnds, useInkDefs } from '../shared/InkMarks.jsx';
+import { DP2 } from '../../designPass.js';
+import { FnMark, FnText, fnKeyIn } from './FnMark.jsx';
 import './energy.css';
 import '../shared/paperPage.css';
 import './relationMark.css';
@@ -243,11 +245,15 @@ export function FunctionTile({ s, m, MetricBars, Use, onOpen, pill = null, tease
   const words = (rows.length ? rows.map((row) => row.word) : (r.adj || [])).slice(0, 3);
   return (
     <div role="button" tabIndex={0} className="cardstock ej-tile ej-tile-fn" onClick={onOpen} onKeyDown={tileKey(onOpen)} aria-label={`${s.elName} is your ${s.fnLabel}. Read what it means in you`}>
-      <span className="ej-trow"><span className="ej-ey"><Use id={`fn-${s.fnKey}`} className="ej-tfnico" />The function</span><span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
-      <b className="ej-tfn">{s.elName} is your {s.fnLabel}.</b>
+      {/* FNI1 (owner 2026-12-03): the function is introduced here, so its emblem stands beside the eyebrow and the heading */}
+      <span className="fni-intro ej-fni">
+        <FnMark fnKey={s.fnKey} size="emblem" Use={Use} />
+        <span className="ej-trow"><span className="ej-ey">The function</span><span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
+        <b className="ej-tfn">{s.elName} is your {s.fnLabel}.</b>
+      </span>
       {words.length ? <span className="ej-twords">{words.map((w) => <i key={w}>{w}</i>)}</span> : null}
       {MetricBars && s.fnReading?.metrics ? <MetricBars m={s.fnReading.metrics} /> : null}
-      {tease ? <span className="ej-ttease">{pill}<span>{tease}</span></span> : null}
+      {tease ? <span className="ej-ttease">{pill}<span><FnText text={tease} size="inline" Use={Use} /></span></span> : null}
     </div>
   );
 }
@@ -267,12 +273,12 @@ export function RemedyDeep({ s, pole, pill, tryLine, onEnergy, onDomain, Use, In
   return (
     <div className="ej-remedy">
       <span className="paper-rule" aria-hidden="true" />
-      <span className="ej-remhead"><span className="paper-ey">{part === 'where' ? 'Where it runs in your life' : title}</span>{pill}</span>
+      <span className="ej-remhead"><span className="paper-ey">{DP2 ? <FnMark fnKey={s.fnKey} size="inline" Use={Use} /> : null}{part === 'where' ? 'Where it runs in your life' : title}</span>{pill}</span>
       {what && turn ? <p className="paper-lead">{turn}</p> : null}
       {!what ? null : rem ? (
         <>
           <button type="button" className="ej-door" onClick={() => onEnergy(rem.el)} aria-label={`Open the ${rem.name} energy page`}>
-            <InkDot el={rem.el} size={34} Use={Use} /><b>{rem.beat}</b><Use id="ico-chev-r" className="ej-doorgo" />
+            {DP2 && fnKeyIn(rem.beat) ? <span className="fnb"><InkDot el={rem.el} size={34} Use={Use} /><FnMark fnKey={fnKeyIn(rem.beat)} size="badge" Use={Use} /></span> : <InkDot el={rem.el} size={34} Use={Use} />}<b>{rem.beat}</b><Use id="ico-chev-r" className="ej-doorgo" />
           </button>
           <p className="paper-p">{rem.rest}</p>
         </>

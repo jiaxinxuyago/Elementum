@@ -1316,3 +1316,13 @@ Owner, verbatim, in a comment on the App Map's Life Chapters journey, anchored o
 "When an energy is introduced on a page as a dominant character, use the ink dot image icon not this one. For life chapter, year, month and day energies, we need to use the ink dot icon"
 
 Recorded as: wherever a page introduces an energy as its main character, it is drawn as the painted ink dot (`InkDot`, the `dotf-{el}` paintings with the sign on them), as on the energy pages, not as the line sign in a ring. This covers the energy of a life chapter, a decade, a year, a month and a day, wherever each is shown as that period's energy: Life Chapters (the chapter's head, the decade rows, the age row, the years of a decade), and the Almanac (the hub's tiles, the day, the month, the year and the decade). The lift badge stays on the dot. The line signs stay where they label something small that is not a period's energy (the five-element marks, signs inside figures). Dev only, behind the switch.
+
+### FNI1 built, gated and pushed, 2026-12-04, dev only
+
+The function icons appear wherever a function is named in a heading, label or list on the energy pages and the Day Master pages. The builder was cut off by a container restart, and a second builder finished it from the same files.
+- Census of the running build, 226 names per height, 4 runs: headings 20 of 62 carried the icon before and 62 of 62 after, labels 40 of 80 then 80 of 80, list rows 20 of 40 then 40 of 40. The same at 667. The wheel's 20 labels carry none, by the owner's lock on the wheel.
+- Sizes: the emblem at 40 px where a function is introduced (the function tile, the first page of the function's reading, the page "Why Fire is your Order"). 40 is the largest at which no heading wraps. The mark at 26 px (the energy sheet, the Day Master rows and headings, the measures heading). Inline at 18 px (the later pages, the remedy eyebrows, the remedy teaser line, the Day Master page 3 figures). A small function badge on the ink dot of the remedy door.
+- One interface change beside the icons: on Day Master pages 5 and 6 the Grow or Release pill moved up into the eyebrow row, which now reads "Grow and release".
+- Fit: nothing moved at 844. At 667 the energy reading page 3 and the function reading page 1 overflow 15 to 16 px less, the two-tile page 2 px less. No tile grew.
+- Files: `journey/FnMark.jsx` and `fnMark.css` (new), `EnergyJourney.jsx`, `FunctionReading.jsx`, `JourneyStage.jsx`, `MergedViews.jsx`, `RunSequence.jsx`.
+- Gates in a clean checkout: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean, the switch-off view shows the older pages, the tap-out still closes.

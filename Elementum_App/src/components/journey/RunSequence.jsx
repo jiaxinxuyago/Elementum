@@ -47,6 +47,7 @@ import { Dial, energyNature } from './MergedViews.jsx';
 import { BrushLevel } from '../shared/InkMarks.jsx';
 import '../shared/paperPage.css';
 import './runSequence.css';
+import { FnMark, FnText } from './FnMark.jsx';
 
 const HAN = { metal: '金', wood: '木', fire: '火', earth: '土', water: '水' };
 const YIN = '乙丁己辛癸';
@@ -65,7 +66,7 @@ function EnergyRow({ row, face, InkDot, Use, onOpen, down = false, why = false }
       <span className="dmr-entop">
         <InkDot el={row.el} size={40} Use={Use} />
         <span className="dmr-enhead">
-          <b>{row.name} is your {row.fn}</b>
+          <b>{row.name} is your <FnText text={row.fn} size="mark" Use={Use} /></b>
           <span className="dmr-ensub">{face?.phrase ? <i className="dmr-chip">{face.phrase}</i> : null}<small>{row.presence}% of you</small></span>
         </span>
         <Use id="ico-chev-r" className="dmr-chev" />
@@ -161,8 +162,8 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
         <div className="paper-data dmr-gauge" role="img" aria-label={`${m.condition}. What adds to you is ${takes} percent of your chart. What spends you is ${spends} percent.`}>
           <span className="dmr-gdial"><img src={sealSrc} alt="" /><Dial score={g.score} condition={g.condition} /></span>
           <span className="dmr-inout">
-            <span className="dmr-io"><span className="dmr-iotop"><small>Takes in</small><b>{takes}%</b></span><BrushLevel level={takes} max={100} ticks={false} tone={over ? 'down' : 'ink'} /><em>{names(adds)}</em></span>
-            <span className="dmr-io"><span className="dmr-iotop"><small>Spends</small><b>{spends}%</b></span><BrushLevel level={spends} max={100} ticks={false} tone={under ? 'down' : 'ink'} /><em>{names(outs)}</em></span>
+            <span className="dmr-io"><span className="dmr-iotop"><small>Takes in</small><span className="fnm-row">{adds.map((r) => <FnMark key={r.el} fnKey={g.rows[r.el]?.fnKey} size="inline" Use={Use} />)}</span><b>{takes}%</b></span><BrushLevel level={takes} max={100} ticks={false} tone={over ? 'down' : 'ink'} /><em>{names(adds)}</em></span>
+            <span className="dmr-io"><span className="dmr-iotop"><small>Spends</small><span className="fnm-row">{outs.map((r) => <FnMark key={r.el} fnKey={g.rows[r.el]?.fnKey} size="inline" Use={Use} />)}</span><b>{spends}%</b></span><BrushLevel level={spends} max={100} ticks={false} tone={under ? 'down' : 'ink'} /><em>{names(outs)}</em></span>
           </span>
         </div>
         <h2 className="paper-h2 dmr-runh">{g.runHeadline}</h2>
@@ -214,10 +215,12 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
       {/* 5 · what to grow (a Balanced chart: what the reader holds most) */}
       {grow.length ? (
         <section className="paper dmr-page dmr-p5">
-          <span className="paper-ey">{g.balanced ? 'Your five energies · what you hold most' : 'Grow and release · what to grow'}</span>
+          {/* FNI1: the pill stands at the eyebrow's right, as on the other pages, so the heading has the full width for its functions'
+              marks. The pill now says what to grow or release, so the eyebrow keeps only its first half and stays on one line. */}
+          <div className="dmr-toprow"><span className="paper-ey">{g.balanced ? 'Your five energies · what you hold most' : 'Grow and release'}</span>{g.balanced ? null : <span className="role-pill cat"><Use id="ar-up" />Grow</span>}</div>
           {g.balanced
-            ? <h2 className="paper-h2">{g.rx}</h2>
-            : <div className="dmr-pillrow"><span className="role-pill cat"><Use id="ar-up" />Grow</span><h2 className="paper-h2">{R?.grow || grow.map((r) => r.fn).join(', ')}</h2></div>}
+            ? <h2 className="paper-h2"><FnText text={g.rx} size="mark" Use={Use} /></h2>
+            : <h2 className="paper-h2 dmr-fnh"><FnText text={R?.grow || grow.map((r) => r.fn).join(', ')} size="mark" Use={Use} /></h2>}
           {!g.balanced && g.start ? <p className="paper-p dmr-start">{g.start}</p> : null}
           {bothOnGrow ? bothLine : null}
           <Rows rows={grow} face={face} InkDot={InkDot} Use={Use} onOpen={onEnergy} why={whyGrow} />
@@ -227,8 +230,8 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
       {/* 6 · what to release (a Balanced chart: what the reader holds least) */}
       {release.length ? (
         <section className="paper dmr-page dmr-p6">
-          <span className="paper-ey">{g.balanced ? 'Your five energies · what you hold least' : 'Grow and release · what to release'}</span>
-          {g.balanced ? null : <div className="dmr-pillrow"><span className="role-pill fric"><Use id="ar-down" />Release</span><h2 className="paper-h2">{R?.release || release.map((r) => r.fn).join(', ')}</h2></div>}
+          <div className="dmr-toprow"><span className="paper-ey">{g.balanced ? 'Your five energies · what you hold least' : 'Grow and release'}</span>{g.balanced ? null : <span className="role-pill fric"><Use id="ar-down" />Release</span>}</div>
+          {g.balanced ? null : <h2 className="paper-h2 dmr-fnh"><FnText text={R?.release || release.map((r) => r.fn).join(', ')} size="mark" Use={Use} /></h2>}
           {bothOnGrow ? null : bothLine}
           <Rows rows={release} face={face} InkDot={InkDot} Use={Use} onOpen={onEnergy} down={!g.balanced} why={whyRelease} />
         </section>

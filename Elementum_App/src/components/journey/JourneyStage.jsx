@@ -1164,7 +1164,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     hides under a scroll: the energy and you, how much you hold, why it is this function and when it comes. */}
                 {DP2 && elSec === 'mech' ? (
                   <LeafReader key={`en-${elScreen.el}`} id={`en-${elScreen.el}`} title={elScreen.elName} track={false} minChars={200} Use={Use} units=".enp-page">
-                    <EnergyPages InkDot={InkDot} Use={Use}
+                    <EnergyPages InkDot={InkDot} Use={Use} fnKey={elScreen.fnKey}
                       art={/* ASR-1 A (owner 2026-12-03): the scroll strip stands for all fifty cells, so every Day Master's page looks alike */
                         stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null}
                       eyebrow={`${elScreen.name} AND YOU`} head={merged?.rows[elScreen.el]?.head || elScreen.elName}

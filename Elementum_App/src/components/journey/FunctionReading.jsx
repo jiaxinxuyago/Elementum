@@ -21,16 +21,21 @@ import { BrushLevel } from '../shared/InkMarks.jsx';
 import { RemedyDeep } from './EnergyJourney.jsx';
 import '../shared/paperPage.css';
 import './functionReading.css';
+import { FnMark, FnText } from './FnMark.jsx';
 
 const sentences = (t) => ((t || '').match(/[^.!?]+[.!?]+/g) || [t || '']).map((x) => x.trim());
 const kwRows = (s, r) => { const rows = s.fnReading?.ledger || []; return rows.length ? rows.map((row) => ({ word: row.word, text: row.text })) : (r?.adj || []).map((a) => ({ word: a, text: '' })); };
 
-function Opening({ s, down, strip, Use }) {
+function Opening({ s, strip, Use }) {
   const [lead, ...rest] = sentences(s.fnReading.define);
   return (
     <>
-      <span className="paper-ey">The function</span>
-      <h2 className="paper-h fnp-title"><Use id={`fn-${s.fnKey}`} className={`fnp-ico ${down ? 'friction' : 'catalyst'}`} />{s.elName} is your {s.fnLabel}.</h2>
+      {/* FNI1: the function is introduced here, so its emblem stands beside the eyebrow and the heading */}
+      <div className="fni-intro fnp-fni">
+        <FnMark fnKey={s.fnKey} size="emblem" Use={Use} />
+        <span className="paper-ey">The function</span>
+        <h2 className="paper-h fnp-title">{s.elName} is your {s.fnLabel}.</h2>
+      </div>
       <div className="fnp-open">
         {strip ? <img className="paper-strip fnp-strip" src={strip} alt="" /> : null}
         <p className="paper-lead">{lead}</p>
@@ -47,19 +52,18 @@ function KwRow({ rows, on = [] }) {
 
 export function FunctionPages({ s, r, pole, strip, pill, tryLine, onEnergy, onDomain, Use, InkDot, DOM }) {
   const fr = s.fnReading; if (!fr) return null;
-  const down = pole === 'friction';
   const rows = kwRows(s, r).filter((c) => c.text);
   // keywords two to a page, so no passage is ever cut by a page
   const pages = []; for (let i = 0; i < rows.length; i += 2) pages.push(rows.slice(i, i + 2).map((c, k) => ({ ...c, i: i + k })));
   return (
     <div className="fnp">
       <section className="fnp-page paper">
-        <Opening s={s} down={down} strip={strip} Use={Use} />
+        <Opening s={s} strip={strip} Use={Use} />
         {rows.length ? <div className="fnp-toc"><span className="paper-ey">In you it shows as</span><span className="fnp-chips">{rows.map((c) => <i key={c.word}>{c.word}</i>)}</span></div> : null}
       </section>
       {pages.map((pg, n) => (
         <section key={pg[0].word} className="fnp-page paper fnp-kwpage">
-          <span className="paper-ey">How it shows in you{pages.length > 1 ? ` · ${n + 1} of ${pages.length}` : ''}</span>
+          <span className="paper-ey"><FnMark fnKey={s.fnKey} size="inline" Use={Use} />How it shows in you{pages.length > 1 ? ` · ${n + 1} of ${pages.length}` : ''}</span>
           <KwRow rows={rows} on={pg.map((c) => c.i)} />
           {pg.map((c) => (
             <div key={c.word} className="fnp-kw">
@@ -73,7 +77,7 @@ export function FunctionPages({ s, r, pole, strip, pill, tryLine, onEnergy, onDo
       ))}
       <section className="fnp-page paper fnp-measures">
         <span className="paper-ey">How it measures</span>
-        <h2 className="paper-h2 fnp-h">How your {s.fnLabel} measures</h2>
+        <h2 className="paper-h2 fnp-h">How your <FnText text={s.fnLabel} size="mark" Use={Use} /> measures</h2>
         <MeasureDeep mt={fr.metrics} fnLabel={s.fnLabel} />
       </section>
       {/* LS1: where an energy to grow also has its edge and its three doors, the remedy is two pages, so neither runs past the screen */}
@@ -99,7 +103,7 @@ export function FunctionPages({ s, r, pole, strip, pill, tryLine, onEnergy, onDo
 // The energy and you. How much you hold. Why it is this function for you, and when it comes.
 // The pieces are built by the stage and handed in, so this file stays a leaf.
 const VOL = { absent: 1, thin: 2, present: 3, abundant: 4, dominant: 5 };
-export function EnergyPages({ art, eyebrow, head, mark, nature, share, inYou, mechanism, across, InkDot, Use }) {
+export function EnergyPages({ art, eyebrow, head, mark, nature, share, inYou, mechanism, across, fnKey, InkDot, Use }) {
   return (
     <div className="enp">
       <section className="enp-page paper">
@@ -118,8 +122,12 @@ export function EnergyPages({ art, eyebrow, head, mark, nature, share, inYou, me
         <section className="enp-page paper enp-why">
           {mechanism ? (
             <>
-              <span className="paper-ey">The mechanism</span>
-              <h2 className="paper-h2 fnp-h">{mechanism.title}</h2>
+              {/* FNI1: on the energy's own reading the function is introduced here, with its emblem */}
+              <div className="fni-intro enp-fni">
+                <FnMark fnKey={fnKey} size="emblem" Use={Use} />
+                <span className="paper-ey">The mechanism</span>
+                <h2 className="paper-h2 fnp-h">{mechanism.title}</h2>
+              </div>
               {mechanism.classic ? <p className="el-classic" aria-hidden="true">「{mechanism.classic}」</p> : null}
               <p className="paper-p">{mechanism.base}</p>
             </>

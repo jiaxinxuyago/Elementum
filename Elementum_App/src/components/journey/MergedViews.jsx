@@ -25,6 +25,7 @@ const WASH = { metal: '#8ba3b8', wood: '#7a9e6e', fire: '#c4745a', earth: '#b89a
 import { useState } from 'react';
 import { Taichi, WithTaichi } from './Taichi.jsx';
 import './merged.css';
+import { FnMark, FnText } from './FnMark.jsx';
 
 // The dial: Underfueled · Balanced · Overfueled, the needle at the score.
 export function Dial({ score, condition }) {
@@ -378,7 +379,7 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
         {focus ? <span className="mg-grab" role="button" tabIndex={0} aria-label="Close" onClick={close} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape') close(e); }} /> : <span className="mg-grab" />}
         <div className="mg-shhead">
           <span className={`mg-echip e-${row.el}`}><Use id={`el-${row.el}`} /></span>
-          <span className="mg-rt"><b>{row.head}</b><small>{row.name} is your {row.fn}{row.isCore ? ' · yourself' : ''}</small></span>
+          <span className="mg-rt"><b>{row.head}</b><small>{row.name} is your {focus ? <FnText text={row.fn} size="inline" Use={Use} /> : row.fn}{row.isCore ? ' · yourself' : ''}</small></span>
           <span className="mg-rr"><Pill row={row} Use={Use} /><em>{row.presence}%</em></span>
         </div>
         {/* the illustration slot: a placeholder on the dev site only, until the
@@ -391,7 +392,7 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
             {/* owner 2026-12-01: no teaser line here, only the relation, catalyst or friction, and the function */}
             <div className="wm-cardtx">
               {relation ? <div className="wm-eq">{relation}</div> : null}
-              <span className="wm-fn"><Use id={`fn-${row.fnKey}`} /><b>{row.fn}</b><small>{row.isCore ? 'your own energy' : 'its function for you'}</small></span>
+              <span className="wm-fn"><FnMark fnKey={row.fnKey} size="mark" Use={Use} /><b>{row.fn}</b><small>{row.isCore ? 'your own energy' : 'its function for you'}</small></span>
             </div>
           </div>
         ) : strip

@@ -1,0 +1,32 @@
+/* FNI1 (owner 2026-12-03, dev only): the function's face. Three sizes, one gap, one baseline, ink only.
+   The negative margins keep a mark or an inline icon from making its line taller. */
+.fnm{ display:inline-flex; flex:none; line-height:0; vertical-align:middle; }
+.jny .fnm.fnm > svg, .fnm.fnm > svg{ display:block; width:100%; height:100%; overflow:visible; color:var(--ink, #2B2722); fill:currentColor; stroke:none; }
+.fnm-emblem{ width:var(--fnm-e, 40px); height:var(--fnm-e, 40px); }
+.fnm-mark{ width:26px; height:26px; margin:-6px 3px -5px 0; }
+.fnm-inline{ width:18px; height:18px; margin:-4px 2px -3px 0; }
+.fnt-w{ white-space:nowrap; }
+/* the emblem stands at the left of the eyebrow and the heading it introduces, as tall as the two together. It hangs a
+   little into the margin, as a drop capital does, so the longest heading (Expression) keeps its one line. 40 px is the
+   largest emblem with which no heading on the tile, the function's first page or the energy's third page breaks. */
+.fni-intro{ display:grid; grid-template-columns:auto minmax(0, 1fr); column-gap:8px; row-gap:0; align-items:center; }
+.fni-intro > .fnm-emblem{ grid-row:1 / span 2; grid-column:1; align-self:center; margin-left:-10px; }
+.jny .ej-tile-fn .fni-intro > .fnm-emblem{ margin-left:-8px; }
+.fni-intro > :not(.fnm){ grid-column:2; min-width:0; }
+/* on the function tile the intro keeps the tile's own rhythm between the eyebrow and the heading */
+.jny .ej-tile-fn .ej-fni{ row-gap:9px; }
+@media (max-height: 700px){ .jny .ej-tile-fn .ej-fni{ row-gap:7px; } }
+/* on the energy sheet the function's line sets its icon centred, as the line's own gap already spaces it */
+.jny .wm-fn > .fnm{ align-self:center; margin:0; }
+/* the Day Master reading's grow and release headings keep the size they had beside the pill */
+.jny .dmr-fnh{ margin:0; font-size:21px; }
+/* beside the emblem a heading that runs to two lines (Expression, the longest name) sits closer, as titles do */
+.jny .fni-intro > .paper-h2, .jny .fni-intro > .paper-h{ line-height:1.12; margin:0; }
+/* the remedy's door: the function to seek rides on its element's dot, so the line keeps its width */
+.fnb{ position:relative; display:inline-flex; flex:none; }
+.fnm-badge{ position:absolute; right:-6px; bottom:-5px; width:20px; height:20px; padding:2px; box-sizing:border-box; border-radius:50%; background:var(--paper, #F3EBDD); box-shadow:0 0 0 1px color-mix(in srgb, var(--inkLight, #8a8073) 28%, transparent); }
+/* the Day Master reading's sums: the functions' icons in the label row, above their names, in the names' order */
+.jny .dmr-iotop > .fnm-row{ display:inline-flex; align-items:center; gap:1px; margin-right:auto; align-self:center; }
+.jny .dmr-iotop > .fnm-row > .fnm-inline{ margin:0; }
+/* the grow and release pages: the pill in the eyebrow row keeps the row at the eyebrow's own height */
+.jny .dmr-p5 .dmr-toprow > .role-pill, .jny .dmr-p6 .dmr-toprow > .role-pill{ margin:-3px 0; }
