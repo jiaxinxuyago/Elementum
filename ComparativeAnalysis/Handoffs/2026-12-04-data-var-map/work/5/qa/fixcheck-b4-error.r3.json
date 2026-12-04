@@ -1,0 +1,56 @@
+[
+ {
+  "base": "5200",
+  "route": "app-reading",
+  "on_screen": "9:41 · The Oak · ELEMENTUM · Ten signs. Five",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "sheet_line": null,
+  "rows": 2
+ },
+ {
+  "base": "5200",
+  "route": "app-profile",
+  "on_screen": "Your Profile · Account & Settings · Birth Da",
+  "tab": [
+   "profile"
+  ],
+  "under": [],
+  "sheet_line": null,
+  "rows": 5
+ },
+ {
+  "base": "5200",
+  "route": "chart-resonance",
+  "on_screen": "Back · Chart Resonance · Discover your birth",
+  "tab": [
+   "profile"
+  ],
+  "under": [],
+  "sheet_line": null,
+  "rows": 5
+ },
+ {
+  "base": "5200",
+  "route": "app-codex",
+  "on_screen": "The Reference · The Codex · The eight charac",
+  "tab": [
+   "codex.entry",
+   "codex.hub"
+  ],
+  "under": [],
+  "sheet_line": null,
+  "rows": 5
+ },
+ {
+  "base": "5200",
+  "route": "app-today",
+  "on_screen": "Your Readings · Across time · Today · Fri De",
+  "tab": [],
+  "under": [],
+  "sheet_line": null,
+  "rows": 0
+ }
+]

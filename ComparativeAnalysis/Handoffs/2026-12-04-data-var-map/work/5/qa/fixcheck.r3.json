@@ -1,0 +1,204 @@
+[
+ {
+  "step": "B1 new reader, cold open",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Day Master plate, one of ten in turn",
+   "Day Master name under the plate"
+  ],
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are you? · Di"
+ },
+ {
+  "step": "B4 no chart, app-profile",
+  "tab": [
+   "profile"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Birth data: date, time and true solar time",
+   "Birth data: location",
+   "Birth data: energy current",
+   "Daily reading: delivery time",
+   "Signed in line: the account email"
+  ],
+  "card": "Your Profile · Account & Settings · Birth Data · Birth date · — · Birth time · —"
+ },
+ {
+  "step": "B4 no chart, app-reading",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Day Master plate, one of ten in turn",
+   "Day Master name under the plate"
+  ],
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are you?"
+ },
+ {
+  "step": "B4 no chart, app-codex",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Day Master plate, one of ten in turn",
+   "Day Master name under the plate"
+  ],
+  "card": "The Reference · The Codex · The eight characters, explained plainly · 四柱 · What "
+ },
+ {
+  "step": "B1 address #/chart-reveal",
+  "tab": [
+   "profile.chart"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Four pillars: stem and branch characters",
+   "Four pillars: element mark of each character",
+   "Four pillars: hidden stems",
+   "Four pillars: element mark of each hidden stem",
+   "Seat row: seat in Chinese",
+   "Seat row: seat name",
+   "Seat row: seat name in Chinese",
+   "Seat row: parts of life the seat rules",
+   "Energy map: five shares",
+   "Energy map: element mark of each share",
+   "Hour chip"
+  ],
+  "card": "9:41 · ●●●  ⌃  ▮ · YOUR ENERGIES · PILLAR CHART · Four Pillars · Eight Character"
+ },
+ {
+  "step": "B1 address #/nowhere",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Day Master plate, one of ten in turn",
+   "Day Master name under the plate"
+  ],
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are you? · Di"
+ },
+ {
+  "step": "B1 address #/APP-TODAY",
+  "tab": [
+   "almanac.hub"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Day tile: painting",
+   "Day tile: element ink dot",
+   "Day tile: eyebrow (the date and the element of the day)",
+   "Day tile: headline",
+   "Day tile: three keywords",
+   "Month tile: element ink dot",
+   "Month tile: painting",
+   "Month tile: eyebrow (the dates of the month)",
+   "Month tile: headline",
+   "Month tile: three keywords",
+   "Year tile: element ink dot",
+   "Year tile: painting",
+   "Year tile: eyebrow (the element of the year)",
+   "Year tile: headline",
+   "Year tile: three keywords",
+   "Decade tile: element ink dot",
+   "Decade tile: the years of the decade",
+   "Decade tile: year of the decade, in words and as beads"
+  ],
+  "card": "Your Almanac · Across time · Today · · Fri · 4 Dec · · · a · Water · day · Water"
+ },
+ {
+  "step": "B1 address #/app-decade",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Identity: Day Master seal",
+   "Identity: Day Master name",
+   "Type line",
+   "Dominance wheel",
+   "Wheel: release and grow zones",
+   "Wheel centre: Day Master seal",
+   "Wheel node: painted dot",
+   "Wheel node: element mark",
+   "Wheel node: share of the chart",
+   "Wheel node: role pip",
+   "Wheel node: role word",
+   "Wheel node: function name",
+   "Wheel node: relation label",
+   "Chart asks: energy ink dot",
+   "Chart asks: element mark on the dot",
+   "Chart asks: function name under the dot",
+   "Words note: condition chip",
+   "Words note: condition mark"
+  ],
+  "card": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Oak · Birth chart › · Expression"
+ },
+ {
+  "step": "B2 month, how it sits, 2 of 3 at 667",
+  "tab": [
+   "almanac.month.sits.open"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Reader progress (page k of n, minutes)",
+   "Painting of the month",
+   "Eyebrow: the date and the element of the month",
+   "Weighs to lifts thread: where the bead sits",
+   "Weighs to lifts thread: the lift in words",
+   "Month reading: what leads the month",
+   "Advice line"
+  ],
+  "card": "Month · How it sits with you · 2 of 3 · 1 min · Advice · Use your Action at your"
+ },
+ {
+  "step": "B3 Life Chapters 5 of 19 at 667",
+  "tab": [
+   "guidance.chapters.sections"
+  ],
+  "under": [],
+  "msg": [],
+  "fields": [
+   "Reader progress (page k of n, minutes)",
+   "Chapter name and age span (running head)",
+   "This decade favours: lean into and over",
+   "This decade favours: part-of-life mark",
+   "Part-of-life line of the chapter",
+   "Part-of-life line: mark",
+   "Years of this decade: year",
+   "Years of this decade: ink dot",
+   "Years of this decade: lift arrows",
+   "Lock line of the years",
+   "Working with it line",
+   "Seek: element and function",
+   "Seek: element sign",
+   "Seek: which decade brings it",
+   "Underneath heading of the chapter",
+   "Chapter energy reading",
+   "Chapter ground line"
+  ],
+  "card": "9:41 · ●●●  ⌃  ▮ · YOUR READING · LIFE CHAPTERS · 5 of 19 · 4 min · The Rising C",
+  "lists_the_chapter_reading": [
+   "Underneath heading of the chapter: true",
+   "Chapter energy reading: true",
+   "Chapter ground line: true"
+  ]
+ },
+ {
+  "errs": []
+ }
+]

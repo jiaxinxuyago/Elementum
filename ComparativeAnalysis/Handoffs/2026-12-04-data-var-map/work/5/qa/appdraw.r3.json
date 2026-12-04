@@ -1,0 +1,17 @@
+{
+ "address": "#/app-draw",
+ "on_the_page": "9:41 · ●●●  ⌃  ▮ · Guidance · You know your five energies. Four readings look at the same ",
+ "journey_screen": "gcat",
+ "tab": [
+  "guidance.hub"
+ ],
+ "rows_by_page": [
+  "guidance.hub 8"
+ ],
+ "hook": [
+  "guidance.hub"
+ ],
+ "route_as_the_tab_reads_it": "app-guidance",
+ "screens_has_app_draw": false,
+ "errs": []
+}

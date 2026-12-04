@@ -1,0 +1,347 @@
+[
+ {
+  "after_loading_forced": false,
+  "goto": "app-profile",
+  "at": "2.6 s",
+  "screen_var": "app-profile",
+  "hash": "app-profile",
+  "card": "Your Profile · Account & Settings · Birth Data · Birth date ",
+  "tab": [
+   "profile"
+  ],
+  "under": [],
+  "hook": [
+   "profile"
+  ],
+  "hook_route": "app-profile"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "app-reading",
+  "at": "2.6 s",
+  "screen_var": "welcome",
+  "hash": "welcome",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Whi",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "hook_route": "welcome"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "app-codex",
+  "at": "2.6 s",
+  "screen_var": "app-codex",
+  "hash": "app-codex",
+  "card": "The Reference · The Codex · The eight characters, explained ",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "hook": [
+   "codex.entry",
+   "codex.hub"
+  ],
+  "hook_route": "app-codex"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "chart-resonance",
+  "at": "2.6 s",
+  "screen_var": "chart-resonance",
+  "hash": "chart-resonance",
+  "card": "Back · Chart Resonance · Discover your birth hour · Traditio",
+  "tab": [
+   "codex.hub"
+  ],
+  "under": [],
+  "hook": [
+   "profile.hour.intro"
+  ],
+  "hook_route": "chart-resonance"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "app-today",
+  "at": "2.6 s",
+  "screen_var": "app-today",
+  "hash": "app-today",
+  "card": "Your Readings · Across time · Today · Fri Dec 4 · Metal Day ",
+  "tab": [],
+  "under": [],
+  "hook": [],
+  "hook_route": "app-today"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "app-guidance",
+  "at": "2.6 s",
+  "screen_var": "app-guidance",
+  "hash": "app-guidance",
+  "card": "",
+  "tab": [],
+  "under": [],
+  "hook": [],
+  "hook_route": "app-guidance"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "app-compat",
+  "at": "2.6 s",
+  "screen_var": "app-compat",
+  "hash": "app-compat",
+  "card": "Your Circle · Who completes · your chart? · In the old rite ",
+  "tab": [
+   "compat.door"
+  ],
+  "under": [],
+  "hook": [
+   "compat.door"
+  ],
+  "hook_route": "app-compat"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "app-pillars",
+  "at": "2.6 s",
+  "screen_var": "welcome",
+  "hash": "welcome",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Whi",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "hook_route": "welcome"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "app-consultant",
+  "at": "2.6 s",
+  "screen_var": "app-consultant",
+  "hash": "app-consultant",
+  "card": "Ask · Your Mentor · Answers grounded in your whole chart · C",
+  "tab": [
+   "guidance.mentor"
+  ],
+  "under": [],
+  "hook": [
+   "guidance.mentor"
+  ],
+  "hook_route": "app-consultant"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "welcome",
+  "at": "2.6 s",
+  "screen_var": "welcome",
+  "hash": "welcome",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Whi",
+  "tab": [
+   "guidance.mentor"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "hook_route": "welcome"
+ },
+ {
+  "after_loading_forced": false,
+  "goto": "step3",
+  "at": "2.6 s",
+  "screen_var": "step3",
+  "hash": "step3",
+  "card": "9:41 · Step 3 of 7 · ✓ · Year · ✓ · Month · Day · Hour · Wha",
+  "tab": [
+   "firstrun.step3"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.step3"
+  ],
+  "hook_route": "step3"
+ },
+ {
+  "errs": []
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-profile",
+  "at": "2.6 s",
+  "screen_var": "app-profile",
+  "hash": "app-profile",
+  "card": "Your Profile · Account & Settings · Birth Data · Birth date ",
+  "tab": [
+   "profile"
+  ],
+  "under": [],
+  "hook": [
+   "profile"
+  ],
+  "hook_route": "app-profile"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-reading",
+  "at": "2.6 s",
+  "screen_var": "welcome",
+  "hash": "welcome",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Whi",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "hook_route": "welcome"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-codex",
+  "at": "2.6 s",
+  "screen_var": "app-codex",
+  "hash": "app-codex",
+  "card": "The Reference · The Codex · The eight characters, explained ",
+  "tab": [
+   "codex.entry",
+   "codex.hub"
+  ],
+  "under": [],
+  "hook": [
+   "codex.entry",
+   "codex.hub"
+  ],
+  "hook_route": "app-codex"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "chart-resonance",
+  "at": "2.6 s",
+  "screen_var": "chart-resonance",
+  "hash": "chart-resonance",
+  "card": "Back · Chart Resonance · Discover your birth hour · Traditio",
+  "tab": [
+   "codex.hub"
+  ],
+  "under": [],
+  "hook": [
+   "profile.hour.intro"
+  ],
+  "hook_route": "chart-resonance"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-today",
+  "at": "2.6 s",
+  "screen_var": "app-today",
+  "hash": "app-today",
+  "card": "Your Readings · Across time · Today · Fri Dec 4 · Metal Day ",
+  "tab": [],
+  "under": [],
+  "hook": [],
+  "hook_route": "app-today"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-guidance",
+  "at": "2.6 s",
+  "screen_var": "app-guidance",
+  "hash": "app-guidance",
+  "card": "",
+  "tab": [],
+  "under": [],
+  "hook": [],
+  "hook_route": "app-guidance"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-compat",
+  "at": "2.6 s",
+  "screen_var": "app-compat",
+  "hash": "app-compat",
+  "card": "Your Circle · Who completes · your chart? · In the old rite ",
+  "tab": [
+   "compat.door"
+  ],
+  "under": [],
+  "hook": [
+   "compat.door"
+  ],
+  "hook_route": "app-compat"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-pillars",
+  "at": "2.6 s",
+  "screen_var": "welcome",
+  "hash": "welcome",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Whi",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "hook_route": "welcome"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "app-consultant",
+  "at": "2.6 s",
+  "screen_var": "app-consultant",
+  "hash": "app-consultant",
+  "card": "Ask · Your Mentor · Answers grounded in your whole chart · C",
+  "tab": [
+   "guidance.mentor"
+  ],
+  "under": [],
+  "hook": [
+   "guidance.mentor"
+  ],
+  "hook_route": "app-consultant"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "welcome",
+  "at": "2.6 s",
+  "screen_var": "welcome",
+  "hash": "welcome",
+  "card": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Whi",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.welcome"
+  ],
+  "hook_route": "welcome"
+ },
+ {
+  "after_loading_forced": true,
+  "goto": "step3",
+  "at": "2.6 s",
+  "screen_var": "step3",
+  "hash": "step3",
+  "card": "9:41 · Step 3 of 7 · ✓ · Year · ✓ · Month · Day · Hour · Wha",
+  "tab": [
+   "firstrun.welcome"
+  ],
+  "under": [],
+  "hook": [
+   "firstrun.step3"
+  ],
+  "hook_route": "step3"
+ },
+ {
+  "errs": []
+ }
+]
