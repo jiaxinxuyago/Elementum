@@ -25,11 +25,14 @@ import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { periodOf } from '../../engine/almanac/index.js';
 import { structureOf } from '../../engine/depth/chartDepth.js';
 import { pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/pairings.js';
-import { BLUEPRINT_RULES_LIVE } from '../../liveFlags.js';
+import { BLUEPRINT_RULES_LIVE, DOM7_LIVE } from '../../liveFlags.js';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 
 // the Blueprint state rules and the pairing conditions (R1 A, R2 A): the dev site until the owner has seen the sample
 export const DEPTH_RULES_V2 = BLUEPRINT_RULES_LIVE || IS_DEV_TOOLS;
+// DOM-7 A (owner 2026-12-01): the dev site first (DOM7_LIVE in liveFlags.js). A node tool has no build flag, so ELM_DOM7=1 turns
+// it on there; a resolver call's opts.dom7 overrides both (the golden tests read each state that way).
+export const DOM7 = DOM7_LIVE || IS_DEV_TOOLS || globalThis.process?.env?.ELM_DOM7 === '1';
 
 export const DEC_MIN = 10; export const DEC_MAX = 75;
 // AU-5 A (owner 2026-11-29): a decade lived mostly before 16 (its midpoint before 16) is not shown on Career, Wealth

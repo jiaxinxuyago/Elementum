@@ -21,7 +21,7 @@ const UNITS = { ...DEPTH_UNITS, ...STAR_UNITS };
 import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { GATES } from '../../content/positions.js';
-import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, childhoodDecade, MINOR_AGE, ROMANCE_GUESTS } from './domainsResolve.js';
+import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, DOM7, childhoodDecade, MINOR_AGE, ROMANCE_GUESTS } from './domainsResolve.js';
 import { pairingContext, pairingHolds, STATE_PAIRING, ruleStrength } from '../../engine/depth/pairings.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf, STRUCTURE_NAME } from '../../engine/depth/index.js';
 import { relationOf } from '../../engine/index.js';
@@ -359,6 +359,9 @@ export function resolveDomainView(page, chart, content, opts = {}) {
     const j = blocks.findIndex((x) => x.kind === 'seat' && x.gate === blocks[i].gate);
     if (j < i && blocks[i].kind === 'seat') {
       const lead = blocks[j]; const other = blocks[i];
+      // DOM-7 A (D-001): when the page's lead seat (How you are) is the second seat, the block reads its beat, so the page
+      // does not give two habits for the same years; the other seat is named in the label only
+      if ((opts.dom7 ?? DOM7) && page.lead && other.seat.id === page.lead.id) { lead.text = other.text; lead.src = other.src; }
       lead.name = `${lead.seat.persona} and ${other.seat.persona.replace(/^The /, 'the ')} in your ${GATES[lead.gate]}`;
       lead.count += other.count; blocks.splice(i, 1);
     }

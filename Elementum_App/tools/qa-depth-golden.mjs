@@ -14,7 +14,9 @@ import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
 import { ENERGY_CHAPTER_UNITS } from '../src/content/depthChaptersEnergy.js';
-import { resolveStars, resolveBlueprint } from '../src/components/reading/depthResolve.js';
+import { resolveStars, resolveBlueprint, resolveDomainView } from '../src/components/reading/depthResolve.js';
+import { resolveDomains } from '../src/components/reading/domainsResolve.js';
+import { DOMAINS_CONTENT } from '../src/content/domains.js';
 import { DEPTH_UNITS } from '../src/content/depth.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf } from '../src/engine/depth/index.js';
 
@@ -221,6 +223,17 @@ const reader = (birth, hu = false) => {
   eq('DM-1 D028', 'sheet', sheet({ year: 2003, month: 4, day: 8, hour: 8, gender: 'male' }, false), 'Keep all five as they are. || Earth abundant E · Water abundant E · Fire present E · Wood present E · Metal absent -');
   // the golden chart: nothing thin to release and nothing absent, so every block stays
   eq('DM-1 golden', 'sheet', sheet({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }, false), 'Release Metal and Earth. Grow Fire, Wood and Water. || Metal abundant R* · Earth abundant R* · Fire thin E* · Wood abundant E* · Water thin E*');
+}
+// ── DOM-7 A (owner 2026-12-01, "on the dev site first"): each case reads both states of the switch. dom7: false is
+// elementum.life (today's output, unchanged), dom7: true is the dev site (DOM7 in domainsResolve.js). ──
+{ // item 1 (D-001, RD-005): two seats in one gate. D074 (己 born 戌, Wealth): How you are reads the Rival inside the Month
+  // Gate, and the joined block read the Steward's beat on the month stem ("counted on regular money") beside it
+  const { chart, opts } = reader({ year: 1993, month: 11, day: 4, hour: 21, gender: 'female' });
+  const page = resolveDomains(chart, resolvePositions(chart, false), DOMAINS_CONTENT, opts).pages.find((p) => p.domain === 'Wealth');
+  const joined = (dom7) => resolveDomainView(page, chart, DOMAINS_CONTENT, { ...opts, dom7 }).blocks.filter((b) => b.count > 1).map((b) => b.src).join(' ');
+  eq('DOM-7.1 D074', 'how you are', page.howSrc, 'POSITION jiecai_month_branch · domain_climb.Wealth.recognition');
+  eq('DOM-7.1 D074', 'joined block, switch off', joined(false), 'POSITION zhengcai_month_stem · domain_climb.Wealth.lived');
+  eq('DOM-7.1 D074', 'joined block, switch on', joined(true), 'POSITION jiecai_month_branch · domain_climb.Wealth.lived');
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

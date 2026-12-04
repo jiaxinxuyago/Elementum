@@ -98,3 +98,12 @@ export const ENG1_LIVE = false;
 // version only (ENG5 in designPass.js). Flip to true only on the owner's word, then delete the older reckoning
 // (setLegacyChapterTurn in engine/calculator.js).
 export const ENG5_LIVE = false;
+
+// DOM7_LIVE — the five Blueprint and Domains composer fixes (owner DOM-7 A, 2026-12-01: "Fix all five, each with a test
+// chart, on the dev site first"): two seats in one gate read the lead seat's beat; a pairing the state already names as a
+// cure, or overrules, is not printed beside it; the season bridge is held where the season asks for the same element
+// through another stem; an idle self structure's remedy is its nearest officer, wealth or output decade, and a heavy-wealth
+// one takes its peer decades too. Off here means the dev site only (DOM7 = DOM7_LIVE || IS_DEV_TOOLS, in
+// domainsResolve.js). Node tools (golden tests, coverage, the audit pages) have no build flag: ELM_DOM7=1 turns it on
+// there, and a resolver call can pass { dom7: true | false } to read either state. Flip to true only on the owner's word.
+export const DOM7_LIVE = false;
