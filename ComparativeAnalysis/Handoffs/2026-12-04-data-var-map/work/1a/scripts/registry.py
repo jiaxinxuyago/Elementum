@@ -2,6 +2,13 @@
 import re
 # (id pattern, name, kind, reach). {x} is the last part of the id. First match wins.
 R = [
+ (r'almanac\.day\.sits\.work\.(\w+)$', "The Almanac, day, the Advisor's workings (a page the door adds): {x}", 'reading', "__goto('app-day'), the first tile, Next to the last page, the door \"How today was read from your chart\", then Next (Advisor)"),
+ (r'almanac\.day\.cond\.why\.(\w+)$', "The Almanac, day, what each measure was read from (a page the door adds): page {x}", 'reading', "__goto('app-day'), the second tile, Next to the last page, the door, then Next (Advisor)"),
+ (r'almanac\.month\.sits\.work\.(\w+)$', "The Almanac, month, the Advisor's workings (a page the door adds): {x}", 'reading', "__goto('app-month'), the first tile, the last page, the door, then Next (Advisor)"),
+ (r'almanac\.year\.fallback\.(\w[\w-]*)$', 'The Almanac, year, the older year page shown when the picked year has no reading (the director must rule on it): {x}', 'reading', "__goto('app-year') with the clock on or after 4 February 2027, or the year switch onto a year with no reading"),
+ (r'upgrade\.ceremony$', 'The purchase ceremony (from code, not walked)', 'art', 'plays after a paid purchase, no hook'),
+ (r'profile\.recovery$', 'The password recovery sheet (from code, not walked)', 'utility', 'opens from a password reset email'),
+ (r'app\.error$', 'The error screen (from code, not walked)', 'utility', 'shown when a page crashes'),
  (r'firstrun\.welcome$', 'First run: welcome', 'art', "__goto('welcome')"),
  (r'firstrun\.loading$', 'First run: the loading screen', 'art', "__goto('loading') (it moves on by itself to the revelation)"),
  (r'firstrun\.step1$', 'First run: birth year', 'flow', "__goto('step1')"),
@@ -18,7 +25,7 @@ R = [
  (r'revelation\.story\.(\w+)$', 'The revelation: first reading card ({x})', 'reading', "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page"),
  (r'reading\.catalogue$', 'Your reading: the catalogue (wheel, what the chart asks, tiles)', 'catalogue', "__goto('app-reading'), __journeyGo('catalogue'). The Relations view is the second switch button"),
  (r'reading\.share$', 'Your reading: the identity share card', 'art', 'the share button on the wheel tile (.mg-wshare)'),
- (r'reading\.wordsheet$', 'Your reading: a word sheet (the words on this page)', 'reading', 'a chip of the words note (.wn-chips button)'),
+ (r'reading\.wordsheet$', 'Your reading: a word sheet (the words on this page)', 'utility', 'a chip of the words note (.wn-chips button)'),
  (r'reading\.sheet$', 'Your reading: the energy sheet', 'reading', "__journeyGo('sheet', el)"),
  (r'reading\.energy$', 'An energy: the two tiles (the energy, its function)', 'catalogue', "__journeyGo('element', el)"),
  (r'reading\.energy\.own\.nature$', 'An energy, its own pages: the energy and you', 'reading', "__journeyGo('elsec', el, 'mech'), page 1"),
@@ -97,6 +104,33 @@ def lookup(pid):
     return pid, 'reading', ''
 # pages drawn with inline styles (no class to find in the source): the file and component, read from src/App.jsx
 FILES = [
+ (r'almanac\.hub$', 'src/components/dashboard/almanac/AlmanacHubB1.jsx', 'AlmanacHubB1'),
+ (r'almanac\.day', 'src/components/dashboard/almanac/AlmanacDayB1.jsx', 'AlmanacDayB1'),
+ (r'almanac\.month', 'src/components/dashboard/almanac/AlmanacMonthB1.jsx', 'AlmanacMonthB1'),
+ (r'almanac\.year\.fallback', 'src/components/dashboard/almanac/AlmanacViews.jsx', 'AlmanacYearB1'),
+ (r'almanac\.year\.old', 'src/components/dashboard/almanac/AlmanacViews.jsx', 'AlmanacYearOld'),
+ (r'almanac\.year', 'src/components/dashboard/almanac/AlmanacYearB2.jsx', 'AlmanacYearB2'),
+ (r'reading\.catalogue$', 'src/components/journey/V5Views.jsx', 'AlbumHub (in JourneyStage)'),
+ (r'reading\.sheet$', 'src/components/journey/MergedViews.jsx', 'EnergySheet'),
+ (r'reading\.share$', 'src/components/journey/JourneyStage.jsx', 'JourneyStage (the scov block)'),
+ (r'reading\.wordsheet$', 'src/components/journey/JourneyStage.jsx', 'JourneyStage (the wordpop block)'),
+ (r'reading\.energy$', 'src/components/journey/EnergyJourney.jsx', 'EnergyTile, FunctionTile'),
+ (r'reading\.energy\.own', 'src/components/journey/FunctionReading.jsx', 'EnergyPages'),
+ (r'reading\.energy\.fn', 'src/components/journey/FunctionReading.jsx', 'FunctionPages'),
+ (r'reading\.dm\.', 'src/components/journey/RunSequence.jsx', 'RunSequence'),
+ (r'reading\.daymaster', 'src/components/journey/MergedViews.jsx', 'DayMasterPage'),
+ (r'guidance\.hub$', 'src/components/journey/GuidanceHub.jsx', 'GuidanceHub'),
+ (r'guidance\.domains$', 'src/components/journey/DepthViews.jsx', 'DomainsHubPage'),
+ (r'guidance\.domain\.', 'src/components/journey/DepthViews.jsx', 'DomainReadingPage'),
+ (r'guidance\.chapters', 'src/components/journey/DepthViews.jsx', 'ChaptersPage'),
+ (r'guidance\.stars', 'src/components/journey/DepthViews.jsx', 'StarsPage'),
+ (r'guidance\.blueprint', 'src/components/journey/DepthViews.jsx', 'BlueprintPage'),
+ (r'compat\.add', 'src/components/dashboard/CompatFriendB1.jsx', 'CompatFriendFlowB1'),
+ (r'compat\.', 'src/components/dashboard/tabs/CompatB1.jsx', 'CompatB1'),
+ (r'upgrade\.ceremony$', 'src/components/dashboard/UpgradeModal.jsx', 'CeremonyScreen'),
+ (r'upgrade\.welcome$', 'src/components/dashboard/UpgradeModal.jsx', 'WelcomeToSeekerScreen'),
+ (r'profile\.recovery$', 'src/components/dashboard/PasswordRecoveryModal.jsx', 'PasswordRecoveryModal'),
+ (r'app\.error$', 'src/components/ErrorBoundary.jsx', 'ErrorBoundary'),
  (r'firstrun\.welcome$', 'src/components/onboarding/WelcomeScreen.jsx', 'WelcomeScreen'),
  (r'firstrun\.loading$', 'src/components/LoadingScreen.jsx', 'LoadingScreen'),
  (r'firstrun\.step(\w+)$', 'src/components/onboarding/OnboardingSteps.jsx', {'1': 'Step1_Year', '2': 'Step2_Month', '3': 'Step3_Day', '4': 'Step4_Hour', '4a': 'Step4A_HourWindow', '5': 'Step5_Location', '6': 'Step6_Polarity', '6a': 'Step6A_EnergyCurrent', '7': 'Step7_Notify', '7a': 'Step7A_NotifyTime'}),
@@ -121,3 +155,5 @@ def file_override(pid):
             if isinstance(c, dict): c = c.get(m.group(1), '')
             return f, c
     return None
+
+OBSOLETE = {'legacy.manual': 'no door in the new design (route only)', 'legacy.selfreport': 'parked by ruling GD14: no door, the code stays', 'legacy.energy.domains': 'drawn by the journey stage, no door under the switch', 'almanac.year.old': 'AlmanacYearOld: the year page for a date before 3 February 2026'}
