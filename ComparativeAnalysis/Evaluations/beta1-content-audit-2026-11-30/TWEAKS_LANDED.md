@@ -465,6 +465,55 @@ Not verified: no second re-score yet and no independent reading of the landed pa
 
 Reverse by: restore a unit from `__ore.retired` (search "re-score corrective"), remove the 48 new keys (listed in `rescore/batch-new-keys.json`), rerun the generator and the twins; revert the resolver and gate commit.
 
+## Life Chapters final pass
+
+Landed 2026-12-04 by a landing session, under the owner's rulings of 2026-12-01 (option A on every Life Chapters audit ruling; `RULINGS.md`). This is the last corrective pass after the second re-score (`life-chapters/rescore2/audit/group-G1.md` and `group-G4.md`, mean B 3.43 each), scoped to seven items; not a TWEAK set. The rows are not listed here: `life-chapters/rescore3/batch.json` holds the 77 rows on existing keys (id, item, key, file, old, new, note), `rescore3/batch-new-keys.json` the 5 new keys, and `rescore3/batch-landed.json` the set exactly as it stands in the station (82 rows). Every row is in `TEMPLATED/tpl_chapters.json`; the year lines and the landings named `TEMPLATED tpl_almanac · land.year.*` are shared with Your Almanac's Year page.
+
+| | Rows |
+|---|---|
+| `rescore3/batch.json`, landed | 77 of 77 |
+| `rescore3/batch.json`, dropped | 0 |
+| `rescore3/batch-new-keys.json`, landed | 5 of 5 |
+| Units replaced in the station | 77 of 602 |
+| New keys | 5; the station holds 607 units |
+
+| Item | What it holds | Rows on existing keys | New keys |
+|---|---|---|---|
+| 1 | Q4-002: every coming decade (`decade.<dir>.coming.*`, `decade.<dir>.late.coming.*`, 40 keys) opens on a time phrase with the reader as subject; the body kept | 38 (the two owner samples already open "In that decade") | |
+| 2 | Q4-001, Q1-002: no Career chip on a current decade from the reader's 65th year | 0 (the resolver, below) | |
+| 3 | Q1-001: ground uses counted in page order; a `.c` for the four keys a page needs three times; `land.year.frame.year.early.b` | 0 (the resolver, below) | 5 (`ground.presses.grow.c`, `ground.matches.release.c`, `ground.resists.grow.c`, `ground.feeds.release.c`, `land.year.frame.year.early.b`) |
+| 4 | AM3: `body · decade.release.now` ("a surplus of your own energy"); N3: the four `year.need` lines ("runs short of"); M5: the seven `.late` Month Gate landings (bind, clash, frame, frame.b, punish, punish.b, repeat) out of workplace words | 12 | |
+| 5 | Q1-011, Q4-005: `action · chapter.month.release.now` ("more to chase than you catch with {el}") | 1 | |
+| 6 | the child year lines: seven `year.<state>.early` openers varied | 7 (one shared with item 7) | |
+| 7 | the TWEAKs of both reports with an exact replacement and no new decision | 20 | |
+
+Item 1, the bank and its spread over the 40 lines: "In that decade you" 12, "By then you" 9, "Later on, you" 8, "Once that decade starts, you" 5, "Through those ten years you" 4, "When that decade opens, you" 2 (none above a third). The opener of each line was chosen by `rescore3/tools/opener-assign.py` so that no rescore2 page opens three units on the same three words and no two lines of one function share a five-word opening. "This decade" stays the current decade's.
+
+Item 6: the 19 first-year child lines now open on at most three of any one opener ("This year you" was 9 of 19 and "All year you" 3); the four child pages with a third "this year you" or "all year you" are clean.
+
+Item 7, applied: Q1-010, Q1-012, Q1-013, Q1-014 (with "routine" where the auditor wrote "frame": "energy of Order, a frame" is already in `order · year.grow.early`, which the gate's five-word rule refuses), Q1-015 = Q4-021, Q1-016 = Q4-022, Q1-017 (written with item 6's opener, "At school this year you work with {el}"), Q1-020 ({el} written back as the station's {e}), Q1-027, Q1-036, Q1-037, Q4-023 to Q4-029, Q4-031, Q4-033. Not applied, owner sample lines: Q1-004 = Q4-020 (`order · decade.release.teen.a`), Q1-005 (`body · decade.release.early.a`), Q1-009 = Q4-030 (`order · year.heavy`; the two reports also give two different texts), Q1-028 (`body · decade.release.late.now`), Q4-032 (`action · decade.release.early.now`). One owner sample changed because item 4 requires it: `action · year.need` ("a reach your chart runs short of" to "the reach your chart needs"; said in its row's note). `body · decade.release.late.now` (a sample) keeps "a surplus of {el}": item 4 names the current decade's key, and LC-5 A lets a Body release line keep one plain amount phrase.
+
+How: `life-chapters/rescore3/batch_land.py --write` (a copy of `rescore/batch_land.py`) asserted that every row's old text was the live text at its key (all 77 matched), replaced each unit in place (a re-dump reproduced the station byte for byte before the change), appended the 5 new keys, moved the 77 old texts to `candidates.__ore.retired` with `replaced_by` "Beta 1 content audit, final pass, item <n> (<row id>)", and added one `$provenance` row. Then `build-chapters-content.mjs` (607 units) and `build-template-twins.mjs`. `build-almanac-content.mjs --check` is current (the Almanac reads these keys from the Life Chapters module).
+
+Code (`Elementum_App/src/components/reading/chaptersResolve.js`; no `.jsx` edited). Regression cases in `tools/qa-depth-golden.mjs` ("LC final", each with its fallback or its control):
+1. **No Career chip on a current decade from the reader's 65th year (item 2).** The favours filter read `l.startAge >= 65`; it now reads `l.startAge >= 65 || age >= 65`. Lived decades show no chips, so they are untouched. Born 1959-11-09, aged 67, the decade from 59 (L056): before Career, Growth, Social; after Growth, Social. Also 1960-11-16 (L060, Career, Health, Growth to Health, Growth) and 1960-02-07 with no birth hour (L057, Career, Social, Wealth to Social, Wealth, Family). Control: 1962-09-18, aged 64, keeps Career, Wealth.
+2. **Ground uses in page order, `.b` on the second print and `.c` on the third (item 3).** The count ran over the four chapters and then the current decade; it now runs chapter by chapter, each chapter's current decade after it, and a third use reads `.c` where written, else the base line as before. Born 1996-05-19 (L021): before, the current decade under the Rising Chapter repeated `ground.presses.grow` ("You put in some effort of your own to use that help, because the Metal is busy holding down the Wood underneath.") and the Late Chapter read `.b`; after, the decade reads `.b` ("You do part of the work yourself here before that help arrives, because holding down the Wood underneath keeps the Metal occupied.") and the Late Chapter `.c` ("You meet that help halfway, as the Water gives part of its strength to holding down the Fire underneath."). Cases also for 1998-05-06 (L029, `matches.release`) and 2014-02-07 (L101, `feeds.release`, which printed word for word twice), with `.c` and `.b`+`.c` taken out. No `.lived.c` is written: over the rescore2 pages no third use is a lived key (`rescore3/tools/ground-third.py`).
+3. **`land.year.frame.year.early.b`** needs no code (the existing `.b` step). Born 2015-11-23 (L105): 2031 read the 2027 landing again; it now reads "You see your family gather round one shared plan this year, then pick a way to help that suits you."
+
+The section gate (`Evaluations/humanized-2026-11-29/life-chapters/batch/gate.mjs`) gains one rule and loses nothing: a `decade.<dir>.coming.<a/b>` or `decade.<dir>.late.coming.<a/b>` line opens on a time phrase from the bank ("In that decade you", "By then you", "When that decade opens, you", "Once that decade starts, you", "Through those ten years you", "Later on, you"). The station before the pass fails it on 38 units; the landed station passes.
+
+Gates, all run with the landed set and the code in place: section gate PASS and `--all` PASS, 607 units (`rescore3/batch-landed-units.json` is the station in the gate's shape). Almanac gate over the 67 year landings PASS (`rescore3/batch-landed-land.json`). `export-reading-templates.mjs --check` in sync. `voice-audit.mjs` clean. `npm run check` exit 0. `qa-reading-coverage.mjs --n 1200` PASS (Life Chapters 0 of 41,537) and `--n 600 --from 2010 --to 2026` PASS (0 of 21,049). `npm run build` exit 0. No golden expectation changed; the new cases were added.
+
+Third re-score pages: `life-chapters/rescore3/` (`pages.json`, `pages/`, `groups/`, `mechanical.json`, from `pages.mjs --surface chapters` and `rescore3/build.mjs`, a copy of `rescore2/build.mjs`; `RESCORE_NOTE.md` copied with one line added: "A coming decade's line opens on a time phrase and reads as ahead"; `audit/` empty). 123 pages (the greedy cover reaches the new keys), 26 of them readers of 65 or over, none with a Career chip; no page prints one unit twice (7 of 119 in rescore2). Checks in `rescore3/tools/last-run.txt`:
+- The per-page check: 107 of 119 clean before (rescore2), 115 of 123 after; the 8 left all repeat "pace" from owner sample lines.
+- The longest run of consecutive sentences opening on "You", per page: before max 14, mean 6.35 (41 pages with a run of 7 or more); after max 9, mean 4.93 (17 pages). "You" openers 61% to 56% of sentences.
+
+Open: Q1-003 (one act per function) waits for an owner ruling; the directions against the chart's condition (L033, L105 in G1 part 5) are for the engine review; the MINOR rows of both reports not named in items 1 to 6 are not touched; Your Almanac's Year pages were not rebuilt.
+
+Not verified: no third re-score yet and no independent reading of the landed pages; no screen was opened in a browser.
+
+Reverse by: restore a unit from `__ore.retired` (search "final pass"), remove the 5 new keys (listed in `rescore3/batch-new-keys.json`), rerun the generator and the twins; revert the resolver, golden and gate commit. With the `.c` keys gone the third use reads the base line again.
+
 ## Domains batch
 
 Landed 2026-12-03 by the coordinator's landing session, under the owner's rulings of 2026-12-01 (AD-ALL A: DOM-1 to DOM-6, R4-16; CS-ALL A: P-1, P-4; AU-5 as already ruled; `RULINGS.md`) after the audit closed on 2026-12-03. This is the rewrite batch for the MAJOR and MINOR findings of Domains, the Energy Blueprint and the seat readings, not a TWEAK set. The rows are not listed here: `domains/batch.json` holds the writer's 545 rows on existing keys, `domains/batch-new-keys.json` the 39 new lines, `domains/batch-coordinator-rows.json` the 7 rows written at landing, and `domains/batch-landed.json` the set exactly as it stands in the station (551 replaced units and 39 new keys, each with old, new and note). `domains/BATCH_REPORT.md` is the writer's report.

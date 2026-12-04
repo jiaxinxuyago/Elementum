@@ -1,0 +1,1270 @@
+{
+ "spread": {
+  "dayMasters": {
+   "Yin Earth": 16,
+   "Yin Metal": 15,
+   "Yang Fire": 12,
+   "Yang Wood": 12,
+   "Yang Earth": 14,
+   "Yin Water": 10,
+   "Yin Wood": 17,
+   "Yang Metal": 12,
+   "Yang Water": 7,
+   "Yin Fire": 8
+  },
+  "condition": {
+   "Underfueled": 63,
+   "Overfueled": 49,
+   "Balanced": 11
+  },
+  "gender": {
+   "male": 67,
+   "female": 56
+  },
+  "hourUnknown": 13,
+  "ages": {
+   "min": 10,
+   "max": 80,
+   "under16": 19,
+   "over68": 12
+  }
+ },
+ "repeats": {
+  "pages": 123,
+  "pagesWithRepeat": 0,
+  "byKind": {},
+  "list": []
+ },
+ "meta": {
+  "L001": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 35,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Metal over Earth · Month Gate Metal over Wood · Day Gate Earth over Metal · Hour Gate Fire over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L002": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 35,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Metal over Earth · Month Gate Water over Fire · Day Gate Metal over Fire · Hour Gate Water over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L003": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 35,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Metal over Earth · Month Gate Fire over Metal · Day Gate Fire over Earth · Hour Gate Fire over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L004": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 35,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Metal over Earth · Month Gate Earth over Water · Day Gate Metal over Wood · Hour Gate Earth over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L005": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 34,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · male · Year Gate Water over Metal · Month Gate Water over Wood · Day Gate Metal over Metal · Hour Gate Metal over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L006": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 34,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Water over Metal · Month Gate Wood over Fire · Day Gate Wood over Fire · Hour Gate Earth over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L007": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 34,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Water over Metal · Month Gate Earth over Metal · Day Gate Earth over Fire · Hour Gate Water over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L008": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 34,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Water over Metal · Month Gate Metal over Water · Day Gate Wood over Earth · Hour Gate Wood over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L009": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 33,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · male · Year Gate Water over Metal · Month Gate Wood over Wood · Day Gate Wood over Earth · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L010": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 33,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · female · Year Gate Water over Metal · Month Gate Fire over Fire · Day Gate Fire over Fire · Hour Gate Water over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L011": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 33,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · male · Year Gate Water over Metal · Month Gate Earth over Earth · Day Gate Wood over Wood · Hour Gate Water over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L012": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 33,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · female · Year Gate Water over Metal · Month Gate Water over Earth · Day Gate Earth over Earth · Hour Gate Wood over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L013": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 32,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Water over Metal · Month Gate Wood over Earth · Day Gate Earth over Earth · Hour Gate Fire over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L014": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 32,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Wood over Earth · Month Gate Earth over Earth · Day Gate Metal over Wood · Hour Gate Water over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L015": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Balanced",
+   "age": 32,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Wood over Earth · Month Gate Water over Metal · Day Gate Fire over Wood · Hour Gate Fire over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L016": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 32,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Wood over Earth · Month Gate Wood over Water · Day Gate Metal over Earth · Hour Gate Earth over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L017": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 31,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · male · Year Gate Wood over Water · Month Gate Earth over Wood · Day Gate Metal over Earth · Hour Gate Metal over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L018": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 31,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Wood over Water · Month Gate Wood over Metal · Day Gate Earth over Wood · Hour Gate Metal over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L019": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 31,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · female · Year Gate Wood over Water · Month Gate Fire over Water · Day Gate Water over Earth · Hour Gate Water over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L020": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 30,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · male · Year Gate Fire over Water · Month Gate Metal over Wood · Day Gate Water over Earth · Hour Gate Wood over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L021": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 30,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · female · Year Gate Fire over Water · Month Gate Water over Fire · Day Gate Fire over Earth · Hour Gate Water over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L022": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 30,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · male · Year Gate Fire over Water · Month Gate Fire over Metal · Day Gate Metal over Wood · Hour Gate Fire over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L023": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 30,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · female · Year Gate Fire over Water · Month Gate Earth over Water · Day Gate Fire over Wood · Hour Gate Earth over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L024": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 29,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Fire over Earth · Month Gate Water over Wood · Day Gate Fire over Metal · Hour Gate Metal over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L025": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 29,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · female · Year Gate Fire over Earth · Month Gate Wood over Fire · Day Gate Earth over Earth · Hour Gate Fire over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L026": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Balanced",
+   "age": 29,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Fire over Earth · Month Gate Fire over Earth · Day Gate Fire over Water · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L027": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 29,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Fire over Earth · Month Gate Metal over Earth · Day Gate Metal over Water · Hour Gate Earth over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L028": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 28,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · male · Year Gate Fire over Earth · Month Gate Water over Earth · Day Gate Metal over Fire · Hour Gate Metal over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L029": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 28,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · female · Year Gate Earth over Wood · Month Gate Fire over Fire · Day Gate Water over Earth · Hour Gate Fire over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L030": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 28,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Earth over Wood · Month Gate Metal over Metal · Day Gate Earth over Water · Hour Gate Metal over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L031": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 28,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · female · Year Gate Earth over Wood · Month Gate Water over Water · Day Gate Water over Water · Hour Gate Water over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L032": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 27,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Earth over Wood · Month Gate Earth over Fire · Day Gate Wood over Earth · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L033": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 27,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · male · Year Gate Earth over Wood · Month Gate Water over Metal · Day Gate Metal over Water · Hour Gate Wood over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L034": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 27,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Earth over Wood · Month Gate Wood over Water · Day Gate Wood over Water · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L035": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 26,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Metal over Earth · Month Gate Earth over Wood · Day Gate Wood over Fire · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L036": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 26,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · female · Year Gate Metal over Earth · Month Gate Metal over Fire · Day Gate Earth over Wood · Hour Gate Fire over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L037": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 25,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Metal over Fire · Month Gate Metal over Wood · Day Gate Earth over Fire · Hour Gate Wood over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L038": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 25,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · female · Year Gate Metal over Fire · Month Gate Earth over Earth · Day Gate Water over Metal · Hour Gate Water over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L039": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "male",
+   "condition": "Balanced",
+   "age": 24,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · male · Year Gate Metal over Fire · Month Gate Metal over Earth · Day Gate Water over Wood · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L040": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 24,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · male · Year Gate Water over Fire · Month Gate Earth over Metal · Day Gate Metal over Earth · Hour Gate Wood over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L041": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 23,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Water over Earth · Month Gate Wood over Wood · Day Gate Wood over Wood · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L042": {
+   "dm": "壬",
+   "dmEl": "Water",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 23,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Water · male · Year Gate Water over Earth · Month Gate Metal over Metal · Day Gate Water over Earth · Hour Gate Earth over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L043": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 22,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Wood over Metal · Month Gate Water over Metal · Day Gate Wood over Water · Hour Gate Wood over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L044": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 21,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · male · Year Gate Wood over Metal · Month Gate Earth over Wood · Day Gate Metal over Earth · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L045": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 21,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Wood over Metal · Month Gate Metal over Earth · Day Gate Wood over Metal · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L046": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 21,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Wood over Metal · Month Gate Fire over Water · Day Gate Wood over Earth · Hour Gate Fire over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L047": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 20,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Fire over Earth · Month Gate Metal over Wood · Day Gate Wood over Earth · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L048": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 18,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · male · Year Gate Earth over Water · Month Gate Metal over Metal · Day Gate Fire over Metal · Hour Gate Earth over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L049": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 68,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Earth over Earth · Month Gate Wood over Wood · Day Gate Earth over Earth · Hour Gate Wood over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L050": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 68,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · female · Year Gate Earth over Earth · Month Gate Fire over Fire · Day Gate Metal over Water · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L051": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 68,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Earth over Earth · Month Gate Metal over Metal · Day Gate Wood over Water · Hour Gate Wood over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L052": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 68,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · female · Year Gate Earth over Earth · Month Gate Water over Earth · Day Gate Water over Earth · Hour Gate Water over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L053": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 67,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · male · Year Gate Earth over Water · Month Gate Fire over Wood · Day Gate Metal over Earth · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L054": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 67,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Earth over Water · Month Gate Earth over Earth · Day Gate Wood over Metal · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L055": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 67,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · male · Year Gate Earth over Water · Month Gate Metal over Earth · Day Gate Metal over Metal · Hour Gate Wood over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L056": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 67,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Earth over Water · Month Gate Wood over Water · Day Gate Wood over Earth · Hour Gate Fire over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L057": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 66,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Metal over Water · Month Gate Earth over Wood · Day Gate Wood over Earth · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L058": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 66,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · female · Year Gate Metal over Water · Month Gate Metal over Fire · Day Gate Earth over Earth · Hour Gate Fire over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L059": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 66,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · male · Year Gate Metal over Water · Month Gate Wood over Metal · Day Gate Water over Metal · Hour Gate Metal over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L060": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 66,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · female · Year Gate Metal over Water · Month Gate Fire over Water · Day Gate Earth over Metal · Hour Gate Water over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L061": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 65,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Metal over Earth · Month Gate Metal over Wood · Day Gate Earth over Wood · Hour Gate Wood over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L062": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 65,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · female · Year Gate Metal over Earth · Month Gate Earth over Water · Day Gate Metal over Metal · Hour Gate Fire over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L063": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 64,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · male · Year Gate Water over Wood · Month Gate Water over Wood · Day Gate Metal over Wood · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L064": {
+   "dm": "壬",
+   "dmEl": "Water",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 64,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Water · female · Year Gate Water over Wood · Month Gate Wood over Fire · Day Gate Water over Earth · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L065": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 64,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · male · Year Gate Water over Wood · Month Gate Earth over Metal · Day Gate Fire over Metal · Hour Gate Earth over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L066": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 63,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Water over Wood · Month Gate Water over Earth · Day Gate Wood over Water · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L067": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 63,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · female · Year Gate Water over Wood · Month Gate Water over Water · Day Gate Fire over Fire · Hour Gate Metal over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L068": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 62,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · male · Year Gate Wood over Earth · Month Gate Fire over Wood · Day Gate Fire over Water · Hour Gate Water over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L069": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "female",
+   "condition": "Balanced",
+   "age": 62,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · female · Year Gate Wood over Earth · Month Gate Earth over Fire · Day Gate Metal over Metal · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L070": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Balanced",
+   "age": 62,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Wood over Earth · Month Gate Water over Metal · Day Gate Wood over Earth · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L071": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "male",
+   "condition": "Balanced",
+   "age": 61,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · male · Year Gate Wood over Fire · Month Gate Wood over Metal · Day Gate Fire over Earth · Hour Gate Earth over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L072": {
+   "dm": "壬",
+   "dmEl": "Water",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 61,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Water · female · Year Gate Wood over Fire · Month Gate Fire over Water · Day Gate Water over Fire · Hour Gate Metal over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L073": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 60,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Fire over Fire · Month Gate Water over Fire · Day Gate Wood over Metal · Hour Gate Earth over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L074": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 59,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · male · Year Gate Fire over Fire · Month Gate Metal over Earth · Day Gate Fire over Metal · Hour Gate Water over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L075": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 59,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · female · Year Gate Fire over Earth · Month Gate Wood over Earth · Day Gate Earth over Fire · Hour Gate Earth over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L076": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 59,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · female · Year Gate Fire over Earth · Month Gate Metal over Water · Day Gate Earth over Wood · Hour Gate Wood over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L077": {
+   "dm": "壬",
+   "dmEl": "Water",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 57,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Water · male · Year Gate Earth over Metal · Month Gate Fire over Wood · Day Gate Water over Earth · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L078": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 55,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Metal over Earth · Month Gate Earth over Earth · Day Gate Earth over Earth · Hour Gate Fire over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L079": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 55,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Metal over Water · Month Gate Fire over Metal · Day Gate Fire over Wood · Hour Gate Fire over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L080": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 55,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Metal over Water · Month Gate Earth over Water · Day Gate Metal over Earth · Hour Gate Earth over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L081": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Balanced",
+   "age": 52,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Wood over Wood · Month Gate Metal over Earth · Day Gate Fire over Water · Hour Gate Fire over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L082": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 47,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Earth over Earth · Month Gate Earth over Fire · Day Gate Wood over Water · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L083": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 47,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · male · Year Gate Earth over Earth · Month Gate Water over Metal · Day Gate Metal over Earth · Hour Gate Wood over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L084": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 47,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · female · Year Gate Earth over Earth · Month Gate Wood over Water · Day Gate Wood over Metal · Hour Gate Fire over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L085": {
+   "dm": "乙",
+   "dmEl": "Wood",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 46,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Wood · male · Year Gate Metal over Metal · Month Gate Earth over Wood · Day Gate Wood over Wood · Hour Gate Earth over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L086": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 46,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · female · Year Gate Metal over Metal · Month Gate Metal over Fire · Day Gate Earth over Water · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L087": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 46,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · female · Year Gate Metal over Metal · Month Gate Fire over Water · Day Gate Earth over Earth · Hour Gate Water over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L088": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "female",
+   "condition": "Balanced",
+   "age": 45,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · female · Year Gate Metal over Metal · Month Gate Water over Fire · Day Gate Metal over Water · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L089": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 42,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · male · Year Gate Wood over Water · Month Gate Fire over Wood · Day Gate Fire over Earth · Hour Gate Water over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L090": {
+   "dm": "庚",
+   "dmEl": "Metal",
+   "yang": true,
+   "gender": "female",
+   "condition": "Balanced",
+   "age": 42,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Metal · female · Year Gate Wood over Water · Month Gate Earth over Fire · Day Gate Metal over Earth · Hour Gate Metal over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L091": {
+   "dm": "壬",
+   "dmEl": "Water",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 40,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Water · male · Year Gate Fire over Wood · Month Gate Metal over Wood · Day Gate Water over Wood · Hour Gate Water over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L092": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 39,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · female · Year Gate Fire over Wood · Month Gate Wood over Fire · Day Gate Earth over Earth · Hour Gate Earth over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L093": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 15,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Metal over Wood · Month Gate Metal over Wood · Day Gate Earth over Water · Hour Gate Fire over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L094": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 15,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Metal over Wood · Month Gate Water over Fire · Day Gate Metal over Earth · Hour Gate Water over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L095": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 15,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Metal over Wood · Month Gate Fire over Metal · Day Gate Fire over Fire · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L096": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 15,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Metal over Wood · Month Gate Earth over Water · Day Gate Metal over Fire · Hour Gate Earth over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L097": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 14,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · male · Year Gate Water over Earth · Month Gate Water over Wood · Day Gate Metal over Water · Hour Gate Metal over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L098": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Balanced",
+   "age": 14,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Water over Earth · Month Gate Wood over Fire · Day Gate Wood over Metal · Hour Gate Earth over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L099": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 14,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Water over Earth · Month Gate Earth over Metal · Day Gate Earth over Earth · Hour Gate Water over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L100": {
+   "dm": "丁",
+   "dmEl": "Fire",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 14,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Fire · female · Year Gate Water over Earth · Month Gate Metal over Earth · Day Gate Fire over Wood · Hour Gate Metal over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L101": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 13,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · male · Year Gate Water over Fire · Month Gate Wood over Wood · Day Gate Wood over Water · Hour Gate Fire over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L102": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 13,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · female · Year Gate Water over Fire · Month Gate Fire over Earth · Day Gate Earth over Fire · Hour Gate Earth over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L103": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 13,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · male · Year Gate Water over Fire · Month Gate Earth over Earth · Day Gate Wood over Earth · Hour Gate Water over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L104": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 13,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · female · Year Gate Water over Fire · Month Gate Water over Water · Day Gate Earth over Wood · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L105": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 12,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Wood over Fire · Month Gate Fire over Wood · Day Gate Earth over Metal · Hour Gate Fire over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L106": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 12,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · female · Year Gate Wood over Fire · Month Gate Earth over Fire · Day Gate Metal over Fire · Hour Gate Water over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L107": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "male",
+   "condition": "Balanced",
+   "age": 12,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · male · Year Gate Wood over Fire · Month Gate Water over Metal · Day Gate Fire over Earth · Hour Gate Fire over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L108": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 11,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Wood over Earth · Month Gate Wood over Metal · Day Gate Earth over Earth · Hour Gate Metal over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L109": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 11,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · female · Year Gate Wood over Earth · Month Gate Fire over Water · Day Gate Water over Wood · Hour Gate Water over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L110": {
+   "dm": "癸",
+   "dmEl": "Water",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 10,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Water · male · Year Gate Fire over Metal · Month Gate Metal over Wood · Day Gate Water over Metal · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  },
+  "L111": {
+   "dm": "丙",
+   "dmEl": "Fire",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 10,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Fire · female · Year Gate Fire over Metal · Month Gate Water over Fire · Day Gate Fire over Fire · Hour Gate Water over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L112": {
+   "dm": "壬",
+   "dmEl": "Water",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 80,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Water · male · Year Gate Fire over Earth · Month Gate Metal over Wood · Day Gate Water over Earth · Hour Gate Water over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L113": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Underfueled",
+   "age": 80,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Fire over Earth · Month Gate Water over Fire · Day Gate Wood over Fire · Hour Gate Earth over Fire. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L114": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 80,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Fire over Earth · Month Gate Fire over Metal · Day Gate Earth over Fire · Hour Gate Water over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L115": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 80,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Fire over Earth · Month Gate Earth over Water · Day Gate Wood over Earth · Hour Gate Wood over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L116": {
+   "dm": "壬",
+   "dmEl": "Water",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 77,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Water · male · Year Gate Earth over Earth · Month Gate Fire over Wood · Day Gate Water over Metal · Hour Gate Water over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L117": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 77,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Earth over Earth · Month Gate Water over Metal · Day Gate Earth over Wood · Hour Gate Water over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L118": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 77,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Earth over Earth · Month Gate Wood over Water · Day Gate Wood over Wood · Hour Gate Wood over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L119": {
+   "dm": "辛",
+   "dmEl": "Metal",
+   "yang": false,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 74,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Metal · male · Year Gate Metal over Wood · Month Gate Metal over Earth · Day Gate Metal over Fire · Hour Gate Metal over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L120": {
+   "dm": "己",
+   "dmEl": "Earth",
+   "yang": false,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 74,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yin Earth · male · Year Gate Water over Earth · Month Gate Earth over Metal · Day Gate Earth over Earth · Hour Gate Water over Metal. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L121": {
+   "dm": "甲",
+   "dmEl": "Wood",
+   "yang": true,
+   "gender": "female",
+   "condition": "Overfueled",
+   "age": 74,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Wood · female · Year Gate Water over Earth · Month Gate Metal over Water · Day Gate Wood over Water · Hour Gate Wood over Water. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L122": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Underfueled",
+   "age": 71,
+   "hourUnknown": false,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Wood over Earth · Month Gate Earth over Wood · Day Gate Earth over Fire · Hour Gate Wood over Wood. The Home Chapter reads the energy under the Day Gate."
+  },
+  "L123": {
+   "dm": "戊",
+   "dmEl": "Earth",
+   "yang": true,
+   "gender": "male",
+   "condition": "Overfueled",
+   "age": 71,
+   "hourUnknown": true,
+   "line": "AUDIT DATA (not shown to the reader): Day Master Yang Earth · male · Year Gate Wood over Earth · Month Gate Water over Earth · Day Gate Earth over Earth · Hour Gate unknown (closed). The Home Chapter reads the energy under the Day Gate."
+  }
+ }
+}

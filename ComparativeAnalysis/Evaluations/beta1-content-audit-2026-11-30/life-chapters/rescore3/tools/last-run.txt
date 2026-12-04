@@ -1,0 +1,43 @@
+# Life Chapters final pass, 2026-12-04: the checks as run (after landing unless said)
+== section gate over the live station before the batch, with the new coming-opener rule
+38 problem(s) across 602 units.
+== section gate, the batch as an overlay (--all)
+PASS: 607 units clean.
+== section gate, the landed station (--all)
+PASS: 607 units clean.
+== Almanac gate, the landed year landings
+✓ 67 units pass the gate
+== law check (overlay; run before landing)
+(see the item lines below, run now against the landed station + the batch, which equal each other)
+✓ rule 3: "that decade" inside a coming decade line, past its opener: 0
+✓ item 1: a coming decade line opens on a time phrase from the bank: 0
+✓ item 1: openers over 40 coming decade lines (none above a third): {"By then you":9,"Later on, you":8,"Through those ten years you":4,"Once that decade starts, you":5,"In that decade you":12,"When that decade opens, you":2}
+✓ item 6: three-word openers over the 19 first-year child lines, largest 3: {"this year you":3,"you go through":2,"all year you":2,"across this year":2,"through the year":1}
+✓ item 4 (N3 A): "short of" in a year.need line: 0
+✓ item 4 (AM3): "surplus" in a Body current decade (decade.release.now): 0
+✓ item 4 (M5): workplace words in a .late Month Gate landing: 0
+✓ item 5: "more to chase than you catch with": 0
+== per-page check, rescore2 pages (before)
+
+119 pages, 3952 prose units; 107 pages clean, 12 with a third use.
+     8 pages  carry "pace"
+     3 pages  opener "this year you"
+     1 pages  opener "all year you"
+Pages with one unit shown twice (the .b work, needs the resolver): 7; keys: ground.presses.grow ×2, ground.matches.release ×2, ground.resists.grow ×1, ground.feeds.release ×1, land.year.frame.year.early ×1
+== per-page check, rescore3 pages (after, rebuilt by the app's resolver)
+
+123 pages, 4063 prose units; 115 pages clean, 8 with a third use.
+     8 pages  carry "pace"
+Pages with one unit shown twice (the .b work, needs the resolver): 0; keys: 
+== ground keys a third time, rescore2 (before) and rescore3 (after; the third use now reads .c)
+third use: TEMPLATED tpl_chapters · ground.presses.grow 2 ['L021', 'L092']
+third use: TEMPLATED tpl_chapters · ground.matches.release 2 ['L029', 'L031']
+third use: TEMPLATED tpl_chapters · ground.resists.grow 1 ['L035']
+third use: TEMPLATED tpl_chapters · ground.feeds.release 1 ['L101']
+third use: TEMPLATED tpl_chapters · ground.presses.grow 2 ['L021', 'L096']
+third use: TEMPLATED tpl_chapters · ground.matches.release 2 ['L029', 'L031']
+third use: TEMPLATED tpl_chapters · ground.resists.grow 1 ['L035']
+third use: TEMPLATED tpl_chapters · ground.feeds.release 1 ['L105']
+== longest run of sentences opening on You, rescore2 (before) and rescore3 (after)
+119 pages · longest run of "You" sentences: max 14, mean 6.35, median 6 · pages with a run of 7 or more: 41 · "You" share of sentences: mean 0.61
+123 pages · longest run of "You" sentences: max 9, mean 4.93, median 5 · pages with a run of 7 or more: 17 · "You" share of sentences: mean 0.56
