@@ -68,6 +68,7 @@ def page_id(rec):
             if re.search(rx, ey, re.I): return lab + '.' + n
         return lab + '.' + slug(re.sub(r'^\d+\s*·\s*', '', ey))
     if lab == 'almanac.day.sits':
+        if re.match(r'behind|what .* was read from', ey, re.I) or 'adb-why' in kids: return lab + '.behind'
         if re.search(r'al-behind', kids) and not re.search(r'paper-h', kids): return lab + '.behind'
         if re.search(r'sits with you', h, re.I): return lab + '.open'
         if re.search(r'lands', h, re.I): return lab + '.lands'
@@ -80,6 +81,7 @@ def page_id(rec):
         if 'al-behind' in kids: return lab + '.behind'
         return lab + '.' + slug(h or ey)
     if lab == 'almanac.month.sits':
+        if re.match(r'behind', ey, re.I) or 'adb-why' in kids: return lab + '.behind'
         if re.search(r'sits with you', h, re.I): return lab + '.open'
         if 'al-behind' in kids: return lab + '.behind'
         return lab + '.' + slug(h or ey)

@@ -1,0 +1,5029 @@
+{
+ "made": "work/1a/scripts (walk.mjs, build.py, finalize.py)",
+ "design": "new (switch on)",
+ "pages": [
+  {
+   "id": "firstrun.loading",
+   "name": "First run: the loading screen",
+   "kind": "art",
+   "component": "LoadingScreen",
+   "file": "src/components/LoadingScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('loading') (it moves on by itself to the revelation)",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "later": 12
+    }
+   },
+   "fields": {
+    "image": 1,
+    "icon": 1,
+    "text": 2
+   }
+  },
+  {
+   "id": "firstrun.step1",
+   "name": "First run: birth year",
+   "kind": "flow",
+   "component": "Step1_Year",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step1')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 9,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.step2",
+   "name": "First run: birth month",
+   "kind": "flow",
+   "component": "Step2_Month",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step2')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 10,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.step3",
+   "name": "First run: birth day",
+   "kind": "flow",
+   "component": "Step3_Day",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step3')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 10,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.step4",
+   "name": "First run: birth hour",
+   "kind": "flow",
+   "component": "Step4_Hour",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step4')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 12,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.step4a",
+   "name": "First run: part of the day (hour not known exactly)",
+   "kind": "flow",
+   "component": "Step4A_HourWindow",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step4a'), or the link on step4",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "text": 13,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.step5",
+   "name": "First run: birth place",
+   "kind": "flow",
+   "component": "Step5_Location",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step5')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 12,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.step6",
+   "name": "First run: gender",
+   "kind": "flow",
+   "component": "Step6_Polarity",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step6')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "mark": 1,
+    "text": 9
+   }
+  },
+  {
+   "id": "firstrun.step6a",
+   "name": "First run: energy current (gender not given)",
+   "kind": "flow",
+   "component": "Step6A_EnergyCurrent",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step6a')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "text": 10
+   }
+  },
+  {
+   "id": "firstrun.step7",
+   "name": "First run: daily reminder",
+   "kind": "flow",
+   "component": "Step7_Notify",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step7')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 9,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.step7a",
+   "name": "First run: reminder time",
+   "kind": "flow",
+   "component": "Step7A_NotifyTime",
+   "file": "src/components/onboarding/OnboardingSteps.jsx",
+   "other_files": [],
+   "reach": "__goto('step7a')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "text": 8,
+    "icon": 1
+   }
+  },
+  {
+   "id": "firstrun.welcome",
+   "name": "First run: welcome",
+   "kind": "art",
+   "component": "WelcomePlates",
+   "file": "src/components/onboarding/WelcomeScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('welcome')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 3
+   }
+  },
+  {
+   "id": "revelation.naming",
+   "name": "The revelation: the Naming",
+   "kind": "art",
+   "component": "JourneyStage",
+   "file": "src/components/journey/JourneyStage.jsx",
+   "other_files": [],
+   "reach": "__goto('reveal'), the first seconds",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 36,
+    "by_tier": {
+     "advisor": 12,
+     "free": 12,
+     "seeker": 12
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "t0": 12,
+     "t1500": 12,
+     "t3000": 12
+    }
+   },
+   "fields": {
+    "text": 7,
+    "image": 4,
+    "mark": 2,
+    "icon": 2
+   }
+  },
+  {
+   "id": "revelation.story.cond",
+   "name": "The revelation: first reading card (cond)",
+   "kind": "reading",
+   "component": "LadderReading",
+   "file": "src/components/journey/LadderViews.jsx",
+   "other_files": [
+    "src/components/journey/MergedViews.jsx"
+   ],
+   "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "text": 5,
+    "mark": 1,
+    "image": 1
+   }
+  },
+  {
+   "id": "revelation.story.energy",
+   "name": "The revelation: first reading card (energy)",
+   "kind": "reading",
+   "component": "LadderReading",
+   "file": "src/components/journey/LadderViews.jsx",
+   "other_files": [
+    "src/components/journey/MetricBars.jsx"
+   ],
+   "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 9,
+    "icon": 1,
+    "mark": 7
+   }
+  },
+  {
+   "id": "revelation.story.model",
+   "name": "The revelation: first reading card (model)",
+   "kind": "reading",
+   "component": "LadderReading",
+   "file": "src/components/journey/LadderViews.jsx",
+   "other_files": [],
+   "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "text": 8,
+    "image": 2,
+    "icon": 1,
+    "mark": 1
+   }
+  },
+  {
+   "id": "revelation.story.rx",
+   "name": "The revelation: first reading card (rx)",
+   "kind": "reading",
+   "component": "LadderReading",
+   "file": "src/components/journey/LadderViews.jsx",
+   "other_files": [],
+   "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "text": 10,
+    "icon": 3,
+    "image": 2
+   }
+  },
+  {
+   "id": "revelation.story.who",
+   "name": "The revelation: first reading card (who)",
+   "kind": "reading",
+   "component": "LadderReading",
+   "file": "src/components/journey/LadderViews.jsx",
+   "other_files": [],
+   "reach": "__goto('reveal') then __journeyGo('story', n). Also replayed from the Day Master page",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "text": 9,
+    "icon": 1
+   }
+  },
+  {
+   "id": "reading.catalogue",
+   "name": "Your reading: the catalogue (wheel, what the chart asks, tiles)",
+   "kind": "catalogue",
+   "component": "L, AskDot",
+   "file": "src/components/journey/V5Views.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/WheelMotion.jsx"
+   ],
+   "reach": "__goto('app-reading'), __journeyGo('catalogue'). The Relations view is the second switch button",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "relations": 12
+    }
+   },
+   "fields": {
+    "image": 8,
+    "text": 38,
+    "icon": 12,
+    "mark": 5
+   }
+  },
+  {
+   "id": "reading.daymaster.claims",
+   "name": "Day Master page (the name door): claims",
+   "kind": "reading",
+   "component": "DayMasterPage, InkArt",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the name on the catalogue (.v5-iddoor), then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 3,
+    "text": 9,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.daymaster.edge",
+   "name": "Day Master page (the name door): edge",
+   "kind": "reading",
+   "component": "DayMasterPage, InkArt",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the name on the catalogue (.v5-iddoor), then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 3,
+    "text": 5,
+    "mark": 3
+   }
+  },
+  {
+   "id": "reading.daymaster.five",
+   "name": "Day Master page (the name door): five",
+   "kind": "reading",
+   "component": "DayMasterPage, InkArt",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the name on the catalogue (.v5-iddoor), then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "icon": 8,
+    "text": 14,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.daymaster.head",
+   "name": "Day Master page (the name door): head",
+   "kind": "reading",
+   "component": "DayMasterPage",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the name on the catalogue (.v5-iddoor), then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 3,
+    "text": 9,
+    "mark": 3
+   }
+  },
+  {
+   "id": "reading.daymaster.run",
+   "name": "Day Master page (the name door): run",
+   "kind": "reading",
+   "component": "DayMasterPage",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the name on the catalogue (.v5-iddoor), then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 8,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.daymaster.sign",
+   "name": "Day Master page (the name door): sign",
+   "kind": "reading",
+   "component": "DayMasterPage, InkArt",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the name on the catalogue (.v5-iddoor), then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "icon": 4,
+    "text": 7,
+    "mark": 3
+   }
+  },
+  {
+   "id": "reading.daymaster.type",
+   "name": "Day Master page (the name door): type",
+   "kind": "reading",
+   "component": "DayMasterPage, TypeLine",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the name on the catalogue (.v5-iddoor), then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "icon": 5,
+    "text": 11,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.dm.condition",
+   "name": "Day Master reading: what the condition means and what helps",
+   "kind": "reading",
+   "component": "R",
+   "file": "src/components/journey/RunSequence.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('run'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 3,
+    "text": 10,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.dm.core",
+   "name": "Day Master reading: its core energy",
+   "kind": "reading",
+   "component": "R",
+   "file": "src/components/journey/RunSequence.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('run'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 4,
+    "text": 10,
+    "mark": 3
+   }
+  },
+  {
+   "id": "reading.dm.energies",
+   "name": "Day Master reading: grow and release (two pages, one template)",
+   "kind": "reading",
+   "component": "EnergyRow, R",
+   "file": "src/components/journey/RunSequence.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/FnMark.jsx"
+   ],
+   "reach": "__journeyGo('run'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "icon": 12,
+    "text": 19,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.dm.run",
+   "name": "Day Master reading: how you are running",
+   "kind": "reading",
+   "component": "R",
+   "file": "src/components/journey/RunSequence.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('run'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "open:button.mg-link": 12
+    }
+   },
+   "fields": {
+    "image": 2,
+    "icon": 7,
+    "text": 22,
+    "mark": 5
+   }
+  },
+  {
+   "id": "reading.dm.who",
+   "name": "Day Master reading (How am I running?): your Day Master",
+   "kind": "reading",
+   "component": "R, EnergyRow",
+   "file": "src/components/journey/RunSequence.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('run'), page 1",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 3,
+    "text": 10,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.energy",
+   "name": "An energy: the two tiles (the energy, its function)",
+   "kind": "catalogue",
+   "component": "RelationMark, FunctionTile, EnergyTile",
+   "file": "src/components/journey/EnergyJourney.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/V5Views.jsx"
+   ],
+   "reach": "__journeyGo('element', el)",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 8,
+    "icon": 12,
+    "text": 21,
+    "mark": 8
+   }
+  },
+  {
+   "id": "reading.energy.fn.keywords",
+   "name": "An energy, the function pages: how it shows in you",
+   "kind": "reading",
+   "component": "FunctionPages, KwRow",
+   "file": "src/components/journey/FunctionReading.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'fn'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 120,
+    "by_tier": {
+     "advisor": 40,
+     "free": 40,
+     "seeker": 40
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 7,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.energy.fn.measures",
+   "name": "An energy, the function pages: how it measures",
+   "kind": "reading",
+   "component": "MeasureDeep",
+   "file": "src/components/journey/MetricBars.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/FunctionReading.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'fn'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 9,
+    "mark": 5
+   }
+  },
+  {
+   "id": "reading.energy.fn.open",
+   "name": "An energy, the function pages: the function",
+   "kind": "reading",
+   "component": "Opening, FunctionPages",
+   "file": "src/components/journey/FunctionReading.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'fn'), page 1",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 9,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.energy.fn.remedy",
+   "name": "An energy, the function pages: how to grow or release it",
+   "kind": "reading",
+   "component": "RemedyDeep",
+   "file": "src/components/journey/EnergyJourney.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/RunSequence.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'fn'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 10,
+    "text": 12,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.energy.fn.where",
+   "name": "An energy, the function pages: where it runs in your life",
+   "kind": "reading",
+   "component": "RemedyDeep",
+   "file": "src/components/journey/EnergyJourney.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/RunSequence.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'fn'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 30,
+    "by_tier": {
+     "advisor": 10,
+     "free": 10,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 8,
+    "text": 10,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.energy.own.hold",
+   "name": "An energy, its own pages: how much you hold",
+   "kind": "reading",
+   "component": "EnergyPages",
+   "file": "src/components/journey/FunctionReading.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/MergedViews.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'mech'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 7,
+    "mark": 4
+   }
+  },
+  {
+   "id": "reading.energy.own.nature",
+   "name": "An energy, its own pages: the energy and you",
+   "kind": "reading",
+   "component": "RelationMark",
+   "file": "src/components/journey/EnergyJourney.jsx",
+   "other_files": [
+    "src/components/journey/FunctionReading.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'mech'), page 1",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 7,
+    "icon": 5,
+    "text": 10,
+    "mark": 3
+   }
+  },
+  {
+   "id": "reading.energy.own.why",
+   "name": "An energy, its own pages: the mechanism",
+   "kind": "reading",
+   "component": "AcrossChart",
+   "file": "src/components/journey/V5Views.jsx",
+   "other_files": [
+    "src/components/journey/FunctionReading.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'mech'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 6,
+    "text": 13,
+    "mark": 1
+   }
+  },
+  {
+   "id": "reading.share",
+   "name": "Your reading: the identity share card",
+   "kind": "art",
+   "component": "Box, JourneyStage",
+   "file": "src/components/journey/JourneyStage.jsx",
+   "other_files": [
+    "src/components/journey/MergedViews.jsx"
+   ],
+   "reach": "the share button on the wheel tile (.mg-wshare)",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "text": 18,
+    "icon": 9,
+    "image": 4,
+    "mark": 2
+   }
+  },
+  {
+   "id": "reading.sheet",
+   "name": "Your reading: the energy sheet",
+   "kind": "reading",
+   "component": "EnergySheet",
+   "file": "src/components/journey/MergedViews.jsx",
+   "other_files": [
+    "src/components/journey/WheelMotion.jsx",
+    "src/components/journey/EnergyJourney.jsx"
+   ],
+   "reach": "__journeyGo('sheet', el)",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire",
+     "metal",
+     "water",
+     "wood"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "mark": 8,
+    "image": 9,
+    "icon": 11,
+    "text": 17
+   }
+  },
+  {
+   "id": "reading.wordsheet",
+   "name": "Your reading: a word sheet (the words on this page)",
+   "kind": "reading",
+   "component": "Box, JourneyStage",
+   "file": "src/components/journey/JourneyStage.jsx",
+   "other_files": [],
+   "reach": "a chip of the words note (.wn-chips button)",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 96,
+    "by_tier": {
+     "advisor": 32,
+     "free": 32,
+     "seeker": 32
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "icon": 7,
+    "text": 8
+   }
+  },
+  {
+   "id": "guidance.blueprint.open",
+   "name": "Blueprint: the opening page",
+   "kind": "reading",
+   "component": "BlueprintPaper, DomainPaper, CodexDoor",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('blueprint'), page 1",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 6,
+    "text": 15,
+    "mark": 1
+   }
+  },
+  {
+   "id": "guidance.blueprint.pairings",
+   "name": "Blueprint: pairings",
+   "kind": "reading",
+   "component": "GatesFigure, Arcs, Dot",
+   "file": "src/components/journey/BlueprintFigures.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('blueprint'), Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 6,
+    "by_tier": {
+     "advisor": 6
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 5,
+    "text": 15,
+    "mark": 3
+   }
+  },
+  {
+   "id": "guidance.blueprint.runs",
+   "name": "Blueprint: runs",
+   "kind": "reading",
+   "component": "DomainPaper, PMeta, BlueprintPaper",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx",
+    "src/components/journey/BlueprintFigures.jsx"
+   ],
+   "reach": "__journeyGo('blueprint'), Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 6,
+    "by_tier": {
+     "advisor": 6
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 9,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.blueprint.season",
+   "name": "Blueprint: season",
+   "kind": "reading",
+   "component": "Dot, SeasonFigure, SeekEase",
+   "file": "src/components/journey/BlueprintFigures.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('blueprint'), Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 6,
+    "by_tier": {
+     "advisor": 6
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "icon": 7,
+    "text": 13,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.blueprint.seen",
+   "name": "Blueprint: seen",
+   "kind": "reading",
+   "component": "GatesFigure, Dot",
+   "file": "src/components/journey/BlueprintFigures.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('blueprint'), Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 4,
+    "by_tier": {
+     "advisor": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "icon": 5,
+    "text": 16,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.blueprint.structure",
+   "name": "Blueprint: structure",
+   "kind": "reading",
+   "component": "GatesFigure, Dot",
+   "file": "src/components/journey/BlueprintFigures.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('blueprint'), Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 4,
+    "by_tier": {
+     "advisor": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 7,
+    "icon": 8,
+    "text": 22,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.blueprint.unseen",
+   "name": "Blueprint: unseen",
+   "kind": "reading",
+   "component": "GatesFigure, Dot",
+   "file": "src/components/journey/BlueprintFigures.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('blueprint'), Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 6,
+    "by_tier": {
+     "advisor": 6
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "icon": 5,
+    "text": 16,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.chapters.board",
+   "name": "Life Chapters: board page",
+   "kind": "reading",
+   "component": "El, BoardPaper, EnergyChaptersPage",
+   "file": "src/components/journey/ChaptersViews.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 42,
+    "by_tier": {
+     "advisor": 19,
+     "free": 4,
+     "seeker": 19
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "full"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 9,
+    "text": 14,
+    "mark": 8
+   }
+  },
+  {
+   "id": "guidance.chapters.chapter",
+   "name": "Life Chapters: chapter page",
+   "kind": "reading",
+   "component": "Lift, El, EnergyChaptersPage",
+   "file": "src/components/journey/ChaptersViews.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 75,
+    "by_tier": {
+     "advisor": 30,
+     "free": 15,
+     "seeker": 30
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "full"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 5,
+    "icon": 12,
+    "text": 18,
+    "mark": 9
+   }
+  },
+  {
+   "id": "guidance.chapters.close",
+   "name": "Life Chapters: close page",
+   "kind": "reading",
+   "component": "CodexDoor, Lock",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 10,
+    "by_tier": {
+     "advisor": 3,
+     "free": 4,
+     "seeker": 3
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "full"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 5,
+    "text": 9,
+    "mark": 1
+   }
+  },
+  {
+   "id": "guidance.chapters.decade",
+   "name": "Life Chapters: decade page",
+   "kind": "reading",
+   "component": "EnergyChaptersPage, El, Lift",
+   "file": "src/components/journey/ChaptersViews.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 52,
+    "by_tier": {
+     "advisor": 26,
+     "free": 3,
+     "seeker": 23
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "full"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 6,
+    "icon": 16,
+    "text": 32,
+    "mark": 11
+   }
+  },
+  {
+   "id": "guidance.chapters.open",
+   "name": "Life Chapters: the opening page",
+   "kind": "reading",
+   "component": "ChaptersPaper, El, EnergyChaptersPage",
+   "file": "src/components/journey/ChaptersViews.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('chapters'), page 1",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 20,
+    "by_tier": {
+     "advisor": 8,
+     "free": 4,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "full"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 8,
+    "icon": 7,
+    "text": 29,
+    "mark": 14
+   }
+  },
+  {
+   "id": "guidance.chapters.sections",
+   "name": "Life Chapters: sections page",
+   "kind": "reading",
+   "component": "EnergyChaptersPage, El, BoardPaper",
+   "file": "src/components/journey/ChaptersViews.jsx",
+   "other_files": [
+    "src/components/journey/DepthViews.jsx",
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 14,
+    "by_tier": {
+     "advisor": 3,
+     "seeker": 11
+    },
+    "charts": [
+     "b",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "full"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 8,
+    "text": 16,
+    "mark": 3
+   }
+  },
+  {
+   "id": "guidance.chapters.years",
+   "name": "Life Chapters: years page",
+   "kind": "reading",
+   "component": "YearCard, El, EnergyChaptersPage",
+   "file": "src/components/journey/ChaptersViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('chapters'), Next. Show every chapter in full adds pages",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 39,
+    "by_tier": {
+     "advisor": 39
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "full"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 8,
+    "text": 15,
+    "mark": 7
+   }
+  },
+  {
+   "id": "guidance.domain.decade",
+   "name": "A domain: by decade (Advisor tab)",
+   "kind": "reading",
+   "component": "DomainPaper",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the second tab on the opening page, then Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 41,
+    "by_tier": {
+     "advisor": 41
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "Career",
+     "Family",
+     "Growth",
+     "Health",
+     "Love",
+     "Mind",
+     "Social",
+     "Wealth"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 3,
+    "text": 6,
+    "mark": 1
+   }
+  },
+  {
+   "id": "guidance.domain.how",
+   "name": "A domain: how you are",
+   "kind": "reading",
+   "component": "LifeLine, DomainPaper, Door",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('domain', name), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 96,
+    "by_tier": {
+     "advisor": 32,
+     "free": 32,
+     "seeker": 32
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "Career",
+     "Family",
+     "Growth",
+     "Health",
+     "Love",
+     "Mind",
+     "Social",
+     "Wealth"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 14,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.domain.locked",
+   "name": "A domain: an Advisor tab, locked",
+   "kind": "reading",
+   "component": "LifeLine, Lock, DomainPaper",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the second or third tab below Advisor",
+   "tiers": [
+    "free",
+    "seeker"
+   ],
+   "walked": {
+    "snapshots": 158,
+    "by_tier": {
+     "free": 94,
+     "seeker": 64
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "Career",
+     "Family",
+     "Growth",
+     "Health",
+     "Love",
+     "Mind",
+     "Social",
+     "Wealth"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 17,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.domain.open",
+   "name": "A domain: the opening page",
+   "kind": "reading",
+   "component": "DomainMeasure, DomainPaper, PaperArt",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('domain', name), page 1",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 288,
+    "by_tier": {
+     "advisor": 96,
+     "free": 96,
+     "seeker": 96
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "Career",
+     "Family",
+     "Growth",
+     "Health",
+     "Love",
+     "Mind",
+     "Social",
+     "Wealth"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 12,
+    "mark": 7
+   }
+  },
+  {
+   "id": "guidance.domain.seats",
+   "name": "A domain: the seats that rule it",
+   "kind": "reading",
+   "component": "DomainPaper, LifeLine, Door",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('domain', name), Next",
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 71,
+    "by_tier": {
+     "advisor": 34,
+     "seeker": 37
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "Career",
+     "Family",
+     "Growth",
+     "Health",
+     "Love",
+     "Mind",
+     "Social",
+     "Wealth"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 15,
+    "mark": 2
+   }
+  },
+  {
+   "id": "guidance.domain.year",
+   "name": "A domain: by year (Advisor tab)",
+   "kind": "reading",
+   "component": "DomainPaper",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "the third tab on the opening page, then Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 36,
+    "by_tier": {
+     "advisor": 36
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "Career",
+     "Family",
+     "Growth",
+     "Health",
+     "Love",
+     "Mind",
+     "Social",
+     "Wealth"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 3,
+    "text": 6,
+    "mark": 1
+   }
+  },
+  {
+   "id": "guidance.domains",
+   "name": "Guidance: the domains hub",
+   "kind": "catalogue",
+   "component": "DomainScrolls, DepthBeats",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('domains')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 6,
+    "text": 10
+   }
+  },
+  {
+   "id": "guidance.hub",
+   "name": "Guidance: the hub (the scroll and the desk)",
+   "kind": "catalogue",
+   "component": "S",
+   "file": "src/components/journey/GuidanceHub.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__goto('app-guidance'). Unroll, then the four scenes",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 72,
+    "by_tier": {
+     "advisor": 24,
+     "free": 24,
+     "seeker": 24
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "rolled": 12,
+     "unrolled": 12,
+     "scene0": 12,
+     "scene1": 12,
+     "scene2": 12,
+     "scene3": 12
+    }
+   },
+   "fields": {
+    "image": 5,
+    "text": 23,
+    "icon": 7
+   }
+  },
+  {
+   "id": "guidance.mentor",
+   "name": "Guidance: your Mentor (consent, then the conversation)",
+   "kind": "utility",
+   "component": "AIConsultantScreen",
+   "file": "src/components/dashboard/AIConsultantScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('app-consultant')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 60,
+    "by_tier": {
+     "advisor": 20,
+     "free": 20,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "consent": 12,
+     "open:button~12/400": 12,
+     "open:button~14/500": 12,
+     "context": 12,
+     "after-doors": 6,
+     "chat": 6
+    }
+   },
+   "fields": {
+    "image": 1,
+    "text": 8,
+    "icon": 1
+   }
+  },
+  {
+   "id": "guidance.stars.close",
+   "name": "Stars: close",
+   "kind": "reading",
+   "component": "CodexDoor, Lock",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('stars'), Next",
+   "tiers": [
+    "free",
+    "seeker"
+   ],
+   "walked": {
+    "snapshots": 8,
+    "by_tier": {
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 5,
+    "text": 9,
+    "mark": 1
+   }
+  },
+  {
+   "id": "guidance.stars.guests",
+   "name": "Stars: a guests page (help, test, on their way)",
+   "kind": "reading",
+   "component": "DepthBeats, PMeta, StarPassage",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('stars'), Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 103,
+    "by_tier": {
+     "advisor": 38,
+     "free": 27,
+     "seeker": 38
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 3,
+    "text": 11,
+    "mark": 1
+   }
+  },
+  {
+   "id": "guidance.stars.open",
+   "name": "Stars: the opening page",
+   "kind": "reading",
+   "component": "DomainPaper, DepthBeats, StarsPaper",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('stars'), page 1",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 8,
+    "mark": 1
+   }
+  },
+  {
+   "id": "guidance.stars.years",
+   "name": "Stars: guests your years bring",
+   "kind": "reading",
+   "component": "CodexDoor, StarPassage, PMeta",
+   "file": "src/components/journey/DepthViews.jsx",
+   "other_files": [
+    "src/components/journey/JourneyStage.jsx"
+   ],
+   "reach": "__journeyGo('stars'), Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 13,
+    "by_tier": {
+     "advisor": 13
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 5,
+    "text": 11,
+    "mark": 1
+   }
+  },
+  {
+   "id": "codex.entry",
+   "name": "The Codex: an entry, opened",
+   "kind": "reading",
+   "component": "CodexScreen",
+   "file": "src/components/dashboard/CodexScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('app-codex'), tap an entry",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 96,
+    "by_tier": {
+     "advisor": 32,
+     "free": 32,
+     "seeker": 32
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "五行The Five Elements",
+     "冲合Clashes & Combinations◆ Seeker",
+     "十神The Council◆ Seeker",
+     "四柱What is BaZi?",
+     "大运Life Chapters◆ Seeker",
+     "日主Day Master",
+     "空亡Void & Empty Branch◆ Seeker",
+     "阴阳Yin "
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "text": 11,
+    "icon": 2
+   }
+  },
+  {
+   "id": "codex.hub",
+   "name": "The Codex: the list of entries",
+   "kind": "catalogue",
+   "component": "CodexScreen",
+   "file": "src/components/dashboard/CodexScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('app-codex')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "text": 10,
+    "icon": 1
+   }
+  },
+  {
+   "id": "almanac.day",
+   "name": "The Almanac, day: the two tiles",
+   "kind": "catalogue",
+   "component": "AlmanacDayB1, DayBars",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx",
+    "src/components/journey/EnergyJourney.jsx"
+   ],
+   "reach": "__goto('app-day')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 21,
+    "by_tier": {
+     "advisor": 6,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 7,
+    "text": 12,
+    "mark": 8
+   }
+  },
+  {
+   "id": "almanac.day.cond.behind",
+   "name": "The Almanac, day, your condition today: behind",
+   "kind": "reading",
+   "component": "AlmanacDayB1",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-day'), the second tile, then Next",
+   "tiers": [
+    "free",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 7,
+     "free": 5
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 2,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 6,
+    "text": 14,
+    "mark": 1
+   }
+  },
+  {
+   "id": "almanac.day.cond.measures",
+   "name": "The Almanac, day, your condition today: measures",
+   "kind": "reading",
+   "component": "AlmanacDayB1",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-day'), the second tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 41,
+    "by_tier": {
+     "advisor": 16,
+     "free": 5,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {
+     "open:button.al-door": 4
+    }
+   },
+   "fields": {
+    "image": 1,
+    "icon": 6,
+    "text": 13,
+    "mark": 5
+   }
+  },
+  {
+   "id": "almanac.day.cond.open",
+   "name": "The Almanac, day, your condition today: open",
+   "kind": "reading",
+   "component": "PagedReading, DayBars",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/journey/EnergyJourney.jsx",
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-day'), the second tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 21,
+    "by_tier": {
+     "advisor": 6,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 5,
+    "text": 8,
+    "mark": 7
+   }
+  },
+  {
+   "id": "almanac.day.sits.behind",
+   "name": "The Almanac, day, how today sits with you: behind",
+   "kind": "reading",
+   "component": "Behind, Back, T",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-day'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 15,
+    "by_tier": {
+     "advisor": 10,
+     "free": 5
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 4,
+    "subs": [],
+    "states": {
+     "open:button.al-door": 4
+    }
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 9,
+    "mark": 1
+   }
+  },
+  {
+   "id": "almanac.day.sits.lands",
+   "name": "The Almanac, day, how today sits with you: lands",
+   "kind": "reading",
+   "component": "TopAreas, Back, T",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-day'), the first tile, then Next",
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 16,
+    "by_tier": {
+     "advisor": 6,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 9,
+    "mark": 3
+   }
+  },
+  {
+   "id": "almanac.day.sits.open",
+   "name": "The Almanac, day, how today sits with you: open",
+   "kind": "reading",
+   "component": "AlmanacDayB1, PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-day'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 21,
+    "by_tier": {
+     "advisor": 6,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 5,
+    "text": 12,
+    "mark": 4
+   }
+  },
+  {
+   "id": "almanac.day.sits.week",
+   "name": "The Almanac, day, how today sits with you: week",
+   "kind": "reading",
+   "component": "Dot, Ribbon, Behind",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-day'), the first tile, then Next",
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 16,
+    "by_tier": {
+     "advisor": 6,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 6,
+    "text": 16,
+    "mark": 3
+   }
+  },
+  {
+   "id": "almanac.hub",
+   "name": "The Almanac: the hub",
+   "kind": "catalogue",
+   "component": "AlmanacHubB1",
+   "file": "src/components/dashboard/almanac/AlmanacHubB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-today')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 21,
+    "by_tier": {
+     "advisor": 6,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 8,
+    "text": 13,
+    "icon": 6,
+    "mark": 1
+   }
+  },
+  {
+   "id": "almanac.month",
+   "name": "The Almanac, month: the two tiles",
+   "kind": "catalogue",
+   "component": "SixBars, AlmanacMonthB1",
+   "file": "src/components/dashboard/almanac/AlmanacMonthB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx",
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-month')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 21,
+    "by_tier": {
+     "advisor": 6,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 6,
+    "text": 12,
+    "mark": 4
+   }
+  },
+  {
+   "id": "almanac.month.lands.domains",
+   "name": "The Almanac, month, where it lands in your life: domains",
+   "kind": "reading",
+   "component": "AlmanacMonthB1",
+   "file": "src/components/dashboard/almanac/AlmanacMonthB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx",
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-month'), the second tile, then Next",
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 16,
+    "by_tier": {
+     "advisor": 6,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 7,
+    "mark": 3
+   }
+  },
+  {
+   "id": "almanac.month.lands.open",
+   "name": "The Almanac, month, where it lands in your life: open",
+   "kind": "reading",
+   "component": "SixBars",
+   "file": "src/components/dashboard/almanac/AlmanacMonthB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx",
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-month'), the second tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 21,
+    "by_tier": {
+     "advisor": 6,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 10,
+    "mark": 3
+   }
+  },
+  {
+   "id": "almanac.month.sits.behind",
+   "name": "The Almanac, month, how this month sits with you: behind",
+   "kind": "reading",
+   "component": "Dot, LandMap, ChartToday",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-month'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 31,
+    "by_tier": {
+     "advisor": 16,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {
+     "open:button.al-door": 4
+    }
+   },
+   "fields": {
+    "image": 7,
+    "icon": 15,
+    "text": 29,
+    "mark": 7
+   }
+  },
+  {
+   "id": "almanac.month.sits.open",
+   "name": "The Almanac, month, how this month sits with you: open",
+   "kind": "reading",
+   "component": "Meter, Back, Domains",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-month'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 21,
+    "by_tier": {
+     "advisor": 6,
+     "free": 5,
+     "seeker": 10
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 4,
+    "text": 11,
+    "mark": 4
+   }
+  },
+  {
+   "id": "almanac.year",
+   "name": "The Almanac, year: the year switch and the three tiles",
+   "kind": "catalogue",
+   "component": "YearSwitch, Meter, Hero",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx"
+   ],
+   "reach": "__goto('app-year'). The switch shows the year before and the year after",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 63,
+    "by_tier": {
+     "advisor": 18,
+     "free": 15,
+     "seeker": 30
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 8,
+    "icon": 14,
+    "text": 53,
+    "mark": 9
+   }
+  },
+  {
+   "id": "almanac.year.energy.close",
+   "name": "The Almanac, year, the year's energy: close",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-year'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 59,
+    "by_tier": {
+     "advisor": 18,
+     "free": 15,
+     "seeker": 26
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 7,
+    "text": 20,
+    "mark": 1
+   }
+  },
+  {
+   "id": "almanac.year.energy.open",
+   "name": "The Almanac, year, the year's energy: open",
+   "kind": "reading",
+   "component": "S, Dot, Hero",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-year'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 81,
+    "by_tier": {
+     "advisor": 18,
+     "free": 15,
+     "seeker": 48
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 7,
+    "icon": 16,
+    "text": 66,
+    "mark": 8
+   }
+  },
+  {
+   "id": "almanac.year.energy.portrait",
+   "name": "The Almanac, year, the year's energy: portrait",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx",
+    "src/components/journey/RunSequence.jsx"
+   ],
+   "reach": "__goto('app-year'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 177,
+    "by_tier": {
+     "advisor": 54,
+     "free": 45,
+     "seeker": 78
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 19,
+    "mark": 4
+   }
+  },
+  {
+   "id": "almanac.year.energy.reactions",
+   "name": "The Almanac, year, the year's energy: reactions",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-year'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 128,
+    "by_tier": {
+     "advisor": 44,
+     "free": 15,
+     "seeker": 69
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 5,
+    "text": 20,
+    "mark": 1
+   }
+  },
+  {
+   "id": "almanac.year.energy.signs",
+   "name": "The Almanac, year, the year's energy: signs",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/journey/RunSequence.jsx",
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-year'), the first tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 165,
+    "by_tier": {
+     "advisor": 137,
+     "free": 12,
+     "seeker": 16
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 7,
+    "text": 22,
+    "mark": 2
+   }
+  },
+  {
+   "id": "almanac.year.measures.domain",
+   "name": "The Almanac, year, the measures: domain",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-year'), the third tile, then Next",
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 166,
+    "by_tier": {
+     "advisor": 78,
+     "seeker": 88
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 8,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 3,
+    "text": 8,
+    "mark": 4
+   }
+  },
+  {
+   "id": "almanac.year.measures.open",
+   "name": "The Almanac, year, the measures: open",
+   "kind": "reading",
+   "component": "S, Hero, Lock",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx"
+   ],
+   "reach": "__goto('app-year'), the third tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 81,
+    "by_tier": {
+     "advisor": 18,
+     "free": 15,
+     "seeker": 48
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 5,
+    "icon": 19,
+    "text": 68,
+    "mark": 12
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.animal",
+   "name": "The Almanac, year, the zodiac: animal",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-year'), the second tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 118,
+    "by_tier": {
+     "advisor": 36,
+     "free": 30,
+     "seeker": 52
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 4,
+    "text": 16,
+    "mark": 1
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.months",
+   "name": "The Almanac, year, the zodiac: months",
+   "kind": "reading",
+   "component": "Ribbon, Dot, Back",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx"
+   ],
+   "reach": "__goto('app-year'), the second tile, then Next",
+   "tiers": [
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 14,
+    "by_tier": {
+     "advisor": 14
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 3,
+    "subs": [
+     "after",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "icon": 8,
+    "text": 13,
+    "mark": 4
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.open",
+   "name": "The Almanac, year, the zodiac: open",
+   "kind": "reading",
+   "component": "S, Hero, Lock",
+   "file": "src/components/dashboard/almanac/AlmanacViews.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx"
+   ],
+   "reach": "__goto('app-year'), the second tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 81,
+    "by_tier": {
+     "advisor": 18,
+     "free": 15,
+     "seeker": 48
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 10,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 6,
+    "icon": 15,
+    "text": 64,
+    "mark": 8
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.stars",
+   "name": "The Almanac, year, the zodiac: stars",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-year'), the second tile, then Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 69,
+    "by_tier": {
+     "advisor": 18,
+     "free": 15,
+     "seeker": 36
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 9,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 7,
+    "text": 21,
+    "mark": 1
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.turns",
+   "name": "The Almanac, year, the zodiac: turns",
+   "kind": "reading",
+   "component": "PagedReading",
+   "file": "src/components/dashboard/almanac/AlmanacDayB1.jsx",
+   "other_files": [
+    "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+    "src/components/dashboard/almanac/AlmanacViews.jsx"
+   ],
+   "reach": "__goto('app-year'), the second tile, then Next",
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 38,
+    "by_tier": {
+     "advisor": 18,
+     "seeker": 20
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 8,
+    "subs": [
+     "after",
+     "before",
+     "now"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 5,
+    "text": 12,
+    "mark": 1
+   }
+  },
+  {
+   "id": "compat.add.current",
+   "name": "Adding a person: current",
+   "kind": "flow",
+   "component": "DONE, Seats, Option",
+   "file": "src/components/dashboard/CompatFriendB1.jsx",
+   "other_files": [],
+   "reach": "__goto('compat-friends'), then Continue",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "named",
+     "noname"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "text": 15,
+    "icon": 3,
+    "mark": 2
+   }
+  },
+  {
+   "id": "compat.add.date",
+   "name": "Adding a person: date",
+   "kind": "flow",
+   "component": "DONE, Seats, SeatRing",
+   "file": "src/components/dashboard/CompatFriendB1.jsx",
+   "other_files": [],
+   "reach": "__goto('compat-friends'), then Continue",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "named",
+     "noname"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "text": 14,
+    "icon": 4,
+    "mark": 2
+   }
+  },
+  {
+   "id": "compat.add.gender",
+   "name": "Adding a person: gender",
+   "kind": "flow",
+   "component": "Seats, DONE, Option",
+   "file": "src/components/dashboard/CompatFriendB1.jsx",
+   "other_files": [],
+   "reach": "__goto('compat-friends'), then Continue",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 36,
+    "by_tier": {
+     "advisor": 12,
+     "free": 12,
+     "seeker": 12
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "named",
+     "noname"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "text": 14,
+    "icon": 3,
+    "mark": 2
+   }
+  },
+  {
+   "id": "compat.add.hour",
+   "name": "Adding a person: hour",
+   "kind": "flow",
+   "component": "DONE, Seats, SeatRing",
+   "file": "src/components/dashboard/CompatFriendB1.jsx",
+   "other_files": [],
+   "reach": "__goto('compat-friends'), then Continue",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "named",
+     "noname"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "text": 14,
+    "icon": 4,
+    "mark": 2
+   }
+  },
+  {
+   "id": "compat.add.hourwindow",
+   "name": "Adding a person: hourwindow",
+   "kind": "flow",
+   "component": "DONE, Seats, Option",
+   "file": "src/components/dashboard/CompatFriendB1.jsx",
+   "other_files": [],
+   "reach": "__goto('compat-friends'), then Continue",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "named"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 4,
+    "text": 13,
+    "icon": 3,
+    "mark": 2
+   }
+  },
+  {
+   "id": "compat.add.leave",
+   "name": "Adding a person: the leave question",
+   "kind": "flow",
+   "component": "DONE",
+   "file": "src/components/dashboard/CompatFriendB1.jsx",
+   "other_files": [],
+   "reach": "the back row once a name is typed",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "text": 4
+   }
+  },
+  {
+   "id": "compat.add.name",
+   "name": "Adding a person: name",
+   "kind": "flow",
+   "component": "DONE, Seats, SeatRing",
+   "file": "src/components/dashboard/CompatFriendB1.jsx",
+   "other_files": [],
+   "reach": "__goto('compat-friends'), then Continue",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 24,
+    "by_tier": {
+     "advisor": 8,
+     "free": 8,
+     "seeker": 8
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "empty",
+     "named"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 3,
+    "text": 14,
+    "icon": 3,
+    "mark": 2
+   }
+  },
+  {
+   "id": "compat.door",
+   "name": "Compatibility: the door (empty, and with a person)",
+   "kind": "catalogue",
+   "component": "CompatB1, Go",
+   "file": "src/components/dashboard/tabs/CompatB1.jsx",
+   "other_files": [
+    "src/components/dashboard/tabs/CompatCircle.jsx"
+   ],
+   "reach": "__goto('app-compat')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 45,
+    "by_tier": {
+     "advisor": 15,
+     "free": 15,
+     "seeker": 15
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "feed",
+     "nohour",
+     "p5",
+     "same",
+     "shape"
+    ],
+    "states": {
+     "has": 33,
+     "empty": 12
+    }
+   },
+   "fields": {
+    "image": 5,
+    "text": 20,
+    "mark": 2,
+    "icon": 3
+   }
+  },
+  {
+   "id": "compat.fit.open",
+   "name": "How you two fit: the opening page",
+   "kind": "reading",
+   "component": "CompatB1, PairMark, Back",
+   "file": "src/components/dashboard/tabs/CompatB1.jsx",
+   "other_files": [
+    "src/components/journey/EnergyJourney.jsx"
+   ],
+   "reach": "the first tile of the reveal",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 33,
+    "by_tier": {
+     "advisor": 11,
+     "free": 11,
+     "seeker": 11
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "feed",
+     "nohour",
+     "p5",
+     "same",
+     "shape"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 5,
+    "icon": 3,
+    "text": 10,
+    "mark": 2
+   }
+  },
+  {
+   "id": "compat.fit.reading",
+   "name": "How you two fit: the reading",
+   "kind": "reading",
+   "component": "CompatB1, Lock, Back",
+   "file": "src/components/dashboard/tabs/CompatB1.jsx",
+   "other_files": [],
+   "reach": "the first tile of the reveal, Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 33,
+    "by_tier": {
+     "advisor": 11,
+     "free": 11,
+     "seeker": 11
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "feed",
+     "nohour",
+     "p5",
+     "same",
+     "shape"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 2,
+    "icon": 5,
+    "text": 10,
+    "mark": 1
+   }
+  },
+  {
+   "id": "compat.meas.behind",
+   "name": "How you two measure: behind these measures",
+   "kind": "reading",
+   "component": "CompatB1, Back",
+   "file": "src/components/dashboard/tabs/CompatB1.jsx",
+   "other_files": [],
+   "reach": "the second tile of the reveal, the last page",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 44,
+    "by_tier": {
+     "advisor": 22,
+     "free": 11,
+     "seeker": 11
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "feed",
+     "nohour",
+     "p5",
+     "same",
+     "shape"
+    ],
+    "states": {
+     "open:button.cmp-row.door": 11
+    }
+   },
+   "fields": {
+    "image": 2,
+    "icon": 5,
+    "text": 10,
+    "mark": 1
+   }
+  },
+  {
+   "id": "compat.meas.measure",
+   "name": "How you two measure: a measures page",
+   "kind": "reading",
+   "component": "CompatB1, Back",
+   "file": "src/components/dashboard/tabs/CompatB1.jsx",
+   "other_files": [],
+   "reach": "the second tile of the reveal, Next",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 99,
+    "by_tier": {
+     "advisor": 33,
+     "free": 33,
+     "seeker": 33
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "feed",
+     "nohour",
+     "p5",
+     "same",
+     "shape"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 5,
+    "text": 10,
+    "mark": 5
+   }
+  },
+  {
+   "id": "compat.meas.open",
+   "name": "How you two measure: the opening page",
+   "kind": "reading",
+   "component": "PairBars, CompatB1, Back",
+   "file": "src/components/dashboard/tabs/CompatB1.jsx",
+   "other_files": [
+    "src/components/journey/EnergyJourney.jsx"
+   ],
+   "reach": "the second tile of the reveal",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 33,
+    "by_tier": {
+     "advisor": 11,
+     "free": 11,
+     "seeker": 11
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "feed",
+     "nohour",
+     "p5",
+     "same",
+     "shape"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 3,
+    "text": 11,
+    "mark": 13
+   }
+  },
+  {
+   "id": "compat.reveal",
+   "name": "Compatibility: the reveal (the two tiles)",
+   "kind": "catalogue",
+   "component": "CompatB1, PairBars, Back",
+   "file": "src/components/dashboard/tabs/CompatB1.jsx",
+   "other_files": [
+    "src/components/journey/EnergyJourney.jsx"
+   ],
+   "reach": "__seedCompat(birth), __goto('app-compat')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 33,
+    "by_tier": {
+     "advisor": 11,
+     "free": 11,
+     "seeker": 11
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "feed",
+     "nohour",
+     "p5",
+     "same",
+     "shape"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 6,
+    "icon": 3,
+    "text": 18,
+    "mark": 15
+   }
+  },
+  {
+   "id": "profile",
+   "name": "Profile and settings",
+   "kind": "utility",
+   "component": "ProfileScreen",
+   "file": "src/components/dashboard/tabs/ProfileScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('app-profile')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "text": 12,
+    "icon": 1
+   }
+  },
+  {
+   "id": "profile.auth",
+   "name": "Sign in or create an account",
+   "kind": "utility",
+   "component": "AuthModal",
+   "file": "src/components/dashboard/AuthModal.jsx",
+   "other_files": [],
+   "reach": "the sign-in button on the profile",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "text": 8,
+    "icon": 1
+   }
+  },
+  {
+   "id": "profile.chart",
+   "name": "The birth chart (four pillars)",
+   "kind": "reading",
+   "component": "ReadingPillarChartScreen",
+   "file": "src/components/reading/ReadingPillarChartScreen.jsx",
+   "other_files": [
+    "src/components/reading/ReadingPillarChartCard.jsx",
+    "src/components/reading/ReadingDayMasterCard.jsx"
+   ],
+   "reach": "__goto('app-pillars')",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 6,
+    "text": 25
+   }
+  },
+  {
+   "id": "profile.hour.intro",
+   "name": "Finding your hour: intro",
+   "kind": "flow",
+   "component": "ChartResonanceScreen",
+   "file": "src/components/dashboard/ChartResonanceScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('chart-resonance'), then the forward button",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "step0": 12
+    }
+   },
+   "fields": {
+    "text": 5,
+    "icon": 1
+   }
+  },
+  {
+   "id": "profile.hour.question",
+   "name": "Finding your hour: question",
+   "kind": "flow",
+   "component": "ChartResonanceScreen",
+   "file": "src/components/dashboard/ChartResonanceScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('chart-resonance'), then the forward button",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 36,
+    "by_tier": {
+     "advisor": 12,
+     "free": 12,
+     "seeker": 12
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "step1": 12,
+     "step2": 12,
+     "step3": 12
+    }
+   },
+   "fields": {
+    "text": 4,
+    "icon": 1
+   }
+  },
+  {
+   "id": "profile.hour.result",
+   "name": "Finding your hour: result",
+   "kind": "flow",
+   "component": "ChartResonanceScreen",
+   "file": "src/components/dashboard/ChartResonanceScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('chart-resonance'), then the forward button",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {
+     "step4": 12
+    }
+   },
+   "fields": {
+    "text": 8,
+    "icon": 1
+   }
+  },
+  {
+   "id": "upgrade.sheet",
+   "name": "The upgrade sheet",
+   "kind": "utility",
+   "component": "UpgradeModalHost",
+   "file": "src/components/dashboard/UpgradeModal.jsx",
+   "other_files": [],
+   "reach": "__openUpgrade(), or any locked door",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 266,
+    "by_tier": {
+     "advisor": 14,
+     "free": 171,
+     "seeker": 81
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "Career",
+     "Family",
+     "Love",
+     "Wealth",
+     "feed",
+     "full",
+     "nohour",
+     "now",
+     "same",
+     "shape",
+     "冲合Clashes & Combinations◆ Seeker",
+     "十神The Council◆ Seeker",
+     "大运Life Chapters◆ Seeker",
+     "空亡Void & Empty Branch◆ Seeker",
+     "阴阳Yin "
+    ],
+    "states": {
+     "tap:Available after beta": 24,
+     "default": 12,
+     "The Domains": 12
+    }
+   },
+   "fields": {
+    "icon": 1,
+    "text": 8
+   }
+  },
+  {
+   "id": "upgrade.welcome",
+   "name": "The returning Seeker welcome (plays after a purchase)",
+   "kind": "art",
+   "component": "UpgradeModalHost",
+   "file": "src/components/dashboard/UpgradeModal.jsx",
+   "other_files": [],
+   "reach": "__welcomeSeeker() (a dev hook; a reader sees it after paying)",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 3,
+    "by_tier": {
+     "free": 1,
+     "advisor": 1,
+     "seeker": 1
+    },
+    "charts": [
+     "bal",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "text": 4
+   }
+  },
+  {
+   "id": "app.tabbar",
+   "name": "The tab bar",
+   "kind": "utility",
+   "component": "ReadingTabBar",
+   "file": "src/components/reading/ReadingTabBar.jsx",
+   "other_files": [],
+   "reach": "under every tab page",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 12,
+    "by_tier": {
+     "advisor": 4,
+     "free": 4,
+     "seeker": 4
+    },
+    "charts": [
+     "b",
+     "bal",
+     "nohour",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "icon": 1
+   }
+  },
+  {
+   "id": "legacy.energy.domains",
+   "name": "An energy's domains section (drawn by the journey stage, no door found in the new design)",
+   "kind": "reading",
+   "component": "Box, JourneyStage",
+   "file": "src/components/journey/JourneyStage.jsx",
+   "other_files": [
+    "src/components/journey/DomainsViews.jsx",
+    "src/components/journey/EnergyJourney.jsx"
+   ],
+   "reach": "__journeyGo('elsec', el, 'dom') only",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 6,
+    "by_tier": {
+     "free": 2,
+     "advisor": 2,
+     "seeker": 2
+    },
+    "charts": [
+     "bal",
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [
+     "earth",
+     "fire"
+    ],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 6,
+    "text": 17
+   }
+  },
+  {
+   "id": "legacy.manual",
+   "name": "Energy Manual (no door in the new design)",
+   "kind": "utility",
+   "component": "EnergyManualScreen",
+   "file": "src/components/dashboard/EnergyManualScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('app-manual') only",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 3,
+    "by_tier": {
+     "advisor": 1,
+     "free": 1,
+     "seeker": 1
+    },
+    "charts": [
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 1,
+    "text": 8
+   }
+  },
+  {
+   "id": "legacy.selfreport",
+   "name": "Self report (no door in the new design)",
+   "kind": "utility",
+   "component": "SelfReportScreen",
+   "file": "src/components/dashboard/SelfReportScreen.jsx",
+   "other_files": [],
+   "reach": "__goto('app-selfreport') only, or the return from a purchase",
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "walked": {
+    "snapshots": 3,
+    "by_tier": {
+     "advisor": 1,
+     "free": 1,
+     "seeker": 1
+    },
+    "charts": [
+     "ref"
+    ],
+    "dates": 1,
+    "subs": [],
+    "states": {}
+   },
+   "fields": {
+    "image": 1,
+    "icon": 1,
+    "text": 13
+   }
+  }
+ ]
+}

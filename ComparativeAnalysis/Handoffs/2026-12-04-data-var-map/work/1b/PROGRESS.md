@@ -22,3 +22,4 @@
 - S5 icons fixed (journey sprite 23 base symbols, inline drawings joined to file, line, name and axis, ar = POLE 3 with 2 drawn, 7 collection families). S1 S2 sets and proofs fixed in inv_code.mjs (78 sets)
 - build_outputs.py rewritten: answers yes / no / reader_exists_not_drawn / only-with-the-switch-off, readers named from code, settled table, strict key grammar, axis ids by ruling D. build_outputs2/3 updated (S6, S7, N3, obsolete feed statuses). Deep batch 1 running (about 11 of 66 tasks each), nohour advisor (reading, rest) added
 - probe rules tightened (word runs, slot patterns by fixed words, Chinese labels), readers named from code. B1 rows now read yes on partial deep data
+- deep walks done: ref x free, seeker, advisor (64 tasks each), bal advisor (64), nohour advisor (13), x1 advisor (37). 0 failed steps
