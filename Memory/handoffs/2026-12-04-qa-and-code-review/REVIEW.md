@@ -6,7 +6,15 @@ Run by the housekeeping session (session_01YXTNNQz6xY3gk9hcikgD9t) at head 9a068
 
 ## 1 · Result in one table
 
-Totals are added here when the fixes of the day have landed. Rows marked FIX in the tables below are with the fixers.
+| | Critical | High | Medium | Low |
+|---|---|---|---|---|
+| Found | 1 | 9 | 36 | 21 |
+| Fixed on 2026-12-04 | 1 (in code, needs a worker deploy) | 2 | 8 | 2 |
+| Already queued and ruled before this review | | 1 | | |
+| Queued for the owner (`PM_04` §3) | | 4 | 9 | |
+| Backlogged, no ruling needed (`PM_02` CR-1) | | 2 | 19 | 19 |
+
+Counts are by finding as the reviewers numbered them. After the fixes: `npm run check` passes, the build passes, the route sweep shows every flag at zero on 87 cells, the journey sweep passes 17 of 17, and the reading coverage sweep passes.
 
 ## 2 · QA
 
@@ -54,16 +62,16 @@ The weak points are four. The engine's handling of the birth instant (time zone 
 | Code | Sev | Finding | Where | State |
 |---|---|---|---|---|
 | C-H1 | High | Wrong Day Master when the solar time correction crosses midnight. Reproduced: 1995-04-30 00:00 Beijing gives 壬辰, should be 辛卯 | `engine/calculator.js:598-603` | `PM_04` ENG6 |
-| C-H2 | High | The poll after a Stripe return in the same tab never reads entitlements (it keeps the first render's function, where the user is null). A buyer stays locked until a reload | `App.jsx:349-375` | FIX-A1 |
+| C-H2 | High | The poll after a Stripe return in the same tab never reads entitlements (it keeps the first render's function, where the user is null). A buyer stays locked until a reload | `App.jsx:349-375` | Fixed |
 | C-H3 | High | Known: day pillar by device zone, birth clock read as UTC+8, the Western year in January on the live site | `calculator.js:598,620` | `PM_04` ENG3, ENG4, ENG1-LIVE (ruled A, not built) |
-| C-M1 | Medium | One lazy file that fails during the idle prefetch reloads the page forever (176 loads in 20 seconds) | `main.jsx:20-23` | FIX-A2 |
-| C-M2 | Medium | Back from step 5 then Continue replaces "no idea" or a time window with 09:00 | `App.jsx:516` | FIX-A3 |
+| C-M1 | Medium | One lazy file that fails during the idle prefetch reloads the page forever (176 loads in 20 seconds) | `main.jsx:20-23` | Fixed |
+| C-M2 | Medium | Back from step 5 then Continue replaces "no idea" or a time window with 09:00 | `App.jsx:516` | Fixed |
 | C-M3 | Medium | A time window is scored from a midpoint that sits on a 时辰 boundary, so the city picks the hour pillar | `store/chartContext.jsx:309-321` | `PM_04` ENG7 |
-| C-M4 | Medium | With no chart, the reading routes and the reveal are blank, and the friend flow discards its input | `JourneyStage.jsx:445`, `App.jsx:590-602`, `CompatFriendFlow.jsx:52` | FIX-A4, FIX-B4 |
-| C-M5 | Medium | Signing in from the purchase sheet opens checkout before reading entitlements. A founder is offered the pass again | `UpgradeModal.jsx:139-155,388,448` | FIX-B3 |
-| C-M6 | Medium | The error card's button needs two taps. Opening the loading route with no birth data stores a broken chart that crashes the reading | `ErrorBoundary.jsx:29-32`, `LoadingScreen.jsx:77-89` | FIX-A5 |
+| C-M4 | Medium | With no chart, the reading routes and the reveal are blank, and the friend flow discards its input | `JourneyStage.jsx:445`, `App.jsx:590-602`, `CompatFriendFlow.jsx:52` | Fixed |
+| C-M5 | Medium | Signing in from the purchase sheet opens checkout before reading entitlements. A founder is offered the pass again | `UpgradeModal.jsx:139-155,388,448` | Fixed |
+| C-M6 | Medium | The error card's button needs two taps. Opening the loading route with no birth data stores a broken chart that crashes the reading | `ErrorBoundary.jsx:29-32`, `LoadingScreen.jsx:77-89` | Fixed |
 | C-M7 | Medium | A returning reader with a chart and no account has no way back in from Welcome | `App.jsx:391-403` | `PM_04` APP-ANON |
-| C-M8 | Medium | The day wheel offers 31 days in every month. 30 February is accepted and read as 2 March | `OnboardingSteps.jsx:128-131` | FIX-B1 |
+| C-M8 | Medium | The day wheel offers 31 days in every month. 30 February is accepted and read as 2 March | `OnboardingSteps.jsx:128-131` | Fixed |
 | C-L1 | Low | Codex always goes back to Guidance, chart resonance always to Profile | `App.jsx:654,729` | CR-1 m |
 | C-L2 | Low | The reminder time drops the minutes, is 30 minutes late in half-hour zones and shifts with summer time | `infra/push.js:33-36` | CR-1 m |
 | C-L3 | Low | `calculateBaziChart` reads the clock and two module switches, so it is not pure as C4 asks | `calculator.js:558-563,680,690` | with ENG3 |
@@ -76,7 +84,7 @@ The weak points are four. The engine's handling of the birth instant (time zone 
 | S-2 | High | The Consultant's daily cap and monthly budget do not hold against parallel or aborted requests, and fail open | `workers/llm/index.js:95-167,241-247` | `PM_04` LLM-1 |
 | S-3 | High | The push subscribe endpoint is an open, unvalidated write and can be used to post to any address | `workers/push/index.js:192-240` | `PM_04` PUSH-1 |
 | S-4 | High | Subscription events have no ordering guard | `stripe-webhook/index.js:180-199` | `PM_04` PAY-2 |
-| S-5 | High | `window.__edgePreview`, a dev preview hook, was read in the product build | `journey/journeyData.js:814` | FIX-A6 |
+| S-5 | High | `window.__edgePreview`, a dev preview hook, was read in the product build | `journey/journeyData.js:814` | Fixed |
 | S-6 | Medium | No currency check where products are routed by amount | `stripe-webhook/index.js:156` | `PM_04` PAY-2 |
 | S-7 | Medium | Delayed payment methods are never granted | `stripe-webhook/index.js:139-176` | `PM_04` PAY-2 |
 | S-8 | Medium | A Founding grant always writes tier Seeker and can lower an early founder | `stripe-webhook/index.js:80` | `PM_04` PAY-2 |
@@ -102,11 +110,11 @@ Found to hold, with the line that enforces each: no client write to entitlements
 | A-M3 | Medium | The palette has three homes. 358 raw colors copy a token | CR-1 f |
 | A-M4 | Medium | Endpoints live in four places | CR-1 f |
 | A-M5 | Medium | The contract chunk has no runtime reader | CR-1 g |
-| A-M6 | Medium | Three orphan share files | FIX-B5 |
+| A-M6 | Medium | Three orphan share files | Fixed, files deleted |
 | A-M7 | Medium | Superseded almanac pages and nine release flags that are always true | CR-1 d |
 | A-M8 | Medium | Three hand-run tools no longer work | CR-1 i |
 | A-M9 | Medium | Iteration tags in file names (V5, B1, B2, obsolete). Deliberate until the new design releases | CR-1 d |
-| A-M10 | Medium | Stale comments that contradict the code, in seven files | FIX-B6 |
+| A-M10 | Medium | Stale comments that contradict the code, in seven files | Fixed |
 | A-M11 | Medium | 228 exports with no outside importer | CR-1 h |
 | A-L1 to L4 | Low | 38 files without a banner, six bare catch blocks in the merge tool, size budgets, small leftovers | CR-1 |
 
@@ -116,7 +124,25 @@ The architect's assessment. The five-chunk model in DEV_02 is no longer what the
 
 ## 4 · Fixed on 2026-12-04
 
-In progress when this version was written. The webhook fix (S-1) is in the code.
+Each fix was reproduced before and shown gone after, in a browser against a production build or the dev server.
+
+| Code | What changed | Files |
+|---|---|---|
+| S-1 | The customer link is written only by a subscription checkout and only when Stripe sends one. Needs the owner's worker deploy (`PM_04` PAY-1) | `workers/stripe-webhook/index.js` |
+| C-H2 | The purchase return poll calls the current entitlement reader through a ref. A mocked return now shows the ceremony after the webhook lands | `src/App.jsx` |
+| C-M1 | One reload guard for a failed lazy file, shared with the watchdog. A file that fails during the idle prefetch reloads nothing. 171 page loads in 20 seconds became 1 | `src/App.jsx`, `src/main.jsx` |
+| C-M2 | Back from step 5 returns to the hour step the reader came through. "I have no idea" is kept until the wheel or a tile is touched | `src/App.jsx`, `onboarding/OnboardingSteps.jsx` |
+| C-M4 | A reader with no chart who opens a reading route or the reveal is sent to Welcome. The friend flow does not start without a chart | `src/App.jsx`, `dashboard/CompatFriendFlow.jsx` |
+| C-M5 | Signing in from the purchase sheet reads the account before checkout and does not open Stripe for an owner. A founder is not offered the Founding pass again. One new label: "You are a Founding member" | `dashboard/UpgradeModal.jsx` |
+| C-M6 | The error card recovers on the first tap. The loading route with no birth date computes and stores nothing | `components/ErrorBoundary.jsx`, `components/LoadingScreen.jsx`, `src/App.jsx` |
+| C-M8 | The day wheel follows the month and year, leap years included, and a day that no longer exists falls back to the last real day. Onboarding and the friend flow | `onboarding/OnboardingShell.jsx`, `OnboardingSteps.jsx`, `dashboard/CompatFriendSteps.jsx` |
+| S-5 | The `__edgePreview` hook is behind the dev tools flag and is gone from the product build | `journey/journeyData.js` |
+| A-M6 | The three orphan share files are deleted | `components/share/` |
+| A-M10 | Stale comments corrected in seven files | `engine/index.js`, `content/index.js`, `infra/index.js`, `infra/links.js`, `infra/README.md`, `journey/mergeFlag.js`, `devtools.js` |
+| P-9 | The service worker caches `/art/` images | `vite.config.js` |
+| QA | The onboarding Back button stays on one line at 360 and 375 wide | `onboarding/OnboardingShell.jsx` |
+
+Left over from the fixes, added to `PM_02` CR-1: the friend flow of the unreleased design (`CompatFriendB1.jsx:150`) still offers 31 days. `Reading/Database/datamap/variables.json` and `obsolete.json`, `BIZ_07` line 154 and the Library pages still name the deleted share files. A device that stored a broken chart under the old build still needs onboarding again. The reload guard is one reload a minute, as the watchdog already was.
 
 ## 5 · Performance and consistency (P)
 
@@ -140,5 +166,5 @@ Measured on the build of head 9a06878, before gzip:
 | P-6 | Medium | The schema and the content disagree: three live fields undeclared, three retired fields listed, 17 word caps exceeded | CR-1 g |
 | P-7 | Medium | 344 colors that match no token (three seal reds, three inks), 148 off-scale radii | CR-1 l |
 | P-8 | Medium | 36 images, 6.2 MB, ship and are read by nothing: 11 backgrounds, 15 portraits `t_*_{3,4,5}_p.png`, 5 `fan_geng_*`, 3 `guide_*`, 2 `atmospheric-*` | CR-1 j |
-| P-9 | Low | The service worker's cache pattern missed `/art/`, so 13 images were never cached offline | FIX-A7 |
+| P-9 | Low | The service worker's cache pattern missed `/art/`, so 13 images were never cached offline | Fixed |
 | P-10 to P-17 | Low | Supabase client larger than used, a tool with a missing dependency, framer-motion for two files, resolvers not memoized in `JourneyStage` (0.7 ms a render), effects without dependency lists in `V5Reader`, small layout-property transitions, a prefetched screen no route reaches, duplicate inline icons | CR-1 |

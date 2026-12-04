@@ -288,6 +288,7 @@ Record: `Memory/handoffs/2026-12-04-qa-and-code-review/REVIEW.md` (the criteria,
 | l | Design tokens: three seal reds and three inks close to the token values, 148 off-scale corner radii. A visible change of a few units, so it goes through the design director | P-7 |
 | m | Smaller items: the two fixed back targets (Codex, chart resonance), the push time that ignores minutes and summer time, the layout-property transitions, the `ALMANAC_PUSH` variable missing from the push worker's config, the billing portal link that carries the same id as the Founding link (check it in Stripe before the button is wired) | C-L1, C-L2, P-15, S-13, S-14 |
 | n | Three cosmetic items on the unreleased design at 360 wide (the friends caption, the year card label), and the profile notice "Location not confirmed" beside a confirmed city. For the design pass session | QA |
+| p | Left by the fixes of the day: the unreleased friend flow (`CompatFriendB1.jsx:150`) still offers 31 days in every month. `Reading/Database/datamap/variables.json` and `obsolete.json`, `BIZ_07` line 154 and the Library pages still name the three deleted share files | fixes |
 | o | The repository's Playwright (1.60.0) wants a Chromium build the cloud containers do not have, so the sweeps need a shim there. Pin one or the other | QA |
 
 ---
