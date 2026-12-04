@@ -307,3 +307,50 @@ The clone this session started from held only 50 commits, so every file looked a
 - Some moved folders hold one-time builder scripts (`2026-10-19-life-chapters-content/round-1/build.mjs` and `round-2/build2.mjs`) written to run from the old place. They were not run or changed. If one is ever run again, check its paths first.
 - `npm run check` and `npm run build` passed before the work, after task 1 and after task 2.
 
+## Round 2, 2026-12-04 (evening): the owner's rulings on the kept items
+
+The owner ruled every item of `PM_02` HK-11 A, and added two items from the code review (CR-1 i and j). What was done:
+
+**Deleted in round 2: 131 files, 70.49 MB.** Every file is in git history. The hash is a commit that holds it.
+
+| Path | Files | Size | Commit | Why |
+|---|---|---|---|---|
+| `Design/Library/Elementum Design Handoff_JourneyCatalogue` | 9 | 51.75 MB | 2f36c924 | HK-11 b, owner A: an old design handoff. Its work is in the app |
+| `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/round-2` | 16 | 1.34 MB | 2f36c924 | HK-11 d, owner A: superseded by round 5 |
+| `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/round-3` | 16 | 1.13 MB | 2f36c924 | HK-11 d, owner A: superseded by round 5 |
+| `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/round-4` | 16 | 1.10 MB | 2f36c924 | HK-11 d, owner A: superseded by round 5 |
+| `ComparativeAnalysis/Prompts/out/handoff/2026-10-17-r2-pairs/package.mjs` | 1 | 4 KB | 2f36c924 | HK-11 d, owner A: a one-time packaging script that read a deleted round |
+| `ComparativeAnalysis/Prompts/out/handoff/2026-10-17-r2-passages/package.mjs` | 1 | 5 KB | 2f36c924 | HK-11 d, owner A: a one-time packaging script that read a deleted round |
+| `ComparativeAnalysis/Prompts/out/handoff/2026-10-17-r3-minor/package.mjs` | 1 | 3 KB | 2f36c924 | HK-11 d, owner A: a one-time packaging script that read a deleted round |
+| `ComparativeAnalysis/Prompts/out/handoff/2026-10-17-r4-minor/package.mjs` | 1 | 4 KB | 2f36c924 | HK-11 d, owner A: a one-time packaging script that read a deleted round |
+| `ComparativeAnalysis/Handoffs/2026-10-01-geng-golden-v07` | 31 | 0.31 MB | 2f36c924 | HK-11 e, owner A: a generated package whose round landed. Its benchmark folder, which deck.mjs reads, moved to Evaluations/handoff-geng-golden-2026-10-01/benchmark |
+| `Design/Library/Library_Screens/Reading_Journey.html` | 1 | 4.49 MB | 2f36c924 | HK-11 k, owner A: captures of the app from 2026-07-28. tools/capture-reading-screens.mjs can remake the page |
+| `Elementum_App/export-screens-html.mjs` | 1 | 12 KB | 2f36c924 | CR-1 i, owner 2026-12-04: reads a stylesheet that no longer exists and throws. Superseded by tools/capture-reading-screens.mjs |
+| `Elementum_App/tools/batchGenerate.js` | 1 | 74 KB | 2f36c924 | CR-1 i, owner 2026-12-04: the legacy batch generator. Imports a package that is not installed. Cited only by the retired manual |
+| `Elementum_App/public/Library/Library_Screens/Reading_Journey.html` | 1 | 4.49 MB | 2f36c924 | HK-11 k, owner A: the dev mirror of the July captures |
+| `Elementum_App/public/backgrounds/ (bg-energymap-04-split-horizon.png, bg-friends-01-coming-soon.png, bg-friends-02-pair-axis.png, bg-guidance-01-hub-quiet.png, bg-onboarding-02-edge-band.png, bg-onboarding-03-bottom-anchor.png, bg-profile-01-quiet-data.png, bg-reading-02-chapter-mark.png, bg-reading-detail-01-immersive.png, bg-reading-detail-02-quiet-flow.png, bg-today-02-paper-rest.png)` | 11 | 1.10 MB | 2f36c924 | CR-1 j, owner 2026-12-04: shipped to readers and read by nothing |
+| `Elementum_App/public/concept-arts/library/ (t_earth_3_p.png, t_earth_4_p.png, t_earth_5_p.png, t_fire_3_p.png, t_fire_4_p.png, t_fire_5_p.png, t_metal_3_p.png, t_metal_4_p.png, t_metal_5_p.png, t_water_3_p.png, t_water_4_p.png, t_water_5_p.png, t_wood_3_p.png, t_wood_4_p.png, t_wood_5_p.png)` | 15 | 2.30 MB | 2f36c924 | CR-1 j, owner 2026-12-04: shipped to readers and read by nothing |
+| `Elementum_App/public/concept-arts/pairs/ (fan_geng_earth.png, fan_geng_fire.png, fan_geng_metal.png, fan_geng_water.png, fan_geng_wood.png)` | 5 | 1.24 MB | 20a3dfed | CR-1 j, owner 2026-12-04: shipped to readers and read by nothing |
+| `Elementum_App/public/concept-arts/sections/ (guide_codex.png, guide_consultant.png, guide_selfreport.png)` | 3 | 0.71 MB | 4216469e | CR-1 j, owner 2026-12-04: shipped to readers and read by nothing |
+| `Elementum_App/public/concept-arts/atmospheric/ (atmospheric-5-layer.png)` | 1 | 0.44 MB | 2f36c924 | CR-1 j, owner 2026-12-04: shipped to readers and read by nothing |
+
+### What else changed
+
+- **HK-11 h.** The three largest competitor screenshots were compressed in place, same size in pixels: 8.65 MB to 1.26 MB.
+- **HK-11 e, one folder of four.** `2026-10-01-geng-golden-v07`: its `benchmark/` moved to `ComparativeAnalysis/Evaluations/handoff-geng-golden-2026-10-01/benchmark/`, `Prompts/deck.mjs` reads it there, the rest of the package is deleted.
+- **HK-11 j, done the other way round.** The ruling was to make `Design/Library/` the source and delete the copies in `Elementum_App/public/Library/`. On inspection the copies in `public/Library/` are the newer ones: the Beta 1 design pass edited them on 2026-12-03, `DES_04` names one of them as the live library page, and the dev link serves them. So the four pages in `Design/Library/` were brought level with them (the canon is current again), and the mirror was NOT deleted. See the open items.
+- **HK-11 l.** Citations of the nine moved folders point to `Memory/handoffs/` in 31 files.
+- **HK-11 n.** The two citations of `2026-10-22-capacitor-shell/STEPS.md` now say the file is on the branch `capacitor-shell`.
+- **HK-11 b.** `DES_13`, `Design/Source/manifest.md` and two code comments no longer point at the deleted design handoff. The Library pages still name it in their history notes.
+- **CR-1 i.** `capture-replicas.mjs` no longer captures the ten retired routes.
+
+### Not done, and why
+
+| Item | State |
+|---|---|
+| HK-11 a, f, i | Ruled A, which was to keep or leave. Nothing to do. |
+| HK-11 c | Ruled A: wait until the Beta 1 audit closes. |
+| HK-11 e, three folders | `2026-10-17-domains`, `2026-12-02-year-reading` and `2026-11-29-humanized-language` were not moved. All three were committed to between 29 November and 3 December by the sessions that own them, a Domains batch landed on main today, the Beta 1 audit's scripts read two of them, and 72 station files name paths in the first. Moving them under running sessions would break their next commit. They go with item c, when the audit closes. |
+| HK-11 g | The five September notes: see the line added below when the check of their rulings is finished. |
+| HK-11 j | The mirror in `Elementum_App/public/Library/` stays until the owner confirms. Deleting it removes the library pages from the dev link. |
+| HK-11 m | The design pass session moves its three folders. |

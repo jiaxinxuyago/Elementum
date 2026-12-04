@@ -19,7 +19,7 @@
 - Same D-U-N-S (14-193-9711), same trigger, same identity (Lantern Digital LLC). $25 one-time. Org account skips the personal-account 20-testers×14-days production gate. Evaluate the TWA (PWA-wrap) path for an Android-first ship. Runbook: `INF_01` §4.2a (Google counterpart).
 
 ### STORE-3 · Phase-B platform bundle (after STORE-1/2) · SEQUENCED AFTER THE DESIGN POLISH (owner 2026-10-22)
-Owner 2026-10-22: "Backlog this item after the design polish is fully done, and remind me when we get there." Ready and waiting on branch `capacitor-shell` (config, the native adapter, the scripts, the Mac steps in `ComparativeAnalysis/Handoffs/2026-10-22-capacitor-shell/STEPS.md`). The design polish counts as done when: every DES_15 row is shipped (all are, as of 2026-10-22), the three art sets have landed (GO-2 pair paintings, GO-4 function vignettes, GO-5 persona seals) plus the yin-stem plates (DES_15 N3), and the owner's iPhone check on dev.elementum.life has passed (the list in the STEPS file §3). The design session holds a check-in to raise it then.
+Owner 2026-10-22: "Backlog this item after the design polish is fully done, and remind me when we get there." Ready and waiting on branch `capacitor-shell` (config, the native adapter, the scripts, the Mac steps in `ComparativeAnalysis/Handoffs/2026-10-22-capacitor-shell/STEPS.md` on that branch, the file is not on `main`). The design polish counts as done when: every DES_15 row is shipped (all are, as of 2026-10-22), the three art sets have landed (GO-2 pair paintings, GO-4 function vignettes, GO-5 persona seals) plus the yin-stem plates (DES_15 N3), and the owner's iPhone check on dev.elementum.life has passed (the list in the STEPS file §3). The design session holds a check-in to raise it then.
 - Capacitor wrap → IAP + Play Billing with a dual-grantor store webhook (grants the same `entitlements` rows as the Stripe webhook) → APNs/FCM push migration (Web Push does NOT carry over — `INF_01` §4.4 decision 3) → Sign in with Apple (mandatory once Google sign-in ships in-store, guideline 4.8) → TestFlight → review (budget one rejection cycle; astrology-category scrutiny).
 
 ## STRAT — launch strategy
@@ -243,7 +243,7 @@ Therapist/psychic register: analytical personality truth + ONE tendency-framed p
 | HK-2 | Account hygiene: add company email to Supabase org + Google Cloud IAM (per the ownership map's dual-identity pattern) |
 | HK-3 | Anthropic console: workspace spend limit for the elementum-llm key (console-enforced cap independent of the worker kill-switch) |
 | HK-4 | One-time check: elementum.life auto-renew enabled in Cloudflare Registrar |
-| HK-5 | Deferred code items: App.jsx size split (889 ln) · ~20 unused engine exports · push-worker per-sub JWT reuse · batchGenerate .js→.mjs |
+| HK-5 | Deferred code items: App.jsx size split (889 ln) · ~20 unused engine exports · push-worker per-sub JWT reuse · ~~batchGenerate .js→.mjs~~ (the file was removed 2026-12-04, CR-1 i) |
 | HK-6 | `DEV_05` Tier-D deferred backlog: reuse extraction (BackBar/SectionCard/PigmentBadge + hooks) + 3 strict-lint react-hooks items |
 | HK-7 | Design-system owner rulings parked for the design-library rebuild: radius scale · InkTile alpha · UpgradeModal palette · un-tokenized grays (`DES_13`) |
 | HK-8 | Optional: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (stops Windows fighting dev .ps1 tooling) |
@@ -254,20 +254,20 @@ Record: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md` (what was deleted and move
 
 | # | Item | Size | The decision |
 |---|---|---|---|
-| a | `ComparativeAnalysis/Prompts/out/` | 37 MB | Outputs of rounds that landed. Hundreds of station files name a path in it as `rewrite_station`. Keep the pointers, or drop both. |
-| b | `Design/Library/Elementum Design Handoff_JourneyCatalogue/` | 53 MB | An old design handoff, still cited by DES_13 and the Library pages. Delete once its work is confirmed in the app. |
-| c | `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/` and `section-audit-2026-10-21/` | 73 MB | Were in use on 2026-12-04. One cleanup pass when the Beta 1 audit closes. |
-| d | `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/round-2` to `round-4` | 3.8 MB | Superseded by round 5. Kept because four one-time `package.mjs` scripts read them. |
-| e | Four handoff folders a tool reads (`2026-10-17-domains`, `2026-12-02-year-reading`, `2026-11-29-humanized-language`, `2026-10-01-geng-golden-v07`) | 7 MB | Move the data the tools read into `Reading/Database/`, change the tools, then move or delete the folders. |
-| f | `ComparativeAnalysis/Prompts/handoff.mjs` | | Still writes new packages to `ComparativeAnalysis/Handoffs/`. Decide where generated packages go. |
-| g | The five September notes in `Memory/` | 57 KB | Superseded by the newest note. Delete once no ruling is found to live only there. |
-| h | `ComparativeAnalysis/Reference/competitor-voice/owner-screenshots/` | 10.5 MB | The owner's own screenshots. Keep, compress or remove. |
-| i | The older evaluation records (batches 1 to 5, the domains audit, the September evaluation) | 9 MB | All cited as records. Move to an archive, or leave. |
-| j | The Design Library pages kept twice (`Design/Library/` and `Elementum_App/public/Library/`) | 15 MB | The two copies have drifted apart. Name the source side. |
-| k | `Design/Library/Library_Screens/Reading_Journey.html` | 4.6 MB | Captures of the app from 2026-07-28. Re-capture or remove. |
+| a | `ComparativeAnalysis/Prompts/out/` | 37 MB | Ruled A 2026-12-04: keep |
+| b | `Design/Library/Elementum Design Handoff_JourneyCatalogue/` | 53 MB | ✅ DONE 2026-12-04: deleted, citations reworded |
+| c | `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/` and `section-audit-2026-10-21/` | 73 MB | Ruled A 2026-12-04: one pass when the Beta 1 audit closes |
+| d | `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/round-2` to `round-4` | 3.8 MB | ✅ DONE 2026-12-04: the three rounds and the four scripts deleted |
+| e | Four handoff folders a tool reads (`2026-10-17-domains`, `2026-12-02-year-reading`, `2026-11-29-humanized-language`, `2026-10-01-geng-golden-v07`) | 7 MB | Ruled A 2026-12-04. Done for `2026-10-01-geng-golden-v07`. The other three wait for the audit to close (in use by running sessions), with item c |
+| f | `ComparativeAnalysis/Prompts/handoff.mjs` | Ruled A 2026-12-04: leave it |
+| g | The five September notes in `Memory/` | 57 KB | Ruled A 2026-12-04: see the housekeeping record for the result |
+| h | `ComparativeAnalysis/Reference/competitor-voice/owner-screenshots/` | 10.5 MB | ✅ DONE 2026-12-04: the three largest compressed, 8.65 MB to 1.26 MB |
+| i | The older evaluation records (batches 1 to 5, the domains audit, the September evaluation) | 9 MB | Ruled A 2026-12-04: keep in place |
+| j | The Design Library pages kept twice (`Design/Library/` and `Elementum_App/public/Library/`) | 15 MB | Ruled A 2026-12-04, changed on inspection: the copies in `public/Library/` were the newer ones, so `Design/Library/` was brought level with them. The mirror is not deleted, it is what the dev link serves. Waits on the owner |
+| k | `Design/Library/Library_Screens/Reading_Journey.html` | 4.6 MB | ✅ DONE 2026-12-04: deleted in both places |
 | l | ✅ DONE 2026-12-04: the citations of the nine moved folders now read `Memory/handoffs/<name>` in 31 files (documents and code comments). Left as they were: evaluation records, the station files and the data map, and the `sources` label that three build tools write into generated files (`build-almanac-content.mjs` line 40, `build-chapters-content.mjs` line 88, `build-stars-content.mjs` line 51). Changing those three rewrites station files, so it goes with the next content build | 3 lines | |
-| m | The three handoff folders that were in use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`) | | The design pass session moves them to `Memory/handoffs/` when its task ends. |
-| n | A citation that was already broken | | DES_15 and this file (STORE-3) cite `2026-10-22-capacitor-shell/STEPS.md`, which exists only on the branch `capacitor-shell`. |
+| m | The three handoff folders that were in use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`) | With the design pass session |
+| n | A citation that was already broken | ✅ DONE 2026-12-04 |
 
 ### CR-1 · The full QA sweep and code review of 2026-12-04: what was not fixed that day ⏳ BACKLOG
 Record: `Memory/handoffs/2026-12-04-qa-and-code-review/REVIEW.md` (the criteria, every finding with its evidence, what was fixed and what waits). Rows that need the owner are in `PM_04` §3: ENG6, ENG7, PAY-1, PAY-2, LLM-1, PUSH-1, DEV-ACCESS, APP-ANON, PERF-1. The rest is engineering work that changes no behavior and needs no ruling. In the order the review recommends:
@@ -282,8 +282,8 @@ Record: `Memory/handoffs/2026-12-04-qa-and-code-review/REVIEW.md` (the criteria,
 | f | One home for each table and color: stem pinyin (4 copies), stem to element (4), the cycle maps (9), element hanzi (5), the palette declared three times, endpoints in four places | A-M2, A-M3, A-M4, S-12 |
 | g | The contract chunk has no runtime reader and no longer matches what the reading consumes (three live fields undeclared, three retired ones still listed). Delete it or wire a real check | A-M5, P-6 |
 | h | 228 exports with no importer outside their own file. Delete, or drop the `export` word | A-M11 |
-| i | Hand-run tools that no longer work: `export-screens-html.mjs`, `capture-replicas.mjs`, `tools/batchGenerate.js` (a dependency that is not installed) | A-M8 |
-| j | About 6.2 MB of images in `public/` that ship and that nothing reads (36 files, listed in the record) | P-8 |
+| i | ✅ DONE 2026-12-04: `export-screens-html.mjs` and `tools/batchGenerate.js` removed. `capture-replicas.mjs` no longer captures the ten retired routes | A-M8 |
+| j | ✅ DONE 2026-12-04: the 36 images deleted from `public/` (6.1 MB). The source copies in `Design/Assets/` stay | P-8 |
 | k | Sentry is imported whole (419 KB, 175 KB of it never started). Import only what is used | P-3 |
 | l | Design tokens: three seal reds and three inks close to the token values, 148 off-scale corner radii. A visible change of a few units, so it goes through the design director | P-7 |
 | m | Smaller items: the two fixed back targets (Codex, chart resonance), the push time that ignores minutes and summer time, the layout-property transitions, the `ALMANAC_PUSH` variable missing from the push worker's config, the billing portal link that carries the same id as the Founding link (check it in Stripe before the button is wired) | C-L1, C-L2, P-15, S-13, S-14 |
