@@ -108,7 +108,7 @@ The owner, verbatim: "Now, please check and confirm all the database folders and
 
 State at 22:26 UTC, 4 December. Pushed: B1 to B8 in `2c761e3`, both deploys succeeded, elementum.life checked (no dev bar, no dev hook, no map request). Running: the buddy check of B1 to B8, the builder of B10 and B16, the builder of the dev-link fixes (F1, F2, F6, F7, F8, F9, F14, F15), the writer of the B15 and F10 briefs. Not started: B9, B12, B13, B14, F12, and B11 which waits on the owner.
 
-## The buddy check of B1 to B8 (2026-12-04, 23:00 UTC): PASS WITH NOTES
+## The buddy check of B1 to B8 (2026-12-04, 22:58 UTC): PASS WITH NOTES
 
 No must fix. Four should fix, and six notes. Each is now an item.
 
@@ -121,7 +121,7 @@ No must fix. Four should fix, and six notes. Each is now an item.
 | B21 | Six notes of the check, all in the map's tools: the new-axis warning does not see a file put in a card folder. `set-count` exits 0 when the loader still fails. The workbook's Flags sheet says 564 rows where the totals say 552 bindings. The cited-line warning catches only a line past the end of a file. A station file that is not JSON skips the whole recount with exit 0. No check keeps `_recount.json` | todo, after B16 (the same files) |
 
 
-## B10 and B16, the builder's first report (2026-12-04, 23:25 UTC). Not pushed: a change, then its buddy check, come first
+## B10 and B16, the builder's first report (2026-12-04, 23:10 UTC). Not pushed: a change, then its buddy check, come first
 
 Built in a worktree of its own, gated there, nothing committed. Report: `work/9/SUMMARY.md`. Questions: `work/9/QUESTIONS.md`.
 
