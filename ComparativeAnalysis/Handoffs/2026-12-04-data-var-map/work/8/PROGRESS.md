@@ -9,3 +9,4 @@
 - 7. Signal rename trial with the tightened guard: 99 of 107 exit 1 (the 8 left are never written whole, covered by bites 11 to 13). 18 bite cases in work/8/qa/bites.sh and bites.log. Old source trees tried: no false alarm on today's earlier trees. Dev server stopped. eslint clean on both tools. Guard exit 0 in about 1 s.
 - 8. SUMMARY.md written. Done.
 - 9. Follow-up from the buddy check (work/7check/CHECK.md S2, S4). Work only in scratchpad/wtT. Started.
+- 10. S2: the guard now holds a page's own signal pieces against the code that draws it (unit graph: the map's file and component, what it reaches, what holds it, what a holder wraps it in or hands it). Today 0 missing, 135 of 135 pages tied. The three renames fail in scratch t3. Fields stay on the whole source (101 fields run through shells and readers). Next: S4 in the sweep.

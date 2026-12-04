@@ -1,0 +1,3 @@
+every route, Free and Advisor (owner of a Self-Report), build before against build after: 62 screens identical, 0 different
+free: text of 31 routes, 0 differ []
+advisor: text of 31 routes, 1 differ ['app-daymaster']

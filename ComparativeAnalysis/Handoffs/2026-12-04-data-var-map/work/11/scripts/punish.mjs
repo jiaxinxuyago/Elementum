@@ -1,0 +1,7 @@
+const { branchBonds } = await import('/home/user/elementum/Elementum_App/src/engine/depth/chartDepth.js');
+const EB = '子丑寅卯辰巳午未申酉戌亥'; const BOND_KIND = { 六合: 'bind', 六冲: 'clash', 刑: 'punish', 六害: 'harm', 半合: 'frame', 三合: 'frame', 自刑: 'repeat' }; const BOND_PRI = { 六冲: 5, 刑: 4, 六害: 3, 六合: 2, 半合: 2, 三合: 2, 自刑: 1 }; const GATE_RANK = { month: 4, day: 3, hour: 2, year: 1 }; const GATE_ORDER = ['year', 'month', 'day', 'hour'];
+let sets = 0; const twice = {}; 
+for (const hu of [false, true]) for (const a of EB) for (const b of EB) for (const c of EB) for (const d of (hu ? ['子'] : EB)) { sets++; const chart = { pillars: { year: { branch: a }, month: { branch: b }, day: { branch: c }, hour: { branch: d } } };
+  const land = [...EB].map((y) => { const bonds = branchBonds(chart, { hourUnknown: hu, extra: { label: 'year x', branch: y } }); const b0 = bonds.map((x) => ({ ...x, g: x.gates.find((gg) => GATE_ORDER.includes(gg)) })).filter((x) => x.g).sort((p, q) => (BOND_PRI[q.type] - BOND_PRI[p.type]) || (GATE_RANK[q.g] - GATE_RANK[p.g]))[0]; return b0 ? `${BOND_KIND[b0.type]}.${b0.g}` : null; });
+  for (let s = 0; s < 12; s++) { const seen = {}; for (let i = 0; i < 6; i++) { const k = land[(s + i) % 12]; if (!k) continue; seen[k] = (seen[k] || 0) + 1; if (seen[k] === 2) { const kind = k.split('.')[0]; twice[kind] = (twice[kind] || 0) + 1; } } } }
+console.log('branch sets', sets, 'a landing read twice in six years in a row, by kind:', twice);

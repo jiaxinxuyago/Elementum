@@ -1,0 +1,5 @@
+import fs from 'node:fs'; const [a, b] = process.argv.slice(2).map((f) => JSON.parse(fs.readFileSync(f, 'utf8')));
+console.log('charts', a.charts, b.charts);
+for (const k of new Set([...Object.keys(a.hashes), ...Object.keys(b.hashes)])) console.log(a.hashes[k] === b.hashes[k] ? '  same  ' : '  DIFF  ', k);
+for (const t of new Set([...Object.keys(a.tallies), ...Object.keys(b.tallies)])) { const x = a.tallies[t] || {}, y = b.tallies[t] || {}; let d = 0; for (const k of new Set([...Object.keys(x), ...Object.keys(y)])) if (x[k] !== y[k]) { d++; if (d <= 8) console.log('   ', t, k, x[k], '->', y[k]); } console.log(' tally', t, Object.keys(x).length, Object.keys(y).length, 'differences', d); }
+let d = 0; for (const k of new Set([...Object.keys(a.year_reads), ...Object.keys(b.year_reads)])) { const x = a.year_reads[k], y = b.year_reads[k]; if (!x || !y || x[0] !== y[0] || x[1] !== y[1]) { d++; if (d <= 8) console.log('    year', k, x, '->', y); } } console.log(' year reads', Object.keys(a.year_reads).length, Object.keys(b.year_reads).length, 'differences', d);

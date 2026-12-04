@@ -1,0 +1,17 @@
+F14          identical  780x1688  sha256 104275fa715c8020
+F14b         identical  780x1688  sha256 08fb45adb126408e
+F1           identical  780x1688  sha256 171a8d58530cc7ea
+F1_tap       identical  780x1688  sha256 171a8d58530cc7ea
+F2           identical  780x1688  sha256 66dd7c4496199484
+F6           identical  780x1688  sha256 48b40bd072097d26
+F6b          identical  780x1688  sha256 80ccdf4fd71749a3
+F6c          identical  780x1688  sha256 80ccdf4fd71749a3
+F7           identical  780x1688  sha256 e157b27ffab7864e
+F8           identical  780x1688  sha256 63a68f9176449ded
+F8_low       identical  780x1688  sha256 274007649363fb58
+F8c          identical  780x1688  sha256 4180883d6e140c06
+F9_owner     identical  780x1688  sha256 31856f3459378a68
+F9_plain     identical  780x1688  sha256 19a9c38f40d3c790
+F9_owner     context identical  10107 bytes  sha256 7af8537301b6cef4
+F9_plain     context identical  9427 bytes  sha256 158cc2d834386df5
+14 screens compared, 0 differences
