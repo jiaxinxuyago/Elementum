@@ -185,3 +185,29 @@ The owner ruled all nine queued items A and asked for them to be built in order.
 | PERF-1, the first load | Yes, three steps | Yes | Nothing |
 
 Three worker tests and one engine test joined `npm run check`: `qa-stripe-webhook.mjs`, `qa-llm-worker.mjs`, `qa-push-worker.mjs`, `qa-birth-instant.mjs`.
+
+## 7 · The second sweep, after the builds (2026-12-04, evening)
+
+Asked by the owner: no errors or glitches while the app runs, and a full accuracy check of the engine.
+
+### Engine accuracy
+
+Run against a derivation that shares no code with `src/engine/`: the day from Julian day numbers anchored on the golden day, the hour from solar minutes, the year and month from the sun's longitude worked out by a separate formula (Meeus, chapter 25), the stem ten gods from element and polarity.
+
+| Check | Result |
+|---|---|
+| Four pillars and stem ten gods, the new reading, 149,893 births at 15 places and zones | 0 mismatches |
+| Four pillars and stem ten gods, the older reading that elementum.life runs, 149,892 births on the 120°E meridian | 0 mismatches |
+| The table of 节 (2,412 instants, 1900 to 2100) against the separate solar formula | largest difference 3.8 minutes |
+| Days every almanac agrees on: 1949-10-01 甲子, 2000-01-01 戊午, the golden 1995-04-29 庚寅 | all three right |
+| 120,000 random charts over every longitude and offset, both readings | none malformed, element shares sum to 1 |
+| `npm run check` (lint and 26 engine, content and worker checks) | pass |
+| `qa-pillar-crosscheck`, `qa-engine-regression` (goldens, nothing re-blessed), `qa-birth-instant` | pass |
+
+Births within 30 minutes of a 节 were left out of the pillar comparison (about 1 in 1,400), because two tables can differ there by minutes.
+
+One finding, queued as ENG8 in `PM_04`: the engine's 节 instants sit 3 to 8 minutes before the official almanac on the four instants checked. That is inside the 15 minutes the table documents. It matters only for a birth within those minutes of a 节.
+
+What is known and waits on the owner: on elementum.life the older reading still has the three faults of ENG3, ENG4 and ENG6 for births away from 120°E or near midnight. The new reading fixes them and is on the dev link (ENG6-LIVE).
+
+Not done: the comparison with the three reference sites in `DEV_04` §2. This session cannot open them.
