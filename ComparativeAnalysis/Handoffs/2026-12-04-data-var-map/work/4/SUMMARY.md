@@ -178,3 +178,12 @@ Notes
 
 Also changed: the pivots to mark are now found as the files of `by_variable/json` that hold `axes`, so no output reads `_ORDER.json` any more.
 
+
+### The runs after the corrections
+
+- Twin tool twice: the second run changes nothing (same `git status`, same hash of the 1,565 files under `templates/`). No station JSON changed: `git diff --stat` under `by_axis/json` shows one file, the `STEM_BAND_PATTERN` README. No pivot lost a key or a line.
+- `node tools/build-data-var-map.mjs --check --only station`: 547 agree, 500 not compared, exit 0.
+- `node tools/export-reading-templates.mjs --check`: in sync across 253 files, exit 0.
+- `npx eslint .`: 0 errors, 86 warnings.
+- `npm run check`: exit 1, at the map step alone. Every step before it passes. The six files it names are Phase 3's generated files (REA_03, REA_03A, REA_01, the workbook, the dev bar's copy, `_generated.json`), out of step with the director's patch of `axes.json`. None is a station view. They come right when the map tool is run in write mode, which I left to Phase 3 with its B1 change, since they are not my files.
+- Proof that nothing else is needed, in a scratch copy with the checker's one-line B1 change in the map tool: one write run (6 files written), then `--check` exit 0 (553 agree, 500 not compared, `_generated.json` holds 547 for the station writer). A registry key added, a key removed and a unit added leave the check at exit 0, before and after a twin run.

@@ -1,0 +1,3335 @@
+{
+ "base": "http://localhost:5199/",
+ "map": "e62bee0836086f91864486d69f698663e9d7e93d29c946c5467bd0a2a46fb944",
+ "total": {
+  "pages": 135,
+  "pass": 131,
+  "fail": 0,
+  "missed": 0,
+  "not_walked": 3,
+  "bar": 1,
+  "thin": 1,
+  "from_code_signal_tested": [
+   "guidance.mentor",
+   "almanac.year.zodiac.meetings",
+   "profile",
+   "profile.auth"
+  ],
+  "stops": 1653,
+  "stray_fails": 0,
+  "runs": [
+   "ref:free",
+   "ref:seeker",
+   "ref:advisor",
+   "b:free",
+   "b:seeker",
+   "b:advisor",
+   "nohour:free",
+   "nohour:seeker",
+   "nohour:advisor",
+   "nohour2:advisor",
+   "meet:advisor"
+  ],
+  "seconds": 569
+ },
+ "rows": [
+  {
+   "id": "firstrun.loading",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step1",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step2",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step3",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step4",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step4a",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step5",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": 50,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step6",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": 0,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step6a",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": 0,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step7",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": 0,
+   "fails": []
+  },
+  {
+   "id": "firstrun.step7a",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "firstrun.welcome",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "revelation.naming",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "revelation.story.cond",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "revelation.story.energy",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 13,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "revelation.story.model",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "revelation.story.rx",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "revelation.story.who",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.catalogue",
+   "state": "pass",
+   "from_code": false,
+   "stops": 16,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 23,
+   "lit": 89,
+   "fails": []
+  },
+  {
+   "id": "reading.daymaster.claims",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.daymaster.edge",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.daymaster.five",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 14,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.daymaster.head",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.daymaster.run",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.daymaster.sign",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.daymaster.type",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 91,
+   "fails": []
+  },
+  {
+   "id": "reading.dm.condition",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.dm.core",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 12,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.dm.energies",
+   "state": "pass",
+   "from_code": false,
+   "stops": 20,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 16,
+   "lit": 94,
+   "fails": []
+  },
+  {
+   "id": "reading.dm.run",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 17,
+   "lit": 71,
+   "fails": []
+  },
+  {
+   "id": "reading.dm.who",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 24,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.fn.keywords",
+   "state": "pass",
+   "from_code": false,
+   "stops": 60,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.fn.measures",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.fn.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.fn.remedy",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.fn.where",
+   "state": "pass",
+   "from_code": false,
+   "stops": 12,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.own.hold",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.own.nature",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 82,
+   "fails": []
+  },
+  {
+   "id": "reading.energy.own.why",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.share",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 13,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "reading.sheet",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 24,
+   "lit": 88,
+   "fails": []
+  },
+  {
+   "id": "reading.wordsheet",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 60,
+   "fails": []
+  },
+  {
+   "id": "guidance.blueprint.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 4,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.blueprint.pairings",
+   "state": "pass",
+   "from_code": false,
+   "stops": 3,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 90,
+   "fails": []
+  },
+  {
+   "id": "guidance.blueprint.runs",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.blueprint.season",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 12,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.blueprint.seen",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 6,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.blueprint.structure",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 88,
+   "fails": []
+  },
+  {
+   "id": "guidance.blueprint.unseen",
+   "state": "pass",
+   "from_code": false,
+   "stops": 3,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.board",
+   "state": "pass",
+   "from_code": false,
+   "stops": 34,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 19,
+   "lit": 74,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.chapter",
+   "state": "pass",
+   "from_code": false,
+   "stops": 61,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 19,
+   "lit": 89,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.close",
+   "state": "pass",
+   "from_code": false,
+   "stops": 8,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.decade",
+   "state": "pass",
+   "from_code": false,
+   "stops": 62,
+   "as_second_block": 24,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 33,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.gap",
+   "state": "pass",
+   "from_code": false,
+   "stops": 7,
+   "as_second_block": 0,
+   "charts": [
+    "nohour2",
+    "nohour"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 90,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 17,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.sections",
+   "state": "pass",
+   "from_code": false,
+   "stops": 72,
+   "as_second_block": 58,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 14,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.chapters.years",
+   "state": "pass",
+   "from_code": false,
+   "stops": 40,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 17,
+   "lit": 88,
+   "fails": []
+  },
+  {
+   "id": "guidance.domain.decade",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.domain.how",
+   "state": "pass",
+   "from_code": false,
+   "stops": 24,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 12,
+   "lit": 92,
+   "fails": []
+  },
+  {
+   "id": "guidance.domain.locked",
+   "state": "pass",
+   "from_code": false,
+   "stops": 40,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.domain.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 72,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 13,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.domain.seats",
+   "state": "pass",
+   "from_code": false,
+   "stops": 17,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 91,
+   "fails": []
+  },
+  {
+   "id": "guidance.domain.year",
+   "state": "pass",
+   "from_code": false,
+   "stops": 9,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.domains",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.hub",
+   "state": "pass",
+   "from_code": false,
+   "stops": 12,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.mentor",
+   "state": "pass",
+   "from_code": true,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 3,
+   "lit": 33,
+   "fails": []
+  },
+  {
+   "id": "guidance.stars.close",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker"
+   ],
+   "short": false,
+   "fields": 3,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.stars.guests",
+   "state": "pass",
+   "from_code": false,
+   "stops": 83,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 89,
+   "fails": []
+  },
+  {
+   "id": "guidance.stars.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 3,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "guidance.stars.years",
+   "state": "pass",
+   "from_code": false,
+   "stops": 13,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "codex.entry",
+   "state": "pass",
+   "from_code": false,
+   "stops": 12,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 4,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "codex.hub",
+   "state": "pass",
+   "from_code": false,
+   "stops": 12,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 4,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.cond.behind",
+   "state": "pass",
+   "from_code": false,
+   "stops": 3,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": true,
+   "fields": 1,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.cond.measures",
+   "state": "pass",
+   "from_code": false,
+   "stops": 17,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 88,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.cond.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.cond.why.1",
+   "state": "pass",
+   "from_code": false,
+   "stops": 4,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 3,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.cond.why.2",
+   "state": "pass",
+   "from_code": false,
+   "stops": 3,
+   "as_second_block": 0,
+   "charts": [
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.sits.behind",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 2,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.sits.lands",
+   "state": "pass",
+   "from_code": false,
+   "stops": 4,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.sits.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 89,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.sits.week",
+   "state": "pass",
+   "from_code": false,
+   "stops": 4,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.sits.work.energy",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.sits.work.five",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 4,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.day.sits.work.land",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.hub",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 18,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.month",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 13,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.month.lands.domains",
+   "state": "pass",
+   "from_code": false,
+   "stops": 4,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.month.lands.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.month.sits.behind",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 6,
+   "lit": 33,
+   "fails": []
+  },
+  {
+   "id": "almanac.month.sits.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.month.sits.work.energy",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.month.sits.work.five",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 6,
+   "lit": 83,
+   "fails": []
+  },
+  {
+   "id": "almanac.month.sits.work.land",
+   "state": "pass",
+   "from_code": false,
+   "stops": 2,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 88,
+   "fails": []
+  },
+  {
+   "id": "almanac.year",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 16,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.energy.close",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 4,
+   "lit": 75,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.energy.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.energy.portrait",
+   "state": "pass",
+   "from_code": false,
+   "stops": 30,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 75,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.energy.reactions",
+   "state": "pass",
+   "from_code": false,
+   "stops": 24,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 6,
+   "lit": 83,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.energy.signs",
+   "state": "pass",
+   "from_code": false,
+   "stops": 50,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 13,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.measures.domain",
+   "state": "pass",
+   "from_code": false,
+   "stops": 36,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.measures.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 12,
+   "lit": 83,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.zodiac.animal",
+   "state": "pass",
+   "from_code": false,
+   "stops": 22,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "meet",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.zodiac.months",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "meet",
+    "ref"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "advisor"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 70,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.zodiac.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 11,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "meet",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 7,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.zodiac.stars",
+   "state": "pass",
+   "from_code": false,
+   "stops": 12,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 6,
+   "lit": 83,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.zodiac.meetings",
+   "state": "pass",
+   "from_code": true,
+   "stops": 1,
+   "as_second_block": 0,
+   "charts": [
+    "meet"
+   ],
+   "tiers": [
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 4,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "almanac.year.zodiac.turns",
+   "state": "pass",
+   "from_code": false,
+   "stops": 9,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "meet",
+    "ref"
+   ],
+   "tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.add.current",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.add.date",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.add.gender",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.add.hour",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 10,
+   "lit": 90,
+   "fails": []
+  },
+  {
+   "id": "compat.add.hourwindow",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 89,
+   "fails": []
+  },
+  {
+   "id": "compat.add.leave",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": 0,
+   "fails": []
+  },
+  {
+   "id": "compat.add.name",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.door",
+   "state": "pass",
+   "from_code": false,
+   "stops": 12,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.fit.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 9,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.fit.reading",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.meas.behind",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 60,
+   "fails": []
+  },
+  {
+   "id": "compat.meas.measure",
+   "state": "pass",
+   "from_code": false,
+   "stops": 18,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 8,
+   "lit": 75,
+   "fails": []
+  },
+  {
+   "id": "compat.meas.open",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 6,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "compat.reveal",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 18,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "profile",
+   "state": "pass",
+   "from_code": true,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 5,
+   "lit": 80,
+   "fails": []
+  },
+  {
+   "id": "profile.auth",
+   "state": "pass",
+   "from_code": true,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 1,
+   "lit": 0,
+   "fails": []
+  },
+  {
+   "id": "profile.chart",
+   "state": "pass",
+   "from_code": false,
+   "stops": 10,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "nohour2",
+    "nohour",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 11,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "profile.hour.intro",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": 0,
+   "fails": []
+  },
+  {
+   "id": "profile.hour.question",
+   "state": "pass",
+   "from_code": false,
+   "stops": 18,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "profile.hour.result",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 6,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "profile.recovery",
+   "state": "not walked",
+   "from_code": true,
+   "stops": 0,
+   "as_second_block": 0,
+   "charts": [],
+   "tiers": [],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": null,
+   "fails": []
+  },
+  {
+   "id": "upgrade.ceremony",
+   "state": "not walked",
+   "from_code": true,
+   "stops": 0,
+   "as_second_block": 0,
+   "charts": [],
+   "tiers": [],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": null,
+   "fails": []
+  },
+  {
+   "id": "upgrade.sheet",
+   "state": "pass",
+   "from_code": false,
+   "stops": 12,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 2,
+   "lit": 50,
+   "fails": []
+  },
+  {
+   "id": "upgrade.welcome",
+   "state": "pass",
+   "from_code": false,
+   "stops": 6,
+   "as_second_block": 0,
+   "charts": [
+    "b",
+    "ref"
+   ],
+   "tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 3,
+   "lit": 100,
+   "fails": []
+  },
+  {
+   "id": "app.error",
+   "state": "not walked",
+   "from_code": true,
+   "stops": 0,
+   "as_second_block": 0,
+   "charts": [],
+   "tiers": [],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": null,
+   "fails": []
+  },
+  {
+   "id": "app.tabbar",
+   "state": "bar",
+   "from_code": false,
+   "stops": 0,
+   "as_second_block": 0,
+   "charts": [],
+   "tiers": [],
+   "page_tiers": [
+    "free",
+    "seeker",
+    "advisor"
+   ],
+   "short": false,
+   "fields": 0,
+   "lit": null,
+   "fails": []
+  }
+ ],
+ "walkLog": [],
+ "notes": [],
+ "strays": [],
+ "pageErrs": []
+}
