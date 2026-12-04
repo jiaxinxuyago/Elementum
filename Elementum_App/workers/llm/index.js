@@ -4,9 +4,23 @@
 // POST /chat  { context: <string — the chart payload>, messages: [{role, content}…] }
 //   1. Verify the Supabase JWT (Authorization: Bearer <token>)
 //   2. Advisor entitlement check (server truth — RLS table via service role)
-//   3. Phase gate (OWNER_IDS allowlist) · daily cap · monthly budget kill-switch
+//   3. Phase gate (OWNER_IDS allowlist)
 //   4. Assemble prompt: voice charter (cached) + chart context (cached) + history
-//   5. Stream Anthropic's reply through as SSE; record usage after the stream
+//   5. Reserve the message: daily cap and monthly budget kill-switch, decided
+//      and counted in one database call BEFORE the model is called
+//   6. Stream Anthropic's reply through as SSE, then settle the real tokens
+//
+// Auth model (DEV_03 S5): /chat spends money, so it requires a valid Supabase
+// session and an Advisor entitlement, and every accepted request is counted
+// before it can spend.
+//
+// Usage accounting (owner ruling LLM-1 A, 2026-12-04): reserve first, fail
+// closed. The rpc llm_usage_reserve refuses on the cap or the budget, or adds
+// one message plus a token hold to the caller's row. If that call fails for any
+// reason the model is not called. After the reply llm_usage_add_tokens replaces
+// the hold with the real tokens. An aborted request stays counted, hold
+// included. REQUIRES migration 0007_llm_usage_reserve.sql: apply it in the
+// Supabase SQL editor BEFORE deploying this version, or every /chat answers 503.
 //
 // Conversations are NEVER stored server-side (owner decision — on-device only).
 // ─────────────────────────────────────────────────────────────────────────────
@@ -92,25 +106,70 @@ const sb = (env) => ({
 const PRICE_IN_PER_MTOK = 3;
 const PRICE_OUT_PER_MTOK = 15;
 
-async function recordUsage(env, userId, tokensIn, tokensOut) {
-  const day = new Date().toISOString().slice(0, 10);
-  // Read-modify-write via upsert (single worker, low volume — races are benign).
-  const get = await fetch(
-    `${env.SUPABASE_URL}/rest/v1/llm_usage?user_id=eq.${userId}&day=eq.${day}&select=msgs,tokens_in,tokens_out`,
-    { headers: sb(env) }
-  );
-  const rows = get.ok ? await get.json() : [];
-  const prev = rows[0] || { msgs: 0, tokens_in: 0, tokens_out: 0 };
-  await fetch(`${env.SUPABASE_URL}/rest/v1/llm_usage?on_conflict=user_id,day`, {
-    method: 'POST',
-    headers: { ...sb(env), Prefer: 'resolution=merge-duplicates' },
-    body: JSON.stringify([{
-      user_id: userId, day,
-      msgs: prev.msgs + 1,
-      tokens_in: prev.tokens_in + tokensIn,
-      tokens_out: prev.tokens_out + tokensOut,
-    }]),
+// The hold: what one message is assumed to cost until its reply reports the
+// real tokens (the per-message atom of INF_01 §4.3). The reserve writes it with
+// the message, so a request aborted before the stream ends, whose settle step
+// never runs, still counts toward the monthly budget (LLM-1, finding b).
+const HOLD_TOKENS_IN = 4000;
+const HOLD_TOKENS_OUT = 350;
+
+// ── usage accounting (LLM-1 A, DEV_03 S5) ────────────────────────────────────
+const rpc = (env, fn, args) => fetch(`${env.SUPABASE_URL}/rest/v1/rpc/${fn}`, {
+  method: 'POST',
+  headers: sb(env),
+  body: JSON.stringify(args),
+});
+
+// Decide and count in one atomic database step (migration 0007). Resolves to
+// { allowed: true } or { allowed: false, reason: 'cap' | 'budget' }. Throws on
+// anything else: the caller must fail closed, because an answer this worker
+// cannot read is not permission to spend.
+async function reserveMessage(env, userId, day) {
+  const dailyCap = Number(env.DAILY_CAP || 30);
+  const monthlyBudgetUsd = Number(env.MONTHLY_BUDGET_USD || 50);
+  if (!Number.isInteger(dailyCap) || !Number.isFinite(monthlyBudgetUsd)) {
+    throw new Error('DAILY_CAP or MONTHLY_BUDGET_USD is not a number');
+  }
+  const res = await rpc(env, 'llm_usage_reserve', {
+    p_user_id: userId,
+    p_day: day,
+    p_daily_cap: dailyCap,
+    p_monthly_budget_usd: monthlyBudgetUsd,
+    p_price_in_per_mtok: PRICE_IN_PER_MTOK,
+    p_price_out_per_mtok: PRICE_OUT_PER_MTOK,
+    p_hold_tokens_in: HOLD_TOKENS_IN,
+    p_hold_tokens_out: HOLD_TOKENS_OUT,
   });
+  if (!res.ok) {
+    throw new Error(`llm_usage_reserve ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  }
+  const out = await res.json();
+  const refused = out?.allowed === false && (out.reason === 'cap' || out.reason === 'budget');
+  if (out?.allowed !== true && !refused) {
+    throw new Error(`llm_usage_reserve malformed reply: ${JSON.stringify(out).slice(0, 300)}`);
+  }
+  return out;
+}
+
+// Replace the hold with the real tokens: one atomic increment by the
+// difference. Never throws (it runs inside ctx.waitUntil), and fails loudly,
+// because a silent failure here is a budget that drifts from the real spend.
+async function settleTokens(env, userId, day, tokensIn, tokensOut) {
+  try {
+    const res = await rpc(env, 'llm_usage_add_tokens', {
+      p_user_id: userId,
+      p_day: day,
+      p_tokens_in: tokensIn - HOLD_TOKENS_IN,
+      p_tokens_out: tokensOut - HOLD_TOKENS_OUT,
+    });
+    if (!res.ok) {
+      console.error(`LLM USAGE NOT SETTLED (hold kept) user ${userId} ${day}: llm_usage_add_tokens ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    } else if ((await res.json()) !== true) {
+      console.error(`LLM USAGE NOT SETTLED user ${userId} ${day}: no llm_usage row to add to`);
+    }
+  } catch (err) {
+    console.error(`LLM USAGE NOT SETTLED (hold kept) user ${userId} ${day}: ${err?.message || err}`);
+  }
 }
 
 export default {
@@ -142,28 +201,10 @@ export default {
     // The Founding term and subscriptions raise the tier (migration 0005, S5/S6 A).
     if (effectiveTier(ent) !== 'advisor') return json({ error: 'advisor required' }, 403, cors);
 
-    // 3 — phase gate + caps + budget.
+    // 3: phase gate.
     const owners = (env.OWNER_IDS || '').split(',').map((s) => s.trim()).filter(Boolean);
     if (owners.length && !owners.includes(userId)) {
       return json({ error: 'consultant is in limited preview' }, 403, cors);
-    }
-    const day = new Date().toISOString().slice(0, 10);
-    const month = day.slice(0, 7);
-    const usageRes = await fetch(
-      `${env.SUPABASE_URL}/rest/v1/llm_usage?day=gte.${month}-01&select=user_id,day,msgs,tokens_in,tokens_out`,
-      { headers: sb(env) }
-    );
-    const usage = usageRes.ok ? await usageRes.json() : [];
-    const mine = usage.find((u) => u.user_id === userId && u.day === day);
-    if ((mine?.msgs || 0) >= Number(env.DAILY_CAP || 30)) {
-      return json({ error: 'daily limit reached — the consultant returns tomorrow' }, 429, cors);
-    }
-    const monthIn = usage.reduce((n, u) => n + (u.tokens_in || 0), 0);
-    const monthOut = usage.reduce((n, u) => n + (u.tokens_out || 0), 0);
-    const spendUsd = (monthIn * PRICE_IN_PER_MTOK + monthOut * PRICE_OUT_PER_MTOK) / 1e6;
-    if (spendUsd >= Number(env.MONTHLY_BUDGET_USD || 50)) {
-      console.error(`MONTHLY LLM BUDGET REACHED: $${spendUsd.toFixed(2)}`);
-      return json({ error: 'the consultant is resting this month' }, 503, cors);
     }
 
     // 4 — assemble the prompt.
@@ -178,7 +219,28 @@ export default {
       return json({ error: 'last message must be from the user' }, 400, cors);
     }
 
-    // 5 — call the model, stream through, record usage from the stream's tail.
+    // 5: reserve the message, cap and budget, decided and counted in one
+    // database step before any spend (LLM-1 A, DEV_03 S5). It runs after the
+    // request is known to be well formed, so a 400 does not cost a message, and
+    // nothing between here and the model call can return without spending.
+    const day = new Date().toISOString().slice(0, 10);
+    let reserved;
+    try {
+      reserved = await reserveMessage(env, userId, day);
+    } catch (err) {
+      // Fail closed: no readable answer from the usage store, no model call.
+      console.error(`LLM USAGE RESERVE FAILED, request refused: ${err?.message || err}`);
+      return json({ error: 'the consultant is momentarily unavailable' }, 503, cors);
+    }
+    if (!reserved.allowed) {
+      if (reserved.reason === 'cap') {
+        return json({ error: 'daily limit reached — the consultant returns tomorrow' }, 429, cors);
+      }
+      console.error(`MONTHLY LLM BUDGET REACHED: $${Number(reserved.spend_usd ?? 0).toFixed(2)}`);
+      return json({ error: 'the consultant is resting this month' }, 503, cors);
+    }
+
+    // 6: call the model, stream through, settle usage from the stream's tail.
     const anthropicRes = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: {
@@ -205,11 +267,16 @@ export default {
     if (!anthropicRes.ok) {
       const detail = await anthropicRes.text();
       console.error(`anthropic ${anthropicRes.status}: ${detail.slice(0, 300)}`);
+      // No reply, so no tokens: give the hold back. The message stays counted,
+      // which keeps a caller from provoking upstream errors for free retries.
+      ctx.waitUntil(settleTokens(env, userId, day, 0, 0));
       return json({ error: 'the consultant is momentarily unavailable' }, 502, cors);
     }
 
     // Tee the SSE stream: pass through untouched while scanning usage events.
     let tokensIn = 0, tokensOut = 0, tail = '';
+    let streamEnded;
+    const ended = new Promise((resolve) => { streamEnded = resolve; });
     const scanner = new TransformStream({
       transform(chunk, controller) {
         controller.enqueue(chunk);
@@ -233,18 +300,15 @@ export default {
         }
         if (tail.length > 65536) tail = tail.slice(-8192);
       },
-      flush() {
-        // stream done — usage recorded via waitUntil below
-      },
+      flush() { streamEnded(); },
     });
 
-    ctx.waitUntil((async () => {
-      // wait a tick for the stream to finish flowing, then record
-      await new Promise((r) => setTimeout(r, 100));
-      const t0 = Date.now();
-      while (tokensOut === 0 && Date.now() - t0 < 120000) await new Promise((r) => setTimeout(r, 500));
-      await recordUsage(env, userId, tokensIn || 4000, tokensOut || 350);
-    })());
+    // Settle only when the stream ran to its end. A caller who disconnects
+    // early never reaches flush, so the hold written by the reserve stands as
+    // that request's cost (LLM-1, finding b). A side the stream did not report
+    // keeps its hold value.
+    ctx.waitUntil(ended.then(() =>
+      settleTokens(env, userId, day, tokensIn || HOLD_TOKENS_IN, tokensOut || HOLD_TOKENS_OUT)));
 
     return new Response(anthropicRes.body.pipeThrough(scanner), {
       status: 200,

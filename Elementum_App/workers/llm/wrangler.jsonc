@@ -5,9 +5,17 @@
   // streams the model's reply back as SSE.
   // Deploy:  npx wrangler deploy --config workers/llm/wrangler.jsonc
   //
+  // Usage accounting (owner ruling LLM-1 A, 2026-12-04, DEV_03 S5): each message
+  // is counted BEFORE the model is called, in one database call that also
+  // decides the daily cap and the monthly budget (rpc llm_usage_reserve). If
+  // that call fails the worker answers 503 and does not call the model. The
+  // reply's real tokens are settled afterwards (rpc llm_usage_add_tokens).
+  // BEFORE deploying this version, run supabase/migrations/0007_llm_usage_reserve.sql
+  // once in the Supabase SQL editor. Deployed without it, every /chat answers 503.
+  //
   // Secrets (wrangler secret put <NAME> --config <this file>):
   //   ANTHROPIC_API_KEY         — the model
-  //   SUPABASE_SERVICE_ROLE_KEY — entitlement checks + usage writes
+  //   SUPABASE_SERVICE_ROLE_KEY: entitlement checks + the two usage rpcs
   "name": "elementum-llm",
   "main": "index.js",
   "compatibility_date": "2025-11-01",
