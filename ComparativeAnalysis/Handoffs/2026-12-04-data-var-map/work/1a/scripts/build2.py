@@ -91,7 +91,7 @@ for si, r in enumerate(snaps):
     ordn = collections.Counter()
     for it in r['items']:
         k = it['k']
-        if k == 'i' and it.get('cm') is not None: it['use'] = ['cm-' + CM.get(it['cm'].lower(), re.sub(r'\W+', '-', it['cm'].lower()))]; it.pop('mk', None)
+        if k == 'i' and it.get('cm') is not None: lab_ = it['cm'] or (it.get('a') or '').split(':')[0]; it['use'] = ['cm-' + CM.get(lab_.lower(), re.sub(r'\W+', '-', lab_.lower()).strip('-'))]; it.pop('mk', None)
         if k == 'i' and it['p'].endswith('svg.cm-ico') and it.get('cm') is None: continue   # the first walk took the measure icons as marks: the second walk's records stand
         if k == 'i' and it.get('mk') and not it.get('use'): k = 'm'
         if it['p'].startswith('nav.tabbar') and pid != 'app.tabbar': continue

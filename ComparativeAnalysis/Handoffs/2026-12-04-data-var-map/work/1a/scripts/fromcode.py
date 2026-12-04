@@ -11,7 +11,7 @@ RANGES = [
  ('profile.auth', 'src/components/dashboard/AuthModal.jsx', 84, 110),
  ('profile.auth', 'src/components/dashboard/AuthModal.jsx', 205, 232),
 ]
-CSS = re.compile(r'px|rgba?\(|serif|#[0-9a-fA-F]{3,6}|var\(|=>|^\w+$|^[a-z-]+$|flex|center|none|solid|ease|absolute|relative|%|^use |^\.|/|_')
+CSS = re.compile(r'Garamond|Georgia|Cormorant|px|rgba?\(|serif|#[0-9a-fA-F]{3,6}|var\(|=>|^\w+$|^[a-z-]+$|flex|center|none|solid|ease|absolute|relative|%|^use |^\.|/|_')
 def fields():
     out = []; seen = set()
     for pid, f, a, b in RANGES:

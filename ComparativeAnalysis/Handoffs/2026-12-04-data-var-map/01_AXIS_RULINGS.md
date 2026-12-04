@@ -50,3 +50,13 @@ A variable has three numbers, never mixed:
 18. **A yes needs a reader.** A row whose only evidence of being drawn is one or two matched strings stands as live only with a reader named on a switch-on page.
 19. **The older year page.** `AlmanacYearB1` is what the new year page falls back to when the picked year has no reading. It is recorded as pages of its own (`almanac.year.fallback.*`) and flagged for the owner in the report: from 4 February 2027 a reader can meet the older layout through the year switch.
 20. **POLE and the side of a period.** The axis POLE has three members: grow, release, keep. Aliases: catalyst = grow, friction = release, balanced = even = keep (what the reader does with an energy of the chart). helping and heavy are a different class: `PERIOD_SIDE` × 2, the side a decade's, year's or day's energy takes for this chart (helping when its element is one the chart grows, or the core of an Underfueled chart. heavy otherwise: `domainsResolve.js`:72, `almanacResolve.js`:102). It is the coarse grain of ENERGY_STATE and content is keyed by it (`GOD.decade_lines`), so it is an axis, computed: `SPECIAL_FAMILY`, and `NEW_AXIS` if REA_01 does not name it.
+
+## F. After the third check of the inventory (2026-12-04, 09:25 UTC)
+
+The third check (`work/1b/QA3.md`) left two fields wrong in `work/1b`. They are not fixed there. Phase 2A applies them as it builds the base, and the Phase 2 check tests both:
+- `GOD.decade_lines`: DOMAIN × 7 (3 a god) · PERIOD_SIDE × 2, forms TENSE × 2. Not POLE.
+- `STEM_CARD_DATA · identity.elementIntro`: `mentor_context`, live, `NOT_IN_STATION` (STEM × 10, a punch and an expand line each. `consultantPayload.js`:148). The table's other legacy fields stay `written_no_page`.
+
+21. **A sentence written in JSX that has a station twin.** `tpl_hour_chip` and `tpl_relation_row` are drawn from JSX, and the station holds each in older words that no code reads. The field's variable is the station id (`tpl_hour_chip`, `tpl_relation_row`), live, with `source.kind: code`, the flag `NOT_IN_STATION` and a note that names the station twin as the home the code must come to read. The twin is not obsolete. The share card line (`tpl_share_coreline`) is drawn nowhere: obsolete, `written_no_page`.
+22. **The Self-Report and the Mentor.** `tpl_self_report` stays `parked_by_ruling` in the obsolete list (GD14). Its row notes that a reader who owns one still has it sent to the Mentor (`consultantPayload.js`:162).
+23. **Sets used as tags.** Every set a tag names is in `axes.json`: the six the third check lists (STRENGTH_TEST_OUTCOME, TEST_RESULT, ROLE_STATE, BRIDGE, PRESENCE, NEED_STATE) and every compound id (FAMILY_VOLUME and the rest), each with count, parts and proof.
