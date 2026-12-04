@@ -2,7 +2,7 @@
 
 Date 2026-12-04. Ruling 38: every defect, contradiction, duplicate copy and dead link the five builders and the merge met while they mapped the app. One row each, with its code line under `Elementum_App/src/`. Nothing here is fixed in this task. Made by `work/2/merge/write_docs.py` from `work/2/merge/found.json`.
 
-44 rows in 4 groups.
+46 rows in 4 groups.
 
 ## Defects a reader can meet
 
@@ -17,6 +17,7 @@ Date 2026-12-04. Ruling 38: every defect, contradiction, duplicate copy and dead
 | 7 | A name changed in the station does not reach the welcome screen or the upgrade welcome: each reads its own copy of the ten Day Master names. | components/onboarding/WelcomeScreen.jsx:19, components/dashboard/UpgradeModal.jsx:31 | 2P1, 2P4 |
 | 8 | If the station's Day Master reading and its code copy ever differ, the Mentor reads the code copy. | components/dashboard/consultantPayload.js:149, content/reading/readingContent.js:14 | 2P2 |
 | 9 | A reader who owns a Self-Report still has it sent to the Mentor, though the Self-Report is parked and has no door (GD14, ruling 22). | components/dashboard/consultantPayload.js:162 | 2P2 |
+| 10 | The two code homes of a period's side disagree on one case: the own element of a Balanced chart is heavy for a decade and helping for a day, a month or a year (ruling 56). | components/reading/domainsResolve.js:77, engine/almanac/index.js:225 | QA S4 |
 
 ## Text typed twice or more
 
@@ -43,6 +44,7 @@ Date 2026-12-04. Ruling 38: every defect, contradiction, duplicate copy and dead
 | 19 | The role words Grow, Release and Keep are typed in three files. | components/journey/MergedViews.jsx:227 pillOf, WheelMotion.jsx:69 VERB, JourneyStage.jsx:515 | 2P1 |
 | 20 | The age span of a chapter is typed in four spellings, and the chapter name in three files. | components/journey/DepthViews.jsx:27 and 29, components/reading/domainsResolve.js:43, components/journey/ChaptersViews.jsx:211, components/reading/chaptersResolve.js:26, components/reading/depthResolve.js:34 | 2P2 |
 | 21 | The headline Who completes your chart? is a literal on the compatibility door and a station line (tpl_type · circle, the cta form) on the reading catalogue. | components/dashboard/tabs/CompatB1.jsx:206 | 2P3 |
+| 22 | The five element characters are typed in three tables. The two pages that draw them read their own copies, not the table the map first named. | components/journey/journeyData.js EL_HZ, components/journey/EnergyJourney.jsx:25 HAN, components/journey/RunSequence.jsx:52 HAN | QA S5 |
 
 ## Content written that can never show
 

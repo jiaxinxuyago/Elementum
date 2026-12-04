@@ -34,6 +34,18 @@
       "new": "ELEMENT_GOD_DIRECTION",
       "ruling": 28,
       "how": "renamed"
+    },
+    {
+      "old": "BAND",
+      "new": "CONDITION",
+      "ruling": 60,
+      "how": "an alias row: it left the list of axes and sits under alias_sets of its axis"
+    },
+    {
+      "old": "PAIRING_RULE",
+      "new": "TG_PAIRING",
+      "ruling": 60,
+      "how": "an alias row: it left the list of axes and sits under alias_sets of its axis"
     }
   ],
   "variables": [

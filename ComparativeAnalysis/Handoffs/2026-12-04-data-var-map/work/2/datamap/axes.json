@@ -306,6 +306,30 @@
         "Balanced",
         "Underfueled"
       ],
+      "aliases": {
+        "Overfueled": [
+          "concentrated"
+        ],
+        "Balanced": [
+          "balanced"
+        ],
+        "Underfueled": [
+          "open"
+        ]
+      },
+      "alias_sets": [
+        {
+          "id": "BAND",
+          "name": "The condition under the engine keys",
+          "members": [
+            "concentrated",
+            "balanced",
+            "open"
+          ],
+          "count_source": "src/contract/archetypeSchema.js · BANDS:50",
+          "note": "An alias set of CONDITION. REA_01 names it as the second part of STEM·BAND."
+        }
+      ],
       "of": [],
       "unreachable": null,
       "basis": "身强 身弱: whether the Day Master takes in more than it spends. The strength test gives three readings: Overfueled, Balanced, Underfueled.",
@@ -331,37 +355,6 @@
           "STEM_BAND_PATTERN"
         ]
       }
-    },
-    {
-      "id": "BAND",
-      "display": "BAND",
-      "name": "The condition under the engine keys",
-      "kind": "primitive",
-      "count": 3,
-      "members": [
-        "concentrated",
-        "balanced",
-        "open"
-      ],
-      "alias_of": "CONDITION",
-      "of": [],
-      "unreachable": null,
-      "basis": "The same three conditions under the keys the engine and the STEM_BAND folder use: concentrated, balanced, open.",
-      "count_source": "src/contract/archetypeSchema.js · BANDS:50",
-      "station_folder": null,
-      "status": "live",
-      "flags": [],
-      "flag_note": {},
-      "new_axis_check": {
-        "station_folder": null,
-        "rea01_line": 18
-      },
-      "used_by": {
-        "variables": 0,
-        "as_form": 0,
-        "part_of": []
-      },
-      "note": "An alias set of CONDITION. REA_01 names it as the second part of STEM·BAND."
     },
     {
       "id": "REMEDY",
@@ -1013,6 +1006,25 @@
         "cai_guan_xiang_sheng": "财官相生",
         "guan_yin_xiang_sheng": "官印相生"
       },
+      "alias_sets": [
+        {
+          "id": "PAIRING_RULE",
+          "name": "The pairing rules of the engine",
+          "members": [
+            "shishen_zhi_sha",
+            "shang_guan_pei_yin",
+            "xiao_shen_duo_shi",
+            "shang_guan_jian_guan",
+            "sha_yin_xiang_sheng",
+            "bi_jie_duo_cai",
+            "shi_shang_sheng_cai",
+            "cai_guan_xiang_sheng",
+            "guan_yin_xiang_sheng"
+          ],
+          "count_source": "src/engine/depth/pairings.js · PAIRING_RULES:13",
+          "note": "The same nine members as TG_PAIRING. Kept so the engine constant has a row."
+        }
+      ],
       "of": [],
       "unreachable": null,
       "basis": "Nine named pairings of gods from the classics: 食神制杀, 伤官配印, 枭神夺食, 伤官见官, 杀印相生, 比劫夺财, 食伤生财, 财官相生, 官印相生. Each holds only under its classical condition.",
@@ -1036,43 +1048,6 @@
           "TG_PAIRING_DOMAIN"
         ]
       }
-    },
-    {
-      "id": "PAIRING_RULE",
-      "display": "PAIRING_RULE",
-      "name": "The pairing rules of the engine",
-      "kind": "primitive",
-      "count": 9,
-      "members": [
-        "shishen_zhi_sha",
-        "shang_guan_pei_yin",
-        "xiao_shen_duo_shi",
-        "shang_guan_jian_guan",
-        "sha_yin_xiang_sheng",
-        "bi_jie_duo_cai",
-        "shi_shang_sheng_cai",
-        "cai_guan_xiang_sheng",
-        "guan_yin_xiang_sheng"
-      ],
-      "alias_of": "TG_PAIRING",
-      "of": [],
-      "unreachable": null,
-      "basis": "The engine's own key set for the nine pairings: the condition under which each one holds.",
-      "count_source": "src/engine/depth/pairings.js · PAIRING_RULES:13",
-      "station_folder": null,
-      "status": "live",
-      "flags": [],
-      "flag_note": {},
-      "new_axis_check": {
-        "station_folder": null,
-        "rea01_line": 41
-      },
-      "used_by": {
-        "variables": 0,
-        "as_form": 0,
-        "part_of": []
-      },
-      "note": "The same nine members as TG_PAIRING. Kept so the engine constant has a row."
     },
     {
       "id": "LIFE_STAGE",
@@ -1442,8 +1417,13 @@
       "count_source": "src/content/k2.js · K2_CELLS:77. Engine: dense run: 100 of 100 cells met (catalyst and friction)",
       "station_folder": "ELEMENT_GOD",
       "status": "live",
-      "flags": [],
-      "flag_note": {},
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
       "new_axis_check": {
         "station_folder": "ELEMENT_GOD",
         "rea01_line": null
@@ -1472,11 +1452,14 @@
       "station_folder": "ELEMENT_PAIR",
       "status": "live",
       "flags": [
+        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "One of its parts is a computed state (CARRY_STATE)."
+        "SPECIAL_FAMILY": "One of its parts is a computed state (CARRY_STATE).",
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
       },
+      "new_axis_tier": "to_home",
       "new_axis_check": {
         "station_folder": "ELEMENT_PAIR",
         "rea01_line": null
@@ -1661,11 +1644,14 @@
       "station_folder": "GOD",
       "status": "live",
       "flags": [
+        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "One of its parts is computed for the period (PERIOD_SIDE)."
+        "SPECIAL_FAMILY": "One of its parts is computed for the period (PERIOD_SIDE).",
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A)."
       },
+      "new_axis_tier": "to_write",
       "new_axis_check": {
         "station_folder": "GOD",
         "rea01_line": null
@@ -1692,8 +1678,13 @@
       "count_source": "src/content/positions.js · POSITION_READINGS:57",
       "station_folder": "POSITION",
       "status": "live",
-      "flags": [],
-      "flag_note": {},
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
       "new_axis_check": {
         "station_folder": "POSITION",
         "rea01_line": null
@@ -1720,8 +1711,13 @@
       "count_source": "src/content/tgPatterns.js · TG_PATTERNS:20",
       "station_folder": "TG_PATTERN",
       "status": "live",
-      "flags": [],
-      "flag_note": {},
+      "flags": [
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder TG_PATTERN (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+      },
+      "new_axis_tier": "to_home",
       "new_axis_check": {
         "station_folder": "TG_PATTERN",
         "rea01_line": null
@@ -2560,8 +2556,8 @@
       ],
       "of": [],
       "unreachable": null,
-      "basis": "喜忌 of a passing period: a decade, year, month or day whose element the chart grows is helping, and any other is heavy. The core's own element helps an Underfueled chart only.",
-      "count_source": "src/components/reading/domainsResolve.js · decadePole:74. helping when the period’s element is one the chart grows, or the core of an Underfueled chart. heavy otherwise. almanacResolve.js domainBoard (line 102) returns the same two. REA_01 does not name it (no match for helping or period side in REA_01_Archetype_System.md): NEW_AXIS, SPECIAL_FAMILY",
+      "basis": "喜忌 of a passing period: heavy when its element is one the chart releases, helping otherwise. Two sides.",
+      "count_source": "src/components/reading/domainsResolve.js · decadePole:74 to 79: heavy for an energy to release and for the core of a chart that is not Underfueled, helping for every other energy, one held even or absent included. components/dashboard/almanac/almanacResolve.js:102 with engine/almanac/index.js:225: helping whenever the sign is zero or above. The two homes disagree on the own element of a Balanced chart (see FOUND_ON_THE_WAY.md). REA_01 does not name it",
       "station_folder": null,
       "status": "live",
       "flags": [
@@ -4753,7 +4749,7 @@
       },
       "used_by": {
         "variables": 0,
-        "as_form": 11,
+        "as_form": 12,
         "part_of": []
       },
       "note": "A form, not an axis (ruling 5)."
@@ -4849,7 +4845,7 @@
       },
       "used_by": {
         "variables": 0,
-        "as_form": 54,
+        "as_form": 58,
         "part_of": []
       },
       "note": "A form, not an axis (ruling 17). The count is 0 here because it differs by variable."
@@ -5509,6 +5505,12 @@
     },
     "ELEMENT_GOD_POLE": {
       "axis": "ELEMENT_GOD_DIRECTION"
+    },
+    "BAND": {
+      "axis": "CONDITION"
+    },
+    "PAIRING_RULE": {
+      "axis": "TG_PAIRING"
     }
   }
 }

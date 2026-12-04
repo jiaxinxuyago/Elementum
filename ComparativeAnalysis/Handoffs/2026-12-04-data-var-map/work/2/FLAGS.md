@@ -2,13 +2,22 @@
 
 Date 2026-12-04. Made by `work/2/merge/write_docs.py` from `work/2/datamap/`. The validator `work/2/validate.py` passes on the map these lists are made from.
 
-The map holds 135 axes, 358 variables, 135 pages and 1,046 fields. 96 axes are new: 10 have content still to write, 72 are written and need only a name and a home, and 14 are parts or sets of outcomes. 217 fields home to a special family.
+The map holds 133 axes, 358 variables, 135 pages and 1,042 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 217 fields home to a special family.
 
 Read in this order: section 1 is the work to plan. Sections 2 and 3 need a name and a home and no writing. Section 4 lists the fields whose home is not a plain archetype family. Section 5 holds the other flags. Section 6 is every judgement call, with the choice not taken.
 
 ## 1. New axes with content still to write
 
 A ruling asks for content keyed by each of these classes and it is not all written. Units missing are counted on the variables that wait. A line written again for each year sign is counted as the need of one sign.
+
+### `GOD_DOMAIN_PERIOD_SIDE` × 60  (also a special family)
+
+- Name: God by part of life, helping or heavy. Kind: compound.
+- Members: GOD_DOMAIN × PERIOD_SIDE
+- Basis: A god's period (a decade, a month, a day) read for one part of life it rules, as a period the chart welcomes or one that weighs on it.
+- Why special: One of its parts is computed for the period (PERIOD_SIDE).
+- Written today: 2 of its 3 variables are whole: `GOD.decade_lines`, `tpl_almanac · GOD · favours`.
+- Missing: `tpl_almanac · GOD · month_line` (planned, CBR-2 A), GOD·DOMAIN·PERIOD_SIDE × 60: 60 of 60 units missing. Fields: almanac.month.lands.domains · Part of life: what the month favours
 
 ### `FAMILY_ENERGY_STATE` × 17  (also a special family)
 
@@ -17,8 +26,8 @@ A ruling asks for content keyed by each of these classes and it is not all writt
 - Basis: A period's energy read by the function it is to the Day Master and by its state. The Day Master's own element takes its own three states, and the other four take the rest.
 - Why special: Keyed by a computed state of a period (ENERGY_STATE).
 - Written today: 10 of its 12 variables are whole: `tpl_almanac · ENERGY · day`, `tpl_almanac · ENERGY · month`, `tpl_almanac · ENERGY · year`, `tpl_chapters · ENERGY · year`, `tpl_year · feel`, `tpl_year · lived.feel`, `tpl_year · lived.makeup`, `tpl_year · lived.mantra` and 2 more.
-- Missing: `tpl_almanac · ENERGY · day_portrait` (planned, UX7 A), FAMILY_ENERGY_STATE × 17: 34 of 34 units missing. Fields: almanac.day.sits.open · Day reading: what leads the day
-- Missing: `tpl_almanac · ENERGY · month_portrait` (planned, UX7 A), FAMILY_ENERGY_STATE × 17: 34 of 34 units missing. Fields: almanac.month.sits.open · Month reading: what leads the month
+- Missing: `tpl_almanac · ENERGY · day_portrait` (planned, UX7 A), FAMILY·ENERGY_STATE × 17: 34 of 34 units missing. Fields: almanac.day.sits.open · Day reading: what leads the day
+- Missing: `tpl_almanac · ENERGY · month_portrait` (planned, UX7 A), FAMILY·ENERGY_STATE × 17: 34 of 34 units missing. Fields: almanac.month.sits.open · Month reading: what leads the month
 
 ### `DAY_MEASURE` × 5  (also a special family)
 
@@ -54,7 +63,7 @@ A ruling asks for content keyed by each of these classes and it is not all writt
 - Basis: The grain of a written line for a function measure: a trait by its band and by whether the energy is one to grow or to release, a style thread by its three stands.
 - Why special: Keyed by a computed outcome (ruling 9).
 - Written today: 0 of its 1 variables are whole.
-- Missing: `MEASURES.function_line` (planned, CBR-1 A), FUNCTION_MEASURE_BAND × 75: 75 of 75 units missing. Fields: reading.energy.fn.measures · Measure: the line for your level (planned)
+- Missing: `MEASURES.function_line` (planned, CBR-1 A), FUNCTION_MEASURE·BAND × 75: 75 of 75 units missing. Fields: reading.energy.fn.measures · Measure: the line for your level (planned)
 
 ### `DAY_MEASURE_BAND` × 15  (also a special family)
 
@@ -63,7 +72,7 @@ A ruling asks for content keyed by each of these classes and it is not all writt
 - Basis: The grain of a written line for a day measure: four level measures by low, middle, high, and the thread by its three stands.
 - Why special: Keyed by a computed outcome of a day (ruling 9).
 - Written today: 0 of its 1 variables are whole.
-- Missing: `MEASURES.day_line` (planned, CBR-1 A), DAY_MEASURE_BAND × 15: 30 of 30 units missing. Fields: almanac.day.cond.measures · Measure: its line (Drive), Measure: its line (Stamina, Intimacy, Instinct vs Intellect)
+- Missing: `MEASURES.day_line` (planned, CBR-1 A), DAY_MEASURE·BAND × 15: 30 of 30 units missing. Fields: almanac.day.cond.measures · Measure: its line (Drive), Measure: its line (Stamina, Intimacy, Instinct vs Intellect)
 
 ### `PAIR_MEASURE_BAND` × 21  (also a special family)
 
@@ -72,7 +81,7 @@ A ruling asks for content keyed by each of these classes and it is not all writt
 - Basis: The grain of a written line for a pair measure: five level measures by low, middle, high, and two threads by their three stands.
 - Why special: Keyed by a computed outcome of two charts (rulings 8 and 9).
 - Written today: 0 of its 1 variables are whole.
-- Missing: `MEASURES.pair_line` (planned, CBR-1 A), PAIR_MEASURE_BAND × 21: 21 of 21 units missing. Fields: compat.meas.measure · Measure: its line
+- Missing: `MEASURES.pair_line` (planned, CBR-1 A), PAIR_MEASURE·BAND × 21: 21 of 21 units missing. Fields: compat.meas.measure · Measure: its line
 
 ### `DOMAIN_MEASURE_BAND` × 9  (also a special family)
 
@@ -81,7 +90,7 @@ A ruling asks for content keyed by each of these classes and it is not all writt
 - Basis: The grain of a written line for a measure of a part of life: three measures by three bands.
 - Why special: Keyed by a computed outcome (ruling 9).
 - Written today: 0 of its 1 variables are whole.
-- Missing: `MEASURES.domain_line` (planned, CBR-1 A), DOMAIN_MEASURE_BAND × 9: 9 of 9 units missing. Fields: guidance.domain.open · Measure line (planned)
+- Missing: `MEASURES.domain_line` (planned, CBR-1 A), DOMAIN_MEASURE·BAND × 9: 9 of 9 units missing. Fields: guidance.domain.open · Measure line (planned)
 
 ### `JIAZI` × 60  (also a special family)
 
@@ -113,80 +122,86 @@ Units to write on chart classes, all planned variables: 328. The year sign class
 
 Each class below has variables keyed by it and nothing waits to be written. The content lives inside a `TEMPLATED` file or in code, or is a mark the engine works out. (S) marks a special family.
 
-| Axis | Count | Kind | Variables | Where the content lives | Pages |
-|---|---|---|---|---|---|
-| `POLARITY` | 2 | primitive | 2 | icon drawn inside a component, code components/dashboard/tabs/ProfileScreen.jsx | 6: revelation.naming, reading.daymaster.edge and more |
-| `BRANCH` | 12 | primitive | 1 | code components/dashboard/ChartResonanceScreen.jsx | 1: profile.hour.result |
-| `POLE` | 3 | primitive | 4 | station TEMPLATED/tpl_year.json, code components/journey/MergedViews.jsx, code components/dashboard/almanac/AlmanacViews.jsx | 9: almanac.year.energy.close, reading.catalogue and more |
-| `DIRECTION` | 2 | primitive | 1 | icon icons/readingIcons.js | 18: reading.catalogue, reading.daymaster.five and more |
-| `VOLUME` | 5 | primitive | 1 | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
-| `GATE` | 4 | primitive | 7 | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json, asset /concept-arts/sections/chapter_{gate}.png and 2 more | 21: almanac.day.sits.open, almanac.year.measures.domain and more |
-| `DOMAIN` | 8 | primitive | 11 | station TEMPLATED/tpl_domains.json, station TEMPLATED/tpl_year.json, code engine/almanac/index.js and 5 more | 21: guidance.domain.how, guidance.domain.open and more |
-| `STAR` | 19 | primitive | 8 | station TEMPLATED/tpl_stars.json, station TEMPLATED/tpl_year.json, code components/reading/depthResolve.js and 1 more | 8: guidance.stars.guests, guidance.stars.years and more |
-| `STAR_KIND` | 2 | primitive | 1 | station TEMPLATED/tpl_stars.json | 1: guidance.stars.guests |
-| `STAR_FAMILY` (S) | 8 | primitive | 1 | asset /concept-arts/sections/star_{family}.png | 2: guidance.hub, guidance.stars.guests |
-| `STRUCTURE` | 11 | primitive | 2 | station TEMPLATED/tpl_depth.json, code engine/depth/chartDepth.js | 4: guidance.blueprint.open, guidance.hub and more |
-| `STRUCTURE_STATUS` | 3 | primitive | 1 | code components/reading/depthResolve.js | 1: guidance.blueprint.structure |
-| `BOND` | 6 | primitive | 2 | code components/reading/depthResolve.js, code components/journey/BlueprintFigures.jsx | 1: guidance.blueprint.pairings |
-| `LIFE_STAGE` | 12 | primitive | 1 | code engine/dayMetrics.js | 2: almanac.day.cond.why.1, almanac.day.cond.why.2 |
-| `HEXAGRAM` (S) | 64 | computed | 4 | station TEMPLATED/tpl_year.json, code engine/almanac/heluo.js | 2: almanac.year.energy.signs, almanac.year.energy.open |
-| `ELEMENT_PAIR_OTHER` | 20 | compound | 1 | station TEMPLATED/tpl_ladder.json | 3: reading.daymaster.five, reading.energy and more |
-| `STEM_ELEMENT` | 50 | compound | 1 | asset /concept-arts/pairs/strip_{py}_{el}.png | 11: revelation.story.energy, reading.daymaster.five and more |
-| `ELEMENT_POLARITY` | 10 | compound | 1 | asset /concept-arts/energy/hero_{el}_{yang|yin}.png | 6: almanac.hub, almanac.month.sits.open and more |
-| `STEM_MONTH` | 120 | compound | 2 | station TEMPLATED/tpl_depth.json, code engine/depth/season.js | 1: guidance.blueprint.season |
-| `GOD_DOMAIN` | 30 | compound | 3 | station TEMPLATED/tpl_depth.json, station TEMPLATED/tpl_year.json | 2: guidance.domain.year, almanac.year.measures.domain |
-| `STAR_GATE` | 68 | compound | 1 | station TEMPLATED/tpl_stars.json | 1: guidance.stars.guests |
-| `GOD_SHOWN` (S) | 30 | compound | 1 | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.season |
-| `GOD_SEEN_KIND` | 20 | compound | 1 | station TEMPLATED/tpl_depth.json | 2: guidance.blueprint.seen, guidance.blueprint.unseen |
-| `DOMAIN_GATE` | 21 | compound | 1 | station TEMPLATED/tpl_domains.json | 1: guidance.domain.seats |
-| `FAMILY_VOLUME` | 25 | compound | 1 | station TEMPLATED/tpl_ladder.json | 2: reading.daymaster.five, reading.energy.own.hold |
-| `FAMILY_LEVEL_BAND` (S) | 15 | compound | 1 | station TEMPLATED/tpl_ladder.json | 2: reading.daymaster.five, reading.energy.own.hold |
-| `FAMILY_POLE` | 15 | compound | 1 | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and more |
-| `FAMILY_BRIDGE` (S) | 10 | compound | 1 | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and more |
-| `FAMILY_DIRECTION` | 10 | compound | 3 | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_chapters.json | 7: almanac.day.sits.open, almanac.month.sits.open and more |
-| `FAMILY_GATE_DIRECTION` | 40 | compound | 1 | station TEMPLATED/tpl_chapters.json | 3: guidance.chapters.board, guidance.chapters.chapter and more |
-| `FAMILY_DOMAIN_DIRECTION` | 80 | compound | 2 | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.decade and more |
-| `CONDITION_FAMILY` | 12 | compound | 1 | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
-| `LEVEL` (S) | 5 | computed | 1 | code components/journey/MetricBars.jsx | 3: reading.energy.fn.measures, almanac.day.cond.measures and more |
-| `THREAD_STAND` (S) | 5 | computed | 1 | code components/dashboard/tabs/CompatB1.jsx | 1: compat.meas.measure |
-| `LIFT` (S) | 5 | computed | 1 | code components/dashboard/almanac/almanacResolve.js | 7: guidance.chapters.chapter, almanac.day and more |
-| `FAMILY_PERIOD_POLE` (S) | 13 | computed | 3 | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json | 6: almanac.day, almanac.day.sits.week and more |
-| `GROUND` (S) | 5 | computed | 1 | station TEMPLATED/tpl_almanac.json | 2: almanac.day.sits.work.energy, almanac.month.sits.work.energy |
-| `GROUND_DIRECTION` (S) | 10 | computed | 1 | station TEMPLATED/tpl_chapters.json | 3: guidance.chapters.board, guidance.chapters.chapter and more |
-| `NEED_STATE` (S) | 7 | computed | 1 | station TEMPLATED/tpl_type.json | 2: reading.catalogue, reading.daymaster.type |
-| `BRIDGE` (S) | 2 | computed | 1 | station TEMPLATED/tpl_ladder.json | 5: revelation.story.rx, reading.daymaster.five and more |
-| `STRENGTH_TEST_OUTCOME` (S) | 4 | computed | 1 | station TEMPLATED/tpl_codex_tests.json | 1: reading.dm.run |
-| `TEST_RESULT` (S) | 3 | computed | 3 | station TEMPLATED/tpl_codex_tests.json | 1: reading.dm.run |
-| `STRUCTURE_RULE` (S) | 9 | computed | 1 | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.structure |
-| `STRUCTURE_STATE` (S) | 87 | computed | 1 | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.structure |
-| `SHOWN` (S) | 3 | computed | 1 | code components/reading/depthResolve.js | 1: guidance.blueprint.season |
-| `BOND_GATE_SET` (S) | 41 | computed | 1 | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.pairings |
-| `YEAR_REACTION` (S) | 14 | computed | 1 | code engine/almanac/yearReactions.js | 1: almanac.year.energy.reactions |
-| `YEAR_REACTION_FAMILY` (S) | 22 | computed | 2 | station TEMPLATED/tpl_year.json | 2: almanac.year.energy.open, almanac.year.energy.reactions |
-| `YEAR_REACTION_FAMILY_STRENGTH` (S) | 42 | computed | 2 | station TEMPLATED/tpl_year.json | 1: almanac.year.energy.reactions |
-| `MEET_KIND` (S) | 4 | computed | 4 | station TEMPLATED/tpl_year.json | 2: almanac.year.zodiac.meetings, almanac.year.zodiac.open |
-| `TURN_KIND_POLE` (S) | 9 | computed | 2 | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.turns |
-| `DOMAIN_STATE` (S) | 4 | computed | 1 | code components/dashboard/almanac/AlmanacViews.jsx | 8: guidance.domain.open, almanac.day.sits.lands and more |
-| `EVENT_KIND` (S) | 6 | computed | 2 | code components/reading/chaptersResolve.js, code engine/almanac/index.js | 5: guidance.chapters.decade, guidance.chapters.years and more |
-| `EVENT_KIND_GATE` (S) | 24 | computed | 6 | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_chapters.json, station TEMPLATED/tpl_depth.json and 1 more | 10: almanac.day.cond.measures, almanac.day.sits.lands and more |
-| `LANDING` (S) | 25 | computed | 2 | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.animal |
-| `LEAD_KIND` (S) | 12 | computed | 1 | code engine/almanac/index.js | 2: almanac.day.sits.work.land, almanac.month.sits.work.land |
-| `PILLAR_ECHO` (S) | 2 | computed | 1 | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
-| `PERIOD_LEAD` (S) | 37 | computed | 1 | station TEMPLATED/tpl_almanac.json | 5: almanac.day, almanac.day.sits.week and more |
-| `MARK` (S) | 5 | computed | 2 | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
-| `STAR_DAY` (S) | 8 | computed | 1 | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
-| `DAY_SIGN` (S) | 8 | computed | 1 | icon icons/readingIcons.js | 4: almanac.day.sits.week, almanac.day.sits.work.land and more |
-| `TIE` (S) | 7 | pair | 1 | code engine/compatMetrics.js | 3: almanac.day.cond.why.1, almanac.day.cond.why.2 and more |
-| `ANIMAL` (S) | 12 | calendar | 1 | code engine/almanac/yearSign.js | 1: almanac.year |
-| `PERIOD` (S) | 3 | calendar | 2 | code engine/almanac/index.js, code engine/functionMetrics.js | 7: almanac.day.sits.work.energy, almanac.month.sits.work.energy and more |
-| `TIME_SPAN` (S) | 5 | calendar | 1 | code engine/almanac/index.js | 13: guidance.chapters.board, guidance.chapters.chapter and more |
-| `LUNAR_SIDE` (S) | 2 | calendar | 2 | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.open |
-| `ELEMENT_PAIR_UNORDERED` (S) | 15 | pair | 1 | station TEMPLATED/tpl_compat.json | 7: compat.door, compat.fit.open and more |
-| `PAIR_RELATION` (S) | 5 | pair | 2 | station TEMPLATED/tpl_compat.json, code components/dashboard/tabs/CompatB1.jsx | 3: compat.fit.reading, compat.fit.open and more |
-| `COMPAT_ART` (S) | 11 | pair | 1 | asset /concept-arts/sections/compat_{a}_{b}.png | 4: compat.fit.open, compat.fit.reading and more |
-| `CHART` | 1 | primitive | 7 | code engine/energyRoles.js, code engine/calculator.js, code engine/depth/stars.js and 4 more | 14: revelation.story.cond, reading.dm.run and more |
-| `PAIR` (S) | 1 | pair | 2 | code engine/compatMetrics.js, code engine/compatibility.js | 3: compat.door, compat.reveal and more |
-| `CODEX_ENTRY` (S) | 8 | primitive | 3 | code components/dashboard/CodexScreen.jsx, code components/dashboard/almanac/AlmanacViews.jsx | 4: codex.entry, codex.hub and more |
+Five compounds are new by ruling 55: their content is written and drawn, and it sits today inside the folder of a coarser class, so none has a home of its own. `ELEMENT_GOD_DIRECTION` × 100 is held in the folder `ELEMENT_GOD`. `ELEMENT_PAIR_CARRY_STATE` × 115 is held in the folder `ELEMENT_PAIR`. `GOD_DOMAIN_PERIOD_SIDE` × 60 is held in the folder `GOD` (it is in section 1, since a planned line is keyed by it). `GOD_POSITION_DOMAIN` × 160 is held in the folder `POSITION`. `TG_PAIRING_DOMAIN` × 18 is held in the folder `TG_PATTERN`.
+
+| Axis | Count | Kind | Variables | Folder that holds it today | Where the content lives | Pages |
+|---|---|---|---|---|---|---|
+| `POLARITY` | 2 | primitive | 2 | none | icon drawn inside a component, code components/dashboard/tabs/ProfileScreen.jsx | 6: revelation.naming, reading.daymaster.edge and more |
+| `BRANCH` | 12 | primitive | 1 | none | code components/dashboard/ChartResonanceScreen.jsx | 1: profile.hour.result |
+| `POLE` | 3 | primitive | 4 | none | station TEMPLATED/tpl_year.json, code components/journey/MergedViews.jsx, code components/dashboard/almanac/AlmanacViews.jsx | 9: almanac.year.energy.close, reading.catalogue and more |
+| `DIRECTION` | 2 | primitive | 1 | none | icon icons/readingIcons.js | 18: reading.catalogue, reading.daymaster.five and more |
+| `VOLUME` | 5 | primitive | 1 | none | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
+| `GATE` | 4 | primitive | 7 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json, asset /concept-arts/sections/chapter_{gate}.png and 2 more | 21: almanac.day.sits.open, almanac.year.measures.domain and more |
+| `DOMAIN` | 8 | primitive | 11 | none | station TEMPLATED/tpl_domains.json, station TEMPLATED/tpl_year.json, code engine/almanac/index.js and 5 more | 21: guidance.domain.how, guidance.domain.open and more |
+| `STAR` | 19 | primitive | 8 | none | station TEMPLATED/tpl_stars.json, station TEMPLATED/tpl_year.json, code components/reading/depthResolve.js and 1 more | 8: guidance.stars.guests, guidance.stars.years and more |
+| `STAR_KIND` | 2 | primitive | 1 | none | station TEMPLATED/tpl_stars.json | 1: guidance.stars.guests |
+| `STAR_FAMILY` (S) | 8 | primitive | 1 | none | asset /concept-arts/sections/star_{family}.png | 2: guidance.hub, guidance.stars.guests |
+| `STRUCTURE` | 11 | primitive | 2 | none | station TEMPLATED/tpl_depth.json, code engine/depth/chartDepth.js | 4: guidance.blueprint.open, guidance.hub and more |
+| `STRUCTURE_STATUS` | 3 | primitive | 1 | none | code components/reading/depthResolve.js | 1: guidance.blueprint.structure |
+| `BOND` | 6 | primitive | 2 | none | code components/reading/depthResolve.js, code components/journey/BlueprintFigures.jsx | 1: guidance.blueprint.pairings |
+| `LIFE_STAGE` | 12 | primitive | 1 | none | code engine/dayMetrics.js | 2: almanac.day.cond.why.1, almanac.day.cond.why.2 |
+| `HEXAGRAM` (S) | 64 | computed | 4 | none | station TEMPLATED/tpl_year.json, code engine/almanac/heluo.js | 2: almanac.year.energy.signs, almanac.year.energy.open |
+| `ELEMENT_PAIR_OTHER` | 20 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 3: reading.daymaster.five, reading.energy and more |
+| `ELEMENT_GOD_DIRECTION` | 100 | compound | 2 | ELEMENT_GOD | station ELEMENT_GOD/*.json | 4: revelation.story.energy, reading.energy and more |
+| `ELEMENT_PAIR_CARRY_STATE` (S) | 115 | compound | 2 | ELEMENT_PAIR | station ELEMENT_PAIR/*.json | 1: reading.energy.fn.remedy |
+| `STEM_ELEMENT` | 50 | compound | 1 | none | asset /concept-arts/pairs/strip_{py}_{el}.png | 11: revelation.story.energy, reading.daymaster.five and more |
+| `ELEMENT_POLARITY` | 10 | compound | 1 | none | asset /concept-arts/energy/hero_{el}_{yang|yin}.png | 6: almanac.hub, almanac.month.sits.open and more |
+| `STEM_MONTH` | 120 | compound | 2 | none | station TEMPLATED/tpl_depth.json, code engine/depth/season.js | 1: guidance.blueprint.season |
+| `GOD_DOMAIN` | 30 | compound | 3 | none | station TEMPLATED/tpl_depth.json, station TEMPLATED/tpl_year.json | 2: guidance.domain.year, almanac.year.measures.domain |
+| `GOD_POSITION_DOMAIN` | 160 | compound | 1 | POSITION | station POSITION/*.json | 4: guidance.domain.how, guidance.domain.open and more |
+| `TG_PAIRING_DOMAIN` | 18 | compound | 1 | TG_PATTERN | station TG_PATTERN/*.json | 1: guidance.domain.how |
+| `STAR_GATE` | 68 | compound | 1 | none | station TEMPLATED/tpl_stars.json | 1: guidance.stars.guests |
+| `GOD_SHOWN` (S) | 30 | compound | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.season |
+| `GOD_SEEN_KIND` | 20 | compound | 1 | none | station TEMPLATED/tpl_depth.json | 2: guidance.blueprint.seen, guidance.blueprint.unseen |
+| `DOMAIN_GATE` | 21 | compound | 1 | none | station TEMPLATED/tpl_domains.json | 1: guidance.domain.seats |
+| `FAMILY_VOLUME` | 25 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 2: reading.daymaster.five, reading.energy.own.hold |
+| `FAMILY_LEVEL_BAND` (S) | 15 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 2: reading.daymaster.five, reading.energy.own.hold |
+| `FAMILY_POLE` | 15 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and more |
+| `FAMILY_BRIDGE` (S) | 10 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and more |
+| `FAMILY_DIRECTION` | 10 | compound | 3 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_chapters.json | 7: almanac.day.sits.open, almanac.month.sits.open and more |
+| `FAMILY_GATE_DIRECTION` | 40 | compound | 1 | none | station TEMPLATED/tpl_chapters.json | 3: guidance.chapters.board, guidance.chapters.chapter and more |
+| `FAMILY_DOMAIN_DIRECTION` | 80 | compound | 2 | none | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.decade and more |
+| `CONDITION_FAMILY` | 12 | compound | 1 | none | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
+| `LEVEL` (S) | 5 | computed | 1 | none | code components/journey/MetricBars.jsx | 3: reading.energy.fn.measures, almanac.day.cond.measures and more |
+| `THREAD_STAND` (S) | 5 | computed | 1 | none | code components/dashboard/tabs/CompatB1.jsx | 1: compat.meas.measure |
+| `LIFT` (S) | 5 | computed | 1 | none | code components/dashboard/almanac/almanacResolve.js | 7: guidance.chapters.chapter, almanac.day and more |
+| `FAMILY_PERIOD_POLE` (S) | 13 | computed | 3 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json | 6: almanac.day, almanac.day.sits.week and more |
+| `GROUND` (S) | 5 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day.sits.work.energy, almanac.month.sits.work.energy |
+| `GROUND_DIRECTION` (S) | 10 | computed | 1 | none | station TEMPLATED/tpl_chapters.json | 3: guidance.chapters.board, guidance.chapters.chapter and more |
+| `NEED_STATE` (S) | 7 | computed | 1 | none | station TEMPLATED/tpl_type.json | 2: reading.catalogue, reading.daymaster.type |
+| `BRIDGE` (S) | 2 | computed | 1 | none | station TEMPLATED/tpl_ladder.json | 5: revelation.story.rx, reading.daymaster.five and more |
+| `STRENGTH_TEST_OUTCOME` (S) | 4 | computed | 1 | none | station TEMPLATED/tpl_codex_tests.json | 1: reading.dm.run |
+| `TEST_RESULT` (S) | 3 | computed | 3 | none | station TEMPLATED/tpl_codex_tests.json | 1: reading.dm.run |
+| `STRUCTURE_RULE` (S) | 9 | computed | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.structure |
+| `STRUCTURE_STATE` (S) | 87 | computed | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.structure |
+| `SHOWN` (S) | 3 | computed | 1 | none | code components/reading/depthResolve.js | 1: guidance.blueprint.season |
+| `BOND_GATE_SET` (S) | 41 | computed | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.pairings |
+| `YEAR_REACTION` (S) | 14 | computed | 1 | none | code engine/almanac/yearReactions.js | 1: almanac.year.energy.reactions |
+| `YEAR_REACTION_FAMILY` (S) | 22 | computed | 2 | none | station TEMPLATED/tpl_year.json | 2: almanac.year.energy.open, almanac.year.energy.reactions |
+| `YEAR_REACTION_FAMILY_STRENGTH` (S) | 42 | computed | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.energy.reactions |
+| `MEET_KIND` (S) | 4 | computed | 4 | none | station TEMPLATED/tpl_year.json | 2: almanac.year.zodiac.meetings, almanac.year.zodiac.open |
+| `TURN_KIND_POLE` (S) | 9 | computed | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.turns |
+| `DOMAIN_STATE` (S) | 4 | computed | 1 | none | code components/dashboard/almanac/AlmanacViews.jsx | 8: guidance.domain.open, almanac.day.sits.lands and more |
+| `EVENT_KIND` (S) | 6 | computed | 2 | none | code components/reading/chaptersResolve.js, code engine/almanac/index.js | 5: guidance.chapters.decade, guidance.chapters.years and more |
+| `EVENT_KIND_GATE` (S) | 24 | computed | 6 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_chapters.json, station TEMPLATED/tpl_depth.json and 1 more | 10: almanac.day.cond.measures, almanac.day.sits.lands and more |
+| `LANDING` (S) | 25 | computed | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.animal |
+| `LEAD_KIND` (S) | 12 | computed | 1 | none | code engine/almanac/index.js | 2: almanac.day.sits.work.land, almanac.month.sits.work.land |
+| `PILLAR_ECHO` (S) | 2 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
+| `PERIOD_LEAD` (S) | 37 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 5: almanac.day, almanac.day.sits.week and more |
+| `MARK` (S) | 5 | computed | 2 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
+| `STAR_DAY` (S) | 8 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
+| `DAY_SIGN` (S) | 8 | computed | 1 | none | icon icons/readingIcons.js | 4: almanac.day.sits.week, almanac.day.sits.work.land and more |
+| `TIE` (S) | 7 | pair | 1 | none | code engine/compatMetrics.js | 3: almanac.day.cond.why.1, almanac.day.cond.why.2 and more |
+| `ANIMAL` (S) | 12 | calendar | 1 | none | code engine/almanac/yearSign.js | 1: almanac.year |
+| `PERIOD` (S) | 3 | calendar | 2 | none | code engine/almanac/index.js, code engine/functionMetrics.js | 7: almanac.day.sits.work.energy, almanac.month.sits.work.energy and more |
+| `TIME_SPAN` (S) | 5 | calendar | 1 | none | code engine/almanac/index.js | 13: guidance.chapters.board, guidance.chapters.chapter and more |
+| `LUNAR_SIDE` (S) | 2 | calendar | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.open |
+| `ELEMENT_PAIR_UNORDERED` (S) | 15 | pair | 1 | none | station TEMPLATED/tpl_compat.json | 7: compat.door, compat.fit.open and more |
+| `PAIR_RELATION` (S) | 5 | pair | 2 | none | station TEMPLATED/tpl_compat.json, code components/dashboard/tabs/CompatB1.jsx | 3: compat.fit.reading, compat.fit.open and more |
+| `COMPAT_ART` (S) | 11 | pair | 1 | none | asset /concept-arts/sections/compat_{a}_{b}.png | 4: compat.fit.open, compat.fit.reading and more |
+| `CHART` | 1 | primitive | 7 | none | code engine/energyRoles.js, code engine/calculator.js, code engine/depth/stars.js and 4 more | 14: revelation.story.cond, reading.dm.run and more |
+| `PAIR` (S) | 1 | pair | 2 | none | code engine/compatMetrics.js, code engine/compatibility.js | 3: compat.door, compat.reveal and more |
+| `CODEX_ENTRY` (S) | 8 | primitive | 3 | none | code components/dashboard/CodexScreen.jsx, code components/dashboard/almanac/AlmanacViews.jsx | 4: codex.entry, codex.hub and more |
 
 ## 3. Parts and sets
 
@@ -278,7 +293,7 @@ No variable is keyed by these alone. Each is a part of a compound or a set of ou
 
 ### AXIS_CHANGED
 
-An axis whose count or name in the older map (REA_01, REA_03, the contract file) differs from what the code does.
+An axis whose count or name in the older map (REA_01, REA_03, the contract file) differs from what the code does. The flag sits on the axis and on its variables. Fields do not carry it.
 
 - `FAMILY` × 5 (live): REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions. Variables: 14.
 - `CONDITION` × 3 (live): REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2). Variables: 10.
@@ -303,8 +318,8 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 
 | Variable | Axis × count | Units | Status | Code home | Pages |
 |---|---|---|---|---|---|
-| `POSITION.term` | GOD_POSITION × 70 | 70 | live | content/positions.js | 4 |
-| `POSITION.term_zh` | GOD_POSITION × 70 | 70 | live | content/positions.js | 1 |
+| `POSITION.term` | GOD·POSITION × 70 | 70 | live | content/positions.js | 4 |
+| `POSITION.term_zh` | GOD·POSITION × 70 | 70 | live | content/positions.js | 1 |
 | `POSITION.slot_zh` | POSITION × 7 | 7 | live | content/positions.js | 1 |
 | `code.journeyData.REL_HEAD_FALLBACK` | FAMILY × 5 | 5 | dormant | components/journey/journeyData.js | 0 |
 | `tpl_hour_chip · pattern` | TEMPLATED × 1 | 1 | live | components/reading/ReadingPillarChartCard.jsx | 1 |
@@ -330,7 +345,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.archetypeSource.STEM_CARD_DATA.elementIntro` | STEM × 10 | 20 | live | content/archetypeSource.js | 1 |
 | `code.k2.K2_FUNCTIONS` | FAMILY × 5 | 5 | live | content/k2.js (and 1 more) | 29 |
 | `code.MergedViews.pillOf` | POLE × 3 | 3 | live | components/journey/MergedViews.jsx (and 2 more) | 6 |
-| `code.journeyData.EL_HZ` | ELEMENT × 5 | 5 | live | components/journey/journeyData.js | 2 |
+| `code.journeyData.EL_HZ` | ELEMENT × 5 | 5 | live | components/journey/journeyData.js (and 2 more) | 2 |
 | `code.RunSequence.body_mind_line` | TEMPLATED × 1 | 1 | live | components/journey/RunSequence.jsx | 1 |
 | `code.DomainsViews.claim` | TEMPLATED × 1 | 1 | live | components/journey/DomainsViews.jsx (and 3 more) | 2 |
 | `code.EnergyJourney.RelationMark` | FAMILY × 5 | 5 | live | components/journey/EnergyJourney.jsx | 3 |
@@ -362,14 +377,14 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.depthResolve.star_where` | TEMPLATED × 1 | 2 | live | components/reading/depthResolve.js | 1 |
 | `code.DepthViews.stars_years_lock` | TEMPLATED × 1 | 1 | live | components/journey/DepthViews.jsx | 1 |
 | `code.dailyGuidance.ELEMENT_HOURS` | ELEMENT × 5 | 30 | live | content/dailyGuidance.js | 1 |
-| `code.CodexScreen.ref` | CODEX_ENTRY × 8 | 7 | live | components/dashboard/CodexScreen.jsx | 2 |
+| `code.CodexScreen.ref` | CODEX_ENTRY × 8 (7 to write) | 7 | live | components/dashboard/CodexScreen.jsx | 2 |
 | `code.depthResolve.FAMILY_NOUN` | FAMILY × 5 | 5 | live | components/reading/depthResolve.js | 1 |
 | `code.depthResolve.shareWords` | TEMPLATED × 1 | 4 | live | components/reading/depthResolve.js | 1 |
 | `code.depthResolve.WHEN` | TEMPLATED × 1 | 7 | live | components/reading/depthResolve.js | 1 |
 | `code.dayMetrics.labels` | DAY_MEASURE × 5 | 7 | live | engine/dayMetrics.js | 3 |
 | `code.compatMetrics.labels` | PAIR_MEASURE × 7 | 9 | live | engine/compatMetrics.js | 3 |
-| `code.almanac.RARITY` | LEAD_KIND × 12 | 27 | live | engine/almanac/index.js | 2 |
-| `code.AlmanacViews.CODEX_NOTE` | CODEX_ENTRY × 8 | 4 | live | components/dashboard/almanac/AlmanacViews.jsx | 2 |
+| `code.almanac.RARITY` | LEAD_KIND × 12 (11 to write) | 27 | live | engine/almanac/index.js | 2 |
+| `code.AlmanacViews.CODEX_NOTE` | CODEX_ENTRY × 8 (4 to write) | 4 | live | components/dashboard/almanac/AlmanacViews.jsx | 2 |
 | `code.CompatB1.TIE` | PAIR_RELATION × 5 | 10 | live | components/dashboard/tabs/CompatB1.jsx | 2 |
 | `code.AlmanacDayB1.condition_head` | TEMPLATED × 1 | 2 | live | components/dashboard/almanac/AlmanacDayB1.jsx | 2 |
 | `code.CompatB1.measuresHead` | TEMPLATED × 1 | 6 | live | components/dashboard/tabs/CompatB1.jsx | 2 |
@@ -381,7 +396,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.AlmanacDayB1.void_line` | TEMPLATED × 1 | 1 | live | components/dashboard/almanac/AlmanacDayB1.jsx | 1 |
 | `code.yearSign.YEAR_ANIMAL` | ANIMAL × 12 | 12 | live | engine/almanac/yearSign.js (and 1 more) | 1 |
 | `code.AlmanacViews.CUE` | DOMAIN_STATE × 4 | 4 | live | components/dashboard/almanac/AlmanacViews.jsx (and 1 more) | 8 |
-| `code.yearReactions.REACTION_ID` | YEAR_REACTION × 14 | 13 | live | engine/almanac/yearReactions.js | 1 |
+| `code.yearReactions.REACTION_ID` | YEAR_REACTION × 14 (13 to write) | 13 | live | engine/almanac/yearReactions.js | 1 |
 | `code.almanac.BOND_KIND` | EVENT_KIND × 6 | 8 | live | engine/almanac/index.js | 1 |
 | `code.heluo.GRID` | HEXAGRAM × 64 | 64 | live | engine/almanac/heluo.js | 1 |
 | `code.almanacResolve.ahead` | TEMPLATED × 1 | 3 | live | components/dashboard/almanac/almanacResolve.js | 1 |
@@ -399,9 +414,42 @@ No axis carries it: every count of an axis is proven from the code or by a run o
 - `code.dayMetrics.facts`: The 142 sentences are the audit's count, not recounted.
 - `code.compatMetrics.facts`: The 53 sentences are the audit's count, not recounted.
 
+### Written for fewer members than the axis holds (to_write)
+
+26 variables are read for fewer members than their axis holds, and nothing else is keyed by the rest (ruling 57). The count stays the count of the axis, and every display adds the number to write. This is not a flag and not a gap: the units of each are right.
+
+| Variable | Shown as | Units | Members left out |
+|---|---|---|---|
+| `ELEMENT_PAIR.carry_yin` | ELEMENT·PAIR·CARRY_STATE × 115 (8 to write) | 16 | A sparse override (ruling 4): 8 cells can be read, written only where the yin Day Master reads differently. |
+| `ELEMENT_PAIR.mechanism_yin` | ELEMENT·PAIR × 25 (19 to write) | 46 | A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently. |
+| `tpl_almanac · STAR · day` | STAR_DAY × 8 (5 to write) | 5 | Left out: 空亡 (it reads the Void line, tpl_almanac · TEMPLATED · land.void), and 文昌 and 红鸾, which score under the lead line and never lead a day. |
+| `tpl_almanac · TEMPLATED · head.lead` | PERIOD_LEAD × 37 (36 to write) | 36 | Left out: quiet. A quiet period has no second half. |
+| `tpl_almanac · TEMPLATED · mark` | MARK × 5 (4 to write) | 4 | Left out: decade. A new decade falls on the birthday and the birthday mark leads. |
+| `tpl_chapters · ENERGY · favours` | FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | 70 | Left out: the ten Love cells. No god rules Love and a decade has no gate. |
+| `tpl_codex_tests · root` | TEST_RESULT × 3 (2 to write) | 2 | Left out: pass_same. The root test is passed or failed. |
+| `tpl_codex_tests · allies` | TEST_RESULT × 3 (2 to write) | 2 | Left out: pass_same. The allies test is passed or failed. |
+| `tpl_depth · TEMPLATED · rescue` | FAMILY × 5 (4 to write) | 12 | Left out: Body. Four functions can protect a structure (officer, output, seal, wealth). |
+| `tpl_domains · domain_unruled` | DOMAIN × 8 (5 to write) | 5 | Left out: Career, Family and Love, which always have a seat. |
+| `tpl_domains · domain_unruled_headline` | DOMAIN × 8 (5 to write) | 5 | Left out: Career, Family and Love, which always have a seat. |
+| `tpl_domains · domain_waiting` | DOMAIN × 8 (7 to write) | 7 | Left out: one part of life. Seven are written. |
+| `tpl_domains · domain_waiting_headline` | DOMAIN × 8 (7 to write) | 7 | Left out: one part of life. Seven are written. |
+| `tpl_stars · STAR · arriving` | STAR × 19 (18 to write) | 54 | Left out: 魁罡, which is read from the day pillar and never arrives. |
+| `tpl_year · animal` | LANDING × 25 (21 to write), each year sign | 25 | The reach of one sign: 21 of the 25 landings for 丙午 and for 丁未. A repeat never leads a year. The reach differs by sign, 13 to 21. |
+| `tpl_year · lived.animal` | LANDING × 25 (13 to write), each year sign | 25 | The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. |
+| `tpl_year · lived.star` | STAR × 19 (18 to write) | 18 | Left out: 魁罡, which never arrives with a year. |
+| `tpl_year · lived.title.react` | YEAR_REACTION·FAMILY × 22 (11 to write) | 11 | A sparse override: 11 titles have a lived form of their own. The other 11 share the title of the year in progress. |
+| `tpl_year · lived.title.star` | STAR × 19 (8 to write) | 8 | A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress. |
+| `tpl_year · star` | STAR × 19 (18 to write) | 18 | Left out: 魁罡, which never arrives with a year. |
+| `tpl_year · title.domain` | DOMAIN × 8 (7 to write) | 7 | Left out: Love. No god rules it. |
+| `tpl_year · title.star` | STAR × 19 (18 to write) | 18 | Left out: 魁罡, which never arrives with a year. |
+| `code.CodexScreen.ref` | CODEX_ENTRY × 8 (7 to write) | 7 | Left out: the Void entry, which has no line. |
+| `code.almanac.RARITY` | LEAD_KIND × 12 (11 to write) | 27 | Left out: quiet. A quiet period has no phrase. |
+| `code.AlmanacViews.CODEX_NOTE` | CODEX_ENTRY × 8 (4 to write) | 4 | Left out: four entries no Almanac page names. Four are named here. |
+| `code.yearReactions.REACTION_ID` | YEAR_REACTION × 14 (13 to write) | 13 | Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name. |
+
 ## 6. Judgement calls
 
-45 choices between two reasonable homes. Each row gives the choice the map holds, the choice not taken, and the reason.
+49 choices between two reasonable homes. Each row gives the choice the map holds, the choice not taken, and the reason.
 
 1. **The Free portrait of a day and of a month (UX7 A).** Taken: FAMILY·ENERGY_STATE × 17 with two paragraphs, 34 units each, after the year's Free portrait. Not taken: another grain, for the owner to name. Reason: The owner ruling gives no axis. This is the director's proposal (ruling 30) and nothing is written until the owner confirms it. (base, ruling 30)
 2. **A line written again for each year sign.** Taken: the axis is the chart class and the variable carries per JIAZI (FAMILY·ENERGY_STATE × 17, each year sign). Not taken: a compound with the year sign (JIAZI·FAMILY·ENERGY_STATE × 1,020). Reason: A year sign is the calendar, not a chart archetype. One sign is due a year, so the count to plan is the need of one sign. (base, ruling 26)
@@ -436,7 +484,7 @@ No axis carries it: every count of an axis is proven from the code or by a run o
 31. **The meetings of a year.** Taken: a page template of its own, almanac.year.zodiac.meetings, read from code. Not taken: two fields on the stars page. Reason: It has its own part of the reader (ruling 34). (2P4, ruling 34)
 32. **A unit family with two key shapes.** Taken: two variables. Seven families are split: head, land, rule, bond, star_void, hex and the year sign figure. Not taken: one variable with the shapes in its notes. Reason: One variable, one axis (ruling 44). The lines for a Void day, a quiet period, an even energy, no hard bond, the reader's own Empty Seat and no birth hour sit on TEMPLATED × 1, as lines written once. (merge, ruling 44)
 33. **The lines for a Void day and a quiet period.** Taken: two variables on TEMPLATED × 1. Not taken: one variable on a set of two. Reason: Each is one line written once. The ruling names a set only for the two pillar days. (merge)
-34. **The star day line (tpl_almanac · STAR · day).** Taken: STAR_DAY × 8 with 5 units. Not taken: a new set of the five stars that can lead a day. Reason: Two of the three missing stars read nothing at all and only one reads another variable, so the case is not the one ruling 45 names. (merge)
+34. **The star day line (tpl_almanac · STAR · day).** Taken: STAR_DAY × 8 with to_write 5 and the three left out named. Not taken: a new set of the five stars that can lead a day. Reason: Ruling 57: the count stays the axis count and the display adds (5 to write). 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line and never lead a day. (merge, ruling 57)
 35. **The advice line of a period.** Taken: FAMILY·DIRECTION × 10, and one line for an even energy apart. Not taken: FAMILY·PERIOD_POLE × 13 with 11 units. Reason: Ten lines are written by function and side, and one line serves every even energy (rulings 44 and 45). (merge)
 36. **The grow and release arrows.** Taken: DIRECTION × 2. Not taken: POLE × 3 with 2 units. Reason: An energy held even draws no arrow (rulings 28 and 45). (merge)
 37. **CONDITION.run_line, which no field draws.** Taken: dormant. Not taken: the obsolete list, written with no page. Reason: Its only reader is the older first reading, which the code keeps as the fallback of the ladder reading and which cannot mount today (ruling 51). The owner may prefer to retire it with the older reading. (merge)
@@ -448,6 +496,10 @@ No axis carries it: every count of an axis is proven from the code or by a run o
 43. **The landing clause of a period.** Taken: a sentence frame on TEMPLATED × 1 with the six verbs as code.chaptersResolve.LAND_VERB. Not taken: one variable on EVENT_KIND × 6. Reason: The six verbs are one set of words typed twice (ruling 48). (merge)
 44. **CHART and PAIR as new axes.** Taken: flagged NEW_AXIS in the tier to_home. Not taken: not flagged, as TEMPLATED. Reason: Neither has a folder or a name in REA_01. Nothing is written for either: every variable on them is a metric. (merge)
 45. **Units of a derived fact.** Taken: 0. Not taken: the count of the set it ranges over. Reason: It is worked out and never written. (merge)
+46. **The alternates of MEASURES.day_line.** Taken: DAY_MEASURE_BAND × 15 with 2 alternates, 30 units. Not taken: 15 units, one line a band. Reason: Ruling 9 does not ask for alternates. The total of CBR-1 A (150 units) only holds with them, and a daily reader should not meet the same line each day. (base, QA N11)
+47. **GOD_DOMAIN_PERIOD_SIDE among the five compounds of ruling 55.** Taken: NEW_AXIS in the tier to_write. Not taken: to_home, as ruling 55 says of all five. Reason: The rule of ruling 29 gives to_write: the month's fuller parts-of-life line (CBR-2 A, 60 units) is planned on this class and not written. The other four are to_home. (merge)
+48. **FUNCTION_MEASURE.** Taken: not a new axis: the folder FUNCTION_METRICS is its home. Not taken: NEW_AXIS, as the five compounds. Reason: The folder holds the fifteen measures under another name. Ruling 55 names five compounds and not this one. (QA S3, merge)
+49. **A sparse override and to_write.** Taken: to_write is the number of cells written today (carry_yin 8, mechanism_yin 19, the lived titles 11 and 8). Not taken: no to_write, since any cell may gain an override. Reason: The count shown should not read as 115 or 25 lines to write. An override is written only where the reading differs (ruling 4). (merge, ruling 57)
 
 ## Appendix: the fields of each special family, page by page
 

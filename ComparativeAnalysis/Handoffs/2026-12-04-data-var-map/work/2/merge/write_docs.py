@@ -57,18 +57,20 @@ for a in tw:
             miss = f"{v['written']} of {v['units']} written. One {'sign' if v['axis'] == 'JIAZI' else 'entry'} is due a year"
         else: miss = f"{v['units'] - v['written']} of {v['units']} units missing"
         fl = by_page(fields_of[v['id']]); fs = '. Fields: ' + ' / '.join(f"{pg} · {', '.join(fd)}" for pg, fd in fl.items()) if fl else '. No field yet: ' + (v.get('notes') or '')[-120:].strip()
-        L.append(f"- Missing: {tick(v['id'])} ({v['status']}, {v.get('ruling', 'no ruling code')}), {v['axis']} × {v['count']}: {miss}{fs}")
+        L.append(f"- Missing: {tick(v['id'])} ({v['status']}, {v.get('ruling', 'no ruling code')}), {v['shown_as']}: {miss}{fs}")
     if a['id'] == 'JIAZI':
         per = [v for v in V if v.get('per') == 'JIAZI']
         L.append(f"- Written again each year sign: {len(per)} variables, {sum(v['units'] for v in per if 'lived.' not in v['id'])} units for a sign in progress and {sum(v['units'] for v in per if 'lived.' in v['id'])} for its lived form. Signs written today: {', '.join(per[0].get('per_signs_written', []))} for the year in progress or ahead. Due next: {per[0].get('per_due_next')}")
     L.append('')
 total_missing = sum(v['units'] - v['written'] for v in V if v['status'] in ('planned', 'partial') and not v.get('per') and v['axis'] not in ('JIAZI', 'WORLD_YEAR'))
 L += [f"Units to write on chart classes, all planned variables: {n(total_missing)}. The year sign classes add the need of one sign a year (see `SUMMARY.md`).", '']
-L += ['## 2. New axes that are written and need only a name and a home', '', 'Each class below has variables keyed by it and nothing waits to be written. The content lives inside a `TEMPLATED` file or in code, or is a mark the engine works out. (S) marks a special family.', '',
-      '| Axis | Count | Kind | Variables | Where the content lives | Pages |', '|---|---|---|---|---|---|']
+L += ['## 2. New axes that are written and need only a name and a home', '', 'Each class below has variables keyed by it and nothing waits to be written. The content lives inside a `TEMPLATED` file or in code, or is a mark the engine works out. (S) marks a special family.', '']
+r55 = [AX[i] for i in D['axis_new_by_ruling_55']['ids']]
+L += ['Five compounds are new by ruling 55: their content is written and drawn, and it sits today inside the folder of a coarser class, so none has a home of its own. ' + ' '.join(f"{tick(a['id'])} × {a['count']} is held in the folder `{a['station_folder']}`{' (it is in section 1, since a planned line is keyed by it)' if a['new_axis_tier'] == 'to_write' else ''}." for a in r55), '',
+      '| Axis | Count | Kind | Variables | Folder that holds it today | Where the content lives | Pages |', '|---|---|---|---|---|---|---|']
 for a in th:
     vs = keyed[a['id']]; ps = pages_of(vs)
-    L.append(f"| {tick(a['id'])}{' (S)' if 'SPECIAL_FAMILY' in a['flags'] else ''} | {a['count']} | {a['kind']} | {len(vs)} | {where(vs)} | {len(ps)}{': ' + ', '.join(ps[:2]) + (' and more' if len(ps) > 2 else '') if ps else ''} |")
+    L.append(f"| {tick(a['id'])}{' (S)' if 'SPECIAL_FAMILY' in a['flags'] else ''} | {a['count']} | {a['kind']} | {len(vs)} | {a.get('station_folder') or 'none'} | {where(vs)} | {len(ps)}{': ' + ', '.join(ps[:2]) + (' and more' if len(ps) > 2 else '') if ps else ''} |")
 L += ['', '## 3. Parts and sets', '', 'No variable is keyed by these alone. Each is a part of a compound or a set of outcomes a metric shows. They need a name in the axis catalogue and nothing else.', '']
 for a in po:
     L.append(f"- {tick(a['id'])} × {a['count']}{' (S)' if 'SPECIAL_FAMILY' in a['flags'] else ''}: {a['name']}. " + (('Part of ' + ', '.join(a['used_by']['part_of'][:5]) + '.') if a['used_by']['part_of'] else 'A set of outcomes.'))
@@ -93,7 +95,7 @@ for kind_, title in (('calendar', 'Keyed by the calendar'), ('pair', 'Keyed by t
         APP += [f"### {tick(k)}" + (f" × {AX[k]['count']}" if k in AX else '') + f': {nf} field{"s" if nf > 1 else ""} on {len(g)} page{"s" if len(g) > 1 else ""}', '']
         APP += [f"- {pg}: {', '.join(fd)}" for pg, fd in g.items()] + ['']
 L.append('')
-L += ['## 5. The other flags', '', '### AXIS_CHANGED', '', 'An axis whose count or name in the older map (REA_01, REA_03, the contract file) differs from what the code does.', '']
+L += ['## 5. The other flags', '', '### AXIS_CHANGED', '', 'An axis whose count or name in the older map (REA_01, REA_03, the contract file) differs from what the code does. The flag sits on the axis and on its variables. Fields do not carry it.', '']
 for a in A:
     if 'AXIS_CHANGED' in a['flags']: L.append(f"- {tick(a['id'])} × {a['count']} ({a['status']}): {a['flag_note']['AXIS_CHANGED']} Variables: {len(keyed[a['id']])}.")
 nd = [o for o in O if 'NO_DOOR' in (o.get('flags') or [])]
@@ -104,10 +106,14 @@ nis = [v for v in V if 'NOT_IN_STATION' in v['flags']]
 L += ['### NOT_IN_STATION', '', f"{len(nis)} variables are text a reader sees (or the Mentor is sent) that lives in code and has no station file, or whose station twin no code reads. {n(sum(v['units'] for v in nis))} units. The rule since 2026-11-29 is that every line a reader sees comes from the station. This task records where each lives and moves nothing.", '',
       '| Variable | Axis × count | Units | Status | Code home | Pages |', '|---|---|---|---|---|---|']
 for v in nis:
-    s = v['source']; L.append(f"| {tick(v['id'])} | {v['axis']} × {v['count']} | {v['units']} | {v['status']} | {s.get('path')}{' (and ' + str(len(s['also'])) + ' more)' if s.get('also') else ''} | {len(v['pages'])} |")
+    s = v['source']; L.append(f"| {tick(v['id'])} | {v['shown_as']} | {v['units']} | {v['status']} | {s.get('path')}{' (and ' + str(len(s['also'])) + ' more)' if s.get('also') else ''} | {len(v['pages'])} |")
 cu = [v for v in V if 'COUNT_UNPROVEN' in v['flags']] ; cua = [a for a in A if 'COUNT_UNPROVEN' in a['flags']]
 L += ['', '### COUNT_UNPROVEN', '', f"No axis carries it: every count of an axis is proven from the code or by a run of the engine. {len(cu)} variables carry it for their units:", '']
 L += [f"- {tick(v['id'])}: {v['flag_note']['COUNT_UNPROVEN']}" for v in cu]
+twv = [v for v in V if v.get('to_write')]
+L += ['', '### Written for fewer members than the axis holds (to_write)', '', f"{len(twv)} variables are read for fewer members than their axis holds, and nothing else is keyed by the rest (ruling 57). The count stays the count of the axis, and every display adds the number to write. This is not a flag and not a gap: the units of each are right.", '',
+      '| Variable | Shown as | Units | Members left out |', '|---|---|---|---|']
+L += [f"| {tick(v['id'])} | {v['shown_as']} | {v['units']} | {v['to_write_note']} |" for v in twv]
 L += ['', '## 6. Judgement calls', '', f'{len(JC)} choices between two reasonable homes. Each row gives the choice the map holds, the choice not taken, and the reason.', '']
 for i, j in enumerate(JC, 1):
     L += [f"{i}. **{j['t']}.** Taken: {j['taken']}. Not taken: {j['other']}. Reason: {j['why']} ({j['from']})"]
@@ -124,7 +130,7 @@ open(W + '/FOUND_ON_THE_WAY.md', 'w', encoding='utf-8').write('\n'.join(F) + '\n
 # ============ SUMMARY.md ============
 S = ['# Phase 2: the merged map', '', 'Date 2026-12-04. Built by `work/2/merge.py` from the base (`work/2/base/`), the four page builders and the decisions in `work/2/merge/decisions.json`. `work/2/validate.py` passes. Nothing outside `work/2/` was written. The four source files are in `work/2/datamap/`.', '', '## Totals', '']
 S.append(f"- Axes: {len(A)}. By kind: {', '.join(f'{k} {c}' for k, c in C(a['kind'] for a in A).most_common())}. By status: {', '.join(f'{k} {c}' for k, c in C(a['status'] for a in A).items())}. New axes {len(new)}: to write {len(tw)}, to home {len(th)}, part only {len(po)}.")
-S.append(f"- Variables: {len(V)}, and {len(VJ['keys'])} keys. By status: {', '.join(f'{k} {c}' for k, c in C(v['status'] for v in V).most_common())}.")
+S.append(f"- Variables: {len(V)}, and {len(VJ['keys'])} keys. By status: {', '.join(f'{k} {c}' for k, c in C(v['status'] for v in V).most_common())}. {sum(1 for v in V if v.get('to_write'))} carry to_write (ruling 57) and {sum(1 for v in V if v.get('units_reason'))} carry units_reason.")
 S.append(f"- Pages: {len(P)}. By area: {', '.join(f'{k} {c}' for k, c in C(p['area'] for p in P).most_common())}. By kind: {', '.join(f'{k} {c}' for k, c in C(p['kind'] for p in P).most_common())}. {sum(1 for p in P if p.get('from_code'))} were read from code and not walked.")
 nf = sum(len(p['fields']) for p in P)
 S.append(f"- Fields: {n(nf)}, with {n(sum(len(f['vars']) for p in P for f in p['fields']))} bindings to variables. By type: {', '.join(f'{k} {c}' for k, c in C(f['type'] for p in P for f in p['fields']).most_common())}. Singleton {sum(1 for p in P for f in p['fields'] if f['singleton'])}, shown whole {sum(1 for p in P for f in p['fields'] if f.get('all_shown'))}.")
@@ -154,7 +160,7 @@ S += ['', '## What the merge changed against the base', '',
       '- Splits (rulings 32 and 44): ' + ' '.join(f"{tick(s['old'])} into {', '.join(tick(x) for x in s['new'])}." for s in RM['splits']),
       '- Folds (rulings 48 and 50): ' + ' '.join(f"{tick(f['old'])} into {tick(f['new'])}." for f in RM['folds']) + ' No other twin id was found: the proposals were compared by source file, by axis and by words. Where the same words are typed in two or more files the map holds one variable with every home in `source.also` (' + str(sum(1 for v in V if v['source'].get('also'))) + ' variables).',
       '- Renames: no variable id was renamed. Two ids left by a split (`tpl_almanac · TEMPLATED · head`, `metric.year_sign.figure`), and `work/2/remap.json` maps each old id to the new.',
-      '- Axes: ' + str(len(BA)) + ' in the base, ' + str(len(A)) + ' now. Added: CHART × 1 (ruling 41), PAIR × 1 (46), TIME_SPAN × 5 (52), PILLAR_ECHO × 2 (45), DOMAIN_STATE × 4 (47). Eight new axes moved from part only to home, because code text is keyed by them alone (ruling 31 and the proposals): BRANCH, DIRECTION, STRUCTURE_STATUS, BOND, SHOWN, YEAR_REACTION, EVENT_KIND, ANIMAL.',
+      '- Axes: ' + str(len(BA)) + ' in the base, ' + str(len(A)) + ' now. Added: CHART × 1 (ruling 41), PAIR × 1 (46), TIME_SPAN × 5 (52), PILLAR_ECHO × 2 (45), DOMAIN_STATE × 4 (47). The alias rows BAND and PAIRING_RULE left the list and sit under their axis (ruling 60). Five compounds held inside a coarser folder became new axes (ruling 55). Eight new axes moved from part only to home, because code text is keyed by them alone (ruling 31 and the proposals): BRANCH, DIRECTION, STRUCTURE_STATUS, BOND, SHOWN, YEAR_REACTION, EVENT_KIND, ANIMAL.',
       '- Axis moves of a variable: ' + ' '.join(f"{tick(m['id'])} {m['old']} to {m['new']}." for m in RM['axis_moves']),
       '- Counts: `code.CodexScreen.ENTRIES` 24 to 40 units (five parts an entry). `code.positions.GATES` 12 to 16 (the age span is a fourth form). Two derived facts were set to 0 units.',
       '- Sources: `POSITION.term`, `POSITION.term_zh` and `POSITION.slot_zh` are built in code and their station keys are unread twins (ruling 33). `tpl_relation_row · pattern` cites the six files the new design draws.',
@@ -167,16 +173,30 @@ S += ['', '## Variables with no field', '', 'Fifteen variables of the base are d
       '- Dormant: `CONDITION.run_line`, `tpl_almanac · ENERGY · year`, `tpl_depth · TEMPLATED · year_bond`, `code.depthResolve.GLOSS`.',
       '- Kept with a surface and no page: the five push lines of `tpl_almanac`. Kept planned with no page: `MEASURES.day_ask`, `MEASURES.pair_ask`.',
       '- No field was found missing on a page of the map, so no field was added for them.']
-S += ['', '## The page signal', '', 'Every page has a `signal` in one form, an object with six keys: `route`, `screen` (a journey screen, a view or a phase), `reader` (the card reader id), `selector`, `text` (a string on the screen, where no selector tells the page) and `how` (the builder\'s sentence, whole). Builder 3 wrote an object and builder 2 a sentence with parts. Builders 1 and 4 wrote a sentence, and the merge read the keys out of it by script. `how` is the truth where a key is empty: Phase 5 should check each against the running app before it builds the page finder.']
+S += ['', '## After the Phase 2 check', '', 'The check (`QA.md`) found no wrong variable, axis, count or status. Its two blockers, nine should-fix items and the notes are applied through `decisions.json`, with rulings 54 to 61 and the five points of `DIRECTOR_NOTES.md`.', '',
+      "- B1: on `guidance.mentor` the reader's messages are from Free, and the Mentor's answers are locked for Free and Seeker. B2: five fields on `guidance.chapters.sections`, `guidance.chapters.years` and `almanac.year.zodiac.meetings` take the lowest tier of their page. The tiers of `app.error` were empty and are now all three.",
+      f"- Tiers are true to the page (ruling 54): {bb.get('fields whose locked_for lost a tier the page does not list', 0)} fields lost from locked_for a tier their page does not list.",
+      '- S2: `tpl_chapters · ENERGY · decade` has 9 forms and 2 alternates, `tpl_chapters · TEMPLATED · land` 3 forms and 2 alternates. Every variable was tested for a and b keys counted as forms: no other has the fault. Five code variables whose units stood above the product with one form were given their forms.',
+      f"- to_write (ruling 57): {sum(1 for v in V if v.get('to_write'))} variables, found by script from the units, the reach of one sign and the station keys. `tpl_year · lived.animal` reads 13 of 25 for a Snake year: that is its reach, not a gap.",
+      "- Types and flags sit on each binding (the director's notes 1 and 2). A field keeps the union of the flags without AXIS_CHANGED, and the type of its first binding. Four question lines of add-a-person moved to `fixed.labels` with `{name}` (ruling 59), so the map has " + n(nf) + " fields.",
+      "- A variable carries `shown_as`, the one display form: `STAR_DAY × 8 (5 to write)`, `FAMILY·ENERGY_STATE × 17, each year sign`, and `no axis` for a derived number or date (the director's note 3).",
+      '- Eight obsolete rows that hold no text have the status held_empty (ruling 58). PERIOD_SIDE has its true basis (ruling 56).',
+      '- `validate.py` now tests: units_reason, the product of a compound, the tiers of a field and of a page, the type of a field and of each binding, one signal test a page, a fixed trace row in a list that holds something, NEW_AXIS from the disk and REA_01, SPECIAL_FAMILY on every variable of a computed, calendar or pair axis, the order of the census, and that the place an obsolete row names exists.']
+S += ['', '## The page signal', '', 'Every page has a `signal` with the key `test`, copied from `work/2/qa/signals_fix.json` (ruling 61). Phase 5 builds the page finder from `test` alone. Its keys: `hash`, `screen`, `reader`, `visible`, `absent`, `text`, `no_text`, `guide`, `no_guide`, `tab`, `no_tab`. The older keys (`route`, `screen`, `reader`, `selector`, `text`, `how`) stay as the builders wrote them, in one form. The route is null on the 26 pages of Domains, Life Chapters, Stars and the Blueprint, the 13 year pages inside a reader carry their reader id, and `app.tabbar` carries `overlay: true`: it is a bar, not a page. 125 of the 127 signals the check could walk hold on their own page and on no other. `codex.hub` and `codex.entry` are one screen. Not tested, since no walk reaches them: `profile.recovery`, `upgrade.ceremony`, `upgrade.welcome`, `app.error`.', '',
+      'Three things Phase 5 must know (from `QA.md`, S1):', '',
+      '- "On screen" must leave out an inactive journey screen (`.jscreen:not(.active)`) and a card the reader has turned off (`[data-lf-off]`). Every page of a reader is in the DOM at once.',
+      '- The readers of Life Chapters, Domains, Stars, the Blueprint and the Almanac pack blocks onto pages by the height of the screen. A block (a decade, the board, the year cards) can land on a page beside another. The page templates follow the census order of precedence (gap, then chapter head, board, decade, years, sections), and the tests write that order as `absent` lists. The finder should be ready to show the fields of a second block on the same page.',
+      '- The chosen tab of a domain page (`.dpp-tab.on`) sits on the opening page, which is turned off on later pages. Read it from the DOM, seen or not.']
 S += ['', '## Not settled', '',
       '- The grain of the Free portrait of a day and of a month (UX7 A) is the director\'s proposal: 34 units each, for the owner to confirm (ruling 30).',
       '- `CONDITION.run_line` is held dormant. The owner may prefer to retire it: its reader is the older first reading, kept as a fallback that cannot mount.',
-      '- `tpl_almanac · STAR · day` stays on STAR_DAY × 8 with 5 units. A named set of five would show the count to write.',
+      '- GOD_DOMAIN_PERIOD_SIDE is new by ruling 55 and its tier is to_write, not to_home as the ruling says of all five: the planned month line (CBR-2 A, 60 units) is keyed by it, and the rule of ruling 29 decides the tier.',
+      '- FUNCTION_MEASURE × 15 is not flagged new: its folder FUNCTION_METRICS is taken as its home. The check notes it as the same case as the five compounds, and ruling 55 does not name it.',
       '- The sentence counts of the measure facts (142 for a day, 53 for a pair) are the audit\'s and carry COUNT_UNPROVEN.',
       '- One structure state the code allows was not met in 337,129 charts, and 23 written units were not met in 51,000 (`base/counts.md` section 12).',
-      '- The keys `route`, `screen`, `reader`, `selector` of a signal were parsed from sentences for the 68 pages of builders 1 and 4 and are not checked against the running app.',
+      '- Four signal tests repeat the text signal of the map and were not walked: `profile.recovery`, `upgrade.ceremony`, `upgrade.welcome`, `app.error`.',
       '- The page `almanac.year.zodiac.meetings` and the 6 pages the census marks from_code were read from the component, not walked.',
-      '- 45 judgement calls are listed in `FLAGS.md` section 6, each with the choice not taken.']
+      f'- {len(JC)} judgement calls are listed in `FLAGS.md` section 6, each with the choice not taken.']
 open(W + '/SUMMARY.md', 'w', encoding='utf-8').write('\n'.join(S) + '\n')
 # prose check of the three documents
 BAD = re.compile(r'(?<![\w.·`])(fate|destiny|lucky|fortune|verdict)(?![\w])', re.I); bad = []

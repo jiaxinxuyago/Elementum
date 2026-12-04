@@ -3,13 +3,13 @@ import json, re
 
 CARRY = ('NEW_AXIS', 'SPECIAL_FAMILY', 'COUNT_UNPROVEN', 'AXIS_CHANGED')
 FLAG_ORDER = ('NEW_AXIS', 'SPECIAL_FAMILY', 'COUNT_UNPROVEN', 'AXIS_CHANGED', 'NO_DOOR', 'NOT_IN_STATION')
-AXIS_KEYS = ['id', 'display', 'name', 'kind', 'count', 'members', 'members_rule', 'members_sample', 'member_names', 'aliases', 'alias_of', 'of', 'unreachable',
+AXIS_KEYS = ['id', 'display', 'name', 'kind', 'count', 'members', 'members_rule', 'members_sample', 'member_names', 'aliases', 'alias_sets', 'alias_of', 'of', 'unreachable',
              'basis', 'count_source', 'station_folder', 'status', 'flags', 'flag_note', 'new_axis_tier', 'new_axis_check', 'used_by', 'note']
-VAR_KEYS = ['id', 'type', 'name', 'axis', 'count', 'per', 'per_count', 'per_written', 'per_signs_written', 'shown_as', 'per_due_next', 'forms', 'form_axis', 'alternates',
-            'units', 'written', 'written_unreachable', 'status', 'waits_behind', 'surface', 'source', 'outcomes', 'aliases', 'pages', 'flags', 'flag_note', 'notes']
-PAGE_KEYS = ['id', 'name', 'area', 'kind', 'component', 'file', 'reach', 'tiers', 'from_code', 'signal', 'fields', 'fixed', 'note']
+VAR_KEYS = ['id', 'type', 'name', 'axis', 'count', 'to_write', 'to_write_note', 'shown_as', 'per', 'per_count', 'per_written', 'per_signs_written', 'per_due_next', 'forms', 'form_axis', 'alternates',
+            'units', 'units_reason', 'written', 'written_unreachable', 'status', 'waits_behind', 'surface', 'source', 'outcomes', 'aliases', 'pages', 'flags', 'flag_note', 'notes']
+PAGE_KEYS = ['id', 'name', 'area', 'kind', 'overlay', 'component', 'file', 'reach', 'tiers', 'from_code', 'signal', 'fields', 'fixed', 'note']
 FIELD_KEYS = ['field', 'vars', 'type', 'from', 'locked_for', 'singleton', 'all_shown', 'sel', 'flags', 'flag_note', 'note']
-ENTRY_KEYS = ['var', 'axis', 'count', 'per', 'when']
+ENTRY_KEYS = ['var', 'type', 'axis', 'count', 'per', 'flags', 'when']
 OBS_KEYS = ['id', 'what', 'type', 'axis', 'count', 'units', 'words', 'lives_in', 'status', 'retired', 'why', 'replaced_by', 'flags']
 
 

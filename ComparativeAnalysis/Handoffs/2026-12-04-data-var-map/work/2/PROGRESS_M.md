@@ -8,3 +8,6 @@
 - 10:48 final run: merge.py stable on rerun, validate.py PASS, base/check_base.py still PASS (base untouched), documents written. Totals: 135 axes, 358 variables, 14 keys, 135 pages, 1,046 fields, 265 obsolete rows, 3,359 raw fields traced
 - DONE. To rerun: python3 merge.py && python3 validate.py && python3 merge/write_docs.py
 - 11:29 resumed: buddy check QA.md, rulings 54 to 61, DIRECTOR_NOTES.md to apply
+- 11:40 QA B1, B2, S1 to S9, N1 to N12, rulings 54 to 61 and DIRECTOR_NOTES 1 to 5 written as decisions and applied by merge.py: tiers, signal.test on 135 pages, forms and alternates, five new compounds, to_write on 26 variables, units_reason on 46, per-binding type and flags, held_empty, alias rows out
+- 11:40 validate.py extended with the ten gaps of S9 and the new rules. merge stable on rerun, validate.py PASS, base untouched, FLAGS.md, FOUND_ON_THE_WAY.md (46 rows) and SUMMARY.md regenerated. Totals: 133 axes (101 new: 11 to write, 76 to home, 14 part only), 358 variables, 135 pages, 1,042 fields, 265 obsolete rows
+- Not applied as written: GOD_DOMAIN_PERIOD_SIDE is to_write, not to_home (a planned line is keyed by it). The reader id went on 13 year pages, the year catalogue has none

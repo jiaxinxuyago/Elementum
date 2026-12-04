@@ -30,7 +30,17 @@ for e in D['axis_edits']:
     a = AX[e['id']]
     for f, nt in e.get('flag_note', {}).items(): a['flag_note'][f] = nt
     if e.get('note'): a['note'] = ((a.get('note') + ' ') if a.get('note') else '') + e['note']
+    a.update(e.get('set', {}))
     log('axis edited', f"{e['id']} ({e['why']})")
+AXIS_REMAP = []
+for r in D['axis_alias_rows']['rows']:   # ruling 60: an alias row is not a class
+    row = AX.pop(r['id']); AXES.remove(row); t = AX[r['axis']]
+    t.setdefault('alias_sets', []).append({k: row[k] for k in ('id', 'name', 'members', 'count_source', 'note') if row.get(k) is not None})
+    if r.get('member_aliases'): t['aliases'] = {**t.get('aliases', {}), **r['member_aliases']}
+    AX_ALIAS[r['id']] = {'axis': r['axis']}; AXIS_REMAP.append({'old': r['id'], 'new': r['axis'], 'ruling': 60, 'how': 'an alias row: it left the list of axes and sits under alias_sets of its axis'})
+    log('alias row moved', f"{r['id']} under {r['axis']} (ruling 60)")
+for i in D['axis_new_by_ruling_55']['ids']:   # ruling 55
+    AX[i]['flags'] = sort_flags(set(AX[i]['flags']) | {'NEW_AXIS'}); AX[i]['flag_note']['NEW_AXIS'] = ''; log('axis flagged new', f'{i} (ruling 55)')
 
 # ---------- 2. variables ----------
 VJ = load(B + 'variables.json'); VARS = VJ['variables']; KEYS = VJ['keys']; FIXED = VJ['fixed']
@@ -89,6 +99,7 @@ for e in D['var_edits']:
     for f, nt in e.get('own_flags', {}).items(): v['_own'][f] = nt
     for f in e.get('drop_own_flags', []): v['_own'].pop(f, None)
     if e.get('also'): v['source'] = {**v['source'], 'also': v['source'].get('also', []) + e['also']}
+    if e.get('source_twin'): v['source'] = {**v['source'], 'twin': e['source_twin']}
     if 'notes_set' in e: v['notes'] = e['notes_set']
     if e.get('notes_add'): v['notes'] = ((v.get('notes') or '').rstrip() + ' ' + e['notes_add']).strip()
     log('variable edited', f"{e['id']} ({e['why']})")
@@ -123,6 +134,57 @@ for v in VARS:
     if v.get('per'): v['per_due_next'] = D['per_due_next']['text']
 for e in D.get('obsolete_edits', []):
     o = next(o for o in OBS if o['id'] == e['id']); o['why'] = o['why'].rstrip() + ' ' + e['why_add']; log('obsolete row edited', f"{e['id']} ({e['why']})")
+# units_reason (QA S9 gap 1): the reason units are not count × forms × alternates, as a key of its own
+import re as _re
+_REASON = _re.compile(r'(Units|units|sparse|as counted|never|not met|of \d+ written|do not exist|cannot)')
+for v in VARS:
+    v.pop('units_reason', None)
+    if v['type'] == 'derived' or v['units'] == v['count'] * v['forms'] * v['alternates']: continue
+    r = D['units_reason']['by_hand'].get(v['id'])
+    if not r:
+        sents = [x.strip() for x in _re.split(r'(?<=[.])\s+', v.get('notes') or '') if x.strip() and not x.startswith(('Dormant:', 'To write:', 'Left out:'))]
+        i = next((k for k, x in enumerate(sents) if _REASON.search(x)), None)
+        r = ' '.join(sents[i:i + 2]) if i is not None else ''
+    if not r: raise SystemExit(f"units differ from the product and no reason is found: write one in decisions.json · units_reason: {v['id']}")
+    v['units_reason'] = r
+# to_write (ruling 57): the members a variable must be written for, where they are fewer than its axis holds
+KEYS_BY_VAR = load(HERE + '/qa/station_keys_by_var.json') if os.path.exists(HERE + '/qa/station_keys_by_var.json') else {}
+def members_in_keys(v):
+    """The distinct members a templated family is written for, read from its station keys: the keys are cut at the depth
+    where the lines a member holds come closest to forms × alternates. None where the script has no key list."""
+    ks = KEYS_BY_VAR.get(v['id'])
+    if not ks or len(ks) < 2: return None
+    rows = []
+    for k in ks:
+        pre, _, tail = k.partition(' · ') if ' · ' in k else ('', '', k)
+        rows.append((pre, tuple(tail.split('.')[1:])))
+    fa = v['forms'] * v['alternates']; best = None
+    for d in range(0, 6):
+        n_ = len({(pre, rest[:d]) for pre, rest in rows}); gap = abs(len(ks) / n_ - fa)
+        if best is None or gap < best[0]: best = (gap, n_)
+    return min(v['count'], best[1])
+TW = D['to_write']; found_tw = {}
+for v in VARS:
+    v.pop('to_write', None)
+    if v['status'] != 'live' or v['type'] in ('metric', 'derived') or v['axis'] in ('JIAZI', 'WORLD_YEAR', 'NONE', 'TEMPLATED'): continue
+    fa = v['forms'] * v['alternates']
+    if v.get('per'): r = v['written'] / v['per_written']; r = int(r) if r == int(r) else None
+    elif fa == 1: r = v['units']
+    else: r = members_in_keys(v)
+    if v['id'] in TW['by_hand']: r = TW['by_hand'][v['id']]['n']
+    if r is not None and r < v['count']: found_tw[v['id']] = r
+missing = [i for i in found_tw if i not in TW['left_out'] and i not in TW['by_hand'] and i not in TW['skip']]
+stale = [i for i in list(TW['left_out']) + list(TW['by_hand']) + list(TW['skip']) if i not in found_tw]
+if missing or stale: raise SystemExit('to_write: found by script with no row in decisions.json: ' + json.dumps(missing, ensure_ascii=False) + '. Rows of decisions.json the script does not find: ' + json.dumps(stale, ensure_ascii=False))
+for i, r in found_tw.items():
+    if i in TW['skip']: continue
+    v = V[i]; v['to_write'] = r; note = TW['left_out'].get(i) or TW['by_hand'][i]['note']; v['to_write_note'] = note
+    if note not in (v.get('notes') or ''): v['notes'] = ((v.get('notes') or '').rstrip() + ' To write: ' + str(r) + ' of ' + str(v['count']) + '. ' + note).strip()
+    log('to_write', f"{i}: {r} of {v['count']}")
+# shown_as (director's note 3, rulings 26 and 57): the one display form of a variable's axis
+for v in VARS:
+    if v['axis'] == 'NONE': v['shown_as'] = 'no axis'; continue
+    v['shown_as'] = f"{AX[v['axis']]['display']} × {v['count']}" + (f" ({v['to_write']} to write)" if v.get('to_write') else '') + (', each year sign' if v.get('per') else '')
 # every variable sits on an axis of the catalogue, with its count
 for v in VARS:
     if v['axis'] not in AX: raise SystemExit(f"axis not in the catalogue: {v['id']} {v['axis']}")
@@ -205,6 +267,44 @@ for npg in D['new_pages']:
     q = ordered(q, PAGE_KEYS); OUT_PAGES.insert(OUT_PAGES.index(src) + 1, q); log('page added', f"{npg['id']} ({npg['why']}): {len(lifted)} fields lifted from {npg['copy_from']}")
     src['note'] = ((src.get('note') or '') + ' The meetings section is the page almanac.year.zodiac.meetings (ruling 34).').strip()
 
+# corrections of the Phase 2 check (QA B1, B2, S6, S7, S8, rulings 54, 59, 61)
+PG = {p['id']: p for p in OUT_PAGES}
+def the_field(pg, name):
+    f = next((f for f in PG[pg]['fields'] if f['field'] == name), None)
+    if f is None: raise SystemExit(f'no such field: {pg} · {name}')
+    return f
+SAME_TIER_LOCK = set()
+for e in D.get('page_edits', []):
+    PG[e['id']].update(copy.deepcopy(e['set'])); log('page edited', f"{e['id']} ({e['why']})")
+for e in D['field_edits']:
+    f = the_field(e['page'], e['field']); f.update(copy.deepcopy(e.get('set', {})))
+    if e.get('note_add') and e['note_add'] not in f['note']: f['note'] = (f['note'] + ' ' + e['note_add']).strip()
+    if e.get('same_tier_lock'): SAME_TIER_LOCK.add((e['page'], e['field']))
+    log('field edited', f"{e['page']} · {e['field']} ({e['why']})")
+for e in D['when_edits']:
+    x = next(x for x in the_field(e['page'], e['field'])['vars'] if x['var'] == e['var'])
+    if e['replace'][0] not in (x.get('when') or ''): raise SystemExit(f"when_edits: text not found on {e['page']} · {e['field']}")
+    x['when'] = x['when'].replace(*e['replace']); log('when edited', f"{e['page']} · {e['field']} ({e['why']})")
+TO_FIXED = {}
+for r in D['fields_to_fixed']['rows']:
+    f = the_field(r['page'], r['field']); PG[r['page']]['fields'].remove(f)
+    for lab in r['labels']:
+        if lab not in PG[r['page']]['fixed']['labels']: PG[r['page']]['fixed']['labels'].append(lab)
+    TO_FIXED[(r['page'], r['field'])] = True; log('field moved to fixed', f"{r['page']} · {r['field']} (ruling 59)")
+for p in OUT_PAGES:
+    for f in p['fields']:
+        keep = [t for t in f['locked_for'] if t in p['tiers']]
+        if keep != f['locked_for']: STAT['fields whose locked_for lost a tier the page does not list'] += 1; f['locked_for'] = keep
+SIG = {r['id']: r['test'] for r in load(HERE + '/qa/signals_fix.json')['signals']}
+for p in OUT_PAGES:
+    if p['id'] not in SIG: raise SystemExit('no tested signal for ' + p['id'])
+    sg = p['signal']; sg['test'] = SIG[p['id']]
+    if _re.match(r'guidance\.(domains?|chapters|stars|blueprint)(\.|$)', p['id']) and sg['route']: sg['route'] = None; STAT['signals whose route was set to null'] += 1
+    m = _re.match(r'almanac\.year\.(energy|zodiac|measures)\.', p['id'])
+    if m: sg['reader'] = 'almanac-year-{which}-' + m.group(1); STAT['year signals given a reader'] += 1
+    p['signal'] = ordered(sg, ['route', 'screen', 'reader', 'selector', 'text', 'test', 'how'])
+    if p['id'] in D['signal_test']['overlay']: p['overlay'] = True
+
 # ---------- 4. pages on variables, flags, tiers ----------
 for v in VARS: v['pages'] = []
 for p in OUT_PAGES:
@@ -224,7 +324,7 @@ for a in AXES:
     a.pop('new_axis_tier', None)
     if 'NEW_AXIS' not in a['flags']: continue
     ask = [v for v in vs if v['status'] == 'planned' or (v['status'] == 'partial' and v.get('ruling'))]
-    head = 'No folder in the station and no name in REA_01. '
+    head = 'No folder in the station and no name in REA_01. ' if not a.get('station_folder') else f"No folder of its own in the station and no name in REA_01: its content is held today inside the folder {a['station_folder']} (ruling 55). "
     if ask:
         a['new_axis_tier'] = 'to_write'; a['flag_note']['NEW_AXIS'] = head + f"To write: {len(ask)} of its {n} variable{'s' if n > 1 else ''} wait for content a ruling asks for ({', '.join(sorted({v['ruling'] for v in ask}))})."
     elif n:
@@ -242,29 +342,37 @@ for v in VARS:
     for f, nt in v['_own'].items():
         if f not in fl: fl.add(f); fn[f] = nt or {'NOT_IN_STATION': 'The text lives in code and has no station file (ruling 12).'}.get(f, 'See notes.')
     v['flags'] = sort_flags(fl); v['flag_note'] = {f: fn[f] for f in v['flags']}
-def field_notes(page, f):
-    """One short line a flag: which variable or axis brings it and why. The full reason is on the axis and on the variable."""
-    by = collections.defaultdict(list)
-    for e in f['vars']:
-        v = V[e['var']]; ax = AX[v['axis']]
-        for x in v['flags']:
-            if x == 'NEW_AXIS':
-                for a_ in ([ax] if 'NEW_AXIS' in ax['flags'] else []) + ([AX[v['per']]] if v.get('per') and 'NEW_AXIS' in AX[v['per']]['flags'] else []): by[x].append(f"{a_['id']} × {a_['count']} ({a_['new_axis_tier']})")
-            elif x == 'SPECIAL_FAMILY':
-                if 'SPECIAL_FAMILY' in ax['flags']: by[x].append(f"{ax['id']}: {ax['flag_note'][x]}")
-                elif v.get('per') and 'SPECIAL_FAMILY' in AX[v['per']]['flags']: by[x].append(f"{v['per']}: written again for each year sign")
-                else: by[x].append(f"{v['id']}: {v['flag_note'][x]}")
-            elif x == 'AXIS_CHANGED': by[x].append(f"{ax['id']}: the older map gives this class another count or name (see axes.json)")
-            elif x == 'NOT_IN_STATION': by[x].append(f"{v['id']}: the text is held in code")
-            else: by[x].append(f"{v['id']}: {v['flag_note'][x]}")
-        for k in KEEP_FLAG.get((page, e['var']), []): by[k['flag']].append(k['note'])
-    out = {}
-    for x in sort_flags(by):
-        seen = []; [seen.append(t) for t in by[x] if t not in seen]; out[x] = ' '.join(t if t.endswith('.') else t + '.' for t in seen)
-    return out
+def binding_notes(page, e):
+    """The flags of one binding, each with one short line. AXIS_CHANGED stays off bindings and fields (director's note 2)."""
+    v = V[e['var']]; ax = AX[v['axis']]; by = {}
+    for x in v['flags']:
+        if x == 'AXIS_CHANGED': continue
+        if x == 'NEW_AXIS':
+            by[x] = ' '.join(f"{a_['id']} × {a_['count']} ({a_['new_axis_tier']})." for a_ in ([ax] if 'NEW_AXIS' in ax['flags'] else []) + ([AX[v['per']]] if v.get('per') and 'NEW_AXIS' in AX[v['per']]['flags'] else []))
+        elif x == 'SPECIAL_FAMILY':
+            by[x] = f"{ax['id']}: {ax['flag_note'][x]}" if 'SPECIAL_FAMILY' in ax['flags'] else f"{v['per']}: written again for each year sign." if v.get('per') and 'SPECIAL_FAMILY' in AX[v['per']]['flags'] else f"{v['id']}: {v['flag_note'][x]}"
+        elif x == 'NOT_IN_STATION': by[x] = f"{v['id']}: the text is held in code."
+        else: by[x] = f"{v['id']}: {v['flag_note'][x]}"
+    for k in KEEP_FLAG.get((page, e['var']), []): by[k['flag']] = k['note']
+    return by
+TEXT = ('text.teaser', 'text.reading', 'text.vocab', 'text.template')
 for p in OUT_PAGES:
     for f in p['fields']:
-        f['flag_note'] = field_notes(p['id'], f); f['flags'] = list(f['flag_note'])
+        used = f['type']   # the type the builder gave the field
+        if used in TEXT and V[f['vars'][0]['var']]['type'] not in TEXT:
+            i = next((k for k, e in enumerate(f['vars']) if V[e['var']]['type'] in TEXT), None)
+            if i is not None: f['vars'].insert(0, f['vars'].pop(i)); STAT['fields whose first text binding was moved to the front'] += 1
+        first_text = True; notes = collections.OrderedDict()
+        for e in f['vars']:
+            vt = V[e['var']]['type']
+            if vt in TEXT and used in TEXT and first_text: e['type'] = used
+            else: e['type'] = vt
+            if vt in TEXT: first_text = False
+            bn = binding_notes(p['id'], e); e['flags'] = sort_flags(bn)
+            for x, t in bn.items(): notes.setdefault(x, []); notes[x].append(t) if t not in notes[x] else None
+        if f['type'] != f['vars'][0]['type']: STAT['fields whose type became the type of the first binding'] += 1
+        f['type'] = f['vars'][0]['type']
+        f['flags'] = sort_flags(notes); f['flag_note'] = {x: ' '.join(t if t.endswith('.') else t + '.' for t in notes[x]) for x in f['flags']}
 # a catalogue or art page with no singleton shows every field (ruling 36)
 for p in OUT_PAGES:
     if p['kind'] in ('catalogue', 'art') and not any(f['singleton'] for f in p['fields']):
@@ -280,11 +388,18 @@ if bad: raise SystemExit('dormant with a page: ' + json.dumps(bad, ensure_ascii=
 for fn_ in ('obsolete_pages.json', 'obsolete_pages_4.json'):
     o = load(f'{HERE}/{fn_}'); rows = o if isinstance(o, list) else next(v for v in o.values() if isinstance(v, list))
     for r in rows: OBS.append(ordered(r, OBS_KEYS)); log('obsolete page', r['id'])
+for o in OBS:
+    if o['status'] == 'written_no_page' and not o.get('units') and 'holds no text' in (o.get('why') or ''): o['status'] = 'held_empty'; STAT['obsolete rows set to held_empty'] += 1
+for i, why in D['obsolete_status']['lives_in_missing'].items():
+    next(o for o in OBS if o['id'] == i)['lives_in_exists'] = False
 oid = collections.Counter(o['id'] for o in OBS)
 if any(c > 1 for c in oid.values()): raise SystemExit('obsolete id twice: ' + str([k for k, c in oid.items() if c > 1]))
 TRACE = []
 for n in '1234':
-    for t in load(f'{HERE}/trace_{n}.json')['trace']: TRACE.append(dict(t, by=f'2P{n}'))
+    for t in load(f'{HERE}/trace_{n}.json')['trace']:
+        t = dict(t, by=f'2P{n}')
+        if t['to'] == 'field' and (t.get('at') or t['page'], t['field']) in TO_FIXED: t = {'page': t['page'], 'ord': t['ord'], 'to': 'fixed', 'list': 'labels', 'by': 'merge, ruling 59', **({'at': t['at']} if t.get('at') else {})}
+        TRACE.append(t)
 
 # ---------- 6. write ----------
 def clean(v, keys): return ordered({k: x for k, x in v.items() if not k.startswith('_') and k not in ('pages_hint', 'field_hint', 'seen_new_design')}, keys)
@@ -296,7 +411,7 @@ dump({'pages': [ordered({k: (([ordered({**f, 'vars': [ordered(e, ENTRY_KEYS) for
 dump({'obsolete': [ordered(o, OBS_KEYS) for o in OBS]}, OUT + 'obsolete.json')
 dump({'trace': TRACE}, HERE + '/trace.json', pretty=False)
 base_remap = load(B + 'remap.json')
-dump({'note': 'Old id to new, the base and the merge together. An older binding is fixed by this file.', 'axes': base_remap['axes'], 'variables': base_remap['variables'] + REMAP['retired'] + REMAP['to_keys'],
+dump({'note': 'Old id to new, the base and the merge together. An older binding is fixed by this file.', 'axes': base_remap['axes'] + AXIS_REMAP, 'variables': base_remap['variables'] + REMAP['retired'] + REMAP['to_keys'],
       'variables_added_beside_a_1b_id': base_remap['variables_added_beside_a_1b_id'], 'splits': REMAP['splits'], 'folds': REMAP['folds'], 'axis_moves': REMAP['axis_moves'],
       'metric_aliases': {al: v['id'] for v in VARS for al in v.get('aliases', [])}}, HERE + '/remap.json')
 REPORT.update({'axes': len(AXES), 'variables': len(VARS), 'keys': len(KEYS), 'pages': len(OUT_PAGES), 'fields': sum(len(p['fields']) for p in OUT_PAGES), 'obsolete': len(OBS), 'trace rows': len(TRACE),

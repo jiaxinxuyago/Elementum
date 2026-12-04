@@ -169,6 +169,14 @@
       "id": "DIRECTION",
       "why": "rulings 28 and 45",
       "note": "Keyed alone by the grow and release arrows (icon.ar) and by the advice line of a period (tpl_almanac · TEMPLATED · rule), where nothing is drawn or written for an energy held even."
+    },
+    {
+      "id": "PERIOD_SIDE",
+      "why": "ruling 56 (QA S4): ruling 20 had the default backwards",
+      "set": {
+        "basis": "喜忌 of a passing period: heavy when its element is one the chart releases, helping otherwise. Two sides.",
+        "count_source": "src/components/reading/domainsResolve.js · decadePole:74 to 79: heavy for an energy to release and for the core of a chart that is not Underfueled, helping for every other energy, one held even or absent included. components/dashboard/almanac/almanacResolve.js:102 with engine/almanac/index.js:225: helping whenever the sign is zero or above. The two homes disagree on the own element of a Balanced chart (see FOUND_ON_THE_WAY.md). REA_01 does not name it"
+      }
     }
   ],
   "var_edits": [
@@ -631,6 +639,95 @@
         "SPECIAL_FAMILY"
       ],
       "notes_add": "Three forms by how far the best hour leads the second (ruling 35)."
+    },
+    {
+      "id": "tpl_chapters · ENERGY · decade",
+      "why": "QA S2 (ruling A): nine moments, five of them in an a and a b version",
+      "set": {
+        "forms": 9,
+        "form_axis": "TENSE",
+        "alternates": 2,
+        "units": 130
+      },
+      "notes_set": "Units as counted: 130. Nine moments a cell (coming, early, early.now, late.coming, late.lived, late.now, lived, now, teen). Five of them are written in an a and a b version, and teen has a only. The ten early.b lines were not met in 51,000 charts: they need two decades that both begin by age 10 and share a function and a side."
+    },
+    {
+      "id": "tpl_chapters · TEMPLATED · land",
+      "why": "QA S2 (ruling A): three moments and b versions",
+      "set": {
+        "forms": 3,
+        "form_axis": "TENSE",
+        "alternates": 2,
+        "units": 60
+      },
+      "notes_set": "Units as counted: 60 met of 66 written. Three moments: 24 base lines, 18 early lines for a year lived under sixteen and 12 late lines. b versions: 8 base and 4 late. Six punish alternates (b and late.b) were not met in 51,000 charts."
+    },
+    {
+      "id": "code.dailyGuidance.RELATIONS",
+      "why": "QA S9 gap 1: units above the product. The 40 units are a label and seven lines for each of five relations",
+      "set": {
+        "forms": 8
+      }
+    },
+    {
+      "id": "code.dayMetrics.labels",
+      "why": "QA S9 gap 1: units above the product with forms 1. A measure holds a name, and the thread holds two ends beside it",
+      "set": {
+        "forms": 2,
+        "form_axis": "PART"
+      }
+    },
+    {
+      "id": "code.compatMetrics.labels",
+      "why": "QA S9 gap 1: as code.dayMetrics.labels",
+      "set": {
+        "forms": 2,
+        "form_axis": "PART"
+      }
+    },
+    {
+      "id": "code.almanac.BOND_KIND",
+      "why": "QA S9 gap 1: units above the product with forms 1. A kind holds one or two classical names",
+      "set": {
+        "forms": 2,
+        "form_axis": "PART"
+      }
+    },
+    {
+      "id": "code.depthResolve.need_label",
+      "why": "QA S9 gap 1: units above the product with forms 1. The label holds a state word, and the rank words and absent lines of its frame",
+      "set": {
+        "forms": 4,
+        "form_axis": "PART"
+      }
+    },
+    {
+      "id": "code.journeyData.EL_HZ",
+      "why": "QA S5 (ruling 48): the two pages draw the character from their own copies",
+      "also": [
+        "components/journey/EnergyJourney.jsx:25 HAN",
+        "components/journey/RunSequence.jsx:52 HAN"
+      ],
+      "notes_add": "The five characters are typed in three tables. The two pages that draw them read their own copies (HAN), not this table."
+    },
+    {
+      "id": "tpl_hour_chip · pattern",
+      "why": "QA, ruling 21: the twin key was missing",
+      "source_twin": {
+        "kind": "station",
+        "path": "TEMPLATED/tpl_hour_chip.json",
+        "key": "candidates.pattern"
+      }
+    },
+    {
+      "id": "FUNCTION_METRICS.bars",
+      "why": "QA N9",
+      "notes_add": "The 50 units are 15 names, 15 ask lines, 10 persona names and 10 thread ends. The station files hold 75 strings with the keys and the Chinese god names."
+    },
+    {
+      "id": "tpl_year · lived.animal",
+      "why": "QA N3",
+      "notes_add": "13 of 25 is not a gap: the other 12 cannot be reached in a Snake year."
     }
   ],
   "splits": [
@@ -1399,6 +1496,283 @@
       "id": "code.archetypeSource.STEM_CARD_DATA",
       "why_add": "A second field of the table also reaches the Mentor: identity.archetypeLabel (components/dashboard/consultantPayload.js:76), the polarity, element and archetype name in one string. It is joined from facts the map already holds, so no variable was added for it.",
       "why": "dispute 2 A6"
+    }
+  ],
+  "axis_alias_rows": {
+    "why": "ruling 60 (QA N12): an alias row is not a class. It leaves the list of axes and sits under alias_sets of its axis, and the id resolves through the aliases of axes.json",
+    "rows": [
+      {
+        "id": "BAND",
+        "axis": "CONDITION",
+        "member_aliases": {
+          "Overfueled": [
+            "concentrated"
+          ],
+          "Balanced": [
+            "balanced"
+          ],
+          "Underfueled": [
+            "open"
+          ]
+        }
+      },
+      {
+        "id": "PAIRING_RULE",
+        "axis": "TG_PAIRING"
+      }
+    ]
+  },
+  "axis_new_by_ruling_55": {
+    "why": "ruling 55 (QA S3): a compound whose content sits inside the folder of a coarser class has no home of its own. It carries NEW_AXIS. The tier is worked out by the rule of ruling 29 as for every new axis",
+    "ids": [
+      "ELEMENT_GOD_DIRECTION",
+      "ELEMENT_PAIR_CARRY_STATE",
+      "GOD_DOMAIN_PERIOD_SIDE",
+      "GOD_POSITION_DOMAIN",
+      "TG_PAIRING_DOMAIN"
+    ]
+  },
+  "folder_is_home": {
+    "why": "validate.py tests NEW_AXIS from the disk and REA_01: an axis is homed when a folder of its own name exists, when REA_01 names it, or when it is listed here",
+    "map": {
+      "FUNCTION_MEASURE": {
+        "folder": "FUNCTION_METRICS",
+        "why": "the folder holds the fifteen measures, three a function file, under another name. QA S3 notes the case and ruling 55 does not name it, so it stays unflagged"
+      }
+    }
+  },
+  "engine_counted_axes": {
+    "why": "QA S9 gap 2: the count of a compound is the product of its parts less the cells cut. These are counted by a run of the engine and say so in unreachable",
+    "ids": [
+      "STRUCTURE_STATE",
+      "PERIOD_LEAD"
+    ]
+  },
+  "units_reason": {
+    "why": "QA S9 gap 1: a variable whose units are not count × forms × alternates carries units_reason. The merge takes it from the sentences of notes that give the count. Where notes hold no such sentence the reason is written here",
+    "by_hand": {
+      "tpl_year · lived.star": "18 of 19: 魁罡 is read from the day pillar and never arrives with a year.",
+      "tpl_year · title.star": "18 of 19: 魁罡 is read from the day pillar and never arrives with a year.",
+      "code.BlueprintFigures.TIE_ZH": "4 signs over 6 kinds: bind and frame share 合, punish and selfpunish share 刑.",
+      "code.dayMetrics.labels": "7 of 10: five names and the two ends of the one thread.",
+      "code.compatMetrics.labels": "9 of 14: seven names and the two ends of a thread.",
+      "code.almanac.BOND_KIND": "8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name.",
+      "code.depthResolve.need_label": "10 of 12: three state words, five rank words and two absent lines. The rank words and the absent lines are not keyed by the state.",
+      "tpl_almanac · TEMPLATED · land": "44 of 48: a repeat never leads a month, so 4 landing lines do not exist.",
+      "tpl_depth · TEMPLATED · bond": "97 met of 134 written: a bond that dates a change reads one of three tense lines, and 37 base lines are never read because both their tense lines are written.",
+      "code.dayMetrics.facts": "142 sentences counted by the audit of 2026-12-03 over 2,000 days. Not recounted: COUNT_UNPROVEN.",
+      "code.compatMetrics.facts": "53 sentences counted by the audit of 2026-12-03 over 1,797 pairs. Not recounted: COUNT_UNPROVEN."
+    }
+  },
+  "to_write": {
+    "why": "ruling 57 (QA N1, director's note 4): where a variable is read for fewer members than its axis holds and nothing else is keyed by the rest, it carries to_write and names the members left out. The count stays the axis count. The merge finds the cases by script (units under the count where a variable has one line a member, the reach of one sign for a line written each year sign, the distinct members of the station keys where a member holds several lines) and fails if a case found has no row here",
+    "left_out": {
+      "tpl_almanac · STAR · day": "Left out: 空亡 (it reads the Void line, tpl_almanac · TEMPLATED · land.void), and 文昌 and 红鸾, which score under the lead line and never lead a day.",
+      "tpl_almanac · TEMPLATED · head.lead": "Left out: quiet. A quiet period has no second half.",
+      "tpl_almanac · TEMPLATED · mark": "Left out: decade. A new decade falls on the birthday and the birthday mark leads.",
+      "tpl_chapters · ENERGY · favours": "Left out: the ten Love cells. No god rules Love and a decade has no gate.",
+      "tpl_codex_tests · root": "Left out: pass_same. The root test is passed or failed.",
+      "tpl_codex_tests · allies": "Left out: pass_same. The allies test is passed or failed.",
+      "tpl_domains · domain_unruled": "Left out: Career, Family and Love, which always have a seat.",
+      "tpl_domains · domain_unruled_headline": "Left out: Career, Family and Love, which always have a seat.",
+      "tpl_domains · domain_waiting": "Left out: one part of life. Seven are written.",
+      "tpl_domains · domain_waiting_headline": "Left out: one part of life. Seven are written.",
+      "tpl_depth · TEMPLATED · rescue": "Left out: Body. Four functions can protect a structure (officer, output, seal, wealth).",
+      "tpl_stars · STAR · arriving": "Left out: 魁罡, which is read from the day pillar and never arrives.",
+      "tpl_year · animal": "The reach of one sign: 21 of the 25 landings for 丙午 and for 丁未. A repeat never leads a year. The reach differs by sign, 13 to 21.",
+      "tpl_year · lived.animal": "The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads.",
+      "tpl_year · star": "Left out: 魁罡, which never arrives with a year.",
+      "tpl_year · lived.star": "Left out: 魁罡, which never arrives with a year.",
+      "tpl_year · title.star": "Left out: 魁罡, which never arrives with a year.",
+      "tpl_year · lived.title.react": "A sparse override: 11 titles have a lived form of their own. The other 11 share the title of the year in progress.",
+      "tpl_year · lived.title.star": "A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress.",
+      "tpl_year · title.domain": "Left out: Love. No god rules it.",
+      "code.CodexScreen.ref": "Left out: the Void entry, which has no line.",
+      "code.AlmanacViews.CODEX_NOTE": "Left out: four entries no Almanac page names. Four are named here.",
+      "code.yearReactions.REACTION_ID": "Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name."
+    },
+    "by_hand": {
+      "ELEMENT_PAIR.carry_yin": {
+        "n": 8,
+        "note": "A sparse override (ruling 4): 8 cells can be read, written only where the yin Day Master reads differently.",
+        "why_by_hand": "a registry key with two lines a cell: the script has no key list for it. The 8 is the base's count (counts.md section 11)"
+      },
+      "ELEMENT_PAIR.mechanism_yin": {
+        "n": 19,
+        "note": "A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently.",
+        "why_by_hand": "a registry key with up to three lines a file. The 19 is the base's count"
+      },
+      "code.almanac.RARITY": {
+        "n": 11,
+        "note": "Left out: quiet. A quiet period has no phrase.",
+        "why_by_hand": "a code table with three forms: the script has no key list for it"
+      }
+    },
+    "skip": {
+      "tpl_depth · STRUCTURE · status": "86 notes serve all 87 states: two states read one note. No member is left out.",
+      "code.BlueprintFigures.TIE_ZH": "Four signs serve all six kinds: two pairs of kinds share a sign. No member is left out."
+    }
+  },
+  "field_edits": [
+    {
+      "page": "guidance.mentor",
+      "field": "Conversation: your messages",
+      "set": {
+        "from": "free"
+      },
+      "why": "QA B1: the client has no tier test. Any reader types and sends"
+    },
+    {
+      "page": "guidance.mentor",
+      "field": "Conversation: the Mentor's answers",
+      "set": {
+        "locked_for": [
+          "free",
+          "seeker"
+        ]
+      },
+      "why": "QA B1: a reader who is not an Advisor gets the lock line as the Mentor's bubble"
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Lock line of the years",
+      "set": {
+        "from": "seeker"
+      },
+      "why": "QA B2: the page is met at Seeker and Advisor only"
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "This decade favours: lean into and over",
+      "set": {
+        "from": "advisor"
+      },
+      "why": "QA B2: the page is met at Advisor only"
+    },
+    {
+      "page": "guidance.chapters.years",
+      "field": "This decade favours: part-of-life mark",
+      "set": {
+        "from": "advisor"
+      },
+      "why": "QA B2"
+    },
+    {
+      "page": "almanac.year.zodiac.meetings",
+      "field": "Back row: year name",
+      "set": {
+        "from": "seeker"
+      },
+      "why": "QA B2: the meetings are read by Seeker and Advisor"
+    },
+    {
+      "page": "almanac.year.zodiac.meetings",
+      "field": "Page count and minutes",
+      "set": {
+        "from": "seeker"
+      },
+      "why": "QA B2"
+    },
+    {
+      "page": "codex.hub",
+      "field": "Entry explanation",
+      "note_add": "from and locked_for both hold free on purpose: three of the eight entries are Free's and five are Seeker's (CodexScreen.jsx:31 to 116), so Free reads some and meets a lock on the others (ruling 54).",
+      "same_tier_lock": true,
+      "why": "QA S6, ruling 54"
+    },
+    {
+      "page": "codex.entry",
+      "field": "Entry explanation",
+      "note_add": "from and locked_for both hold free on purpose: three of the eight entries are Free's and five are Seeker's (CodexScreen.jsx:31 to 116), so Free reads some and meets a lock on the others (ruling 54).",
+      "same_tier_lock": true,
+      "why": "QA S6, ruling 54"
+    }
+  ],
+  "when_edits": [
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "World’s sign: part heading",
+      "var": "tpl_year · lived.title.world",
+      "replace": [
+        "(Seeker and Advisor)",
+        "(Advisor)"
+      ],
+      "why": "QA S7: AlmanacYearB2.jsx:199 pushes the world's sign for Advisor only"
+    },
+    {
+      "page": "almanac.year.energy.signs",
+      "field": "World’s sign: part paragraph",
+      "var": "tpl_year · lived.world",
+      "replace": [
+        "(Seeker and Advisor)",
+        "(Advisor)"
+      ],
+      "why": "QA S7"
+    }
+  ],
+  "fields_to_fixed": {
+    "why": "ruling 59 (QA S8): an interface line with the reader's own input in it is a label in fixed, with the slot shown as {name}",
+    "rows": [
+      {
+        "page": "compat.add.current",
+        "field": "Question and help line: their name set in",
+        "labels": [
+          "Which current moves through {name}?",
+          "Either choice only sets which way {name}’s life chapters run."
+        ]
+      },
+      {
+        "page": "compat.add.date",
+        "field": "Question: their name set in",
+        "labels": [
+          "When was {name} born?",
+          "When were they born?"
+        ]
+      },
+      {
+        "page": "compat.add.gender",
+        "field": "Question and help line: their name set in",
+        "labels": [
+          "What is {name}’s gender?",
+          "It sets which way {name}’s life chapters run."
+        ]
+      },
+      {
+        "page": "compat.add.hour",
+        "field": "Question: their name set in",
+        "labels": [
+          "Do you know {name}’s hour of birth?"
+        ]
+      }
+    ]
+  },
+  "locked_for_true_to_page": "ruling 54 (QA S6): the merge strips from locked_for every tier the page does not list. A lock a lower tier meets on the opening page of a reading is a field of that opening page.",
+  "binding_type_and_flags": "director's note 1: every entry of vars carries its own type and flags. The type is the variable's type. For a text variable the first text binding of a field takes the type as used on the page (the builder's field type, where that is a text type). The field's type is the type of its first binding. Where a builder typed a field as text and bound a derived or metric variable first, the first text binding is moved to the front. Director's note 2: AXIS_CHANGED stays off bindings and fields.",
+  "signal_test": {
+    "why": "ruling 61 (QA S1): the page signal is the tested one. signal.test is copied from work/2/qa/signals_fix.json. Phase 5 builds the page finder from test alone",
+    "route_null": "the 26 pages of Domains, Life Chapters, Stars and the Blueprint: the same journey screens open under app-reading and app-guidance, so the route is no test",
+    "year_reader": "the 13 year pages inside a reader take the reader id almanac-year-{which}-energy, -zodiac or -measures by their part. The year catalogue has no reader",
+    "overlay": [
+      "app.tabbar"
+    ]
+  },
+  "obsolete_status": {
+    "held_empty": "ruling 58 (QA N2): an obsolete row whose field holds no text (0 units, the row says it holds no text) has the status held_empty",
+    "lives_in_missing": {
+      "image.persona_painting": "the folder public/concept-arts/personas does not exist: 0 of 10 files were ever made (QA S9 gap 10)"
+    }
+  },
+  "page_edits": [
+    {
+      "id": "app.error",
+      "set": {
+        "tiers": [
+          "free",
+          "seeker",
+          "advisor"
+        ]
+      },
+      "why": "the census and the builder left the tiers empty. The error boundary wraps the whole app (components/ErrorBoundary.jsx), so a reader of any tier can meet it. Found by the tier rule of validate.py"
     }
   ]
 }

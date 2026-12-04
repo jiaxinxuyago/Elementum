@@ -25,7 +25,8 @@ for v in V:
 KINDS = {'primitive', 'compound', 'computed', 'calendar', 'pair', 'form', 'alternate'}
 TYPES = {'text.teaser', 'text.reading', 'text.vocab', 'text.template', 'metric', 'icon', 'image', 'derived'}
 CARRY = ('NEW_AXIS', 'SPECIAL_FAMILY', 'COUNT_UNPROVEN', 'AXIS_CHANGED'); FLAGS = set(CARRY) | {'NO_DOOR', 'NOT_IN_STATION'}
-STATUS = {'live', 'partial', 'planned', 'dormant'}; TIERS = ('to_write', 'to_home', 'part_only')
+STATUS = {'live', 'partial', 'planned', 'dormant'}; TIERS = ('to_write', 'to_home', 'part_only'); TEXT = ('text.teaser', 'text.reading', 'text.vocab', 'text.template'); RANK = {'free': 0, 'seeker': 1, 'advisor': 2}
+ROOT = os.path.abspath(HERE + '/../../../../..'); STN = ROOT + '/Reading/Database/templates/by_axis/json/'; REA01 = ROOT + '/Reading/Documents/REA_01_Archetype_System.md'
 BAD = re.compile(r'(?<![\w.·])(fate|destiny|lucky|fortune|verdict)(?![\w])', re.I)
 def prose(where, s):
     if not isinstance(s, str): return
@@ -49,6 +50,30 @@ for a in A:
         if not a['flag_note'].get(f): fail('flag with no note', f"axis {a['id']} {f}")
     for k in ('name', 'basis', 'unreachable', 'note'): prose(f"axis {a['id']} {k}", a.get(k))
     for f, n in a['flag_note'].items(): prose(f"axis {a['id']} flag_note {f}", n)
+rea01 = open(REA01, encoding='utf-8').read() if os.path.exists(REA01) else None; rea01_lines = rea01.split('\n') if rea01 else []
+HOME = D.get('folder_is_home', {}).get('map', {}); ENGINE_COUNTED = set(D.get('engine_counted_axes', {}).get('ids', []))
+for a in A:
+    # QA S9 gap 2: a compound's count is the product of its parts less the cells cut
+    if len(a['of']) >= 2 and all(p in AX for p in a['of']):
+        prod = 1
+        for p in a['of']: prod *= AX[p]['count']
+        m = re.search(r'(\d+) cut', a.get('unreachable') or '')
+        if a['count'] > prod: fail('compound count above the product of its parts', f"{a['id']}: {a['count']} against {prod}")
+        elif a['count'] < prod and a['id'] not in ENGINE_COUNTED:
+            if not m: fail('compound count under the product with no cells cut named', f"{a['id']}: {a['count']} against {prod}")
+            elif prod - int(m.group(1)) != a['count']: fail('compound count is not the product less the cells cut', f"{a['id']}: {prod} less {m.group(1)} is not {a['count']}")
+        elif a['id'] in ENGINE_COUNTED and not (a.get('unreachable') or '').strip(): fail('an axis counted by the engine does not say so', a['id'])
+    # QA S9 gap 7, ruling 55: NEW_AXIS from the disk and REA_01, not from the builder's own word
+    if a['status'] == 'live' and a['kind'] not in ('form', 'alternate') and a['id'] != 'NONE' and rea01 is not None and os.path.isdir(STN):
+        line = (a.get('new_axis_check') or {}).get('rea01_line')
+        named = isinstance(line, int) and 0 < line <= len(rea01_lines) and bool(rea01_lines[line - 1].strip())
+        literal = bool(re.search(r'(?<![A-Z_·])' + re.escape(a['id']) + r'(?![A-Z_·])', rea01)) or (a['display'] != a['id'] and a['display'] in rea01)
+        homed = os.path.isdir(STN + a['id']) or (a['id'] in HOME and os.path.isdir(STN + HOME[a['id']]['folder']))
+        if (not homed and not named) != ('NEW_AXIS' in a['flags']): fail('NEW_AXIS differs from the disk and REA_01', f"{a['id']}: folder of its own {homed}, named in REA_01 {named}, flagged {'NEW_AXIS' in a['flags']}")
+        if 'NEW_AXIS' in a['flags'] and literal: fail('NEW_AXIS differs from the disk and REA_01', f"{a['id']}: its id is written in REA_01")
+    if a.get('alias_of'): fail('an alias row is in the list of axes (ruling 60)', a['id'])
+    for al in a.get('alias_sets', []):
+        if AJ.get('aliases', {}).get(al['id'], {}).get('axis') != a['id']: fail('alias does not resolve', f"alias set {al['id']} of {a['id']}")
 for k, t in AJ.get('aliases', {}).items():
     if k in AX: fail('alias does not resolve', f'axis alias {k} is still an axis')
     if t['axis'] not in AX or (t.get('per') and t['per'] not in AX): fail('alias does not resolve', f'axis alias {k}')
@@ -70,8 +95,17 @@ for v in V:
     prod = v['count'] * v['forms'] * v['alternates']
     if v['type'] == 'derived':
         if v['units'] != 0 or v['written'] != 0: fail('units arithmetic', f'{i}: a derived fact has 0 units')
-    elif v['units'] != prod and not (v.get('notes') or '').strip(): fail('units arithmetic', f"{i}: {v['units']} is not {v['count']} × {v['forms']} × {v['alternates']} and notes give no reason")
-    if v['units'] > prod and v['type'] != 'derived' and 'counted' not in (v.get('notes') or '') and 'Units' not in (v.get('notes') or ''): fail('units arithmetic', f"{i}: {v['units']} is above {prod} and notes do not say how it was counted")
+    elif v['units'] != prod and not (v.get('units_reason') or '').strip(): fail('units arithmetic', f"{i}: {v['units']} is not {v['count']} × {v['forms']} × {v['alternates']} and it has no units_reason")
+    elif v['units'] == prod and 'units_reason' in v: fail('units arithmetic', f'{i}: units_reason on units that equal the product')
+    if v['units'] > prod and v['forms'] == 1 and v['type'] != 'derived' and 'COUNT_UNPROVEN' not in v['flags']: fail('units arithmetic', f"{i}: {v['units']} is above {v['count']} × {v['forms']} × {v['alternates']} with forms 1: forms or alternates are wrong")
+    if v['alternates'] > 1 and v['forms'] > 1 and not v.get('form_axis'): fail('units arithmetic', f'{i}: forms with no form axis')
+    # ruling 57: to_write, and the one display form
+    tw = v.get('to_write')
+    if tw is not None and (not isinstance(tw, int) or not 0 < tw < v['count'] or not v.get('to_write_note')): fail('to_write', f'{i}: {tw} against a count of {v["count"]}, or no note that names the members left out')
+    if v['status'] == 'live' and v['type'] not in ('metric', 'derived') and not v.get('per') and v['forms'] * v['alternates'] == 1 and v['units'] < v['count'] and tw is None and v['axis'] not in ('JIAZI', 'WORLD_YEAR') and i not in D.get('to_write', {}).get('skip', {}): fail('to_write', f"{i}: {v['units']} units on a count of {v['count']} and no to_write")
+    want = 'no axis' if v['axis'] == 'NONE' else f"{ax['display']} × {v['count']}" + (f' ({tw} to write)' if tw else '') + (', each year sign' if v.get('per') else '')
+    if v.get('shown_as') != want: fail('shown_as', f"{i}: {v.get('shown_as')} against {want}")
+    if ax['kind'] in ('computed', 'calendar', 'pair') and 'SPECIAL_FAMILY' not in v['flags']: fail('a variable on a computed, calendar or pair axis does not carry SPECIAL_FAMILY', i)
     if v.get('per'):
         pa = AX.get(v['per'])
         if not pa or pa['kind'] != 'calendar': fail('per is not a calendar axis', f"{i}: {v['per']}")
@@ -82,10 +116,9 @@ for v in V:
             if not isinstance(pw, int) or pw < 1 or len(v.get('per_signs_written') or []) != pw: fail('per_written', i)
             elif v['written'] > v['units'] * pw: fail('units arithmetic', f'{i}: written above units × per_written')
             elif v['units'] * pw > v['written'] + v.get('written_unreachable', 0): fail('units arithmetic', f'{i}: a sign written is not whole')
-            if not v.get('shown_as'): fail('per variable with no shown_as', i)
             keyed[v['per']].append(v)
     else:
-        for k in ('per_count', 'per_written', 'per_signs_written', 'shown_as', 'per_due_next'):
+        for k in ('per_count', 'per_written', 'per_signs_written', 'per_due_next'):
             if k in v: fail('a per key on a variable with no per', f'{i}: {k}')
         if v['type'] in ('metric', 'derived'):
             if v['written'] != 0: fail('units arithmetic', f'{i}: a metric or a derived fact is never written')
@@ -121,6 +154,14 @@ for r in RM.get('variables', []):
     if r['old'] in VAR: fail('a retired id is still a variable', r['old'])
 for k, t in RM.get('metric_aliases', {}).items():
     if t not in VAR: fail('alias does not resolve', f'{k} to {t}')
+# QA S2: an a and a b version of a line are alternates, never forms. Tested on every variable whose station keys are listed
+KBV = load(HERE + '/qa/station_keys_by_var.json') if os.path.exists(HERE + '/qa/station_keys_by_var.json') else {}
+for v in V:
+    ks = KBV.get(v['id']) or []
+    if len(ks) < 2: continue
+    ab = any(re.search(r'\.(a|b)$', k) for k in ks)
+    if ab and v['alternates'] != 2: fail('a and b keys counted as forms', f"{v['id']}: alternates {v['alternates']}")
+    if not ab and v['alternates'] != 1: fail('alternates with no a and b keys', v['id'])
 # ruling 29: the tier, worked out again
 for a in A:
     t = a.get('new_axis_tier')
@@ -140,7 +181,19 @@ ids = set(VAR)
 for k in VJ['keys']:
     if k['id'] in ids: fail('id used twice', 'key ' + k['id'])
     ids.add(k['id'])
-OST = {'written_no_page', 'old_design_only', 'parked_by_ruling', 'retired_ore', 'axis_obsolete', 'icon_unused', 'image_unused'}; oid = set()
+OST = {'written_no_page', 'old_design_only', 'parked_by_ruling', 'retired_ore', 'axis_obsolete', 'icon_unused', 'image_unused', 'held_empty'}; oid = set()
+def lives(li):
+    """QA S9 gap 10: the place an obsolete row names exists. A station path, a path under src or public, or a path from the repo root. A pattern is tested by its folder."""
+    if li.startswith('no constant'): return True
+    tok = re.split(r' · |, | \(|\. | and ', li)[0].strip().rstrip('.,:'); m_ = re.match(r'(\S+\.(?:jsx?|json|css|mjs|md))(?::\d+)?(?:\s|$)', tok); tok = m_.group(1) if m_ else re.sub(r':\d+.*$', '', tok)
+    A_ = ROOT + '/Elementum_App/'
+    cands = [A_ + tok] if tok.startswith(('src/', 'public/')) else [ROOT + '/' + tok] if tok.startswith(('Elementum_App/', 'Reading/')) else [A_ + 'public' + tok] if tok.startswith('/') else [STN + tok, A_ + 'src/' + tok, ROOT + '/' + tok]
+    for c in cands:
+        if '{' in c or '*' in c:
+            base = re.split(r'[{*]', c)[0]
+            if os.path.isdir(base if base.endswith('/') else os.path.dirname(base)): return True
+        elif os.path.exists(c): return True
+    return False
 for o in O:
     if o['id'] in oid: fail('id used twice', 'obsolete ' + o['id'])
     oid.add(o['id'])
@@ -148,8 +201,15 @@ for o in O:
     if o['status'] not in OST: fail('obsolete status', o['id'])
     if o['what'] not in ('variable', 'field', 'axis', 'icon', 'image', 'page'): fail('obsolete what', o['id'])
     if not o.get('lives_in') or not o.get('why'): fail('obsolete with no lives_in or why', o['id'])
+    elif os.path.isdir(STN) and lives(o['lives_in']) != o.get('lives_in_exists', True): fail('lives_in of an obsolete row', f"{o['id']}: {o['lives_in'][:70]} " + ('does not exist' if o.get('lives_in_exists', True) else 'exists and the row says it does not'))
+    if o['status'] == 'held_empty' and (o.get('units') or 'NO_DOOR' in (o.get('flags') or [])): fail('held_empty on a row that holds text', o['id'])
+    if o['status'] == 'written_no_page' and o.get('units') == 0 and 'holds no text' in o['why']: fail('written_no_page on a row that holds no text (ruling 58)', o['id'])
 
 # ---- pages
+SIGKEYS = {'hash', 'screen', 'reader', 'visible', 'absent', 'text', 'no_text', 'guide', 'no_guide', 'tab', 'no_tab'}; sig_seen = collections.defaultdict(list)
+SIGFIX = {r['id']: r['test'] for r in load(HERE + '/qa/signals_fix.json')['signals']} if os.path.exists(HERE + '/qa/signals_fix.json') else None
+SAME_TIER = {(e['page'], e['field']) for e in D.get('field_edits', []) if e.get('same_tier_lock')}
+KEEP = {(k['page'], k['var']) for k in D.get('field_flags_keep', [])}
 GEN = re.compile(r'\(\d+px\)|~\d+/\d+|^(div|span|p|h\d|svg|button|section)[.#\[]')
 pid = {}; field_at = set()
 for p in P:
@@ -158,7 +218,14 @@ for p in P:
     fx = p.get('fixed') or {}
     if not p['fields'] and not any(fx.get(k) for k in ('labels', 'icons', 'images', 'marks')): fail('a page with no fields and no fixed items', p['id'])
     sg = p.get('signal')
-    if not isinstance(sg, dict) or set(sg) != {'route', 'screen', 'reader', 'selector', 'text', 'how'} or not sg.get('how') or not (sg.get('route') or sg.get('selector') or sg.get('screen') or sg.get('text')): fail('signal form', p['id'])
+    if not isinstance(sg, dict) or set(sg) != {'route', 'screen', 'reader', 'selector', 'text', 'test', 'how'} or not sg.get('how'): fail('signal form', p['id'])
+    elif not isinstance(sg['test'], dict) or not sg['test'] or not set(sg['test']) <= SIGKEYS: fail('signal form', f"{p['id']}: test is empty or holds an unknown key")
+    else:
+        sig_seen[json.dumps(sg['test'], sort_keys=True, ensure_ascii=False)].append(p['id'])
+        if SIGFIX and SIGFIX.get(p['id']) != sg['test']: fail('signal test differs from the tested one (qa/signals_fix.json)', p['id'])
+    if any(t not in RANK for t in p['tiers']) or not p['tiers']: fail('page tiers', p['id'])
+    low = min(p['tiers'], key=RANK.get) if p['tiers'] else None
+    if p['fields'] and not any(RANK[f['from']] <= RANK[low] or low in f['locked_for'] for f in p['fields']): fail('a page with no field at its lowest tier', f"{p['id']}: {low}")
     if p['kind'] not in ('catalogue', 'art', 'reading', 'flow', 'utility'): fail('page kind', p['id'])
     prose(f"page {p['id']} name", p['name']); prose(f"page {p['id']} note", p.get('note'))
     names = collections.Counter(f['field'] for f in p['fields'])
@@ -169,19 +236,25 @@ for p in P:
         if GEN.search(f['field']): fail('a generated field name left in', w)
         if not f['vars']: fail('a field with no variable', w)
         if f['type'] not in TYPES: fail('field type', w)
-        if f['from'] not in ('free', 'seeker', 'advisor'): fail('field tier', w)
+        if f['from'] not in RANK: fail('field tier', w)
+        elif f['from'] not in p['tiers']: fail('field tier', f"{w}: from {f['from']} is not a tier of the page {p['tiers']}")
+        for t in f['locked_for']:
+            if t not in p['tiers']: fail('field tier', f'{w}: locked_for names {t}, which the page does not list (ruling 54)')
+            elif RANK[t] >= RANK[f['from']] and (p['id'], f['field']) not in SAME_TIER: fail('field tier', f"{w}: locked_for {t} is not under from {f['from']}")
+        if f['type'] != f['vars'][0].get('type'): fail('field type', f"{w}: {f['type']} is not the type of its first binding")
         if not isinstance(f['singleton'], bool) or ('all_shown' in f and f['all_shown'] is not True): fail('singleton or all_shown is not a boolean', w)
         need = set()
         for e in f['vars']:
             v = VAR.get(e['var'])
             if not v: fail('a field whose var is not in variables.json', f"{w}: {e['var']}"); continue
             if e['axis'] not in AX: fail('axis not in axes.json', f"field {w}: {e['axis']}")
+            if e.get('type') != v['type'] and not (v['type'] in TEXT and e.get('type') in TEXT): fail('binding type', f"{w}: {e['var']} is {v['type']} and the binding says {e.get('type')}")
+            if e.get('flags') != [x for x in v['flags'] if x != 'AXIS_CHANGED'] and not (set(e.get('flags') or []) - set(v['flags']) and (p['id'], e['var']) in KEEP): fail('binding flags', f"{w}: {e['var']}")
             if e['axis'] != v['axis'] or e['count'] != v['count'] or e.get('per') != v.get('per'): fail('a field binding differs from its variable', f"{w}: {e['var']} {e['axis']} × {e['count']} against {v['axis']} × {v['count']}")
             elif e['count'] != AX[e['axis']]['count']: fail('count differs from axis count', f"field {w}: {e['var']}")
             if p['id'] not in v['pages']: fail('a variable does not list a page that draws it', f"{e['var']}: {p['id']}")
-            need |= set(v['flags']); prose(f'field {w} when', e.get('when'))
-        for x in need:
-            if x not in f['flags']: fail('axis flag not carried', f'field {w}: {x}')
+            need |= set(e.get('flags') or []); prose(f'field {w} when', e.get('when'))
+        if set(f['flags']) != need or 'AXIS_CHANGED' in f['flags']: fail('field flags are not the union of its bindings, AXIS_CHANGED left out', w)
         for x in f['flags']:
             if x not in FLAGS or not f['flag_note'].get(x): fail('flag with no note', f'field {w} {x}')
         prose(f'field {w} name', f['field']); prose(f'field {w} note', f.get('note'))
@@ -192,6 +265,12 @@ for x in D.get('all_shown', []):
     f = next((f for f in pid.get(x['page'], {'fields': []})['fields'] if f['field'] == x['field']), None)
     if not f or not f.get('all_shown'): fail('all_shown of decisions.json is not on the field', f"{x['page']} · {x['field']}")
 
+for k, ids_ in sig_seen.items():
+    if len(ids_) > 1: fail('two pages share one signal test', ', '.join(ids_))
+census_order = [c['id'] for c in CENSUS['pages']]; mine = [p['id'] for p in P if p['id'] in census_order]
+if mine != [i for i in census_order if i in pid]: fail('pages are not in the order of the census', 'see pages.json')
+for i_, p in enumerate(P):
+    if p['id'] not in census_order and not (i_ > 0 and P[i_ - 1]['id'] in census_order): fail('a page outside the census is not set after a page of the census', p['id'])
 # ---- the census and the trace
 folded = {f['id']: f['into'] for f in PJ.get('folded_pages', [])}; where = {}
 for c in CENSUS['pages'] + CENSUS.get('obsolete_pages', []):
@@ -215,6 +294,7 @@ for t in T:
     elif t['to'] == 'fixed':
         if at not in pid: fail('a trace row points at no page', f"{t['page']} #{t['ord']}: {at}")
         elif t.get('list') not in ('labels', 'icons', 'images', 'marks'): fail('a trace row names no fixed list', f"{t['page']} #{t['ord']}")
+        elif not pid[at]['fixed'].get(t['list']): fail('a fixed trace row lands in an empty list', f"{t['page']} #{t['ord']}: {at} · {t['list']}")
     elif t['to'] == 'obsolete':
         if (t.get('row') or t['page']) not in oid: fail('a trace row points at no obsolete row', f"{t['page']} #{t['ord']}: {t.get('row')}")
     else: fail('a trace row with an unknown place', f"{t['page']} #{t['ord']}: {t['to']}")
@@ -223,7 +303,7 @@ for t in T:
 C = collections.Counter
 def show(title, d): print(f'{title}: ' + ', '.join(f'{k} {v}' for k, v in d.items()))
 print(f'axes {len(A)}'); show('  by kind', dict(C(a['kind'] for a in A).most_common())); show('  by status', dict(C(a['status'] for a in A))); show('  new axes by tier', dict(C(a['new_axis_tier'] for a in A if a.get('new_axis_tier'))))
-print(f"variables {len(V)}, keys {len(VJ['keys'])}"); show('  by type', dict(C(v['type'] for v in V).most_common())); show('  by status', dict(C(v['status'] for v in V).most_common()))
+print(f"variables {len(V)}, keys {len(VJ['keys'])}, with to_write {sum(1 for v in V if v.get('to_write'))}, with units_reason {sum(1 for v in V if v.get('units_reason'))}"); show('  by type', dict(C(v['type'] for v in V).most_common())); show('  by status', dict(C(v['status'] for v in V).most_common()))
 YEAR = ('JIAZI', 'WORLD_YEAR')
 print('  units by type. Chart classes: needed, written, missing (planned and partial), dormant. Each year sign: the need of one sign, written over the signs written.')
 for t in ('text.reading', 'text.vocab', 'text.template', 'text.teaser', 'icon', 'image', 'metric', 'derived'):

@@ -234,10 +234,10 @@
   },
   {
    "t": "The star day line (tpl_almanac · STAR · day)",
-   "taken": "STAR_DAY × 8 with 5 units",
+   "taken": "STAR_DAY × 8 with to_write 5 and the three left out named",
    "other": "a new set of the five stars that can lead a day",
-   "why": "Two of the three missing stars read nothing at all and only one reads another variable, so the case is not the one ruling 45 names.",
-   "from": "merge"
+   "why": "Ruling 57: the count stays the axis count and the display adds (5 to write). 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line and never lead a day.",
+   "from": "merge, ruling 57"
   },
   {
    "t": "The advice line of a period",
@@ -315,6 +315,34 @@
    "other": "the count of the set it ranges over",
    "why": "It is worked out and never written.",
    "from": "merge"
+  },
+  {
+   "t": "The alternates of MEASURES.day_line",
+   "taken": "DAY_MEASURE_BAND × 15 with 2 alternates, 30 units",
+   "other": "15 units, one line a band",
+   "why": "Ruling 9 does not ask for alternates. The total of CBR-1 A (150 units) only holds with them, and a daily reader should not meet the same line each day.",
+   "from": "base, QA N11"
+  },
+  {
+   "t": "GOD_DOMAIN_PERIOD_SIDE among the five compounds of ruling 55",
+   "taken": "NEW_AXIS in the tier to_write",
+   "other": "to_home, as ruling 55 says of all five",
+   "why": "The rule of ruling 29 gives to_write: the month's fuller parts-of-life line (CBR-2 A, 60 units) is planned on this class and not written. The other four are to_home.",
+   "from": "merge"
+  },
+  {
+   "t": "FUNCTION_MEASURE",
+   "taken": "not a new axis: the folder FUNCTION_METRICS is its home",
+   "other": "NEW_AXIS, as the five compounds",
+   "why": "The folder holds the fifteen measures under another name. Ruling 55 names five compounds and not this one.",
+   "from": "QA S3, merge"
+  },
+  {
+   "t": "A sparse override and to_write",
+   "taken": "to_write is the number of cells written today (carry_yin 8, mechanism_yin 19, the lived titles 11 and 8)",
+   "other": "no to_write, since any cell may gain an override",
+   "why": "The count shown should not read as 115 or 25 lines to write. An override is written only where the reading differs (ruling 4).",
+   "from": "merge, ruling 57"
   }
  ]
 }
