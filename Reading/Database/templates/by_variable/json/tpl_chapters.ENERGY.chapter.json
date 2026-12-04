@@ -31,7 +31,8 @@
     "pages": [
       "guidance.chapters.board",
       "guidance.chapters.chapter",
-      "guidance.chapters.decade"
+      "guidance.chapters.decade",
+      "guidance.chapters.sections"
     ],
     "new_since_beta1": true
   },
@@ -71,6 +72,16 @@
       "locked_for": [
         "free"
       ],
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Chapter energy reading",
+      "shown": "Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40",
+      "type": "text.reading",
+      "from": "seeker",
       "flags": [
         "NEW_AXIS"
       ]

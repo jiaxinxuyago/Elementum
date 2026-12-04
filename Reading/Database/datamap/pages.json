@@ -16938,6 +16938,120 @@
             "NOT_IN_STATION": "code.chaptersResolve.brings: the text is held in code. code.archetypeSchema.ELEMENTS: the text is held in code."
           },
           "note": "One sentence after the Seek row (chaptersResolve.js:157)."
+        },
+        {
+          "field": "Underneath heading of the chapter",
+          "vars": [
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "type": "text.vocab",
+              "axis": "ELEMENT",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ]
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "type": "text.vocab",
+              "axis": "FAMILY",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ]
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec",
+          "flags": [
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "NOT_IN_STATION": "code.archetypeSchema.ELEMENTS: the text is held in code. code.k2.K2_FUNCTIONS: the text is held in code."
+          },
+          "note": "The chapter's reading run on to a page of its own, met at a frame of 667. \"Underneath · {element}, {function}\": the ground of the chapter's energy (ChaptersViews.jsx:246). The word \"Underneath\" is a label."
+        },
+        {
+          "field": "Chapter energy reading",
+          "vars": [
+            {
+              "var": "tpl_chapters · ENERGY · chapter",
+              "type": "text.reading",
+              "axis": "FAMILY_GATE_DIRECTION",
+              "count": 40,
+              "flags": [
+                "NEW_AXIS"
+              ]
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "type": "text.vocab",
+              "axis": "ELEMENT",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills the slot for {el}"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
+          "flags": [
+            "NEW_AXIS",
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "NEW_AXIS": "FAMILY_GATE_DIRECTION × 40 (to_home).",
+            "NOT_IN_STATION": "code.archetypeSchema.ELEMENTS: the text is held in code."
+          },
+          "note": "The chapter's reading run on to a page of its own, met at a frame of 667. c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\"."
+        },
+        {
+          "field": "Chapter ground line",
+          "vars": [
+            {
+              "var": "tpl_chapters · TEMPLATED · ground",
+              "type": "text.reading",
+              "axis": "GROUND_DIRECTION",
+              "count": 10,
+              "flags": [
+                "NEW_AXIS",
+                "SPECIAL_FAMILY"
+              ]
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "type": "text.vocab",
+              "axis": "ELEMENT",
+              "count": 5,
+              "flags": [
+                "NOT_IN_STATION"
+              ],
+              "when": "fills the slot for {el} and {g}"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > p.elpos-domread.dp-text",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "flag_note": {
+            "NEW_AXIS": "GROUND_DIRECTION × 10 (to_home).",
+            "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND).",
+            "NOT_IN_STATION": "code.archetypeSchema.ELEMENTS: the text is held in code."
+          },
+          "note": "The chapter's reading run on to a page of its own, met at a frame of 667. c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:46, 149, 163 to 165). The Almanac's ground line is the fallback and is not reached, since every chapter key is written."
         }
       ],
       "fixed": {
@@ -23842,7 +23956,7 @@
         "text": null,
         "test": {
           "reader": "^almanac-day-sits-",
-          "visible": "section.alp .adb-flow"
+          "visible": "section.alp .adb-flow, section.alp .al-advice"
         },
         "how": "route app-day. view sits. card reader almanac-day-sits-{date}. one page is one section.alp. section read. told by section.alp div.adb-flow."
       },
@@ -27227,7 +27341,7 @@
         "text": null,
         "test": {
           "reader": "^almanac-month-sits-",
-          "visible": "section.alp img.amb-art"
+          "visible": "section.alp img.amb-art, section.alp .al-advice"
         },
         "how": "route app-month. view sits. card reader almanac-month-sits-{start}. one page is one section.alp. section read, with advice glued to it. told by section.alp img.paper-art.amb-art."
       },

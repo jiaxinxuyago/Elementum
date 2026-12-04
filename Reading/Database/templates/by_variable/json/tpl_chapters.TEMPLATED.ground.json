@@ -34,7 +34,8 @@
     "pages": [
       "guidance.chapters.board",
       "guidance.chapters.chapter",
-      "guidance.chapters.decade"
+      "guidance.chapters.decade",
+      "guidance.chapters.sections"
     ],
     "new_since_beta1": true
   },
@@ -76,6 +77,17 @@
       "locked_for": [
         "free"
       ],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Chapter ground line",
+      "shown": "Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10",
+      "type": "text.reading",
+      "from": "seeker",
       "flags": [
         "NEW_AXIS",
         "SPECIAL_FAMILY"

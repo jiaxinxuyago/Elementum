@@ -31,6 +31,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `guidance.chapters.board`: Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 (text.reading, from seeker, NEW_AXIS)
 - `guidance.chapters.chapter`: Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 (text.reading, from seeker, NEW_AXIS)
 - `guidance.chapters.decade`: Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 (text.reading, from seeker, NEW_AXIS)
+- `guidance.chapters.sections`: Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 (text.reading, from seeker, NEW_AXIS)
 
 ## Members of FAMILY·GATE·DIRECTION × 40
 

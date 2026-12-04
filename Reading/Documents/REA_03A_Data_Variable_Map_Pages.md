@@ -2,9 +2,9 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash a2d67a70e8a4). -->
+<!-- Made from Reading/Database/datamap/ (source hash acde7dd0acbe). -->
 
-135 pages and 1,042 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+135 pages and 1,045 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 How to read a table. The first column is the display form `[UI Field] - [Var] - [AXIS] × [Count]`, one row for each variable a field can draw. `(n to write)` means the variable is read for fewer members than its axis holds. `, each year sign` means the line is written again for every year. `no axis` is a derived number or date. A field with more than one row draws them together or picks between them. Where it picks, the last column says when. **From** is the lowest tier that sees the field, and a tier after "locked for" sees a lock in its place. **Marks** holds the flags of the variable, "singleton" for the reader's own persistent chart data drawn once, and "all shown" for a set every reader sees whole. A catalogue or an art page lists its singletons first. A field that one tier sees and the same tier meets locked has its reason under the table. The types, the flags and the axes are explained in REA_03.
 
@@ -1047,7 +1047,7 @@ Utility page · Free, Seeker, Advisor · 5 fields · component `JourneyStage (th
 
 Fixed, the same for every reader: 12 interface labels, 5 icons, 0 pictures, 0 marks.
 
-## Guidance · 28 pages, 272 fields
+## Guidance · 28 pages, 275 fields
 
 <a id="guidance-blueprint-open"></a>
 
@@ -1453,7 +1453,7 @@ Fixed, the same for every reader: 17 interface labels, 3 icons, 1 picture, 0 mar
 
 ### `guidance.chapters.sections` · Life Chapters: sections page
 
-Reading page · Seeker, Advisor · 14 fields · component `ChaptersPage`.
+Reading page · Seeker, Advisor · 17 fields · component `ChaptersPage`.
 
 Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of a chapter that runs on: part-of-life lines, working with it, what the decade favours, the lived years.
 
@@ -1482,6 +1482,12 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Seek: which decade brings it - code.chaptersResolve.brings - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
 | Seek: which decade brings it - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for the element |
 | Seek: which decade brings it - derived.date - no axis | derived | Seeker |   | the first year of that decade |
+| Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION |   |
+| Underneath heading of the chapter - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Seeker | NOT_IN_STATION |   |
+| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker | NEW_AXIS |   |
+| Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for {el} |
+| Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
+| Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for {el} and {g} |
 
 Fixed, the same for every reader: 14 interface labels, 3 icons, 1 picture, 0 marks.
 

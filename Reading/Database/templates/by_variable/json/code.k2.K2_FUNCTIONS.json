@@ -457,6 +457,16 @@
       ]
     },
     {
+      "page": "guidance.chapters.sections",
+      "field": "Underneath heading of the chapter",
+      "shown": "Underneath heading of the chapter - code.k2.K2_FUNCTIONS - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
       "page": "guidance.chapters.years",
       "field": "Year card: function",
       "shown": "Year card: function - code.k2.K2_FUNCTIONS - FAMILY × 5",

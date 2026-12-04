@@ -2530,7 +2530,8 @@
       "pages": [
         "guidance.chapters.board",
         "guidance.chapters.chapter",
-        "guidance.chapters.decade"
+        "guidance.chapters.decade",
+        "guidance.chapters.sections"
       ],
       "flags": [
         "NEW_AXIS"
@@ -2816,7 +2817,8 @@
       "pages": [
         "guidance.chapters.board",
         "guidance.chapters.chapter",
-        "guidance.chapters.decade"
+        "guidance.chapters.decade",
+        "guidance.chapters.sections"
       ],
       "flags": [
         "NEW_AXIS",

@@ -63,6 +63,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `guidance.chapters.decade`: Decade label - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION)
 - `guidance.chapters.gap`: Decade label - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION)
 - `guidance.chapters.sections`: Seek: element and function - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from seeker, singleton, NOT_IN_STATION)
+- `guidance.chapters.sections`: Underneath heading of the chapter - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from seeker, NOT_IN_STATION)
 - `guidance.chapters.years`: Year card: function - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from advisor, NOT_IN_STATION)
 - `almanac.day`: Header: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: the last word: the function the period stem belongs to
 - `almanac.day.sits.open`: Advice line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: slot {fn}: the function of the period's energy

@@ -1093,6 +1093,38 @@
       ]
     },
     {
+      "page": "guidance.chapters.sections",
+      "field": "Underneath heading of the chapter",
+      "shown": "Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Chapter energy reading",
+      "shown": "Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot for {el}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "guidance.chapters.sections",
+      "field": "Chapter ground line",
+      "shown": "Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "seeker",
+      "when": "fills the slot for {el} and {g}",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
       "page": "guidance.chapters.years",
       "field": "Year card: head",
       "shown": "Year card: head - code.archetypeSchema.ELEMENTS - ELEMENT × 5",

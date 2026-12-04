@@ -114,6 +114,9 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `guidance.chapters.sections`: Working with it line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot for {el}
 - `guidance.chapters.sections`: Seek: element and function - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from seeker, singleton, NOT_IN_STATION)
 - `guidance.chapters.sections`: Seek: which decade brings it - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot for the element
+- `guidance.chapters.sections`: Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from seeker, NOT_IN_STATION)
+- `guidance.chapters.sections`: Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot for {el}
+- `guidance.chapters.sections`: Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from seeker, NOT_IN_STATION). When: fills the slot for {el} and {g}
 - `guidance.chapters.years`: Year card: head - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot for the year's element
 - `guidance.chapters.years`: Year card: new decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot for the new decade's element
 - `guidance.chapters.years`: Year card: energy line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from advisor, NOT_IN_STATION). When: fills the slot for {el}

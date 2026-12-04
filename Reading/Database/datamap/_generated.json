@@ -6,11 +6,11 @@
     "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
     "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
   },
-  "hash": "a2d67a70e8a41828e0ef514dfc5f0863fc24f1d20bbf435236dff84a236115aa",
+  "hash": "acde7dd0acbea398c5cebb87a7515dcf575b61929def89dfb3dd5ade7c5e4c40",
   "source": {
     "axes.json": "f7e333e5a9f4b3ee092dfc59aded34ad8c84c9a286f28868b43e10ad9ef75a67",
-    "variables.json": "ddd026e2b95f2b92844fadcd17f4ba5e55a7256f25ee900a622f887e98226f6d",
-    "pages.json": "708a04a1bcbc4d1f444a36f99cab3ba70278e79fe358c7aad0677431100ebe83",
+    "variables.json": "43d964e26faa7c3c78ffbd148e1904f3799b9be4841d7e8b98652c68806abe9e",
+    "pages.json": "e2e6c27cf9fedb460816644da07fbe05380e2e80bd279f0a0d0644a733bbe443",
     "obsolete.json": "f9d7894cfc9ea3ae8130e971aa9a7c365a48ef50559bc0dea5649f7a5af24423"
   },
   "totals": {
@@ -18,12 +18,12 @@
     "variables": 358,
     "keys": 14,
     "pages": 135,
-    "fields": 1042,
-    "bindings": 1600,
+    "fields": 1045,
+    "bindings": 1606,
     "obsolete": 265
   },
   "binary": {
-    "Reading/Database/REA_03_generation_schema.xlsx": "ba026d0c97ea2a5759373a8f6633a2ac7ed7a3a78c4651090088d7b23a5d7a71"
+    "Reading/Database/REA_03_generation_schema.xlsx": "309cde46ede6e4c62d2aa45b6ad653ce4ecfa0ad8e64b71d5ddf70f9a1ab2257"
   },
   "writers": {
     "docs": [

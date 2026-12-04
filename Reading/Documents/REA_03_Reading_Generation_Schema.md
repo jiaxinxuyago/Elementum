@@ -77,9 +77,9 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a2d67a70e8a4). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash acde7dd0acbe). Do not edit between the marks. -->
 
-The map holds 133 axes, 358 variables, 135 pages and 1,042 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 217 fields home to a special family.
+The map holds 133 axes, 358 variables, 135 pages and 1,045 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 218 fields home to a special family.
 
 Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.
 
@@ -270,7 +270,7 @@ Five compounds are new by ruling 55: their content is written and drawn, and it 
 | `FAMILY·POLE` | 15 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and 4 more |
 | `FAMILY·BRIDGE` (S) | 10 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and 4 more |
 | `FAMILY·DIRECTION` | 10 | compound | 3 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_chapters.json | 7: almanac.day.sits.open, almanac.month.sits.open and 5 more |
-| `FAMILY·GATE·DIRECTION` | 40 | compound | 1 | none | station TEMPLATED/tpl_chapters.json | 3: guidance.chapters.board, guidance.chapters.chapter and 1 more |
+| `FAMILY·GATE·DIRECTION` | 40 | compound | 1 | none | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.chapter and 2 more |
 | `FAMILY·DOMAIN·DIRECTION` | 80 | compound | 2 | none | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.decade and 2 more |
 | `CONDITION·FAMILY` | 12 | compound | 1 | none | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
 | `LEVEL` (S) | 5 | computed | 1 | none | code components/journey/MetricBars.jsx | 3: reading.energy.fn.measures, almanac.day.cond.measures and 1 more |
@@ -278,7 +278,7 @@ Five compounds are new by ruling 55: their content is written and drawn, and it 
 | `LIFT` (S) | 5 | computed | 1 | none | code components/dashboard/almanac/almanacResolve.js | 7: guidance.chapters.chapter, almanac.day and 5 more |
 | `FAMILY·PERIOD·POLE` (S) | 13 | computed | 3 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json | 6: almanac.day, almanac.day.sits.week and 4 more |
 | `GROUND` (S) | 5 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day.sits.work.energy, almanac.month.sits.work.energy |
-| `GROUND·DIRECTION` (S) | 10 | computed | 1 | none | station TEMPLATED/tpl_chapters.json | 3: guidance.chapters.board, guidance.chapters.chapter and 1 more |
+| `GROUND·DIRECTION` (S) | 10 | computed | 1 | none | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.chapter and 2 more |
 | `NEED_STATE` (S) | 7 | computed | 1 | none | station TEMPLATED/tpl_type.json | 2: reading.catalogue, reading.daymaster.type |
 | `BRIDGE` (S) | 2 | computed | 1 | none | station TEMPLATED/tpl_ladder.json | 5: revelation.story.rx, reading.daymaster.five and 3 more |
 | `STRENGTH_TEST_OUTCOME` (S) | 4 | computed | 1 | none | station TEMPLATED/tpl_codex_tests.json | 1: reading.dm.run |
@@ -335,7 +335,7 @@ No variable is keyed by these alone. Each is a part of a compound or a set of ou
 
 ### 4. Fields that home to a special family
 
-217 fields draw a variable whose home is not a plain archetype family: a class of the calendar, of two charts at once, or an outcome the engine works out. The table groups them by family with the reason. A field that draws variables of two families is counted under each, so the Fields column sums to more than 217. Part 7 lists every one of them, page by page.
+218 fields draw a variable whose home is not a plain archetype family: a class of the calendar, of two charts at once, or an outcome the engine works out. The table groups them by family with the reason. A field that draws variables of two families is counted under each, so the Fields column sums to more than 218. Part 7 lists every one of them, page by page.
 
 | Family | Count | Kind | Fields | Pages | Why it is special |
 |---|---|---|---|---|---|
@@ -362,7 +362,7 @@ No variable is keyed by these alone. Each is a part of a compound or a set of ou
 | `FAMILY·ENERGY_STATE` | 17 | computed | 10 | 8 | Keyed by a computed state of a period (ENERGY_STATE). |
 | `FAMILY·PERIOD·POLE` | 13 | computed | 8 | 6 | Computed for a period, not a standing class of the chart. |
 | `GROUND` | 5 | computed | 2 | 2 | Computed from a period's own stem and branch. |
-| `GROUND·DIRECTION` | 10 | computed | 3 | 3 | One of its parts is computed (GROUND). |
+| `GROUND·DIRECTION` | 10 | computed | 4 | 4 | One of its parts is computed (GROUND). |
 | `NEED_STATE` | 7 | computed | 2 | 2 | A computed state (ruling 23). |
 | `BRIDGE` | 2 | computed | 5 | 5 | A computed case (ruling 23). |
 | `STRENGTH_TEST_OUTCOME` | 4 | computed | 1 | 1 | A computed outcome (ruling 23). |
@@ -583,7 +583,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 - `FAMILY·ENERGY_STATE × 17`, 10 fields on 8 pages. `guidance.chapters.decade`: Year card: energy line. `guidance.chapters.years`: Year card: energy line. `almanac.day.cond.measures`: Measure: its line (Drive). `almanac.day.sits.open`: Day reading: what leads the day. `almanac.day.sits.work.energy`: Energy line of the day. `almanac.month.sits.open`: Month reading: what leads the month. `almanac.month.sits.work.energy`: Energy line of the month. `almanac.year.energy.portrait`: Line to keep / How the year feels: paragraph / What you are made of: paragraph.
 - `FAMILY·PERIOD·POLE × 13`, 8 fields on 6 pages. `almanac.day`: Header: headline. `almanac.day.sits.week`: Days to plan around: headline of the day. `almanac.hub`: Day tile: headline / Month tile: headline / Year tile: headline. `almanac.month`: Header: headline. `almanac.month.sits.behind`: Days to plan around this month: headline of the day. `almanac.year.zodiac.animal`: The seasons: paragraph.
 - `GROUND × 5`, 2 fields on 2 pages. `almanac.day.sits.work.energy`: Ground line (the energy under it). `almanac.month.sits.work.energy`: Ground line (the energy under it).
-- `GROUND·DIRECTION × 10`, 3 fields on 3 pages. `guidance.chapters.board`: Chapter ground line. `guidance.chapters.chapter`: Chapter ground line. `guidance.chapters.decade`: Decade ground line.
+- `GROUND·DIRECTION × 10`, 4 fields on 4 pages. `guidance.chapters.board`: Chapter ground line. `guidance.chapters.chapter`: Chapter ground line. `guidance.chapters.decade`: Decade ground line. `guidance.chapters.sections`: Chapter ground line.
 - `NEED_STATE × 7`, 2 fields on 2 pages. `reading.catalogue`: Type line. `reading.daymaster.type`: Type line (a Balanced chart).
 - `BRIDGE × 2`, 5 fields on 5 pages. `revelation.story.rx`: Start here: the step. `reading.daymaster.five`: Energy row: try line. `reading.daymaster.type`: Start here: the step. `reading.energy.fn.remedy`: To try. `reading.energy.fn.where`: To try.
 - `STRENGTH_TEST_OUTCOME × 4`, 1 field on 1 page. `reading.dm.run`: Codex: score line.
@@ -634,14 +634,14 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a2d67a70e8a4). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash acde7dd0acbe). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
 | Axes | 133 | By kind: primitive 37, computed 46, compound 29, pair 7, calendar 8, form 5, alternate 1. By status: live 122, obsolete 11. New: 101 (to write 11, to home 76, part only 14) |
 | Variables | 358 | By status: live 331, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
 | Pages | 135 | By area: firstrun 12, revelation 6, reading 25, guidance 28, codex 2, almanac 36, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 90, catalogue 11, utility 8. Read from code and not walked: 7 |
-| Fields | 1,042 | 1,600 bindings to variables. By type: text.reading 154, text.vocab 212, text.template 125, text.teaser 19, icon 95, image 144, metric 85, derived 208. Singleton 239, shown whole 9 |
+| Fields | 1,045 | 1,606 bindings to variables. By type: text.reading 156, text.vocab 213, text.template 125, text.teaser 19, icon 95, image 144, metric 85, derived 208. Singleton 239, shown whole 9 |
 | Obsolete rows | 265 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 120, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
 
 ### Variables by type and status, and their units
@@ -689,7 +689,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 
 - On axes: NEW_AXIS 101, AXIS_CHANGED 10, SPECIAL_FAMILY 67.
 - On variables: AXIS_CHANGED 119, NEW_AXIS 187, SPECIAL_FAMILY 116, NOT_IN_STATION 88, COUNT_UNPROVEN 2.
-- On fields: NEW_AXIS 443, NOT_IN_STATION 308, SPECIAL_FAMILY 217, COUNT_UNPROVEN 4.
+- On fields: NEW_AXIS 445, NOT_IN_STATION 311, SPECIAL_FAMILY 218, COUNT_UNPROVEN 4.
 - `NO_DOOR` sits on 78 rows of the obsolete list and on no variable.
 
 ### Pages and fields by area
@@ -699,7 +699,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 | First run | 12 | 11 | 11 |
 | The revelation | 6 | 55 | 74 |
 | Reading | 25 | 285 | 409 |
-| Guidance | 28 | 272 | 473 |
+| Guidance | 28 | 275 | 479 |
 | Codex | 2 | 8 | 16 |
 | Almanac | 36 | 272 | 458 |
 | Compatibility | 14 | 107 | 122 |
@@ -714,7 +714,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a2d67a70e8a4). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash acde7dd0acbe). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -726,12 +726,12 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
-| `ELEMENT` | The five elements | 5 |   | `ELEMENT` | 14 | 309 |   |
+| `ELEMENT` | The five elements | 5 |   | `ELEMENT` | 14 | 312 |   |
 | `POLARITY` | Yang and yin | 2 |   |   | 2 | 6 | NEW_AXIS (to home) |
 | `STEM` | The ten Day Masters | 10 |   | `STEM` | 17 | 156 |   |
 | `BRANCH` | The twelve branches | 12 |   |   | 1 | 4 | NEW_AXIS (to home) |
 | `GOD` | The ten gods | 10 |   | `GOD` | 6 | 19 |   |
-| `FAMILY` | Function (the five families of the ten gods) | 5 |   | `FAMILY` | 14 | 83 | AXIS_CHANGED |
+| `FAMILY` | Function (the five families of the ten gods) | 5 |   | `FAMILY` | 14 | 84 | AXIS_CHANGED |
 | `CONDITION` | The condition of the Day Master | 3 |   | `CONDITION` | 10 | 33 | AXIS_CHANGED |
 | `REMEDY` | The remedy | 2 |   | `CONDITION` | 2 | 2 | AXIS_CHANGED |
 | `STRENGTH` | Strong or weak | 2 |   |   | 0 | 0 | NEW_AXIS (part only) |
@@ -786,7 +786,7 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `FAMILY·POLE` | Function by grow, release, keep | 15 | FAMILY × POLE |   | 1 | 6 | NEW_AXIS (to home) |
 | `FAMILY·BRIDGE` | Function by a bridging case | 10 | FAMILY × BRIDGE |   | 1 | 6 | NEW_AXIS (to home), SPECIAL_FAMILY |
 | `FAMILY·DIRECTION` | Function by grow or release | 10 | FAMILY × DIRECTION |   | 3 | 8 | NEW_AXIS (to home) |
-| `FAMILY·GATE·DIRECTION` | Function by gate, to grow or to release | 40 | FAMILY × GATE × DIRECTION |   | 1 | 3 | NEW_AXIS (to home) |
+| `FAMILY·GATE·DIRECTION` | Function by gate, to grow or to release | 40 | FAMILY × GATE × DIRECTION |   | 1 | 4 | NEW_AXIS (to home) |
 | `FAMILY·DOMAIN·DIRECTION` | Function by part of life, to grow or to release | 80 | FAMILY × DOMAIN × DIRECTION |   | 2 | 6 | NEW_AXIS (to home) |
 | `CONDITION·FAMILY` | Condition by function (not the core) | 12 | CONDITION × FAMILY |   | 1 | 1 | NEW_AXIS (to home) |
 
@@ -804,7 +804,7 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `FAMILY·PERIOD·POLE` | Function of a period's energy by grow, release, even | 13 | FAMILY × POLE |   | 3 | 9 | NEW_AXIS (to home), SPECIAL_FAMILY |
 | `PERIOD_SIDE` | A period that helps or weighs | 2 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
 | `GROUND` | The ground under a period's energy | 5 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `GROUND·DIRECTION` | Ground by grow or release | 10 | GROUND × DIRECTION |   | 1 | 3 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `GROUND·DIRECTION` | Ground by grow or release | 10 | GROUND × DIRECTION |   | 1 | 4 | NEW_AXIS (to home), SPECIAL_FAMILY |
 | `CARRY_STATE` | The carry states of an energy | 8 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
 | `NEED_STATE` | What the chart needs | 7 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
 | `BRIDGE` | The two bridging cases | 2 |   |   | 1 | 5 | NEW_AXIS (to home), SPECIAL_FAMILY |
@@ -1194,7 +1194,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a2d67a70e8a4). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash acde7dd0acbe). Do not edit between the marks. -->
 
 358 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1711,9 +1711,9 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a2d67a70e8a4). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash acde7dd0acbe). Do not edit between the marks. -->
 
-135 pages and 1,042 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+135 pages and 1,045 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 | Area | Page | Name | Kind | Tiers | Fields | Bindings |
 |---|---|---|---|---|---|---|
@@ -1773,7 +1773,7 @@ These never change with the chart, so they are not variables. A page counts them
 | Guidance | [`guidance.chapters.decade`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-decade) | Life Chapters: decade page | reading | Free, Seeker, Advisor | 33 | 58 |
 | Guidance | [`guidance.chapters.gap`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-gap) | Life Chapters: gap page | reading | Free, Seeker, Advisor | 10 | 18 |
 | Guidance | [`guidance.chapters.open`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-open) | Life Chapters: the opening page | reading | Free, Seeker, Advisor | 9 | 14 |
-| Guidance | [`guidance.chapters.sections`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-sections) | Life Chapters: sections page | reading | Seeker, Advisor | 14 | 23 |
+| Guidance | [`guidance.chapters.sections`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-sections) | Life Chapters: sections page | reading | Seeker, Advisor | 17 | 29 |
 | Guidance | [`guidance.chapters.years`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-years) | Life Chapters: years page | reading | Advisor | 17 | 25 |
 | Guidance | [`guidance.domain.decade`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-decade) | A domain: by decade (Advisor tab) | reading | Advisor | 5 | 9 |
 | Guidance | [`guidance.domain.how`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-how) | A domain: how you are | reading | Free, Seeker, Advisor | 12 | 25 |
@@ -1860,7 +1860,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash a2d67a70e8a4). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash acde7dd0acbe). Do not edit between the marks. -->
 
 265 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

@@ -31,6 +31,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `guidance.chapters.board`: Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY)
 - `guidance.chapters.chapter`: Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY)
 - `guidance.chapters.decade`: Decade ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY)
+- `guidance.chapters.sections`: Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY)
 
 ## Members of GROUND·DIRECTION × 10
 
