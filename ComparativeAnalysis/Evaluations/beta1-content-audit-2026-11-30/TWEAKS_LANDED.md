@@ -553,3 +553,62 @@ Open, for the owner or the content side:
 Not verified: no re-score yet and no independent reading of the landed pages; no screen was opened in a browser (the Blueprint, Domains and seat screens print whatever unit the resolver returns, and no `.jsx` file was edited). The DOM-3 and DOM-1 gate rules are word patterns: they pass the landed station and fail the live one where the audit found the breach, but a sentence of the shape in other words would pass them.
 
 Reverse by: restore a unit from `candidates.__ore.retired_2026-12-03_beta1_batch` in its station file (the `$provenance` row names the batch row), put the same text back in `positions.js` for a seat field, remove the 39 new keys (listed in `batch-new-keys.json`), rerun the two generators and the twins. With the `.lived_past` keys gone the resolver reads the lines it read before. R4-16: put `["壬","丙"]` back in the research table and rerun `build-season-table.mjs`.
+
+## Domains corrective batch
+
+Landed 2026-12-04 by a landing session, under the owner's rulings of 2026-12-01 (option A on every audit ruling for this section; `RULINGS.md`) and the person-first ruling of 2026-12-02. This is the corrective batch written after the Domains, Blueprint and seat readings re-score (`domains/rescore/`, `findings.json`, `scores.json`), not a TWEAK set. The rows are not listed here: `domains/rescore/batch.json` holds the 359 rows on existing keys (id, finding, rule, key, file, old, new, note), `rescore/batch-new-keys.json` the 9 new keys with the code each needs, `rescore/batch-held.json` the six units left alone, and `rescore/batch-landed.json` the set exactly as it stands in the station (368 rows).
+
+| | Rows |
+|---|---|
+| `rescore/batch.json`, landed | 359 of 359 |
+| `rescore/batch.json`, dropped | 0 |
+| `rescore/batch-new-keys.json`, landed | 9 of 9, all in `TEMPLATED/tpl_domains.json` under `domain_note.*`, all read by the resolver |
+| `rescore/batch-held.json` | 6, not touched: `TEMPLATED tpl_depth · seat.heavy_decade` (the AU-11 shared sentence), S-012 (`shishen_year_stem · turn_catalyst`), the four Hour deflines (`zhengcai_hour_stem`, `zhengcai_hour_branch`, `jiecai_hour_branch`, `shishen_hour_branch`) |
+| Units replaced in the station | 359: 222 seat fields in 62 `POSITION` files (159 card fields, 63 `domain_climb` beats), 94 units of `TEMPLATED/tpl_depth.json` (46 bond lines, 30 season needs, 7 structure states, 5 seen, 3 year bonds, 2 missing, 1 year line), 37 of `TEMPLATED/tpl_domains.json`, 4 in `TG_PATTERN` files, 2 decade lines in `GOD` files |
+| Seat strings replaced whole in `src/content/positions.js` | 159 |
+| Pattern strings transcribed in `src/content/tgPatterns.js` | 1 (`shi_shang_sheng_cai · fused_line`, owed by `export-reading-templates.mjs --check`) |
+
+Also left alone, as instructed: the "add your birth hour" notes and the "No seat" label (a product decision for the owner).
+
+Rows per rule (a row can carry two rules, so the counts overlap; 11 rows carry two):
+
+| Rule | What it holds | Rows on existing keys | New keys |
+|---|---|---|---|
+| 1 | P-1: no partner or household stated as fact on a past or present Day-seat or Day Gate line | 80 | |
+| 2 | DOM-1: Hour seat cards readable from 18 | 17 | |
+| 3 | DOM-2: no settling for a time after in the Late Chapter | 20 | |
+| 4 | DOM-3: the best-when sentence, at most once a card and never a paragraph's close | 26 | |
+| 5 | AU-12: the teaser repeated by another field | 20 | |
+| 6 | person first (2026-12-02): the templated Domains lines and the notes | 34 | 9 |
+| 7 | AU-2 and the Month ages | 8 | |
+| 8 | the Blueprint (part 4 openers, the need lines, part 3 "You" openers, "friction", tense) | 65 | |
+| 9 | ", and you" | 68 | |
+| 10 | the other filed TWEAKs and MINORs | 32 | |
+
+Measures, before and after (`rescore/batch/measure.py` over the station at 87bdede0 and over the landed station; the landed station gives the same counts as the batch's overlay):
+- Day-seat and Day Gate units stating a partner or a household as fact: 59 to 0.
+- Seat cards with more than three ", and you": 39 to 0; fields with two or more: 53 to 0; ", and you" over all 70 cards 281 to 181, at most 9 on one card to at most 3.
+- Cards with a field that repeats the teaser (40% of its content words): 6 to 1 (`bijian_hour_branch · reading`, not in the batch).
+- Domain units closing on a best-when sentence: 15 to 0.
+- On the re-score sample D, the code-built "Nothing in your later chapters …" and "Love has no decade of its own …" notes: 7 to 0.
+
+How: `domains/rescore/batch_land.py --write` (the pattern of `domains/batch_land.py`) asserted that every row's old text was the live text at its key (all 359 matched, and each of the 159 seat strings in `positions.js`), confirmed that each of the 70 station files re-serialises byte for byte before the change (indent and key order kept), replaced each unit in place, added the 9 notes under `candidates.domain_note` (`ahead.<Domain>` for seven domains, `love.before35`, `love.from35`), moved the 359 old texts to `candidates.__ore.retired_2026-12-04_beta1_rescore`, keyed by field path, and added one `$provenance` row per field (ruling "Beta 1 content audit, re-score corrective, rule <n> (<row id>)"). It refuses a row whose key is in `batch-held.json`. Then `build-domains-content.mjs`, `build-depth-content.mjs` and `build-template-twins.mjs`, and the one `tgPatterns.js` string by hand.
+
+Code (`Elementum_App/src/components/reading/domainsResolve.js`, `tools/build-domains-content.mjs`; no `.jsx` edited, the DOM-7 paths and `DOM7_LIVE` untouched): the generator carries `notes: tpl.domain_note` in `DOMAINS_CONTENT`; the resolver pushes `notes.ahead[<domain>]` where it built "Nothing in your later chapters rules …, so your decades set its course from here." and "All four of your chapters have opened, so … moves with your decades from here." (one line for both conditions), and `notes.love[before35 | from35]` for the two "Love has no decade of its own …" lines. Each read falls back to the text built before when its key is missing. Regression cases in `tools/qa-depth-golden.mjs` ("DOM corrective": the notes at 31 and at 66 through `resolveDomainView`, and the fallback with the keys missing). Before and after as text in `domains/rescore/resolver/` (`dump.mjs`; the before is the resolver at 87bdede0 with the landed station). Born 1995-04-29 18:00, aged 31 (`golden-1995-04-29.*.txt`): Career "Nothing in your later chapters rules your work, so your decades set its course from here." became "From here your work goes where your own choices take it."; Love "Love has no decade of its own, and you read it from your Home Chapter alone." became "What you look for in love is already part of you, and it grows clearer with the years."; Health, Mind and Growth likewise. Born 1960-03-03 10:00, aged 66 (`late-1960-03-03.*.txt`): "All four of your chapters have opened, so your mind moves with your decades from here." became "From here your mind follows the questions your life puts to you."; Love "… the pattern of your Home Chapter is the one your love life keeps." became "What you look for in love holds steady through the years."
+
+Gate rules added (stricter only; nothing loosened). The station before the batch fails them on the counts given; the landed station passes all of them.
+- **P-1 (rule 1).** A past or present Day-seat or Day Gate sentence that matches `FACT` (copied word for word from `measure.py`) and does not open on the gates' existing conditional ("If …", "In a shared …", "With a partner …", "When you have/share/live with …", "Any home you share …", "Wherever you live …") fails. In `tools/domains-gate/gate.mjs`: Day-seat beats other than `ahead` (headline, recognition, lived, lived_past), bond lines with the Day Gate other than `.coming`, Day gap rows, and the Day year-bond lines, which `tools/qa-domains-gate.mjs` now walks (kind `year_bond`, each its own page). In `tools/qa-seat-gate.mjs`: every Day-seat card field. Deflines, ahead lines and the Love domain are exempt. Before: 46 (14 seat fields, 32 Domains units).
+- **", and you" (rule 9),** `qa-seat-gate.mjs`: a seat card holds at most three (the defline is not gated there) and a field at most one. Before: 39 cards and 53 fields.
+- **Best-when close (rule 4).** No `domain_climb` beat (recognition, lived, lived_past, ahead) or `TG_PATTERN` domain line (`gate.mjs`), and no seat-card domain paragraph (`qa-seat-gate.mjs`), closes on `measure.py`'s `BEST` shape ("you do best", "at your best", "stay well", "last longest when" …; a past fact and a worst-when are not the shape). Before: 15 (all Domains units; the seat gate's DOM-3 rule of 2026-12-03 already held the domain paragraphs).
+- **The notes (rule 6).** `qa-domains-gate.mjs` walks `domain_note.*` as kind `note` (budget 6 to 24 words, one sentence), one family of nine for the R16 close cap; a note's last sentence may have the reader's own life as its subject ("From here your work goes …"), and each note is its own page (a domain page prints one, the Love page one of the two by age).
+- No exemption was needed: no new rule fires on a held unit or on text outside the batch.
+
+Gates, all run with the landed set and the code in place: `qa-domains-gate.mjs --au` PASS, 1189 units (1177 before; the 9 notes and 3 Day year-bond lines are new to it). `qa-seat-gate.mjs` PASS, 650 seat units. `export-reading-templates.mjs --check` in sync across 253 files. `voice-audit.mjs` clean (71 registry rows). `npm run check` exit 0 (`qa-depth-golden` with the new cases). `qa-reading-coverage.mjs --n 1200` PASS, 0 failing lines on every section (Domains Blueprint 0 of 24,104). `npm run build` exit 0. No golden expectation changed.
+
+Second re-score pages: `domains/rescore2/` (`domains/` 241 pages and `blueprint/` 161 pages from `pages.mjs`; `seats/pages.json`, `groups/`, `sample.json`, `sample-lead.json` from `rescore2/build.mjs`, a copy of `rescore/build.mjs` that takes the first re-score's sample by page title instead of rerunning the pick, so samples D (31), B (31) and S (30) are the same pages, by id and title, as `rescore/`). `RESCORE_NOTE.md` copied, with one line telling auditors not to read `../rescore/`; `audit/` empty. No old text of the batch is on a rebuilt page; 340 of the 359 new texts and all 9 notes are on rebuilt pages (248 and 6 of them in the samples). The 19 not on any page are templated rows no sampled chart reaches as a line of its own (3 Day year bonds, 4 gap rows, 12 unruled and waiting lines and headlines).
+
+Open, for the owner: the six held units (`rescore/batch-held.json`: the AU-11 sentence; S-012; the four Hour deflines, which need a ruling on AU-16), the "add your birth hour" notes and the "No seat" label. One card still has a field that repeats its teaser (`bijian_hour_branch · reading`).
+
+Not verified: no second re-score yet and no independent reading of the landed pages; no screen was opened in a browser (the Domains screen prints the notes the resolver returns, and no `.jsx` file was edited). The P-1, ", and you" and best-when rules are word patterns: they fail the live station where the batch's measures found the breach, but a sentence of the shape in other words would pass them.
+
+Reverse by: restore a unit from `candidates.__ore.retired_2026-12-04_beta1_rescore` in its station file (the `$provenance` row names the batch row), put the same text back in `positions.js` for a seat card field and in `tgPatterns.js` for the fused line, remove `candidates.domain_note` from `tpl_domains.json` (the resolver then builds the notes as before), rerun the two generators and the twins; revert the resolver and gate commit.
