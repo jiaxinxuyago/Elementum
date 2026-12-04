@@ -1,0 +1,127 @@
+[
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.clash.month",
+  "finding": "rule 1",
+  "note": "Owner sample (P-2), kept word for word: its build is in the minority after the rebuild."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.clash.day",
+  "finding": "rule 1",
+  "note": "Owner sample (P-2), kept word for word."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.clash.month.early",
+  "finding": "rule 1",
+  "note": "The landed form of the owner's P-3 sample (BATCH_REPORT 5.1), kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.harm.year.early",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.frame.day.early",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.repeat.day.early",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.frame.day.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.frame.hour.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.frame.month.late.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.frame.year.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.frame.year.late.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.punish.hour.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.punish.month.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.punish.month.late.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "TEMPLATED tpl_almanac · land.year.punish.year.late.b",
+  "finding": "rule 1",
+  "note": "Kept."
+ },
+ {
+  "key": "ENERGY action · year.need",
+  "finding": "rule 1",
+  "note": "Owner sample (P-2), kept word for word."
+ },
+ {
+  "key": "ENERGY body · year.core_under",
+  "finding": "rule 1",
+  "note": "Owner sample (LC-5), kept word for word."
+ },
+ {
+  "key": "ENERGY mind · year.grow",
+  "finding": "rule 1",
+  "note": "Owner sample (LC-4), kept word for word."
+ },
+ {
+  "key": "ENERGY mind · year.heavy",
+  "finding": "rule 1",
+  "note": "Kept: the first year of a pair keeps the full naming (R1-001), and its build is in the minority."
+ },
+ {
+  "key": "ENERGY mind · year.need",
+  "finding": "rule 1",
+  "note": "Kept (R4-020 is fixed in the manual line instead)."
+ },
+ {
+  "key": "ENERGY order · year.heavy",
+  "finding": "rule 1",
+  "note": "Owner sample (P-4), kept word for word. TWEAK R1-038 and R4-026 (\"from above and the side\") is left for the owner: it is a sample."
+ },
+ {
+  "key": "ENERGY order · year.heavy.b",
+  "finding": "rule 1",
+  "note": "Owner sample (P-4), kept word for word."
+ },
+ {
+  "key": "ENERGY mind · decade.grow.late.coming.b",
+  "finding": "rule 3",
+  "note": "Owner sample (LC-4), kept word for word: it opens \"In that decade you\", the reader is the subject of its first clause."
+ },
+ {
+  "key": "ENERGY order · decade.release.coming.a",
+  "finding": "rule 3",
+  "note": "Owner sample (P-4), kept word for word: it opens \"In that decade you\"."
+ },
+ {
+  "key": "ENERGY body · decade.release.early.a",
+  "finding": "rule 10; R4-017",
+  "note": "Owner sample, kept: \"these years\" stays (rule 10 does not change samples)."
+ }
+]
