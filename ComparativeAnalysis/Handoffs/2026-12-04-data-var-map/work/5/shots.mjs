@@ -40,7 +40,7 @@ if (want('4-year-reading')) {
   for (let k = 0; k < 3; k++) { await next(); await sleep(500); }
   await shot('4-year-reading', true);
 }
-if (want('5-axes')) { await tab('Axes'); await bar.locator('input[type="search"]').fill(''); await bar.locator('button[aria-expanded]', { hasText: 'ELEMENT·GOD × 50' }).first().click().catch(() => {}); await sleep(300); await shot('5-axes'); }
-if (want('6-flags')) { await tab('Flags'); await sleep(300); const rows = bar.locator('button[aria-expanded]', { hasText: /×/ }); await rows.nth(1).click().catch(() => {}); await shot('6-flags'); }
+if (want('5-axes')) { await tab('Axes'); await bar.locator('input[type="search"]').fill('measure'); await sleep(300); await bar.locator('button[aria-expanded]', { hasText: /^FUNCTION_MEASURE × 15/ }).first().click().catch(() => {}); await sleep(300); await bar.evaluate((e) => { e.scrollTop = 0; }); await shot('5-axes'); }
+if (want('6-flags')) { await tab('Flags'); await sleep(300); const rows = bar.locator('button[aria-expanded]', { hasText: /×/ }); await rows.nth(1).click().catch(() => {}); await sleep(200); await bar.evaluate((e) => { e.scrollTop = 0; }); await shot('6-flags'); }
 console.log('errs', errs);
 await b.close();

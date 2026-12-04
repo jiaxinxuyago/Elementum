@@ -6,7 +6,7 @@ Date 2026-12-04. Builder of Phase 4. Nothing was committed. No station JSON was 
 
 | File | What it is |
 |---|---|
-| `Elementum_App/tools/datamap/stationViews.mjs` | The writer. `outputs(map)` gives `[{ path, content, kind }]`, 1,025 files, every path under `Reading/Database/templates/`. `writeStationViews()` loads the map and writes them. |
+| `Elementum_App/tools/datamap/stationViews.mjs` | The writer. `outputs(map)` gives `[{ path, content, kind, station? }]`, 1,025 files, every path under `Reading/Database/templates/`. `writeStationViews()` loads the map and writes them. |
 | `Elementum_App/tools/build-template-twins.mjs` | One call added at its end (a comment and one line). Nothing else changed. |
 | `Reading/Database/README.md` | Hand-written. What each part of the folder holds, whether it is current, what writes it, and the stale list. |
 | `Reading/Database/datamap/README.md` | Hand-written. The four files, how to change them, how to regenerate. |
@@ -14,6 +14,19 @@ Date 2026-12-04. Builder of Phase 4. Nothing was committed. No station JSON was 
 The writer takes the map from `tools/datamap/load.mjs` (`loadMap`). If that loader is missing or the map fails its checks, it reads the four JSON files as they are, so a run of the twin tool never leaves `by_variable/` without the map's files. Both ways give the same 1,025 files, byte for byte (tested).
 
 It holds no date and no machine path. Its inputs are the map, the station JSON (for the text of a templated family) and the pivot files the twin tool wrote (to add the block). Same inputs, same files.
+
+## 1b. The mark `station: true` (the director's call, after the first report)
+
+`npm run check` must never turn red because a session edited station text and did not rerun the twin tool. So every output whose content reads the station carries `station: true`. Phase 3's tool writes those in a normal run and leaves them out under `--check`.
+
+| | Outputs | Kinds |
+|---|---|---|
+| Marked `station: true` | 478 | 296 record files (the json and md of 148 variables whose family sits in a `TEMPLATED` file and is written: they repeat its text and hang it on the members). 182 pivot files (the json and md of the 91 station keys: the block is the map's, the rest of the file is the twin tool's station text). |
+| Not marked, checked | 547 | `_AXES.md` and `_NEW_AXES/README.md` in both views (4), `_INDEX.md` (1), 26 folder cards, 192 new axis cards, 324 record files (the json and md of 162 variables: metrics, icons, pictures, derived facts, text held in code, planned text). |
+
+To make the unmarked files true to the source alone, the writer no longer asks the station which keys have a pivot. It tells that from the map: a variable whose source, or unread twin, is a registry key of a station folder has a pivot, and the 91 pivot keys are the station keys of the live variables, the obsolete rows and the keys. Today the map and the station agree on all 98 folder and key pairs (tested). Every number on a card (`written`, missing) is the source's.
+
+Tested on a scratch copy: a unit edited, a unit added, a registry line edited, a registry key added and a pivot deleted, with no tool run. None of the 547 unmarked outputs changed. `node tools/build-data-var-map.mjs --check` now prints `552 generated files agree with the source` and `478 files that repeat station text were not compared`.
 
 ## 2. The layout, and why
 
@@ -59,7 +72,7 @@ Grep of the whole repo for `by_variable` and `by_axis/md`:
 - No tool in `Elementum_App/tools` reads either. The twin tool writes them.
 - `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/1b/scripts/inv_station.py` (this task's Phase 1B inventory) reads `by_variable/json/*.json`, the key `axes` only. `2026-12-03-content-coverage/scripts/inventory.py` counts the files.
 
-So the block went into the JSON as well as the markdown: no reader of the app or of its tools exists, and the one script that reads the JSON reads a key that is unchanged. If the director reads the rule more strictly, set `PIVOT_JSON_BLOCK = false` at the top of `stationViews.mjs` and run the twin tool: the 91 JSON files go back to what the twin tool writes, and the block stays in the markdown.
+So the block went into the JSON as well as the markdown: no reader of the app or of its tools exists, and the one script that reads the JSON reads a key that is unchanged. The director confirmed it: `PIVOT_JSON_BLOCK = true` stays. Setting it to false and running the twin tool would put the 91 JSON files back to what the twin tool writes.
 
 ## 4. Files written, by kind
 
@@ -94,7 +107,7 @@ No station JSON changed: `git diff --stat -- Reading/Database/templates/by_axis/
 
 No pivot lost anything: of the 91 `by_variable/json` files at HEAD, 0 are missing, 0 keys are lost, 0 values changed, and each gained the one key `map`. Of the 91 `by_variable/md` files at HEAD, each equals its HEAD text once the block is taken out.
 
-`node tools/build-data-var-map.mjs --check` (Phase 3's tool, all writers): `1030 generated files agree with the source. Writers: docs 2, xlsx 1, dev 1, station 1025`. Exit 0.
+`node tools/build-data-var-map.mjs --check` (Phase 3's tool, all writers), before the mark: `1030 generated files agree with the source. Writers: docs 2, xlsx 1, dev 1, station 1025`. With the mark: 552 agree and 478 are not compared. Exit 0.
 
 `npx eslint .`: 0 errors, 86 warnings (none in the two tool files of this phase).
 
@@ -102,10 +115,18 @@ No pivot lost anything: of the 91 `by_variable/json` files at HEAD, 0 are missin
 - eslint 0 errors. Engine regression 6 cases. Pillar cross-check, all cases. Depth golden PASS. Almanac golden. Flow calendar. 河洛理数. `build-lunar-new-year --check` current. Selection fixtures. Measures spread, 17 families. Domains coverage. Domains gate PASS, 1,177 units. Seat gate PASS, 650 units. Blend clashes 0 failures. `build-dm-pools --check` current. `build-domains-content --check` in sync (70 seats, 10 gods, 9 pairs). `build-depth-content --check` 533 units. `build-chapters-content --check` 554 units. `build-stars-content --check` 287 units. `build-almanac-content --check` 384 units. `build-year-content --check` 1,225 units. Year coverage 4,860 charts.
 - The last step fails: `export-reading-templates.mjs --check` prints 100 OWED lines and exits 1. See section 6, point 1. It is not caused by the cards or the new folders.
 
+## 5b. After Phase 3 restored REA_03 section 4b: the last run
+
+- The twin tool, run twice: the second run changes nothing (same `git status`, same hash of every file under `templates/`). `git diff --stat` under `by_axis/json` still shows one file, the `STEM_BAND_PATTERN` README.
+- `npm run check`, whole, with Phase 3's two steps in the chain: exit 0. eslint 0 errors and 86 warnings. `export-reading-templates.mjs --check`: `every code-mapped field in sync across 253 files`. `build-data-var-map.mjs --check`: `552 generated files agree with the source`, `478 files that repeat station text were not compared`. `qa-data-var-map.mjs`: 118 of 133 axis counts equal the code.
+- No station JSON changed. No pivot lost a key or a line.
+
+Point 1 of section 6 is closed.
+
 ## 6. For the director
 
 1. **`export-reading-templates.mjs --check` fails, and the cause is the rewrite of REA_03.** The tool parses the table of REA_03 section 4b (`tools/export-reading-templates.mjs` lines 104 to 110: 50 rows `| 金_比肩 | persona | element | interaction |`) to fill `ELEMENT_GOD.structural_interaction` and `ELEMENT_GOD.dm_element`. REA_03 at HEAD and its archive copy hold the 50 rows. The rewritten REA_03 holds none, so the check reports both fields owed in all 50 files. Proof that the station and the cards are sound: a read-only scratch copy of the tool with its REA_03 path set to `Reading/Documents/_ARCHIVE_REA_03_Reading_Generation_Schema_2026-12-04.md` prints `✓ station ↔ live code: every code-mapped field in sync across 253 files`. The cure is Phase 3's or the director's: keep the section 4b table in the hand-written part of REA_03, or point the tool at the archive. `npm run check` stays red until then. In the map `ELEMENT_GOD.structural_interaction` is a row of the obsolete list (`written_no_page`) and `ELEMENT_GOD.dm_element` is a key, so the table could also leave the tool, by a ruling.
-2. **A record repeats station text.** When a `TEMPLATED` file is edited and the twin tool is not run, `build-data-var-map.mjs --check` fails and names the record. Running the twin tool cures it (the map tool's own write cures it too, without the md twins). The content sessions of tonight all ran the twin tool before they committed (the baseline was clean), so this follows the law of REA_05 that already stands. It is new that a check enforces it. Edits to a registry file do not trip it: the block of a pivot is made from the map alone.
+2. **A record repeats station text.** Settled by the director: such a file carries `station: true` and the check leaves it out (section 1b). A station edit with no twin run leaves the record out of step until the next twin run, and no check turns red.
 3. **One past script lists a station folder with no `.json` filter**: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/domains/scan.mjs` line 34 (`POSITION`). It would stop on `README.md` if run again. No tool of `npm run check`, no tool in `Elementum_App/tools` and no script of the prompt harness does this.
 4. **`export-reading-templates.mjs --harvest`** writes the older note over the `STEM_BAND_PATTERN` card. The next twin run puts the card back. Nobody ran it.
 5. **Where a card is, for Phase 3's document.** `axes.json` has no folder for a new axis. The writer exports `NEW_AXES_DIR` and `TIER_DIR`, and the path of a card is `by_axis/json/_NEW_AXES/<TIER_DIR[tier]>/<AXIS>/README.md`.
