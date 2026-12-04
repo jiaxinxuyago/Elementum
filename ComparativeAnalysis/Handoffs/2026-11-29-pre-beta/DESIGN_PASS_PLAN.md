@@ -1369,3 +1369,14 @@ The final deliverable should include:
 This is a substantial task, do you have any questions? Any approvals needed? You can ask me for directions but no need for me to approve each axis or classification decisions, go ahead with your most recommended and reasonable choices. Most importantly, budget the token and Opus 5.5's capability to give me an estimate and eval about this task first before proceed"
 
 Step one, as asked: an estimate and an evaluation before any work starts.
+
+#### DVM, what exists (found 2026-12-04) and the estimate given
+
+Found:
+- **The map exists as markdown and a spreadsheet, with no JSON.** `Reading/Documents/REA_03_Reading_Generation_Schema.md` (canonical: the axis taxonomy in §1, the variables by axis in §3 to §6, a UI slot index in §9) and its twin `Reading/Database/REA_03_generation_schema.xlsx`, built by `Elementum_App/tools/build-field-map-xlsx.mjs`. REA_01 owns the axis taxonomy. The §9 UI slot index describes the layout before the Beta 1 design (Folio, Shelf pills, Dock), so it is stale.
+- **In code:** `src/contract/archetypeSchema.js` (axis dimensions and counts) and `src/content/archetypeSource.js` (1,752 lines, the variable registry the dev bar reads).
+- **The dev bar's Schema tab exists** (`components/dev/DevBar.jsx`): it lists the REA_03 variables by surface for the active chart, through a screen-to-surface table for the older screens, not page by page.
+- **The database:** 13 axis folders with 259 files (CONDITION 5, ELEMENT 5, ELEMENT_GOD 50, ELEMENT_PAIR 25, FAMILY 5, FUNCTION_METRICS 5, GOD 10, POSITION 70, STEM 10, STEM_BAND 30, STEM_BAND_PATTERN 1, TEMPLATED 34, TG_PATTERN 9), and 91 variable files in json with 91 markdown twins.
+- **Head start from the audit of 2026-12-03:** 72 reading fields traced to their station text and axis, 18 measure families, 17 picture families, and the icon census (73 line icons in use).
+
+Estimate given to the owner: six phases, two lanes in parallel, fresh agents briefed from files rather than forks of this session (a fork starts with this session's whole context, about twice the cost per step). Roughly four to six hours of wall clock and $80 to $160 at max effort, less at high effort. Waiting for the owner's go.
