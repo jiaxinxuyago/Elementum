@@ -1,0 +1,74 @@
+Fri Dec  4 12:58:20 UTC 2026
+### check_pages
+OK   REA_03A pages against pages.json: 0 differences. 135 pages, 1600 binding rows read, source has 1600 bindings over 1042 fields
+OK   REA_03 M5 page index against pages.json and the anchors of REA_03A: 0 differences. 135 index rows
+OK   links in REA_03 and REA_03A: 0 differences. 289 links
+### check_axes_vars
+OK   REA_03 M3 axes against axes.json: 0 differences. 133 catalogue rows. Printed as "0 members": ['NONE']
+OK   REA_03 M4 variables against variables.json: 0 differences. 358 variable rows for 358 variables
+OK   REA_03 M6 obsolete against obsolete.json: 0 differences. 265 rows for 265 obsolete rows
+### check_totals_flags
+OK   REA_03 M2 totals, each recomputed from the JSON: 0 differences. 
+OK   REA_03 M1 flags against the JSON: 0 differences. 101 new axes (11 to write, 76 to home, 14 part only), 56 special families, 217 special fields, 88 not in station, 26 to_write
+   special families: 56 fields listed in part 7 (summed by family): 255 distinct flagged fields: 217
+### check_xlsx
+   rows a sheet (without the head): {'Flags': 2066, 'Pages': 1600, 'Variables': 358, 'Axes': 133, 'Axis members': 986, 'By axis': 133, 'Obsolete': 265, 'Keys': 25, 'Totals': 171, '_meta': 4}
+OK   workbook: shape: 0 differences. 
+OK   workbook sheet Pages, cell by cell: 0 differences. 1600 rows, 38400 cells compared
+OK   workbook sheet Variables, cell by cell: 0 differences. 358 rows, 10382 cells compared
+OK   workbook sheet Axes, cell by cell: 0 differences. 133 rows, 2261 cells compared
+OK   workbook sheet Obsolete, cell by cell: 0 differences. 265 rows, 3975 cells compared
+OK   workbook sheet Axis members, cell by cell: 0 differences. 986 rows, 6902 cells compared
+OK   workbook sheet Keys, cell by cell: 0 differences. 25 rows, 175 cells compared
+OK   workbook sheet By axis, cell by cell: 0 differences. 133 rows, 2527 cells compared
+OK   By axis holds every variable once: 0 differences. 358 variable entries
+OK   workbook sheet Flags: 0 differences. 2066 rows
+OK   workbook sheet Totals: 0 differences. 171 rows, 171 recomputed
+OK   workbook: no cell was cut at 32,000 characters: 0 differences. 
+### check_slim
+   size 840,398 bytes (821 KB), gzip 117 KB. Axes of the slim copy with more than 30 members: []. Axes over thirty in the source: ['JIAZI']. Given by a rule with no sample in the source: 20
+OK   slim copy: shape of section 7 and equal values: 0 differences. 133 axes, 358 variables, 135 pages, 1042 fields, 1600 bindings
+### check_rea01
+   lines added: 43 · hand-written words: 102
+OK   REA_01 addendum against axes.json: 0 differences. 
+### check_rules_left_out
+1. compound under the product: 19. With "N cut" named: 17, arithmetic wrong: []. No "N cut" (counted by the engine): ['STRUCTURE_STATE', 'PERIOD_LEAD']
+8. locked_for at or above from: 2: [('codex.entry', 'Entry explanation', 'free', ['free']), ('codex.hub', 'Entry explanation', 'free', ['free'])]
+9. bindings whose flags are not exactly those of the variable (less AXIS_CHANGED): 2
+     ('compat.door', 'Door headline', 'tpl_type · circle', ['NOT_IN_STATION'], ['AXIS_CHANGED'])
+     ('compat.door', "Add tile: who the reader's chart looks for", 'tpl_type · circle', ['NOT_IN_STATION'], ['AXIS_CHANGED'])
+2. live variable with fewer units than its count and no to_write: 2: ['tpl_depth · STRUCTURE · status', 'code.BlueprintFigures.TIE_ZH']
+5. sources shared by two variables: 3 (the decisions file says why for each)
+### check_house
+== tools: comments and strings
+   build-data-var-map.mjs: 0 hits
+   datamap/load.mjs: 0 hits
+   datamap/docs.mjs: 0 hits
+   datamap/xlsx.mjs: 0 hits
+   datamap/devModule.mjs: 0 hits
+   qa-data-var-map.mjs: 0 hits
+   first line of the retired tool: clean
+== REA_03, hand-written lines that are not in the archive copy
+   ['dash', 'banned word fate']: 6. **R7, carried from the older §11 as it stood:** `elementIntro.punch/expand`: Walker conflict (voice vs budget) — re-budget per v2.1 fate (§2.4) or retire with §7 #4?
+   ['dash']: 1. **Three field classes, never blended:** VOCABULARY (V — REA_02, locked) · ARCHETYPE (A — authored per axis) · USER_CHART (D — derived). Templates (T) are patterns over V+D. Every new variable declares its type and its axis in t
+   ['semicolon']: 7. **Presence-frame registers, not per-chart authoring:** dominant bespoke · present derived · scarce/absent cultivation. Dominance selects and pitches; never rewrites (§2.2). **Corrected 2026-12-04:** the map holds no presence-fr
+   112 new or edited lines, 3 with a hit
+== generated blocks of REA_03, REA_03A and REA_01: hits whose words are not in the source JSON
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon', 'banned word fate']: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A) Retired 2026-11-14.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: owner 2026-10-17 B4 A (land round 2, re-audit By position); R2 A 2026-10-21 Retired 2026-10-21.
+   REA_03: ['dash']: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14.
+   REA_03: ['semicolon']: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29.
+   REA_03: ['semicolon']: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29.
+   REA_03: ['semicolon']: Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-421); owner AD-ALL A and CS-ALL A, 2026-12-01 Retired 2026-12-03.
+   REA_03: ['semicolon']: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29.
+   43 hits not found in the source. Exempt (words quoted from the source): {'REA_03 dash': 7, 'REA_03 semicolon': 6, 'REA_03 dash,semicolon': 1}
+== added lines of REA_01 (outside its block), REA_05, PM_03, Operations/README.md, JUDGEMENT_CALLS head
+   PM_03_Day_Log.md: line has ['dash', 'semicolon']. In the words Phase 3 added: none
+   README.md: line has ['dash']. In the words Phase 3 added: ['dash', 'italic']: — | _ARCHIVE_ … _ … _2026-12-04 … R … A_03 … as … it … stood before … rebuild of 2026-12-04,  … ch … ved u … ouch … : … registry  … f t … x …  v1.0 (§1 taxonomy … §3 to §6 v … ria … e … tabl … s …  §4b the … 8 … ba … k … , … §9 slot index, §11 pending rulin
+   README.md: line has ['dash']. In the words Phase 3 added: none
+total hits to read: 47

@@ -8,7 +8,7 @@ census () {
   echo "   by_axis/json: json $(find $T/by_axis/json -name '*.json' | wc -l), README $(find $T/by_axis/json -name README.md | wc -l), _AXES $(ls $T/by_axis/json/_AXES.md 2>/dev/null | wc -l)"
   echo "   by_axis/md: twins $(find $T/by_axis/md -name '*.md' ! -name README.md ! -name _AXES.md | wc -l), README $(find $T/by_axis/md -name README.md | wc -l), _AXES $(ls $T/by_axis/md/_AXES.md 2>/dev/null | wc -l)"
   echo "   by_variable: json $(ls $T/by_variable/json | wc -l), md $(ls $T/by_variable/md | wc -l), _INDEX $(ls $T/by_variable/_INDEX.md 2>/dev/null | wc -l), pivots with block $(grep -l 'GENERATED:datamap:variable START' $T/by_variable/md/*.md 2>/dev/null | wc -l)"
-  echo "   station json changed vs real tree: $(diff -rq /home/user/elementum/Reading/Database/templates/by_axis/json $T/by_axis/json 2>/dev/null | grep -c '\.json')"
+  echo "   by_axis/json files that differ from the real tree (any kind): $(diff -rq /home/user/elementum/Reading/Database/templates/by_axis/json $T/by_axis/json 2>/dev/null | grep -c .)"
 }
 run () {
   local name=$1

@@ -26,7 +26,7 @@ def ticks(s): return re.findall(r'`([^`]*)`', s)
 HEAD = re.compile(r'^(#{1,3}) (AXIS|NEW AXIS, CONTENT TO WRITE|NEW AXIS, WRITTEN, NEEDS A HOME|NEW AXIS, A PART OR A SET|OBSOLETE AXIS) · (.+?) × ([\d,]+): (.*)$')
 def parse(path):
     """-> list of sections {axis heading fields, record{}, tables{mode: [rows]}, counts{mode: n}} and folder-level tables"""
-    secs = []; cur = None; mode = None; folder = {'held': [], 'guests': [], 'counts': {}}
+    secs = []; cur = None; mode = None; folder = {'held': [], 'guests': [], 'otherobs': [], 'keys': [], 'counts': {}}
     hdr = None
     for line in open(path, encoding='utf8').read().split('\n'):
         m = HEAD.match(line)
@@ -44,19 +44,21 @@ def parse(path):
             elif title == 'Obsolete here': mode = 'obs'
             elif title == 'Classes held inside this folder': mode = 'held'; cur = None
             elif title.startswith("Other classes with content in this folder's files"): mode = 'guests'; cur = None
-            elif title in ('Earlier note', 'Where this card goes next'): mode = 'tail'; cur = None
+            elif title.startswith("Obsolete rows of other classes in this folder's files"): mode = 'otherobs'; cur = None
+            elif title.startswith("Keys in this folder's files"): mode = 'keys'; cur = None
+            elif title in ('Earlier note', 'Where this card goes next', 'Retired sets'): mode = 'tail'; cur = None
             elif title in ('Text', 'Metrics', 'Icons', 'Pictures', 'Derived facts') and mode == 'vars':
                 cur['counts'].setdefault('groups', []).append((title, n)); continue
             else: B('UNKNOWN HEADING', path, line)
             if mode in ('wait', 'vars', 'per', 'new', 'obs') and cur is not None: cur['counts'][mode] = n
-            elif mode in ('held', 'guests'): folder['counts'][mode] = n
+            elif mode in ('held', 'guests', 'otherobs', 'keys'): folder['counts'][mode] = n
             continue
         if line.startswith('|'):
             c = cells(line)
             if all(re.fullmatch(r'-+', x) for x in c): continue
             if hdr is None: hdr = c; continue
             if mode == 'record' and cur is not None: cur['record'][c[0]] = c[1]
-            elif mode in ('held', 'guests'): folder[mode].append(dict(zip(hdr, c)))
+            elif mode in ('held', 'guests', 'otherobs', 'keys'): folder[mode].append(dict(zip(hdr, c)))
             elif cur is not None: cur['tables'].setdefault(mode, []).append(dict(zip(hdr, c)))
         else:
             if line.strip() == '': hdr = hdr  # a table ends at a blank line
@@ -203,6 +205,8 @@ folders = sorted({a['station_folder'] for a in axes if a.get('station_folder')})
 on_disk_folders = sorted(d for d in os.listdir(BA) if os.path.isdir(f'{BA}/{d}') and not d.startswith('_'))
 print('station folders in the map', len(folders), 'on disk', len(on_disk_folders), 'same', folders == on_disk_folders)
 ncards = 0
+from collections import Counter as _C
+TOT = _C()
 for f in folders:
     p = f'{BA}/{f}/README.md'
     if not os.path.exists(p): B('NO FOLDER CARD', f); continue
@@ -220,15 +224,38 @@ for f in folders:
         if r['Count'] != num(AX[aid]['count']): B('HELD COUNT', f, aid, r['Count'])
         if int(r['Variables']) != sum(1 for v in variables if v['axis'] == aid): B('HELD VARS', f, aid)
     # guests: variables of another axis whose station source is in this folder
-    expg = [v for v in variables if v['axis'] not in exp and (v.get('source') or {}).get('kind') == 'station' and ((v['source'].get('path') or '').startswith(f + '/'))]
+    def homes(v):
+        out = []
+        for s_ in (v.get('source') or {}, (v.get('source') or {}).get('twin') or {}):
+            if s_.get('kind') == 'station' and (s_.get('path') or '').startswith(f + '/'): out.append(s_)
+        return out
+    expg = [v for v in variables if v['axis'] not in exp and homes(v)]
     if len(fold['guests']) != len(expg): B('GUESTS', f, len(fold['guests']), len(expg))
     for r in fold['guests']:
         vid = re.match(r'^\[`(.+?)`\]', r['Variable']).group(1); v = VAR.get(vid)
         if not v: B('GUEST UNKNOWN', f, vid); continue
         for k, e in {'Type': v['type'], 'Axis and count': esc(v['shown_as']), 'Units': num(v['units']), 'Written': written_cell(v), 'Missing': missing_cell(v), 'Status': v['status']}.items():
             if r.get(k) != e: B('GUEST FIELD', f, vid, k, r.get(k), e)
+    # re-check: every row of the source with a home in this folder is named on this card
+    def lives(text):
+        m = re.match(r'^([A-Z_]+)/', text or ''); return m.group(1) if m else None
+    obs_here = [o for o in obsolete if lives(o.get('lives_in')) == f]
+    own = [o for o in obs_here if o.get('axis') in exp]; other = [o for o in obs_here if o.get('axis') not in exp]
+    if len(fold['otherobs']) != len(other) or (other and fold['counts'].get('otherobs') != len(other)): B('OTHER OBSOLETE ROWS', f, len(fold['otherobs']), len(other))
+    for r, o in zip(fold['otherobs'], other):
+        if r['Id'] != f"`{o['id']}`" or r['Status'] != o['status'] or r['Lives in'] != esc(o['lives_in']) or r['Units'] != ('' if o['units'] is None else num(o['units'])): B('OTHER OBS ROW', f, o['id'])
+    card_text = open(p, encoding='utf8').read()
+    for o in obs_here:
+        if f"| `{o['id']}` |" not in card_text: B('OBSOLETE ROW WITH A HOME HERE IS NOT ON THE CARD', f, o['id'])
+    keys_here = [k for k in keys if lives(k.get('station_path')) == f]
+    if len(fold['keys']) != len(keys_here): B('KEYS', f, len(fold['keys']), len(keys_here))
+    for r, k in zip(fold['keys'], keys_here):
+        if r['Key'] != f"`{k['id']}`" or r['Axis'] != f"`{k['axis']}`" or str(r['Files']) != str(k['files']): B('KEY ROW', f, k['id'])
+    for v in variables:
+        if homes(v) and f"[`{v['id']}`]" not in card_text: B('VARIABLE WITH A HOME HERE IS NOT ON THE CARD', f, v['id'])
+    TOT['obs'] += len(obs_here); TOT['keys'] += len(keys_here); TOT['vars'] += sum(1 for v in variables if homes(v))
     if open(p, 'rb').read() != open(f'{BM}/{f}/README.md', 'rb').read(): B('MD VIEW CARD DIFFERS', f)
-print('folder cards', ncards)
+print('folder cards', ncards, '| rows of the source with a home in a station folder: variables', TOT['vars'], 'obsolete', TOT['obs'], 'keys', TOT['keys'])
 # --- the new axis cards
 new_no_folder = [a for a in axes if 'NEW_AXIS' in a['flags'] and not a.get('station_folder')]
 found = sorted(glob.glob(f'{BA}/_NEW_AXES/*/*/README.md'))

@@ -1,3 +1,4 @@
+// (Re-check: FULL=1 runs the map check with every writer, in a copy made by mkfull.sh.)
 // Check 3: simulate the other sessions in a scratch copy. Usage: node c3_sessions.mjs <copy root>
 // Step A: edit one unit of a TEMPLATED file and one registry key of a STEM file. No tool run. Is any
 //         output NOT marked station:true changed? Does the map tool's --check stay green?
@@ -24,7 +25,7 @@ const cmp = (a, b, label) => {
   return { ch, un }
 }
 const edit = (rel, fn) => { const f = path.join(ST, rel); const t = JSON.parse(fs.readFileSync(f, 'utf8')); fn(t); fs.writeFileSync(f, JSON.stringify(t, null, 2) + '\n') }
-const check = () => { const r = spawnSync('node', ['build-data-var-map.mjs', '--check', '--only', 'station'], { cwd: tools, encoding: 'utf8' }); return `exit ${r.status}: ${(r.stdout + r.stderr).trim().split('\n').slice(0, 4).join(' / ').slice(0, 400)}` }
+const check = () => { const r = spawnSync('node', process.env.FULL ? ['build-data-var-map.mjs', '--check'] : ['build-data-var-map.mjs', '--check', '--only', 'station'], { cwd: tools, encoding: 'utf8' }); return `exit ${r.status}: ${(r.stdout + r.stderr).trim().split('\n').slice(0, 4).join(' / ').slice(0, 400)}` }
 const twin = () => { const r = spawnSync('node', ['build-template-twins.mjs'], { cwd: tools, encoding: 'utf8' }); return r.status }
 const grepTree = (needle) => execFileSync('grep', ['-rl', '--', needle, path.join(root, 'Reading/Database/templates')], { encoding: 'utf8' }).trim().split('\n').map((p) => path.relative(path.join(root, 'Reading/Database/templates'), p))
 
@@ -54,6 +55,9 @@ edit('GOD/bijian.json', (t) => { t.key = 'QA4' })
 fs.copyFileSync(path.join(ST, 'POSITION', fs.readdirSync(path.join(ST, 'POSITION')).find((f) => f.endsWith('.json'))), path.join(ST, 'POSITION', 'qa4_extra.json'))
 edit('_ORDER.json', (t) => { t.POSITION.push('qa4_extra'); t.STEM.reverse(); t.QA4_FOLDER = ['x'] })
 fs.rmSync(path.join(ST, 'TEMPLATED/tpl_type.json'))
+// re-check additions: the retired sets (__ore) that _ORE_FILES.md reads
+edit('GOD/qisha.json', (t) => { (t.candidates.__ore ||= {}).retired_qa4_set = { x: 'QA4 a retired line.' } })
+edit('STEM/yi.json', (t) => { if (t.candidates.__ore) delete t.candidates.__ore[Object.keys(t.candidates.__ore)[0]]; if (t.__ore) delete t.__ore[Object.keys(t.__ore)[0]] })
 const c1 = snap()
 cmp(b0, c1, 'C. harder station edits, no tool run')
 console.log('C. map --check after the harder edits alone:', check())

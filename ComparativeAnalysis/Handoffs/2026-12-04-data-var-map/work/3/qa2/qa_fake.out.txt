@@ -1,0 +1,19 @@
+Not proven here (15), with the reason:
+  · FAMILY·ENERGY_STATE × 17                 the cells the engine can reach, under the product. Counted by the engine runs
+  · FAMILY·PERIOD·POLE × 13                  the cells the engine can reach, under the product. Counted by the engine runs
+  · STRUCTURE_STATE × 87                     the states the engine met over 337,129 charts. Counted by the engine runs
+  · YEAR_REACTION·FAMILY·STRENGTH × 42       the cells the engine can reach, under the product. Counted by the engine runs
+  · PERIOD_LEAD × 37                         the leads the engine met. Counted by the engine runs
+  · DOMAIN_MEASURE × 3                       read from a function body in a .jsx file (JourneyStage.jsx domMeasure)
+  · DOMAIN_MEASURE·BAND × 9                  a product, and DOMAIN_MEASURE is not proven here
+  · TIME_SPAN × 5                            the spans liftOf is called for, read from two resolvers
+  · PART × 0                                 no count of its own: the number of parts is on each variable
+  · TEMPLATED × 1                            one by definition: text written once for every reader
+  · CHART × 1                                one by definition: one chart a reader (ruling 41)
+  · PAIR × 1                                 one by definition: one pair at a time (ruling 46)
+  · NONE × 0                                 no class: a free number or date
+  · ROLE_STATE × 8                           obsolete. Read from the keys of two retired templates, no constant
+  · PRESENCE × 4                             obsolete. Empty in the station and read by nothing
+✗ data variable map: 1 axis fails the count test
+    QA_FAKE × 7: no proof and no reason named. Add one to PROOFS or to NO_PROOF in tools/qa-data-var-map.mjs
+  Bring Reading/Database/datamap/axes.json in step with the code (and every variable and field keyed by the axis), then run node tools/build-data-var-map.mjs.
