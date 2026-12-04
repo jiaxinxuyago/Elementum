@@ -15,3 +15,7 @@ title of the session that wrote it (as shown in the Claude Code sidebar), lowerc
 - A session picking up on another machine reads the NEWEST file here first, then follows its pointers.
 - The full local auto-memory (richer, append-only) stays at
   `C:\Users\NOBOD\.claude\projects\D--Elementum-Elementum-Project\memory\` on the primary laptop.
+
+## Handoffs between sessions: `handoffs/`
+
+Since 2026-12-04 (owner) the handoff packages that sessions write for each other live in `Memory/handoffs/`, one folder per handoff named `YYYY-MM-DD-topic`. They used to sit in `ComparativeAnalysis/Handoffs/`. A handoff is a one-time document: it is deleted once its work has landed and nothing cites it. Read `handoffs/README.md` for what belongs there and what is kept.
