@@ -123,3 +123,64 @@ Last line after: `22 pass, 0 fail, 112 missed, 0 not walked (from code) ... Fram
 
 - `node tools/qa-schema-static.mjs`: exit 0 on the real tree, 0.8 to 1.2 s.
 - `npx eslint tools/qa-schema-static.mjs tools/qa-schema-sweep.mjs`: clean, exit 0.
+
+## Follow-up after the buddy check: findings S2 and S4
+
+Date 2026-12-05, early morning UTC. Worked only in the fresh checkout `scratchpad/wtT` (main at `bb809f9`). Two files changed there and nowhere else: `Elementum_App/tools/qa-schema-static.mjs` and `Elementum_App/tools/qa-schema-sweep.mjs`. Nothing committed. The same change as a patch: `work/8/qa/follow-up-S2-S4.patch`. Nothing in `/home/user/elementum` was touched but these notes. The dev server on 5211 is stopped.
+
+### What is not done
+
+1. Fields are still held against the whole source. A field's path runs through the app's shell (`el-frame`), the reader around a page (`lf-bar`, `lf-prog`) and pieces a holder draws beside the page's component, so 101 of the 1,045 fields are not covered by the code of their own page. The total prints that number and `--verbose` lists them. A class of a field path renamed in one file while another file still sets it gives no warning.
+2. Three pages are drawn inline by `JourneyStage` (`revelation.naming`, `reading.share`, `reading.wordsheet`). Their code is 824 of the 1,784 units of the source, so for them the new rule is close to the old one. The other 132 pages have between 51 and 526 units.
+3. The guard does not pin a class to one element across a step of a selector. Renaming the default `paper dpp-page` in `paperFit.jsx` alone leaves the guard green, and the Blueprint part pages rely on that default for `.dpp-page .fit-top .paper-ey` (the Blueprint's own opening page still sets the class). That is the one quiet case of the trial below that is a real miss.
+4. A class kept alive by a component that nothing draws still passes when that component is inside the page's code. No static test sees that.
+5. The two smaller limits the checker wrote under S4 are as they were: a page that React's tree cannot reach is "not walked" and does not fail the sweep, and no floor holds the count of stops. Not asked for, not changed.
+6. The full sweep (24 minutes) was not run. Run: the short form, and two full chart walks (`ref:free`, `b:advisor`).
+
+### S2. A signal's own pieces are looked for in the code that draws the page
+
+What changed in `qa-schema-static.mjs`:
+
+- A file is cut into units, one for each name declared at its top level. A unit points to the units it names, in its own file or through an import (default, named, re-exported, or a whole file for `import()`).
+- The map gives each page a `file` and a `component`. The code that draws the page is that unit, all it reaches (what it draws), all that reach it (what holds it), and what a holder wraps it in or hands to it: `<LeafReader><RunSequence Use={Use} /></LeafReader>`, the kit `DAY_KIT` that `AlmanacViews.jsx` hands to the day page, `<PhoneFrame>{rendered}</PhoneFrame>`.
+- `visible`, `text.sel` and the reader id are looked for there. A class set only by other code fails with the line "the code that draws this page does not set it (that file does)". `absent`, `no_text` and a class inside `:not()` name other pages, so they keep the whole source.
+- Three rules that came with it. Together: the classes of one compound (`.dpp-page.dpp-bpopen`) must share a className, or sit in one put together from parts. Not: for `.al-behind:not(.al-card)` the class must be set on some element that does not always carry the other. Default: a class that is only the default of a prop (`pageClass = 'paper dpp-page'`) counts for the callers that leave the prop out.
+- A page whose file or component is not in the source falls back to the whole source and the run prints a line `note N pages are tied to no file and component ...` with their names. Today: 135 of 135 pages are tied, 0 fall back.
+
+Proof, in the scratch copy `scratchpad/t3` made from wtT (`work/8/qa/bites.sh`, log `bites-after-S2.log`):
+
+| Rename, in one file alone | Before | Now |
+|---|---|---|
+| `alp-work` in `AlmanacMonthB1.jsx` | exit 0 | exit 1: `almanac.month.sits.work.energy`, `.five`, `.land`, each "the code that draws this page does not set it (AlmanacDayB1.jsx does)" |
+| `adb` in `AlmanacDayB1.jsx` | exit 0 | exit 1: `almanac.day`, "(AlmanacMonthB1.jsx does)" |
+| `dpp-page` in `DepthViews.jsx` | exit 0 | exit 1, 14 pages: the three domain pages and the four Stars pages by the class, the seven Blueprint pages by `.dpp-page.dpp-bpopen` no longer set together |
+
+The checker counted 17 pages for the third rename. The map has 14 pages of `DepthViews.jsx` told by `dpp-page`, and all 14 are named.
+
+- Today's tree: `SCHEMA STATIC PASS ... 724 pieces read ... 0 missing on 0 pages. 135 pages held against the code that draws them, 0 against the whole source.` Exit 0.
+- The 18 earlier bite cases give the same exits as before (16 exit 1, the field-only class and the reworded part name exit 0).
+- A wider trial (`work/8/qa/rename-one-file-trial.py`, log beside it): every class-shaped name of a signal that is in more than one JS file, renamed in each of those files alone. 34 renames: 17 exit 1, 17 exit 0. Of the 17 quiet ones, 16 are right (no page of that file is told by the class there: `mo-in` in the Mentor's file, `paper-ey` in eight files whose pages have no test on it, `mg-fr` in the older story of `MergedViews.jsx`). One is the miss of item 3 above.
+- Run time 1.2 to 1.5 s at rest (it was 0.8 to 1.2 s).
+
+### S4. A page told by its route alone must show something of its own
+
+What changed in `qa-schema-sweep.mjs`: 17 pages have a test that reads the route and nothing on the page (the ten first run steps, loading, Welcome, the Mentor, the Codex hub, the profile, the birth chart, the opening of the hour finder). At a stop on such a page the sweep now also asks for one of the page's fields found on the page, or one of its fixed labels read inside the phone frame. If neither is there the stop fails. If no field of the page is due at the tier of the run, or none has a path, and no label is read, the page is listed as "unseen" with the reason and counted apart from the passes (a new number in the last line and in `report.json`).
+
+Proof:
+
+| Run | Result |
+|---|---|
+| Short form on the untouched tree (`SCHEMA_RUNS=fixed,tab`, wtT on 5211) | `22 pass, 0 fail, 112 missed, 0 unseen, 0 not walked ... 106 stops on 2 runs`, Frame 844: 56, Frame 667: 50. The same stops as before. `guidance.mentor pass ... 33% of 3`, `profile pass ... 80% of 5` |
+| `AIConsultantScreen` and `ProfileScreen` each made to return an empty div (in t3, served on 5211, `SCHEMA_RUNS=fixed`) | `FAIL ... guidance.mentor is told by its route alone and the page shows nothing of its own: none of its 2 fields is found, none of its 17 labels is read`, and the same for `profile` (4 fields, 34 labels). 2 fail |
+| Two full chart walks on the untouched tree (`ref:free,b:advisor`) | 501 stops, 0 failed, 0 unseen. All 17 route-only pages pass with a field or a label of their own |
+
+Logs: `work/8/qa/sweep-s4-untouched.log`, `sweep-s4-empty-screens.log`, `sweep-s4-two-chart-runs.log`.
+
+A limit of the label rule: one label of the page read anywhere inside the phone frame is enough. A screen that drew nothing but one shared word would pass.
+
+### Gates, from wtT/Elementum_App
+
+- `npx eslint tools/qa-schema-static.mjs tools/qa-schema-sweep.mjs`: exit 0.
+- `node tools/qa-schema-static.mjs`: exit 0, 1.2 to 1.5 s at rest.
+- `npm run check`: exit 0 (2 min 44 s), the guard's line among its output.
+- The sweep's short form: 106 stops, 0 failed, 0 not walked.

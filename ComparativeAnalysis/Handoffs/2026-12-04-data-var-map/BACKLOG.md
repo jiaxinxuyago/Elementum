@@ -115,9 +115,9 @@ No must fix. Four should fix, and six notes. Each is now an item.
 | # | Item | State |
 |---|---|---|
 | B17 | The dev bar's Flags view still counts for itself (68 axes, 256 fields, 86 variables against 67, 218 and 88 in REA_03 and the workbook). It reads `totals.flags` | doing: it is F15 of the dev-link fixes |
-| B18 | The static guard takes a class as found when any file sets it. 21 of 107 signal classes are set in more than one file, so a rename in one file can pass. It looks in the code that draws the page | doing (the builder of B2, in its own worktree) |
+| B18 | The static guard takes a class as found when any file sets it. 21 of 107 signal classes are set in more than one file, so a rename in one file can pass. It looks in the code that draws the page | built at 23:37 UTC, not pushed. The three renames the check made each fail now, and today's tree passes with 135 of 135 pages tied to their code. Left: field paths are still held against the whole source (101 of 1,045 run through shared pieces), and one known miss (`paper dpp-page` in `paperFit.jsx`). The first checker is checking it again |
 | B19 | The engine test compares only the number on four of its six axes, because they have no list of members. It compares the cells once B16 lists the members | todo, after B16 |
-| B20 | The sweep passes a page told by its route alone when the page draws nothing (the Mentor screen, the profile). Such a page must show one of its own fields | doing (the builder of B8) |
+| B20 | The sweep passes a page told by its route alone when the page draws nothing (the Mentor screen, the profile). Such a page must show one of its own fields | built at 23:37 UTC, not pushed. A page told by its route alone (17 pages) must show one of its own fields or labels. The empty Mentor screen and an empty profile fail. Short form: 106 stops, 0 failed, 0 not walked. The first checker is checking it again |
 | B21 | Six notes of the check, all in the map's tools: the new-axis warning does not see a file put in a card folder. `set-count` exits 0 when the loader still fails. The workbook's Flags sheet says 564 rows where the totals say 552 bindings. The cited-line warning catches only a line past the end of a file. A station file that is not JSON skips the whole recount with exit 0. No check keeps `_recount.json` | todo, after B16 (the same files) |
 
 
