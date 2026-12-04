@@ -7,3 +7,4 @@
 - 10:48 GOD.keyword rechecked in code: its reader is the obsolete page legacy.energy.domains, so it went to the obsolete list (written_no_page, NO_DOOR), not dormant
 - 10:48 final run: merge.py stable on rerun, validate.py PASS, base/check_base.py still PASS (base untouched), documents written. Totals: 135 axes, 358 variables, 14 keys, 135 pages, 1,046 fields, 265 obsolete rows, 3,359 raw fields traced
 - DONE. To rerun: python3 merge.py && python3 validate.py && python3 merge/write_docs.py
+- 11:29 resumed: buddy check QA.md, rulings 54 to 61, DIRECTOR_NOTES.md to apply

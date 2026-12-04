@@ -83,3 +83,37 @@ The source carries keys that section 1 of `02_PHASE2.md` did not have. Every wri
 - The axes `CHART` × 1 and `PAIR` × 1 for a fact of one chart or one pair, and `TEMPLATED` × 1 for text written once.
 - `work/2/FLAGS.md` and `work/2/FOUND_ON_THE_WAY.md` are hand-finished lists for the owner. Phase 3 keeps `FOUND_ON_THE_WAY.md` beside the source as `Reading/Database/datamap/FOUND_ON_THE_WAY.md`. The flags block of REA_03 is generated from the JSON, and the judgement calls of `FLAGS.md` part 6 move into `Reading/Database/datamap/JUDGEMENT_CALLS.md` (hand-written, linked from the block).
 - A catalogue with no singleton shows every field (ruling 36).
+
+## 6. Added after the Phase 2 check (rulings 54 to 61)
+
+- More keys every writer and the dev bar must carry: `to_write` on a variable (print `[AXIS] × [Count] (n to write)` where it differs from the count), `flags` and `type` on each entry of a field's `vars` (print the binding's own, never the field's union), the obsolete status `held_empty`, `signal.test` on a page (the tested signal: the dev bar's page finder is built from it alone), `overlay: true` on `app.tabbar`.
+- `AXIS_CHANGED` is an axis and variable flag. Fields carry `NEW_AXIS`, `SPECIAL_FAMILY`, `NOT_IN_STATION`, `COUNT_UNPROVEN`.
+- A derived number or date has the axis `NONE` and count 0 in the source. Every display prints `no axis` and no count.
+- The meaning of each key of `signal.test` is at the top of `work/2/qa/build_signals_fix.py`, and `work/2/qa/preds.js` is a working reader of it inside the page. Phase 5 starts from that file. Three things it must know are in `work/2/SUMMARY.md` (what "on screen" leaves out, blocks packed onto pages, the tab of a domain page).
+
+## 7. The files each builder owns, so the three can work at once
+
+The three phases are built at the same time in the main tree, after the source is in `Reading/Database/datamap/`. Nobody runs a git command that writes. Each builder touches only its own files:
+
+| Builder | Owns |
+|---|---|
+| Phase 3 | `Elementum_App/tools/build-data-var-map.mjs`, `tools/datamap/load.mjs`, `docs.mjs`, `xlsx.mjs`, `devModule.mjs`, `tools/qa-data-var-map.mjs`, `tools/obsolete/build-field-map-xlsx.mjs` (moved), `package.json` (the `check` script and one new script `datamap`), `Reading/Documents/REA_03_Reading_Generation_Schema.md` and its archive copy, `Reading/Documents/REA_01_Archetype_System.md` (one dated section at the end), `Reading/Database/REA_03_generation_schema.xlsx` and `Reading/Database/_archive/`, `Reading/Database/datamap/_generated.json`, `JUDGEMENT_CALLS.md`, `FOUND_ON_THE_WAY.md`, `Operations/README.md` |
+| Phase 4 | `Elementum_App/tools/datamap/stationViews.mjs`, `tools/build-template-twins.mjs` (one call at its end, and the smallest skip rules if needed), `Reading/Database/README.md`, `Reading/Database/datamap/README.md`, the generated axis cards and by-variable files under `Reading/Database/templates/` |
+| Phase 5 | everything under `Elementum_App/src/components/dev/` except `dataVarMap.generated.json`, `Elementum_App/src/devtools.js` (the `__schemaPage` hook only), `Elementum_App/tools/qa-schema-sweep.mjs` |
+
+The main tool loads a writer only if its file exists (`stationViews.mjs` may arrive later than the others), so each builder can run the tool as it stands.
+
+The slim copy the dev bar reads, `src/components/dev/dataVarMap.generated.json`, has this shape and no other, compact, one line:
+
+```
+{ "hash": "<hash of the four source files>",
+  "totals": { "axes": n, "variables": n, "pages": n, "fields": n, "obsolete": n, "obsolete_by_status": {..} },
+  "axes": { "<id>": { "display", "name", "kind", "count", "of", "members" (the list, or for more than 30 the rule in words under "rule" and four samples), "status", "flags", "tier" (new_axis_tier), "folder", "basis" } },
+  "variables": { "<id>": { "type", "name", "axis", "count", "forms", "alternates", "units", "written", "to_write", "per", "status", "source" (one short string: kind and path and key), "flags", "note" } },
+  "pages": [ { "id", "name", "area", "kind", "tiers", "test" (signal.test), "overlay", "from_code", "note",
+      "fields": [ { "field", "from", "locked" (locked_for), "singleton", "all_shown", "sel", "note",
+          "vars": [ { "var", "axis", "count", "per", "type", "flags", "when" } ] } ],
+      "fixed": { "labels": [strings], "icons": n, "images": n, "marks": n } } ] }
+```
+
+Until Phase 3's tool writes that file, Phase 5 makes it with a throwaway script from the source, in this exact shape, and deletes the script when the tool's file is in.
