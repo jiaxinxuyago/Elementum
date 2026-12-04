@@ -8,14 +8,14 @@ Sources: `work/6/MORNING_REPORT.md` sections 5 and 6, `work/6/FINAL_CHECK.md`, `
 
 | # | Item | Why first | Status |
 |---|---|---|---|
-| B1 | A recount inside `npm run check`: the station's lines counted for every variable against `written` and `units`, and every key family of the station that no variable claims listed. Then bring every variable that is behind up to date | Content sessions wrote hundreds of lines on 4 December after the map was counted. Without this the planning numbers decay with every content pass | todo |
-| B2 | A guard that needs no server, inside `npm run check`: every class, route and reader id that a page signal or a field path names still exists in the app's source | The schema sweep needs a running server, so a renamed class can blind the dev bar's tab on one page without anyone knowing | todo |
-| B3 | The engine runs that proved eight counts become a slow test in `tools/`, run before a release | Those counts are not proven again by the standing test | todo |
-| B4 | A count is changed in one place: a helper that changes an axis count on the axis, its variables and their bindings together | Today one count is typed in three files | todo |
-| B5 | One unit for the flag totals in the document, the workbook and the dev bar, named beside each number | 218, 278 and 256 for the same flag | todo |
-| B6 | REA_03 opens with the numbers. The small things that age: cited code lines, the file named on the Life Chapters pages, three new labels of the welcome screen, the wording of a year-sign row in `_INDEX.md`, two cosmetic notes of the Phase 3 check | The owner reads the first screen | todo |
-| B7 | A warning when an axis flagged new has station files of its own | The flag is set by hand and nothing takes it off | todo |
-| B8 | Walk what can be walked of the seven pages read from code (the meetings page of a year with a chart that has one, the error screen) and add them to the sweep | Seven pages no one stood on | todo |
+| B1 | A recount inside `npm run check`: the station's lines counted for every variable against `written` and `units`, and every key family of the station that no variable claims listed. Then bring every variable that is behind up to date | Content sessions wrote hundreds of lines on 4 December after the map was counted. Without this the planning numbers decay with every content pass | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
+| B2 | A guard that needs no server, inside `npm run check`: every class, route and reader id that a page signal or a field path names still exists in the app's source | The schema sweep needs a running server, so a renamed class can blind the dev bar's tab on one page without anyone knowing | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
+| B3 | The engine runs that proved eight counts become a slow test in `tools/`, run before a release | Those counts are not proven again by the standing test | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
+| B4 | A count is changed in one place: a helper that changes an axis count on the axis, its variables and their bindings together | Today one count is typed in three files | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
+| B5 | One unit for the flag totals in the document, the workbook and the dev bar, named beside each number | 218, 278 and 256 for the same flag | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
+| B6 | REA_03 opens with the numbers. The small things that age: cited code lines, the file named on the Life Chapters pages, three new labels of the welcome screen, the wording of a year-sign row in `_INDEX.md`, two cosmetic notes of the Phase 3 check | The owner reads the first screen | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
+| B7 | A warning when an axis flagged new has station files of its own | The flag is set by hand and nothing takes it off | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
+| B8 | Walk what can be walked of the seven pages read from code (the meetings page of a year with a chart that has one, the error screen) and add them to the sweep | Seven pages no one stood on | built, gated and pushed in `2c761e3` (22:25 UTC). Buddy check running |
 
 ## Priority 2. Tidy (the director's own, small)
 
