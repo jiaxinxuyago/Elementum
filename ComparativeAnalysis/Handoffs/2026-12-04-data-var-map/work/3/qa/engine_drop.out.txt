@@ -1,0 +1,23 @@
+baseline exit 0 · ✓ data variable map: 118 of 133 axis counts equal the code (list 59, keys 22, run 8, text 14, files 3, product 12). Live axes: 109 of 122. 15 cannot be proven by this test.
+
+[fails, as it should] list: K2_FUNCTIONS loses Body (FAMILY 5 to 4): exit 1
+      ✗ data variable map: 1 axis count no longer equal the code
+          FAMILY × 5: the code gives 4 (list: content/k2.js K2_FUNCTIONS)
+
+[fails, as it should] text: ROLE_ORDER loses ally (ROLE 5 to 4): exit 1
+      ✗ data variable map: 1 axis count no longer equal the code
+          ROLE × 5: the code gives 4 (text: engine/energyRoles.js ROLE_ORDER)
+
+[fails, as it should] list: STAR_DAY loses hongluan (STAR_DAY 8 to 7): exit 1
+      ✗ data variable map: 1 axis count no longer equal the code
+          STAR_DAY × 8: the code gives 7 (list: engine/almanac/index.js STAR_DAY)
+
+[fails, as it should] list: TIERS loses advisor (TIER 3 to 2): exit 1
+      ✗ data variable map: 1 axis count no longer equal the code
+          TIER × 3: the code gives 2 (list: infra/pricing.js TIERS)
+
+[fails, as it should] files: one scroll strip removed (strip_bing_earth.png) (STEM·ELEMENT 50 to 49): exit 1
+      ✗ data variable map: 1 axis count no longer equal the code
+          STEM·ELEMENT × 50: the code gives 49 (files: public/concept-arts/pairs/strip_*.png)
+
+after restoring: exit 0

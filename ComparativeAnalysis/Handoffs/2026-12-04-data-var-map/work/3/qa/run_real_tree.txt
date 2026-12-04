@@ -1,0 +1,196 @@
+Fri Dec  4 12:42:23 UTC 2026
+### check_pages
+OK   REA_03A pages against pages.json: 0 differences. 135 pages, 1600 binding rows read, source has 1600 bindings over 1042 fields
+OK   REA_03 M5 page index against pages.json and the anchors of REA_03A: 0 differences. 135 index rows
+OK   links in REA_03 and REA_03A: 0 differences. 275 links
+### check_axes_vars
+DIFF REA_03 M3 axes against axes.json: 10 differences. 133 catalogue rows
+     JIAZI members: [no list constant in code. The count is lcm(10, 12) = 60. VARY_CARDINALITY.annualPillar = 60. tpl_year holds written units for these year signs: (丁未, 丙午, 乙巳)] against [甲子, 乙丑, 丙寅, 丁卯, 戊辰, 己巳, 庚午, 辛未, 壬申, 癸酉, 甲戌, 乙亥, 丙子, 丁丑, 戊寅, 己卯, 庚辰, 辛巳, 壬午, 癸未, 甲申, 乙酉, 丙戌, 丁亥, 戊子, 
+     WORLD_YEAR alias of 2024 not in the members cell
+     WORLD_YEAR alias of 2025 not in the members cell
+     WORLD_YEAR alias of 2026 not in the members cell
+     WORLD_YEAR alias of 2027 not in the members cell
+     WORLD_YEAR alias of 2028 not in the members cell
+     WORLD_YEAR alias of 2029 not in the members cell
+     WORLD_YEAR alias of 2030 not in the members cell
+     WORLD_YEAR alias of 2031 not in the members cell
+     WORLD_YEAR alias of 2032 not in the members cell
+OK   REA_03 M4 variables against variables.json: 0 differences. 358 variable rows for 358 variables
+OK   REA_03 M6 obsolete against obsolete.json: 0 differences. 265 rows for 265 obsolete rows
+### check_totals_flags
+OK   REA_03 M2 totals, each recomputed from the JSON: 0 differences. 
+DIFF REA_03 M1 flags against the JSON: 1 differences. 101 new axes (11 to write, 76 to home, 56.. part only), 56 special families, 217 special fields, 88 not in station, 26 to_write
+     JIAZI members: document has [- Members: no list constant in code. The count is lcm(10, 12) = 60. VARY_CARDINALITY.annualPillar = 60. tpl_year holds written units for these year signs: (丁未, 丙午, 乙巳)] and the source gives [- Members: 甲子, 乙丑, 丙寅, 丁卯, 戊辰, 己巳, 庚午, 辛未, 壬申, 癸酉, 甲戌, 乙亥, 丙子, 丁丑, 戊寅, 己卯, 庚辰, 辛巳, 壬午, 
+   special families: 56 fields listed in part 7 (summed by family): 255 distinct flagged fields: 217
+### check_flags_vs_phase2
+DIFF flags block of REA_03 against work/2/FLAGS.md: 27 differences. 11 to write, 60 families, 56 families page by page
+     part 1 bullet differs:
+        REA_03 : - Written today: 1 of its 2 variables is whole: metric.domain_measure.level.
+        FLAGS  : - Written today: 1 of its 2 variables are whole: metric.domain_measure.level.
+     part 1 bullet differs:
+        REA_03 : - Written today: 0 of its 1 variable are whole.
+        FLAGS  : - Written today: 0 of its 1 variables are whole.
+     part 1 bullet differs:
+        REA_03 : - Written today: 0 of its 1 variable are whole.
+        FLAGS  : - Written today: 0 of its 1 variables are whole.
+     part 1 bullet differs:
+        REA_03 : - Missing: MEASURES.day_line (planned, CBR-1 A), DAY_MEASURE_BAND × 15: 30 of 30 units missing. Fields: almanac.day.cond.measures · Measure: its line (Drive) / almanac.day.cond.measures · Measure: its line (Stamina, Intimacy, Instinct vs Intellect)
+        FLAGS  : - Missing: MEASURES.day_line (planned, CBR-1 A), DAY_MEASURE_BAND × 15: 30 of 30 units missing. Fields: almanac.day.cond.measures · Measure: its line (Drive), Measure: its line (Stamina, Intimacy, Instinct vs Intellect)
+     part 1 bullet differs:
+        REA_03 : - Written today: 0 of its 1 variable are whole.
+        FLAGS  : - Written today: 0 of its 1 variables are whole.
+     part 1 bullet differs:
+        REA_03 : - Written today: 0 of its 1 variable are whole.
+        FLAGS  : - Written today: 0 of its 1 variables are whole.
+     part 1 bullet differs:
+        REA_03 : - Missing: tpl_year · tease (partial, ruling 24), JIAZI × 60: 4 of 120 written. One is due a year. Fields: almanac.year.energy.signs · Two signs teaser / almanac.year.measures.open · Teaser for the rest of the year
+        FLAGS  : - Missing: tpl_year · tease (partial, ruling 24), JIAZI × 60: 4 of 120 written. One sign is due a year. Fields: almanac.year.energy.signs · Two signs teaser / almanac.year.measures.open · Teaser for the rest of the year
+     part 1 bullet differs:
+        REA_03 : - Missing: tpl_year · title.animal (partial, ruling 24), JIAZI × 60: 3 of 60 written. One is due a year. Fields: almanac.year · Zodiac tile: headline / almanac.year.energy.close · Next row: headline of the zodiac reading / almanac.year.energy.signs · Next row: headline of the zodiac reading / almana
+        FLAGS  : - Missing: tpl_year · title.animal (partial, ruling 24), JIAZI × 60: 3 of 60 written. One sign is due a year. Fields: almanac.year · Zodiac tile: headline / almanac.year.energy.close · Next row: headline of the zodiac reading / almanac.year.e
+     part 1 bullet differs:
+        REA_03 : - Missing: image.year_sign (partial, ASR-3 A), JIAZI × 60: 1 of 60 written. One is due a year. Fields: almanac.hub · Year tile: painting / almanac.year · Zodiac tile: painting of the year / almanac.year.zodiac.open · Painting of the year
+        FLAGS  : - Missing: image.year_sign (partial, ASR-3 A), JIAZI × 60: 1 of 60 written. One sign is due a year. Fields: almanac.hub · Year tile: painting / almanac.year · Zodiac tile: painting of the year / almanac.year.zodiac.open · Painting of the year
+     part 1 bullet differs:
+        REA_03 : - Written again each year sign: 12 variables, 92 units for a sign in progress and 92 for its lived form. Signs written today: 丙午, 丁未, 乙巳. Due next: By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).
+        FLAGS  : - Written again each year sign: 12 variables, 92 units for a sign in progress and 92 for its lived form. Signs written today: 丙午, 丁未 for the year in progress or ahead. Due next: By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year af
+     part 1 bullet differs:
+        REA_03 : - Written today: 1 of its 5 variables is whole: metric.year_hexagram.world.
+        FLAGS  : - Written today: 1 of its 5 variables are whole: metric.year_hexagram.world.
+     part 1 bullet differs:
+        REA_03 : - Missing: tpl_year · lived.world (partial, ruling 24), WORLD_YEAR × 9: 10 of 90 written. One is due a year. Fields: almanac.year.energy.signs · World’s sign: part paragraph
+        FLAGS  : - Missing: tpl_year · lived.world (partial, ruling 24), WORLD_YEAR × 9: 10 of 90 written. One entry is due a year. Fields: almanac.year.energy.signs · World’s sign: part paragraph
+     part 1 bullet differs:
+        REA_03 : - Missing: tpl_year · lived.worldname (partial, ruling 24), WORLD_YEAR × 9: 1 of 9 written. One is due a year. Fields: almanac.year.energy.open · Contents: section titles under each part / almanac.year.energy.signs · Sign box: sign name
+        FLAGS  : - Missing: tpl_year · lived.worldname (partial, ruling 24), WORLD_YEAR × 9: 1 of 9 written. One entry is due a year. Fields: almanac.year.energy.open · Contents: section titles under each part / almanac.year.energy.signs · Sign box: sign name
+     part 1 bullet differs:
+        REA_03 : - Missing: tpl_year · world (partial, ruling 24), WORLD_YEAR × 9: 20 of 90 written. One is due a year. Fields: almanac.year.energy.signs · World’s sign: part paragraph
+        FLAGS  : - Missing: tpl_year · world (partial, ruling 24), WORLD_YEAR × 9: 20 of 90 written. One entry is due a year. Fields: almanac.year.energy.signs · World’s sign: part paragraph
+     part 1 bullet differs:
+        REA_03 : - Missing: tpl_year · worldname (partial, ruling 24), WORLD_YEAR × 9: 2 of 9 written. One is due a year. Fields: almanac.year.energy.open · Contents: section titles under each part / almanac.year.energy.signs · Sign box: sign name
+        FLAGS  : - Missing: tpl_year · worldname (partial, ruling 24), WORLD_YEAR × 9: 2 of 9 written. One entry is due a year. Fields: almanac.year.energy.open · Contents: section titles under each part / almanac.year.energy.signs · Sign box: sign name
+     part 2 homes of HEXAGRAM (S): station TEMPLATED/tpl_year.json, engine engine/almanac/heluo.js and 1 more against station TEMPLATED/tpl_year.json, code engine/almanac/heluo.js
+     part 2 homes of ELEMENT_POLARITY: asset /concept-arts/energy/hero_{el}_{yang|yin}.png against asset /concept-arts/energy/hero_{el}_{yang
+     part 2 pages of ELEMENT_POLARITY: 6: almanac.hub, almanac.month.sits.open and 4 more against yin}.png
+     part 2 homes of STEM_MONTH: station TEMPLATED/tpl_depth.json, engine engine/depth/season.js against station TEMPLATED/tpl_depth.json, code engine/depth/season.js
+     part 2 homes of LEAD_KIND (S): engine engine/almanac/index.js against code engine/almanac/index.js
+     part 2 homes of PERIOD (S): engine engine/almanac/index.js, engine engine/functionMetrics.js against code engine/almanac/index.js, code engine/functionMetrics.js
+     part 2 homes of TIME_SPAN (S): engine engine/almanac/index.js against code engine/almanac/index.js
+     part 2 homes of CHART: engine engine/energyRoles.js, engine engine/calculator.js and 5 more against code engine/energyRoles.js, code engine/calculator.js, code engine/depth/stars.js and 4 more
+     part 2 homes of PAIR (S): engine engine/compatMetrics.js, engine engine/compatibility.js against code engine/compatMetrics.js, code engine/compatibility.js
+     part 4 rows: document has [[['**Keyed by the calendar**', '', '', '', '', ''], ['JIAZI', '60', 'calendar', '33', '16', 'A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申
+     and 2 more
+### check_xlsx
+   rows a sheet (without the head): {'Flags': 2066, 'Pages': 1600, 'Variables': 358, 'Axes': 133, 'Axis members': 927, 'By axis': 122, 'Obsolete': 265, 'Keys': 25, 'Totals': 162, '_meta': 4}
+DIFF workbook: shape: 2 differences. 
+     _generated.json hash of axes.json: document has [17c86ea89a45e0c36e6b63df9c41655ed3fdfc80ac71f5cfcf511862cde0ce33] and the source gives [825c67622d8649d36995fb8ddd778f348dd62b3ea9470e3b79f0e5f49aed9cfc]
+     _generated.json hash against the four files today: document has [e62bee0836086f91864486d69f698663e9d7e93d29c946c5467bd0a2a46fb944] and the source gives [dc15edbd2af98790972a27748b382cc3fe1c0023991ef335c1fc1644e7af128f]
+OK   workbook sheet Pages, cell by cell: 0 differences. 1600 rows, 38400 cells compared
+OK   workbook sheet Variables, cell by cell: 0 differences. 358 rows, 10382 cells compared
+OK   workbook sheet Axes, cell by cell: 0 differences. 133 rows, 2261 cells compared
+OK   workbook sheet Obsolete, cell by cell: 0 differences. 265 rows, 3710 cells compared
+DIFF workbook sheet Axis members, cell by cell: 828 differences. 927 rows, 6489 cells compared
+     row count: document has [927] and the source gives [986]
+     row 725 (JIAZI), column 3 "No.": workbook [] source [1]
+     row 725 (JIAZI), column 4 "Member, or the rule": workbook [no list constant in code. The count is lcm(10, 12) = 60. VARY_CARDINALITY.annualPillar = 60. tpl_year holds written units for these year signs: (丁未, 丙午, 乙巳)] source [甲子]
+     row 725 (JIAZI), column 7 "Row is": workbook [rule] source [member]
+     row 726 (JIAZI), column 1 "Axis": workbook [ANIMAL] source [JIAZI]
+     row 726 (JIAZI), column 2 "Count": workbook [12] source [60]
+     row 726 (JIAZI), column 3 "No.": workbook [1] source [2]
+     row 726 (JIAZI), column 4 "Member, or the rule": workbook [Rat] source [乙丑]
+     row 727 (JIAZI), column 1 "Axis": workbook [ANIMAL] source [JIAZI]
+     row 727 (JIAZI), column 2 "Count": workbook [12] source [60]
+     row 727 (JIAZI), column 3 "No.": workbook [2] source [3]
+     row 727 (JIAZI), column 4 "Member, or the rule": workbook [Ox] source [丙寅]
+     row 728 (JIAZI), column 1 "Axis": workbook [ANIMAL] source [JIAZI]
+     row 728 (JIAZI), column 2 "Count": workbook [12] source [60]
+     row 728 (JIAZI), column 3 "No.": workbook [3] source [4]
+     row 728 (JIAZI), column 4 "Member, or the rule": workbook [Tiger] source [丁卯]
+     row 729 (JIAZI), column 1 "Axis": workbook [ANIMAL] source [JIAZI]
+     row 729 (JIAZI), column 2 "Count": workbook [12] source [60]
+     row 729 (JIAZI), column 3 "No.": workbook [4] source [5]
+     row 729 (JIAZI), column 4 "Member, or the rule": workbook [Rabbit] source [戊辰]
+     row 730 (JIAZI), column 1 "Axis": workbook [ANIMAL] source [JIAZI]
+     row 730 (JIAZI), column 2 "Count": workbook [12] source [60]
+     row 730 (JIAZI), column 3 "No.": workbook [5] source [6]
+     row 730 (JIAZI), column 4 "Member, or the rule": workbook [Dragon] source [己巳]
+     row 731 (JIAZI), column 1 "Axis": workbook [ANIMAL] source [JIAZI]
+     and 803 more
+OK   workbook sheet Keys, cell by cell: 0 differences. 25 rows, 175 cells compared
+OK   workbook sheet By axis, cell by cell: 0 differences. 122 rows, 2318 cells compared
+OK   By axis holds every variable once: 0 differences. 358 variable entries
+OK   workbook sheet Flags: 0 differences. 2066 rows
+OK   workbook sheet Totals: 0 differences. 162 rows, 162 recomputed
+OK   workbook: no cell was cut at 32,000 characters: 0 differences. 
+### check_slim
+   size 840,363 bytes (821 KB), gzip 117 KB. Axes with more than 30 members given as a full list: ['JIAZI']
+DIFF slim copy: shape of section 7 and equal values: 2 differences. 133 axes, 358 variables, 135 pages, 1042 fields, 1600 bindings
+     axis JIAZI members: document has [[]] and the source gives [['甲子', '乙丑', '丙寅', '丁卯', '戊辰', '己巳', '庚午', '辛未', '壬申', '癸酉', '甲戌', '乙亥', '丙子', '丁丑', '戊寅', '己卯', '庚辰', '辛巳', '壬午', '癸未', '甲申', '乙酉', '丙戌', '丁亥', '戊子', '己丑', '庚寅', '辛卯', '壬辰', '癸巳', '甲午', '乙未', '丙申', '丁
+     axis JIAZI: rule on an axis with a list
+### check_rea01
+   lines added: 43 · hand-written words: 102
+OK   REA_01 addendum against axes.json: 0 differences. 
+### check_old_vars
+old variable names in the first column of the tables of §3, §4, §5, §6, §8: 81
+  where they are now: {'variable': 27, 'obsolete': 33, 'NOT FOUND': 17, 'named only': 4}
+   ('§3', 'stem_painting', [])
+   ('§3', 'self_card', [])
+   ('§4', 'k2_face', [])
+   ('§4', 'k2_persona_punchline', [])
+   ('§4', 'k2_chips', [])
+   ('§4', 'k2_ruling_domain', [])
+   ('§4', 'k2_R', [])
+   ('§4', 'k2_X', [])
+   ('§4', 'k2_gate_teaser', [])
+   ('§4', 'palace_frames', [])
+   ('§4', 'mean_line', [])
+   ('§5', 'echo_of', [])
+   ('§5', 'tpl_carry_row', [])
+   ('§5', 'tpl_pool_bridge', [])
+   ('§5', 'tpl_pool_note', [])
+   ('§8', 'yourNature.phrase', ['named in the obsolete row code.archetypeSource.STEM_CARD_DATA'])
+   ('§8', 'liunianSignatures', [])
+   ('§8', 'stemVariants.js', [])
+   ('§8', 'FAMILY_BRIEF', ['named in the obsolete row GOD.family_brief'])
+   ('§8', 'FAMILY_CLAUSE', ['named in the obsolete row GOD.family_clause'])
+   ('§8', 'FAMILY_ELEMENT', ['named in the obsolete row GOD.family_element'])
+### check_rules_left_out
+1. compound under the product: 19. With "N cut" named: 17, arithmetic wrong: []. No "N cut" (counted by the engine): ['STRUCTURE_STATE', 'PERIOD_LEAD']
+8. locked_for at or above from: 2: [('codex.entry', 'Entry explanation', 'free', ['free']), ('codex.hub', 'Entry explanation', 'free', ['free'])]
+9. bindings whose flags are not exactly those of the variable (less AXIS_CHANGED): 2
+     ('compat.door', 'Door headline', 'tpl_type · circle', ['NOT_IN_STATION'], ['AXIS_CHANGED'])
+     ('compat.door', "Add tile: who the reader's chart looks for", 'tpl_type · circle', ['NOT_IN_STATION'], ['AXIS_CHANGED'])
+2. live variable with fewer units than its count and no to_write: 2: ['tpl_depth · STRUCTURE · status', 'code.BlueprintFigures.TIE_ZH']
+5. sources shared by two variables: 3 (the decisions file says why for each)
+### check_house
+== tools: comments and strings
+   build-data-var-map.mjs: 0 hits
+   datamap/load.mjs: 0 hits
+   datamap/docs.mjs: 0 hits
+   datamap/xlsx.mjs: 0 hits
+   datamap/devModule.mjs: 0 hits
+   qa-data-var-map.mjs: 0 hits
+   first line of the retired tool: clean
+== REA_03, hand-written lines that are not in the archive copy
+   ['dash']: 1. **Three field classes, never blended:** VOCABULARY (V — REA_02, locked) · ARCHETYPE (A — authored per axis) · USER_CHART (D — derived). Templates (T) are patterns over V+D. Every new variable declares its type and its axis in t
+   ['semicolon']: 7. **Presence-frame registers, not per-chart authoring:** dominant bespoke · present derived · scarce/absent cultivation. Dominance selects and pitches; never rewrites (§2.2). **Corrected 2026-12-04:** the map holds no presence-fr
+   93 new or edited lines, 2 with a hit
+== generated blocks of REA_03, REA_03A and REA_01: hits whose words are not in the source JSON
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon', 'banned word fate']: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A) Retired 2026-11-14.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29.
+   REA_03: ['semicolon']: owner 2026-10-17 B4 A (land round 2, re-audit By position); R2 A 2026-10-21 Retired 2026-10-21.
+   REA_03: ['dash']: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14.
+   REA_03: ['semicolon']: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29.
+   REA_03: ['semicolon']: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29.
+   REA_03: ['semicolon']: Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-421); owner AD-ALL A and CS-ALL A, 2026-12-01 Retired 2026-12-03.
+   REA_03: ['semicolon']: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29.
+   43 hits not found in the source. Exempt (words quoted from the source): {'REA_03 dash': 7, 'REA_03 semicolon': 6, 'REA_03 dash,semicolon': 1}
+== added lines of REA_01 (outside its block), REA_05, PM_03, Operations/README.md, JUDGEMENT_CALLS head
+   PM_03_Day_Log.md: line has ['dash', 'semicolon']. In the words Phase 3 added: none
+   README.md: line has ['dash']. In the words Phase 3 added: ['dash', 'italic']: — | _ARCHIVE_ … _ … _2026-12-04 … R … A_03 … as … it … stood before … rebuild of 2026-12-04,  … ch … ved u … ouch … : … registry  … f t … x …  v1.0 (§1 taxonomy … §3 to §6 v … ria … e … tabl … s …  §4b the … 8 … ba … k … , … §9 slot index, §11 pending rulin
+   README.md: line has ['dash']. In the words Phase 3 added: none
+total hits to read: 46

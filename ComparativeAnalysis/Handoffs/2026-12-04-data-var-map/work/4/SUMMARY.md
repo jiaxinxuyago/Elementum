@@ -148,3 +148,33 @@ The full list with reasons is in `Reading/Database/README.md`, section "Looks st
 
 - Ledger: `work/4/PROGRESS.md`.
 - Scratch proofs (not in the repo): the proof script and the scratch copy of the export check are in the session scratchpad under `p4/`.
+
+## 9. After the buddy check (QA.md): each item in one line
+
+The numbers of sections 1 to 5 are those of the first build. After these corrections the writer gives 1,047 outputs: 547 made from the source alone (5 index files, 26 folder cards, 192 new axis cards, 324 record files) and 500 marked `station: true` (296 record files, 182 pivot files, 22 `_ORE_FILES.md`). The proof scripts are in `work/4/scripts/`.
+
+Blockers
+- **B1** (`_generated.json` counts the pivots): Phase 3's file, not edited. My side is in place: every pivot output, every record that repeats station text and every `_ORE_FILES.md` carries `station: true`, and the 547 unmarked outputs are the same list whatever the station holds (tested with keys added and removed).
+- **B2** ("New since the Beta 1 design"): the old map's list is now derived by script from the archive copy of REA_03 (`scripts/oldmap.mjs`, `oldmap2.mjs`: every backticked name in a table row, 174 names, plus nine ids the old map holds under an older name, each tied to its row). 18 variables were wrong in all, not six. 17 were called new and the old map names them: the checker's six, and `GOD.adj_catalyst`, `GOD.adj_friction`, `TG_PATTERN.name_zh`, `TG_PATTERN.name_en`, `image.stem_seal`, `image.stem_medallion`, `derived.birth_chart`, `derived.dm_name`, `code.journeyData.words_sheet`, `code.facesContent.PERSONA_READING`, `code.archetypeSource.STEM_CARD_DATA.elementIntro`. One was called old and is new: `CONDITION.reading` (Phase 1B had matched the word CONDITIONAL in the TG_PATTERN row). 314 of 358 variables are new, 44 are named by the old map. A recount of every card and pivot against the script: 0 wrong. The `CONDITION` card therefore shows 7, not the checker's 6.
+
+Should fix
+- **S1** (rows on no card): done. A folder card now ends with "Other classes with content in this folder's files" (a source or an unread twin there), "Obsolete rows of other classes in this folder's files" and "Keys in this folder's files". Proof (`scripts/s1proof.mjs`): 415 source rows have a station home (203 variable homes, 198 obsolete rows, 14 keys) and each is named on that folder's card. All 346 live variables with an axis are in a table of a card. `POSITION.slot_zh` and the 13 `ore.POSITION.*` rows are on the `POSITION` card.
+- **S2** (keys and files of a folder): done. The 14 keys are on their folder cards. `FUNCTION_METRICS.element_note` is on the `FUNCTION_METRICS` card. The three `TEMPLATED` files with retired content only are named in the new `TEMPLATED/_ORE_FILES.md`: all 34 files are on the card or in that list.
+- **S3** (the twin tool with a broken map): done. If the map is missing, is not JSON or fails the loader's checks, the last step writes nothing and removes nothing, prints one line (the map is not valid, the station's own views are complete, run `node tools/build-data-var-map.mjs --check`) and the exit code is 1. Tested in a scratch copy (`scripts/s3test.sh`), five broken cases: exit 1 each, `by_axis/json` byte for byte as before, 258 twins, 91 pivots and `corpus_review.html` whole. The pivots carry no block and the records are gone until the map is mended, because steps 1 and 2 of the twin tool delete those two folders on every run. `by_variable/_INDEX.md` of the run before stays.
+- **S4** (member rows of a partial variable): done, on the director's patch of `axes.json`. The six partial text variables list every member as written or missing: `tpl_year · world` 2 of 9, `· lived.world` 1 of 9, `· worldname` 2 of 9, `· lived.worldname` 1 of 9, `· tease` 2 of 60, `· title.animal` 3 of 60. The guard is gone for a partial variable.
+- **S5** (the count of one day): done. One fixed line under the banner of every card, record, `_AXES.md`, `_INDEX.md` and in the block of every pivot.
+- **S6** (sentences that mislead): done. The opening lines are chosen from the data: how many variables of the class sit in the folder's files, and whether anything of the class is written at all (`CHART`, `PAIR`, `PERIOD`, `TIME_SPAN` now say that nothing is written and no station file will come).
+- **S7** (the READMEs): done. Item 3 of the stale list is true for all 19 files, `07_REFERENCE_BENCHMARKS.md` is named, the builder's sentence is gone.
+- **S8** (strays after the map tool alone): my side done, Phase 3's not. The writer exports `strayCards(outputs)` and `pruneStrayCards(outputs)`. The twin tool uses them. `build-data-var-map.mjs` must call the first under `--check` and the second in a normal run. Until then the README says to run the twin tool after the map tool.
+
+Notes
+- **1** (`FAMILY_ENERGY_STATE` has no member list): not applied. The list belongs in `axes.json`, as the director did for `JIAZI`. A card is made from the source alone, so it cannot read the 17 cells off the station.
+- **2** (oddities of the source the cards repeat): not applied here. They are faults of the four source files, for the found-on-the-way list.
+- **3** (a tool that counts folders): `Reading/Database/README.md` now says to skip a name that starts with `_`.
+- **4** (two shapes in `by_variable/json`): the same README now says to branch on `axes`.
+- **5** (a station file that is not JSON): done. The outputs that read the station are left out with one warning line, and the 547 others are still given, so the map check does not stop.
+- **6** (a card links to a pivot by the map alone): kept on purpose. Reading the station for the link would make every card station-dependent and take the cards out of the check.
+- **7** (header comment, size): the header of the twin tool now lists steps 3 and 4. The size stays: the records are the by-variable view the owner asked for.
+
+Also changed: the pivots to mark are now found as the files of `by_variable/json` that hold `axes`, so no output reads `_ORDER.json` any more.
+

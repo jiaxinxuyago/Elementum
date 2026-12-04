@@ -213,6 +213,6 @@ tw = [v for v in V if v.get('to_write')]
 tt = next(t for t in tb5 if 'Members left out' in t[1])
 r.eq('to_write rows', [[uncode(x[0]), uncode(x[1]), x[2], x[3]] for x in tt[2]], [[v['id'], shown_var(v), num(v['units']), norm(v['to_write_note'])] for v in tw])
 r.chk(os.path.exists(ROOT + '/Reading/Database/datamap/JUDGEMENT_CALLS.md') and os.path.exists(ROOT + '/Reading/Database/datamap/FOUND_ON_THE_WAY.md'), 'a linked list is missing')
-bad += r.done(f"{len(new)} new axes ({len(heads)} to write, {len(got)} to home, {len(bul)}.. part only), {len(fam_list)} special families, {len(allsp)} special fields, {len(nis)} not in station, {len(tw)} to_write")
+bad += r.done(f"{len(new)} new axes ({len(heads)} to write, {len(got)} to home, {len(tier("part_only"))} part only), {len(fam_list)} special families, {len(allsp)} special fields, {len(nis)} not in station, {len(tw)} to_write")
 print('   special families:', len(fam_list), 'fields listed in part 7 (summed by family):', n7, 'distinct flagged fields:', len(allsp))
 sys.exit(1 if bad else 0)
