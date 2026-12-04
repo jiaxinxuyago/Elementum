@@ -233,6 +233,7 @@ Therapist/psychic register: analytical personality truth + ONE tendency-framed p
 | OWNER-2 | Decide the dangling branch `origin/claude/cloud-github-edits-1s7h92` (design mockup: merge / keep / delete) |
 | OWNER-3 | Confirm the real elementum.life registration price (Cloudflare billing) → correct `BIZ_01` §1/§2 |
 | OWNER-4 | WAITING-EXTERNAL: Google OAuth brand verification (Google's queue; consent screen shows supabase.co until it clears) |
+| OWNER-5 | **The Self-Report is no longer sold as its own item (owner 2026-12-04).** It will be folded into the Seeker tier, how is to be decided. Until that is ruled, the code still treats it as a $6.99 purchase: the screen and its buy button (`src/components/dashboard/SelfReportScreen.jsx`, the Guidance tile, the `app-selfreport` route in `App.jsx`), the payment link (`selfReportCheckout` in `src/infra/links.js`), the price in `src/infra/pricing.js`, the entitlement flag `has_self_report` (`store/chartContext.jsx`, migration 0001), the webhook's 699 row (`workers/stripe-webhook/index.js` PRODUCTS, with its cases in `tools/qa-stripe-webhook.mjs`) and the 55 fragments (`src/content/selfReportContent.js`, OWNER-1). To do once ruled: deactivate the $6.99 Payment Link in Stripe first, then remove the buy path, gate the report by tier instead of the flag, keep `has_self_report` honoured for the accounts that already bought it, and drop the 699 row from the webhook in the same deploy. Legal: `/legal` names the product, so the page and its snapshot change with it |
 
 ## HK — housekeeping & maintenance (none urgent)
 
