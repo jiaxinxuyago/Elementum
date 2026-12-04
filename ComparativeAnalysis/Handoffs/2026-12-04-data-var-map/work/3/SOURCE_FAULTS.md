@@ -11,3 +11,5 @@ What it does: the obsolete block of REA_03 (M6), the Obsolete sheet of the workb
 To settle: reword the 59 notes in `obsolete.json` (they are records, so the director may prefer to leave them as quotes), then run the tool. `load.mjs` does not test them, so that a quoted record cannot fail `npm run check`.
 
 To list them: `node -e "const o=require('./Reading/Database/datamap/obsolete.json').obsolete;for(const r of o)if(/[;—–]/.test(r.why))console.log(r.id)"` from the repo root.
+
+**Ruled by the director, 2026-12-04:** the 59 notes stay as they are. They are quotes of the station's own notes, which is data and not our prose. The obsolete block of REA_03 opens with the line "Reasons are quoted from the station as written", and `_generated.json` says the same in its notes. Nothing is left to settle here.
