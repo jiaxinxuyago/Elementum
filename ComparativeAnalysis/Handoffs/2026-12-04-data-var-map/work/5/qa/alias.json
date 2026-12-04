@@ -1,0 +1,55 @@
+[
+ {
+  "address": "#/app-decade",
+  "hash_now": "app-decade",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Oak · Birth chart › · ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "msg": {}
+ },
+ {
+  "address": "#/chart-reveal",
+  "hash_now": "chart-reveal",
+  "screen": "",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR ENERGIES · PILLAR CHART · Four Pillars · Eight",
+  "tab": [],
+  "msg": {
+   "none": "No page of the map is on screen (route chart-reveal)."
+  }
+ },
+ {
+  "address": "#/APP-TODAY",
+  "hash_now": "APP-TODAY",
+  "screen": "",
+  "on_the_page": "Your Almanac · Across time · Today · · Fri · 4 Dec · · · a · Water · d",
+  "tab": [
+   "almanac.hub"
+  ],
+  "msg": {}
+ },
+ {
+  "address": "#/read-elemental",
+  "hash_now": "read-elemental",
+  "screen": "catalogue",
+  "on_the_page": "9:41 · ●●●  ⌃  ▮ · YOUR READING · You are · The Oak · Birth chart › · ",
+  "tab": [
+   "reading.catalogue"
+  ],
+  "msg": {}
+ },
+ {
+  "address": "#/nowhere",
+  "hash_now": "nowhere",
+  "screen": "",
+  "on_the_page": "9:41 · The Oak · ELEMENTUM · Ten signs. Five energies. · Which one are",
+  "tab": [],
+  "msg": {
+   "none": "No page of the map is on screen (route nowhere)."
+  }
+ },
+ {
+  "errs": []
+ }
+]

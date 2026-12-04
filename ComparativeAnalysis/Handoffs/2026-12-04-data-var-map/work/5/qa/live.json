@@ -1,0 +1,590 @@
+{
+ "seed": {
+  "elementum_birthdata_v1": "{\"year\":1995,\"month\":5,\"day\":13,\"hour\":16,\"hourWindow\":null,\"hourUnknown\":false,\"location\":\"Beijing\",\"gender\":\"male\",\"polarity\":null,\"notifyOn\":true,\"notifyHour\":8,\"notifyMinute\":0,\"notifyMeridiem\":\"AM\",\"customNotifyTime\":false}",
+  "elementum_chart_v1": "{\"engineVersion\":6,\"computedOn\":\"Fri Dec 04 2026\",\"flow\":\"terms+birthday\",\"chart\":{\"meta\":{\"birthDate\":\"1995-05-13\",\"birthHour\":16,\"hourUnknown\":false,\"location\":\"Beijing\",\"longitude\":116.4,\"gender\":\"male\",\"calculatedAt\":\"2026-12-04\"},\"pillars\":{\"year\":{\"stem\":\"乙\",\"branch\":\"亥\",\"stemElement\":\"Wood\",\"branchElement\":\"Water\",\"stemPolarity\":\"yin\",\"branchPolarity\":\"yin\"},\"month\":{\"stem\":\"辛\",\"branch\":\"巳\",\"stemElement\":\"Metal\",\"branchElement\":\"Fire\",\"stemPolarity\":\"yin\",\"branchPolarity\":\"yin\"},\"day\":{\"stem\":\"甲\",\"branch\":\"辰\",\"stemElement\":\"Wood\",\"branchElement\":\"Earth\",\"stemPolarity\":\"yang\",\"branchPolarity\":\"yang\"},\"hour\":{\"stem\":\"壬\",\"branch\":\"申\",\"stemElement\":\"Water\",\"branchElement\":\"Metal\",\"stemPolarity\":\"yang\",\"branchPolarity\":\"yang\"}},\"dayMaster\":{\"stem\":\"甲\",\"element\":\"Wood\",\"polarity\":\"yang\",\"strength\":\"moderate\",\"strengthScore\":0.5,\"strengthTests\":{\"score\":3,\"season\":{\"ok\":false,\"monthEl\":\"Fire\"},\"root\":{\"ok\":true},\"allies\":{\"ok\":true,\"n\":2,\"of\":3}}},\"elements\":{\"Metal\":{\"count\":2,\"score\":0.214,\"dominant\":false,\"present\":true},\"Wood\":{\"count\":1,\"score\":0.13,\"dominant\":false,\"present\":true},\"Fire\":{\"count\":3,\"score\":0.323,\"dominant\":true,\"present\":true},\"Earth\":{\"count\":2,\"score\":0.188,\"dominant\":false,\"present\":true},\"Water\":{\"count\":1,\"score\":0.145,\"dominant\":false,\"present\":true}},\"missingElements\":[],\"tension\":\"flowing\",\"tgPattern\":\"flowing\",\"catalyst\":\"Metal\",\"archetypeKey\":\"甲_balanced_flowing\",\"tenGods\":{\"yearStem\":{\"zh\":\"劫财\",\"en\":\"Rob Wealth\",\"family\":\"self\"},\"yearBranch\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"monthStem\":{\"zh\":\"正官\",\"en\":\"Direct Officer\",\"family\":\"officer\"},\"monthBranch\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"dayStem\":{\"zh\":\"日主\",\"en\":\"Day Master\",\"family\":\"self\"},\"dayBranch\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"hourStem\":{\"zh\":\"偏印\",\"en\":\"Indirect Seal\",\"family\":\"seal\"},\"hourBranch\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"}},\"combinations\":[],\"pattern\":{\"name\":\"正官格\",\"en\":\"Institutional Authority\",\"family\":\"institutional\",\"description\":\"Success through structured recognition\"},\"luckPillars\":[{\"order\":1,\"stem\":\"庚\",\"branch\":\"辰\",\"element\":\"Metal\",\"stemTenGod\":{\"zh\":\"七杀\",\"en\":\"Seven Killings\",\"family\":\"officer\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":2,\"endAge\":11,\"startYear\":1997,\"endYear\":2006,\"isCurrent\":false,\"isPast\":true},{\"order\":2,\"stem\":\"己\",\"branch\":\"卯\",\"element\":\"Earth\",\"stemTenGod\":{\"zh\":\"正财\",\"en\":\"Direct Wealth\",\"family\":\"wealth\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":12,\"endAge\":21,\"startYear\":2007,\"endYear\":2016,\"isCurrent\":false,\"isPast\":true},{\"order\":3,\"stem\":\"戊\",\"branch\":\"寅\",\"element\":\"Earth\",\"stemTenGod\":{\"zh\":\"偏财\",\"en\":\"Indirect Wealth\",\"family\":\"wealth\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":22,\"endAge\":31,\"startYear\":2017,\"endYear\":2026,\"isCurrent\":true,\"isPast\":false},{\"order\":4,\"stem\":\"丁\",\"branch\":\"丑\",\"element\":\"Fire\",\"stemTenGod\":{\"zh\":\"伤官\",\"en\":\"Hurt Officer\",\"family\":\"output\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":32,\"endAge\":41,\"startYear\":2027,\"endYear\":2036,\"isCurrent\":false,\"isPast\":false},{\"order\":5,\"stem\":\"丙\",\"branch\":\"子\",\"element\":\"Fire\",\"stemTenGod\":{\"zh\":\"食神\",\"en\":\"Food God\",\"family\":\"output\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":42,\"endAge\":51,\"startYear\":2037,\"endYear\":2046,\"isCurrent\":false,\"isPast\":false},{\"order\":6,\"stem\":\"乙\",\"branch\":\"亥\",\"element\":\"Wood\",\"stemTenGod\":{\"zh\":\"劫财\",\"en\":\"Rob Wealth\",\"family\":\"self\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":52,\"endAge\":61,\"startYear\":2047,\"endYear\":2056,\"isCurrent\":false,\"isPast\":false},{\"order\":7,\"stem\":\"甲\",\"branch\":\"戌\",\"element\":\"Wood\",\"stemTenGod\":{\"zh\":\"比肩\",\"en\":\"Parallel Self\",\"family\":\"self\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":62,\"endAge\":71,\"startYear\":2057,\"endYear\":2066,\"isCurrent\":false,\"isPast\":false},{\"order\":8,\"stem\":\"癸\",\"branch\":\"酉\",\"element\":\"Water\",\"stemTenGod\":{\"zh\":\"正印\",\"en\":\"Direct Seal\",\"family\":\"seal\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":72,\"endAge\":81,\"startYear\":2067,\"endYear\":2076,\"isCurrent\":false,\"isPast\":false},{\"order\":9,\"stem\":\"壬\",\"branch\":\"申\",\"element\":\"Water\",\"stemTenGod\":{\"zh\":\"偏印\",\"en\":\"Indirect Seal\",\"family\":\"seal\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"},\"startAge\":82,\"endAge\":91,\"startYear\":2077,\"endYear\":2086,\"isCurrent\":false,\"isPast\":false}],\"patterns\":[{\"type\":\"combination\",\"zh\":\"六合\",\"en\":\"Combination\",\"branches\":[\"巳\",\"申\"],\"elements\":[\"Fire\",\"Metal\"]},{\"type\":\"clash\",\"zh\":\"六冲\",\"en\":\"Clash\",\"branches\":[\"巳\",\"亥\"],\"elements\":[\"Fire\",\"Water\"]},{\"type\":\"harm\",\"zh\":\"六害\",\"en\":\"Harm\",\"branches\":[\"申\",\"亥\"],\"elements\":[\"Metal\",\"Water\"]}],\"currentFlowYear\":{\"year\":2026,\"start\":\"2026-02-03\",\"end\":\"2027-02-03\",\"stem\":\"丙\",\"branch\":\"午\",\"stemElement\":\"Fire\",\"branchElement\":\"Fire\",\"stemTenGod\":{\"zh\":\"食神\",\"en\":\"Food God\",\"family\":\"output\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"}},\"currentFlowMonth\":{\"start\":\"2026-11-07\",\"end\":\"2026-12-06\",\"stem\":\"己\",\"branch\":\"亥\",\"stemElement\":\"Earth\",\"branchElement\":\"Water\",\"stemTenGod\":{\"zh\":\"正财\",\"en\":\"Direct Wealth\",\"family\":\"wealth\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"}},\"currentFlowDay\":{\"stem\":\"壬\",\"branch\":\"子\",\"stemElement\":\"Water\",\"branchElement\":\"Water\",\"stemTenGod\":{\"zh\":\"偏印\",\"en\":\"Indirect Seal\",\"family\":\"seal\"},\"branchTenGod\":{\"zh\":\"—\",\"en\":\"—\",\"family\":\"none\"}}}}"
+ },
+ "live": {
+  "390": {
+   "rows": [
+    {
+     "route": "app-reading",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe OakBirth chart ›Expression mode. Yo"
+    },
+    {
+     "route": "app-today",
+     "hash": "#/app-today",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " Your AlmanacAcross timeToday · Fri 4 DecWater feeds your thinking, an"
+    },
+    {
+     "route": "app-day",
+     "hash": "#/app-day",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " Almanac · DayFriday 4 Dec · a Water dayWater feeds your thinking, and"
+    },
+    {
+     "route": "app-month",
+     "hash": "#/app-month",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " Almanac · Month7 Nov to 6 Dec · an Earth monthEarth gives you a fair "
+    },
+    {
+     "route": "app-year",
+     "hash": "#/app-year",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " Almanac · Year3 Feb 2026 to 3 Feb 2027Fire lets you speak plainlyThe "
+    },
+    {
+     "route": "app-guidance",
+     "hash": "#/app-guidance",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": "Your GuidancePaths ForwardFive ways to walk with your chart, from a da"
+    },
+    {
+     "route": "app-profile",
+     "hash": "#/app-profile",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": "Your ProfileAccount & SettingsBirth DataBirth date1995 / 05 / 13Birth "
+    },
+    {
+     "route": "app-compat",
+     "hash": "#/app-compat",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": "Your CircleWho completesyour chart?In the old rite of hé hūn, two birt"
+    },
+    {
+     "route": "app-pillars",
+     "hash": "#/app-pillars",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": "9:41●●● ⌃ ▮YOUR ENERGIES · PILLAR CHARTFour Pillars · Eight Characters"
+    },
+    {
+     "route": "welcome",
+     "hash": "#/welcome",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " @keyframes welcomeFadeUp { from { opacity: 0; transform: translateY(1"
+    },
+    {
+     "route": "a tap on the catalogue: ty-chip door  :: ModeExpressionFire 32%",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe OakBirth chart ›Expression mode. Yo"
+    },
+    {
+     "route": "a second tap: backrow :: YOUR READING · YOUR DAY MASTER",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      884
+     ],
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe OakBirth chart ›Expression mode. Yo"
+    }
+   ],
+   "requests": 159,
+   "dev_file_requests": [],
+   "errs": [],
+   "any_devbar": false,
+   "any_hook": false,
+   "sw_requests": 0
+  },
+  "1280": {
+   "rows": [
+    {
+     "route": "app-reading",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe OakBirth chart ›Expression mode. Yo"
+    },
+    {
+     "route": "app-today",
+     "hash": "#/app-today",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " Your AlmanacAcross timeToday · Fri 4 DecWater feeds your thinking, an"
+    },
+    {
+     "route": "app-day",
+     "hash": "#/app-day",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " Almanac · DayFriday 4 Dec · a Water dayWater feeds your thinking, and"
+    },
+    {
+     "route": "app-month",
+     "hash": "#/app-month",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " Almanac · Month7 Nov to 6 Dec · an Earth monthEarth gives you a fair "
+    },
+    {
+     "route": "app-year",
+     "hash": "#/app-year",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " Almanac · Year3 Feb 2026 to 3 Feb 2027Fire lets you speak plainlyThe "
+    },
+    {
+     "route": "app-guidance",
+     "hash": "#/app-guidance",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": "Your GuidancePaths ForwardFive ways to walk with your chart, from a da"
+    },
+    {
+     "route": "app-profile",
+     "hash": "#/app-profile",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": "Your ProfileAccount & SettingsBirth DataBirth date1995 / 05 / 13Birth "
+    },
+    {
+     "route": "app-compat",
+     "hash": "#/app-compat",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": "Your CircleWho completesyour chart?In the old rite of hé hūn, two birt"
+    },
+    {
+     "route": "app-pillars",
+     "hash": "#/app-pillars",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": "9:41●●● ⌃ ▮YOUR ENERGIES · PILLAR CHARTFour Pillars · Eight Characters"
+    },
+    {
+     "route": "welcome",
+     "hash": "#/welcome",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " @keyframes welcomeFadeUp { from { opacity: 0; transform: translateY(1"
+    },
+    {
+     "route": "a tap on the catalogue: ty-chip door  :: ModeExpressionFire 32%",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe OakBirth chart ›Expression mode. Yo"
+    },
+    {
+     "route": "a second tap: backrow :: YOUR READING · YOUR DAY MASTER",
+     "hash": "#/app-reading",
+     "devbar": 0,
+     "devText": false,
+     "schemaHook": "undefined",
+     "gotoHook": "undefined",
+     "seedHook": "undefined",
+     "dp2": "dp1 is-live",
+     "frame": [
+      390,
+      844
+     ],
+     "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe OakBirth chart ›Expression mode. Yo"
+    }
+   ],
+   "requests": 259,
+   "dev_file_requests": [],
+   "errs": [],
+   "any_devbar": false,
+   "any_hook": false,
+   "sw_requests": 4
+  }
+ },
+ "same": [
+  {
+   "route": "app-reading",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    91138,
+    91138
+   ],
+   "bytes": [
+    257306,
+    257306
+   ]
+  },
+  {
+   "route": "app-today",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    30354,
+    30354
+   ],
+   "bytes": [
+    277426,
+    277426
+   ]
+  },
+  {
+   "route": "app-day",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    31411,
+    31411
+   ],
+   "bytes": [
+    137052,
+    137052
+   ]
+  },
+  {
+   "route": "app-month",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    29208,
+    29208
+   ],
+   "bytes": [
+    144677,
+    144677
+   ]
+  },
+  {
+   "route": "app-year",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    26904,
+    26904
+   ],
+   "bytes": [
+    198082,
+    198082
+   ]
+  },
+  {
+   "route": "app-guidance",
+   "pixels_equal": false,
+   "text_equal": true,
+   "dom_len": [
+    23799,
+    23799
+   ],
+   "bytes": [
+    254959,
+    254956
+   ]
+  },
+  {
+   "route": "app-profile",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    20832,
+    20832
+   ],
+   "bytes": [
+    166280,
+    166280
+   ]
+  },
+  {
+   "route": "app-compat",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    18090,
+    18090
+   ],
+   "bytes": [
+    209703,
+    209703
+   ]
+  },
+  {
+   "route": "app-pillars",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    20409,
+    20409
+   ],
+   "bytes": [
+    117478,
+    117478
+   ]
+  },
+  {
+   "route": "welcome",
+   "pixels_equal": true,
+   "text_equal": true,
+   "dom_len": [
+    20701,
+    20701
+   ],
+   "bytes": [
+    330053,
+    330053
+   ]
+  }
+ ],
+ "dev": {
+  "facts": {
+   "hash": "#/app-reading",
+   "devbar": 1,
+   "devText": true,
+   "schemaHook": "function",
+   "gotoHook": "function",
+   "seedHook": "function",
+   "dp2": "dp1 dp2",
+   "frame": [
+    390,
+    844
+   ],
+   "text": " 9:41●●● ⌃ ▮YOUR READINGYou areThe OakBirth chart ›Expression mode. Yo"
+  },
+  "observer_before": "function",
+  "tab_text": "DEV ONLY · NOT SHIPPED\nChart\nSchema\nPage\nAxes · 133\nFlags\nFollow the screen\nfirstrun.loading\nfirstrun.step1\nfirstrun.step2\nfirstrun.step3\nfirstrun.step4\nfirstrun.step4a\nfirstrun.step5\nfirstrun.step6\nfirstrun.step6a\nfirstrun.step7\nfirstrun.step7a\nfirstrun.welco",
+  "log": [
+   {
+    "step": "loaded, dev bar on the Chart tab",
+    "map_requests": 0,
+    "schemaPage_chunk": 2,
+    "devbar_chunk": 1
+   },
+   {
+    "step": "three routes visited, Chart tab",
+    "map_requests": 0,
+    "schemaPage_chunk": 2,
+    "devbar_chunk": 1
+   },
+   {
+    "step": "3 s idle, Chart tab",
+    "map_requests": 0,
+    "schemaPage_chunk": 2,
+    "devbar_chunk": 1
+   },
+   {
+    "step": "Schema tab opened",
+    "map_requests": 1,
+    "schemaPage_chunk": 2,
+    "devbar_chunk": 1
+   },
+   {
+    "step": "Axes, Flags, Chart, then Schema again",
+    "map_requests": 1,
+    "schemaPage_chunk": 2,
+    "devbar_chunk": 1
+   },
+   {
+    "step": "a route change and a call of the hook",
+    "map_requests": 1,
+    "schemaPage_chunk": 2,
+    "devbar_chunk": 1
+   }
+  ],
+  "map_urls": [
+   "/assets/dataVarMap.generated-CGhtzQk8.json"
+  ],
+  "errs": [],
+  "hook_only": {
+   "before": 0,
+   "after": 1,
+   "result": {
+    "ids": [
+     "reading.catalogue"
+    ],
+    "rows": 24
+   }
+  }
+ }
+}

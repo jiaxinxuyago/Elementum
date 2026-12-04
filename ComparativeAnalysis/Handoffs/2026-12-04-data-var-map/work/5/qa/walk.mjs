@@ -77,7 +77,9 @@ async function stop(label, exp, nav) {
   const ids = (again && !again.diffs.length ? again.tabIds : j.tabIds);
   // the checker's own count of each field's element, for every page the tab names
   const mine = {}; const on = {};
-  for (const id of ids) { mine[id] = await R.page.evaluate(myFind, mySel(id)); on[id] = {}; for (const r of hook.rows || []) if (r.page === id) on[id][r.fi] = r.on; }
+  const fam = new Set(ids); for (const id of ids) { const pre = id.split('.').slice(0, /^(almanac|reading\.energy)\./.test(id) ? 3 : 2).join('.') + '.'; if (fp.leaf != null || fp.screen === 'daymaster') for (const q of IDS) if (q.startsWith(pre)) fam.add(q); }
+  for (const id of fam) mine[id] = await R.page.evaluate(myFind, mySel(id));
+  for (const id of ids) { on[id] = {}; for (const r of hook.rows || []) if (r.page === id) on[id][r.fi] = r.on; }
   W.write(JSON.stringify({ n: ++n, run: R.name, label, exp: exp || null, fp, early, dt, j, again, mine, on, filters: tab.filters, foot: tab.foot, w: tab.w }) + '\n');
   return { ids, fp };
 }
@@ -92,7 +94,7 @@ async function cards(label, max = 60) {
     const can = await R.count('button[aria-label="Next card"]:not([disabled])'); if (!can) break;
     const before = await R.fp();
     await stop(`${label} card ${k + 1}`, { reader: label }, () => R.next(0));
-    const after = await R.fp(); if (after.prog === before.prog && JSON.stringify(after.cls) === JSON.stringify(before.cls)) break;
+    const after = await R.fp(); if (after.prog && after.prog === before.prog && after.card === before.card) break;
   }
   return k;
 }
@@ -153,8 +155,8 @@ if (want('guidance')) {
   await step('upgrade sheet over the hub', async () => { await R.go('app-guidance', 1000); await stop('upgrade.sheet over the Guidance hub', { id: 'upgrade.sheet', under: 'guidance.hub' }, () => R.page.evaluate(() => window.__openUpgrade && window.__openUpgrade('The Domains'))); });
   await step('domains', async () => { await R.jr(['domains'], 0); await stop('guidance.domains', { id: 'guidance.domains' }); });
 }
-if (want('guidance') || want('domain')) {
-  const DOMS = partsArg === 'all' || want('guidance') ? ['Love', 'Health', 'Career', 'Wealth'] : ['Love', 'Career'];
+if (want('guidance') || want('domain') || partsArg === 'domainrest') {
+  const DOMS = partsArg === 'domainrest' ? ['Family', 'Mind', 'Social', 'Growth'] : partsArg === 'all' || want('guidance') ? ['Love', 'Health', 'Career', 'Wealth'] : ['Love', 'Career'];
   for (const d of DOMS) await step(`domain ${d}`, async () => {
     await R.jr(['domain', d]); await cards(`domain ${d} tab 0`);
     await R.rewind(); const nt = await R.count('.jscreen.active .dpp-tab');
@@ -209,8 +211,8 @@ if (want('compat')) {
     await R.page.fill('.cfb-field input', 'Ilse').catch(() => {}); await sleep(300); await at(() => R.click('.cfb-next', 0, 0));   // date
     await at(() => R.click('.cfb-next', 0, 0));                                  // hour
     await at(() => R.click('.cfb-link:not(.soft)', 0, 0));                       // hour window
-    await R.click('.cfb-opt', 1, 300); await at(() => R.click('.cfb-next', 0, 0));   // gender
-    await R.click('.cfb-opt', 1, 300); await at(() => R.click('.cfb-next', 0, 0));   // current
+    await R.click('.cfb-opt', 4, 300); await at(() => R.click('.cfb-next', 0, 0));   // gender
+    await R.click('.cfb-opt', 2, 300); await at(() => R.click('.cfb-next', 0, 0));   // current (after "Prefer not to specify")
     if (await R.count('.cfb-back')) await stop('compat.add.leave', { id: 'compat.add.leave', under: 'compat.add.current' }, () => R.click('.cfb-back', 0, 0));
   });
   await step('compat reveal', async () => {
@@ -237,12 +239,12 @@ if (want('profile')) {
       if ((await R.fp()).hash !== 'chart-resonance') break;
     }
   });
+  await step('a route with no page of the map', async () => { await R.go('app-today', 400); await stop('legacy app-manual', { none: true }, () => R.go('app-manual', 0)); await stop('legacy app-selfreport', { none: true }, () => R.go('app-selfreport', 0)); });
   await step('welcome back', async () => {
     await R.go('app-today', 700);
     await stop('upgrade.welcome', { welcome: true }, () => R.page.evaluate(() => { if (typeof window.__welcomeSeeker === 'function') window.__welcomeSeeker(); }));
-    await R.page.evaluate(() => { const b = [...document.querySelectorAll('.el-frame button')].find((e) => /continue|enter|begin|close/i.test(e.textContent)); if (b) b.click(); }); await sleep(600);
+    await stop('the welcome back screen, tapped away', { id: 'almanac.hub' }, () => R.page.evaluate(() => { const e = [...document.querySelectorAll('.el-frame *')].filter((x) => x.children.length === 0 && /tap to continue/i.test(x.textContent)).pop(); if (e) e.click(); }));
   });
-  await step('a route with no page of the map', async () => { await R.go('app-today', 400); await stop('legacy app-manual', { none: true }, () => R.go('app-manual', 0)); await stop('legacy app-selfreport', { none: true }, () => R.go('app-selfreport', 0)); });
 }
 W.end(); await new Promise((r) => W.on('finish', r));
 fs.writeFileSync(out.replace(/\.jsonl$/, '.log.json'), JSON.stringify({ run: R.name, parts: partsArg, stops: n, walkLog, errs: R.errs, reqs: R.reqs }, null, 1));

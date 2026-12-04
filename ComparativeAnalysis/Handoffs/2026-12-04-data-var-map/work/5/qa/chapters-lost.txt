@@ -1,0 +1,61 @@
+templates that list each variable:
+   energy tpl_chapters · ENERGY · chapter -> board, chapter, decade
+   under tpl_chapters · TEMPLATED · ground -> board, chapter, decade
+   working tpl_chapters · ENERGY · chapter_manual -> decade, sections
+   decade tpl_chapters · ENERGY · decade -> board, chapter, decade, gap
+{
+ "energy at 667": {
+  "stops": 21,
+  "listed": 5,
+  "lost": 16,
+  "tabs": {
+   "guidance.chapters.sections": 16
+  }
+ },
+ "under at 667": {
+  "stops": 17,
+  "listed": 6,
+  "lost": 11,
+  "tabs": {
+   "guidance.chapters.sections": 11
+  }
+ },
+ "working at 667": {
+  "stops": 6,
+  "listed": 6,
+  "lost": 0,
+  "tabs": {}
+ },
+ "energy at 844": {
+  "stops": 32,
+  "listed": 32,
+  "lost": 0,
+  "tabs": {}
+ },
+ "under at 844": {
+  "stops": 28,
+  "listed": 28,
+  "lost": 0,
+  "tabs": {}
+ },
+ "working at 844": {
+  "stops": 10,
+  "listed": 10,
+  "lost": 0,
+  "tabs": {}
+ }
+}
+  A:advisor:667 chapters card 5 (5 of 19 · 4 min): "energy" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters card 5 (5 of 19 · 4 min): "under" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters in full card 3 (3 of 28 · 6 min): "energy" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters in full card 3 (3 of 28 · 6 min): "under" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters in full card 7 (7 of 28 · 6 min): "energy" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters in full card 7 (7 of 28 · 6 min): "under" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters in full card 20 (20 of 28 · 6 min): "energy" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters in full card 24 (24 of 28 · 6 min): "energy" on the card, tab guidance.chapters.sections
+  A:advisor:667 chapters in full card 24 (24 of 28 · 6 min): "under" on the card, tab guidance.chapters.sections
+  B:seeker:667 chapters card 7 (7 of 16 · 3 min): "energy" on the card, tab guidance.chapters.sections
+  B:seeker:667 chapters card 9 (9 of 16 · 3 min): "energy" on the card, tab guidance.chapters.sections
+  B:seeker:667 chapters card 9 (9 of 16 · 3 min): "under" on the card, tab guidance.chapters.sections
+  B:seeker:667 chapters in full card 3 (3 of 21 · 4 min): "energy" on the card, tab guidance.chapters.sections
+  B:seeker:667 chapters in full card 3 (3 of 21 · 4 min): "under" on the card, tab guidance.chapters.sections

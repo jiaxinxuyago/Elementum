@@ -1,0 +1,20 @@
+Almanac readers at 667     stops  174  runs A:advisor,B:seeker,E:seeker              two blocks   0  fields of second blocks shown   0, of which not on the page 0  no page 1
+Almanac readers at 844     stops  427  runs A:advisor,A:free,A:seeker,B:advisor,B:free,C:advisor,C:free,D:advisor,E:advisor,E:free two blocks   1  fields of second blocks shown   1, of which not on the page 0  no page 1
+Blueprint at 667           stops   16  runs A:advisor,B:seeker,E:seeker              two blocks   0  fields of second blocks shown   0, of which not on the page 0  no page 0
+Blueprint at 844           stops   35  runs A:advisor,A:free,A:seeker,B:advisor,B:free,E:advisor,E:free two blocks   0  fields of second blocks shown   0, of which not on the page 0  no page 0
+Life Chapters at 667       stops  121  runs A:advisor,B:seeker,E:seeker              two blocks   5  fields of second blocks shown   5, of which not on the page 0  no page 0
+Life Chapters at 844       stops  188  runs A:advisor,A:free,A:seeker,B:advisor,B:free,C:advisor,C:free,E:advisor,E:free two blocks  59  fields of second blocks shown  63, of which not on the page 0  no page 0
+Stars at 667               stops   38  runs A:advisor,B:seeker,E:seeker              two blocks   0  fields of second blocks shown   0, of which not on the page 0  no page 0
+Stars at 844               stops  105  runs A:advisor,A:free,A:seeker,B:advisor,B:free,C:advisor,C:free,E:advisor,E:free two blocks   0  fields of second blocks shown   0, of which not on the page 0  no page 0
+a domain at 667            stops   77  runs A:advisor,B:free,B:seeker,E:seeker       two blocks   0  fields of second blocks shown   0, of which not on the page 0  no page 0
+a domain at 844            stops  265  runs A:advisor,A:free,A:seeker,B:advisor,B:free,E:advisor,E:free,E:seeker two blocks   0  fields of second blocks shown   0, of which not on the page 0  no page 0
+pairs met:
+   1 almanac.day.sits.week + almanac.day.sits.behind @844
+   1 guidance.chapters.board + guidance.chapters.decade @844
+   3 guidance.chapters.board + guidance.chapters.sections @667
+   23 guidance.chapters.board + guidance.chapters.sections @844
+   2 guidance.chapters.chapter + guidance.chapters.decade @844
+   24 guidance.chapters.chapter + guidance.chapters.sections @844
+   1 guidance.chapters.gap + guidance.chapters.decade @844
+   2 guidance.chapters.years + guidance.chapters.sections @667
+   8 guidance.chapters.years + guidance.chapters.sections @844

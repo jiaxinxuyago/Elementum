@@ -1,0 +1,141 @@
+page · state · stops (as a second block) · stops judged wrong · charts · tiers · frame heights · fields whose element was found at best
+firstrun.loading                   right    7            ABE   afs 844      1 of 1
+firstrun.step1                     right    7            ABE   afs 844      1 of 1
+firstrun.step2                     right    7            ABE   afs 844      1 of 1
+firstrun.step3                     right    7            ABE   afs 844      1 of 1
+firstrun.step4                     right    7            ABE   afs 844      1 of 1
+firstrun.step4a                    right    7            ABE   afs 844      1 of 1
+firstrun.step5                     right    7            ABE   afs 844      2 of 2
+firstrun.step6                     right    7            ABE   afs 844      
+firstrun.step6a                    right    7            ABE   afs 844      
+firstrun.step7                     right    7            ABE   afs 844      
+firstrun.step7a                    right    7            ABE   afs 844      1 of 1
+firstrun.welcome                   right    7            ABE   afs 844      2 of 2
+revelation.naming                  right    7            ABE   afs 844      10 of 10
+revelation.story.cond              right    7            ABE   afs 844      5 of 5
+revelation.story.energy            right   35            ABE   afs 844      13 of 13
+revelation.story.model             right    7            ABE   afs 844      10 of 10
+revelation.story.rx                right    7            ABE   afs 844      7 of 7
+revelation.story.who               right    7            ABE   afs 844      10 of 10
+reading.catalogue                  right   30            ABCE  afs 844      22 of 23
+reading.daymaster.claims           right    7            ABE   afs 844      7 of 7
+reading.daymaster.edge             right    7            ABE   afs 844      5 of 5
+reading.daymaster.five             right    7            ABE   afs 844      14 of 14
+reading.daymaster.head             right    7            ABE   afs 844      9 of 9
+reading.daymaster.run              right    7            ABE   afs 844      5 of 5
+reading.daymaster.sign             right    7            ABE   afs 844      9 of 9
+reading.daymaster.type             right    7            ABE   afs 844      11 of 11
+reading.dm.condition               right   16            ABCE  afs 844      8 of 8
+reading.dm.core                    right   16            ABCE  afs 844      12 of 12
+reading.dm.energies                right   32            ABCE  afs 844      16 of 16
+reading.dm.run                     right   16            ABCE  afs 844      12 of 17
+reading.dm.who                     right   16            ABCE  afs 844      8 of 8
+reading.energy                     right   35            ABE   afs 844      24 of 24
+reading.energy.fn.keywords         right   70            ABE   afs 844      7 of 7
+reading.energy.fn.measures         right   35            ABE   afs 844      11 of 11
+reading.energy.fn.open             right   35            ABE   afs 844      8 of 8
+reading.energy.fn.remedy           right   35            ABE   afs 844      11 of 11
+reading.energy.fn.where            right   25            ABE   afs 844      8 of 8
+reading.energy.own.hold            right   35            ABE   afs 844      8 of 8
+reading.energy.own.nature          right   35            ABE   afs 844      11 of 11
+reading.energy.own.why             right   35            ABE   afs 844      11 of 11
+reading.share                      right    7            ABE   afs 844      13 of 13
+reading.sheet                      right   35            ABE   afs 844      21 of 24
+reading.wordsheet                  right    7            ABE   afs 844      5 of 5
+guidance.blueprint.open            right   10            ABE   afs 667/844  4 of 4
+guidance.blueprint.pairings        right    8            ABE   a   667/844  9 of 10
+guidance.blueprint.runs            right    6            ABE   a   667/844  7 of 7
+guidance.blueprint.season          right    8            ABE   a   667/844  12 of 12
+guidance.blueprint.seen            right    5            ABE   a   667/844  6 of 6
+guidance.blueprint.structure       right    6            ABE   a   667/844  7 of 8
+guidance.blueprint.unseen          right    8            ABE   a   667/844  7 of 7
+guidance.chapters.board            right   43            ABCE  afs 667/844  19 of 19
+guidance.chapters.chapter          right   77            ABCE  afs 667/844  19 of 19
+guidance.chapters.close            right   11            ABCE  afs 667/844  2 of 2
+guidance.chapters.decade           right   72 (4)        ABCE  afs 667/844  32 of 33
+guidance.chapters.gap              right    3            C     af  844      9 of 10
+guidance.chapters.open             right   20            ABCE  afs 667/844  9 of 9
+guidance.chapters.sections         WRONG   98 (60)   16  ABCE  as  667/844  14 of 14
+guidance.chapters.years            right   49            ABCE  a   667/844  17 of 17
+guidance.domain.decade             right   24            ABE   a   667/844  5 of 5
+guidance.domain.how                right   46            ABE   afs 667/844  10 of 12
+guidance.domain.locked             right   72            ABE   fs  667/844  10 of 10
+guidance.domain.open               right  138            ABE   afs 667/844  13 of 13
+guidance.domain.seats              right   43            ABE   afs 667/844  11 of 11
+guidance.domain.year               right   19            ABE   a   667/844  5 of 5
+guidance.domains                   right    7            ABE   afs 844      8 of 8
+guidance.hub                       right   14            ABE   afs 844      8 of 8
+guidance.mentor                    right    7            ABE   afs 844      1 of 3
+guidance.stars.close               right    7            ABCE  fs  667/844  3 of 3
+guidance.stars.guests              right  106            ABCE  afs 667/844  9 of 9
+guidance.stars.open                right   12            ABCE  afs 667/844  3 of 3
+guidance.stars.years               right   18            ABCE  a   667/844  5 of 5
+codex.entry                        right   14            ABE   afs 844      4 of 4
+codex.hub                          right   21            ABE   afs 844      4 of 4
+almanac.day                        right    7            ABE   afs 844      11 of 11
+almanac.day.cond.behind            right    7            ABCE  f   844      1 of 1
+almanac.day.cond.measures          right   31            ABCE  afs 667/844  8 of 8
+almanac.day.cond.open              right   19            ABCE  afs 667/844  5 of 5
+almanac.day.cond.why.1             right    8            ABCE  a   667/844  3 of 3
+almanac.day.cond.why.2             right    1            A     a   667      2 of 2
+almanac.day.sits.behind            right   10 (1)        ABE   afs 667/844  2 of 2
+almanac.day.sits.lands             right    7            ABE   as  667/844  8 of 8
+almanac.day.sits.open              right   10            ABE   afs 667/844  9 of 9
+almanac.day.sits.week              right    8            ABE   as  667/844  7 of 7
+almanac.day.sits.work.energy       right    4            ABE   a   667/844  9 of 9
+almanac.day.sits.work.five         right    4            ABE   a   667/844  4 of 4
+almanac.day.sits.work.land         right    4            ABE   a   667/844  8 of 8
+almanac.hub                        right    7            ABE   afs 844      18 of 18
+almanac.month                      right    7            ABE   afs 844      13 of 13
+almanac.month.lands.domains        right    9            ABE   as  667/844  7 of 7
+almanac.month.lands.open           right   10            ABE   afs 667/844  7 of 7
+almanac.month.sits.behind          right   10            ABE   afs 667/844  6 of 6
+almanac.month.sits.open            right   10            ABE   afs 667/844  7 of 7
+almanac.month.sits.work.energy     right    4            ABE   a   667/844  9 of 9
+almanac.month.sits.work.five       right    4            ABE   a   667/844  6 of 6
+almanac.month.sits.work.land       right    4            ABE   a   667/844  8 of 8
+almanac.year                       right   17            ABE   afs 667/844  16 of 16
+almanac.year.energy.close          right   17            ABE   afs 667/844  3 of 4
+almanac.year.energy.open           right   17            ABE   afs 667/844  9 of 9
+almanac.year.energy.portrait       right   51            ABE   afs 667/844  8 of 8
+almanac.year.energy.reactions      right   42            ABE   afs 667/844  6 of 6
+almanac.year.energy.signs          right  100            ABE   afs 667/844  13 of 13
+almanac.year.measures.domain       right   59            ABE   as  667/844  9 of 9
+almanac.year.measures.open         right   17            ABE   afs 667/844  12 of 12
+almanac.year.zodiac.animal         right   50            ABDE  afs 667/844  5 of 5
+almanac.year.zodiac.months         right   18            ABDE  a   667/844  10 of 10
+almanac.year.zodiac.open           right   25            ABDE  afs 667/844  7 of 7
+almanac.year.zodiac.stars          right   19            ABE   afs 667/844  6 of 6
+almanac.year.zodiac.meetings       right    2            DE    a   844      4 of 4
+almanac.year.zodiac.turns          right   19            ABDE  as  667/844  5 of 5
+compat.add.current                 right    7            ABE   afs 844      9 of 9
+compat.add.date                    right    7            ABE   afs 844      5 of 5
+compat.add.gender                  right    7            ABE   afs 844      9 of 9
+compat.add.hour                    right    7            ABE   afs 844      9 of 10
+compat.add.hourwindow              right    7            ABE   afs 844      8 of 9
+compat.add.leave                   right    7            ABE   afs 844      
+compat.add.name                    right    7            ABE   afs 844      5 of 5
+compat.door                        right   14            ABE   afs 844      9 of 9
+compat.fit.open                    right    7            ABE   afs 844      9 of 9
+compat.fit.reading                 right    7            ABE   afs 844      5 of 5
+compat.meas.behind                 right    7            ABE   afs 844      3 of 5
+compat.meas.measure                right   21            ABE   afs 844      8 of 8
+compat.meas.open                   right    7            ABE   afs 844      6 of 6
+compat.reveal                      right    7            ABE   afs 844      18 of 18
+profile                            right    7            ABE   afs 844      4 of 5
+profile.auth                       right    7            ABE   afs 844      0 of 1
+profile.chart                      right   23            ABCE  afs 844      11 of 11
+profile.hour.intro                 right    7            ABE   afs 844      
+profile.hour.question              right   21            ABE   afs 844      2 of 2
+profile.hour.result                right    7            ABE   afs 844      6 of 6
+profile.recovery                   not reached (from code)
+upgrade.ceremony                   not reached (from code)
+upgrade.sheet                      right   14            ABE   afs 844      1 of 2
+upgrade.welcome                    right    7            ABE   afs 844      3 of 3
+app.error                          not reached (from code)
+app.tabbar                         not reached (a bar, never a page)
+
+pages of the map 135. reached 131. right at every stop 130. wrong at one stop or more 1. not reached 4.
+stops 2477. right 2460. wrong 17. rows that differ from the source 0. tab and hook differ 0. no page of the map expected and none shown 15.
+second blocks: 65 stops. coverage {"shown_and_equal":{"fields":986,"bindings":1526,"to_write":47,"per_year_sign":12,"no_axis":227,"flagged":800,"locked":56,"all_shown":8,"singleton":237},"source":{"fields":1042,"bindings":1600,"to_write":47,"per_year_sign":12,"no_axis":235,"flagged":837,"locked":57,"all_shown":9,"singleton":239}}
+runs: A:advisor:667 205, A:advisor:844 336, A:free:844 219, A:seeker:844 246, B:advisor:844:2027-03-10 317, B:free:667 29, B:free:844:2026-08-17 216, B:seeker:667 99, C:advisor:844 60, C:free:844 26, D:advisor:844 7, E:advisor:844 345, E:free:844:2027-06-20 213, E:seeker:667 98, E:seeker:844 29

@@ -1,0 +1,348 @@
+{
+ "axes": {
+  "count": "133 of 133 axis families. Count is the number of variants each must be written for.",
+  "rows": 133,
+  "rule_no_sample": [
+   "ELEMENT_PAIR_OTHER",
+   "ELEMENT_PAIR_CARRY_STATE",
+   "GOD_DOMAIN",
+   "GOD_DOMAIN_PERIOD_SIDE",
+   "GOD_POSITION_DOMAIN",
+   "TG_PAIRING_DOMAIN",
+   "STAR_GATE",
+   "DOMAIN_GATE",
+   "CONDITION_FAMILY",
+   "FAMILY_ENERGY_STATE",
+   "FAMILY_PERIOD_POLE",
+   "STRUCTURE_STATE",
+   "BOND_GATE_SET",
+   "YEAR_REACTION_FAMILY",
+   "YEAR_REACTION_FAMILY_STRENGTH",
+   "LANDING",
+   "PERIOD_LEAD",
+   "FUNCTION_MEASURE_BAND",
+   "PART",
+   "ROLE_STATE"
+  ],
+  "equal": 133
+ },
+ "search": [
+  {
+   "kind": "id",
+   "q": "STEM_BAND",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "id",
+   "q": "jiazi",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "id",
+   "q": "FUNCTION_MEASURE",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "display",
+   "q": "STEM·BAND",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "name",
+   "q": "hexagram",
+   "shown": 3,
+   "count": "3 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 3,
+   "source_every_member": 3,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "name",
+   "q": "sixty signs",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "name",
+   "q": "Day Master by condition",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "甲_balanced",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "Overfueled",
+   "shown": 2,
+   "count": "2 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 2,
+   "source_every_member": 2,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "丙午",
+   "shown": 0,
+   "count": "0 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 0,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": [
+    "JIAZI × 60"
+   ]
+  },
+  {
+   "kind": "member",
+   "q": "癸亥",
+   "shown": 1,
+   "count": "1 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 1,
+   "source_every_member": 1,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "member",
+   "q": "wealth",
+   "shown": 7,
+   "count": "7 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 7,
+   "source_every_member": 7,
+   "ok": true,
+   "missed_by_samples": []
+  },
+  {
+   "kind": "none",
+   "q": "zzzz",
+   "shown": 0,
+   "count": "0 of 133 axis families. Count is the number of variants each must be written for.",
+   "source_what_the_tab_holds": 0,
+   "source_every_member": 0,
+   "ok": true,
+   "missed_by_samples": []
+  }
+ ],
+ "flags": {
+  "to_write": {
+   "count_shown": "11",
+   "rows": 11,
+   "source": 11,
+   "open_at_first": true
+  },
+  "to_home": {
+   "count_shown": "76",
+   "rows": 76,
+   "source": 76,
+   "open_at_first": false
+  },
+  "part_only": {
+   "count_shown": "14",
+   "rows": 14,
+   "source": 14,
+   "open_at_first": false
+  },
+  "special": {
+   "count_shown": "68 axes · 255 fields",
+   "rows": 68,
+   "source_axes_flagged": 67,
+   "source_axes_with_a_flagged_binding": 57,
+   "source_union": 68,
+   "source_fields": 255,
+   "bindings_flagged_on_an_axis_not_flagged": [
+    "POLE"
+   ],
+   "flagged_axes_with_no_flagged_field": 11
+  },
+  "unproven": {
+   "count_shown": "4",
+   "source_bindings": 4,
+   "source_axes": 0,
+   "source_vars": 2
+  },
+  "changed": {
+   "count_shown": "10 axes · 119 variables",
+   "source": "10 axes · 119 variables"
+  },
+  "off": {
+   "count_shown": "86 variables",
+   "source": "86 variables",
+   "source_vars_flagged": 88
+  }
+ },
+ "jumps": {
+  "total": 861,
+  "right": 861,
+  "wrong": 0,
+  "examples": []
+ },
+ "picker": {
+  "groups": [
+   {
+    "label": "First run (12)",
+    "n": 12
+   },
+   {
+    "label": "Revelation (6)",
+    "n": 6
+   },
+   {
+    "label": "Your reading (25)",
+    "n": 25
+   },
+   {
+    "label": "Guidance (28)",
+    "n": 28
+   },
+   {
+    "label": "Codex (2)",
+    "n": 2
+   },
+   {
+    "label": "Almanac (36)",
+    "n": 36
+   },
+   {
+    "label": "Compatibility (14)",
+    "n": 14
+   },
+   {
+    "label": "Profile (7)",
+    "n": 7
+   },
+   {
+    "label": "Upgrade (3)",
+    "n": 3
+   },
+   {
+    "label": "App (2)",
+    "n": 2
+   }
+  ],
+  "options": 135,
+  "value_when_following": "reading.catalogue",
+  "steps": [
+   {
+    "step": "following, on the catalogue",
+    "select": "reading.catalogue",
+    "heads": [
+     "reading.catalogue"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 23
+   },
+   {
+    "step": "picked almanac.year.zodiac.animal",
+    "select": "almanac.year.zodiac.animal",
+    "heads": [
+     "almanac.year.zodiac.animal"
+    ],
+    "msg": {
+     "picked": "Picked from the list. On screen now: reading.catalogue"
+    },
+    "follow": false,
+    "rows": 5
+   },
+   {
+    "step": "moved the app to a function reading, still picked",
+    "select": "almanac.year.zodiac.animal",
+    "heads": [
+     "almanac.year.zodiac.animal"
+    ],
+    "msg": {
+     "picked": "Picked from the list. On screen now: reading.energy.fn.open"
+    },
+    "follow": false,
+    "rows": 5
+   },
+   {
+    "step": "Follow the screen pressed",
+    "select": "reading.energy.fn.open",
+    "heads": [
+     "reading.energy.fn.open"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 8
+   },
+   {
+    "step": "Next card, following",
+    "select": "reading.energy.fn.keywords",
+    "heads": [
+     "reading.energy.fn.keywords"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 7
+   },
+   {
+    "step": "jumped from the Flags view",
+    "select": "guidance.domain.decade",
+    "heads": [
+     "guidance.domain.decade"
+    ],
+    "msg": {
+     "picked": "Picked from the list. On screen now: reading.energy.fn.keywords"
+    },
+    "follow": false,
+    "rows": 5
+   },
+   {
+    "step": "Follow the screen pressed after the jump",
+    "select": "reading.energy.fn.keywords",
+    "heads": [
+     "reading.energy.fn.keywords"
+    ],
+    "msg": {},
+    "follow": true,
+    "rows": 7
+   }
+  ],
+  "app_at_end": {
+   "hash": "app-reading",
+   "screen": "elsec",
+   "leaf": "fn-fire",
+   "prog": ""
+  }
+ },
+ "problems": [],
+ "errs": []
+}

@@ -1,0 +1,248 @@
+[
+ {
+  "design": "new",
+  "route": "app-reading",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "3c03b2fff7",
+   "3c03b2fff7",
+   "3c03b2fff7"
+  ],
+  "pixels_same": true,
+  "dom_same": true,
+  "dom": [
+   "162558:2275:3790",
+   "162558:2275:3790",
+   "162558:2275:3790"
+  ]
+ },
+ {
+  "design": "new",
+  "route": "app-today",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "b5652c526e",
+   "b5652c526e",
+   "b5652c526e"
+  ],
+  "pixels_same": true,
+  "dom_same": true,
+  "dom": [
+   "64762:445:377",
+   "64762:445:377",
+   "64762:445:377"
+  ]
+ },
+ {
+  "design": "new",
+  "route": "app-day",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "e0b80ec420",
+   "eec9807b99",
+   "eec9807b99"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "74854:525:381",
+   "74854:525:381",
+   "74854:525:381"
+  ]
+ },
+ {
+  "design": "new",
+  "route": "app-guidance",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "080833d467",
+   "080833d467",
+   "080833d467"
+  ],
+  "pixels_same": true,
+  "dom_same": true,
+  "dom": [
+   "171758:2482:4598",
+   "171758:2482:4598",
+   "171758:2482:4598"
+  ]
+ },
+ {
+  "design": "new",
+  "route": "app-pillars",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "5e816c9e02",
+   "5e816c9e02",
+   "5e816c9e02"
+  ],
+  "pixels_same": true,
+  "dom_same": true,
+  "dom": [
+   "38123:382:933",
+   "38123:382:933",
+   "38123:382:933"
+  ]
+ },
+ {
+  "design": "new",
+  "route": "app-compat",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "00c88e4b48",
+   "62e5dd340b",
+   "890ea89946"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "32245:223:482",
+   "32245:223:482",
+   "32245:223:482"
+  ]
+ },
+ {
+  "design": "new",
+  "route": "app-profile",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "564f9e7817",
+   "8a55b0243c",
+   "564f9e7817"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "39103:243:368",
+   "39103:243:368",
+   "39103:243:368"
+  ]
+ },
+ {
+  "design": "new",
+  "errs": []
+ },
+ {
+  "design": "before",
+  "route": "app-reading",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "5d8febbf9d",
+   "5d8febbf9d",
+   "5d8febbf9d"
+  ],
+  "pixels_same": true,
+  "dom_same": true,
+  "dom": [
+   "105348:2028:4189",
+   "105348:2028:4189",
+   "105348:2028:4189"
+  ]
+ },
+ {
+  "design": "before",
+  "route": "app-today",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "0b319aa901",
+   "89c83841b6",
+   "11c168a1b1"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "34183:504:423",
+   "34183:504:423",
+   "34183:504:423"
+  ]
+ },
+ {
+  "design": "before",
+  "route": "app-day",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "75c2675c92",
+   "b87116f040",
+   "b6fd4f9536"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "46370:698:474",
+   "46370:698:474",
+   "46370:698:474"
+  ]
+ },
+ {
+  "design": "before",
+  "route": "app-guidance",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "d2e62a05ee",
+   "2e9cce42e7",
+   "d2e62a05ee"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "23286:216:332",
+   "23286:216:332",
+   "23286:216:332"
+  ]
+ },
+ {
+  "design": "before",
+  "route": "app-pillars",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "077897589d",
+   "077897589d",
+   "077897589d"
+  ],
+  "pixels_same": true,
+  "dom_same": true,
+  "dom": [
+   "19781:353:933",
+   "19781:353:933",
+   "19781:353:933"
+  ]
+ },
+ {
+  "design": "before",
+  "route": "app-compat",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "e7ffd8bbdc",
+   "c2c4ce4ea0",
+   "e7ffd8bbdc"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "17577:197:521",
+   "17577:197:521",
+   "17577:197:521"
+  ]
+ },
+ {
+  "design": "before",
+  "route": "app-profile",
+  "steady_untouched": true,
+  "pixels_chart_schema_chart": [
+   "564f9e7817",
+   "8a55b0243c",
+   "564f9e7817"
+  ],
+  "pixels_same": false,
+  "dom_same": true,
+  "dom": [
+   "20761:214:368",
+   "20761:214:368",
+   "20761:214:368"
+  ]
+ },
+ {
+  "design": "before",
+  "errs": []
+ }
+]

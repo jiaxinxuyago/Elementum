@@ -1,0 +1,391 @@
+{
+ "pages": [
+  {
+   "id": "firstrun.loading",
+   "kind": "art",
+   "fields": 1,
+   "singletons": 0,
+   "default_rows": 1,
+   "banner": "No singleton on this page: every field is shown.",
+   "every": null,
+   "d": []
+  },
+  {
+   "id": "firstrun.welcome",
+   "kind": "art",
+   "fields": 2,
+   "singletons": 0,
+   "default_rows": 2,
+   "banner": "No singleton on this page: every field is shown.",
+   "every": null,
+   "d": []
+  },
+  {
+   "id": "revelation.naming",
+   "kind": "art",
+   "fields": 10,
+   "singletons": 6,
+   "default_rows": 6,
+   "banner": "Singletons only: 6 of 10 fields.Show every field",
+   "every": {
+    "rows": 10,
+    "banner": "Every field shown. 6 of 10 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "reading.catalogue",
+   "kind": "catalogue",
+   "fields": 23,
+   "singletons": 18,
+   "default_rows": 18,
+   "banner": "Singletons only: 18 of 23 fields.Show every field",
+   "every": {
+    "rows": 23,
+    "banner": "Every field shown. 18 of 23 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "reading.energy",
+   "kind": "catalogue",
+   "fields": 24,
+   "singletons": 11,
+   "default_rows": 11,
+   "banner": "Singletons only: 11 of 24 fields.Show every field",
+   "every": {
+    "rows": 24,
+    "banner": "Every field shown. 11 of 24 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "reading.share",
+   "kind": "art",
+   "fields": 13,
+   "singletons": 11,
+   "default_rows": 11,
+   "banner": "Singletons only: 11 of 13 fields.Show every field",
+   "every": {
+    "rows": 13,
+    "banner": "Every field shown. 11 of 13 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "guidance.domains",
+   "kind": "catalogue",
+   "fields": 8,
+   "singletons": 2,
+   "default_rows": 2,
+   "banner": "Singletons only: 2 of 8 fields.Show every field",
+   "every": {
+    "rows": 8,
+    "banner": "Every field shown. 2 of 8 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "guidance.hub",
+   "kind": "catalogue",
+   "fields": 8,
+   "singletons": 8,
+   "default_rows": 8,
+   "banner": "Singletons only: 8 of 8 fields.Show every field",
+   "every": {
+    "rows": 8,
+    "banner": "Every field shown. 8 of 8 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "codex.hub",
+   "kind": "catalogue",
+   "fields": 4,
+   "singletons": 1,
+   "default_rows": 1,
+   "banner": "Singletons only: 1 of 4 fields.Show every field",
+   "every": {
+    "rows": 4,
+    "banner": "Every field shown. 1 of 4 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "almanac.day",
+   "kind": "catalogue",
+   "fields": 11,
+   "singletons": 0,
+   "default_rows": 11,
+   "banner": "No singleton on this page: every field is shown.",
+   "every": null,
+   "d": []
+  },
+  {
+   "id": "almanac.hub",
+   "kind": "catalogue",
+   "fields": 18,
+   "singletons": 0,
+   "default_rows": 18,
+   "banner": "No singleton on this page: every field is shown.",
+   "every": null,
+   "d": []
+  },
+  {
+   "id": "almanac.month",
+   "kind": "catalogue",
+   "fields": 13,
+   "singletons": 0,
+   "default_rows": 13,
+   "banner": "No singleton on this page: every field is shown.",
+   "every": null,
+   "d": []
+  },
+  {
+   "id": "almanac.year",
+   "kind": "catalogue",
+   "fields": 16,
+   "singletons": 0,
+   "default_rows": 16,
+   "banner": "No singleton on this page: every field is shown.",
+   "every": null,
+   "d": []
+  },
+  {
+   "id": "compat.door",
+   "kind": "catalogue",
+   "fields": 9,
+   "singletons": 3,
+   "default_rows": 3,
+   "banner": "Singletons only: 3 of 9 fields.Show every field",
+   "every": {
+    "rows": 9,
+    "banner": "Every field shown. 3 of 9 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "compat.reveal",
+   "kind": "catalogue",
+   "fields": 18,
+   "singletons": 3,
+   "default_rows": 3,
+   "banner": "Singletons only: 3 of 18 fields.Show every field",
+   "every": {
+    "rows": 18,
+    "banner": "Every field shown. 3 of 18 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "upgrade.ceremony",
+   "kind": "art",
+   "fields": 2,
+   "singletons": 2,
+   "default_rows": 2,
+   "banner": "Singletons only: 2 of 2 fields.Show every field",
+   "every": {
+    "rows": 2,
+    "banner": "Every field shown. 2 of 2 are singletons.Singletons only"
+   },
+   "d": []
+  },
+  {
+   "id": "upgrade.welcome",
+   "kind": "art",
+   "fields": 3,
+   "singletons": 3,
+   "default_rows": 3,
+   "banner": "Singletons only: 3 of 3 fields.Show every field",
+   "every": {
+    "rows": 3,
+    "banner": "Every field shown. 3 of 3 are singletons.Singletons only"
+   },
+   "d": []
+  }
+ ],
+ "problems": [],
+ "sticky_pick": {
+  "step": "Show every field pressed on reading.catalogue, then compat.reveal picked",
+  "banner": "Every field shown. 3 of 18 are singletons.Singletons only",
+  "rows": 18
+ },
+ "sticky_follow": {
+  "step": "then Follow the screen, on the catalogue",
+  "page": "reading.catalogue",
+  "banner": "Every field shown. 18 of 23 are singletons.Singletons only",
+  "rows": 23
+ },
+ "sticky_jump": {
+  "step": "after one jump from the Flags view, then Follow the screen, on the catalogue",
+  "page": "reading.catalogue",
+  "banner": "Every field shown. 18 of 23 are singletons.Singletons only",
+  "rows": 23
+ },
+ "sticky_jump_next": {
+  "step": "then on to another catalogue page (the compatibility door)",
+  "page": "compat.door",
+  "banner": "Every field shown. 3 of 9 are singletons.Singletons only",
+  "rows": 9
+ },
+ "sticky_reset": {
+  "step": "the Schema tab closed and opened again",
+  "page": "compat.door",
+  "banner": "Singletons only: 3 of 9 fields.Show every field"
+ },
+ "lag": {
+  "changes": 22,
+  "same_page": 3,
+  "median_ms": 66,
+  "worst_ms": 408,
+  "best_ms": 43,
+  "over_500": 0,
+  "all": [
+   {
+    "label": "elsec fire fn next 1",
+    "ms": 43
+   },
+   {
+    "label": "elsec fire fn next 2",
+    "ms": null
+   },
+   {
+    "label": "elsec fire fn next 3",
+    "ms": 66
+   },
+   {
+    "label": "elsec fire fn next 4",
+    "ms": 54
+   },
+   {
+    "label": "elsec water mech next 1",
+    "ms": 50
+   },
+   {
+    "label": "elsec water mech next 2",
+    "ms": 64
+   },
+   {
+    "label": "run next 1",
+    "ms": 55
+   },
+   {
+    "label": "run next 2",
+    "ms": 52
+   },
+   {
+    "label": "run next 3",
+    "ms": 45
+   },
+   {
+    "label": "run next 4",
+    "ms": 51
+   },
+   {
+    "label": "run next 5",
+    "ms": null
+   },
+   {
+    "label": "chapters next 1",
+    "ms": 56
+   },
+   {
+    "label": "chapters next 2",
+    "ms": 82
+   },
+   {
+    "label": "chapters next 3",
+    "ms": 57
+   },
+   {
+    "label": "chapters next 4",
+    "ms": 81
+   },
+   {
+    "label": "chapters next 5",
+    "ms": 59
+   },
+   {
+    "label": "chapters next 6",
+    "ms": null
+   },
+   {
+    "label": "route app-today",
+    "ms": 195
+   },
+   {
+    "label": "route app-day",
+    "ms": 339
+   },
+   {
+    "label": "route app-month",
+    "ms": 327
+   },
+   {
+    "label": "route app-year",
+    "ms": 351
+   },
+   {
+    "label": "route app-guidance",
+    "ms": 362
+   },
+   {
+    "label": "route app-compat",
+    "ms": 408
+   },
+   {
+    "label": "route app-profile",
+    "ms": 67
+   },
+   {
+    "label": "route app-reading",
+    "ms": 209
+   }
+  ]
+ },
+ "frame": [
+  {
+   "route": "app-reading",
+   "schema": "d73a5c7a56",
+   "chart": "d73a5c7a56",
+   "schema_again": "d73a5c7a56",
+   "same": true
+  },
+  {
+   "route": "app-today",
+   "schema": "b8fd730c15",
+   "chart": "8fe42899f6",
+   "schema_again": "8fe42899f6",
+   "same": false
+  },
+  {
+   "route": "app-day",
+   "schema": "7a25c93151",
+   "chart": "eec9807b99",
+   "schema_again": "eec9807b99",
+   "same": false
+  },
+  {
+   "route": "app-guidance",
+   "schema": "de6e5a4b4d",
+   "chart": "080833d467",
+   "schema_again": "080833d467",
+   "same": false
+  },
+  {
+   "route": "app-pillars",
+   "schema": "5e816c9e02",
+   "chart": "5e816c9e02",
+   "schema_again": "5e816c9e02",
+   "same": true
+  },
+  {
+   "route": "app-compat",
+   "schema": "62e5dd340b",
+   "chart": "890ea89946",
+   "schema_again": "62e5dd340b",
+   "same": false
+  }
+ ],
+ "errs": []
+}

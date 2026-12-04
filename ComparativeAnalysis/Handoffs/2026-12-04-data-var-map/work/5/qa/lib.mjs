@@ -39,11 +39,13 @@ const IN_PAGE = () => {
     const g = [...document.querySelectorAll('.alp-guide')].find(V);
     return {
       hash: location.hash.replace(/^#\/?/, ''), screen: window.__journeyScreen || '', leaf: lf ? lf.getAttribute('data-leaf') : null,
-      prog: T([...document.querySelectorAll('.lf-prog')].find(V)), guide: g ? T(g.querySelector('.on') || g.querySelector('b') || g) : null, guideAll: g ? T(g) : null,
+      prog: T([...document.querySelectorAll('.lf-meta')].find(V)), guide: g ? T(g.querySelector('.on') || g.querySelector('b') || g) : null, guideAll: g ? T(g) : null,
       tabs: [...document.querySelectorAll('.jscreen.active .dpp-domain .dpp-tab.on')].map(T).join(' '),
       dialogs: [...document.querySelectorAll('[role="dialog"]')].filter(V).map((e) => e.getAttribute('aria-label') || e.getAttribute('class') || 'dialog'),
       frame: fr ? [Math.round(fr.width), Math.round(fr.height)] : null, cls: [...cls].sort(), heads,
       text: frame ? T(frame).slice(0, 160) : '',
+      card: (() => { if (!frame) return ''; const out = []; const w = document.createTreeWalker(frame, NodeFilter.SHOW_TEXT); let nd; let len = 0; while ((nd = w.nextNode()) && len < 900) { const e = nd.parentElement; const t = nd.nodeValue.trim(); if (!t || !V(e)) continue; const r = e.getBoundingClientRect(); if (r.bottom < fr.top || r.top > fr.bottom) continue; out.push(t); len += t.length + 3; } return out.join(' · ').slice(0, 900); })(),
+      phase: (() => { const c = [...document.querySelectorAll('div.cfb')].find(V); return c ? c.getAttribute('data-phase') : null; })(),
     };
   };
   const readTab = (pageIds) => {

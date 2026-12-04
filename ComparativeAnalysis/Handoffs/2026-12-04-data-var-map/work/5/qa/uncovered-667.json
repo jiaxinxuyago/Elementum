@@ -1,0 +1,1728 @@
+{
+ "run": "A:advisor:667",
+ "cards": 148,
+ "cards_with_text_not_accounted_for": 35,
+ "by": {
+  "guidance.chapters.open | small. < lc-age.now": {
+   "n": 2,
+   "cards": [
+    "chapters 1",
+    "chapters in full 1"
+   ],
+   "example": "Earth"
+  },
+  "guidance.chapters.open | small. < lc-age": {
+   "n": 6,
+   "cards": [
+    "chapters 1",
+    "chapters in full 1"
+   ],
+   "example": "Fire"
+  },
+  "guidance.chapters.open | small. < lc-age.r": {
+   "n": 4,
+   "cards": [
+    "chapters 1",
+    "chapters in full 1"
+   ],
+   "example": "Wood"
+  },
+  "guidance.chapters.chapter | span.lc-liftw < lc-lift.lc-liftv": {
+   "n": 8,
+   "cards": [
+    "chapters 2",
+    "chapters 4",
+    "chapters 17",
+    "chapters 18",
+    "chapters in full 2",
+    "chapters in full 6"
+   ],
+   "example": "Leans with you"
+  },
+  "guidance.chapters.sections | span.lc-sec < fit-b": {
+   "n": 8,
+   "cards": [
+    "chapters 5",
+    "chapters in full 3",
+    "chapters in full 7",
+    "chapters in full 24"
+   ],
+   "example": "Fire"
+  },
+  "guidance.chapters.years+guidance.chapters.sections | span. < lc-fav": {
+   "n": 4,
+   "cards": [
+    "chapters 10",
+    "chapters in full 12"
+   ],
+   "example": "more from one"
+  },
+  "guidance.domain.seats | span.paper-ey < fit-b.fit-top": {
+   "n": 3,
+   "cards": [
+    "domain Career 4",
+    "domain Love 3",
+    "domain Family 4"
+   ],
+   "example": "The three seats that rule your Career"
+  },
+  "guidance.stars.open | span.dp-star.test < dpp-chips": {
+   "n": 2,
+   "cards": [
+    "stars 1"
+   ],
+   "example": "the Swift Hunter"
+  },
+  "guidance.stars.open | span.dp-star.come < dpp-chips": {
+   "n": 8,
+   "cards": [
+    "stars 1"
+   ],
+   "example": "the Empty Seat"
+  },
+  "guidance.stars.guests | span.dp-zh < dpp-starhead": {
+   "n": 2,
+   "cards": [
+    "stars 3",
+    "stars 12"
+   ],
+   "example": "天德贵人"
+  },
+  "guidance.stars.guests | span.dp-star.test < dpp-starhead": {
+   "n": 2,
+   "cards": [
+    "stars 7",
+    "stars 8"
+   ],
+   "example": "the Swift Hunter"
+  },
+  "guidance.stars.guests | span.dp-star.come < dpp-starhead": {
+   "n": 4,
+   "cards": [
+    "stars 9",
+    "stars 10",
+    "stars 11",
+    "stars 12"
+   ],
+   "example": "the Empty Seat"
+  },
+  "guidance.blueprint.open | small.dpp-zh < dpp-arttitle": {
+   "n": 1,
+   "cards": [
+    "blueprint 1"
+   ],
+   "example": "食神格"
+  },
+  "almanac.day.cond.measures | span. < al-l": {
+   "n": 1,
+   "cards": [
+    "day cond 3"
+   ],
+   "example": "Behind these measures"
+  },
+  "almanac.day.cond.measures | b. < al-doortxt": {
+   "n": 2,
+   "cards": [
+    "day cond 3"
+   ],
+   "example": "How each measure was read from your chart"
+  },
+  "almanac.day.cond.measures | small. < al-doortxt": {
+   "n": 2,
+   "cards": [
+    "day cond 3"
+   ],
+   "example": "The seats, the gods and the stars behind the five measures"
+  },
+  "almanac.month.sits.open | p.paper-p < alp-sec": {
+   "n": 1,
+   "cards": [
+    "month sits 1"
+   ],
+   "example": "You rebuild it in a new shape, at the cost of weeks of steady footing."
+  },
+  "no page | button.al-back < al.adb": {
+   "n": 1,
+   "cards": [
+    "month sits 2"
+   ],
+   "example": "Month · How it sits with you"
+  },
+  "no page | span. < al-l": {
+   "n": 1,
+   "cards": [
+    "month sits 2"
+   ],
+   "example": "Advice"
+  },
+  "no page | p.al-t.al-use-t < al-use.al-advice": {
+   "n": 1,
+   "cards": [
+    "month sits 2"
+   ],
+   "example": "Use your Action at your usual pace."
+  },
+  "no page | span.lf-hint < lf-foot": {
+   "n": 1,
+   "cards": [
+    "month sits 2"
+   ],
+   "example": "Tap to go on"
+  },
+  "almanac.year.measures.open | span.yc-barlab < yc-bar.d-quiet": {
+   "n": 3,
+   "cards": [
+    "year measures 1"
+   ],
+   "example": "Wealth"
+  },
+  "almanac.year.measures.open | em. < yc-bar.d-quiet": {
+   "n": 3,
+   "cards": [
+    "year measures 1"
+   ],
+   "example": "Quiet"
+  },
+  "reading.energy.fn.where | span.role-pill.cond < ej-remhead": {
+   "n": 1,
+   "cards": [
+    "elsec fire fn 6"
+   ],
+   "example": "Keep"
+  },
+  "reading.energy.own.nature | em. < rm-cap": {
+   "n": 1,
+   "cards": [
+    "elsec water mech 1"
+   ],
+   "example": "Water feeds you"
+  },
+  "reading.dm.who | small. < dmr-name": {
+   "n": 2,
+   "cards": [
+    "run 1"
+   ],
+   "example": "Yang"
+  }
+ },
+ "rows": [
+  {
+   "label": "chapters 1",
+   "prog": "1 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.open"
+   ],
+   "un": [
+    {
+     "t": "Earth",
+     "el": "small. < lc-age.now"
+    },
+    {
+     "t": "Fire",
+     "el": "small. < lc-age"
+    },
+    {
+     "t": "Fire",
+     "el": "small. < lc-age"
+    },
+    {
+     "t": "Wood",
+     "el": "small. < lc-age"
+    },
+    {
+     "t": "Wood",
+     "el": "small. < lc-age.r"
+    },
+    {
+     "t": "Water",
+     "el": "small. < lc-age.r"
+    }
+   ]
+  },
+  {
+   "label": "chapters 2",
+   "prog": "2 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Leans with you",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters 3",
+   "prog": "3 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 4",
+   "prog": "4 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Leans with you",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters 5",
+   "prog": "5 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": [
+    {
+     "t": "Fire",
+     "el": "span.lc-sec < fit-b"
+    },
+    {
+     "t": "Expression",
+     "el": "span.lc-sec < fit-b"
+    }
+   ]
+  },
+  {
+   "label": "chapters 6",
+   "prog": "6 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.board"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 7",
+   "prog": "7 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 8",
+   "prog": "8 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 9",
+   "prog": "9 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 10",
+   "prog": "10 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.years",
+    "guidance.chapters.sections"
+   ],
+   "un": [
+    {
+     "t": "more from one",
+     "el": "span. < lc-fav"
+    },
+    {
+     "t": "a book on the subject",
+     "el": "span. < lc-fav"
+    }
+   ]
+  },
+  {
+   "label": "chapters 11",
+   "prog": "11 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 12",
+   "prog": "12 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 13",
+   "prog": "13 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 14",
+   "prog": "14 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 15",
+   "prog": "15 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 16",
+   "prog": "16 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters 17",
+   "prog": "17 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Even",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters 18",
+   "prog": "18 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Lifts you",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters 19",
+   "prog": "19 of 19 · 4 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 1",
+   "prog": "1 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.open"
+   ],
+   "un": [
+    {
+     "t": "Earth",
+     "el": "small. < lc-age.now"
+    },
+    {
+     "t": "Fire",
+     "el": "small. < lc-age"
+    },
+    {
+     "t": "Fire",
+     "el": "small. < lc-age"
+    },
+    {
+     "t": "Wood",
+     "el": "small. < lc-age"
+    },
+    {
+     "t": "Wood",
+     "el": "small. < lc-age.r"
+    },
+    {
+     "t": "Water",
+     "el": "small. < lc-age.r"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 2",
+   "prog": "2 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Leans with you",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 3",
+   "prog": "3 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": [
+    {
+     "t": "Water",
+     "el": "span.lc-sec < fit-b"
+    },
+    {
+     "t": "Mind",
+     "el": "span.lc-sec < fit-b"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 4",
+   "prog": "4 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.board"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 5",
+   "prog": "5 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 6",
+   "prog": "6 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Leans with you",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 7",
+   "prog": "7 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": [
+    {
+     "t": "Fire",
+     "el": "span.lc-sec < fit-b"
+    },
+    {
+     "t": "Expression",
+     "el": "span.lc-sec < fit-b"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 8",
+   "prog": "8 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.board"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 9",
+   "prog": "9 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 10",
+   "prog": "10 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 11",
+   "prog": "11 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 12",
+   "prog": "12 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.years",
+    "guidance.chapters.sections"
+   ],
+   "un": [
+    {
+     "t": "more from one",
+     "el": "span. < lc-fav"
+    },
+    {
+     "t": "a book on the subject",
+     "el": "span. < lc-fav"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 13",
+   "prog": "13 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 14",
+   "prog": "14 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 15",
+   "prog": "15 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 16",
+   "prog": "16 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 17",
+   "prog": "17 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 18",
+   "prog": "18 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 19",
+   "prog": "19 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Even",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 20",
+   "prog": "20 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 21",
+   "prog": "21 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.board",
+    "guidance.chapters.sections"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 22",
+   "prog": "22 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 23",
+   "prog": "23 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.chapter"
+   ],
+   "un": [
+    {
+     "t": "Lifts you",
+     "el": "span.lc-liftw < lc-lift.lc-liftv"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 24",
+   "prog": "24 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.sections"
+   ],
+   "un": [
+    {
+     "t": "Metal",
+     "el": "span.lc-sec < fit-b"
+    },
+    {
+     "t": "Order",
+     "el": "span.lc-sec < fit-b"
+    }
+   ]
+  },
+  {
+   "label": "chapters in full 25",
+   "prog": "25 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.board",
+    "guidance.chapters.sections"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 26",
+   "prog": "26 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 27",
+   "prog": "27 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.decade"
+   ],
+   "un": []
+  },
+  {
+   "label": "chapters in full 28",
+   "prog": "28 of 28 · 6 min",
+   "ids": [
+    "guidance.chapters.close"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Career 1",
+   "prog": "1 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Career 2",
+   "prog": "2 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.how"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Career 3",
+   "prog": "3 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.seats"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Career 4",
+   "prog": "4 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.seats"
+   ],
+   "un": [
+    {
+     "t": "The three seats that rule your Career",
+     "el": "span.paper-ey < fit-b.fit-top"
+    }
+   ]
+  },
+  {
+   "label": "domain Love 1",
+   "prog": "1 of 3 · 1 min",
+   "ids": [
+    "guidance.domain.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Love 2",
+   "prog": "2 of 3 · 1 min",
+   "ids": [
+    "guidance.domain.how"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Love 3",
+   "prog": "3 of 3 · 1 min",
+   "ids": [
+    "guidance.domain.seats"
+   ],
+   "un": [
+    {
+     "t": "The seat that rules your Love",
+     "el": "span.paper-ey < fit-b.fit-top"
+    }
+   ]
+  },
+  {
+   "label": "domain Family 1",
+   "prog": "1 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Family 2",
+   "prog": "2 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.how"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Family 3",
+   "prog": "3 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.seats"
+   ],
+   "un": []
+  },
+  {
+   "label": "domain Family 4",
+   "prog": "4 of 4 · 1 min",
+   "ids": [
+    "guidance.domain.seats"
+   ],
+   "un": [
+    {
+     "t": "The two seats that rule your Family",
+     "el": "span.paper-ey < fit-b.fit-top"
+    }
+   ]
+  },
+  {
+   "label": "stars 1",
+   "prog": "1 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.open"
+   ],
+   "un": [
+    {
+     "t": "the Swift Hunter",
+     "el": "span.dp-star.test < dpp-chips"
+    },
+    {
+     "t": "the Masked Actor",
+     "el": "span.dp-star.test < dpp-chips"
+    },
+    {
+     "t": "the Empty Seat",
+     "el": "span.dp-star.come < dpp-chips"
+    },
+    {
+     "t": "· 2017 to 2026",
+     "el": "span.dp-star.come < dpp-chips"
+    },
+    {
+     "t": "the Rice Planter",
+     "el": "span.dp-star.come < dpp-chips"
+    },
+    {
+     "t": "· 2017 to 2026",
+     "el": "span.dp-star.come < dpp-chips"
+    },
+    {
+     "t": "the Lone Watcher",
+     "el": "span.dp-star.come < dpp-chips"
+    },
+    {
+     "t": "· 2017 to 2026",
+     "el": "span.dp-star.come < dpp-chips"
+    },
+    {
+     "t": "the Noble Helper",
+     "el": "span.dp-star.come < dpp-chips"
+    },
+    {
+     "t": "· 2027 to 2036",
+     "el": "span.dp-star.come < dpp-chips"
+    }
+   ]
+  },
+  {
+   "label": "stars 2",
+   "prog": "2 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 3",
+   "prog": "3 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": [
+    {
+     "t": "天德贵人",
+     "el": "span.dp-zh < dpp-starhead"
+    }
+   ]
+  },
+  {
+   "label": "stars 4",
+   "prog": "4 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 5",
+   "prog": "5 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 6",
+   "prog": "6 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 7",
+   "prog": "7 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": [
+    {
+     "t": "the Swift Hunter",
+     "el": "span.dp-star.test < dpp-starhead"
+    }
+   ]
+  },
+  {
+   "label": "stars 8",
+   "prog": "8 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": [
+    {
+     "t": "the Masked Actor",
+     "el": "span.dp-star.test < dpp-starhead"
+    }
+   ]
+  },
+  {
+   "label": "stars 9",
+   "prog": "9 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": [
+    {
+     "t": "the Empty Seat",
+     "el": "span.dp-star.come < dpp-starhead"
+    }
+   ]
+  },
+  {
+   "label": "stars 10",
+   "prog": "10 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": [
+    {
+     "t": "the Rice Planter",
+     "el": "span.dp-star.come < dpp-starhead"
+    }
+   ]
+  },
+  {
+   "label": "stars 11",
+   "prog": "11 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": [
+    {
+     "t": "the Lone Watcher",
+     "el": "span.dp-star.come < dpp-starhead"
+    }
+   ]
+  },
+  {
+   "label": "stars 12",
+   "prog": "12 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.guests"
+   ],
+   "un": [
+    {
+     "t": "the Noble Helper",
+     "el": "span.dp-star.come < dpp-starhead"
+    },
+    {
+     "t": "天乙贵人",
+     "el": "span.dp-zh < dpp-starhead"
+    }
+   ]
+  },
+  {
+   "label": "stars 13",
+   "prog": "13 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 14",
+   "prog": "14 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 15",
+   "prog": "15 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 16",
+   "prog": "16 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 17",
+   "prog": "17 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "stars 18",
+   "prog": "18 of 18 · 4 min",
+   "ids": [
+    "guidance.stars.years"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 1",
+   "prog": "1 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.open"
+   ],
+   "un": [
+    {
+     "t": "食神格",
+     "el": "small.dpp-zh < dpp-arttitle"
+    }
+   ]
+  },
+  {
+   "label": "blueprint 2",
+   "prog": "2 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.structure"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 3",
+   "prog": "3 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.structure"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 4",
+   "prog": "4 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.runs"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 5",
+   "prog": "5 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.runs"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 6",
+   "prog": "6 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.season"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 7",
+   "prog": "7 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.season"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 8",
+   "prog": "8 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.seen"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 9",
+   "prog": "9 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.seen"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 10",
+   "prog": "10 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.unseen"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 11",
+   "prog": "11 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.unseen"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 12",
+   "prog": "12 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.pairings"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 13",
+   "prog": "13 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.pairings"
+   ],
+   "un": []
+  },
+  {
+   "label": "blueprint 14",
+   "prog": "14 of 14 · 3 min",
+   "ids": [
+    "guidance.blueprint.pairings"
+   ],
+   "un": []
+  },
+  {
+   "label": "day sits 1",
+   "prog": "1 of 5 · 1 min",
+   "ids": [
+    "almanac.day.sits.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "day sits 2",
+   "prog": "2 of 5 · 1 min",
+   "ids": [
+    "almanac.day.sits.lands"
+   ],
+   "un": []
+  },
+  {
+   "label": "day sits 3",
+   "prog": "3 of 5 · 1 min",
+   "ids": [
+    "almanac.day.sits.week"
+   ],
+   "un": []
+  },
+  {
+   "label": "day sits 4",
+   "prog": "4 of 5 · 1 min",
+   "ids": [
+    "almanac.day.sits.week"
+   ],
+   "un": []
+  },
+  {
+   "label": "day sits 5",
+   "prog": "5 of 5 · 1 min",
+   "ids": [
+    "almanac.day.sits.behind"
+   ],
+   "un": []
+  },
+  {
+   "label": "day cond 1",
+   "prog": "1 of 3 · 1 min",
+   "ids": [
+    "almanac.day.cond.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "day cond 2",
+   "prog": "2 of 3 · 1 min",
+   "ids": [
+    "almanac.day.cond.measures"
+   ],
+   "un": []
+  },
+  {
+   "label": "day cond 3",
+   "prog": "3 of 3 · 1 min",
+   "ids": [
+    "almanac.day.cond.measures"
+   ],
+   "un": [
+    {
+     "t": "Behind these measures",
+     "el": "span. < al-l"
+    },
+    {
+     "t": "How each measure was read from your chart",
+     "el": "b. < al-doortxt"
+    },
+    {
+     "t": "The seats, the gods and the stars behind the five measures",
+     "el": "small. < al-doortxt"
+    },
+    {
+     "t": "The terms, in the Codex",
+     "el": "b. < al-doortxt"
+    },
+    {
+     "t": "The ten gods",
+     "el": "small. < al-doortxt"
+    }
+   ]
+  },
+  {
+   "label": "month sits 1",
+   "prog": "1 of 3 · 1 min",
+   "ids": [
+    "almanac.month.sits.open"
+   ],
+   "un": [
+    {
+     "t": "You rebuild it in a new shape, at the cost of weeks of steady footing.",
+     "el": "p.paper-p < alp-sec"
+    }
+   ]
+  },
+  {
+   "label": "month sits 2",
+   "prog": "2 of 3 · 1 min",
+   "ids": [],
+   "un": [
+    {
+     "t": "Month · How it sits with you",
+     "el": "button.al-back < al.adb"
+    },
+    {
+     "t": "Advice",
+     "el": "span. < al-l"
+    },
+    {
+     "t": "Use your Action at your usual pace.",
+     "el": "p.al-t.al-use-t < al-use.al-advice"
+    },
+    {
+     "t": "Tap to go on",
+     "el": "span.lf-hint < lf-foot"
+    }
+   ]
+  },
+  {
+   "label": "month sits 3",
+   "prog": "3 of 3 · 1 min",
+   "ids": [
+    "almanac.month.sits.behind"
+   ],
+   "un": []
+  },
+  {
+   "label": "month lands 1",
+   "prog": "1 of 2 · 1 min",
+   "ids": [
+    "almanac.month.lands.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "month lands 2",
+   "prog": "2 of 2 · 1 min",
+   "ids": [
+    "almanac.month.lands.domains"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 1",
+   "prog": "1 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 2",
+   "prog": "2 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.portrait"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 3",
+   "prog": "3 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.portrait"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 4",
+   "prog": "4 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.portrait"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 5",
+   "prog": "5 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.reactions"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 6",
+   "prog": "6 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.reactions"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 7",
+   "prog": "7 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.reactions"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 8",
+   "prog": "8 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.close"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 9",
+   "prog": "9 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 10",
+   "prog": "10 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 11",
+   "prog": "11 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 12",
+   "prog": "12 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 13",
+   "prog": "13 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 14",
+   "prog": "14 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 15",
+   "prog": "15 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 16",
+   "prog": "16 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 17",
+   "prog": "17 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 18",
+   "prog": "18 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 19",
+   "prog": "19 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year energy 20",
+   "prog": "20 of 20 · 5 min",
+   "ids": [
+    "almanac.year.energy.signs"
+   ],
+   "un": []
+  },
+  {
+   "label": "year zodiac 1",
+   "prog": "1 of 6 · 1 min",
+   "ids": [
+    "almanac.year.zodiac.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "year zodiac 2",
+   "prog": "2 of 6 · 1 min",
+   "ids": [
+    "almanac.year.zodiac.animal"
+   ],
+   "un": []
+  },
+  {
+   "label": "year zodiac 3",
+   "prog": "3 of 6 · 1 min",
+   "ids": [
+    "almanac.year.zodiac.animal"
+   ],
+   "un": []
+  },
+  {
+   "label": "year zodiac 4",
+   "prog": "4 of 6 · 1 min",
+   "ids": [
+    "almanac.year.zodiac.turns"
+   ],
+   "un": []
+  },
+  {
+   "label": "year zodiac 5",
+   "prog": "5 of 6 · 1 min",
+   "ids": [
+    "almanac.year.zodiac.months"
+   ],
+   "un": []
+  },
+  {
+   "label": "year zodiac 6",
+   "prog": "6 of 6 · 1 min",
+   "ids": [
+    "almanac.year.zodiac.months"
+   ],
+   "un": []
+  },
+  {
+   "label": "year measures 1",
+   "prog": "1 of 4 · 1 min",
+   "ids": [
+    "almanac.year.measures.open"
+   ],
+   "un": [
+    {
+     "t": "Wealth",
+     "el": "span.yc-barlab < yc-bar.d-quiet"
+    },
+    {
+     "t": "Quiet",
+     "el": "em. < yc-bar.d-quiet"
+    },
+    {
+     "t": "Love",
+     "el": "span.yc-barlab < yc-bar.d-quiet"
+    },
+    {
+     "t": "Quiet",
+     "el": "em. < yc-bar.d-quiet"
+    },
+    {
+     "t": "Mind",
+     "el": "span.yc-barlab < yc-bar.d-quiet"
+    },
+    {
+     "t": "Quiet",
+     "el": "em. < yc-bar.d-quiet"
+    }
+   ]
+  },
+  {
+   "label": "year measures 2",
+   "prog": "2 of 4 · 1 min",
+   "ids": [
+    "almanac.year.measures.domain"
+   ],
+   "un": []
+  },
+  {
+   "label": "year measures 3",
+   "prog": "3 of 4 · 1 min",
+   "ids": [
+    "almanac.year.measures.domain"
+   ],
+   "un": []
+  },
+  {
+   "label": "year measures 4",
+   "prog": "4 of 4 · 1 min",
+   "ids": [
+    "almanac.year.measures.domain"
+   ],
+   "un": []
+  },
+  {
+   "label": "elsec fire fn 1",
+   "prog": "1 of 6 · 1 min",
+   "ids": [
+    "reading.energy.fn.open"
+   ],
+   "un": []
+  },
+  {
+   "label": "elsec fire fn 2",
+   "prog": "2 of 6 · 1 min",
+   "ids": [
+    "reading.energy.fn.keywords"
+   ],
+   "un": []
+  },
+  {
+   "label": "elsec fire fn 3",
+   "prog": "3 of 6 · 1 min",
+   "ids": [
+    "reading.energy.fn.keywords"
+   ],
+   "un": []
+  },
+  {
+   "label": "elsec fire fn 4",
+   "prog": "4 of 6 · 1 min",
+   "ids": [
+    "reading.energy.fn.measures"
+   ],
+   "un": []
+  },
+  {
+   "label": "elsec fire fn 5",
+   "prog": "5 of 6 · 1 min",
+   "ids": [
+    "reading.energy.fn.remedy"
+   ],
+   "un": []
+  },
+  {
+   "label": "elsec fire fn 6",
+   "prog": "6 of 6 · 1 min",
+   "ids": [
+    "reading.energy.fn.where"
+   ],
+   "un": [
+    {
+     "t": "Keep",
+     "el": "span.role-pill.cond < ej-remhead"
+    }
+   ]
+  },
+  {
+   "label": "elsec water mech 1",
+   "prog": "1 of 3 · 1 min",
+   "ids": [
+    "reading.energy.own.nature"
+   ],
+   "un": [
+    {
+     "t": "Water feeds you",
+     "el": "em. < rm-cap"
+    }
+   ]
+  },
+  {
+   "label": "elsec water mech 2",
+   "prog": "2 of 3 · 1 min",
+   "ids": [
+    "reading.energy.own.hold"
+   ],
+   "un": []
+  },
+  {
+   "label": "elsec water mech 3",
+   "prog": "3 of 3 · 1 min",
+   "ids": [
+    "reading.energy.own.why"
+   ],
+   "un": []
+  },
+  {
+   "label": "run 1",
+   "prog": "1 of 6 · 2 min",
+   "ids": [
+    "reading.dm.who"
+   ],
+   "un": [
+    {
+     "t": "Yang",
+     "el": "small. < dmr-name"
+    },
+    {
+     "t": "Wood",
+     "el": "small. < dmr-name"
+    }
+   ]
+  },
+  {
+   "label": "run 2",
+   "prog": "2 of 6 · 2 min",
+   "ids": [
+    "reading.dm.core"
+   ],
+   "un": []
+  },
+  {
+   "label": "run 3",
+   "prog": "3 of 6 · 2 min",
+   "ids": [
+    "reading.dm.run"
+   ],
+   "un": []
+  },
+  {
+   "label": "run 4",
+   "prog": "4 of 6 · 2 min",
+   "ids": [
+    "reading.dm.condition"
+   ],
+   "un": []
+  },
+  {
+   "label": "run 5",
+   "prog": "5 of 6 · 2 min",
+   "ids": [
+    "reading.dm.energies"
+   ],
+   "un": []
+  },
+  {
+   "label": "run 6",
+   "prog": "6 of 6 · 2 min",
+   "ids": [
+    "reading.dm.energies"
+   ],
+   "un": []
+  }
+ ],
+ "errs": []
+}

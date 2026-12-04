@@ -1,0 +1,1178 @@
+{
+ "taps": [
+  {
+   "k": 1,
+   "page": "reading.catalogue",
+   "fi": 0,
+   "field": "Identity: Day Master seal",
+   "type": "image",
+   "sel": "div.v5-hub > div.v5-id > span.v5-idseal > img~16/400",
+   "mine": {
+    "n": 1,
+    "rect": [
+     691,
+     108,
+     42,
+     42
+    ],
+    "text": "",
+    "tag": "IMG."
+   },
+   "boxes": [
+    [
+     688,
+     105,
+     48,
+     48
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: xin.png",
+   "d": []
+  },
+  {
+   "k": 2,
+   "page": "reading.catalogue",
+   "fi": 5,
+   "field": "Wheel centre: Day Master seal",
+   "type": "image",
+   "sel": "div.v5-hub > div.cardstock.mg-wtile > div.wheel.mg-wheel.wm > button.center-seal.a-seal",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  },
+  {
+   "k": 3,
+   "page": "reading.energy",
+   "fi": 3,
+   "field": "Energy tile: share of the chart",
+   "type": "derived",
+   "sel": "div.jstage > div.cardstock.ej-tile.ej-tile-energy > span.ej-tbody > span.ej-ey",
+   "mine": {
+    "n": 1,
+    "rect": [
+     824,
+     189,
+     190,
+     13
+    ],
+    "text": "Your energies · 20% of you",
+    "tag": "SPAN.ej-ey"
+   },
+   "boxes": [
+    [
+     821,
+     186,
+     196,
+     19
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: Your energies · 20% of you",
+   "d": []
+  },
+  {
+   "k": 4,
+   "page": "reading.energy",
+   "fi": 21,
+   "field": "Function tile: role pill",
+   "type": "text.vocab",
+   "sel": "div.jstage > div.cardstock.ej-tile.ej-tile-fn > span.ej-ttease > span.role-pill.cat",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  },
+  {
+   "k": 5,
+   "page": "reading.energy.fn.measures",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     700,
+     116,
+     334,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     697,
+     113,
+     340,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 6,
+   "page": "reading.energy.fn.measures",
+   "fi": 1,
+   "field": "Back row: element name",
+   "type": "text.vocab",
+   "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+   "mine": {
+    "n": 1,
+    "rect": [
+     712,
+     76,
+     166,
+     13
+    ],
+    "text": "METAL · THE FUNCTION",
+    "tag": "SPAN.bl el-back"
+   },
+   "boxes": [
+    [
+     709,
+     73,
+     172,
+     19
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: METAL · THE FUNCTION",
+   "d": []
+  },
+  {
+   "k": 7,
+   "page": "reading.energy.own.hold",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     700,
+     116,
+     334,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     697,
+     113,
+     340,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 8,
+   "page": "reading.energy.own.hold",
+   "fi": 1,
+   "field": "Back row: element name",
+   "type": "text.vocab",
+   "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+   "mine": {
+    "n": 1,
+    "rect": [
+     712,
+     76,
+     148,
+     13
+    ],
+    "text": "WATER · THE ENERGY",
+    "tag": "SPAN.bl el-back"
+   },
+   "boxes": [
+    [
+     709,
+     73,
+     154,
+     19
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: WATER · THE ENERGY",
+   "d": []
+  },
+  {
+   "k": 9,
+   "page": "reading.dm.core",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     692,
+     108,
+     350,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     689,
+     105,
+     356,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 10,
+   "page": "reading.dm.core",
+   "fi": 1,
+   "field": "Back row: Day Master name",
+   "type": "text.vocab",
+   "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+   "mine": {
+    "n": 1,
+    "rect": [
+     712,
+     76,
+     196,
+     13
+    ],
+    "text": "YOUR READING · THE JEWEL",
+    "tag": "SPAN.bl el-back"
+   },
+   "boxes": [
+    [
+     709,
+     73,
+     202,
+     19
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: YOUR READING · THE JEWEL",
+   "d": []
+  },
+  {
+   "k": 11,
+   "page": "reading.daymaster.five",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     692,
+     116,
+     350,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     689,
+     113,
+     356,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 12,
+   "page": "reading.daymaster.five",
+   "fi": 1,
+   "field": "Page ground: stage painting",
+   "type": "image",
+   "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+   "mine": {
+    "n": 1,
+    "rect": [
+     625,
+     260,
+     484,
+     604
+    ],
+    "text": "",
+    "tag": "IMG.ground-img2 dmp-stage"
+   },
+   "boxes": [
+    [
+     622,
+     257,
+     490,
+     610
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: xin-stage.png",
+   "d": []
+  },
+  {
+   "k": 13,
+   "page": "revelation.story.energy",
+   "fi": 0,
+   "field": "Scroll strip painting",
+   "type": "image",
+   "sel": "div.jstage > div.mg-fr.ladder > div.mg-frg > img.mg-frstrip",
+   "mine": {
+    "n": 1,
+    "rect": [
+     666,
+     20,
+     144,
+     844
+    ],
+    "text": "",
+    "tag": "IMG.mg-frstrip"
+   },
+   "boxes": [
+    [
+     663,
+     17,
+     150,
+     850
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: strip_xin_fire.png",
+   "d": []
+  },
+  {
+   "k": 14,
+   "page": "revelation.story.energy",
+   "fi": 2,
+   "field": "Energy: element mark on the dot",
+   "type": "icon",
+   "sel": "div.mg-card > span.mg-signrow > span.v5-dot > svg",
+   "mine": {
+    "n": 1,
+    "rect": [
+     809,
+     158,
+     20,
+     20
+    ],
+    "text": "",
+    "tag": "svg."
+   },
+   "boxes": [
+    [
+     806,
+     155,
+     26,
+     26
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: Fire",
+   "d": [
+    "\"on the page now\" reads \"Fire\", the element reads \"\""
+   ]
+  },
+  {
+   "k": 15,
+   "page": "guidance.hub",
+   "fi": 0,
+   "field": "Scene painting",
+   "type": "image",
+   "sel": "div.gh-paper > button.gh-scene > span.gh-view > div.sec-art.scene",
+   "mine": {
+    "n": 4,
+    "rect": [
+     863,
+     206,
+     216,
+     210
+    ],
+    "text": "",
+    "tag": "DIV.sec-art scene "
+   },
+   "boxes": [
+    [
+     860,
+     203,
+     222,
+     216
+    ],
+    [
+     1096,
+     203,
+     222,
+     216
+    ],
+    [
+     1332,
+     203,
+     222,
+     216
+    ]
+   ],
+   "nBoxes": 4,
+   "now": "On the page now (4 places): Read Domains: Family carries the most weight in your life",
+   "d": [
+    "\"on the page now\" reads \"Read Domains: Family carries the most weight in your life\", the element reads \"\""
+   ]
+  },
+  {
+   "k": 16,
+   "page": "guidance.hub",
+   "fi": 1,
+   "field": "Blueprint scene: structure name in Chinese",
+   "type": "text.vocab",
+   "sel": "div.gh-paper > button.gh-scene > span.gh-view > span.gh-zh",
+   "mine": {
+    "n": 1,
+    "rect": [
+     1595,
+     218,
+     35,
+     80
+    ],
+    "text": "偏财格",
+    "tag": "SPAN.gh-zh"
+   },
+   "boxes": [
+    [
+     1592,
+     215,
+     41,
+     86
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: 偏财格",
+   "d": [
+    "the outline 1592,215,41,86 is outside the phone frame 672,20,390,844"
+   ]
+  },
+  {
+   "k": 17,
+   "page": "guidance.domains",
+   "fi": 3,
+   "field": "Scroll: headline",
+   "type": "text.teaser",
+   "sel": "div.dp-scrolls > button.dp-scroll > span.dp-scrollfoot > span.dp-scrollh",
+   "mine": {
+    "n": 8,
+    "rect": [
+     709,
+     483,
+     238,
+     43
+    ],
+    "text": "Fed well as a child, you now feed everyone else.",
+    "tag": "SPAN.dp-scrollh"
+   },
+   "boxes": [
+    [
+     706,
+     480,
+     244,
+     49
+    ],
+    [
+     994,
+     480,
+     244,
+     49
+    ],
+    [
+     1282,
+     480,
+     244,
+     49
+    ]
+   ],
+   "nBoxes": 8,
+   "now": "On the page now (8 places): Fed well as a child, you now feed everyone else.",
+   "d": []
+  },
+  {
+   "k": 18,
+   "page": "guidance.domains",
+   "fi": 7,
+   "field": "Scroll: seat pips",
+   "type": "derived",
+   "sel": "span.dp-scrollname > span.dp-pips > i",
+   "mine": {
+    "n": 14,
+    "rect": [
+     917,
+     456,
+     6,
+     6
+    ],
+    "text": "",
+    "tag": "I."
+   },
+   "boxes": [
+    [
+     914,
+     453,
+     12,
+     12
+    ],
+    [
+     922,
+     453,
+     12,
+     12
+    ],
+    [
+     930,
+     453,
+     12,
+     12
+    ]
+   ],
+   "nBoxes": 12,
+   "now": "On the page now (14 places): Family: Fed well as a child, you now feed everyone else.",
+   "d": [
+    "\"on the page now\" reads \"Family: Fed well as a child, you now feed everyone else.\", the element reads \"\""
+   ]
+  },
+  {
+   "k": 19,
+   "page": "guidance.domain.open",
+   "fi": 0,
+   "field": "Back row: the domain name",
+   "type": "text.template",
+   "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+   "mine": {
+    "n": 1,
+    "rect": [
+     712,
+     76,
+     178,
+     13
+    ],
+    "text": "YOUR DOMAINS · WEALTH",
+    "tag": "SPAN.bl el-back"
+   },
+   "boxes": [
+    [
+     709,
+     73,
+     184,
+     19
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: YOUR DOMAINS · WEALTH",
+   "d": []
+  },
+  {
+   "k": 20,
+   "page": "guidance.domain.open",
+   "fi": 1,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     692,
+     108,
+     350,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     689,
+     105,
+     356,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 21,
+   "page": "guidance.chapters.decade",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     692,
+     108,
+     350,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     689,
+     105,
+     356,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 22,
+   "page": "guidance.chapters.decade",
+   "fi": 2,
+   "field": "Year card: head",
+   "type": "text.template",
+   "sel": "div.lc-years > div.lc-year > div.lc-yh > b~21/500",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  },
+  {
+   "k": 23,
+   "page": "guidance.stars.guests",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     692,
+     108,
+     350,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     689,
+     105,
+     356,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 24,
+   "page": "guidance.stars.guests",
+   "fi": 4,
+   "field": "Guest reading: gate label",
+   "type": "text.template",
+   "sel": "div.fit-b > div.dpp-star > div.dpp-reading > span.dpp-meta",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  },
+  {
+   "k": 25,
+   "page": "guidance.blueprint.structure",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     692,
+     108,
+     350,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     689,
+     105,
+     356,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 26,
+   "page": "guidance.blueprint.structure",
+   "fi": 2,
+   "field": "Gates figure: element ink dots",
+   "type": "image",
+   "sel": "div.bpf-row.bpf-stems > span.bpf-cell.shows > span.bpf-pair > span.v5-dot.bpf-dot",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  },
+  {
+   "k": 27,
+   "page": "almanac.hub",
+   "fi": 0,
+   "field": "Day tile: painting",
+   "type": "image",
+   "sel": "div.el-frame > main.al.ahb > div.ahb-tile.ahb-day > span.ahb-band",
+   "mine": {
+    "n": 1,
+    "rect": [
+     691,
+     138,
+     352,
+     104
+    ],
+    "text": "",
+    "tag": "SPAN.ahb-band"
+   },
+   "boxes": [
+    [
+     688,
+     135,
+     358,
+     110
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: Today. Water draws on your reserves, and a work dispute grinds on",
+   "d": [
+    "\"on the page now\" reads \"Today. Water draws on your reserves, and a work dispute grinds on\", the element reads \"\""
+   ]
+  },
+  {
+   "k": 28,
+   "page": "almanac.hub",
+   "fi": 2,
+   "field": "Day tile: eyebrow (the date and the element of the day)",
+   "type": "derived",
+   "sel": "div.ahb-tile.ahb-day > span.ahb-body > span.ahb-top > span.ahb-ey",
+   "mine": {
+    "n": 1,
+    "rect": [
+     743,
+     236,
+     248,
+     13
+    ],
+    "text": "Today · Fri 4 Dec · a Water day",
+    "tag": "SPAN.ahb-ey"
+   },
+   "boxes": [
+    [
+     740,
+     233,
+     254,
+     19
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: Today · Fri 4 Dec · a Water day",
+   "d": []
+  },
+  {
+   "k": 29,
+   "page": "almanac.day",
+   "fi": 0,
+   "field": "Header: element ink dot",
+   "type": "image",
+   "sel": "div.el-frame > main.al.adb.adb-cat > div.al-hero > span.al-dot.al-inkdot",
+   "mine": {
+    "n": 1,
+    "rect": [
+     705,
+     143,
+     64,
+     64
+    ],
+    "text": "",
+    "tag": "SPAN.al-dot al-inkdot"
+   },
+   "boxes": [
+    [
+     702,
+     140,
+     70,
+     70
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: a drawing, no text",
+   "d": []
+  },
+  {
+   "k": 30,
+   "page": "almanac.day",
+   "fi": 1,
+   "field": "Header: grow or release arrow on the dot",
+   "type": "icon",
+   "sel": "div.al-hero > span.al-dot.al-inkdot > span.al-badge > svg",
+   "mine": {
+    "n": 1,
+    "rect": [
+     758,
+     195,
+     11,
+     11
+    ],
+    "text": "",
+    "tag": "svg."
+   },
+   "boxes": [
+    [
+     755,
+     192,
+     17,
+     17
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: a drawing, no text",
+   "d": []
+  },
+  {
+   "k": 31,
+   "page": "almanac.day.sits.open",
+   "fi": 0,
+   "field": "Reader progress (page k of n, minutes)",
+   "type": "derived",
+   "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
+   "mine": {
+    "n": 1,
+    "rect": [
+     692,
+     100,
+     350,
+     2
+    ],
+    "text": "",
+    "tag": "DIV.lf-prog"
+   },
+   "boxes": [
+    [
+     689,
+     97,
+     356,
+     8
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: no text",
+   "d": []
+  },
+  {
+   "k": 32,
+   "page": "almanac.day.sits.open",
+   "fi": 7,
+   "field": "Void day line",
+   "type": "text.reading",
+   "sel": "div.alp-sec > div.adb-flow > div.al-row > span.al-t",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  },
+  {
+   "k": 33,
+   "page": "almanac.month",
+   "fi": 0,
+   "field": "Header: element ink dot",
+   "type": "image",
+   "sel": "div.el-frame > main.al.adb.amb > div.al-hero > span.al-dot.al-inkdot",
+   "mine": {
+    "n": 1,
+    "rect": [
+     705,
+     130,
+     64,
+     64
+    ],
+    "text": "",
+    "tag": "SPAN.al-dot al-inkdot"
+   },
+   "boxes": [
+    [
+     702,
+     127,
+     70,
+     70
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: a drawing, no text",
+   "d": []
+  },
+  {
+   "k": 34,
+   "page": "almanac.month",
+   "fi": 1,
+   "field": "Header: grow or release arrow on the dot",
+   "type": "icon",
+   "sel": "div.al-hero > span.al-dot.al-inkdot > span.al-badge > svg",
+   "mine": {
+    "n": 1,
+    "rect": [
+     758,
+     183,
+     11,
+     11
+    ],
+    "text": "",
+    "tag": "svg."
+   },
+   "boxes": [
+    [
+     755,
+     180,
+     17,
+     17
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: a drawing, no text",
+   "d": []
+  },
+  {
+   "k": 35,
+   "page": "almanac.year.energy.signs",
+   "fi": 0,
+   "field": "Back row: year name",
+   "type": "derived",
+   "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+   "mine": {
+    "n": 1,
+    "rect": [
+     690,
+     74,
+     354,
+     14
+    ],
+    "text": "Fire Horse year · The energy",
+    "tag": "BUTTON.al-back"
+   },
+   "boxes": [
+    [
+     687,
+     71,
+     360,
+     20
+    ]
+   ],
+   "nBoxes": 1,
+   "now": "On the page now: Fire Horse year · The energy",
+   "d": []
+  },
+  {
+   "k": 36,
+   "page": "almanac.year.energy.signs",
+   "fi": 6,
+   "field": "World’s sign: part heading",
+   "type": "text.vocab",
+   "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  },
+  {
+   "k": 37,
+   "page": "compat.reveal",
+   "fi": 0,
+   "field": "You: Day Master seal",
+   "type": "image",
+   "sel": "main.cmp.cmp-cat > div.cmp-pair > div.cmp-who > img~16/400",
+   "mine": {
+    "n": 2,
+    "rect": [
+     729,
+     116,
+     64,
+     64
+    ],
+    "text": "",
+    "tag": "IMG."
+   },
+   "boxes": [
+    [
+     726,
+     113,
+     70,
+     70
+    ],
+    [
+     938,
+     113,
+     70,
+     70
+    ]
+   ],
+   "nBoxes": 2,
+   "now": "On the page now (2 places): xin.png",
+   "d": []
+  },
+  {
+   "k": 38,
+   "page": "compat.reveal",
+   "fi": 1,
+   "field": "You: archetype name",
+   "type": "text.vocab",
+   "sel": "main.cmp.cmp-cat > div.cmp-pair > div.cmp-who > b~20/500",
+   "mine": {
+    "n": 2,
+    "rect": [
+     724,
+     186,
+     75,
+     21
+    ],
+    "text": "The Jewel",
+    "tag": "B."
+   },
+   "boxes": [
+    [
+     721,
+     183,
+     81,
+     27
+    ],
+    [
+     933,
+     183,
+     81,
+     27
+    ]
+   ],
+   "nBoxes": 2,
+   "now": "On the page now (2 places): The Jewel",
+   "d": []
+  },
+  {
+   "k": 39,
+   "page": "profile.chart",
+   "fi": 0,
+   "field": "Four pillars: stem and branch characters",
+   "type": "derived",
+   "sel": "div.bazi-chart > div.bz-col > div.bz-char.e-{el} > span.bz-glyph",
+   "mine": {
+    "n": 8,
+    "rect": [
+     733,
+     163,
+     26,
+     26
+    ],
+    "text": "甲",
+    "tag": "SPAN.bz-glyph"
+   },
+   "boxes": [
+    [
+     730,
+     160,
+     32,
+     32
+    ],
+    [
+     730,
+     203,
+     32,
+     32
+    ],
+    [
+     818,
+     160,
+     32,
+     32
+    ]
+   ],
+   "nBoxes": 8,
+   "now": "On the page now (8 places): 甲",
+   "d": []
+  },
+  {
+   "k": 40,
+   "page": "profile.chart",
+   "fi": 10,
+   "field": "Hour chip",
+   "type": "text.template",
+   "sel": "div.reading > div.reading-fill > div.screen-pad > div.hour-chip",
+   "mine": {
+    "n": 0,
+    "text": null,
+    "tag": null
+   },
+   "boxes": [],
+   "nBoxes": 0,
+   "now": "not on screen",
+   "d": []
+  }
+ ],
+ "problems": [
+  "tap 14 revelation.story.energy \"Energy: element mark on the dot\": \"on the page now\" reads \"Fire\", the element reads \"\"",
+  "tap 15 guidance.hub \"Scene painting\": \"on the page now\" reads \"Read Domains: Family carries the most weight in your life\", the element reads \"\"",
+  "tap 16 guidance.hub \"Blueprint scene: structure name in Chinese\": the outline 1592,215,41,86 is outside the phone frame 672,20,390,844",
+  "tap 18 guidance.domains \"Scroll: seat pips\": \"on the page now\" reads \"Family: Fed well as a child, you now feed everyone else.\", the element reads \"\"",
+  "tap 27 almanac.hub \"Day tile: painting\": \"on the page now\" reads \"Today. Water draws on your reserves, and a work dispute grinds on\", the element reads \"\""
+ ],
+ "errs": []
+}
