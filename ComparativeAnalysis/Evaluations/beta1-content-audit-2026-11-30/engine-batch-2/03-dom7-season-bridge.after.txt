@@ -1,0 +1,21 @@
+
+══ B092 first audit = B095 re-score · born 2000-12-08 23:00 male · 庚辰 戊子 辛丑 戊子
+  season 十一月辛: asks 丙(primary) 壬(primary) 戊(secondary) 甲(secondary) · avoids 癸 食神
+  An Artisan structure · 食神格
+  season reading: Freezing rain frosts you over in midwinter and hides the sun. The month's first need is the sun's Fire to thaw you, and its second is running Water to keep you clean and moving, with Earth and Wood steadying both. You glitter in the cold once those two are close beside you.
+  -- switch OFF (elementum.life) · bridge: Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+  -- switch ON (dev site) · bridge: none
+
+══ B104 first audit · born 1963-03-08 9:00 male · no birth hour · 癸卯 乙卯 庚戌 ··
+  season 二月庚: asks 丁(primary) 甲(primary) 庚(secondary) · avoids 乙 正财, 戊 偏印
+  A Steward structure · 正财格
+  season reading: Your mid-spring birth sets you among green boughs as a blade, tougher than the mild season makes you look. You need the Fire of a steady flame first to forge you and Wood second to feed it, with Metal of your own kind splitting that Wood. You take shape under patient heat more than under force.
+  -- switch OFF (elementum.life) · bridge: Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+  -- switch ON (dev site) · bridge: none
+
+══ control: D074 chart (the bridge stays) · born 1993-11-04 21:00 female · 癸酉 壬戌 己丑 乙亥
+  season 九月己: asks 甲(primary) 癸(primary) 丙(primary) · avoids 戊 劫财
+  A Rival structure · 月劫格
+  season reading: Late autumn packs you hard, with Earth heaped high in its own month. Its first need is Wood to break up that weight, then Water and Fire in turn to soften and warm what is left, and you turn fertile again once the clods are loosened.
+  -- switch OFF (elementum.life) · bridge: Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+  -- switch ON (dev site) · bridge: Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.

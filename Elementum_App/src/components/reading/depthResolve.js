@@ -283,7 +283,9 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const seasonReading = season ? unit(`SEASON ${PINYIN[dm]}.${PINYIN[season.month]} · reading`, `You were born in ${SEASON_PHRASE[season.month]}, and your season asks for ${season.asks.filter((a) => a.rank === 'primary').map((a) => STEM_EL[a.stem]).filter((x, i, arr) => arr.indexOf(x) === i).join(' first and ')}${season.asks.filter((a) => a.rank === 'primary').length > 1 ? ' second' : ''}.`) : null;
   // AU-14 A (owner 2026-11-29, under I1 A): when the season warns against the very character the structure is built on,
   // one line joins the two statements on the page
-  const warned = season ? season.avoid.find((a) => a.god === sGod) : null;
+  // DOM-7 A (B-002, RB-007): not when the season asks for the avoided stem's element through another stem (辛 in 子 avoids
+  // 癸 and asks 壬), since the line names the whole element
+  const warned = season ? season.avoid.find((a) => a.god === sGod && !(dom7 && season.asks.some((x) => STEM_EL[x.stem] === STEM_EL[a.stem]))) : null;
   const bridge = warned ? fill('TEMPLATED tpl_depth · bridge.season_structure', { element: STEM_EL[warned.stem] }, `Your chart is built on ${STEM_EL[warned.stem]}, and your season asks for less of it.`) : null;
   const STATE_WORD = { shown: 'on show', rooted: 'inside a branch, not on show', hidden: 'hidden deep' };
   const primaryOrder = (season?.asks || []).filter((a) => a.rank === 'primary').map((a) => a.stem);

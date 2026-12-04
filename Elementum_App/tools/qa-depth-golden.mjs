@@ -248,5 +248,13 @@ const reader = (birth, hu = false) => {
   eq('DOM-7.2 B017', 'pairings, switch off', pairs({ year: 1998, month: 5, day: 19, hour: 19, gender: 'female' }, false), 'xiao_shen_duo_shi');
   eq('DOM-7.2 B017', 'pairings, switch on', pairs({ year: 1998, month: 5, day: 19, hour: 19, gender: 'female' }, true), '');
 }
+{ // item 3 (B-002, RB-007): the season bridge names an element, so it is held where the season asks for that element
+  // through another stem. B095 (辛 born in 子: avoids 癸, asks 丙 壬 戊 甲) loses it; D074's chart (己 in 戌, avoids 戊) keeps it
+  const bridge = (birth, dom7) => { const { chart, opts } = reader(birth); return resolveBlueprint(chart, resolvePositions(chart, false), { ...opts, dom7 }).runs.bridge?.key || '-'; };
+  const b095 = { year: 2000, month: 12, day: 8, hour: 23, gender: 'male' }; const d074 = { year: 1993, month: 11, day: 4, hour: 21, gender: 'female' };
+  eq('DOM-7.3 B095', 'bridge, switch off', bridge(b095, false), 'TEMPLATED tpl_depth · bridge.season_structure');
+  eq('DOM-7.3 B095', 'bridge, switch on', bridge(b095, true), '-');
+  eq('DOM-7.3 D074 chart', 'bridge, switch on', bridge(d074, true), 'TEMPLATED tpl_depth · bridge.season_structure');
+}
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');
