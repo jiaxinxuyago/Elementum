@@ -3,7 +3,8 @@
 Date 2026-12-04. Read `00_BRIEF.md` and `01_AXIS_RULINGS.md` first. This file fixes the final shape of the four source files and splits the work. Where this file and section 4 of the brief differ, this file wins.
 
 Inputs, all checked by a second agent:
-- `work/1a/`: `pages.json` (125 page templates), `fields_raw.json` (2,983 raw fields, each with `page`, `field`, `kind`, `sel`, `cls`, `tiers`, `samples`, `station` candidates, `code`, `frame`), `SUMMARY.md`, `QA.md`.
+- `work/1a/`: `pages.json` (140 page templates and 4 obsolete pages), `fields_raw.json` (3,359 raw fields, each with `page`, `field`, `kind`, `sel`, `cls`, `tiers`, `samples`, `station` or `station_candidates`, `code`, `frame`, and where they apply `part_of`, `driven_by`, `measure`, `unproven`, `from_code`), `SUMMARY.md`, `QA.md`, `QA2.md`.
+- `work/2/base/` (builder 2A, when it is there): `axes.json`, `variables.json`, `obsolete.json` in the final shape. Until it is there, use `work/1b/` and the ids it uses.
 - `work/1b/`: `variables_existing.json`, `metrics_existing.json`, `icons_existing.json`, `images_existing.json`, `retired.json`, `axes_existing.json`, `SUMMARY.md`, `QA.md`, `QA2.md`.
 
 Outputs: `work/2/datamap/axes.json`, `variables.json`, `pages.json`, `obsolete.json` (the draft of the source the owner asked for), `work/2/trace.json`, `work/2/validate.py`, `work/2/FLAGS.md`, `work/2/SUMMARY.md`.
@@ -59,7 +60,7 @@ Pretty-printed JSON, two spaces, UTF-8, keys in the order given here, lists in t
 
 ## 2. Rules of the join
 
-1. Every one of the 2,983 raw fields ends in exactly one place: a `fields` entry, a `fixed` list, or the obsolete list (the `legacy.*` pages). `trace.json` maps each raw field (`page` + `ord`) to where it went. `validate.py` fails if one is missing.
+1. Every one of the 3,359 raw fields ends in exactly one place: a `fields` entry, a `fixed` list, or the obsolete list (the `legacy.*` pages). `trace.json` maps each raw field (`page` + `ord`) to where it went. `validate.py` fails if one is missing.
 2. A raw STATION field often lists several candidate families, because short words repeat across the station. Do not take the top candidate on trust. Open the `code` line and follow the read to the content table, and bind the field to the variable the code truly reads. Where the code picks between two sources, list both with `when`.
 3. A CODE-BUILT or CODE-DRAWN text that changes with the chart is a variable with `source.kind: code` and the flag `NOT_IN_STATION`. Find the table in code, count its entries, name its axis. A sentence built from slots is `text.template`, and the slots it fills are listed in `notes`.
 4. A DERIVED text is a `derived` variable. Use one variable for one kind of fact wherever it shows (`derived.dm_name`, `derived.pillar_sign`, `derived.age`, `derived.date`, `derived.percent_of_chart`). Its axis is the set it ranges over when that set is a class (STEM 10 for the Day Master's name, JIAZI 60 for a pillar's sign). `NONE` with count 0 for a free number or date.
@@ -74,10 +75,14 @@ Pretty-printed JSON, two spaces, UTF-8, keys in the order given here, lists in t
 ## 3. The split
 
 - **2A, the variable base.** Turns `work/1b` into the final shape: `axes.json` whole (every live, planned and obsolete axis, with basis and proof), `variables.json` for every station variable, every templated unit family, every measure, every icon family and picture family the new design draws, and `obsolete.json`. Counts the axes that carry `COUNT_UNPROVEN` by running the engine (ruling 10: the reachable cells of STRUCTURE with its status and of the Blueprint's season, the pair's picture class, and any other). Writes `work/2/base/`. Then, when the three page builders are done, merges: resolves their `vars_needed` into `variables.json`, fills `pages` on each variable, moves a base variable no page draws to the obsolete list (`written_no_page`, `NO_DOOR`) unless it is `planned`, writes `work/2/datamap/`, `validate.py`, `FLAGS.md` and `SUMMARY.md`.
-- **2P1, 2P2, 2P3, the pages.** Each takes an area and writes `work/2/pages_<n>.json` (the pages in the final shape), `work/2/vars_needed_<n>.json` (variables it met that `work/1b` does not hold: code text, derived facts, with proposed id, type, axis, count, source and proof) and `work/2/trace_<n>.json`.
-  - 2P1: firstrun, revelation, reading, app, legacy (38 pages or so, 883 raw fields).
-  - 2P2: guidance, codex, compat, profile, upgrade (1,147 raw fields).
-  - 2P3: almanac (953 raw fields).
+- **2P1 to 2P4, the pages.** Each takes an area and writes `work/2/pages_<n>.json` (the pages in the final shape), `work/2/vars_needed_<n>.json` (variables it met that the base does not hold: code text, derived facts, with proposed id, type, axis, count, source and proof), `work/2/trace_<n>.json` and `work/2/disputes_<n>.md`. The census was rebuilt after its check: 140 pages, 3,359 raw fields, 4 obsolete pages.
+  - 2P1: firstrun, revelation, reading, app (45 pages, 895 raw fields).
+  - 2P2: guidance, codex (30 pages, 822 raw fields).
+  - 2P3: almanac.hub, almanac.day, almanac.month, compat (37 pages, 873 raw fields).
+  - 2P4: almanac.year with its fallback pages, profile, upgrade (28 pages, 769 raw fields).
+  - The 4 `obsolete_pages` of `work/1a/pages.json` go to the obsolete list. 2P1 writes their rows (`work/2/obsolete_pages.json`): `legacy.*` as `old_design_only` or `parked_by_ruling`, `almanac.year.old` as `old_design_only`.
+- New keys of the rebuilt census, and how to read them: `station` is ONE candidate source, proven only by its values, so still open the code. `station_candidates` means the matcher could not choose. `part_of` marks fields that are parts of one slot with different sources: they become ONE map field with several `vars`. `driven_by` and `measure` say what a mark shows. `unproven` means seen on fewer than two charts: settle it from the code. `from_code: true` pages were not walked: read their component. `sections_by_tier` on an Almanac page says which sections pack onto it at each tier: the map's page is the section.
+- Read `work/1a/QA2.md` before you start: its "notes for Phase 2" list fields whose census source is known to be wrong, with the true source.
 - Variable ids: use the ids of `work/1b/variables_existing.json` as they stand. A page builder never renames a base variable. If it thinks an axis or a count in `work/1b` is wrong, it writes the case to `work/2/disputes_<n>.md` with the code proof, and binds the field as the code reads.
 
 ## 4. validate.py (2A writes it, the checker runs it)
