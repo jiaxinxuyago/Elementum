@@ -10,3 +10,4 @@
 - 8. SUMMARY.md written. Done.
 - 9. Follow-up from the buddy check (work/7check/CHECK.md S2, S4). Work only in scratchpad/wtT. Started.
 - 10. S2: the guard now holds a page's own signal pieces against the code that draws it (unit graph: the map's file and component, what it reaches, what holds it, what a holder wraps it in or hands it). Today 0 missing, 135 of 135 pages tied. The three renames fail in scratch t3. Fields stay on the whole source (101 fields run through shells and readers). Next: S4 in the sweep.
+- 11. S4: the sweep asks a page told by its route or screen alone for one field found or one label read. Untouched tree, short form: 106 stops, 0 failed, 0 not walked, 0 unseen. Empty Mentor and empty profile (scratch t3 served on 5211): both FAIL. Logs in work/8/qa/sweep-s4-*.log. Next: one full chart run for the other route-only pages, bites, npm run check, SUMMARY.

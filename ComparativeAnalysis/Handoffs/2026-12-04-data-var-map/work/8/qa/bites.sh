@@ -1,8 +1,8 @@
 #!/bin/bash
 # The bite tests of tools/qa-schema-static.mjs, run in a scratch copy of the repo (never in the repo).
-# Usage: bash bites.sh <scratch copy root>   (the copy holds Elementum_App and Reading/Database, node_modules linked)
-T="$1"; cd "$T/Elementum_App" || exit 2
-cp /home/user/elementum/Elementum_App/tools/qa-schema-static.mjs tools/
+# Usage: bash bites.sh <scratch copy root> [the tool to try]   (the copy holds Elementum_App and Reading/Database, node_modules linked)
+T="$1"; TOOL="${2:-/home/user/elementum/Elementum_App/tools/qa-schema-static.mjs}"; cd "$T/Elementum_App" || exit 2
+cp "$TOOL" tools/
 rm -rf "$T/_keep"; cp -r src "$T/_keep"
 t() { echo; echo "=== $1"; node tools/qa-schema-static.mjs $3 | grep -v "^$" | cut -c1-360 | head -${2:-3}; echo "exit ${PIPESTATUS[0]}"; rm -rf src; cp -r "$T/_keep" src; }
 echo "=== the copy as it is"; node tools/qa-schema-static.mjs | cut -c1-200; echo "exit ${PIPESTATUS[0]}"
@@ -27,4 +27,8 @@ sed -i 's/{round + 1} of {ROUNDS.length}/Question {round + 1}/' src/components/d
 sed -i '50s/^/<<</' src/components/ErrorBoundary.jsx; t "17. a file that does not parse" 2
 sed -i 's/className="lc-board lc-boardv"/className="lc-brd lc-boardv"/; s/className="lc-board"/className="lc-brd"/' src/components/journey/ChaptersViews.jsx
 export GIT_DIR=/home/user/elementum/.git; t "18. --blame names the file the class was last in (history read from the real repo, nothing written)" 1 --blame; unset GIT_DIR
+# The three renames of the buddy check, finding S2: a class set in more than one file, renamed in the file of one page alone.
+perl -pi -e 's/(?<![\w-])alp-work(?![\w-])/alp-wrk/g' src/components/dashboard/almanac/AlmanacMonthB1.jsx; t "S2a. alp-work renamed in AlmanacMonthB1.jsx alone (AlmanacDayB1.jsx still sets it)" 4
+perl -pi -e 's/(?<![\w-])adb(?![\w-])/adbx/g' src/components/dashboard/almanac/AlmanacDayB1.jsx; t "S2b. adb renamed in AlmanacDayB1.jsx alone (AlmanacMonthB1.jsx still sets it)" 2
+perl -pi -e 's/(?<![\w-])dpp-page(?![\w-])/dpp-pg/g' src/components/journey/DepthViews.jsx; echo; echo "pages named after S2c: $(node tools/qa-schema-static.mjs | grep -c '^FAIL')"; t "S2c. dpp-page renamed in DepthViews.jsx alone (ChaptersViews.jsx and the default of paperFit.jsx still set it)" 3
 echo; echo "=== the copy restored"; node tools/qa-schema-static.mjs | cut -c1-60; echo "exit ${PIPESTATUS[0]}"; rm -rf "$T/_keep"

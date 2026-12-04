@@ -2,6 +2,14 @@
 
 Each has a recommended option A. The smallest safe step was taken for each, and the work went on. None blocks the gates.
 
+## The director's rulings (2026-12-04, round 2)
+
+- Q1: A stands. The 12 pointer templates stay in `00_NO_AXIS/`.
+- Q2: changed, and built. A station key added, removed or renamed by another session never fails the check. The template is then behind the station: a warning with the cure, exit 0. `--check` still fails on a missing template, a missing slot, a slot the map does not hold, broken JSON, a header changed by hand, and a pointer to code, the engine, an icon or a picture changed by hand. Proof: `proof_station_behind.sh` and its log.
+- Q3: A stands. `held_in: "POSITION"`.
+- Q4: A stands. The row stays and says the file is gone.
+- Q5 and Q6: with the owner. Nothing was done for them.
+
 ## For the director
 
 ### Q1. The 12 facts keyed by no axis: where their templates go

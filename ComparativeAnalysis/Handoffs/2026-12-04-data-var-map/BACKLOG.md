@@ -133,3 +133,12 @@ Built in a worktree of its own, gated there, nothing committed. Report: `work/9/
 The director's rulings on the builder's questions: Q1 A (the 12 facts keyed by no axis sit in `00_NO_AXIS/`), Q3 A (`held_in`), Q4 A (the row of the removed icon stays, marked as gone). Q2 changed: a station key that another session adds, removes or renames must never fail that session's check, so a template behind the station is a warning with its cure, and the check still fails on a missing template, a missing or unknown slot and a hand-changed pointer. The builder is making that change.
 
 For the owner: Q5 (empty places for the next year sign, 戊申, about 210 slots) and Q6 (the renamed built files).
+
+## The dev-link fixes, the builder's first report (2026-12-04, 23:27 UTC). Not pushed: two changes, then the buddy check
+
+Built in a worktree of its own, behind the design switch. Report: `work/10/SUMMARY.md`, screens in `work/10/shots/`, the live-site proof in `work/10/live/`.
+
+- F1 the line opens the Codex at "What is BaZi?". F2 "Not set". F6 a year with no reading stays in the new layout. F7 no animal names the hour. F8 the Energy Manual and the Elemental Draw are out of the upgrade sheet, the welcome-back screen and the Mentor's greeting and context row. F9 the Self-Report is not read or sent. F14 Grow and Release in the two places that draw under the switch (the two other places draw only with the switch off and stay). F15 the Flags view reads the map's totals.
+- The live site: 14 touched screens and all 62 routes pixel identical between the builds before and after, and the Mentor's payload byte identical.
+- The director's rulings: F7 the clock window is the title for all twelve hours (the romanised names read badly: "The Yin Hour", "The You Hour", "The Wu Hour"). F6 the line names the year: "The reading for the Fire Horse year is being written.", so it is true on the tab of the year before as well. The sign row stays. The Mentor's privacy notice is left as it is: it is a consent text and the owner rules on it. The worker's charter loses its two Self-Report sentences at the release, not before.
+- Weak, in the builder's words: the Seeker card and the welcome-back screen now list two items each. The welcome-back screen has no door on a build without dev tools, so it has no live comparison. One stop of the schema sweep (the Codex route, not touched) failed once in three runs.

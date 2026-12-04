@@ -52,3 +52,13 @@ Worktree: scratchpad/wtG (main at 2c761e3). Notes and one-off scripts: this fold
 - DONE: Part A, Part B points 1 to 7, Part C, all six gates, the proofs, SUMMARY.md, QUESTIONS.md.
 - NOT DONE: see "What is not done, or is weak" at the head of SUMMARY.md.
 - To pick up: nothing is in hand. To repeat the gates, from wtG/Elementum_App: node tools/build-data-var-map.mjs, node tools/build-template-twins.mjs, node tools/build-data-var-map.mjs (wrote 0), node tools/build-data-var-map.mjs --check, npm run check.
+
+## Round 2 (the director's rulings on the questions, about 03:15 UTC)
+- Q1, Q3, Q4: A stands. Q5, Q6: the owner's, nothing to do.
+- Q2: CHANGE. A template whose station pointers are behind the station is a warning (exit 0), in the voice and place of the recount. --check still fails on a missing template, a missing slot, a slot the map does not hold, broken JSON, a hand-changed pointer to code, engine, icon, picture, and the header.
+- Small: what_this_is true for a template with nothing to write. A README section on scripts that list a station folder. Do not edit the dated scripts.
+- PLAN: templates.mjs gets a "frozen" build (the structure the map gives for the station keys the file on disk points at). --check compares the file with that, exactly. A file that passes and is not what the station gives today is "behind": a warning. The index and the cards are counted from the same frozen build in --check. The recount prints the warning too.
+  IN HAND: templates.mjs frozen build.
+- 03:50 Round 2 built. templates.mjs: a frozen build (the structure the map asks of a file for the station keys the file points at), `behind` on each entry, `templatesBehind`, `slots_listed` in the header, `what_this_is` says in its first sentence whether anything waits for a writer. stationViews.outputs(map, { check }) counts cards and index from the frozen build in --check. build-data-var-map.mjs passes { check } and prints the warning. recount.mjs report() prints the warning with the recount. qa-data-var-map.mjs hands it the list. READMEs: three lines for a content session at the head of datamap/README.md, a section on scripts that list a station folder, the rule rewritten in both READMEs.
+- 04:05 First run of work/9/proof_station_behind.sh passed every step (key added: --check and npm run check exit 0 with the warning naming the template. Tools clear it. Key removed: the same. Slot deleted, pointer slot deleted, code pointer changed, header changed, unknown slot, missing template, broken JSON: --check exit 1 on each). Rerunning it with the final wording of the cure.
+  NEXT: final ordered sequence and npm run check in wtG, SUMMARY.md update, final message.
