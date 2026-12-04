@@ -1,6 +1,6 @@
 # Work 9: the names with 00_, every axis folder and every template, three leftovers (B10, B16, Part C)
 
-Date 2026-12-04, about 22:30 UTC to 03:00 UTC. One builder, in the worktree `scratchpad/wtG` (main at `2c761e3`). Nothing was committed, pushed, fetched, rebased or stashed. Nothing was deployed. No station JSON file was edited, moved or deleted, and no reading words were copied or changed. Under `Elementum_App/src` only the generated `components/dev/dataVarMap.generated.json` changed. The ledger is `PROGRESS.md`, the questions are `QUESTIONS.md`, both in this folder. The renames are staged by `git mv`. Everything else is unstaged.
+Date 2026-12-04, about 22:30 UTC to 03:00 UTC, and a second round to about 04:45 UTC after the director's rulings on the questions (the section "Round 2" below). One builder, in the worktree `scratchpad/wtG` (main at `2c761e3`). Nothing was committed, pushed, fetched, rebased or stashed. Nothing was deployed. No station JSON file was edited, moved or deleted, and no reading words were copied or changed. Under `Elementum_App/src` only the generated `components/dev/dataVarMap.generated.json` changed. The ledger is `PROGRESS.md`, the questions are `QUESTIONS.md`, both in this folder. The renames are staged by `git mv`. Everything else is unstaged.
 
 ## What is not done, or is weak
 
@@ -10,8 +10,8 @@ Date 2026-12-04, about 22:30 UTC to 03:00 UTC. One builder, in the worktree `scr
 4. **A pointer to text in code names the file, the table and the member, not a line for each member.** That is all the map holds for code text.
 5. **Lines written and out of reach: 186 of 327 are marked on their slot.** Those are the lines written for a cell that is not a member of the axis. The other 141 sit on a member, and the map counts them without naming them, so the template says the number in its header.
 6. **The year lines have no empty slots for the next year sign.** The map holds the next sign as a sentence, not as a field. Question Q5.
-7. **`npm run check` now fails when a station key is added, removed or renamed and the twin tool has not run**, because the pointers of a template are compared. A change of words never does it. Question Q2. After this lands on a tree whose station has moved since `2c761e3`, run the map tool, the twin tool and the map tool again.
-8. **Dated one-off scripts still list station folders** (under `ComparativeAnalysis/Handoffs/`, `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/` and `ComparativeAnalysis/Prompts/out/handoff/`). They were not edited: they are history. Run again, they stop with an error on a template (`candidates` is not there). The content session of F10 must know this if it reuses `domains/rescore3/tools/station.py`: the cure is one line, skip a name that ends in `.template.json`.
+7. **A pointer to a station key changed by hand is a warning, not a failure.** That follows from the ruling on Q2: the check no longer compares a template with the station of today, so it cannot tell a pointer a person changed from a key the station renamed. The warning says the template is behind the station, and the next run of the tool writes the pointer again. A pointer slot deleted by hand still fails, because its member then has a cell too few. After this lands on a tree whose station has moved since `2c761e3`, the check passes with the warning, and the cure is the map tool, the twin tool and the map tool again.
+8. **Dated one-off scripts still list station folders** (under `ComparativeAnalysis/Handoffs/`, `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/` and `ComparativeAnalysis/Prompts/out/handoff/`). They were not edited, as ruled. Run again, they stop with an error on a template (`candidates` is not there). `Reading/Database/datamap/README.md` now has a section with the one-line cure, and names `domains/rescore3/tools/station.py` for the content session of F10.
 9. **Three files of the handoff folder still cite the old names**: `03_PHASES_3_TO_5.md`, `BACKLOG.md` and `PHASE_LOG.md`. They are the plan, the ruling and the log of that day, and the director keeps the backlog in the main tree, so they were left.
 10. **Hand-written names that start with an underscore were not renamed**, because the ruling is about generated names: `Reading/Database/Prompts/fields/_CARD_FORMAT.md`, `Reading/Documents/_ARCHIVE_*.md`, `Design/Documents/_ARCHIVE_Manual_RETIRED.md`, `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md`. If the owner cannot open those either, they are a second small rename.
 11. **`PART` has no list of members**, by its nature: its parts are named on each variable. It is a form and has a line in the index.
@@ -52,7 +52,7 @@ How it is made:
 - `tools/datamap/members.mjs` (new). Makes the list of 22 axes again from the engine's lists and the content tables, with the cells that cannot occur cut. `STRUCTURE_STATE` can only be listed by the dense engine run, so `tools/qa-data-var-map-engine.mjs` got a flag `--dump <file>` and `members.mjs --write --engine <file>` writes the 87 states it met. Each list equals the count the map held. `tools/qa-data-var-map.mjs` now compares the 22 lists member for member on every `npm run check`, and the slow engine test compares the four engine lists with what it reaches.
 - `tools/datamap/templates.mjs` (new). One template a variable, named `<variable>.template.json` with the id written as in the by-variable records (` · ` as `.`), because an id holds ` · ` and spaces. The folder of an axis is one rule: `station_folder`, else `held_in`, else the folder under `00_NEW_AXES`. The pointers of a station variable come from the same reading of the station as the recount (`recount.mjs` now exports `claimsOf` and `linesOfVariable`), so the two cannot disagree.
 - `tools/datamap/stationViews.mjs` writes the templates with the cards, in the map tool and in the twin tool. It adds a table of the templates to each card, and sections 7 to 10 to `00_AXES.md`: every live axis with folder, members, templates and slots by state. Every template. The sums against the map. The slots a writer has filled.
-- `tools/build-data-var-map.mjs`: `--check` says in words why a template differs (a missing slot, a slot the map does not hold, a pointer that differs), and leaves section 10 of the index out of the compare, so a filled slot never fails.
+- `tools/build-data-var-map.mjs`: `--check` says in words why a template differs (a missing slot, a slot the map does not hold, a pointer that differs), and leaves section 10 of the index out of the compare, so a filled slot never fails. Since round 2 it compares a template with the frozen build and prints the warning for the ones behind the station.
 - A template that is not valid JSON stops the tool and is never written over, because a writer's line may be in it. A template that lies where the map places none is taken away only when every value in it is safe elsewhere.
 - No md twin of a template. The index is the view a person reads.
 
@@ -65,6 +65,18 @@ The sums (section 9 of `00_AXES.md`):
 | Slots pointed at | 8,737 | 8,562 written and 327 written and out of reach: 8,889 | 152 fewer, in 11 variables of code text, each listed with its reason |
 | Slots worked out | 756 | 489 units of 26 metrics. 17 derived facts have no units | 489 and 267 |
 | Slots unreachable | 764 | not a number of the map | the cells cut under `units`, less the lines the station writes for them all the same |
+
+### Round 2: the director's rulings on the questions
+
+Q1, Q3 and Q4 stand as taken. Q5 and Q6 are with the owner and nothing was done for them. Q2 was changed, with two small things.
+
+- **A station key added, removed or renamed by another session never fails the check.** `templates.mjs` has a second build, the frozen build: the structure the map asks of a template for the station keys the file on disk points at. `--check` compares each file with that, exactly, and counts the cards and the index from the same build. So nothing in `--check` reads the station of today as a thing to agree with. A file that is in order and points at other keys than the station holds today is behind the station: a warning, exit 0. `--check` prints how many are behind, the first five by name and the cure in one line, and the recount prints the same with its other warnings (`recount.mjs`, item 5). A plain run of the map tool or of the twin tool brings them in step.
+- **`--check` still fails on:** a missing template, a missing slot (an empty slot, an unreachable row, or a pointer slot whose member is then a cell short), a slot the map does not hold, a template that is not JSON, a line of the header changed by hand, a pointer to code, the engine, an icon or a picture changed by hand, and a template that lies where the map places none.
+- **The first sentence of a template is true for both kinds.** `"placeholder": true` stays. `what_this_is` now opens with what waits: "with nothing to write: every line is written" (264 templates, and 12 for the year lines), "nothing is written yet, and all N slots are empty" (11), "N of its M slots are empty and wait for a writer" (6), and the like for values the engine works out (43), icons (10) and pictures (13). A new header key, `slots_listed`, says whether the slots are listed by member or by station key.
+- **The READMEs.** `Reading/Database/datamap/README.md` opens with three lines for a session that edits the station, then a short section "A script that lists a station folder must skip the templates" with the one-line cure in JavaScript and Python. The rule of `--check` is rewritten there and in `Reading/Database/README.md`. The header text of a template was not wrong and was left, but for `what_this_is`.
+- The dated one-off scripts were not edited.
+
+Two orders are now fixed inside the generator (the names of the cells of a member, and the year signs), so that the names of empty slots never turn on the order of lines in a station file. No slot changed its name by it.
 
 ### Part C: three leftovers in the source
 
@@ -98,7 +110,7 @@ $ git status --short -uall | awk '{print $1}' | sort | uniq -c
 
 `??` are the 359 templates, the two new tools and the card of `00_NO_AXIS` twice. `R` and `RM` are the 219 renames of Part A (205 of them also regenerated). `M` are 11 tools, 2 files of the prompt harness, 3 source files, 2 README files, the generated documents, the workbook, the dev copy, `_generated.json`, `_recount.json`, 12 folder cards twice and 32 by-variable records twice.
 
-### 3. The gates (`work/9/gates.log`, `work/9/npm_check.log`)
+### 3. The gates (round 1: `work/9/gates.log`, `work/9/npm_check.log`. Run again at the end of round 2 with the same results: `work/9/gates_round2.log`, `work/9/npm_check_round2.log`)
 
 ```
 $ node tools/build-data-var-map.mjs            wrote 0, unchanged 1416                       exit 0
@@ -123,7 +135,7 @@ REA_03 is 400 KB (it was 391) and REA_03A 275 KB, under the limit of 450 KB. §4
 | The twin tool, the map tool, `--check` | the value is still there, wrote 0, exit 0 |
 | A slot is deleted | `--check` exit 1: "1 missing slot (mood)" |
 | A slot is added that the map does not hold | `--check` exit 1: "1 slot the map does not hold (courage)". The tool then moves its value to `values_with_no_slot` and keeps it |
-| A pointer is changed by hand | `--check` exit 1: "1 slot differs from what the map gives (jia · manifesto)". The tool writes it again |
+| A pointer to a station key is changed by hand | Since round 2 a warning and exit 0: "1 placeholder template is behind the station (STEM.manifesto.template.json)". The tool writes it again. A code pointer changed by hand fails: proof 7 |
 | A template is deleted | `--check` exit 1: "missing". The tool makes it again |
 | A template lies where the map places none | `--check` exit 1. The tool takes it away when it holds no value, and leaves it and says so when it holds one |
 | The worktree after the proof | untouched: `git status` has the same 680 lines |
@@ -159,6 +171,23 @@ Production and `VITE_DEVTOOLS=1` were built before any change and after.
 
 The dev bar's copy grew because eight axes of up to thirty members now print their list in place of a rule, and the 15 longer lists print four samples beside their rule where they printed none. A list of more than thirty is never printed whole there.
 
+### 7. The station moves and the check stays green (`work/9/proof_station_behind.sh`, log `proof_station_behind.log`, the full check of step 3 in `proof_station_behind_npm_check.log`, on a full scratch copy)
+
+| Step | Result |
+|---|---|
+| (a) A content session adds one key to `TEMPLATED/tpl_stars.json` and transcribes it with `build-stars-content.mjs`. It does not run the twin tool | |
+| `--check` | exit 0, with: "! 1 placeholder template is behind the station: a station key was added, removed or renamed since it was written (tpl_stars.STAR.arriving.template.json). A warning, not a failure." and the cure on the next line |
+| `npm run check` | exit 0. The warning is printed by the map check and again with the recount, which also says the variable holds 55 lines against 54 |
+| The cure: the map tool, the twin tool, the map tool | wrote 7, then wrote 0. `--check` exit 0 with no warning. The template points at the new key |
+| The key is taken out of the station again | `--check` exit 0 with the same warning. The tools clear it, and the station folder is again the worktree's, file for file |
+| (b) An empty slot is deleted by hand | `--check` exit 1: "1 missing slot (mood)" |
+| A pointer slot of a station variable is deleted by hand | `--check` exit 1: "1 missing slot (甲 · no line). the header differs (slot_states, slot_count)" |
+| A code pointer is changed by hand | `--check` exit 1: "1 slot differs from what the map gives (year_stem)" |
+| A line of the header is changed by hand | `--check` exit 1: "the header differs (numbers_of_the_map)" |
+| A slot the map does not hold is added | `--check` exit 1: "1 slot the map does not hold (courage)" |
+| A template is deleted. A template is broken JSON | `--check` exit 1 on each |
+| All put back | `--check` exit 0, no warning. The worktree is untouched |
+
 ## Decisions I took
 
 - The template name is the id as the by-variable records write it. An id holds ` · ` and spaces.
@@ -176,4 +205,4 @@ The dev bar's copy grew because eight axes of up to thirty members now print the
 
 ## Files of this folder
 
-`PROGRESS.md` (the ledger), `QUESTIONS.md`, `SUMMARY.md`, `source_edits.mjs` (Part C and `held_in`), `proof_writer_value.sh` and its log, `cmp_builds_norm.mjs` and `builds_compare.log`, `gates.log`, `npm_check.log`, `engine_run2.log`. Scratch output (the six builds, the engine dump, the copies of the source before the edits) is under `scratchpad/t9/`.
+`PROGRESS.md` (the ledger), `QUESTIONS.md` (with the rulings), `SUMMARY.md`, `source_edits.mjs` (Part C and `held_in`), `proof_writer_value.sh` and its log (run again after round 2), `proof_station_behind.sh` with its log and the log of its full check, `cmp_builds_norm.mjs` and `builds_compare.log`, `gates.log` and `npm_check.log` (round 1), `gates_round2.log` and `npm_check_round2.log`, `engine_run2.log`. The builds were not run again in round 2: the map's source did not change, so the dev copy is byte for byte the one the builds of proof 6 used. Scratch output (the six builds, the engine dump, the copies of the source before the edits) is under `scratchpad/t9/`.
