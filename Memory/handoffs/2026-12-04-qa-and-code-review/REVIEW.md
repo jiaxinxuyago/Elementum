@@ -216,7 +216,7 @@ Not done: the comparison with the three reference sites in `DEV_04` §2. This se
 
 The route sweep (87 cells, every flag at zero), the journey sweep (17 of 17) and the reading coverage sweep pass. On a production build with a normal connection, a first visit through all seven steps, a returning reader, cold opens onto the five tabs, the day wheel and the unknown hour all pass with no console error and no failed request.
 
-A second pass drove the production build on a slow connection (1.5 Mbps, 150 ms) and read every screenshot. It found eleven things. Eight are fixed:
+A second pass drove the production build on a slow connection (1.5 Mbps, 150 ms) and read every screenshot. It found eleven things. Seven are fixed here:
 
 | Finding | Cause | Fix |
 |---|---|---|
