@@ -83,7 +83,7 @@
 .reading .tabbar {
   position: absolute; bottom: 0; left: 0; right: 0; height: 76px;
   background: var(--tabbar-bg);
-  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); /* prefixed first: the build dropped the plain one when it came first */
   border-top: 1px solid var(--borderLight);
   display: flex; justify-content: space-around; align-items: center;
   padding: 8px 14px 20px; z-index: 30;

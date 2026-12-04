@@ -124,6 +124,19 @@ function prefetchBackgrounds() {
   if (_prefetchedBg || typeof window === 'undefined') return;
   _prefetchedBg = true;
   const urls = [
+    // The journey's paintings, files since PERF-1 (they were embedded in journey.css)
+    '/concept-arts/journey/plate-rice.jpg',
+    '/concept-arts/journey/seal.png',
+    '/concept-arts/journey/fire.jpg',
+    '/concept-arts/journey/water.jpg',
+    '/concept-arts/journey/wood.jpg',
+    '/concept-arts/journey/earth.jpg',
+    '/concept-arts/journey/metal.jpg',
+    '/concept-arts/journey/node-metal.png',
+    '/concept-arts/journey/node-earth.png',
+    '/concept-arts/journey/node-wood.png',
+    '/concept-arts/journey/node-water.png',
+    '/concept-arts/journey/node-fire.png',
     // D13 surfaces (catalogue / energy card / reveal grounds)
     '/backgrounds/bg-energymap-01-top-band.png',
     '/backgrounds/bg-energymap-02-corner-quartet.png',
@@ -140,27 +153,16 @@ function prefetchBackgrounds() {
     '/backgrounds/bg-reading-01-side-margins.png',
     // Onboarding shell
     '/backgrounds/bg-onboarding-04-quiet-paper.png',
-    // The journey's paintings, files since PERF-1 (they were embedded in journey.css)
-    '/concept-arts/journey/plate-rice.jpg',
-    '/concept-arts/journey/seal.png',
-    '/concept-arts/journey/fire.jpg',
-    '/concept-arts/journey/water.jpg',
-    '/concept-arts/journey/wood.jpg',
-    '/concept-arts/journey/earth.jpg',
-    '/concept-arts/journey/metal.jpg',
-    '/concept-arts/journey/node-metal.png',
-    '/concept-arts/journey/node-earth.png',
-    '/concept-arts/journey/node-wood.png',
-    '/concept-arts/journey/node-water.png',
-    '/concept-arts/journey/node-fire.png',
   ];
   const warm = () => urls.forEach((u) => {
     const img = new Image();
     img.src = u;
     if (img.decode) img.decode().catch(() => {});
   });
-  // Kick off soon after first paint; don't wait for deep idle.
-  setTimeout(warm, 250);
+  // After the app core: on a slow connection 5 MB of paintings asked for at first paint held the chunks
+  // back, so Loading waited and the reveal opened before its own paintings (QA 2026-12-04). The journey's
+  // small files lead the list for the same reason. A core that fails to load still warms the pictures.
+  loadAppCore().catch(() => {}).then(() => setTimeout(warm, 250));
 }
 
 // Lazy-load placeholder — a silk page while a screen's chunk arrives. With
@@ -173,7 +175,10 @@ function prefetchBackgrounds() {
 // screen forever as an empty page. If we're still mounted after WATCHDOG_MS,
 // reload once to re-request the chunk; the sessionStorage stamp caps it at
 // one retry per minute so a truly offline device doesn't reload-loop.
-const CHUNK_WATCHDOG_MS = 10000;
+// 30 s: since PERF-1 a cold open onto an app route waits on the app core and the reading content (about
+// 730 KB gzipped), which takes 12 s at 1.5 Mbps. At 10 s the watchdog reloaded the page just as the download
+// finished and threw it away (QA 2026-12-04). A chunk that FAILS still reloads at once (vite:preloadError).
+const CHUNK_WATCHDOG_MS = 30000;
 function reloadForChunk() {
   try {
     const last = Number(sessionStorage.getItem('el_chunk_reload') || 0);
@@ -453,10 +458,12 @@ function ReturningUserGate({ screen, onEnter }) {
 // cleared storage, a shared link), so a chartless visitor is sent to Welcome.
 // The chart lives in ChartProvider, below App, so the guard sits inside it and
 // covers every way in: the hash, setScreen, the tab bar.
-const NEEDS_CHART = ['reveal', 'app-reading', 'app-daymaster', 'app-pillars'];
+// Every app route draws from the chart. Without one the tabs rendered a page of empty rows, and the day
+// page a line meant for developers (QA 2026-12-04), so the whole app sends a chartless visitor to Welcome.
+const needsChart = (screen) => screen === 'reveal' || screen === 'compat-friends' || screen === 'chart-resonance' || screen.startsWith('app-');
 function ChartRouteGuard({ screen, onMissing }) {
   const { chart } = useChart();
-  const missing = !chart && NEEDS_CHART.includes(screen);
+  const missing = !chart && needsChart(screen);
   useLayoutEffect(() => {
     if (missing) onMissing();
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -650,10 +657,10 @@ export default function App() {
       break;
     case 'loading':
       // motion pass (2026-12-02): the loading screen ends on full white, and that white now melts off the next page
-      // PERF-1: the next page lives in the app core. Loading holds its last frame until the chunk is in, so the
-      // reveal never opens on a fallback. A chunk that fails still moves on: the lazy screen then takes the
-      // stale-chunk path (ScreenFallback and reloadForChunk above).
-      rendered = <LoadingScreen onComplete={() => loadAppCore().catch(() => {}).then(() => { if (DP2) setWhiteOut((n) => n + 1); setScreen(loadingNextRef.current); })} />;
+      // PERF-1: the next page lives in the app core. Loading keeps its ceremony turning until the chunk is in
+      // (`ready`), so the reveal never opens on a fallback and the frame is never held on white. A chunk that
+      // fails still moves on: the lazy screen then takes the stale-chunk path (ScreenFallback, reloadForChunk).
+      rendered = <LoadingScreen ready={loadAppCore()} onComplete={() => { if (DP2) setWhiteOut((n) => n + 1); setScreen(loadingNextRef.current); }} />;
       break;
     case 'reveal':
       // P6 journey: the Naming ceremony ink-dissolves, the seal descends into

@@ -102,7 +102,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
           )}
         </div>
       ) : null}
-      <div className="v5-readline"><span>{done} of {ids.length} read</span><span className="v5-rlprog"><i style={{ width: `${(done / ids.length) * 100}%` }} /></span><span>{left ? `${left} min left` : 'All read'}</span></div>
+      <div className="v5-readline"><span>{done} of {ids.length} read</span><span className="v5-rlprog"><i style={{ width: `${(done / ids.length) * 100}%` }} /></span><span>{left ? `${left} min left` : done >= ids.length ? 'All read' : ''}</span></div>
       <div className="v5-bento">
         {/* THE TYPE (K3 A): the Run and Needs chips open these pages, so their two tiles step down */}
         {typeOn && g.type ? null : (<>

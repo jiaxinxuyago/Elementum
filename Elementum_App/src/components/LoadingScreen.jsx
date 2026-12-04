@@ -50,7 +50,7 @@ const N = ELS.length;
 const STEP = 360 / N;  // 72° between seats on the ring
 const RING_R = 96;     // ring radius (px)
 
-export default function LoadingScreen({ onComplete }) {
+export default function LoadingScreen({ onComplete, ready }) {
   const { birthData, setChart } = useChart();
   const [spot, setSpot] = useState(0);
   const [exiting, setExiting] = useState(false);
@@ -103,12 +103,17 @@ export default function LoadingScreen({ onComplete }) {
 
       // wait the rest of the dwell → flip `exiting` (white bloom runs) → wait
       // the bloom + hold → onComplete (mount Reveal, which fades the white out).
+      // `ready` (App.jsx: the app core chunk) is awaited BEFORE the bloom, so on a slow
+      // connection the ceremony keeps turning. Held after the bloom, the frame was plain
+      // white for as long as the download took (QA 2026-12-04, 18 s at 1.5 Mbps).
       timers.push(setTimeout(() => {
-        if (cancelled) return;
-        setExiting(true);
-        timers.push(setTimeout(() => {
-          if (!cancelled) onComplete && onComplete();
-        }, FLASH_BLOOM_MS + FLASH_HOLD_MS));
+        Promise.resolve(ready).catch(() => {}).then(() => {
+          if (cancelled) return;
+          setExiting(true);
+          timers.push(setTimeout(() => {
+            if (!cancelled) onComplete && onComplete();
+          }, FLASH_BLOOM_MS + FLASH_HOLD_MS));
+        });
       }, remaining));
     };
 

@@ -211,3 +211,23 @@ One finding, queued as ENG8 in `PM_04`: the engine's 节 instants sit 3 to 8 min
 What is known and waits on the owner: on elementum.life the older reading still has the three faults of ENG3, ENG4 and ENG6 for births away from 120°E or near midnight. The new reading fixes them and is on the dev link (ENG6-LIVE).
 
 Not done: the comparison with the three reference sites in `DEV_04` §2. This session cannot open them.
+
+### The app in a browser
+
+The route sweep (87 cells, every flag at zero), the journey sweep (17 of 17) and the reading coverage sweep pass. On a production build with a normal connection, a first visit through all seven steps, a returning reader, cold opens onto the five tabs, the day wheel and the unknown hour all pass with no console error and no failed request.
+
+A second pass drove the production build on a slow connection (1.5 Mbps, 150 ms) and read every screenshot. It found eleven things. Eight are fixed:
+
+| Finding | Cause | Fix |
+|---|---|---|
+| Loading held a plain white frame for about 18 s on a slow connection | PERF-1 step 3 waited for the app core after the white bloom | Loading waits before the bloom, so the ceremony keeps turning. White is now about half a second |
+| A cold open onto an app page reloaded itself once on a slow connection (33 s to content) | The 10 s stuck-chunk watchdog fired while the larger chunk was still arriving | The watchdog is 30 s. Content now shows in 6 s on the same connection |
+| The reveal and the wheel painted before their paintings | 5 MB of background paintings were asked for at first paint and held the chunks and the small plates back | The paintings are warmed after the app core, the journey's small files first |
+| A visitor with no chart saw empty tab pages, and a line meant for developers on the day page | The guard covered only the reading routes | Every app route sends a chartless visitor to Welcome |
+| The tab bar lost its frosted blur in the product build (not from today) | The build kept only the prefixed form when the plain one came first | The prefixed form is written first. Both survive the build |
+| "METAL · YOUR CORE ENERGY" printed over "THE BLADE" on the first reading card at 360 by 740 | The compact layout began at 720 tall, the collision at about 780 | The compact layout begins at 780 |
+| "All read" flashed for 400 ms on Your reading | The minutes are measured after a delay | Nothing is shown until they are measured |
+
+Left for the design pass session, in `PM_02` CR-1: on step 4a the Continue button sits a few pixels below the fold on short screens (the page scrolls). "Swipe up" and the reveal's footnote sit on the painting. The step eyebrow is overlapped by the step painting on the dev build. Two labels are cramped at 360 wide on the unreleased design.
+
+Not tested: the service worker (install, update, offline), real Safari, signed-in paths, a real purchase, push notifications.
