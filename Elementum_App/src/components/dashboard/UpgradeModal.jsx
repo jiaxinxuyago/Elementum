@@ -114,7 +114,7 @@ export function UpgradeModalHost() {
     feature, openUpgrade, closeUpgrade, ceremony, playCeremony, endCeremony,
     welcomeBack, endWelcomeBack,
   } = useUpgrade();
-  const { tier, chart, refreshEntitlements } = useChart();
+  const { tier, hasFounding, chart, refreshEntitlements } = useChart();
   const { user } = useAuth();
   const [authOpen, setAuthOpen] = useState(false);
   // §4.2b purchase journey: 'idle' | 'resume' (back from Google, one tap to
@@ -154,6 +154,24 @@ export function UpgradeModalHost() {
   };
   const buyFounding = () => (user ? goToStripe(user) : setAuthOpen(true));
 
+  // Signed in from this sheet: read the account's entitlement before checkout,
+  // so an owner on a new device (empty tier cache) is not sold the pass twice.
+  // Waits for `user` so refreshEntitlements is the one bound to the new session.
+  // A failed or empty read (null) continues to checkout as before.
+  const [checkoutAfterSignIn, setCheckoutAfterSignIn] = useState(false);
+  useEffect(() => {
+    if (!checkoutAfterSignIn || !user) return undefined;
+    let active = true;
+    (async () => {
+      const ent = await refreshEntitlements().catch(() => null);
+      if (!active) return;
+      setCheckoutAfterSignIn(false);
+      if (ent?.hasFounding || ent?.tier === FOUNDING_GRANTS_TIER) return; // the card now reads as owned
+      goToStripe(user);
+    })();
+    return () => { active = false; };
+  }, [checkoutAfterSignIn, user, refreshEntitlements]);
+
   // Google OAuth return trip: the buyer chose "Continue with Google" mid-
   // purchase, left for Google, and just landed back signed in. A new tab
   // can't open from an effect (popup blockers demand a user gesture), so we
@@ -166,7 +184,7 @@ export function UpgradeModalHost() {
       intent = sessionStorage.getItem(PURCHASE_INTENT_KEY);
       if (intent === 'founding') sessionStorage.removeItem(PURCHASE_INTENT_KEY);
     } catch { /* storage unavailable — nothing to resume */ }
-    if (intent === 'founding' && tier !== FOUNDING_GRANTS_TIER) {
+    if (intent === 'founding' && tier !== FOUNDING_GRANTS_TIER && !hasFounding) {
       // yield — no synchronous setState in the effect body
       queueMicrotask(() => {
         setPayState('resume');
@@ -352,7 +370,7 @@ export function UpgradeModalHost() {
               Checkout didn't open? Reopen it →
             </button>
           </div>
-        ) : PAYMENT.foundingCheckout && payState === 'resume' && user && tier !== FOUNDING_GRANTS_TIER ? (
+        ) : PAYMENT.foundingCheckout && payState === 'resume' && user && tier !== FOUNDING_GRANTS_TIER && !hasFounding ? (
           <div style={{
             background: 'linear-gradient(135deg, #FBF3E4, #F3E4C8)',
             border: `1.5px solid ${gold}`, borderRadius: 16, padding: 20, marginBottom: 12,
@@ -385,8 +403,8 @@ export function UpgradeModalHost() {
             border={`1.5px solid ${gold}`}
             features={FOUNDING_FEATURES}
             checkColor={checkColor}
-            ctaLabel={tier === FOUNDING_GRANTS_TIER ? 'You have full access' : 'Become a Founding member'}
-            ctaDisabled={tier === FOUNDING_GRANTS_TIER}
+            ctaLabel={tier === FOUNDING_GRANTS_TIER ? 'You have full access' : hasFounding ? 'You are a Founding member' : 'Become a Founding member'}
+            ctaDisabled={tier === FOUNDING_GRANTS_TIER || hasFounding}
             ctaBg={bronzeDark}
             onUpgrade={buyFounding}
           />
@@ -440,12 +458,12 @@ export function UpgradeModalHost() {
       </div>
 
       {/* Purchase-gated account sheet — overlays the paywall (zIndex 210 > 200).
-          On success the buyer continues straight to Stripe, id attached. */}
+          On success the entitlement is read, then the buyer continues to Stripe, id attached. */}
       <AuthModal
         open={authOpen}
         purchase
         onClose={() => setAuthOpen(false)}
-        onSuccess={(u) => goToStripe(u)}
+        onSuccess={() => setCheckoutAfterSignIn(true)}
       />
     </div>
   );
