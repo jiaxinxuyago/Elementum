@@ -1,0 +1,4900 @@
+{
+ "trace": [
+  {
+   "page": "almanac.year",
+   "ord": 7,
+   "to": "field",
+   "field": "Year switch: year names",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 8,
+   "to": "field",
+   "field": "Year switch: year names",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 9,
+   "to": "field",
+   "field": "Year switch: year names",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 13,
+   "to": "field",
+   "field": "Energy tile: scroll strip",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 15,
+   "to": "field",
+   "field": "Energy tile: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 16,
+   "to": "field",
+   "field": "Energy tile: ink dot of the year element",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 18,
+   "to": "field",
+   "field": "Energy tile: ink dot of the year element",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 17,
+   "to": "field",
+   "field": "Energy tile: function line",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 19,
+   "to": "field",
+   "field": "Energy tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 20,
+   "to": "field",
+   "field": "Energy tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 21,
+   "to": "field",
+   "field": "Energy tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 22,
+   "to": "field",
+   "field": "Energy tile: lift bead",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 24,
+   "to": "field",
+   "field": "Energy tile: lift bead",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 26,
+   "to": "field",
+   "field": "Energy tile: lift word",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 28,
+   "to": "field",
+   "field": "Zodiac tile: painting of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 29,
+   "to": "field",
+   "field": "Zodiac tile: the animal of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 30,
+   "to": "field",
+   "field": "Zodiac tile: headline",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 32,
+   "to": "field",
+   "field": "Zodiac tile: dates of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 36,
+   "to": "field",
+   "field": "Measures tile: part of life name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 37,
+   "to": "field",
+   "field": "Measures tile: part of life name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year",
+   "ord": 38,
+   "to": "field",
+   "field": "Measures tile: part of life mark",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 40,
+   "to": "field",
+   "field": "Measures tile: weight stroke",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 39,
+   "to": "field",
+   "field": "Measures tile: state word",
+   "folded": false
+  },
+  {
+   "page": "almanac.year",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 12,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 23,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 31,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 34,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 35,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year",
+   "ord": 41,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 9,
+   "to": "field",
+   "field": "Closing line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 10,
+   "to": "field",
+   "field": "Closing line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 11,
+   "to": "field",
+   "field": "Closing line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 12,
+   "to": "field",
+   "field": "Closing line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 23,
+   "to": "field",
+   "field": "Next row: headline of the zodiac reading",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 19,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.close",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Scroll strip",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 7,
+   "to": "field",
+   "field": "Dates of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 8,
+   "to": "field",
+   "field": "Headline: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Ink dot of the year element",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 11,
+   "to": "field",
+   "field": "Ink dot of the year element",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 10,
+   "to": "field",
+   "field": "Function line",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 13,
+   "to": "field",
+   "field": "Three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 14,
+   "to": "field",
+   "field": "Three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 19,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 20,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 21,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 22,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 23,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 24,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 25,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 18,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.open",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 9,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 10,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 11,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 12,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 23,
+   "to": "field",
+   "field": "Line to keep",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 24,
+   "to": "field",
+   "field": "Line to keep",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 25,
+   "to": "field",
+   "field": "Line to keep",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 26,
+   "to": "field",
+   "field": "Line to keep",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 27,
+   "to": "field",
+   "field": "Line to keep",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 28,
+   "to": "field",
+   "field": "Lift bead",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 30,
+   "to": "field",
+   "field": "Lift bead",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 31,
+   "to": "field",
+   "field": "Lift word",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 13,
+   "to": "field",
+   "field": "How the year feels: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 14,
+   "to": "field",
+   "field": "How the year feels: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 15,
+   "to": "field",
+   "field": "How the year feels: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 16,
+   "to": "field",
+   "field": "How the year feels: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 17,
+   "to": "field",
+   "field": "How the year feels: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 18,
+   "to": "field",
+   "field": "What you are made of: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 19,
+   "to": "field",
+   "field": "What you are made of: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 20,
+   "to": "field",
+   "field": "What you are made of: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 21,
+   "to": "field",
+   "field": "What you are made of: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 22,
+   "to": "field",
+   "field": "What you are made of: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 29,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 32,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 34,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.portrait",
+   "ord": 35,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 10,
+   "to": "field",
+   "field": "Reaction heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 11,
+   "to": "field",
+   "field": "Reaction heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 12,
+   "to": "field",
+   "field": "Reaction heading: classical name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 13,
+   "to": "field",
+   "field": "Reaction heading: classical name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 15,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 16,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 17,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 18,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 19,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 20,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 21,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 22,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 23,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 24,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 25,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 26,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 27,
+   "to": "field",
+   "field": "Reaction paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 14,
+   "to": "field",
+   "field": "Lock line: the whole year opens with Advisor",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 28,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 30,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 31,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.reactions",
+   "ord": 32,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 16,
+   "to": "field",
+   "field": "Sign box: hexagram figure",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 17,
+   "to": "field",
+   "field": "Sign box: caption",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 18,
+   "to": "field",
+   "field": "Sign box: caption",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 19,
+   "to": "field",
+   "field": "Sign box: sign name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 20,
+   "to": "field",
+   "field": "Sign box: sign name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 21,
+   "to": "field",
+   "field": "Sign box: sign name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 22,
+   "to": "field",
+   "field": "Sign box: sign name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 23,
+   "to": "field",
+   "field": "Sign box: Chinese name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 9,
+   "to": "field",
+   "field": "World’s sign: part heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 10,
+   "to": "field",
+   "field": "World’s sign: part heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 12,
+   "to": "field",
+   "field": "World’s sign: part heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 15,
+   "to": "field",
+   "field": "World’s sign: part heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 33,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 35,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 36,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 37,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 38,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 39,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 40,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 41,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 42,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 43,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 44,
+   "to": "field",
+   "field": "World’s sign: part paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 13,
+   "to": "field",
+   "field": "Own sign: heading with no birth hour",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 24,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 25,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 26,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 27,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 28,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 29,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 30,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 31,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 32,
+   "to": "field",
+   "field": "Own sign: paragraphs",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 14,
+   "to": "field",
+   "field": "Own sign: line heading",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 34,
+   "to": "field",
+   "field": "Two signs teaser",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 53,
+   "to": "field",
+   "field": "Next row: headline of the zodiac reading",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 45,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 46,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 47,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 48,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 49,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 50,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 51,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.energy.signs",
+   "ord": 52,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 6,
+   "to": "field",
+   "field": "Part guide: parts of life",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 7,
+   "to": "field",
+   "field": "Part guide: parts of life",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 8,
+   "to": "field",
+   "field": "Weight stroke of the part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 10,
+   "to": "field",
+   "field": "Weight stroke of the part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 9,
+   "to": "field",
+   "field": "State word of the part",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 13,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 14,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 15,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 16,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 17,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 18,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 12,
+   "to": "field",
+   "field": "Landing heading: classical name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 19,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 20,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 21,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 22,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 23,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 24,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 25,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 31,
+   "to": "field",
+   "field": "Part of life: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 26,
+   "to": "field",
+   "field": "Landing: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 27,
+   "to": "field",
+   "field": "Landing: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 28,
+   "to": "field",
+   "field": "Landing: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 29,
+   "to": "field",
+   "field": "Landing: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 30,
+   "to": "field",
+   "field": "Landing: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 32,
+   "to": "field",
+   "field": "Landing: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 11,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 34,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.domain",
+   "ord": 35,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Dates of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Six strokes: part of life name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 10,
+   "to": "field",
+   "field": "Six strokes: part of life name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 16,
+   "to": "field",
+   "field": "Six strokes: part of life name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 17,
+   "to": "field",
+   "field": "Six strokes: part of life name",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 11,
+   "to": "field",
+   "field": "Six strokes: part of life mark",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 18,
+   "to": "field",
+   "field": "Six strokes: part of life mark",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 15,
+   "to": "field",
+   "field": "Six strokes: weight stroke",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 21,
+   "to": "field",
+   "field": "Six strokes: weight stroke",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Six strokes: state word",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 19,
+   "to": "field",
+   "field": "Six strokes: state word",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 25,
+   "to": "field",
+   "field": "Other parts list: part of life name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 26,
+   "to": "field",
+   "field": "Other parts list: part of life mark",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 28,
+   "to": "field",
+   "field": "Quiet and also touched line",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 24,
+   "to": "field",
+   "field": "Teaser for the rest of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 23,
+   "to": "field",
+   "field": "Lock line: the whole year opens with Advisor",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 13,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 14,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 20,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 27,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 29,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 30,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 31,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 32,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.measures.open",
+   "ord": 33,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 9,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 10,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 11,
+   "to": "field",
+   "field": "Section heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 12,
+   "to": "field",
+   "field": "What the animal brings: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 13,
+   "to": "field",
+   "field": "What the animal brings: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 14,
+   "to": "field",
+   "field": "What the animal brings: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 15,
+   "to": "field",
+   "field": "What the animal brings: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 16,
+   "to": "field",
+   "field": "What the animal brings: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 17,
+   "to": "field",
+   "field": "What the animal brings: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 18,
+   "to": "field",
+   "field": "The seasons: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 19,
+   "to": "field",
+   "field": "The seasons: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 20,
+   "to": "field",
+   "field": "The seasons: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 21,
+   "to": "field",
+   "field": "The seasons: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 22,
+   "to": "field",
+   "field": "The seasons: paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.animal",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 10,
+   "to": "field",
+   "field": "Month strip: ink dot of each month",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 15,
+   "to": "field",
+   "field": "Month strip: ink dot of each month",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 16,
+   "to": "field",
+   "field": "Month strip: ink dot of each month",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 12,
+   "to": "field",
+   "field": "Month strip: month letter",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 21,
+   "to": "field",
+   "field": "Month strip: month letter",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 22,
+   "to": "field",
+   "field": "Month strip: month letter",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 23,
+   "to": "field",
+   "field": "Month strip: sign of the month",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 9,
+   "to": "field",
+   "field": "Decade heading: year of the decade",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 11,
+   "to": "field",
+   "field": "Decade beads",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 18,
+   "to": "field",
+   "field": "What lies ahead: date",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 19,
+   "to": "field",
+   "field": "What lies ahead: date",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 13,
+   "to": "field",
+   "field": "What lies ahead: ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 14,
+   "to": "field",
+   "field": "What lies ahead: ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 17,
+   "to": "field",
+   "field": "What lies ahead: line",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 24,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 25,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 27,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 30,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.months",
+   "ord": 31,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Painting of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 7,
+   "to": "field",
+   "field": "Dates of the year",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 8,
+   "to": "field",
+   "field": "Headline: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Lunar year line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 10,
+   "to": "field",
+   "field": "Lunar year line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 13,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 14,
+   "to": "field",
+   "field": "Contents: section titles under each part",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 19,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.open",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 9,
+   "to": "field",
+   "field": "Star heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 10,
+   "to": "field",
+   "field": "Star heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 11,
+   "to": "field",
+   "field": "Star heading: Chinese name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 13,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 14,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 15,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 16,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 17,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 18,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 19,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 20,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 21,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 22,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 23,
+   "to": "field",
+   "field": "Star paragraph",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 12,
+   "to": "field",
+   "field": "Lock line: the whole year opens with Advisor",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 24,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 30,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 31,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.stars",
+   "ord": 32,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: year name",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 5,
+   "to": "field",
+   "field": "Page count and minutes",
+   "folded": false
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 9,
+   "to": "field",
+   "field": "Turning points heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 10,
+   "to": "field",
+   "field": "Turning points heading",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 11,
+   "to": "field",
+   "field": "Turning point: dates",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 16,
+   "to": "field",
+   "field": "Turning point: dates",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 12,
+   "to": "field",
+   "field": "Turning point: line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 13,
+   "to": "field",
+   "field": "Turning point: line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 14,
+   "to": "field",
+   "field": "Turning point: line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 15,
+   "to": "field",
+   "field": "Turning point: line",
+   "folded": true
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 4,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 19,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.year.zodiac.turns",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 7,
+   "to": "field",
+   "field": "Birth data: date, time and true solar time",
+   "folded": false
+  },
+  {
+   "page": "profile",
+   "ord": 8,
+   "to": "field",
+   "field": "Birth data: location",
+   "folded": false
+  },
+  {
+   "page": "profile",
+   "ord": 6,
+   "to": "field",
+   "field": "Birth data: energy current",
+   "folded": false
+  },
+  {
+   "page": "profile",
+   "ord": 14,
+   "to": "field",
+   "field": "Daily reading: delivery time",
+   "folded": false
+  },
+  {
+   "page": "profile",
+   "ord": 21,
+   "to": "field",
+   "field": "Signed in line: the account email",
+   "folded": false
+  },
+  {
+   "page": "profile",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "profile",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 13,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "profile",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 21,
+   "to": "field",
+   "field": "Email in the confirm and reset lines",
+   "folded": true
+  },
+  {
+   "page": "profile.auth",
+   "ord": 23,
+   "to": "field",
+   "field": "Email in the confirm and reset lines",
+   "folded": true
+  },
+  {
+   "page": "profile.auth",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 4,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 24,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 25,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 28,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 29,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 30,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 31,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.auth",
+   "ord": 32,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 9,
+   "to": "field",
+   "field": "Four pillars: stem and branch characters",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 10,
+   "to": "field",
+   "field": "Four pillars: stem and branch characters",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 11,
+   "to": "field",
+   "field": "Four pillars: element mark of each character",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 12,
+   "to": "field",
+   "field": "Four pillars: element mark of each character",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 17,
+   "to": "field",
+   "field": "Four pillars: hidden stems",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 18,
+   "to": "field",
+   "field": "Four pillars: hidden stems",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 19,
+   "to": "field",
+   "field": "Four pillars: element mark of each hidden stem",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 20,
+   "to": "field",
+   "field": "Four pillars: element mark of each hidden stem",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 25,
+   "to": "field",
+   "field": "Seat row: seat in Chinese",
+   "folded": false
+  },
+  {
+   "page": "profile.chart",
+   "ord": 24,
+   "to": "field",
+   "field": "Seat row: seat name",
+   "folded": false
+  },
+  {
+   "page": "profile.chart",
+   "ord": 26,
+   "to": "field",
+   "field": "Seat row: seat name in Chinese",
+   "folded": false
+  },
+  {
+   "page": "profile.chart",
+   "ord": 27,
+   "to": "field",
+   "field": "Seat row: parts of life the seat rules",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 28,
+   "to": "field",
+   "field": "Seat row: parts of life the seat rules",
+   "folded": true
+  },
+  {
+   "page": "profile.chart",
+   "ord": 31,
+   "to": "field",
+   "field": "Energy map: five shares",
+   "folded": false
+  },
+  {
+   "page": "profile.chart",
+   "ord": 32,
+   "to": "field",
+   "field": "Energy map: element mark of each share",
+   "folded": false
+  },
+  {
+   "page": "profile.chart",
+   "ord": 29,
+   "to": "field",
+   "field": "Hour chip",
+   "folded": false
+  },
+  {
+   "page": "profile.chart",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 30,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.chart",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.intro",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.intro",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "profile.hour.intro",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.intro",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.intro",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.intro",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.question",
+   "ord": 4,
+   "to": "field",
+   "field": "Question",
+   "folded": false
+  },
+  {
+   "page": "profile.hour.question",
+   "ord": 5,
+   "to": "field",
+   "field": "Answer options",
+   "folded": true
+  },
+  {
+   "page": "profile.hour.question",
+   "ord": 6,
+   "to": "field",
+   "field": "Answer options",
+   "folded": true
+  },
+  {
+   "page": "profile.hour.question",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.question",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "profile.hour.question",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 4,
+   "to": "field",
+   "field": "Found hour: branch character",
+   "folded": false
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 5,
+   "to": "field",
+   "field": "Found hour: name",
+   "folded": false
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 6,
+   "to": "field",
+   "field": "Found hour: clock window",
+   "folded": false
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 7,
+   "to": "field",
+   "field": "Confidence line",
+   "folded": false
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 8,
+   "to": "field",
+   "field": "Runner chips",
+   "folded": false
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 9,
+   "to": "field",
+   "field": "Add this hour button",
+   "folded": false
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "profile.hour.result",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "profile.recovery",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.ceremony",
+   "ord": 1,
+   "to": "field",
+   "field": "Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "upgrade.ceremony",
+   "ord": 2,
+   "to": "field",
+   "field": "Screen wash: colour of the Day Master element",
+   "folded": false
+  },
+  {
+   "page": "upgrade.ceremony",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 7,
+   "to": "field",
+   "field": "Feature ticks: colour of the Day Master element",
+   "folded": false
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 1,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.sheet",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.welcome",
+   "ord": 1,
+   "to": "field",
+   "field": "Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "upgrade.welcome",
+   "ord": 2,
+   "to": "field",
+   "field": "Welcome line: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "upgrade.welcome",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.welcome",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.welcome",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "upgrade.welcome",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 1,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 2,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 3,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 4,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 5,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 6,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 7,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 8,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 9,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 10,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 11,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 12,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 13,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 14,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 15,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 16,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 17,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 18,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 19,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 20,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 21,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 22,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 23,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 24,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 25,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 26,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.behind",
+   "ord": 27,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.behind"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 1,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 2,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 3,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 4,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 5,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 6,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 7,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 8,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 9,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 10,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 11,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 12,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 13,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 14,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 15,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 16,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 17,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 18,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 19,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 20,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 21,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 22,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 23,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 24,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.lock",
+   "ord": 25,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.lock"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 1,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 2,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 3,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 4,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 5,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 6,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 7,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 8,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 9,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 10,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 11,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 12,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 13,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 14,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 15,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 16,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 17,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 18,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 19,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 20,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 21,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 22,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 23,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 24,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 25,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 26,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 27,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 28,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 29,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 30,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 31,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 32,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 33,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 34,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 35,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 36,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 37,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 38,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 39,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 40,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 41,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 42,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 43,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 44,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 45,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 46,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 47,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 48,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 49,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.page",
+   "ord": 50,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.page"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 1,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 2,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 3,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 4,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 5,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 6,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 7,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 8,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 9,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 10,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 11,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 12,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 13,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 14,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 15,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 16,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 17,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 18,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 19,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 20,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 21,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 22,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-close",
+   "ord": 23,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-close"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 1,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 2,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 3,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 4,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 5,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 6,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 7,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 8,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 9,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 10,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 11,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 12,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 13,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 14,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 15,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 16,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 17,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 18,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 19,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 20,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 21,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 22,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 23,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 24,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 25,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 26,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 27,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 28,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 29,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 30,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 31,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 32,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 33,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 34,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 35,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 36,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 37,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 38,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 39,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 40,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 41,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 42,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 43,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 44,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 45,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 46,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 47,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 48,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 49,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 50,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 51,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 52,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 53,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 54,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 55,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 56,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 57,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 58,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 59,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 60,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 61,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 62,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 63,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 64,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 65,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 66,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 67,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 68,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 69,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 70,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 71,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 72,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 73,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 74,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 75,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 76,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 77,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 78,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 79,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 80,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 81,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 82,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 83,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 84,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 85,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 86,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 87,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 88,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 89,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 90,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 91,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 92,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 93,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 94,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  },
+  {
+   "page": "almanac.year.fallback.yr-sec",
+   "ord": 95,
+   "to": "obsolete",
+   "row": "almanac.year.fallback.yr-sec"
+  }
+ ]
+}

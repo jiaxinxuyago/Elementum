@@ -1,0 +1,492 @@
+{
+  "variables": [
+    {
+      "id": "derived.year_name",
+      "type": "derived",
+      "name": "Name of a year by its sign (The Fire Horse year, Fire Horse)",
+      "axis": "JIAZI",
+      "count": 60,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/almanac/yearSign.js",
+        "key": "yearSign().element and .animal"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
+      },
+      "notes": "Never written: the element name of the year stem joined to the animal name of the year branch (code.yearSign.YEAR_ANIMAL). One name a year sign. The year page shows three at a time (the year before, this year, the year after).",
+      "proof": "yearResolve.js:78 builds `The ${sign.element} ${sign.animal} year`. AlmanacYearB2.jsx:91 builds the switch label `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`. Both read the year pillar (periodOf year), so the name ranges over the sixty signs."
+    },
+    {
+      "id": "code.yearSign.YEAR_ANIMAL",
+      "type": "text.vocab",
+      "name": "Name of the year animal (Rat to Pig)",
+      "axis": "ANIMAL",
+      "count": 12,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 12,
+      "written": 12,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "engine/almanac/yearSign.js",
+        "key": "YEAR_ANIMAL"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. This variable is keyed by it alone, so the class needs a home (the base lists it as a part only: disputes_4.md).",
+        "SPECIAL_FAMILY": "A calendar sign of the year, not of the chart."
+      },
+      "notes": "The animal is the sign of the year, never of the reader (BIZ_07 pillar 1). The hour finder holds its own copy of the twelve names for the twelve hours (code.ChartResonanceScreen.HOURS).",
+      "proof": "engine/almanac/yearSign.js:19 YEAR_ANIMAL holds twelve names keyed by the year branch. AlmanacViews.jsx:299 holds a second copy, handed to the year page in its kit. AlmanacYearB2.jsx:179 prints `The zodiac · the {S.animal}`."
+    },
+    {
+      "id": "code.AlmanacYearB2.function_line",
+      "type": "text.template",
+      "name": "Function line of a year (Fire is your Expression)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacYearB2.jsx",
+        "key": "line 171 and 216: `{e.el} is your {e.fn}`"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "One pattern. Slots: the element name (ELEMENT 5) and the function name (FAMILY 5). For one reader the pair is fixed by the Day Master, so 25 pairs can show.",
+      "proof": "AlmanacYearB2.jsx:171 (the energy tile) and :216 (the head of the energy reading) print `{e.el} is your {e.fn}`. e.el is the element of the year stem and e.fn the function that element is to the Day Master (engine/almanac/index.js:114, FN_OF_FAMILY)."
+    },
+    {
+      "id": "code.AlmanacViews.CUE",
+      "type": "text.vocab",
+      "name": "Word of a part of life in a period (Quiet, Open, Tested, Mixed)",
+      "axis": "DOMAIN_STATE",
+      "count": 4,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 4,
+      "written": 4,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacViews.jsx",
+        "key": "CUE"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. The cue word of a part of life is keyed by it.",
+        "SPECIAL_FAMILY": "Computed from a period against the chart."
+      },
+      "notes": "Four words for the four outcomes of metric.parts_of_life.level. The axis DOMAIN_STATE × 4 is not in the base: builder 2P3 proposes it (vars_needed_3.json, axes_needed) and binds this same id on the day and month pages.",
+      "proof": "AlmanacViews.jsx:171 CUE = { quiet, open, tested, mixed }. AlmanacYearB2.jsx:54 and :70 print CUE[r.dir], or the word Quiet when the part is not lit. The direction comes from readPeriod().domains[d].dir (engine/almanac/index.js). The day and month pages print the same four words (Domains and TopAreas in AlmanacViews.jsx)."
+    },
+    {
+      "id": "code.yearReactions.REACTION_ID",
+      "type": "text.vocab",
+      "name": "Classical name of a year reaction, printed small beside its heading (食神制杀)",
+      "axis": "YEAR_REACTION",
+      "count": 14,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 13,
+      "written": 13,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "engine/almanac/yearReactions.js",
+        "key": "REACTION_ID keys, TABLE names"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. This variable is keyed by it alone, so the class needs a home (the base lists it as a part only: disputes_4.md).",
+        "SPECIAL_FAMILY": "Computed from the year's stem against the chart."
+      },
+      "notes": "Units 13, not 14: the year that feeds an energy already too strong (feeds_heavy) has no classical name and prints no mark. Seven of the names are also names of the nine pairings (TG_PATTERN.name_zh), which is why the census matched that key. The code reads the engine table, not the station.",
+      "proof": "yearResolve.js:51 sets mark = x.name for every reaction but feeds_heavy. x.name is the Chinese name from TABLE (yearReactions.js:39) or from the 羊刃驾杀 and 比劫帮身 lines (:64, :70). AlmanacYearB2.jsx:124 prints it in span.yc-mark."
+    },
+    {
+      "id": "code.almanac.BOND_KIND",
+      "type": "text.vocab",
+      "name": "Classical name of a landing, printed small beside its heading (六冲, 半合)",
+      "axis": "EVENT_KIND",
+      "count": 6,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 8,
+      "written": 8,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "engine/almanac/index.js",
+        "key": "BOND_KIND keys, and 伏吟 at line 196"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. This variable is keyed by it alone, so the class needs a home (the base lists it as a part only: disputes_4.md).",
+        "SPECIAL_FAMILY": "Computed from a period's branch against the chart."
+      },
+      "notes": "Units 8 over 6 kinds: frame holds 半合 and 三合, punish holds 刑 and 伏吟. The others are 六合, 六冲, 六害, 自刑.",
+      "proof": "yearResolve.js:55 sets mark = b.type on a landing section. b.type is the bond name from branchBonds (engine/almanac/index.js:188) or 伏吟 (:196). AlmanacYearB2.jsx:124 and :296 print it."
+    },
+    {
+      "id": "code.heluo.GRID",
+      "type": "text.vocab",
+      "name": "Chinese name of a hexagram (同人, 大过)",
+      "axis": "HEXAGRAM",
+      "count": 64,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 64,
+      "written": 64,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "engine/almanac/heluo.js",
+        "key": "GRID"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "SPECIAL_FAMILY": "Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
+      },
+      "notes": "Shown beside the English name (tpl_year · hexname, tpl_year · worldname). The figure itself is two trigrams (TRIGRAM 8) stacked. No trigram is named on the page.",
+      "proof": "heluo.js:40 GRID holds the 64 names, eight trigrams by eight (TRI, line 30). yearSign.js:66 passes h.hex.zh to the page, and yearReactions.js:94 WORLD repeats the name of the world sign of each entered year. AlmanacYearB2.jsx:142 prints it in the sign box."
+    },
+    {
+      "id": "code.almanacResolve.ahead",
+      "type": "text.template",
+      "name": "What lies ahead in the decade box (a new year, a gate that opens, a new decade)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/almanacResolve.js",
+        "key": "resolveAlmanac: ahead"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Three patterns. Slots: the element name of next year, the gate name (code.positions.GATES), an age.",
+      "proof": "almanacResolve.js:187 `A {el} year begins`, :189 `Your {Gate} opens, at {age}`, :190 `A new decade, at {age}`. AlmanacYearB2.jsx:268 prints up to three rows."
+    },
+    {
+      "id": "code.AlmanacYearB2.lock_whole_year",
+      "type": "text.template",
+      "name": "Lock line with the year name (the whole year opens with Advisor)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacYearB2.jsx",
+        "key": "line 140"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "One pattern. Slot: the year name (derived.year_name). Ruling 25 names it as data.",
+      "proof": "AlmanacYearB2.jsx:140: `The whole of the {year name}, with its turning points and its two signs, opens with Advisor.` Shown to a Seeker on the year after, which Seeker reads as a portrait only (yearResolve.js:102)."
+    },
+    {
+      "id": "code.ProfileScreen.energy_current",
+      "type": "text.vocab",
+      "name": "Energy current of the Day Master (Inward / Yin, Forward / Yang)",
+      "axis": "POLARITY",
+      "count": 2,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 2,
+      "written": 2,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/tabs/ProfileScreen.jsx",
+        "key": "line 64: energyCurrent"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+      },
+      "notes": "Two labels, by the polarity of the Day Master stem.",
+      "proof": "ProfileScreen.jsx:64: `chart.dayMaster.polarity === \"yin\" ? \"Inward / Yin\" : \"Forward / Yang\"`, drawn at :121 in the Birth Data card."
+    },
+    {
+      "id": "derived.true_solar_time",
+      "type": "derived",
+      "name": "True solar time of the birth (the clock hour moved by the longitude)",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/tabs/ProfileScreen.jsx",
+        "key": "line 67 to 74: tstStr"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "A free clock time. Never written.",
+      "proof": "ProfileScreen.jsx:67 to 74 works it from birthData.hour and chart.meta.longitude and shows it only when the place is more than half a degree from 120°E and the hour is known."
+    },
+    {
+      "id": "derived.account_email",
+      "type": "derived",
+      "name": "The email of the account, or the one just typed into the sign-in sheet",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "store/authContext.jsx",
+        "key": "user.email"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "A free value. Never written.",
+      "proof": "ProfileScreen.jsx:247 `Signed in as {user.email}`. AuthModal.jsx:97 `We sent a link to {email}` and :101 `If {email} has an account`. UpgradeModal.jsx:365 (the resume card) `Signed in as {user.email} ✓`."
+    },
+    {
+      "id": "code.ChartResonanceScreen.HOURS",
+      "type": "text.vocab",
+      "name": "The twelve branch hours of the hour finder (sign, animal, clock window)",
+      "axis": "BRANCH",
+      "count": 12,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 36,
+      "written": 36,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/ChartResonanceScreen.jsx",
+        "key": "HOURS"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "NEW_AXIS": "No folder in the station and no name in REA_01. This variable is keyed by it alone, so the class needs a home (the base lists it as a part only: disputes_4.md)."
+      },
+      "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours.",
+      "proof": "ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146), `The {top.animal} Hour` (:148) and top.win (:150). The runner chips print h.br and h.animal (:161)."
+    },
+    {
+      "id": "code.ChartResonanceScreen.ROUNDS",
+      "type": "text.vocab",
+      "name": "The three questions of the hour finder and their four answers each",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 15,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 15,
+      "written": 15,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/ChartResonanceScreen.jsx",
+        "key": "ROUNDS"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "15 units: 3 questions and 12 answers. Each answer carries tags that score the twelve hours. The census matched the answer Warmth to a function measure name. It is an answer option (QA2 note 1).",
+      "proof": "ChartResonanceScreen.jsx:37 to 56 ROUNDS: three questions, four options each. Drawn at :120 (the question) and :127 (the options). The same for every reader: the page changes with the step, not with the chart."
+    },
+    {
+      "id": "code.ChartResonanceScreen.confNote",
+      "type": "text.reading",
+      "name": "How sure the hour finder is (three lines)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/ChartResonanceScreen.jsx",
+        "key": "line 136 to 140: confNote"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "SPECIAL_FAMILY",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "SPECIAL_FAMILY": "Keyed by a computed outcome of the answers (how far the best hour leads), not by a class of the chart.",
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Three forms of one line. The outcome is a fact of the answers, not of the chart, so it is not an archetype class. See disputes_4.md, judgement calls.",
+      "proof": "ChartResonanceScreen.jsx:136 to 140 holds three lines keyed high, moderate, approximate. resolve() (:58) sets the key from the margin between the two best scores."
+    },
+    {
+      "id": "code.ChartResonanceScreen.result_templates",
+      "type": "text.template",
+      "name": "Result page patterns of the hour finder (the runner chip, the add button)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 2,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 2,
+      "written": 2,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/ChartResonanceScreen.jsx",
+        "key": "line 161 and 165"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in code and have no station file (ruling 12).",
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Slots: the branch character and animal of a runner hour. The mark (~) by the outcome.",
+      "proof": "ChartResonanceScreen.jsx:161 `also resonant · {branch} {animal}` (two chips) and :165 `Add this hour to my chart {(~)} →`, where (~) shows unless the outcome is high."
+    },
+    {
+      "id": "derived.element_colour",
+      "type": "derived",
+      "name": "The colour of an element, used as a wash or a tick colour",
+      "axis": "ELEMENT",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/UpgradeModal.jsx",
+        "key": "FLOOD_COLOR, and pigments in styles/tokens"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "A style token picked by the Day Master element. Never written.",
+      "proof": "UpgradeModal.jsx:460 FLOOD_COLOR holds five colours by element. CeremonyScreen (:483) and WelcomeToSeekerScreen (:593) flood the screen with the colour of the Day Master element. Line 206 sets the tick colour of the feature lists from pigments[element].deep."
+    }
+  ],
+  "axes_needed": []
+}

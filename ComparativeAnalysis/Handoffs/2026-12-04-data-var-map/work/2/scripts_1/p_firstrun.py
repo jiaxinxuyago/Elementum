@@ -12,8 +12,8 @@ P('firstrun.loading','route loading (the screen state of App.jsx, FLOW line 260)
   F('Five element signs, turning','icon',['icon.el'],[2],note='All five are drawn for every reader and each takes the front in turn (LoadingScreen.jsx ELS, line 42). Not picked by the chart.'),
 ])
 P('firstrun.welcome','route welcome (App.jsx line 528). The block div.welcome-tagline holds the plates',[
-  F('Day Master plate, one of ten in turn','image',['image.stem_medallion'],[2],note='All ten plates cross-fade for every reader (WelcomeScreen.jsx WelcomePlates, line 18). Not picked by the chart.'),
-  F('Day Master name under the plate','text.vocab',['STEM.archetype_name'],[3],note='The ten names are typed again in WelcomeScreen.jsx WELCOME_PLATES (line 17), a code copy of the station names. All ten show in turn for every reader.'),
+  F('Day Master plate, one of ten in turn','image',['image.stem_medallion'],[2],note='All ten plates cross-fade for every reader (WelcomeScreen.jsx WelcomePlates, line 20). Not picked by the chart.'),
+  F('Day Master name under the plate','text.vocab',['STEM.archetype_name'],[3],note='The ten names are typed again in WelcomeScreen.jsx WELCOME_PLATES (line 19), a code copy of the station names. All ten show in turn for every reader.'),
 ],labels_extra=['Continue as {email}','Your elemental energy, read from the moment you were born. (switch off)'])
 def step(pid,route,fields,**k):
     P(pid,f'route {route} (App.jsx FLOW line 249 to 260). __goto(\'{route}\')',fields,**k)
@@ -21,7 +21,9 @@ step('firstrun.step1','step1',[F('Year wheel: the year picked','derived',[INP],[
 step('firstrun.step2','step2',[F('Month wheel: the month picked','derived',[INP],[8,9],note='The reader\'s own input, 1 of 12 month names (OnboardingSteps.jsx:84). The census split the wheel in two rows by what the walk picked.')])
 step('firstrun.step3','step3',[F('Day wheel: the day picked','derived',[INP],[8],note='The reader\'s own input, 1 to 31.')])
 step('firstrun.step4','step4',[F('Hour wheel: the hour picked','derived',[INP],[8],note='The reader\'s own input, 00:00 to 23:00 (OnboardingSteps.jsx:181).')])
-step('firstrun.step4a','step4a',[],labels_extra=[])
+step('firstrun.step4a','step4a',[
+  F('Hour window tile: element sign','icon',['icon.inline-el'],[7],note='Six fixed tiles, each with the sign of its element: late night water, early morning and morning wood, midday fire, afternoon metal, evening earth (OnboardingSteps.jsx:281 to 288, ElementSign at line 321). The same for every reader. Not picked by the chart.'),
+])
 step('firstrun.step5','step5',[
   F('City box: what the reader typed','derived',[INP],[7]),
   F('City matches: name, region and country','derived',['derived.place_search'],[11,12],note='Up to five rows from the place search.'),

@@ -24,6 +24,33 @@
       "proof": "V5Reader.jsx:141 draws one dot a page, line 142 prints `${cur + 1} of ${n} · ${min} min`. n is the count of pages the reading laid out for this chart and tier, min comes from the count of characters (minutesOf)."
     },
     {
+      "id": "code.archetypeSchema.ELEMENTS",
+      "type": "text.vocab",
+      "name": "Name of an element (Wood, Fire, Earth, Metal, Water)",
+      "axis": "ELEMENT",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 5,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "contract/archetypeSchema.js",
+        "key": "ELEMENTS"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "One id for the name of an element wherever a page prints it. Builder 1 binds the same id. The same five words are spelled in several files (journeyData.js EL_NAME, BlueprintFigures.jsx NAME, depthResolve.js STEM_EL).",
+      "proof": "contract/archetypeSchema.js:52 ELEMENTS and engine/almanac/index.js:28 ELEMENTS hold the five names. BlueprintFigures.jsx:23 NAME prints them under the share figure. The chart carries the same words as the keys of chart.elements."
+    },
+    {
       "id": "code.positions.DOMAIN_TAXONOMY",
       "type": "text.vocab",
       "name": "Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth)",
@@ -46,7 +73,11 @@
         "AXIS_CHANGED",
         "NOT_IN_STATION"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "AXIS_CHANGED": "The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
       "notes": "",
       "proof": "content/positions.js:32 DOMAIN_TAXONOMY and engine/almanac/index.js:29 DOMAINS hold the eight names. A domain page prints page.domain, which is one of them (domainsResolve.js resolveDomains)."
     },
@@ -72,7 +103,10 @@
         "NEW_AXIS",
         "NOT_IN_STATION"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
       "notes": "",
       "proof": "depthResolve.js:247: { formed: \"Formed.\", strained: \"Formed, under strain.\", broken: \"Broken.\" }[s.status]. Drawn in bold before the state note at DepthViews.jsx:504."
     },
@@ -98,7 +132,10 @@
         "AXIS_CHANGED",
         "NOT_IN_STATION"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
       "notes": "Slots: the persona name of the decade (GOD.persona_name) and its years.",
       "proof": "depthResolve.js:269: \"what protects it\" alone, or \"what protects it · {persona} decade {start} to {end}\" for each decade that brings it. Drawn by item() at DepthViews.jsx:492."
     },
@@ -124,7 +161,10 @@
         "AXIS_CHANGED",
         "NOT_IN_STATION"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
       "notes": "Seven clauses, joined by rule. Slots: the persona name (GOD.persona_name) and the years of a decade.",
       "proof": "depthResolve.js:279 to 281 join up to three clauses with a middle dot: \"no {persona}\" (or \"not in your three known gates · your Hour Gate could hold it\" with no birth hour), \"your season asks for it too\", and one of four decade clauses (it comes with your decade now, it arrives with your decade, your {persona} decade is lived, no decade of yours brings it)."
     },
@@ -151,7 +191,11 @@
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_SHOWN.",
+        "SPECIAL_FAMILY": "A computed state.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
       "notes": "Units 10: five rank words, three state words and the two absent lines of the figure. Slots: the stem asked for and its persona name (GOD.persona_name).",
       "proof": "depthResolve.js:287 STATE_WORD has three states (shown, rooted, hidden) and line 290 builds \"{first need|second need|third need|need|support} · {stem}, the {persona} · {state word}\". BlueprintFigures.jsx:134 to 149 prints the same rank and a short state word under each stem seal, and \"not in your chart\" or \"not in your known gates\" for an absent stem."
     },
@@ -176,7 +220,9 @@
       "flags": [
         "NEW_AXIS"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+      },
       "notes": "Joined from the table, never written apart from it.",
       "proof": "depthResolve.js:293: name = `${season.monthName}${dm}`, for example 八月乙. monthName is the cell.month of SEASON_TABLE (engine/depth/seasonTable.js), one of twelve, and dm one of ten stems. Drawn at DepthViews.jsx:496 before \"· 穷通宝鉴\"."
     },
@@ -202,7 +248,10 @@
         "NEW_AXIS",
         "NOT_IN_STATION"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of BOND_GATE_SET.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
       "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart.",
       "proof": "depthResolve.js:56 BOND_LABEL holds six verbs (Binds with, Clashes with, Punishes, Harms, Joins, Repeats). Lines 324 and 325 build \"{Gate} {verb} {Gate} · {branches}{合|冲|害|刑}\", \"{Gate} and {Gate} share {branch} · 自刑\" and, for a full three-way punishment, \"{Gate}, {Gate} and {Gate} punish each other · {branches}刑\"."
     },
@@ -228,9 +277,786 @@
         "NEW_AXIS",
         "NOT_IN_STATION"
       ],
-      "flag_note": {},
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of BOND_GATE_SET.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
       "notes": "Six kinds, four signs.",
       "proof": "BlueprintFigures.jsx:27 TIE_ZH maps the six bond kinds to four signs (bind and frame 合, clash 冲, punish and selfpunish 刑, harm 害). Line 67 draws the sign over the line of each tie."
+    },
+    {
+      "id": "derived.age",
+      "type": "derived",
+      "name": "An age: the reader's age today, and the ages a decade covers",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/domainsResolve.js",
+        "key": "readerAge"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "A free number. The four chapters have fixed ages (birth to 15, 16 to 34, 35 to 47, from 48).",
+      "proof": "domainsResolve.js readerAge gives the age from the birth year and today. chaptersResolve.js:90 reads startAge and endAge of each decade from chart.luckPillars. DepthViews.jsx:100 prints \"you · age {age}\" on the life line and places the mark by it."
+    },
+    {
+      "id": "derived.date",
+      "type": "derived",
+      "name": "A calendar year or a date worked from the chart or the clock",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/chaptersResolve.js",
+        "key": "resolveEnergyChapters · startYear, fromYear, years"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "A free number. One id for a year or a date wherever a page prints one.",
+      "proof": "chaptersResolve.js:104 fromYear = birthYear + the chapter's start age, line 129 \"from {startYear}\" of a decade, line 172 the six years from this one on, line 196 the lived years of the decade."
+    },
+    {
+      "id": "code.ChaptersViews.AGE_SPAN",
+      "type": "text.vocab",
+      "name": "Age span of a chapter (Birth to age 15, Ages 16 to 34, Ages 35 to 47, From age 48)",
+      "axis": "GATE",
+      "count": 4,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 4,
+      "written": 4,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/ChaptersViews.jsx",
+        "key": "AGE_SPAN"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "The status after it (lived, now, from a year) follows the reader's age.",
+      "proof": "ChaptersViews.jsx:207 AGE_SPAN, one a gate. Line 222 prints it with the chapter's status: \"· lived\", \"· now\" or \"· from {year}\". Line 318 prints it after the chapter's name on a page that runs on."
+    },
+    {
+      "id": "code.chaptersResolve.FN_WORD",
+      "type": "text.vocab",
+      "name": "A function in a few plain words (your own energy, thinking and support, ...)",
+      "axis": "FAMILY",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 5,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/chaptersResolve.js",
+        "key": "FN_WORD"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "",
+      "proof": "chaptersResolve.js:29 FN_WORD has five entries, one a function. ChaptersViews.jsx:232 prints \"{function} · {FN_WORD} · you {grow|release} it\"."
+    },
+    {
+      "id": "code.chaptersResolve.decade_label",
+      "type": "text.template",
+      "name": "Label of a decade (its energy, ages and first year)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/chaptersResolve.js",
+        "key": "resolveEnergyChapters · decades[].label"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slots: the element name, the ages, the first year, and the function name.",
+      "proof": "chaptersResolve.js:129: \"{Now · }{A|An} {element} decade · ages {start} to {end} · from {year}\". ChaptersViews.jsx:255 adds \" · {function}\"."
+    },
+    {
+      "id": "code.ChaptersViews.year_head",
+      "type": "text.template",
+      "name": "Head of a year card (\"{year}, a {element} year\") and its new decade line",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 2,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 2,
+      "written": 2,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/ChaptersViews.jsx",
+        "key": "YearCard"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Two sentences. Slots: the year, the element name, the function name.",
+      "proof": "ChaptersViews.jsx:116: \"{year}, {a|an} {element} year\", then \"now · \" and the function name in small type. Line 115: \"A new decade begins · {element}\" on the year a decade turns."
+    },
+    {
+      "id": "code.ChaptersViews.years_lock",
+      "type": "text.template",
+      "name": "Lock line of the years of a decade",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/ChaptersViews.jsx",
+        "key": "ChaptersPaper · Lock what"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slots: this year, its element name, the last year shown.",
+      "proof": "ChaptersViews.jsx:278: \"{year}, {a|an} {element} year: what it brings you, and each year to {last year}.\" Shown to Free and Seeker in place of the year cards."
+    },
+    {
+      "id": "code.chaptersResolve.LAND_VERB",
+      "type": "text.vocab",
+      "name": "Verb of a year's landing on a gate (Strikes, Grinds against, Wears at, Ties into, Joins, Repeats)",
+      "axis": "EVENT_KIND",
+      "count": 6,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 6,
+      "written": 6,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/chaptersResolve.js",
+        "key": "LAND_VERB"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of EVENT_KIND_GATE.",
+        "SPECIAL_FAMILY": "Computed from a period's branch against the chart.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slot: the gate name (code.positions.GATES).",
+      "proof": "chaptersResolve.js:34 LAND_VERB has six entries, one a kind of landing. Line 190 builds the label \"{verb} your {gate name}\"."
+    },
+    {
+      "id": "code.chaptersResolve.brings",
+      "type": "text.template",
+      "name": "Which decade brings the energy the chart seeks",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/chaptersResolve.js",
+        "key": "resolveEnergyChapters · manual.brings"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Three sentences. Slots: the element name and a year.",
+      "proof": "chaptersResolve.js:160: one of \"{element} is in the decade you are in now\", \"{element} arrives with your decade from {year}\", \"No decade of yours brings {element}\"."
+    },
+    {
+      "id": "metric.chapter_board.weight",
+      "type": "metric",
+      "name": "Where a chapter lands: the weight of each part of life",
+      "axis": "DOMAIN",
+      "count": 8,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 8,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/chaptersResolve.js",
+        "key": "readEnergy · weights"
+      },
+      "outcomes": {
+        "range": "0 to 4 beads",
+        "count": 5
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "AXIS_CHANGED": "The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+      },
+      "notes": "The rule stays in code. A reader under sixteen has no Career, Wealth or Love cell.",
+      "proof": "chaptersResolve.js:58 to 61: each part of life gets 2 for the god of the gate's energy, 1 for the god of its ground, 1 for the gate's own part of life. ChaptersViews.jsx:72 to 86 draws 0 to 4 beads a part of life."
+    },
+    {
+      "id": "code.depthResolve.domain_intro",
+      "type": "text.template",
+      "name": "Intro of a domain page: how many seats rule it and where they sit",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveDomainView · intro"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Three sentence shapes. Slots: a number word, the domain name and the chapter names (code.positions.GATES).",
+      "proof": "depthResolve.js:376 to 378: \"{N} seat rules|seats rule {domain} in your chart. {It sits|Both sit|All N sit} in your {chapter}.\" or one clause a chapter, or \"No seat rules {domain} in your chart, and your decades set its course.\""
+    },
+    {
+      "id": "code.DepthViews.seatHead",
+      "type": "text.template",
+      "name": "Heading over the seats of a domain",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/DepthViews.jsx",
+        "key": "DomainPaper · seatHead"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slots: a number word and the domain name.",
+      "proof": "DepthViews.jsx:235: \"The seat that rules your {domain}\", \"The {two|three|...} seats that rule your {domain}\", or \"Your {domain}\" when no seat rules it."
+    },
+    {
+      "id": "code.depthResolve.seat_meta",
+      "type": "text.template",
+      "name": "Line under a seat's name: its chapter, ages and tense",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveDomainView · blocks[].meta"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slots: the chapter name (code.positions.GATES), the ages of the gate (GATE_SPAN, domainsResolve.js:43), a year.",
+      "proof": "depthResolve.js:350: \"{chapter} · {ages, or from {age} · {year}} · in plain view · {lived|now|coming}\", the parts joined by a middle dot. \"in plain view\" shows for a stem seat only."
+    },
+    {
+      "id": "code.depthResolve.gap_label",
+      "type": "text.template",
+      "name": "Label of a gap row: the reader's chapter holds no seat for this domain",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "resolveDomainView · gap label"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slots: the chapter name, its start age, the domain name.",
+      "proof": "depthResolve.js:370: \"{chapter} · {start age} to now · no {domain} seat.\" Drawn in bold before the gap line (DepthViews.jsx:249)."
+    },
+    {
+      "id": "code.depthResolve.period_label",
+      "type": "text.template",
+      "name": "Heading of a decade or a year on a domain's Advisor tabs",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 2,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 2,
+      "written": 2,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "decLabel, resolveDomainView · byYear label"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Two shapes. Slots: the persona name (GOD.persona_name) and the years.",
+      "proof": "depthResolve.js:93 decLabel: \"{A|An} {persona} decade · {start} to {end}\", with \" · now\" added at line 382. Line 385: \"{year} · {a|an} {persona} year\"."
+    },
+    {
+      "id": "code.domainsResolve.notes",
+      "type": "text.template",
+      "name": "Closing notes of a domain page",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 6,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 6,
+      "written": 6,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/domainsResolve.js",
+        "key": "resolveDomains · notes"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slot {own}: the domain in the reader's words (code.domainsResolve.OWN).",
+      "proof": "domainsResolve.js:176 to 181 pick from six sentences: nothing in your later chapters rules {own}, the two Love notes (under 35, from 35), all four chapters have opened, and the two notes on a missing birth hour."
+    },
+    {
+      "id": "code.domainsResolve.OWN",
+      "type": "text.vocab",
+      "name": "A part of life in the reader's words (your money, your work, your body, ...)",
+      "axis": "DOMAIN",
+      "count": 8,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 8,
+      "written": 8,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/domainsResolve.js",
+        "key": "OWN"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "AXIS_CHANGED": "The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "",
+      "proof": "domainsResolve.js:48 OWN has eight entries, one a domain. Printed inside the closing notes."
+    },
+    {
+      "id": "code.DepthViews.domain_frames",
+      "type": "text.template",
+      "name": "Lines of a domain page that carry the domain's name (eyebrow, door, lock lines, empty tab lines)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 8,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 8,
+      "written": 8,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/DepthViews.jsx",
+        "key": "DomainPaper"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Eight interface sentences with one slot, the domain name. They vary with the page's domain only.",
+      "proof": "DepthViews.jsx:268 \"The domains · {domain}\", 239 \"See your {domain} across your Life Chapters\", 258 \"Your {domain} seats, what they have already done and what they bring next, open with Seeker.\", 281 \"Your {domain} decade by decade opens with Advisor.\" and \"No decade in your reading window rules your {domain}.\", 282 \"Your {domain} year by year opens with Advisor.\" and \"No year left in this decade touches your {domain} directly.\". DomainScrolls line 182: \"Read {domain}\"."
+    },
+    {
+      "id": "code.JourneyStage.v5Next",
+      "type": "text.template",
+      "name": "Headline of a section on the card that hands on to it, and on the Guidance hub",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/JourneyStage.jsx",
+        "key": "v5Next"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Three sentences built here. Slots: one or two domain names, the chapter name.",
+      "proof": "JourneyStage.jsx:597 to 602: domains \"{domain} carries the most weight in your life\" or \"{domain} and {domain} carry the most weight in your life\", chapters \"You are in your {chapter}\". The stars line is the Stars claim (code.depthResolve.stars_claim) and the blueprint line is the structure name (code.chartDepth.STRUCTURE_NAME)."
+    },
+    {
+      "id": "code.depthResolve.star_where",
+      "type": "text.template",
+      "name": "Where a star sits or when it comes (under its name)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 2,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 2,
+      "written": 2,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "gateWhere, resolveStars · where"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Two shapes: a star in the chart, a star on its way. Slots: the gate and chapter names (code.positions.GATES), the persona name of a decade (GOD.persona_name), years.",
+      "proof": "depthResolve.js:104 gateWhere: \"{gate} · {chapter}\", with \" · now\" or \" · from {year}\". Line 114 joins the gate names with a middle dot when a star sits at several gates. Line 143: \"With your {persona} decade, {start} to {end}\", and line 155 the form for two decades."
+    },
+    {
+      "id": "code.DepthViews.stars_years_lock",
+      "type": "text.template",
+      "name": "Lock line of the guests the years bring",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/DepthViews.jsx",
+        "key": "StarsPaper · locks"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Slots: the first and the last year a guest visits.",
+      "proof": "DepthViews.jsx:402: \"The guests your years bring, from {first year} to {last year}, open with Advisor.\" Shown to Free and Seeker when a year of the next five brings a guest."
+    },
+    {
+      "id": "derived.mentor_reply",
+      "type": "derived",
+      "name": "The Mentor's answer, written by the model when the reader asks",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/AIConsultantScreen.jsx",
+        "key": "send · stream"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "Free text from the model. Never written and never in the station.",
+      "proof": "AIConsultantScreen.jsx:157 posts the context and the last twelve messages to the model proxy, lines 176 to 198 read the stream, line 244 draws each message as a bubble. The thread is kept on the device (localStorage, line 134)."
+    },
+    {
+      "id": "code.dailyGuidance.ELEMENT_HOURS",
+      "type": "text.vocab",
+      "name": "Best hours of a day by its element, sent to the Mentor",
+      "axis": "ELEMENT",
+      "count": 5,
+      "forms": 6,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 30,
+      "written": 30,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "content/dailyGuidance.js",
+        "key": "ELEMENT_HOURS"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Mentor context under ruling 16: sent to the model and never drawn. 30 units: three windows an element, a time and a line each.",
+      "proof": "content/dailyGuidance.js:142 ELEMENT_HOURS holds three windows for each of five elements, a time and a line each. getDailyGuidance returns them as bestHours (line 174) and consultantPayload.js:106 sends bestHours to the Mentor. No page draws them."
+    },
+    {
+      "id": "code.CodexScreen.ref",
+      "type": "text.template",
+      "name": "Codex entry: the line \"In your chart\"",
+      "axis": "CODEX_ENTRY",
+      "count": 8,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 7,
+      "written": 7,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/CodexScreen.jsx",
+        "key": "ENTRIES[].ref"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "SPECIAL_FAMILY": "A fixed list of entries that can grow, not a class of archetypes.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches.",
+      "proof": "CodexScreen.jsx:38, 50, 62, 76, 88, 100, 112 and 122: one function an entry builds the line from the chart. Seven sentences. The Void entry returns none (line 112)."
+    },
+    {
+      "id": "code.depthResolve.FAMILY_NOUN",
+      "type": "text.vocab",
+      "name": "What an element is to the reader, as a noun phrase (what you earn, what you think, your own strength, what you make, what you answer to)",
+      "axis": "FAMILY",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 5,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "FAMILY_NOUN"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "",
+      "proof": "depthResolve.js:61 FAMILY_NOUN has five entries, one a function. Lines 274 to 276 fill them into the slots {a_noun} and {b_noun} of the strongest line."
+    },
+    {
+      "id": "code.depthResolve.shareWords",
+      "type": "text.vocab",
+      "name": "A share of the chart in words (nearly half, more than half, two thirds, three quarters)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 4,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 4,
+      "written": 4,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "shareWords"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Four phrases chosen by a threshold. The base holds no axis for this set, so it is one variable in four forms.",
+      "proof": "depthResolve.js:208: four phrases by the share of the one or two leading elements (under 0.5, from 0.5, from 0.6, from 0.72). Fills the slot {share} of the strongest line."
+    },
+    {
+      "id": "code.depthResolve.WHEN",
+      "type": "text.vocab",
+      "name": "When the decades bring what protects a structure (this decade, your next decade, a later decade, ...)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 7,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 7,
+      "written": 7,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/reading/depthResolve.js",
+        "key": "WHEN"
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED",
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
+        "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
+      },
+      "notes": "Seven phrases. The base holds no axis for this set, so it is one variable in seven forms.",
+      "proof": "depthResolve.js:223 WHEN has seven phrases, by which of the decades now, next and later bring the protection. Line 270 fills one into the slot {when} of the rescue line."
     }
-  ]
+  ],
+  "axes_needed": []
 }

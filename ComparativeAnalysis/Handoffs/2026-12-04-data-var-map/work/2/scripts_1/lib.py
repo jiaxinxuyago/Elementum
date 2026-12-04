@@ -36,7 +36,7 @@ def N(id,type,name,axis,count,source,proof,forms=1,form_axis=None,alternates=1,u
 def var(id):
     return BASE.get(id) or NEED.get(id) or OTHERS.get(id)
 def F(name,type,vars,ords,frm='free',locked=None,singleton=False,sel=None,flags=None,note=''):
-    return dict(name=name,type=type,vars=vars,ords=ords if isinstance(ords,(list,tuple)) else [ords],frm=frm,locked=locked or [],singleton=singleton,sel=sel,flags=flags or [],note=note)
+    return dict(name=name,type=type,vars=vars,ords=list(ords) if isinstance(ords,(list,tuple)) else [ords],frm=frm,locked=locked or [],singleton=singleton,sel=sel,flags=flags or [],note=note)
 def P(id,signal,fields,fix_force=(),labels_extra=(),marks_names=None,note=None,kind=None,fixed_extra=None):
     PAGES[id]=dict(signal=signal,fields=fields,fix_force=set(fix_force),labels_extra=list(labels_extra),marks_names=marks_names or {},note=note,kind=kind,fixed_extra=fixed_extra or {})
     DONE.append(id)
@@ -97,7 +97,7 @@ def build():
             note=f['note']
             if fnotes: note=(note+' ' if note else '')+'Flags: '+'. '.join(fnotes)+'.'
             rec={'field':f['name'],'vars':vs,'type':f['type'],'from':f['frm']}
-            if f['locked']: rec['locked_for']=f['locked']
+            rec['locked_for']=f['locked']
             rec.update({'singleton':f['singleton'],'sel':sel,'flags':flags,'note':clean(note)})
             fields.append(rec)
             for i,o in enumerate(f['ords']):
@@ -114,6 +114,7 @@ def build():
                 vals=[d['marks_names'].get(o) or re.sub(r'\s+mark$','',r['field'].split(': ')[-1])]
             if r['kind']=='text' and o in d['marks_names']: vals=[d['marks_names'][o]]
             for vv in vals:
+                if isinstance(vv,str) and vv.startswith('data:image'): vv='ground plate (inline jpeg)'
                 if vv not in fixed[lst]: fixed[lst].append(vv)
             trace.append({'page':pid,'ord':o,'to':'fixed','list':lst})
         for l in d['labels_extra']:
@@ -125,6 +126,26 @@ def build():
         rec={'id':pid,'name':m['name'],'area':area,'kind':d['kind'] or m['kind'],'component':m['component'],'file':m['file'],'reach':m['reach'],'tiers':m['tiers'],'signal':d['signal'],'fields':fields,'fixed':fixed}
         if d['note']: rec['note']=clean(d['note'])
         pages.append(rec)
+    # the two Day Master readings: say on each page what the other reading also draws
+    grp={'A':[p for p in pages if p['id'].startswith('reading.daymaster.')],'B':[p for p in pages if p['id'].startswith('reading.dm.')]}
+    skip=('derived.reader_progress',)
+    def drawn(ps):
+        d={}
+        for p in ps:
+            for f in p['fields']:
+                for v in f['vars']:
+                    if v['var'] not in skip: d.setdefault(v['var'],[]).append(p['id'].split('.')[-1])
+        return d
+    dA,dB=drawn(grp['A']),drawn(grp['B'])
+    for key,other,oname,door,odoor in (('A',dB,'reading.dm','behind the name on the catalogue (DayMasterPage, MergedViews.jsx:108)','behind the seal in the wheel (RunSequence.jsx)'),('B',dA,'reading.daymaster','behind the seal in the wheel (RunSequence.jsx)','behind the name on the catalogue (DayMasterPage)')):
+        for p in grp[key]:
+            mine=[]
+            for f in p['fields']:
+                for v in f['vars']:
+                    if v['var'] in other and v['var'] not in skip and v['var'] not in [m[0] for m in mine]: mine.append((v['var'],sorted(set(other[v['var']]))))
+            t=f'Two Day Master readings are live at once. This page belongs to the one {door}. The other, {oname}.*, opens {odoor}. '
+            t+=('Overlap, the variables this page draws that the other reading also draws: '+'. '.join(f"{a} ({oname}.{', '.join(b)})" for a,b in mine)+'.') if mine else 'This page draws no variable that the other reading draws.'
+            p['note']=clean(t+(' '+p['note'] if p.get('note') else ''))
     json.dump({'pages':pages},open(OUT+'pages_1.json','w'),ensure_ascii=False,indent=2)
     json.dump({'trace':trace},open(OUT+'trace_1.json','w'),ensure_ascii=False,indent=1)
     json.dump({'variables':list(NEED.values())},open(OUT+'vars_needed_1.json','w'),ensure_ascii=False,indent=2)

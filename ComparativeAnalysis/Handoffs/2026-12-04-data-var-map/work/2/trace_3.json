@@ -1,0 +1,5721 @@
+{
+ "trace": [
+  {
+   "page": "almanac.day",
+   "ord": 8,
+   "to": "field",
+   "field": "Header: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 9,
+   "to": "field",
+   "field": "Header: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 13,
+   "to": "field",
+   "field": "Header: grow or release arrow on the dot",
+   "folded": false
+  },
+  {
+   "page": "almanac.day",
+   "ord": 4,
+   "to": "field",
+   "field": "Header: eyebrow (the date and the element of the day)",
+   "folded": false
+  },
+  {
+   "page": "almanac.day",
+   "ord": 5,
+   "to": "field",
+   "field": "Header: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 6,
+   "to": "field",
+   "field": "Header: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 7,
+   "to": "field",
+   "field": "Header: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 10,
+   "to": "field",
+   "field": "Header: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 11,
+   "to": "field",
+   "field": "Header: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 12,
+   "to": "field",
+   "field": "Header: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 16,
+   "to": "field",
+   "field": "Tile \"How it sits with you\": the lift in words",
+   "folded": false
+  },
+  {
+   "page": "almanac.day",
+   "ord": 18,
+   "to": "field",
+   "field": "Tile \"How it sits with you\": bead on the weighs to lifts thread",
+   "folded": false
+  },
+  {
+   "page": "almanac.day",
+   "ord": 20,
+   "to": "field",
+   "field": "Tile \"How it sits with you\": first sentence of the reading",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 21,
+   "to": "field",
+   "field": "Tile \"How it sits with you\": first sentence of the reading",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 24,
+   "to": "field",
+   "field": "Tile \"Your condition\": headline",
+   "folded": false
+  },
+  {
+   "page": "almanac.day",
+   "ord": 26,
+   "to": "field",
+   "field": "Tile \"Your condition\": level stroke of each measure",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 28,
+   "to": "field",
+   "field": "Tile \"Your condition\": level stroke of each measure",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 30,
+   "to": "field",
+   "field": "Tile \"Your condition\": bead on the Instinct to Intellect thread",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 33,
+   "to": "field",
+   "field": "Tile \"Your condition\": bead on the Instinct to Intellect thread",
+   "folded": true
+  },
+  {
+   "page": "almanac.day",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 14,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 17,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 25,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 27,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 29,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 31,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 32,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day",
+   "ord": 34,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 11,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 14,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.behind",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.cond.behind"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.cond.behind"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.cond.behind"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 19,
+   "to": "fixed",
+   "list": "icons",
+   "at": "almanac.day.cond.behind"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.cond.behind"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 11,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 12,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 13,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 14,
+   "to": "field",
+   "field": "Measure: icon",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 15,
+   "to": "field",
+   "field": "Measure: where it stands, in words",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 16,
+   "to": "field",
+   "field": "Measure: where it stands, in words",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 21,
+   "to": "field",
+   "field": "Measure: level stroke",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 7,
+   "to": "field",
+   "field": "Measure: bead on the Instinct to Intellect thread",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 9,
+   "to": "field",
+   "field": "Measure: its line (Drive)",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 23,
+   "to": "field",
+   "field": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 24,
+   "to": "field",
+   "field": "Measure: its line (Stamina, Intimacy, Instinct vs Intellect)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 6,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 22,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 25,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 26,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.measures",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Eyebrow: the date and the element of the day",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 8,
+   "to": "field",
+   "field": "Headline of the condition",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Panel: level stroke of each measure",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Panel: level stroke of each measure",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 14,
+   "to": "field",
+   "field": "Panel: bead on the Instinct to Intellect thread",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 17,
+   "to": "field",
+   "field": "Panel: bead on the Instinct to Intellect thread",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 11,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 13,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.open",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 6,
+   "to": "field",
+   "field": "Eyebrow: the sign of the day",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 9,
+   "to": "field",
+   "field": "Facts each measure was read from",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 10,
+   "to": "field",
+   "field": "Facts each measure was read from",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 13,
+   "to": "field",
+   "field": "Facts each measure was read from",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 8,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 12,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.1",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 8,
+   "to": "field",
+   "field": "Facts each measure was read from",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 7,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 10,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.cond.why.2",
+   "ord": 11,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 6,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 13,
+   "to": "field",
+   "field": "Codex door: the topic it names",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 31,
+   "to": "field",
+   "field": "Codex door: the topic it names",
+   "folded": true,
+   "at": "almanac.day.sits.behind"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 12,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.behind",
+   "ord": 17,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.sits.behind"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 28,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.sits.behind"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 29,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.sits.behind"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 30,
+   "to": "fixed",
+   "list": "icons",
+   "at": "almanac.day.sits.behind"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 32,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.sits.behind"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 6,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 7,
+   "to": "field",
+   "field": "Eyebrow: the date and the element of the day",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 9,
+   "to": "field",
+   "field": "Top two parts of life: name",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 10,
+   "to": "field",
+   "field": "Top two parts of life: icon",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 11,
+   "to": "field",
+   "field": "Top two parts of life: cue word",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 12,
+   "to": "field",
+   "field": "Top two parts of life: weight stroke",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 14,
+   "to": "field",
+   "field": "Top two parts of life: what the day favours",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 15,
+   "to": "field",
+   "field": "Top two parts of life: what the day favours",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 16,
+   "to": "field",
+   "field": "The other parts of life, named in a line",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 17,
+   "to": "field",
+   "field": "The other parts of life, named in a line",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 18,
+   "to": "field",
+   "field": "The other parts of life, named in a line",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 13,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.lands",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 7,
+   "to": "field",
+   "field": "Eyebrow: the date and the element of the day",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Weighs to lifts thread: where the bead sits",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 11,
+   "to": "field",
+   "field": "Weighs to lifts thread: where the bead sits",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Weighs to lifts thread: the lift in words",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 14,
+   "to": "field",
+   "field": "Painting strip: the Day Master meets the day's energy",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 17,
+   "to": "field",
+   "field": "Echo line (the month presses the same gate)",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 15,
+   "to": "field",
+   "field": "Day reading: what leads the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 16,
+   "to": "field",
+   "field": "Day reading: what leads the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 18,
+   "to": "field",
+   "field": "Day reading: what leads the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 19,
+   "to": "field",
+   "field": "Day reading: what leads the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 20,
+   "to": "field",
+   "field": "Void day line",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 24,
+   "to": "field",
+   "field": "Advice line",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 10,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 25,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 26,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.open",
+   "ord": 27,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 6,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 7,
+   "to": "field",
+   "field": "Eyebrow: the date and the element of the day",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 14,
+   "to": "field",
+   "field": "Week: element ink dot of each day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 15,
+   "to": "field",
+   "field": "Week: element ink dot of each day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 10,
+   "to": "field",
+   "field": "Week: sign of each day's lead",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 16,
+   "to": "field",
+   "field": "Week: sign of each day's lead",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 26,
+   "to": "field",
+   "field": "Days to plan around: date",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 11,
+   "to": "field",
+   "field": "Days to plan around: date",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 21,
+   "to": "field",
+   "field": "Days to plan around: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 27,
+   "to": "field",
+   "field": "Days to plan around: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 10,
+   "to": "field",
+   "field": "Days to plan around: element ink dot",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 12,
+   "to": "field",
+   "field": "Days to plan around: element ink dot",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 22,
+   "to": "field",
+   "field": "Days to plan around: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 23,
+   "to": "field",
+   "field": "Days to plan around: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 24,
+   "to": "field",
+   "field": "Days to plan around: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 25,
+   "to": "field",
+   "field": "Days to plan around: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 7,
+   "to": "field",
+   "field": "Days to plan around: headline of the day",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 8,
+   "to": "field",
+   "field": "Days to plan around: headline of the day",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 9,
+   "to": "field",
+   "field": "Days to plan around: headline of the day",
+   "folded": true,
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 34,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.week",
+   "ord": 35,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images",
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons",
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels",
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 14,
+   "to": "fixed",
+   "list": "icons",
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.days",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons",
+   "at": "almanac.day.sits.week"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 7,
+   "to": "field",
+   "field": "Loudness ripples",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 8,
+   "to": "field",
+   "field": "Loudness ripples",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 10,
+   "to": "field",
+   "field": "Energy rows: element ink dots",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 13,
+   "to": "field",
+   "field": "Energy rows: element ink dots",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 18,
+   "to": "field",
+   "field": "Energy rows: grow or release arrow on each dot",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 11,
+   "to": "field",
+   "field": "Energy rows: element names",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 12,
+   "to": "field",
+   "field": "Energy rows: element names",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 19,
+   "to": "field",
+   "field": "Energy rows: element names",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 14,
+   "to": "field",
+   "field": "Energy rows: function and what the reader does with it",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 15,
+   "to": "field",
+   "field": "Energy rows: function and what the reader does with it",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 16,
+   "to": "field",
+   "field": "Energy rows: function and what the reader does with it",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 17,
+   "to": "field",
+   "field": "Energy rows: function icon",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 20,
+   "to": "field",
+   "field": "Energy line of the day",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 21,
+   "to": "field",
+   "field": "Ground line (the energy under it)",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.energy",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 8,
+   "to": "field",
+   "field": "Five energies: share of each element (dot size and percent)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 12,
+   "to": "field",
+   "field": "Five energies: share of each element (dot size and percent)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 13,
+   "to": "field",
+   "field": "Five energies: grow or release arrow",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 10,
+   "to": "field",
+   "field": "Five energies: plus on what the day adds",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 9,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 11,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.five",
+   "ord": 17,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 7,
+   "to": "field",
+   "field": "How often this lead comes round",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 9,
+   "to": "field",
+   "field": "Landing map: the lines to the gates the day touches",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 13,
+   "to": "field",
+   "field": "Landing map: the lines to the gates the day touches",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 14,
+   "to": "field",
+   "field": "Landing map: sign on each line",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 15,
+   "to": "field",
+   "field": "Landing map: sign on each line",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 10,
+   "to": "field",
+   "field": "Landing map: ink dot of the day's branch element",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 11,
+   "to": "field",
+   "field": "Landing map: ink dot of the day's branch element",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 16,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 17,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 19,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 20,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 23,
+   "to": "field",
+   "field": "Landing map: the reader's age on the gate they live in",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 24,
+   "to": "field",
+   "field": "Landing map: the reader's age on the gate they live in",
+   "folded": true
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 25,
+   "to": "field",
+   "field": "Landing clause",
+   "folded": false
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 27,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.day.sits.work.land",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 4,
+   "to": "field",
+   "field": "Day tile: painting",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 5,
+   "to": "field",
+   "field": "Day tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 7,
+   "to": "field",
+   "field": "Day tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 6,
+   "to": "field",
+   "field": "Day tile: eyebrow (the date and the element of the day)",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 8,
+   "to": "field",
+   "field": "Day tile: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 9,
+   "to": "field",
+   "field": "Day tile: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 10,
+   "to": "field",
+   "field": "Day tile: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 11,
+   "to": "field",
+   "field": "Day tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 12,
+   "to": "field",
+   "field": "Day tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 13,
+   "to": "field",
+   "field": "Day tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 15,
+   "to": "field",
+   "field": "Month tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 16,
+   "to": "field",
+   "field": "Month tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 14,
+   "to": "field",
+   "field": "Month tile: painting",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 17,
+   "to": "field",
+   "field": "Month tile: eyebrow (the dates of the month)",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 19,
+   "to": "field",
+   "field": "Month tile: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 20,
+   "to": "field",
+   "field": "Month tile: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 21,
+   "to": "field",
+   "field": "Month tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 22,
+   "to": "field",
+   "field": "Month tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 23,
+   "to": "field",
+   "field": "Month tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 25,
+   "to": "field",
+   "field": "Year tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 26,
+   "to": "field",
+   "field": "Year tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 24,
+   "to": "field",
+   "field": "Year tile: painting",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 27,
+   "to": "field",
+   "field": "Year tile: eyebrow (the element of the year)",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 28,
+   "to": "field",
+   "field": "Year tile: headline",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 29,
+   "to": "field",
+   "field": "Year tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 30,
+   "to": "field",
+   "field": "Year tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 31,
+   "to": "field",
+   "field": "Year tile: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 32,
+   "to": "field",
+   "field": "Decade tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 35,
+   "to": "field",
+   "field": "Decade tile: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 33,
+   "to": "field",
+   "field": "Decade tile: the years of the decade",
+   "folded": false
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 36,
+   "to": "field",
+   "field": "Decade tile: year of the decade, in words and as beads",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 37,
+   "to": "field",
+   "field": "Decade tile: year of the decade, in words and as beads",
+   "folded": true
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 18,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.hub",
+   "ord": 34,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 7,
+   "to": "field",
+   "field": "Header: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 8,
+   "to": "field",
+   "field": "Header: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 9,
+   "to": "field",
+   "field": "Header: grow or release arrow on the dot",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 4,
+   "to": "field",
+   "field": "Header: eyebrow (the date and the element of the month)",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 5,
+   "to": "field",
+   "field": "Header: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 6,
+   "to": "field",
+   "field": "Header: headline",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 10,
+   "to": "field",
+   "field": "Header: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 11,
+   "to": "field",
+   "field": "Header: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 12,
+   "to": "field",
+   "field": "Header: three keywords",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 15,
+   "to": "field",
+   "field": "Tile \"How it sits with you\": the lift in words",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 17,
+   "to": "field",
+   "field": "Tile \"How it sits with you\": bead on the weighs to lifts thread",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 19,
+   "to": "field",
+   "field": "Tile \"How it sits with you\": first sentence of the reading",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 22,
+   "to": "field",
+   "field": "Tile \"Where it lands\": headline",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 23,
+   "to": "field",
+   "field": "Tile \"Where it lands\": name of each part of life",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 24,
+   "to": "field",
+   "field": "Tile \"Where it lands\": name of each part of life",
+   "folded": true
+  },
+  {
+   "page": "almanac.month",
+   "ord": 25,
+   "to": "field",
+   "field": "Tile \"Where it lands\": icon of each part of life",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 26,
+   "to": "field",
+   "field": "Tile \"Where it lands\": cue word",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 28,
+   "to": "field",
+   "field": "Tile \"Where it lands\": weight stroke",
+   "folded": false
+  },
+  {
+   "page": "almanac.month",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 13,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 16,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month",
+   "ord": 27,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 6,
+   "to": "field",
+   "field": "Part of life: name",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 7,
+   "to": "field",
+   "field": "Part of life: name",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 8,
+   "to": "field",
+   "field": "Part of life: icon",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 9,
+   "to": "field",
+   "field": "Part of life: cue word",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 10,
+   "to": "field",
+   "field": "Part of life: weight stroke",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 12,
+   "to": "field",
+   "field": "Part of life: what the month favours",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 13,
+   "to": "field",
+   "field": "Part of life: what the month favours",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 14,
+   "to": "field",
+   "field": "The other parts of life, named in a line",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 15,
+   "to": "field",
+   "field": "The other parts of life, named in a line",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 11,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 17,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.lands.domains",
+   "ord": 18,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Eyebrow: the date and the element of the month",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 8,
+   "to": "field",
+   "field": "Headline of where the month lands",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Six parts of life: name of each part of life",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 10,
+   "to": "field",
+   "field": "Six parts of life: name of each part of life",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 11,
+   "to": "field",
+   "field": "Six parts of life: icon of each part of life",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Six parts of life: cue word",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 13,
+   "to": "field",
+   "field": "Six parts of life: weight stroke",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 14,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 18,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.lands.open",
+   "ord": 19,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 6,
+   "to": "field",
+   "field": "Eyebrow: the date and the element of the month",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 15,
+   "to": "field",
+   "field": "Days to plan around this month: date",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 10,
+   "to": "field",
+   "field": "Days to plan around this month: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 16,
+   "to": "field",
+   "field": "Days to plan around this month: element ink dot",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 11,
+   "to": "field",
+   "field": "Days to plan around this month: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 12,
+   "to": "field",
+   "field": "Days to plan around this month: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 13,
+   "to": "field",
+   "field": "Days to plan around this month: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 14,
+   "to": "field",
+   "field": "Days to plan around this month: headline of the day",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 21,
+   "to": "field",
+   "field": "Codex door: the topic it names",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.behind",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Painting of the month",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 7,
+   "to": "field",
+   "field": "Eyebrow: the date and the element of the month",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Weighs to lifts thread: where the bead sits",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 11,
+   "to": "field",
+   "field": "Weighs to lifts thread: where the bead sits",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Weighs to lifts thread: the lift in words",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 14,
+   "to": "field",
+   "field": "Month reading: what leads the month",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 15,
+   "to": "field",
+   "field": "Month reading: what leads the month",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 18,
+   "to": "field",
+   "field": "Advice line",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 10,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 17,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.open",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 7,
+   "to": "field",
+   "field": "Loudness ripples",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 8,
+   "to": "field",
+   "field": "Loudness ripples",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 11,
+   "to": "field",
+   "field": "Energy rows: element ink dots",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 12,
+   "to": "field",
+   "field": "Energy rows: element ink dots",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 18,
+   "to": "field",
+   "field": "Energy rows: grow or release arrow on each dot",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 10,
+   "to": "field",
+   "field": "Energy rows: element names",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 17,
+   "to": "field",
+   "field": "Energy rows: element names",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 13,
+   "to": "field",
+   "field": "Energy rows: function and what the reader does with it",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 14,
+   "to": "field",
+   "field": "Energy rows: function and what the reader does with it",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 15,
+   "to": "field",
+   "field": "Energy rows: function and what the reader does with it",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 16,
+   "to": "field",
+   "field": "Energy rows: function icon",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 19,
+   "to": "field",
+   "field": "Energy line of the month",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 20,
+   "to": "field",
+   "field": "Ground line (the energy under it)",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.energy",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 7,
+   "to": "field",
+   "field": "Five energies: share of each element (dot size and percent)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 11,
+   "to": "field",
+   "field": "Five energies: share of each element (dot size and percent)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 13,
+   "to": "field",
+   "field": "Five energies: grow or release arrow",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 9,
+   "to": "field",
+   "field": "Five energies: plus on what the month adds",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 16,
+   "to": "field",
+   "field": "Birth season slots: the elements the season asks for",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 17,
+   "to": "field",
+   "field": "Birth season slots: the elements the season asks for",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 18,
+   "to": "field",
+   "field": "Birth season slots: the elements the season asks for",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 15,
+   "to": "field",
+   "field": "Birth season line",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 8,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 10,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.five",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 7,
+   "to": "field",
+   "field": "How often this lead comes round",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 9,
+   "to": "field",
+   "field": "Landing map: the lines to the gates the month touches",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 13,
+   "to": "field",
+   "field": "Landing map: the lines to the gates the month touches",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 14,
+   "to": "field",
+   "field": "Landing map: sign on each line",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 15,
+   "to": "field",
+   "field": "Landing map: sign on each line",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 10,
+   "to": "field",
+   "field": "Landing map: ink dot of the month's branch element",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 11,
+   "to": "field",
+   "field": "Landing map: ink dot of the month's branch element",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 16,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 17,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 19,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 20,
+   "to": "field",
+   "field": "Landing map: ink dot of each gate",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 23,
+   "to": "field",
+   "field": "Landing map: the reader's age on the gate they live in",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 24,
+   "to": "field",
+   "field": "Landing map: the reader's age on the gate they live in",
+   "folded": true
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 25,
+   "to": "field",
+   "field": "Landing clause",
+   "folded": false
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 27,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "almanac.month.sits.work.land",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 2,
+   "to": "field",
+   "field": "Painting: the element of their Day Master",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 10,
+   "to": "field",
+   "field": "Your seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 12,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 14,
+   "to": "field",
+   "field": "Your seat: sign in words",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 7,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 8,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 11,
+   "to": "field",
+   "field": "Their seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 13,
+   "to": "field",
+   "field": "Their seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 15,
+   "to": "field",
+   "field": "Their seat: birth date",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 16,
+   "to": "field",
+   "field": "Their seat: birth hour",
+   "folded": false
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 18,
+   "to": "field",
+   "field": "Question and help line: their name set in",
+   "folded": true
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 19,
+   "to": "field",
+   "field": "Question and help line: their name set in",
+   "folded": true
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 4,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 5,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 9,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.current",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 10,
+   "to": "field",
+   "field": "Your seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 11,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 13,
+   "to": "field",
+   "field": "Your seat: sign in words",
+   "folded": false
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 7,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 8,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 16,
+   "to": "field",
+   "field": "Question: their name set in",
+   "folded": true
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 17,
+   "to": "field",
+   "field": "Question: their name set in",
+   "folded": true
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 22,
+   "to": "field",
+   "field": "Date wheels: the day, month and year picked",
+   "folded": false
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 4,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 5,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 9,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.date",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 2,
+   "to": "field",
+   "field": "Painting: the element of their Day Master",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 10,
+   "to": "field",
+   "field": "Your seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 12,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 14,
+   "to": "field",
+   "field": "Your seat: sign in words",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 7,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 8,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 11,
+   "to": "field",
+   "field": "Their seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 13,
+   "to": "field",
+   "field": "Their seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 15,
+   "to": "field",
+   "field": "Their seat: birth date",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 16,
+   "to": "field",
+   "field": "Their seat: birth hour",
+   "folded": false
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 18,
+   "to": "field",
+   "field": "Question and help line: their name set in",
+   "folded": true
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 19,
+   "to": "field",
+   "field": "Question and help line: their name set in",
+   "folded": true
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 20,
+   "to": "field",
+   "field": "Question and help line: their name set in",
+   "folded": true
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 4,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 5,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 9,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.gender",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 2,
+   "to": "field",
+   "field": "Painting: the element of their Day Master",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 10,
+   "to": "field",
+   "field": "Your seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 12,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 14,
+   "to": "field",
+   "field": "Your seat: sign in words",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 7,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 8,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 11,
+   "to": "field",
+   "field": "Their seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 13,
+   "to": "field",
+   "field": "Their seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 15,
+   "to": "field",
+   "field": "Their seat: birth date",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 16,
+   "to": "field",
+   "field": "Their seat: birth hour",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 18,
+   "to": "field",
+   "field": "Question: their name set in",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 19,
+   "to": "field",
+   "field": "Hour wheel: the hour picked",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 4,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 5,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 9,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 24,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.hour",
+   "ord": 26,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 2,
+   "to": "field",
+   "field": "Painting: the element of their Day Master",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 9,
+   "to": "field",
+   "field": "Your seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 11,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 13,
+   "to": "field",
+   "field": "Your seat: sign in words",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 7,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 10,
+   "to": "field",
+   "field": "Their seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 12,
+   "to": "field",
+   "field": "Their seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 14,
+   "to": "field",
+   "field": "Their seat: birth date",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 15,
+   "to": "field",
+   "field": "Their seat: birth hour",
+   "folded": false
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 4,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 5,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 8,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.hourwindow",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.leave",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.leave",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.leave",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.leave",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 10,
+   "to": "field",
+   "field": "Your seat: Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 11,
+   "to": "field",
+   "field": "Your seat: archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 13,
+   "to": "field",
+   "field": "Your seat: sign in words",
+   "folded": false
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 7,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 8,
+   "to": "field",
+   "field": "Their seat: name",
+   "folded": true
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 19,
+   "to": "field",
+   "field": "Name field: what the reader typed",
+   "folded": false
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 4,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 5,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 9,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.add.name",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.door",
+   "ord": 5,
+   "to": "field",
+   "field": "Door headline",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 7,
+   "to": "field",
+   "field": "Door headline",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 8,
+   "to": "field",
+   "field": "Person tile: their Day Master seal",
+   "folded": false
+  },
+  {
+   "page": "compat.door",
+   "ord": 9,
+   "to": "field",
+   "field": "Person tile: eyebrow (their name, their sign, their seat in the circle)",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 10,
+   "to": "field",
+   "field": "Person tile: eyebrow (their name, their sign, their seat in the circle)",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 11,
+   "to": "field",
+   "field": "Person tile: eyebrow (their name, their sign, their seat in the circle)",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 14,
+   "to": "field",
+   "field": "Person tile: their archetype name",
+   "folded": false
+  },
+  {
+   "page": "compat.door",
+   "ord": 18,
+   "to": "field",
+   "field": "Person tile: the name of the bond",
+   "folded": false
+  },
+  {
+   "page": "compat.door",
+   "ord": 12,
+   "to": "field",
+   "field": "Person tile: the pair's number in the ring",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 13,
+   "to": "field",
+   "field": "Person tile: the pair's number in the ring",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 15,
+   "to": "field",
+   "field": "Person tile: the pair's number in the ring",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 26,
+   "to": "field",
+   "field": "Add tile: who the reader's chart looks for",
+   "folded": false
+  },
+  {
+   "page": "compat.door",
+   "ord": 29,
+   "to": "field",
+   "field": "Circle seats: the Day Master seals",
+   "folded": false
+  },
+  {
+   "page": "compat.door",
+   "ord": 30,
+   "to": "field",
+   "field": "Circle seats: the archetype names",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 31,
+   "to": "field",
+   "field": "Circle seats: the archetype names",
+   "folded": true
+  },
+  {
+   "page": "compat.door",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.door",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.door",
+   "ord": 3,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.door",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.door",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.door",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.door",
+   "ord": 25,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 28,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 32,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 34,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.door",
+   "ord": 35,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: the name of the bond",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Painting of the pair",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 7,
+   "to": "field",
+   "field": "Eyebrow: the two of you and the two elements",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 8,
+   "to": "field",
+   "field": "Name of the bond",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Headline of the bond",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 10,
+   "to": "field",
+   "field": "Headline of the bond",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 14,
+   "to": "field",
+   "field": "Tie mark: how the two Day Masters stand",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 11,
+   "to": "field",
+   "field": "Tie mark: the two Day Master seals",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 12,
+   "to": "field",
+   "field": "Tie mark: the two Day Master seals",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 13,
+   "to": "field",
+   "field": "Tie mark: the two Day Master seals",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 17,
+   "to": "field",
+   "field": "Tie mark: caption (the sign and the sentence)",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 18,
+   "to": "field",
+   "field": "Tie mark: caption (the sign and the sentence)",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 19,
+   "to": "field",
+   "field": "Tie mark: caption (the sign and the sentence)",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.open",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: the name of the bond",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 8,
+   "to": "field",
+   "field": "Teaser of the pair (Free)",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 7,
+   "to": "field",
+   "field": "The reading of the pair",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 9,
+   "to": "field",
+   "field": "The reading of the pair",
+   "folded": true
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 13,
+   "to": "field",
+   "field": "Painting of the pair, at the foot",
+   "folded": false
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 12,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 18,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.fit.reading",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: the name of the bond",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 12,
+   "to": "field",
+   "field": "Painting of the pair, at the foot",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 11,
+   "to": "field",
+   "field": "Eyebrow of the facts: the two Day Master stems",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 16,
+   "to": "field",
+   "field": "Facts each measure was read from",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 17,
+   "to": "field",
+   "field": "Facts each measure was read from",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 9,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 13,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 19,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.behind",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: the name of the bond",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 7,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 10,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 11,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 12,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 8,
+   "to": "field",
+   "field": "Measure: icon",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 13,
+   "to": "field",
+   "field": "Measure: icon",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 9,
+   "to": "field",
+   "field": "Measure: where the two stand, in words",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 14,
+   "to": "field",
+   "field": "Measure: where the two stand, in words",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 17,
+   "to": "field",
+   "field": "Measure: level stroke",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 16,
+   "to": "field",
+   "field": "Measure: bead on the thread between You and Them",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 20,
+   "to": "field",
+   "field": "Measure: its line",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 15,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 18,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 19,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.measure",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: the name of the bond",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 6,
+   "to": "field",
+   "field": "Eyebrow: the two of you and the two elements",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 8,
+   "to": "field",
+   "field": "Headline of the measures",
+   "folded": false
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Panel: level stroke of each of the five measures",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 13,
+   "to": "field",
+   "field": "Panel: level stroke of each of the five measures",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 15,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 17,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 18,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 19,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 20,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 21,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 22,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 23,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 24,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 25,
+   "to": "field",
+   "field": "Panel: bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 12,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 14,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.meas.open",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 5,
+   "to": "field",
+   "field": "You: Day Master seal",
+   "folded": false,
+   "also": [
+    "Them: Day Master seal"
+   ]
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 10,
+   "to": "field",
+   "field": "You: archetype name",
+   "folded": false,
+   "also": [
+    "Them: archetype name"
+   ]
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 11,
+   "to": "field",
+   "field": "You: sign in words",
+   "folded": false,
+   "also": [
+    "Them: sign in words"
+   ]
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 6,
+   "to": "field",
+   "field": "The pair's number in the ring",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 7,
+   "to": "field",
+   "field": "The pair's number in the ring",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 8,
+   "to": "field",
+   "field": "The pair's number in the ring",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 4,
+   "to": "field",
+   "field": "Them: name",
+   "folded": false
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 12,
+   "to": "field",
+   "field": "Bond: the two elements",
+   "folded": false
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 13,
+   "to": "field",
+   "field": "Bond: name",
+   "folded": false
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 14,
+   "to": "field",
+   "field": "Tile \"How you two fit\": painting of the pair",
+   "folded": false
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 17,
+   "to": "field",
+   "field": "Tile \"How you two fit\": headline of the bond",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 18,
+   "to": "field",
+   "field": "Tile \"How you two fit\": headline of the bond",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 22,
+   "to": "field",
+   "field": "Tile \"How you two fit\": tie mark: how the two Day Masters stand",
+   "folded": false
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 19,
+   "to": "field",
+   "field": "Tile \"How you two fit\": tie mark: the two Day Master seals",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 20,
+   "to": "field",
+   "field": "Tile \"How you two fit\": tie mark: the two Day Master seals",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 21,
+   "to": "field",
+   "field": "Tile \"How you two fit\": tie mark: the two Day Master seals",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 23,
+   "to": "field",
+   "field": "Tile \"How you two fit\": tie mark: caption (the sign and the sentence)",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 24,
+   "to": "field",
+   "field": "Tile \"How you two fit\": tie mark: caption (the sign and the sentence)",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 25,
+   "to": "field",
+   "field": "Tile \"How you two fit\": tie mark: caption (the sign and the sentence)",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 28,
+   "to": "field",
+   "field": "Tile \"How you two measure\": headline",
+   "folded": false
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 32,
+   "to": "field",
+   "field": "Tile \"How you two measure\": level stroke of each of the five measures",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 33,
+   "to": "field",
+   "field": "Tile \"How you two measure\": level stroke of each of the five measures",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 35,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 36,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 38,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 39,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 40,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 41,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 42,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 43,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 44,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 45,
+   "to": "field",
+   "field": "Tile \"How you two measure\": bead on each of the two threads",
+   "folded": true
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 26,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 30,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 31,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 34,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "compat.reveal",
+   "ord": 37,
+   "to": "fixed",
+   "list": "labels"
+  }
+ ]
+}

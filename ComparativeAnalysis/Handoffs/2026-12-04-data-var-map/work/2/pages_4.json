@@ -1,0 +1,4105 @@
+{
+  "pages": [
+    {
+      "id": "almanac.year",
+      "name": "The Almanac, year: the year switch and the three tiles",
+      "area": "almanac",
+      "kind": "catalogue",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'). The switch shows the year before and the year after",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `div.yc-tile` and no `.alp-host` (page state null in AlmanacYearB2.jsx).",
+      "fields": [
+        {
+          "field": "Year switch: year names",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-frame > main.al.yc > div.yr-switch > b~17/600",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "×3 tabs: the year before, this year, the year after. Each prints the element and the animal of that year (AlmanacYearB2.jsx:91, YearSwitch in AlmanacViews.jsx:506). Free sees the two outer tabs locked. A paid tier sees the year after from 1 July. Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Energy tile: scroll strip",
+          "vars": [
+            {
+              "var": "image.scroll_strip",
+              "axis": "STEM_ELEMENT",
+              "count": 50
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-frame > main.al.yc > div.yc-tile.yc-tile-energy > div.sec-art.strip.yc-strip",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "stripArt(Day Master stem, the element of the year): AlmanacYearB2.jsx:107 and :167. The Day Master beside the energy of the year. Flags: NEW_AXIS: STEM_ELEMENT: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Energy tile: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "main.al.yc > div.yc-tile.yc-tile-energy > span.yc-tbody > b.yc-tyear",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Energy tile: ink dot of the year element",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "the element mark drawn over the dot"
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-tile.yc-tile-energy > span.yc-tbody > span.yc-tfn > span.al-dot.al-inkdot",
+          "flags": [],
+          "note": "Dot, AlmanacViews.jsx:65: the ink dot of the element with its mark on it."
+        },
+        {
+          "field": "Energy tile: function line",
+          "vars": [
+            {
+              "var": "code.AlmanacYearB2.function_line",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-tile.yc-tile-energy > span.yc-tbody > span.yc-tfn > span.yc-thead",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "`{element} is your {function}`. The Almanac reads the names from STEM_ELEM (engine/calculator.js:30) and FN_OF_FAMILY (engine/almanac/index.js:37), the same five and five as the Reading tab. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Energy tile: three keywords",
+          "vars": [
+            {
+              "var": "FUNCTION_METRICS.bars",
+              "axis": "FUNCTION_MEASURE",
+              "count": 15,
+              "when": "the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch"
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "the third word: the function of the year stem"
+            },
+            {
+              "var": "metric.period_keywords.words",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "the rule that picks the words"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-tile.yc-tile-energy > span.yc-tbody > div.al-words > span~15/500",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "Two or three words. periodKeywords (engine/functionMetrics.js:87) takes the bar names of two gods and the name of the function. Read from AlmanacViews.jsx:306 Words. Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Energy tile: lift bead",
+          "vars": [
+            {
+              "var": "metric.lift.step",
+              "axis": "PERIOD",
+              "count": 3
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-tile.yc-tile-energy > span.yc-tbody > span.yc-tmark > div.al-lift",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "liftOf (engine/almanac/index.js) gives one of five steps for the year. Meter, AlmanacViews.jsx:81. The bead stands at one of five places on the thread. Flags: NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class."
+        },
+        {
+          "field": "Energy tile: lift word",
+          "vars": [
+            {
+              "var": "code.almanacResolve.LIFT_WORD",
+              "axis": "LIFT",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "span.yc-tmark > div.al-lift > div.al-meterl > b~14/700",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "note": "Flags: NEW_AXIS: LIFT: No folder in the station and no name in REA_01. SPECIAL_FAMILY: LIFT: A computed outcome of a period read against the chart. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+        },
+        {
+          "field": "Zodiac tile: painting of the year",
+          "vars": [
+            {
+              "var": "image.year_sign",
+              "axis": "JIAZI",
+              "count": 60,
+              "when": "when the year sign is painted"
+            },
+            {
+              "var": "image.year_element",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "until then: the painting of the element of the year"
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "main.al.yc > div.yc-tile.yc-tile-zodiac > span.yc-thumb > div.sec-art.band",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "YearArt, AlmanacViews.jsx:301: sectionArt yearsign `{element}_{animal}`, else sectionArt year `{element}`. Planned: one painting a year sign (ASR-3 A). Of the three years the switch shows, the Fire Horse is painted. The Fire Goat is due before 4 February 2027. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Zodiac tile: the animal of the year",
+          "vars": [
+            {
+              "var": "code.yearSign.YEAR_ANIMAL",
+              "axis": "ANIMAL",
+              "count": 12
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "main.al.yc > div.yc-tile.yc-tile-zodiac > span.yc-tbody > span.yc-ey",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Eyebrow `The zodiac · the {Animal}` (AlmanacYearB2.jsx:179). The animal is the year, never the reader. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar sign of the year, not of the chart."
+        },
+        {
+          "field": "Zodiac tile: headline",
+          "vars": [
+            {
+              "var": "tpl_year · title.animal",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "main.al.yc > div.yc-tile.yc-tile-zodiac > span.yc-tbody > span.yc-thead.lg",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`title.animal.<year sign>` (yearResolve.js:44). Where the unit is missing the tile prints `The {Animal}`. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Zodiac tile: dates of the year",
+          "vars": [
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "main.al.yc > div.yc-tile.yc-tile-zodiac > span.yc-tbody > span.yc-tsub",
+          "flags": [],
+          "note": "From 立春 to the day before the next: periodOf year."
+        },
+        {
+          "field": "Measures tile: part of life name",
+          "vars": [
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-tile.yc-tile-measures > div.yc-bars > div.yc-bar.d-{state} > span.yc-barlab",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "×6 rows: Career, Wealth, Love, Family, Health, Mind (SIX, AlmanacYearB2.jsx:45), heaviest first. Growth and Social are off the tile (YC2). Flags: NEW_AXIS: No folder in the station and no name in REA_01. AXIS_CHANGED: The contract file gives lifeDomain 4 and the Self-Report has its own 5. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+        },
+        {
+          "field": "Measures tile: part of life mark",
+          "vars": [
+            {
+              "var": "icon.dom",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-bars > div.yc-bar.d-{state} > span.yc-barlab > svg",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "×6 rows. DOMI, AlmanacViews.jsx:40. Flags: NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5."
+        },
+        {
+          "field": "Measures tile: weight stroke",
+          "vars": [
+            {
+              "var": "metric.parts_of_life.level",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-bars > div.yc-bar.d-{state} > span.ink-level > svg",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "×6 rows. BrushLevel level 0 to 3, toned by the direction (readPeriod().domains). A part that is not lit draws the pale wash. Flags: NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5."
+        },
+        {
+          "field": "Measures tile: state word",
+          "vars": [
+            {
+              "var": "code.AlmanacViews.CUE",
+              "axis": "DOMAIN_STATE",
+              "count": 4
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-tile.yc-tile-measures > div.yc-bars > div.yc-bar.d-{state} > em~9/400/uc",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "×6 rows. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: Computed from a period against the chart."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Almanac · Year",
+          "The year after",
+          "The year before",
+          "This year",
+          "Seeker",
+          "from 1 July",
+          "The year’s energy",
+          "That year’s energy",
+          "weighs",
+          "lifts",
+          "The measures",
+          "Where the year lands in your life",
+          "Where that year landed in your life",
+          "The zodiac · the {Animal}",
+          "{Year name}. Read how the year works on you"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-lock",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Lift thread (wash)",
+          "Weight stroke (container)"
+        ]
+      },
+      "note": "A catalogue with no persistent chart data of the reader: every field is read for the picked year, so none is a singleton. The switch offers three years. A year with no written reading falls back to the older layout (ruling 24, obsolete_pages_4.json)."
+    },
+    {
+      "id": "almanac.year.energy.close",
+      "name": "The Almanac, year, the year's energy: close",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the first tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The energy\". The part guide reads The close, or the page holds `p.yc-close` or `button.yc-codex`.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Closing line",
+          "vars": [
+            {
+              "var": "tpl_year · closing",
+              "axis": "POLE",
+              "count": 3,
+              "per": "JIAZI",
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.closing",
+              "axis": "POLE",
+              "count": 3,
+              "per": "JIAZI",
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-lead.yc-close",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `closing.<year sign>.<grow, release or even>` (yearResolve.js:78): what the reader does with the element of the year. Flags: NEW_AXIS: POLE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Next row: headline of the zodiac reading",
+          "vars": [
+            {
+              "var": "tpl_year · title.animal",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-end > button.alp-nextrow > span.t > b~18/600",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "The row under the last page that opens the next reading. Free and Seeker see it on this page. Advisor reads the two signs first. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The energy",
+          "The close",
+          "portrait",
+          "reactions",
+          "close",
+          "two signs",
+          "Part {k} of {n}",
+          "The terms, in the Codex",
+          "典",
+          "Decades and years",
+          "Next · The zodiac",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      }
+    },
+    {
+      "id": "almanac.year.energy.open",
+      "name": "The Almanac, year, the year's energy: open",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the first tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The energy\". The visible page holds `div.yc-openrow`.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Scroll strip",
+          "vars": [
+            {
+              "var": "image.scroll_strip",
+              "axis": "STEM_ELEMENT",
+              "count": 50
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-openrow > img.paper-strip",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "The Day Master beside the element of the year. Flags: NEW_AXIS: STEM_ELEMENT: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Dates of the year",
+          "vars": [
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-openrow > span.paper-ey",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Headline: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-openrow > h1.paper-h",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Ink dot of the year element",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "the element mark drawn over the dot"
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-sec > div.yc-openrow > span.yc-pfn > span.al-dot.al-inkdot",
+          "flags": [],
+          "note": "Dot, AlmanacViews.jsx:65: the ink dot of the element with its mark on it."
+        },
+        {
+          "field": "Function line",
+          "vars": [
+            {
+              "var": "code.AlmanacYearB2.function_line",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-openrow > span.yc-pfn",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces."
+        },
+        {
+          "field": "Three keywords",
+          "vars": [
+            {
+              "var": "FUNCTION_METRICS.bars",
+              "axis": "FUNCTION_MEASURE",
+              "count": 15,
+              "when": "the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch"
+            },
+            {
+              "var": "code.k2.K2_FUNCTIONS",
+              "axis": "FAMILY",
+              "count": 5,
+              "when": "the third word: the function of the year stem"
+            },
+            {
+              "var": "metric.period_keywords.words",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "the rule that picks the words"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-sec > div.yc-openrow > div.al-words > span~15/500",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "Two or three words. periodKeywords (engine/functionMetrics.js:87) takes the bar names of two gods and the name of the function. Read from AlmanacViews.jsx:306 Words. Flags: NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Contents: section titles under each part",
+          "vars": [
+            {
+              "var": "tpl_year · title.mantra",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · title.feel",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · title.makeup",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · lived.title.mantra",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            },
+            {
+              "var": "tpl_year · lived.title.feel",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            },
+            {
+              "var": "tpl_year · title.react",
+              "axis": "YEAR_REACTION_FAMILY",
+              "count": 22,
+              "when": "Seeker and up"
+            },
+            {
+              "var": "tpl_year · lived.title.react",
+              "axis": "YEAR_REACTION_FAMILY",
+              "count": 22,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            },
+            {
+              "var": "tpl_year · worldname",
+              "axis": "WORLD_YEAR",
+              "count": 9,
+              "when": "Advisor"
+            },
+            {
+              "var": "tpl_year · lived.worldname",
+              "axis": "WORLD_YEAR",
+              "count": 9,
+              "when": "Advisor, the year before"
+            },
+            {
+              "var": "tpl_year · hexname",
+              "axis": "HEXAGRAM",
+              "count": 64,
+              "when": "a reader with a birth hour"
+            },
+            {
+              "var": "tpl_year · title.hex",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "Advisor with no birth hour"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "ol.alp-toc > button.alp-tocrow > span.t > small~13/400",
+          "flags": [
+            "AXIS_CHANGED",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "×4 rows. Each row joins the titles of its sections with a middle dot (PagedReading, AlmanacDayB1.jsx:139). The part names are fixed labels. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NEW_AXIS: YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. SPECIAL_FAMILY: YEAR_REACTION_FAMILY: Computed from the year against the chart. NEW_AXIS: WORLD_YEAR: No folder in the station and no name in REA_01. SPECIAL_FAMILY: WORLD_YEAR: A calendar class that grows: one entry a year, nine entered. NEW_AXIS: HEXAGRAM: No folder in the station and no name in REA_01. SPECIAL_FAMILY: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The energy",
+          "The reactions",
+          "The two signs",
+          "The sign of that year",
+          "The portrait",
+          "The close",
+          "1",
+          "2",
+          "3",
+          "4",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-chev-r",
+          "jny-ico-lock",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      },
+      "note": "The contents page of the reading. Seeker and Advisor on the year before read the past tense units (prefix lived.)."
+    },
+    {
+      "id": "almanac.year.energy.portrait",
+      "name": "The Almanac, year, the year's energy: portrait",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the first tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The energy\". The part guide reads The portrait, or the page holds `div.yc-mantra` or the feel and makeup headings.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Section heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.mantra",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · title.feel",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · title.makeup",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · lived.title.mantra",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            },
+            {
+              "var": "tpl_year · lived.title.feel",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Three sections: the line to keep, how the year feels, what you are made of. The makeup title has no past form. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Line to keep",
+          "vars": [
+            {
+              "var": "tpl_year · mantra",
+              "axis": "FAMILY_ENERGY_STATE",
+              "count": 17,
+              "per": "JIAZI",
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.mantra",
+              "axis": "FAMILY_ENERGY_STATE",
+              "count": 17,
+              "per": "JIAZI",
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-mantra > p.paper-lead",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `mantra.<year sign>.<function>.<state>` (yearResolve.js:78): the function the year element is to the reader, by its state in the chart. Flags: NEW_AXIS: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
+        },
+        {
+          "field": "Lift bead",
+          "vars": [
+            {
+              "var": "metric.lift.step",
+              "axis": "PERIOD",
+              "count": 3
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > div.al-lift",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "liftOf (engine/almanac/index.js) gives one of five steps for the year. Meter, AlmanacViews.jsx:81. Flags: NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class."
+        },
+        {
+          "field": "Lift word",
+          "vars": [
+            {
+              "var": "code.almanacResolve.LIFT_WORD",
+              "axis": "LIFT",
+              "count": 5
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-sec > div.al-lift > div.al-meterl > b~14/700",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "note": "Flags: NEW_AXIS: LIFT: No folder in the station and no name in REA_01. SPECIAL_FAMILY: LIFT: A computed outcome of a period read against the chart. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+        },
+        {
+          "field": "How the year feels: paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · feel",
+              "axis": "FAMILY_ENERGY_STATE",
+              "count": 17,
+              "per": "JIAZI",
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.feel",
+              "axis": "FAMILY_ENERGY_STATE",
+              "count": 17,
+              "per": "JIAZI",
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `feel.<year sign>.<function>.<state>` (yearResolve.js:43). Flags: NEW_AXIS: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE)."
+        },
+        {
+          "field": "What you are made of: paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · makeup",
+              "axis": "FAMILY_ENERGY_STATE",
+              "count": 17,
+              "per": "JIAZI",
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.makeup",
+              "axis": "FAMILY_ENERGY_STATE",
+              "count": 17,
+              "per": "JIAZI",
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "the slots {dm} and {top}"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "NOT_IN_STATION"
+          ],
+          "note": "Key `makeup.<year sign>.<function>.<state>` (yearResolve.js:40). Slots filled in lower case: {dm} the Day Master element, {top} the largest other energy that is not the year element (line 38). Flags: NEW_AXIS: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The energy",
+          "The portrait",
+          "portrait",
+          "reactions",
+          "close",
+          "two signs",
+          "Part {k} of {n}",
+          "weighs",
+          "lifts",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots",
+          "Lift thread (wash)"
+        ]
+      },
+      "note": "Free reads all three sections."
+    },
+    {
+      "id": "almanac.year.energy.reactions",
+      "name": "The Almanac, year, the year's energy: reactions",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the first tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The energy\". The part guide reads The reactions, or the page holds a reaction heading or the reactions lock.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Reaction heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.react",
+              "axis": "YEAR_REACTION_FAMILY",
+              "count": 22,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.title.react",
+              "axis": "YEAR_REACTION_FAMILY",
+              "count": 22,
+              "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `title.react.<reaction>.<function of the year god>` (yearResolve.js:51). At most four reactions a year, one to a page. Flags: NEW_AXIS: YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. SPECIAL_FAMILY: YEAR_REACTION_FAMILY: Computed from the year against the chart."
+        },
+        {
+          "field": "Reaction heading: classical name",
+          "vars": [
+            {
+              "var": "code.yearReactions.REACTION_ID",
+              "axis": "YEAR_REACTION",
+              "count": 14
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2 > span.yc-mark",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Shown small and never explained. The year that feeds a full energy prints none. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: Computed from the year's stem against the chart."
+        },
+        {
+          "field": "Reaction paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · react",
+              "axis": "YEAR_REACTION_FAMILY_STRENGTH",
+              "count": 42,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.react",
+              "axis": "YEAR_REACTION_FAMILY_STRENGTH",
+              "count": 42,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `react.<reaction>.<function>.<strong or weak>` (yearResolve.js:50 and 51). Flags: NEW_AXIS: YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. SPECIAL_FAMILY: YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart."
+        },
+        {
+          "field": "Lock line: the whole year opens with Advisor",
+          "vars": [
+            {
+              "var": "code.AlmanacYearB2.lock_whole_year",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.template",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-lock > p.paper-p",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Shown to a Seeker on the year after only, which Seeker reads as a portrait. Advisor never sees it. Free sees a fixed line in the same slot. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The energy",
+          "The reactions",
+          "portrait",
+          "reactions",
+          "close",
+          "two signs",
+          "Part {k} of {n}",
+          "Open with Seeker",
+          "Open with Advisor",
+          "Tap to go on",
+          "What this year sets off in you opens with Seeker."
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-lock",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      },
+      "note": "Free sees a lock heading, one line and one button here."
+    },
+    {
+      "id": "almanac.year.energy.signs",
+      "name": "The Almanac, year, the year's energy: signs",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the first tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The energy\". The part guide reads The two signs or The sign of that year, or the page holds `div.yr-signrow`.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Sign box: hexagram figure",
+          "vars": [
+            {
+              "var": "metric.year_sign.figure",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.paper-data.yr-signrow > span.yr-hex",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "signBox, AlmanacYearB2.jsx:142. Six lines drawn top first, the reader’s own line marked. The reader’s figure comes from yearHexagram (engine/almanac/heluo.js) and needs the birth hour. The world figure is entered by hand for 2024 to 2032 (yearReactions.js:94). Free and Seeker see the reader’s own figure and name, with the reading locked. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Sign box: caption",
+          "vars": [
+            {
+              "var": "tpl_year · title.hex",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "the reader’s own sign"
+            },
+            {
+              "var": "tpl_year · title.world",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "the world’s sign, its part named sign, Advisor"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.paper-data.yr-signrow > small~10/400/uc",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Sign box: sign name",
+          "vars": [
+            {
+              "var": "tpl_year · hexname",
+              "axis": "HEXAGRAM",
+              "count": 64,
+              "when": "the reader’s own sign"
+            },
+            {
+              "var": "tpl_year · worldname",
+              "axis": "WORLD_YEAR",
+              "count": 9,
+              "when": "the world’s sign, Advisor"
+            },
+            {
+              "var": "tpl_year · lived.worldname",
+              "axis": "WORLD_YEAR",
+              "count": 9,
+              "when": "the world’s sign of the year before, Advisor"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.paper-data.yr-signrow > b~24/600",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`hexname.<number>` for one of 64. `worldname.<year sign>` for the hand entered world sign of that year. Flags: NEW_AXIS: HEXAGRAM: No folder in the station and no name in REA_01. SPECIAL_FAMILY: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart. NEW_AXIS: WORLD_YEAR: No folder in the station and no name in REA_01. SPECIAL_FAMILY: WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
+        },
+        {
+          "field": "Sign box: Chinese name",
+          "vars": [
+            {
+              "var": "code.heluo.GRID",
+              "axis": "HEXAGRAM",
+              "count": 64
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.paper-data.yr-signrow > span~15/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
+        },
+        {
+          "field": "World’s sign: part heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.world",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.title.world",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor), six of the ten parts"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "locked_for": [
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Ten parts, one to a page after the first: sign, mood, light, ends, work, gathers, heard, body, turns, asks (yearResolve.js:62). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "World’s sign: part paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · world",
+              "axis": "WORLD_YEAR",
+              "count": 9,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.world",
+              "axis": "WORLD_YEAR",
+              "count": 9,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `world.<year sign>.<part>`. The same for every reader: it is the sign of the year for everyone. Flags: NEW_AXIS: WORLD_YEAR: No folder in the station and no name in REA_01. SPECIAL_FAMILY: WORLD_YEAR: A calendar class that grows: one entry a year, nine entered."
+        },
+        {
+          "field": "Own sign: heading with no birth hour",
+          "vars": [
+            {
+              "var": "tpl_year · title.hex",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "A reader with no birth hour has no figure. The page prints the title and the one line hex.none. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Own sign: paragraphs",
+          "vars": [
+            {
+              "var": "tpl_year · hex",
+              "axis": "HEXAGRAM",
+              "count": 64
+            }
+          ],
+          "type": "text.reading",
+          "from": "advisor",
+          "locked_for": [
+            "free",
+            "seeker"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Two paragraphs on two sections: `hex.<number>` for the sign and `hex.<number>.<line>` for the reader’s line of six. `hex.none` for a reader with no birth hour. Not read for the year before (yearResolve.js:66). Flags: NEW_AXIS: HEXAGRAM: No folder in the station and no name in REA_01. SPECIAL_FAMILY: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
+        },
+        {
+          "field": "Own sign: line heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.hexline",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.vocab",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Two signs teaser",
+          "vars": [
+            {
+              "var": "tpl_year · tease",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.teaser",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`tease.advisor.<year sign>`, shown to Seeker only, over the reader’s own figure and one button. Not shown for the year before. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Next row: headline of the zodiac reading",
+          "vars": [
+            {
+              "var": "tpl_year · title.animal",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-end > button.alp-nextrow > span.t > b~18/600",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The energy",
+          "The sign of that year",
+          "portrait",
+          "reactions",
+          "close",
+          "two signs",
+          "Part {k} of {n}",
+          "The year’s two signs",
+          "Read your sign with Advisor",
+          "Open with Advisor",
+          "Next · The zodiac",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-lock",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      },
+      "note": "Advisor reads both signs. Seeker sees one line, the own figure and a button. Free sees the own figure and a button. The year before shows the world’s sign only."
+    },
+    {
+      "id": "almanac.year.measures.domain",
+      "name": "The Almanac, year, the measures: domain",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the third tile, then Next",
+      "tiers": [
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The measures\". The page holds `span.yc-partbar` or a part of life or landing heading.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Part guide: parts of life",
+          "vars": [
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-guide > button~9/400/uc",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "The parts of this reading are the parts of life that have a page, in the order of the strokes. Flags: NEW_AXIS: No folder in the station and no name in REA_01. AXIS_CHANGED: The contract file gives lifeDomain 4 and the Self-Report has its own 5. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+        },
+        {
+          "field": "Weight stroke of the part",
+          "vars": [
+            {
+              "var": "metric.parts_of_life.level",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "metric",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > span.yc-partbar.d-{state}",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "PartBar, AlmanacYearB2.jsx:50. Flags: NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5."
+        },
+        {
+          "field": "State word of the part",
+          "vars": [
+            {
+              "var": "code.AlmanacViews.CUE",
+              "axis": "DOMAIN_STATE",
+              "count": 4
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > span.yc-partbar.d-{state} > em~9/400/uc",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: Computed from a period against the chart."
+        },
+        {
+          "field": "Section heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.domain",
+              "axis": "DOMAIN",
+              "count": 8,
+              "when": "a part of life the year god rules"
+            },
+            {
+              "var": "tpl_year · title.land",
+              "axis": "GATE",
+              "count": 4,
+              "when": "a landing on a gate"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "`title.domain.<part of life>` or `title.land.<gate>`. Neither has a past form. Flags: NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. NEW_AXIS: GATE: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Landing heading: classical name",
+          "vars": [
+            {
+              "var": "code.almanac.BOND_KIND",
+              "axis": "EVENT_KIND",
+              "count": 6
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2 > span.yc-mark",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Shown small beside a landing heading and never explained. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: Computed from a period's branch against the chart."
+        },
+        {
+          "field": "Part of life: paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · domain",
+              "axis": "GOD_DOMAIN",
+              "count": 30,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.domain",
+              "axis": "GOD_DOMAIN",
+              "count": 30,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "Key `domain.<god of the year stem>.<part of life>` (yearResolve.js:53): the three parts the god rules. Flags: NEW_AXIS: GOD_DOMAIN: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Landing: paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · land",
+              "axis": "EVENT_KIND_GATE",
+              "count": 24,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.land",
+              "axis": "EVENT_KIND_GATE",
+              "count": 24,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `land.<landing kind>.<gate>` (yearResolve.js:55): one for each gate the year branch lands on, read under the part of life of that gate. Flags: NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The measures",
+          "Tap to go on",
+          "The end of this section"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots",
+          "Weight stroke (container)"
+        ]
+      }
+    },
+    {
+      "id": "almanac.year.measures.open",
+      "name": "The Almanac, year, the measures: open",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the third tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The measures\". The visible page holds `div.yc-sixbox`.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Dates of the year",
+          "vars": [
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > span.paper-ey",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Six strokes: part of life name",
+          "vars": [
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.paper-data.yc-sixbox > div.yc-bars > button.yc-bar.d-{state} > span.yc-barlab",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "×6 rows, heaviest first. For Seeker and Advisor a row with a page of its own is a button. Flags: NEW_AXIS: No folder in the station and no name in REA_01. AXIS_CHANGED: The contract file gives lifeDomain 4 and the Self-Report has its own 5. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+        },
+        {
+          "field": "Six strokes: part of life mark",
+          "vars": [
+            {
+              "var": "icon.dom",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-bars > button.yc-bar.d-{state} > span.yc-barlab > svg",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5."
+        },
+        {
+          "field": "Six strokes: weight stroke",
+          "vars": [
+            {
+              "var": "metric.parts_of_life.level",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.yc-bars > button.yc-bar.d-{state} > span.ink-level > svg",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "×6 rows. Level 0 to 3 and a direction. Flags: NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5."
+        },
+        {
+          "field": "Six strokes: state word",
+          "vars": [
+            {
+              "var": "code.AlmanacViews.CUE",
+              "axis": "DOMAIN_STATE",
+              "count": 4
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.paper-data.yc-sixbox > div.yc-bars > button.yc-bar.d-{state} > em~9/400/uc",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: Computed from a period against the chart."
+        },
+        {
+          "field": "Other parts list: part of life name",
+          "vars": [
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "ol.alp-toc.yc-extra > button.alp-tocrow > span.t > b~18/600",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "Growth or Social, when the year has a reading for one of them (AlmanacYearB2.jsx:286). Flags: NEW_AXIS: No folder in the station and no name in REA_01. AXIS_CHANGED: The contract file gives lifeDomain 4 and the Self-Report has its own 5. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+        },
+        {
+          "field": "Other parts list: part of life mark",
+          "vars": [
+            {
+              "var": "icon.dom",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "icon",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "ol.alp-toc.yc-extra > button.alp-tocrow > span.n > svg",
+          "flags": [
+            "NEW_AXIS",
+            "AXIS_CHANGED"
+          ],
+          "note": "Flags: NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5."
+        },
+        {
+          "field": "Quiet and also touched line",
+          "vars": [
+            {
+              "var": "code.AlmanacViews.also_touched",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "the year page holds its own copy of the two frames, Quiet first: AlmanacYearB2.jsx:315"
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8
+            }
+          ],
+          "type": "text.template",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p.yc-rest",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED",
+            "NEW_AXIS"
+          ],
+          "note": "Flags: NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NEW_AXIS: No folder in the station and no name in REA_01. AXIS_CHANGED: The contract file gives lifeDomain 4 and the Self-Report has its own 5. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+        },
+        {
+          "field": "Teaser for the rest of the year",
+          "vars": [
+            {
+              "var": "tpl_year · tease",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.teaser",
+          "from": "free",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-lock > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`tease.seeker.<year sign>`, shown to Free only, with one button. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Lock line: the whole year opens with Advisor",
+          "vars": [
+            {
+              "var": "code.AlmanacYearB2.lock_whole_year",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.template",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-lock > p.paper-p",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Shown to a Seeker on the year after only, which Seeker reads as a portrait. Advisor never sees it. Free sees a fixed line in the same slot. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The measures",
+          "Where the year lands in your life",
+          "Where that year landed in your life",
+          "Six parts of your life · tap to read",
+          "Six parts of your life",
+          "The rest of your year",
+          "Open with Seeker",
+          "Open with Advisor",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-chev-r",
+          "jny-ico-lock",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots",
+          "Weight stroke (container)"
+        ]
+      },
+      "note": "The six strokes are the contents of this reading. The headline has two fixed forms, for a year in progress and for a year lived."
+    },
+    {
+      "id": "almanac.year.zodiac.animal",
+      "name": "The Almanac, year, the zodiac: animal",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the second tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The zodiac\". The part guide reads The animal and the seasons, or the page holds the animal or the seasons heading.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Section heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.animal",
+              "axis": "JIAZI",
+              "count": 60
+            },
+            {
+              "var": "tpl_year · title.seasons",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · lived.title.seasons",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "AXIS_CHANGED"
+          ],
+          "note": "Two sections. `title.animal.<year sign>` holds its own past form for a year already lived (What the Snake brought). Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "What the animal brings: paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · animal",
+              "axis": "LANDING",
+              "count": 25,
+              "per": "JIAZI",
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.animal",
+              "axis": "LANDING",
+              "count": 25,
+              "per": "JIAZI",
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `animal.<year sign>.<landing kind>.<gate>` or `.none` (yearResolve.js:39 and :44): the landing that leads the year on the chart, or no landing. Flags: NEW_AXIS: LANDING: No folder in the station and no name in REA_01. SPECIAL_FAMILY: LANDING: Computed from a period against the chart."
+        },
+        {
+          "field": "The seasons: paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · seasons",
+              "axis": "FAMILY_PERIOD_POLE",
+              "count": 13,
+              "per": "JIAZI",
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.seasons",
+              "axis": "FAMILY_PERIOD_POLE",
+              "count": 13,
+              "per": "JIAZI",
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Key `seasons.<year sign>.<function>.<grow, release or even>` (yearResolve.js:44). Flags: NEW_AXIS: FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The zodiac",
+          "The animal and the seasons",
+          "animal and the seasons",
+          "turning points",
+          "Part {k} of {n}",
+          "Tap to go on"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      }
+    },
+    {
+      "id": "almanac.year.zodiac.months",
+      "name": "The Almanac, year, the zodiac: months",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the second tile, then Next",
+      "tiers": [
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The zodiac\". The page holds `div.al-signs` (twelve cells) or `div.yc-decade`.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Month strip: ink dot of each month",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "the element mark drawn over the dot"
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.paper-data > div.al-signs",
+          "flags": [],
+          "note": "×12 cells. Ribbon, AlmanacViews.jsx:217: each month of the year shows the ink dot of its element (m.months, almanacResolve.js:182)."
+        },
+        {
+          "field": "Month strip: month letter",
+          "vars": [
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.paper-data > div.al-signs > div.al-sc > small~9/700/uc",
+          "flags": [],
+          "note": "The first letter of the month a solar month starts in."
+        },
+        {
+          "field": "Month strip: sign of the month",
+          "vars": [
+            {
+              "var": "icon.sign",
+              "axis": "DAY_SIGN",
+              "count": 8
+            }
+          ],
+          "type": "icon",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.al-signs > div.al-sc > span.sg > svg",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Shown when the month is loud enough (loud 2 or more). Sign, AlmanacViews.jsx:51: the kind of the lead of the month. A month takes six landings or Void, never a star. Flags: NEW_AXIS: DAY_SIGN: No folder in the station and no name in REA_01. SPECIAL_FAMILY: DAY_SIGN: Keyed by a day's computed lead."
+        },
+        {
+          "field": "Decade heading: year of the decade",
+          "vars": [
+            {
+              "var": "metric.decade_strip.position",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "`Your decade, year {k} of 10` (AlmanacYearB2.jsx:266), k from m.decade.yearOf (almanacResolve.js:194). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Decade beads",
+          "vars": [
+            {
+              "var": "metric.decade_strip.position",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "metric",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.paper-data.yc-decade > span.ink-count",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "BeadCount k of 10. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "What lies ahead: date",
+          "vars": [
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.paper-data.yc-decade > div.al-list > div.al-li > span.d",
+          "flags": [],
+          "note": "×3 rows at most: a date for next year, a year for a gate or a decade."
+        },
+        {
+          "field": "What lies ahead: ink dot",
+          "vars": [
+            {
+              "var": "image.dot_sign",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "the element mark drawn over the dot"
+            }
+          ],
+          "type": "image",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.paper-data.yc-decade > div.al-list > div.al-li > span.al-dot.al-inkdot",
+          "flags": [],
+          "note": "Dot, AlmanacViews.jsx:65: the ink dot of the element with its mark on it."
+        },
+        {
+          "field": "What lies ahead: line",
+          "vars": [
+            {
+              "var": "code.almanacResolve.ahead",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.archetypeSchema.ELEMENTS",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "code.positions.GATES",
+              "axis": "GATE",
+              "count": 4
+            },
+            {
+              "var": "derived.age",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "singleton": false,
+          "sel": "div.paper-data.yc-decade > div.al-list > div.al-li > span~14/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED",
+            "NEW_AXIS"
+          ],
+          "note": "Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: GATE: No folder in the station and no name in REA_01. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The zodiac",
+          "Month by month",
+          "Part {k} of {n}",
+          "The year, month by month",
+          "Each sign is the energy of that month.",
+          "Next · The measures",
+          "Tap to go on",
+          "Where the year lands in your life"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-dom-love",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      },
+      "note": "Advisor only, and only for this year: the month ribbon and the decade are engine marks with no written unit (REA_20 §7a)."
+    },
+    {
+      "id": "almanac.year.zodiac.open",
+      "name": "The Almanac, year, the zodiac: open",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the second tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The zodiac\". The visible page holds `img.yc-art` or `p.yc-lunar`.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Painting of the year",
+          "vars": [
+            {
+              "var": "image.year_sign",
+              "axis": "JIAZI",
+              "count": 60,
+              "when": "when the year sign is painted"
+            },
+            {
+              "var": "image.year_element",
+              "axis": "ELEMENT",
+              "count": 5,
+              "when": "until then: the painting of the element of the year"
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > img.paper-art.yc-art",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "useArtSrc(sectionArt yearsign `{element}_{animal}`, sectionArt year `{element}`), AlmanacYearB2.jsx:100. Planned: one painting a year sign (ASR-3 A). One of the three years on the switch is painted today. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Dates of the year",
+          "vars": [
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > span.paper-ey",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Headline: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h1.paper-h",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Lunar year line",
+          "vars": [
+            {
+              "var": "tpl_year · lunar",
+              "axis": "LUNAR_SIDE",
+              "count": 2,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.lunar",
+              "axis": "LUNAR_SIDE",
+              "count": 2,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            },
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            },
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p.yc-lunar",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`lunar.before` or `lunar.after`, by whether the Lunar New Year falls before or after 立春 (yearResolve.js:74). Slots: {name}, {start}, {lny}. Flags: NEW_AXIS: LUNAR_SIDE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: LUNAR_SIDE: A calendar fact of the year. NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Contents: section titles under each part",
+          "vars": [
+            {
+              "var": "tpl_year · title.animal",
+              "axis": "JIAZI",
+              "count": 60
+            },
+            {
+              "var": "tpl_year · title.seasons",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "tpl_year · lived.title.seasons",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            },
+            {
+              "var": "tpl_year · title.star",
+              "axis": "STAR",
+              "count": 19,
+              "when": "Seeker and up"
+            },
+            {
+              "var": "tpl_year · lived.title.star",
+              "axis": "STAR",
+              "count": 19,
+              "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written"
+            },
+            {
+              "var": "tpl_year · title.meet",
+              "axis": "MEET_KIND",
+              "count": 4,
+              "when": "Seeker and up, a year with a rare meeting"
+            },
+            {
+              "var": "tpl_year · lived.title.meet",
+              "axis": "MEET_KIND",
+              "count": 4,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "ol.alp-toc > button.alp-tocrow > span.t > small~13/400",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY",
+            "AXIS_CHANGED"
+          ],
+          "note": "Up to five rows: the animal and the seasons, the stars, the meetings, the turning points, month by month. Titles joined with a middle dot. Flags: NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NEW_AXIS: STAR: No folder in the station and no name in REA_01. NEW_AXIS: MEET_KIND: No folder in the station and no name in REA_01. SPECIAL_FAMILY: MEET_KIND: Computed from the year's sign against the chart."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The zodiac",
+          "The year, month by month · Your decade",
+          "The stars and the turning points",
+          "The turning points",
+          "The stars",
+          "Month by month",
+          "The animal and the seasons",
+          "1",
+          "2",
+          "3",
+          "4",
+          "Tap to go on",
+          "The meetings"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-chev-r",
+          "jny-ico-lock",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      },
+      "note": "The contents page of the zodiac reading."
+    },
+    {
+      "id": "almanac.year.zodiac.stars",
+      "name": "The Almanac, year, the zodiac: stars",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the second tile, then Next",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The zodiac\". The part guide reads The stars or The meetings, or the page holds a star heading, a meeting heading or the stars lock.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Star heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.star",
+              "axis": "STAR",
+              "count": 19,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.title.star",
+              "axis": "STAR",
+              "count": 19,
+              "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "`title.star.<star>`: a star the year brings that the chart does not hold (arrivingStars, yearResolve.js:56). One star to a page. Flags: NEW_AXIS: STAR: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Star heading: Chinese name",
+          "vars": [
+            {
+              "var": "code.stars.STARS",
+              "axis": "STAR",
+              "count": 19
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2 > span.yc-mark",
+          "flags": [
+            "NEW_AXIS",
+            "NOT_IN_STATION"
+          ],
+          "note": "Flags: NEW_AXIS: STAR: No folder in the station and no name in REA_01. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+        },
+        {
+          "field": "Star paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · star",
+              "axis": "STAR",
+              "count": 19,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.star",
+              "axis": "STAR",
+              "count": 19,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS"
+          ],
+          "note": "Flags: NEW_AXIS: STAR: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Meeting heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.meet",
+              "axis": "MEET_KIND",
+              "count": 4,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.title.meet",
+              "axis": "MEET_KIND",
+              "count": 4,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Not met in the walk: a rare meeting of the year with the reader’s own pillars, four kinds (yearSign.js:53 to 56). Drawn by the same topic() call as a star, under the part The meetings (AlmanacYearB2.jsx:256), on a page of its own. Flags: NEW_AXIS: MEET_KIND: No folder in the station and no name in REA_01. SPECIAL_FAMILY: MEET_KIND: Computed from the year's sign against the chart."
+        },
+        {
+          "field": "Meeting paragraph",
+          "vars": [
+            {
+              "var": "tpl_year · meet",
+              "axis": "MEET_KIND",
+              "count": 4,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.meet",
+              "axis": "MEET_KIND",
+              "count": 4,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Not met in the walk. `meet.<kind>` (yearResolve.js:57). Flags: NEW_AXIS: MEET_KIND: No folder in the station and no name in REA_01. SPECIAL_FAMILY: MEET_KIND: Computed from the year's sign against the chart."
+        },
+        {
+          "field": "Lock line: the whole year opens with Advisor",
+          "vars": [
+            {
+              "var": "code.AlmanacYearB2.lock_whole_year",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "text.template",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "section.alp.paper > div.alp-sec > div.yc-lock > p.paper-p",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED",
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "Shown to a Seeker on the year after only, which Seeker reads as a portrait. Advisor never sees it. Free sees a fixed line in the same slot. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The zodiac",
+          "The stars",
+          "The stars and the turning points",
+          "Part {k} of {n}",
+          "Open with Seeker",
+          "Open with Advisor",
+          "Next · The measures",
+          "Tap to go on",
+          "Where the year lands in your life",
+          "The stars this year sends you and its turning points, with their dates, open with Seeker.",
+          "The stars of that year and its turning points open with Seeker."
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-lock",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      },
+      "note": "Free sees a lock heading, one line and one button. The lock line written for a lived year (AlmanacYearB2.jsx:270) can never show: Free reads this year only."
+    },
+    {
+      "id": "almanac.year.zodiac.turns",
+      "name": "The Almanac, year, the zodiac: turns",
+      "area": "almanac",
+      "kind": "reading",
+      "component": "AlmanacYearB2",
+      "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+      "reach": "__goto('app-year'), the second tile, then Next",
+      "tiers": [
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-year. `main.al.yc` holds `.alp-host` and the back row ends \"· The zodiac\". The page holds `div.yr-turns`.",
+      "fields": [
+        {
+          "field": "Back row: year name",
+          "vars": [
+            {
+              "var": "derived.year_name",
+              "axis": "JIAZI",
+              "count": 60
+            }
+          ],
+          "type": "derived",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106). Flags: NEW_AXIS: No folder in the station and no name in REA_01. SPECIAL_FAMILY: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+        },
+        {
+          "field": "Page count and minutes",
+          "vars": [
+            {
+              "var": "derived.reader_progress",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+          "flags": [],
+          "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+        },
+        {
+          "field": "Turning points heading",
+          "vars": [
+            {
+              "var": "tpl_year · title.turn",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.title.turn",
+              "axis": "TEMPLATED",
+              "count": 1,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Free sees one lock line for the stars and the turning points in the place of this section. Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Turning point: dates",
+          "vars": [
+            {
+              "var": "derived.date",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "seeker",
+          "singleton": false,
+          "sel": "div.alp-sec > div.yr-turns > div.yr-turn > span.d",
+          "flags": [],
+          "note": "×3 rows: the first and last day of the month that turns the year (turningPoints, yearReactions.js:84)."
+        },
+        {
+          "field": "Turning point: line",
+          "vars": [
+            {
+              "var": "tpl_year · turn",
+              "axis": "TURN_KIND_POLE",
+              "count": 9,
+              "when": "for this year and the year after"
+            },
+            {
+              "var": "tpl_year · lived.turn",
+              "axis": "TURN_KIND_POLE",
+              "count": 9,
+              "when": "for the year before, read in the past tense (Seeker and Advisor)"
+            }
+          ],
+          "type": "text.reading",
+          "from": "seeker",
+          "locked_for": [
+            "free"
+          ],
+          "singleton": false,
+          "sel": "div.alp-sec > div.yr-turns > div.yr-turn > p.paper-p",
+          "flags": [
+            "NEW_AXIS",
+            "SPECIAL_FAMILY"
+          ],
+          "note": "×3 rows. Key `turn.<double, clash or loud>.<grow, release or even>` (yearResolve.js:58). Flags: NEW_AXIS: TURN_KIND_POLE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: TURN_KIND_POLE: Computed for a year."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "{Year name} · The zodiac",
+          "The turning points",
+          "animal and the seasons",
+          "turning points",
+          "Part {k} of {n}",
+          "Next · The measures",
+          "Tap to go on",
+          "Where the year lands in your life",
+          "Where that year landed in your life"
+        ],
+        "icons": [
+          "jny-ico-chev-l",
+          "jny-ico-arrow-r"
+        ],
+        "images": [
+          "/backgrounds/bg-energymap-02-corner-quartet.png"
+        ],
+        "marks": [
+          "Reader progress dots"
+        ]
+      }
+    },
+    {
+      "id": "profile",
+      "name": "Profile and settings",
+      "area": "profile",
+      "kind": "utility",
+      "component": "ProfileScreen",
+      "file": "src/components/dashboard/tabs/ProfileScreen.jsx",
+      "reach": "__goto('app-profile')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-profile. The frame holds the header `Your Profile`.",
+      "fields": [
+        {
+          "field": "Birth data: date, time and true solar time",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            },
+            {
+              "var": "derived.true_solar_time",
+              "axis": "NONE",
+              "count": 0,
+              "when": "the True solar cell, when the place is known and off the standard meridian"
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-shell > div.el-frame > div~15/500",
+          "flags": [],
+          "note": "The reader’s own data, shown once. GridCell values, ProfileScreen.jsx:117 to 121. The time reads Unknown with no birth hour."
+        },
+        {
+          "field": "Birth data: location",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-shell > div.el-frame > div~15/500",
+          "flags": [],
+          "note": "The reader’s own data, shown once. The city the reader picked. It reads Beijing when none was picked (line 53)."
+        },
+        {
+          "field": "Birth data: energy current",
+          "vars": [
+            {
+              "var": "code.ProfileScreen.energy_current",
+              "axis": "POLARITY",
+              "count": 2
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-shell > div.el-frame > div~15/500",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "The reader’s own data, shown once. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Daily reading: delivery time",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~11/500/uc",
+          "flags": [],
+          "note": "`Off`, or `Delivered at {time}` once push is on for this device (ProfileScreen.jsx:170). The walk saw Off only."
+        },
+        {
+          "field": "Signed in line: the account email",
+          "vars": [
+            {
+              "var": "derived.account_email",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "(from code) src/components/dashboard/tabs/ProfileScreen.jsx:247",
+          "flags": [],
+          "note": "From code, not walked: `Signed in as {user.email}` (line 247), for a signed-in reader."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Your Profile",
+          "Account & Settings",
+          "True solar",
+          "Birth Data",
+          "Birth date",
+          "Birth time",
+          "Location",
+          "Energy current",
+          "Your chart uses a three-pillar reading.",
+          "Location not confirmed. Using standard solar time.",
+          "Discover your birth hour →",
+          "Update →",
+          "View birth chart",
+          "Edit",
+          "Daily reading",
+          "Current plan",
+          "✦",
+          "Advisor · $19.99/mo",
+          "◦",
+          "Free · $0",
+          "◆",
+          "Seeker · $9.99/mo",
+          "Sign In / Create Account",
+          "Dev · Reset & Start Over",
+          "Terms·Privacy·Refunds·Contact",
+          "Sign Out",
+          "Delivered at {time}",
+          "Signed in as {email}",
+          "Your chart uses an approximate hour.",
+          "Add your exact time →",
+          "Send me a preview →",
+          "Sending…",
+          "Sent — check your notifications ✓",
+          "Couldn’t send — try again →",
+          "Notifications are blocked for this site. Allow them in your browser settings, then try again.",
+          "This browser can’t receive notifications. On iPhone: add Elementum to your Home Screen first, then enable here.",
+          "Couldn’t enable notifications just now. Please try again."
+        ],
+        "icons": [
+          "ico-arrow-r",
+          "ico-chev-r"
+        ],
+        "images": [
+          "/backgrounds/bg-onboarding-01-corner-stamp.png"
+        ],
+        "marks": []
+      },
+      "note": "The plan pill changes with the tier only (TIER_LABELS and TIER_PRICES, infra/pricing.js:10): a label. The three notices show by what the reader entered (no hour, an hour window, no confirmed place): labels. The Dev reset button shows on the dev build only."
+    },
+    {
+      "id": "profile.auth",
+      "name": "Sign in or create an account",
+      "area": "profile",
+      "kind": "utility",
+      "component": "AuthModal",
+      "file": "src/components/dashboard/AuthModal.jsx",
+      "reach": "the sign-in button on the profile",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "the sign-in sheet: `div[role=dialog][aria-label=\"Sign in\"]` over any page (AuthModal).",
+      "fields": [
+        {
+          "field": "Email in the confirm and reset lines",
+          "vars": [
+            {
+              "var": "derived.account_email",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "(from code) src/components/dashboard/AuthModal.jsx:97",
+          "flags": [],
+          "note": "From code, not walked: the address the reader just typed, inside two fixed sentences (AuthModal.jsx:97 and :101)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Create account",
+          "Welcome back",
+          "Reset password",
+          "Save your readings",
+          "Sign in",
+          "Forgot your password?",
+          "Your birth data stays on this device. An account just keeps your unlocks and lets you restore them on any device.",
+          "Enter the email on your account and we’ll send a link to set a new password.",
+          "Email",
+          "Password",
+          "Send reset link",
+          "or",
+          "Continue with Google",
+          "Already have an account? Sign in",
+          "Forgot password?",
+          "Back to sign in",
+          "New here? Create an account",
+          "One more step",
+          "One step before checkout",
+          "Confirm your email",
+          "Check your email",
+          "Make your pass yours",
+          "Your Founding Pass is tied to this account, so it’s yours forever, restorable on any device. Birth data stays on this device.",
+          "One moment…",
+          "Send the email again",
+          "Confirmed already? Sign in",
+          "We sent a link to {email}. Open it to confirm your account. Opening it on this device signs you in.",
+          "If {email} has an account, a reset link is on its way. Open it on this device to set a new password."
+        ],
+        "icons": [
+          "ico-dismiss",
+          "svg:1nuji9b"
+        ],
+        "images": [],
+        "marks": []
+      },
+      "note": "A sheet of interface labels in six views: create account, sign in, confirm your email, forgot your password, check your email, and the two purchase forms. Nothing varies by the chart."
+    },
+    {
+      "id": "profile.chart",
+      "name": "The birth chart (four pillars)",
+      "area": "profile",
+      "kind": "reading",
+      "component": "ReadingPillarChartScreen",
+      "file": "src/components/reading/ReadingPillarChartScreen.jsx",
+      "reach": "__goto('app-pillars')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route app-pillars. `div.reading-fill` holds `div.bazi-chart`.",
+      "fields": [
+        {
+          "field": "Four pillars: stem and branch characters",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.bazi-chart > div.bz-col > div.bz-char.e-{el} > span.bz-glyph",
+          "flags": [],
+          "note": "×4 pillars, two characters each (buildPillars, components/reading/pillars.js:23). The Hour pillar shows ？ when the hour is not known."
+        },
+        {
+          "field": "Four pillars: element mark of each character",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.bazi-chart > div.bz-col > div.bz-char.e-{el} > svg.bz-ico",
+          "flags": [],
+          "note": "×8. The element of the stem or branch (STEM_ELEM, BRANCH_ELEM)."
+        },
+        {
+          "field": "Four pillars: hidden stems",
+          "vars": [
+            {
+              "var": "derived.birth_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.bz-col > div.bz-hidden > div.bz-hrow.e-{el} > span.bz-hc",
+          "flags": [],
+          "note": "One to three a branch (HIDDEN_STEMS). A fact of the branch, the same for every chart that holds it."
+        },
+        {
+          "field": "Four pillars: element mark of each hidden stem",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.bz-col > div.bz-hidden > div.bz-hrow.e-{el} > svg.bz-hico",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Seat row: seat in Chinese",
+          "vars": [
+            {
+              "var": "POSITION.slot_zh",
+              "axis": "POSITION",
+              "count": 7
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.pos-list > div.pos-row > div.pos-head > span.pos-gatezh",
+          "flags": [],
+          "note": "×7 rows at most (five with no birth hour). Read from the code list SLOTS (content/positions.js:37), which repeats the station key."
+        },
+        {
+          "field": "Seat row: seat name",
+          "vars": [
+            {
+              "var": "POSITION.term",
+              "axis": "GOD_POSITION",
+              "count": 70
+            },
+            {
+              "var": "GOD.persona_name",
+              "axis": "GOD",
+              "count": 10,
+              "when": "the persona name the code joins in"
+            },
+            {
+              "var": "code.positions.GATES",
+              "axis": "GATE",
+              "count": 4,
+              "when": "the gate name the code joins in"
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.pos-list > div.pos-row > div.pos-head > span.pos-term",
+          "flags": [
+            "AXIS_CHANGED",
+            "NEW_AXIS",
+            "NOT_IN_STATION"
+          ],
+          "note": "One of 70 for each seat (resolvePositions, positionsResolve.js:32). The page does not read the station key: positionTerm (content/positions.js:47) builds `{persona} at or inside the {Gate}` and the station holds the same 70 names as its twin. See disputes_4.md. Flags: AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7. NEW_AXIS: GATE: No folder in the station and no name in REA_01. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+        },
+        {
+          "field": "Seat row: seat name in Chinese",
+          "vars": [
+            {
+              "var": "POSITION.term_zh",
+              "axis": "GOD_POSITION",
+              "count": 70
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.pos-row > div.pos-head > span.pos-term > span.pos-zh",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Built in code as `{god}在{seat}` (positionZh, content/positions.js:49). The station holds the same 70 as its twin. Flags: AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7."
+        },
+        {
+          "field": "Seat row: parts of life the seat rules",
+          "vars": [
+            {
+              "var": "POSITION.domains",
+              "axis": "GOD_POSITION",
+              "count": 70
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.pos-row > div.pos-head > span.pos-doms.idx > span.pos-dom",
+          "flags": [
+            "AXIS_CHANGED"
+          ],
+          "note": "Two or three chips a seat, from POSITION_READINGS[id].domains (ruling 15: content). The census read them as plain domain names. Flags: AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7."
+        },
+        {
+          "field": "Energy map: five shares",
+          "vars": [
+            {
+              "var": "metric.element_share.percent",
+              "axis": "ELEMENT",
+              "count": 5
+            },
+            {
+              "var": "derived.percent_of_chart",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "metric",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.reading-fill > div.screen-pad > div.layer > div~9/400",
+          "flags": [],
+          "note": "One bar in five parts and five percents (ReadingPillarChartCard.jsx:102 to 111), from ec.energies[].presence."
+        },
+        {
+          "field": "Energy map: element mark of each share",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.reading-fill > div.screen-pad > div.layer > svg",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "Hour chip",
+          "vars": [
+            {
+              "var": "tpl_hour_chip · pattern",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.reading > div.reading-fill > div.screen-pad > div.hour-chip",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION"
+          ],
+          "note": "Shown only with no birth hour. Written in JSX (ruling 21). Flags: AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NOT_IN_STATION: The page writes the sentence in JSX and reads no station text."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "YOUR ENERGIES · PILLAR CHART",
+          "Four Pillars · Eight Characters",
+          "Year",
+          "Month",
+          "Hour",
+          "Day · Self",
+          "？",
+          "藏干",
+          "—",
+          "Each of the eight characters pairs with its element. The day stem is your Day Master.",
+          "Your positions · who sits in each seat",
+          "Energy map · the whole of you, at once",
+          "Read your four pillars as your Life Chapters ›",
+          "What's a pillar? → Codex",
+          "The Hour pillar completes once your birth time is set.",
+          "Each seat of your chart is held by an energy, and each pairing has a name. Read each one in full on its energy’s page."
+        ],
+        "icons": [
+          "ico-chev-l"
+        ],
+        "images": [
+          "/backgrounds/bg-reading-01-side-margins.png"
+        ],
+        "marks": []
+      },
+      "note": "The seven seats: GOD_POSITION 70. The page is the index of the seats. Their full readings are not opened from here."
+    },
+    {
+      "id": "profile.hour.intro",
+      "name": "Finding your hour: intro",
+      "area": "profile",
+      "kind": "flow",
+      "component": "ChartResonanceScreen",
+      "file": "src/components/dashboard/ChartResonanceScreen.jsx",
+      "reach": "__goto('chart-resonance'), then the forward button",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route chart-resonance, phase intro: the eyebrow reads `Chart Resonance`.",
+      "fields": [],
+      "fixed": {
+        "labels": [
+          "Back",
+          "Chart Resonance",
+          "Discover your birth hour",
+          "Begin →",
+          "Traditional readers recover an unknown birth hour by resonance — matching a person to the temperament of each 时辰 (two-hour period). A few honest answers narrow twelve possibilities to one. Take about two minutes."
+        ],
+        "icons": [
+          "ico-chev-l"
+        ],
+        "images": [],
+        "marks": []
+      },
+      "note": "No data field. Every string is an interface label."
+    },
+    {
+      "id": "profile.hour.question",
+      "name": "Finding your hour: question",
+      "area": "profile",
+      "kind": "flow",
+      "component": "ChartResonanceScreen",
+      "file": "src/components/dashboard/ChartResonanceScreen.jsx",
+      "reach": "__goto('chart-resonance'), then the forward button",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route chart-resonance, phase rounds: the frame holds `{k} of 3`.",
+      "fields": [
+        {
+          "field": "Question",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.ROUNDS",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > h1~28/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "One of three, by the step. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Answer options",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.ROUNDS",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > button~16/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "×4 buttons, by the step. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Back",
+          "{k} of 3"
+        ],
+        "icons": [
+          "ico-chev-l"
+        ],
+        "images": [],
+        "marks": []
+      }
+    },
+    {
+      "id": "profile.hour.result",
+      "name": "Finding your hour: result",
+      "area": "profile",
+      "kind": "flow",
+      "component": "ChartResonanceScreen",
+      "file": "src/components/dashboard/ChartResonanceScreen.jsx",
+      "reach": "__goto('chart-resonance'), then the forward button",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route chart-resonance, phase result: the eyebrow reads `Your hour resonates with`.",
+      "fields": [
+        {
+          "field": "Found hour: branch character",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.HOURS",
+              "axis": "BRANCH",
+              "count": 12
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > div~56/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "The found hour is one of the twelve branch hours: resolve(), ChartResonanceScreen.jsx:58. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Found hour: name",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.HOURS",
+              "axis": "BRANCH",
+              "count": 12
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > div~26/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "`The {Animal} Hour`. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Found hour: clock window",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.HOURS",
+              "axis": "BRANCH",
+              "count": 12
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > div~13/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Confidence line",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.confNote",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.reading",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > p~15/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "SPECIAL_FAMILY",
+            "AXIS_CHANGED"
+          ],
+          "note": "One of three lines. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). SPECIAL_FAMILY: Keyed by a computed outcome of the answers (how far the best hour leads), not by a class of the chart. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        },
+        {
+          "field": "Runner chips",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.result_templates",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.ChartResonanceScreen.HOURS",
+              "axis": "BRANCH",
+              "count": 12
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > span~12/400",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED",
+            "NEW_AXIS"
+          ],
+          "note": "×2: the second and third best hours. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. NEW_AXIS: No folder in the station and no name in REA_01."
+        },
+        {
+          "field": "Add this hour button",
+          "vars": [
+            {
+              "var": "code.ChartResonanceScreen.result_templates",
+              "axis": "TEMPLATED",
+              "count": 1
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~16/400 > button~15/500",
+          "flags": [
+            "NOT_IN_STATION",
+            "AXIS_CHANGED"
+          ],
+          "note": "The mark (~) shows unless the outcome is high. Flags: NOT_IN_STATION: The words live in code and have no station file (ruling 12). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Back",
+          "Your hour resonates with",
+          "The {Animal} Hour",
+          "also resonant · {branch} {Animal}",
+          "Add this hour to my chart →"
+        ],
+        "icons": [
+          "ico-chev-l"
+        ],
+        "images": [],
+        "marks": []
+      },
+      "note": "Ruling 25: the eight fields the census read as labels are data. The result ranges over BRANCH 12."
+    },
+    {
+      "id": "profile.recovery",
+      "name": "The password recovery sheet (from code, not walked)",
+      "area": "profile",
+      "kind": "utility",
+      "component": "PasswordRecoveryModal",
+      "file": "src/components/dashboard/PasswordRecoveryModal.jsx",
+      "reach": "opens from a password reset email",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "the recovery sheet: `div[role=dialog][aria-label=\"Set a new password\"]` (PasswordRecoveryModal), opened by a reset link.",
+      "fields": [],
+      "fixed": {
+        "labels": [
+          "Set a new password",
+          "Reset password",
+          "Password updated",
+          "Choose a new password",
+          "You’re signed in. Use the new password next time.",
+          "At least 6 characters.",
+          "New password",
+          "One moment…",
+          "Save new password"
+        ],
+        "icons": [],
+        "images": [],
+        "marks": []
+      },
+      "note": "Not walked: read from the component. No data field. Every string is an interface label."
+    },
+    {
+      "id": "upgrade.ceremony",
+      "name": "The purchase ceremony (from code, not walked)",
+      "area": "upgrade",
+      "kind": "art",
+      "component": "CeremonyScreen",
+      "file": "src/components/dashboard/UpgradeModal.jsx",
+      "reach": "plays after a paid purchase, no hook",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "UpgradeModalHost with ceremony on (playCeremony, after a purchase lands): the screen reads `Your reading has been unsealed.`",
+      "fields": [
+        {
+          "field": "Day Master seal",
+          "vars": [
+            {
+              "var": "image.stem_seal",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "(from code) src/components/dashboard/UpgradeModal.jsx:469 SealMedallion",
+          "flags": [],
+          "note": "StemSeal, the seal of the Day Master stem (components/shared/StemSeal.jsx). Not walked: read from CeremonyScreen, UpgradeModal.jsx:469."
+        },
+        {
+          "field": "Screen wash: colour of the Day Master element",
+          "vars": [
+            {
+              "var": "derived.element_colour",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "(from code) src/components/dashboard/UpgradeModal.jsx:483 CeremonyScreen flood",
+          "flags": [],
+          "note": "FLOOD_COLOR[element], UpgradeModal.jsx:484."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Your reading has been unsealed.",
+          "See what’s waiting →",
+          "tap to continue"
+        ],
+        "icons": [],
+        "images": [],
+        "marks": []
+      },
+      "note": "Not walked: it plays once after a purchase. Read from the component. The census missed its button and its hint, added here as labels."
+    },
+    {
+      "id": "upgrade.sheet",
+      "name": "The upgrade sheet",
+      "area": "upgrade",
+      "kind": "utility",
+      "component": "UpgradeModalHost",
+      "file": "src/components/dashboard/UpgradeModal.jsx",
+      "reach": "__openUpgrade(), or any locked door",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "the upgrade sheet: `div[role=dialog][aria-label=\"Upgrade\"]` over any page (UpgradeModalHost).",
+      "fields": [
+        {
+          "field": "Feature ticks: colour of the Day Master element",
+          "vars": [
+            {
+              "var": "derived.element_colour",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-frame > div~16/400 > div~16/400 > span~14/600",
+          "flags": [],
+          "note": "The ticks of the Founding and Seeker lists take the deep pigment of the Day Master element (UpgradeModal.jsx:206). The Advisor list keeps one fixed colour."
+        },
+        {
+          "field": "Resume card: the account email",
+          "vars": [
+            {
+              "var": "derived.account_email",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div[role=dialog][aria-label=Upgrade] p",
+          "flags": [],
+          "note": "Not met in the walk: `Signed in as {email} ✓`, shown once after a reader comes back from signing in to buy the Founding Pass (UpgradeModal.jsx:365, payState resume)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Unlock",
+          "Advisor",
+          "Seeker",
+          "Ask your Mentor",
+          "$9 once",
+          "$9.99/mo",
+          "$19.99/mo",
+          "⟡ Founding Pass",
+          "◆ Seeker",
+          "✦ Advisor",
+          "Seeker for life: every full reading, forever",
+          "Advisor for your first 12 months: your Mentor + AI-tailored daily readings",
+          "Energy Manual, full readings, Codex, unlimited Draw",
+          "Founding member, locked in before public launch",
+          "Your Energy Manual: 5-domain living document",
+          "Full Energy Map readings",
+          "Advanced BaZi Codex",
+          "Unlimited Elemental Draw",
+          "Available after beta",
+          "Become a Founding member",
+          "Current plan",
+          "You have full access",
+          "Not now",
+          "✓",
+          "{what the reader tapped}",
+          "your full reading",
+          "the full relationship reading",
+          "the BaZi Codex",
+          "The Domains",
+          "Self-Report",
+          "Energy Manual",
+          "Founding Pass",
+          "Everything in Seeker",
+          "AI-tailored daily readings",
+          "Complete your purchase in the page that just opened.",
+          "This screen unlocks automatically.",
+          "I’ve paid — check now",
+          "Checkout didn’t open? Reopen it →",
+          "Signed in as {email} ✓",
+          "Continue to checkout — $9 once"
+        ],
+        "icons": [
+          "ico-dismiss"
+        ],
+        "images": [],
+        "marks": []
+      },
+      "note": "The heading is what the reader tapped to get here, a fixed string that each lock passes to openUpgrade. The three plan cards and their lists are fixed. The button of each card changes with the tier only. So the sheet holds two data items: the tick colour and, once, the email of the account."
+    },
+    {
+      "id": "upgrade.welcome",
+      "name": "The returning Seeker welcome (plays after a purchase)",
+      "area": "upgrade",
+      "kind": "art",
+      "component": "WelcomeToSeekerScreen",
+      "file": "src/components/dashboard/UpgradeModal.jsx",
+      "reach": "__welcomeSeeker() (a dev hook; a reader sees it after paying)",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "UpgradeModalHost with welcomeBack on (playWelcomeBack): the screen reads `Welcome back, {archetype}.`",
+      "fields": [
+        {
+          "field": "Day Master seal",
+          "vars": [
+            {
+              "var": "image.stem_seal",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-shell > div.el-frame > img~16/400",
+          "flags": [],
+          "note": "StemSeal, the seal of the Day Master stem (components/shared/StemSeal.jsx)."
+        },
+        {
+          "field": "Welcome line: Day Master name",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-shell > div.el-frame > div~28/400",
+          "flags": [],
+          "note": "`Welcome back, {archetype}.` The name is read from a copy of the ten names inside UpgradeModal.jsx:31 (ARCHETYPE_NAMES), kept there so the provider does not load the content file. With no chart it reads `{Element} Day Master`."
+        },
+        {
+          "field": "Screen wash: colour of the Day Master element",
+          "vars": [
+            {
+              "var": "derived.element_colour",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": true,
+          "sel": "div.el-shell > div.el-frame > div[role=button][aria-label=Continue]",
+          "flags": [],
+          "note": "Not in the census: FLOOD_COLOR[element], UpgradeModal.jsx:594."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Your full reading is now open.",
+          "✓",
+          "Energy Manual: your 5-domain living document",
+          "Full Energy Map readings",
+          "Life Chapters: your decade-by-decade arc",
+          "See what's waiting for you →",
+          "tap to continue",
+          "Welcome back, {archetype}."
+        ],
+        "icons": [],
+        "images": [],
+        "marks": []
+      },
+      "note": "An art page. Its singletons are the seal and the name."
+    }
+  ]
+}

@@ -76,3 +76,15 @@ The third check (`work/1b/QA3.md`) left two fields wrong in `work/1b`. They are 
    - `to_home`: its content is written and drawn. It lives inside a `TEMPLATED` file or in code and needs only a name and a home.
    - `part_only`: no variable is keyed by it alone. It is a part of a compound or a set of outcomes.
 30. **The Free portrait of a day and a month (UX7 A).** Its grain is FAMILY_ENERGY_STATE 17, two paragraphs, after the year's Free portrait. It is the director's proposal and is listed with the judgement calls for the owner.
+
+## I. Rulings on the page builders' disputes (2026-12-04, from 10:20 UTC)
+
+On `work/2/disputes_4.md` (the year, the profile, the upgrade sheet):
+31. Accepted as the code reads: BRANCH × 12 (the hour finder's twelve hours), ANIMAL × 12, YEAR_REACTION × 14 and EVENT_KIND × 6 are each keyed alone by code text, and HEXAGRAM has a Chinese name on the page. Their variables join the base with `NOT_IN_STATION`, and the tier of each axis is set again by script at the merge.
+32. `metric.year_sign.figure` becomes two metrics: `metric.year_hexagram.reader` (HEXAGRAM × 64, one of six lines marked, needs the birth hour) and `metric.year_hexagram.world` (WORLD_YEAR × 9, entered by hand, ends in 2032).
+33. The seat names (`POSITION.term`, `POSITION.term_zh`, `POSITION.slot_zh`) are built in code and the station keys are unread twins: ruling 21 applies (`source.kind: code`, `NOT_IN_STATION`, the twin named as the home).
+34. The meetings section of the year's zodiac reading is a page template of its own, `almanac.year.zodiac.meetings`, `from_code: true`, on MEET_KIND × 4.
+35. A line written once for every reader has the axis `TEMPLATED` × 1. Its versions by an outcome of the flow (the hour finder's three confidence lines) are forms.
+36. A catalogue with no singleton shows every field in the dev bar.
+37. Ruling 24, corrected: the Fire Horse year's lived form is due by 4 February 2027. The year after is offered from 1 July, so the Earth Monkey year is due by 1 July 2027. The Fire Goat painting is due by 4 February 2027.
+38. Every builder's "For the owner" list (defects and contradictions met on the way) is gathered at the merge into one list, `work/2/FOUND_ON_THE_WAY.md`, each with its code line. None is fixed in this task.

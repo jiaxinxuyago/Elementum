@@ -356,6 +356,13 @@
   },
   {
    "page": "firstrun.step4a",
+   "ord": 7,
+   "to": "field",
+   "field": "Hour window tile: element sign",
+   "folded": false
+  },
+  {
+   "page": "firstrun.step4a",
    "ord": 1,
    "to": "fixed",
    "list": "images"
@@ -389,12 +396,6 @@
    "ord": 6,
    "to": "fixed",
    "list": "labels"
-  },
-  {
-   "page": "firstrun.step4a",
-   "ord": 7,
-   "to": "fixed",
-   "list": "icons"
   },
   {
    "page": "firstrun.step4a",
@@ -2698,6 +2699,3170 @@
   {
    "page": "reading.daymaster.type",
    "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 10,
+   "to": "field",
+   "field": "Page ground: stage painting",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 6,
+   "to": "field",
+   "field": "Headline: what the condition means",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 7,
+   "to": "field",
+   "field": "Your nature under this condition",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 11,
+   "to": "field",
+   "field": "Gifts and costs",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 12,
+   "to": "field",
+   "field": "What helps: the verb",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 13,
+   "to": "field",
+   "field": "What helps: the line",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 14,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.condition",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 18,
+   "to": "field",
+   "field": "Eyebrow: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 7,
+   "to": "field",
+   "field": "Core energy: scroll strip painting",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 6,
+   "to": "field",
+   "field": "Core energy: ink dot",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 9,
+   "to": "field",
+   "field": "Core energy: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 8,
+   "to": "field",
+   "field": "Core energy: element name and character",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 10,
+   "to": "field",
+   "field": "Core energy: element name and character",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 11,
+   "to": "field",
+   "field": "Core energy: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 12,
+   "to": "field",
+   "field": "Core energy: share brush mark",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 14,
+   "to": "field",
+   "field": "Core energy: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 15,
+   "to": "field",
+   "field": "Core energy: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 16,
+   "to": "field",
+   "field": "Core energy: nature and story",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 19,
+   "to": "field",
+   "field": "Its character",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 13,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.core",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 11,
+   "to": "field",
+   "field": "Heading: the functions to grow or to release",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 12,
+   "to": "field",
+   "field": "Heading: function marks",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 13,
+   "to": "field",
+   "field": "Heading of a Balanced chart",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 14,
+   "to": "field",
+   "field": "Start line",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 15,
+   "to": "field",
+   "field": "Release and grow line",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 18,
+   "to": "field",
+   "field": "Energy row: ink dot",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 20,
+   "to": "field",
+   "field": "Energy row: ink dot",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 21,
+   "to": "field",
+   "field": "Energy row: element mark on the dot",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 23,
+   "to": "field",
+   "field": "Energy row: element mark on the dot",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 16,
+   "to": "field",
+   "field": "Energy row: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 19,
+   "to": "field",
+   "field": "Energy row: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 17,
+   "to": "field",
+   "field": "Energy row: function mark in the headline",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 25,
+   "to": "field",
+   "field": "Energy row: face chip",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 26,
+   "to": "field",
+   "field": "Energy row: face chip",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 27,
+   "to": "field",
+   "field": "Energy row: face chip",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 28,
+   "to": "field",
+   "field": "Energy row: face chip",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 29,
+   "to": "field",
+   "field": "Energy row: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 30,
+   "to": "field",
+   "field": "Energy row: why line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 31,
+   "to": "field",
+   "field": "Energy row: why line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 32,
+   "to": "field",
+   "field": "Energy row: face text",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 33,
+   "to": "field",
+   "field": "Energy row: face text",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 39,
+   "to": "field",
+   "field": "Next card: claim of the Domains reading",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 9,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 10,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 34,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 35,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 36,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 37,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 38,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.dm.energies",
+   "ord": 40,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 6,
+   "to": "field",
+   "field": "Condition pill: name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 8,
+   "to": "field",
+   "field": "Condition pill: mark",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 10,
+   "to": "field",
+   "field": "Gauge: Day Master seal over the dial",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 12,
+   "to": "field",
+   "field": "Gauge: run dial",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 9,
+   "to": "field",
+   "field": "Gauge: takes in and spends, two brush marks",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 15,
+   "to": "field",
+   "field": "Gauge: takes in and spends, two brush marks",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 11,
+   "to": "field",
+   "field": "Gauge: takes in and spends, the two percents",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 16,
+   "to": "field",
+   "field": "Gauge: function marks of each side",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 17,
+   "to": "field",
+   "field": "Gauge: function names of each side",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 18,
+   "to": "field",
+   "field": "Gauge: function names of each side",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 19,
+   "to": "field",
+   "field": "Run headline",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 21,
+   "to": "field",
+   "field": "You will recognise it: scenes",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 26,
+   "to": "field",
+   "field": "Codex: how the condition works",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 25,
+   "to": "field",
+   "field": "Codex: which element is Body and which is Mind",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 27,
+   "to": "field",
+   "field": "Codex: score line",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 34,
+   "to": "field",
+   "field": "Codex: test row, passed or not and its points",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 35,
+   "to": "field",
+   "field": "Codex: test row, passed or not and its points",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 36,
+   "to": "field",
+   "field": "Codex: test row, passed or not and its points",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 37,
+   "to": "field",
+   "field": "Codex: test row, passed or not and its points",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 38,
+   "to": "field",
+   "field": "Codex: test row, passed or not and its points",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 39,
+   "to": "field",
+   "field": "Codex: test row, passed or not and its points",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 40,
+   "to": "field",
+   "field": "Codex: test row, the line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 41,
+   "to": "field",
+   "field": "Codex: test row, the line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 42,
+   "to": "field",
+   "field": "Codex: test row, the line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 43,
+   "to": "field",
+   "field": "Codex: test row, the line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 44,
+   "to": "field",
+   "field": "Codex: test row, the line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 45,
+   "to": "field",
+   "field": "Codex: test row, the line",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 14,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 24,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 28,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 30,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 31,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 32,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.run",
+   "ord": 33,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 6,
+   "to": "field",
+   "field": "Day Master painting",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 8,
+   "to": "field",
+   "field": "Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 9,
+   "to": "field",
+   "field": "Stem character, polarity and element",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 10,
+   "to": "field",
+   "field": "Stem character, polarity and element",
+   "folded": true
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 11,
+   "to": "field",
+   "field": "Three keywords",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 12,
+   "to": "field",
+   "field": "Overview",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 13,
+   "to": "field",
+   "field": "Inscription",
+   "folded": false
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 15,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.dm.who",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 4,
+   "to": "field",
+   "field": "Pager: the energy before and the energy after",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 6,
+   "to": "field",
+   "field": "Energy tile: scroll strip painting",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 7,
+   "to": "field",
+   "field": "Energy tile: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 8,
+   "to": "field",
+   "field": "Energy tile: ink dot",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 11,
+   "to": "field",
+   "field": "Energy tile: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 9,
+   "to": "field",
+   "field": "Energy tile: element name and character",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 10,
+   "to": "field",
+   "field": "Energy tile: element name and character",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 12,
+   "to": "field",
+   "field": "Energy tile: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 13,
+   "to": "field",
+   "field": "Energy tile: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 14,
+   "to": "field",
+   "field": "Energy tile: nature line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 15,
+   "to": "field",
+   "field": "Energy tile: nature line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 17,
+   "to": "field",
+   "field": "Energy tile: relation mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 20,
+   "to": "field",
+   "field": "Energy tile: relation mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 16,
+   "to": "field",
+   "field": "Energy tile: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 19,
+   "to": "field",
+   "field": "Energy tile: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 23,
+   "to": "field",
+   "field": "Energy tile: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 18,
+   "to": "field",
+   "field": "Energy tile: the energy's ink dot in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 24,
+   "to": "field",
+   "field": "Energy tile: the energy's ink dot in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 22,
+   "to": "field",
+   "field": "Energy tile: element mark on that dot",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 27,
+   "to": "field",
+   "field": "Energy tile: element mark on that dot",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 28,
+   "to": "field",
+   "field": "Energy tile: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 29,
+   "to": "field",
+   "field": "Energy tile: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 30,
+   "to": "field",
+   "field": "Energy tile: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 31,
+   "to": "field",
+   "field": "Energy tile: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 34,
+   "to": "field",
+   "field": "Function tile: function emblem",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 35,
+   "to": "field",
+   "field": "Function tile: function line",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 36,
+   "to": "field",
+   "field": "Function tile: three words",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 37,
+   "to": "field",
+   "field": "Function tile: measure name",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 41,
+   "to": "field",
+   "field": "Function tile: measure name",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 38,
+   "to": "field",
+   "field": "Function tile: level mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 40,
+   "to": "field",
+   "field": "Function tile: level mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 42,
+   "to": "field",
+   "field": "Function tile: thread and bead",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 44,
+   "to": "field",
+   "field": "Function tile: thread and bead",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 45,
+   "to": "field",
+   "field": "Function tile: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 46,
+   "to": "field",
+   "field": "Function tile: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 47,
+   "to": "field",
+   "field": "Function tile: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 48,
+   "to": "field",
+   "field": "Function tile: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 49,
+   "to": "field",
+   "field": "Function tile: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 52,
+   "to": "field",
+   "field": "Function tile: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 53,
+   "to": "field",
+   "field": "Function tile: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 55,
+   "to": "field",
+   "field": "Function tile: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 56,
+   "to": "field",
+   "field": "Function tile: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 50,
+   "to": "field",
+   "field": "Function tile: teaser line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 51,
+   "to": "field",
+   "field": "Function tile: teaser line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy",
+   "ord": 54,
+   "to": "field",
+   "field": "Function tile: function mark inside the teaser",
+   "folded": false
+  },
+  {
+   "page": "reading.energy",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 5,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 25,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 26,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 32,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 39,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "reading.energy",
+   "ord": 43,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 6,
+   "to": "field",
+   "field": "Eyebrow: function mark",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 8,
+   "to": "field",
+   "field": "Keyword strip",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 9,
+   "to": "field",
+   "field": "Keyword: heading",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 10,
+   "to": "field",
+   "field": "Keyword: reading",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 11,
+   "to": "field",
+   "field": "Closing painting",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 13,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.keywords",
+   "ord": 14,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 7,
+   "to": "field",
+   "field": "Heading: the function name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 8,
+   "to": "field",
+   "field": "Heading: function mark",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 9,
+   "to": "field",
+   "field": "Measure: name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 10,
+   "to": "field",
+   "field": "Measure: where you stand, in words",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 11,
+   "to": "field",
+   "field": "Measure: where you stand, in words",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 12,
+   "to": "field",
+   "field": "Measure: ask line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 13,
+   "to": "field",
+   "field": "Measure: ask line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 14,
+   "to": "field",
+   "field": "Measure: level mark",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 17,
+   "to": "field",
+   "field": "Measure: thread and bead",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 18,
+   "to": "field",
+   "field": "Measure: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 19,
+   "to": "field",
+   "field": "Measure: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 20,
+   "to": "field",
+   "field": "Measure: the two ends of the thread",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 15,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 16,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 21,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.measures",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 7,
+   "to": "field",
+   "field": "Function emblem",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 8,
+   "to": "field",
+   "field": "Title",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 9,
+   "to": "field",
+   "field": "Definition: lead sentence",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 10,
+   "to": "field",
+   "field": "Scroll strip painting",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 11,
+   "to": "field",
+   "field": "Definition: the rest",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 13,
+   "to": "field",
+   "field": "In you it shows as: keywords",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 14,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.open",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 6,
+   "to": "field",
+   "field": "Head: function mark",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 7,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 8,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 9,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 11,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 12,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 13,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 14,
+   "to": "field",
+   "field": "State line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 15,
+   "to": "field",
+   "field": "State line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 16,
+   "to": "field",
+   "field": "State line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 18,
+   "to": "field",
+   "field": "Remedy door: the energy to seek",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 19,
+   "to": "field",
+   "field": "Remedy door: ink dot of the energy to seek",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 21,
+   "to": "field",
+   "field": "Remedy door: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 22,
+   "to": "field",
+   "field": "Remedy door: function badge",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 17,
+   "to": "field",
+   "field": "Advice",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 24,
+   "to": "field",
+   "field": "To try",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 25,
+   "to": "field",
+   "field": "To try",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 26,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.remedy",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 6,
+   "to": "field",
+   "field": "Head: function mark",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 7,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 8,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 10,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 11,
+   "to": "field",
+   "field": "Head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 12,
+   "to": "field",
+   "field": "Where it runs: lead line",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 13,
+   "to": "field",
+   "field": "Where it runs: three doors, the part of life",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 14,
+   "to": "field",
+   "field": "Where it runs: three doors, the part of life",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 15,
+   "to": "field",
+   "field": "Where it runs: three doors, the mark",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 18,
+   "to": "field",
+   "field": "To try",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 19,
+   "to": "field",
+   "field": "To try",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 20,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 21,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.fn.where",
+   "ord": 22,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 8,
+   "to": "field",
+   "field": "Share box: ink dot",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 10,
+   "to": "field",
+   "field": "Share box: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 9,
+   "to": "field",
+   "field": "Share box: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 7,
+   "to": "field",
+   "field": "Share box: amount mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 11,
+   "to": "field",
+   "field": "Share box: amount mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 14,
+   "to": "field",
+   "field": "In you",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 15,
+   "to": "field",
+   "field": "In you",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 13,
+   "to": "field",
+   "field": "You might notice",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 12,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 16,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 17,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.hold",
+   "ord": 19,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 6,
+   "to": "field",
+   "field": "Nature card: scroll strip painting",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 7,
+   "to": "field",
+   "field": "Nature card: eyebrow",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 8,
+   "to": "field",
+   "field": "Nature card: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 9,
+   "to": "field",
+   "field": "Nature card: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 13,
+   "to": "field",
+   "field": "Nature card: relation mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 14,
+   "to": "field",
+   "field": "Nature card: relation mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 10,
+   "to": "field",
+   "field": "Nature card: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 11,
+   "to": "field",
+   "field": "Nature card: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 12,
+   "to": "field",
+   "field": "Nature card: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 15,
+   "to": "field",
+   "field": "Nature card: the energy's ink dot in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 16,
+   "to": "field",
+   "field": "Nature card: the energy's ink dot in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 19,
+   "to": "field",
+   "field": "Nature card: element mark on that dot",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 20,
+   "to": "field",
+   "field": "Nature card: element mark on that dot",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 21,
+   "to": "field",
+   "field": "Nature card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 22,
+   "to": "field",
+   "field": "Nature card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 23,
+   "to": "field",
+   "field": "Nature card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 24,
+   "to": "field",
+   "field": "Nature card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 25,
+   "to": "field",
+   "field": "Nature line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 26,
+   "to": "field",
+   "field": "Nature line",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 17,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 27,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 28,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.nature",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 4,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 5,
+   "to": "field",
+   "field": "Reader progress (page k of n, minutes)",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 3,
+   "to": "field",
+   "field": "Back row: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 7,
+   "to": "field",
+   "field": "Mechanism: function emblem",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 8,
+   "to": "field",
+   "field": "Mechanism: heading",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 9,
+   "to": "field",
+   "field": "Mechanism: classical line",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 10,
+   "to": "field",
+   "field": "Mechanism: how the energy acts on you",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 11,
+   "to": "field",
+   "field": "Mechanism: how the energy acts on you",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 12,
+   "to": "field",
+   "field": "Across your chart: heading",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 14,
+   "to": "field",
+   "field": "When it comes: ink dot of each decade",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 15,
+   "to": "field",
+   "field": "When it comes: ink dot of each decade",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 16,
+   "to": "field",
+   "field": "When it comes: element mark on each dot",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 17,
+   "to": "field",
+   "field": "When it comes: element mark on each dot",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 18,
+   "to": "field",
+   "field": "When it comes: start age of each decade",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 19,
+   "to": "field",
+   "field": "When it comes: start age of each decade",
+   "folded": true
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 21,
+   "to": "field",
+   "field": "When it comes and when it returns: note line",
+   "folded": false
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 20,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 23,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.energy.own.why",
+   "ord": 24,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 5,
+   "to": "field",
+   "field": "Card: stem line",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 6,
+   "to": "field",
+   "field": "Card: taichi mark",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 7,
+   "to": "field",
+   "field": "Card: Day Master plate",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 8,
+   "to": "field",
+   "field": "Card: Day Master name",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 9,
+   "to": "field",
+   "field": "Card: condition pill, name",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 10,
+   "to": "field",
+   "field": "Card: condition pill, mark",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 17,
+   "to": "field",
+   "field": "Five energies: ink dot",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 18,
+   "to": "field",
+   "field": "Five energies: element mark on the dot",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 19,
+   "to": "field",
+   "field": "Five energies: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 16,
+   "to": "field",
+   "field": "Five energies: element name",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 20,
+   "to": "field",
+   "field": "Five energies: function name",
+   "folded": true
+  },
+  {
+   "page": "reading.share",
+   "ord": 21,
+   "to": "field",
+   "field": "Five energies: function name",
+   "folded": true
+  },
+  {
+   "page": "reading.share",
+   "ord": 25,
+   "to": "field",
+   "field": "Circle: plates",
+   "folded": false
+  },
+  {
+   "page": "reading.share",
+   "ord": 26,
+   "to": "field",
+   "field": "Circle: names under the plates",
+   "folded": true
+  },
+  {
+   "page": "reading.share",
+   "ord": 27,
+   "to": "field",
+   "field": "Circle: names under the plates",
+   "folded": true
+  },
+  {
+   "page": "reading.share",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 3,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "reading.share",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 13,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 14,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 22,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 23,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 24,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 28,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 29,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 30,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 31,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 32,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.share",
+   "ord": 33,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 34,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.share",
+   "ord": 35,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 1,
+   "to": "field",
+   "field": "Raised wheel: dominance wheel",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 2,
+   "to": "field",
+   "field": "Raised wheel: release and grow zones",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 3,
+   "to": "field",
+   "field": "Raised wheel: Day Master seal at the centre",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 4,
+   "to": "field",
+   "field": "Raised wheel: Day Master seal at the centre",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 5,
+   "to": "field",
+   "field": "Raised wheel: painted dot of each node",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 6,
+   "to": "field",
+   "field": "Raised wheel: element mark of each node",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 7,
+   "to": "field",
+   "field": "Raised wheel: share of each node",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 8,
+   "to": "field",
+   "field": "Raised wheel: role pip of each node",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 9,
+   "to": "field",
+   "field": "Raised wheel: role pip of each node",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 10,
+   "to": "field",
+   "field": "Raised wheel: function name of each node",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 11,
+   "to": "field",
+   "field": "Raised wheel: function name of each node",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 12,
+   "to": "field",
+   "field": "Raised wheel: relation label of each node",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 21,
+   "to": "field",
+   "field": "Sheet head: element mark",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 16,
+   "to": "field",
+   "field": "Sheet head: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 17,
+   "to": "field",
+   "field": "Sheet head: headline",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 22,
+   "to": "field",
+   "field": "Sheet head: function line",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 23,
+   "to": "field",
+   "field": "Sheet head: function line",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 24,
+   "to": "field",
+   "field": "Sheet head: function mark in the line",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 13,
+   "to": "field",
+   "field": "Sheet head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 14,
+   "to": "field",
+   "field": "Sheet head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 15,
+   "to": "field",
+   "field": "Sheet head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 18,
+   "to": "field",
+   "field": "Sheet head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 19,
+   "to": "field",
+   "field": "Sheet head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 20,
+   "to": "field",
+   "field": "Sheet head: role pill",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 25,
+   "to": "field",
+   "field": "Sheet head: share of the chart",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 26,
+   "to": "field",
+   "field": "Card: scroll strip painting",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 27,
+   "to": "field",
+   "field": "Card: scroll strip painting",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 30,
+   "to": "field",
+   "field": "Card: relation mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 34,
+   "to": "field",
+   "field": "Card: relation mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 28,
+   "to": "field",
+   "field": "Card: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 29,
+   "to": "field",
+   "field": "Card: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 33,
+   "to": "field",
+   "field": "Card: Day Master seal in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 31,
+   "to": "field",
+   "field": "Card: the energy's ink dot in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 32,
+   "to": "field",
+   "field": "Card: the energy's ink dot in the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 35,
+   "to": "field",
+   "field": "Card: element mark on that dot",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 36,
+   "to": "field",
+   "field": "Card: element mark on that dot",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 39,
+   "to": "field",
+   "field": "Card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 40,
+   "to": "field",
+   "field": "Card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 41,
+   "to": "field",
+   "field": "Card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 42,
+   "to": "field",
+   "field": "Card: caption of the mark",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 43,
+   "to": "field",
+   "field": "Card: function mark",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 44,
+   "to": "field",
+   "field": "Card: function name",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 45,
+   "to": "field",
+   "field": "Card: function name",
+   "folded": true
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 47,
+   "to": "field",
+   "field": "Button: read the function's energy",
+   "folded": false
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 37,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 38,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 46,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.sheet",
+   "ord": 48,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 1,
+   "to": "field",
+   "field": "Watermark sign",
+   "folded": false
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 4,
+   "to": "field",
+   "field": "Chip: the condition word",
+   "folded": false
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 8,
+   "to": "field",
+   "field": "Chip: condition mark",
+   "folded": false
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 13,
+   "to": "field",
+   "field": "Body: the fixed words",
+   "folded": false
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 14,
+   "to": "field",
+   "field": "Body: the condition word",
+   "folded": false
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 2,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 11,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 12,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 16,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 17,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "reading.wordsheet",
+   "ord": 18,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "app.error",
+   "ord": 1,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "app.error",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "app.error",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "app.tabbar",
+   "ord": 1,
    "to": "fixed",
    "list": "icons"
   }

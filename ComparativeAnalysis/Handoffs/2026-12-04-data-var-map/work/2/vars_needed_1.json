@@ -47,33 +47,6 @@
       "proof": "components/onboarding/OnboardingSteps.jsx:498 calls searchCities(q, {count: 5}) and line 678 joins admin1 and country with a middle dot."
     },
     {
-      "id": "code.archetypeSchema.ELEMENTS",
-      "type": "text.vocab",
-      "name": "Name of an element (Wood, Fire, Earth, Metal, Water)",
-      "axis": "ELEMENT",
-      "count": 5,
-      "forms": 1,
-      "form_axis": null,
-      "alternates": 1,
-      "units": 5,
-      "written": 5,
-      "status": "live",
-      "source": {
-        "kind": "code",
-        "path": "contract/archetypeSchema.js",
-        "key": "ELEMENTS"
-      },
-      "pages": [],
-      "flags": [
-        "NOT_IN_STATION"
-      ],
-      "flag_note": {
-        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
-      },
-      "notes": "",
-      "proof": "journeyData.js:28 EL_NAME holds the five names and buildJourneyModel line 398 sets name: EL_NAME[e.el] on every energy row."
-    },
-    {
       "id": "code.k2.K2_FUNCTIONS",
       "type": "text.vocab",
       "name": "Function name (Body, Mind, Expression, Action, Order)",
@@ -144,7 +117,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "Worked from the chart, never written. Ten values, one a stem.",
-      "proof": "journeyData.js:538 stem: ec.stem and :542 stemLit built from the stem, STEM_YIN and the core element name. LadderViews.jsx:90 prints {m.archetype} · {m.stem}."
+      "proof": "journeyData.js:535 stem: ec.stem and :543 stemLit built from the stem, STEM_YIN and the core element name. LadderViews.jsx:90 prints {m.archetype} · {m.stem}."
     },
     {
       "id": "derived.dm_strength_tests",
@@ -167,7 +140,7 @@
       "flags": [],
       "flag_note": {},
       "notes": "Engine facts behind the score. The written line of each test is tpl_codex_tests.",
-      "proof": "journeyData.js:1001 to 1016 reads chart.dayMaster.strengthTests (season, root, allies: ok, and the count of allies) and prints +4, +2, +1 or +0 for each."
+      "proof": "journeyData.js:996 to 1012 reads chart.dayMaster.strengthTests (season, root, allies: ok, and the count of allies) and prints +4, +2, +1 or +0 for each."
     },
     {
       "id": "code.MergedViews.pillOf",
@@ -194,7 +167,229 @@
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole.",
-      "proof": "MergedViews.jsx:227 pillOf gives Release (pole friction), Grow (pole catalyst) or Keep (a Balanced chart), with \"it\" added on a button. WheelMotion.jsx:68 VERB holds the same three words for the wheel, and JourneyStage.jsx:515 to 518 writes them on the result pill."
+      "proof": "MergedViews.jsx:227 pillOf gives Release (pole friction), Grow (pole catalyst) or Keep (a Balanced chart), with \"it\" added on a button. WheelMotion.jsx:69 VERB holds the same three words for the wheel, and JourneyStage.jsx:515 to 518 writes them on the result pill."
+    },
+    {
+      "id": "code.journeyData.EL_HZ",
+      "type": "text.vocab",
+      "name": "Element character (木, 火, 土, 金, 水)",
+      "axis": "ELEMENT",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 5,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/journeyData.js",
+        "key": "EL_HZ"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+      },
+      "notes": "One id for the character of an element wherever a page prints it.",
+      "proof": "journeyData.js:29 EL_HZ holds the five characters. RunSequence.jsx:52 HAN holds the same five and prints one beside the core energy's name (line 144)."
+    },
+    {
+      "id": "metric.intake_spend.percent",
+      "type": "metric",
+      "name": "What adds to you and what spends you: two percents of the chart",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 2,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 2,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/RunSequence.jsx",
+        "key": "RunSequence · takes, spends"
+      },
+      "outcomes": {
+        "range": "two whole percents that sum to 100",
+        "count": null
+      },
+      "pages": [],
+      "flags": [
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "AXIS_CHANGED": "A chart-level measure with no archetype axis, filed under TEMPLATED as the base files the condition and the strength score."
+      },
+      "notes": "A measure family the inventory missed. Worked from the five element shares and the function of each element. Two marks, takes in and spends.",
+      "proof": "RunSequence.jsx:101 to 104: adds = the energies whose function is Body or Mind, takes = the sum of their shares, spends = the sum of the other three. Line 165 and 166 draw each as a brush stroke out of 100 (BrushLevel level={takes} max={100})."
+    },
+    {
+      "id": "code.RunSequence.body_mind_line",
+      "type": "text.template",
+      "name": "Codex line: which element is your Body and which is your Mind",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/RunSequence.jsx",
+        "key": "RunSequence, line 184"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+      },
+      "notes": "Slots: two element names.",
+      "proof": "RunSequence.jsx:184: <p>For you, Body is <b>{g.body}</b> and Mind is <b>{g.mind}</b>.</p>. g.body is the core element name and g.mind the name of the element that feeds it (journeyData.js:1067)."
+    },
+    {
+      "id": "code.DomainsViews.claim",
+      "type": "text.template",
+      "name": "Claim line of the Domains reading (which parts of life carry the most weight)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/DomainsViews.jsx",
+        "key": "claim, line 72"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+      },
+      "notes": "Slots: one or two names of parts of life (DOMAIN 8). Three sentence forms: one part, two parts, and spread evenly.",
+      "proof": "The sentence \"{Domain} carries the most weight in your life\" is written in code four times: DomainsViews.jsx:72, DepthViews.jsx:117, V5Views.jsx:164 and JourneyStage.jsx:596 (v5Next.domains, the title of the next card at the end of the Day Master reading). Two parts of life share it when they tie."
+    },
+    {
+      "id": "metric.relation.family",
+      "type": "metric",
+      "name": "Relation mark: how an energy stands to the Day Master (own, feeds you, shapes you, you feed, you shape)",
+      "axis": "ELEMENT",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/journeyData.js",
+        "key": "buildElementScreen · edge (lines 603 to 607)"
+      },
+      "outcomes": {
+        "axis": "FAMILY",
+        "count": 5
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "A measure family the inventory missed. One mark an energy. Its outcome is the energy's relation to the Day Master, the same class as FAMILY seen from the Day Master (ruling 3).",
+      "proof": "journeyData.js:603 to 607 works the edge {a, b, verb} of an energy and the core from FEEDS and TAMES (verb core, feeds or tames). EnergyJourney.jsx:183 RelationMark draws it: the Day Master seal and the energy's ink dot, set apart with a bleed for feeds, overlapped with a cut for shapes, or the seal alone with 主 for the core's own element."
+    },
+    {
+      "id": "code.EnergyJourney.RelationMark",
+      "type": "text.template",
+      "name": "Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you)",
+      "axis": "FAMILY",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 5,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/EnergyJourney.jsx",
+        "key": "RelationMark · said (line 193), and the core form at lines 186 to 190"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words are written in JSX and the station has no file for them (ruling 12).",
+        "AXIS_CHANGED": "FAMILY: one class of 5 under five key sets and two station folders (ruling 3). Here it is the energy's relation to the Day Master."
+      },
+      "notes": "Five forms, one a relation. Slot: one element name. The census note that names tpl_cycle_line relation_labels as its source is not what the code reads (disputes_1.md).",
+      "proof": "EnergyJourney.jsx:193: said = a === coreEl ? `You ${feeds ? 'feed' : 'shape'} ${EL_NAME[b]}` : `${EL_NAME[a]} ${feeds ? 'feeds' : 'shapes'} ${b === coreEl ? 'you' : EL_NAME[b]}`. Line 209 prints it after 生 or 克. The core form prints 主 and \"your own energy\". No table is read: the verbs are written in JSX."
+    },
+    {
+      "id": "code.journeyData.mechTitle",
+      "type": "text.template",
+      "name": "Heading of the mechanism (Why Wood is your Mind, or The energy that is you)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 2,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 2,
+      "written": 2,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/journeyData.js",
+        "key": "buildElementScreen · mechTitle (line 657)"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+      },
+      "notes": "Two forms: the core, and any other energy. Slots: an element name and a function name.",
+      "proof": "journeyData.js:657: mechTitle: r.isCore ? 'The energy that is you' : `Why ${r.name} is your ${fnLabel}`."
+    },
+    {
+      "id": "code.V5Views.AcrossChart",
+      "type": "text.template",
+      "name": "When an energy comes and returns: the note lines of the across-your-chart box",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/V5Views.jsx",
+        "key": "AcrossChart (lines 251 to 278)"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
+      },
+      "notes": "Three forms: one decade, several decades, the periods of today. Slots: start ages, an element name, the names of the periods (Today, This month, This year).",
+      "proof": "V5Views.jsx:267: \"Your ten years from age {n} carry {El}.\" or \"Your decades from ages {list} carry {El}.\". Line 274: \"{Today, This month and This year} carry {El}. Open your Almanac.\". The heading at line 259 is \"{EL} ACROSS YOUR CHART\"."
     }
   ]
 }

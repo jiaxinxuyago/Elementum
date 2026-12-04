@@ -56,8 +56,8 @@ def hit(m, r):
         vals = [x if isinstance(x, str) else json.dumps(x, ensure_ascii=False) for x in (r.get('labels') or []) + (r.get('samples') or [])]
         if not any(re.search(m['smp'], v) for v in vals): return False
     return True
-def F(name, type, vars, match, frm='free', locked=None, singleton=False, note='', flags=None):
-    return dict(name=name, type=type, vars=vars, match=match if isinstance(match, list) else [match], frm=frm, locked=locked or [], singleton=singleton, note=note, flags=flags or [])
+def F(name, type, vars, match, frm='free', locked=None, singleton=False, note='', flags=None, first=False, share=False):
+    return dict(first=first, share=share, name=name, type=type, vars=vars, match=match if isinstance(match, list) else [match], frm=frm, locked=locked or [], singleton=singleton, note=note, flags=flags or [])
 def FX(match, lst=None, name=None):
     """a row that goes to a fixed list by decision (a data class that is in truth fixed), with a name if the raw value is not fit to print"""
     return dict(match=match if isinstance(match, list) else [match], lst=lst, name=name)
@@ -86,15 +86,21 @@ def build(write=True):
         if pid not in PAGES:
             continue
         d = PAGES[pid]; meta = META[pid]; rows = sorted(target.get(pid, []), key=lambda r: (r['page'] != pid, r['page'], r['ord']))
-        used = {}; fields = []; names = set()
+        used = {}; fields = []; names = set(); shared = {}
+        claimed = {}
+        for f in sorted(d['fields'], key=lambda f: (f['share'], not f['first'])):
+            mine = []
+            for m in f['match']:
+                got = [r for r in rows if (f['share'] or (r['page'], r['ord']) not in used) and hit(m, r)]
+                if not got and not m['opt']: errs.append(f'{pid} / {f["name"]}: a matcher finds no raw row: {json.dumps({k: v for k, v in m.items() if v}, ensure_ascii=False)}')
+                for r in got:
+                    if not f['share']: used[(r['page'], r['ord'])] = f['name']
+                    mine.append(r)
+            claimed[f['name']] = mine
         for f in d['fields']:
             if f['name'] in names: errs.append(f'{pid}: field name twice: {f["name"]}')
             names.add(f['name'])
-            mine = []
-            for m in f['match']:
-                got = [r for r in rows if (r['page'], r['ord']) not in used and hit(m, r)]
-                if not got and not m['opt']: errs.append(f'{pid} / {f["name"]}: a matcher finds no raw row: {json.dumps({k: v for k, v in m.items() if v}, ensure_ascii=False)}')
-                for r in got: used[(r['page'], r['ord'])] = f['name']; mine.append(r)
+            mine = sorted(claimed[f['name']], key=lambda r: (r['page'] != pid, r['page'], r['ord']))
             vs = []; flags = list(f['flags']); fnotes = []
             for item in f['vars']:
                 it = {'var': item} if isinstance(item, str) else dict(item)
@@ -124,14 +130,18 @@ def build(write=True):
             if f['locked']: rec['locked_for'] = f['locked']
             rec.update({'singleton': f['singleton'], 'sel': own[0]['sel'], 'flags': flags, 'note': clean(note)})
             fields.append(rec)
+            if f['share']:
+                for r in mine: shared.setdefault((r['page'], r['ord']), []).append(f['name'])
+                continue
             for r in mine:
                 t = {'page': r['page'], 'ord': r['ord'], 'to': 'field', 'field': f['name'], 'folded': len(mine) > 1}
                 if r['page'] != pid: t['at'] = pid
                 trace.append(t)
+        for t in trace:
+            if t.get('to') == 'field' and (t.get('at') or t['page']) == pid and (t['page'], t['ord']) in shared: t['also'] = shared[(t['page'], t['ord'])]
         fixed = {'labels': [], 'icons': [], 'images': [], 'marks': []}
         def add(lst, v):
-            v = clean(v)
-            if v not in fixed[lst]: fixed[lst].append(v)
+            if v not in fixed[lst]: fixed[lst].append(v)   # an interface string is kept as the page prints it
         fxused = {}
         for x in d['fx']:
             for m in x['match']:
@@ -145,12 +155,17 @@ def build(write=True):
             if r.get('cls') in DATA_CLS and not x:
                 errs.append(f'{pid}: raw {r["page"]} ord {r["ord"]} is {r["cls"]}, has no field and no fixed decision: {r["sel"][-60:]} {str(r.get("samples"))[:70]}')
             lst = (x or {}).get('lst') or {'text': 'labels', 'icon': 'icons', 'image': 'images', 'mark': 'marks'}[r['kind']]
-            if x and x.get('name'): vals = [x['name']]
+            if x and x.get('name'): vals = x['name'] if isinstance(x['name'], list) else [x['name']]
             elif r['kind'] == 'mark':
                 vals = [next((n for rx, n in MARK_NAMES if re.search(rx, r['sel'])), None)]
                 if not vals[0]: errs.append(f'{pid}: fixed mark with no name: {r["page"]} ord {r["ord"]} {r["sel"][-60:]}'); vals = []
             else:
-                vals = [ICON_NAMES.get(v, v) for v in (r.get('labels') or r.get('samples') or [])]
+                vals = r.get('labels') or r.get('samples') or []
+                pats = r.get('patterns') or []
+                if r['kind'] in ('icon', 'image') and pats:
+                    if all('{' not in p and '#' not in p for p in pats) and len(pats) >= len(vals): vals = pats
+                    elif len(pats) == 1 and '{el}' in pats[0] and '#' not in pats[0]: vals = [pats[0].replace('{el}', e) for e in ('wood', 'fire', 'earth', 'metal', 'water')]
+                vals = [ICON_NAMES.get(v, v) for v in vals]
             for v in vals: add(lst, v)
             t = {'page': r['page'], 'ord': r['ord'], 'to': 'fixed', 'list': lst}
             if r['page'] != pid: t['at'] = pid

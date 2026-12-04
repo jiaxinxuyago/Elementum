@@ -22,6 +22,8 @@ for f in sorted(glob.glob(OUT+'vars_needed_*.json')):
     try:
         j=json.load(open(f))
         for x in (j.get('variables') if isinstance(j,dict) else j): OTHERS.setdefault(x['id'],x)
+        for x in (j.get('axes_needed',[]) if isinstance(j,dict) else []):
+            if x['id'] not in AXES: AXES[x['id']]=dict(x,proposed_by=os.path.basename(f))
     except Exception as e: print('could not read',f,e)
 PAGES={}; OBS=[]; OBS_TRACE={}
 DATA_CLS=('VARIES','STATION','DERIVED','CODE-BUILT','CODE-DRAWN','UNPROVEN')
@@ -84,14 +86,14 @@ def build(quiet=False):
                 if ax and ax['count']!=count and not (axis=='EVENT_KIND_GATE' and count==25): errs.append(f'{pid} / {f["name"]}: {vid} count {count} is not axis {axis} count {ax["count"]}')
                 for fl in vflags:
                     if fl not in flags: flags.append(fl)
-                    if any(l.startswith(fl+':') or l==fl for l in fnotes): continue
                     t=(v.get('flag_note') or {}).get(fl) or ''
                     if not t:
                         for a in axl:
                             t=(a.get('flag_note') or {}).get(fl) or ''
                             if t: break
                     t=first_sentence(t)
-                    fnotes.append(fl+': '+t if t else fl)
+                    line=fl+': '+t if t else fl
+                    if line not in fnotes and not (not t and any(l.startswith(fl+':') for l in fnotes)): fnotes.append(line)
             for o in f['ords']:
                 if o not in raw: errs.append(f'{pid} / {f["name"]}: no raw ord {o}'); continue
                 if o in used: errs.append(f'{pid}: ord {o} used twice ({used[o]} and {f["name"]})')
@@ -100,7 +102,9 @@ def build(quiet=False):
             if not sel: errs.append(f'{pid} / {f["name"]}: no sel')
             note=f['note']
             if fnotes: note=(note.rstrip()+' ' if note else '')+'Flags: '+'. '.join(fnotes)+'.'
-            rec={'field':f['name'],'vars':vs,'type':f['type'],'from':f['frm']}
+            RANK={'free':0,'seeker':1,'advisor':2}; pt=m['tiers'] or ['free','seeker','advisor']
+            low=min(pt,key=lambda t:RANK[t]); frm=f['frm'] if RANK[f['frm']]>=RANK[low] else low   # a field is never seen below the lowest tier of its page
+            rec={'field':f['name'],'vars':vs,'type':f['type'],'from':frm}
             if f['locked']: rec['locked_for']=f['locked']
             rec.update({'singleton':f['singleton'],'sel':sel,'flags':flags,'note':clean(note)})
             fields.append(rec)
@@ -121,6 +125,14 @@ def build(quiet=False):
             trace.append({'page':pid,'ord':o,'to':'fixed','list':lst})
         for l in d['labels']:
             if l not in fixed['labels']: fixed['labels'].append(l)
+        for rd,nm in (('energy','The energy'),('zodiac','The zodiac'),('measures','The measures')):
+            if pid.startswith('almanac.year.'+rd+'.'): fixed['labels'].insert(0,'{Year name} · '+nm)
+        norm=[]
+        for l in fixed['labels']:
+            l=re.sub(r'^Part \d+ of \d+$','Part {k} of {n}',l)
+            if l not in norm: norm.append(l)
+        fixed['labels']=norm
+        fixed['marks']=['Reader progress dots' if x=='progress dots' else x for x in fixed['marks']]
         for k,vv in d['fixed_extra'].items():
             for x in vv:
                 if x not in fixed[k]: fixed[k].append(x)
@@ -133,7 +145,7 @@ def build(quiet=False):
         for o in sorted(BYPAGE.get(pid,{})): trace.append({'page':pid,'ord':o,'to':'obsolete','row':OBS_TRACE[pid]})
     json.dump({'pages':pages},open(OUT+'pages_4.json','w'),ensure_ascii=False,indent=2)
     json.dump({'trace':trace},open(OUT+'trace_4.json','w'),ensure_ascii=False,indent=1)
-    json.dump({'variables':list(NEED.values())},open(OUT+'vars_needed_4.json','w'),ensure_ascii=False,indent=2)
+    json.dump({'variables':list(NEED.values()),'axes_needed':[]},open(OUT+'vars_needed_4.json','w'),ensure_ascii=False,indent=2)
     json.dump({'obsolete':OBS},open(OUT+'obsolete_pages_4.json','w'),ensure_ascii=False,indent=2)
     stamp=datetime.datetime.utcnow().strftime('%H:%M'); old={}
     if os.path.exists(OUT+'PROGRESS_4.md'):

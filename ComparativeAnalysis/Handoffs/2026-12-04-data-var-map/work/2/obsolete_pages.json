@@ -1,0 +1,98 @@
+{
+  "obsolete": [
+    {
+      "id": "legacy.manual",
+      "what": "page",
+      "type": null,
+      "axis": null,
+      "count": null,
+      "units": null,
+      "words": null,
+      "lives_in": "src/components/dashboard/EnergyManualScreen.jsx. Its text: src/content STEM_CARD_DATA and TG_CARD_DATA, held in the station only as __ore (STEM and GOD files)",
+      "status": "old_design_only",
+      "retired": null,
+      "why": "The Energy Manual opens by its route alone. No door of the new design leads to it (work/1a/pages.json obsolete_pages, ruling 11). To be deleted on release.",
+      "replaced_by": "The readings of the new design: reading.daymaster.*, reading.dm.*, guidance.domain.*, guidance.chapters.*",
+      "flags": [
+        "NO_DOOR"
+      ],
+      "name": "Energy Manual (no door in the new design)",
+      "component": "EnergyManualScreen",
+      "reach": "__goto('app-manual') only",
+      "census": {
+        "snapshots": 3,
+        "fields_dropped": 11
+      },
+      "what_it_drew": [
+        "A setup step: pick parts of life and a focus, then Generate (kept in local storage)",
+        "One tab a part of life, three sections each",
+        "Natal reading: the Day Master name and lines of the legacy stem card (STEM_CARD_DATA identity and yourNature, EnergyManualScreen.jsx:63)",
+        "Dominant lens: the legacy ten-god card of the month stem's god (TG_CARD_DATA[god].domainSignatures, line 72 and 131)",
+        "Current chapter: a sentence built in code from the current decade and year (\"Right now you are in the {element} Decade (age a to b), and {year} runs on {element}\", line 135)",
+        "An \"Ask your consultant\" link for Advisor",
+        "Fixed art: /art/fhdr-manual.png and /concept-arts/sections/guide_manual.png"
+      ]
+    },
+    {
+      "id": "legacy.selfreport",
+      "what": "page",
+      "type": null,
+      "axis": null,
+      "count": null,
+      "units": null,
+      "words": null,
+      "lives_in": "src/components/dashboard/SelfReportScreen.jsx and src/content/selfReportContent.js. Station: TEMPLATED/tpl_self_report.json",
+      "status": "parked_by_ruling",
+      "retired": null,
+      "why": "Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). A reader who owns one still has it sent to the Mentor (consultantPayload.js:162).",
+      "replaced_by": null,
+      "flags": [
+        "NO_DOOR"
+      ],
+      "name": "Self report (no door in the new design)",
+      "component": "SelfReportScreen",
+      "reach": "__goto('app-selfreport') only, or the return from a purchase",
+      "census": {
+        "snapshots": 3,
+        "fields_dropped": 15
+      },
+      "what_it_drew": [
+        "An intake form: life chapter (one of five), key parts of life (several of five), an open note, last updated",
+        "The price and the purchase step (SELF_REPORT_PRICE, the sign-in sheet)",
+        "The composed report: composeSelfReport(chart, intake) fills tpl_self_report (chapter_element 25, domain_element 25, catalyst_close 5 and its fixed lines)",
+        "The line \"Your readings have been recalibrated.\" after a save"
+      ]
+    },
+    {
+      "id": "legacy.energy.domains",
+      "what": "page",
+      "type": null,
+      "axis": null,
+      "count": null,
+      "units": null,
+      "words": null,
+      "lives_in": "src/components/journey/JourneyStage.jsx (the block elSec === 'dom', near line 1461) and EnergyJourney.jsx DomainMap and DomainTiles. Station: POSITION/*.json and GOD/*.json",
+      "status": "old_design_only",
+      "retired": null,
+      "why": "The domains section of an energy (the journey screen elsec with the part dom) is still drawn by the journey stage, and no door of the new design opens it: the new energy page is two tiles (EP1) and its doors lead to the parts mech and fn only (JourneyStage.jsx:1048 to 1050. The door openSec('dom') at line 1067 and line 1129 sits in the branch the switch turns off). The dev hook __journeyGo('elsec', el, 'dom') alone reaches it.",
+      "replaced_by": "guidance.domain.* (the Domains reading in Guidance) and reading.energy.fn.where (the three doors of an energy to grow)",
+      "flags": [
+        "NO_DOOR"
+      ],
+      "name": "An energy's domains section (drawn by the journey stage, no door found in the new design)",
+      "component": "",
+      "reach": "__journeyGo('elsec', el, 'dom') only",
+      "census": {
+        "snapshots": 6,
+        "fields_dropped": 30
+      },
+      "what_it_drew": [
+        "The heading THE DOMAINS and \"What it rules in your life\"",
+        "A map of the eight parts of life with the ones this energy rules lit (DomainMap, EnergyJourney.jsx:136)",
+        "Tiles of the parts of life the energy holds a seat in (DomainTiles)",
+        "One block a god the energy shows as: persona name, definition line, the god's function line, its parts of life (buildElementScreen faces, journeyData.js:763 to 771: GOD.persona_name, GOD.definition_line, ELEMENT_GOD.k2_functional, GOD.domains)",
+        "The seats list of each god: seat name, its Chinese name and slot, the seat reading, its people, shadow line, health line and turn (POSITION.term, term_zh, slot_zh, reading, relations, shadow_line, health_line, turn_catalyst, turn_friction), and the reading of a pairing the seat forms (TG_PATTERN.reading)"
+      ]
+    }
+  ]
+}

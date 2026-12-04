@@ -20,7 +20,9 @@ for _n in (1, 3, 4):
     _f = os.path.join(W, 'vars_needed_%d.json' % _n)
     if os.path.exists(_f):
         try:
-            for _v in json.load(open(_f))['variables']: OTHERS[_v['id']] = _v
+            _d = json.load(open(_f))
+            for _v in _d['variables']: OTHERS[_v['id']] = _v
+            for _a in _d.get('axes_needed') or []: AXES.setdefault(_a['id'], dict(_a, proposed_by=_n))
         except Exception as e: print('could not read', _f, e)
 OUT = {}      # page id -> record
 TRACE = []
@@ -38,7 +40,10 @@ def need(id, type, name, axis, count, source, proof, forms=1, form_axis=None, al
     v = {'id': id, 'type': type, 'name': name, 'axis': axis, 'count': count, 'forms': forms, 'form_axis': form_axis, 'alternates': alternates,
          'units': u, 'written': (written if written is not None else (0 if type in ('metric', 'derived') else u)), 'status': status, 'source': source}
     if outcomes: v['outcomes'] = outcomes
-    v.update({'pages': [], 'flags': fl, 'flag_note': {}, 'notes': notes, 'proof': proof})
+    fn = {}
+    for f in fl:
+        fn[f] = (AXES.get(axis, {}).get('flag_note') or {}).get(f) or {'NOT_IN_STATION': 'The text lives in code and has no station file (ruling 12)'}.get(f, '')
+    v.update({'pages': [], 'flags': fl, 'flag_note': fn, 'notes': notes, 'proof': proof})
     if new_axis: v['proposed_axis'] = new_axis
     NEEDED[id] = v
     return id
@@ -90,7 +95,7 @@ def chrome_rules(r):
     if 'span.readcirc' in t: return ('fixed', 'icons')
     return None
 
-def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=None, chrome=True, notes=None, fixed_note=None, rules=None, keep=()):
+def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=None, chrome=True, notes=None, fixed_note=None, rules=None, keep=(), declared=False):
     p1 = PAGES1[id]; raw = RAW.get(id, {})
     import copy
     fields = [copy.deepcopy(f) for f in fields]; fixed = list(fixed)
@@ -149,7 +154,7 @@ def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=No
         if a[0] == 'fixed':
             vals = r.get('labels') or r.get('patterns') or r['samples']
             if r['kind'] == 'mark': vals = [r['field']]
-            if r['kind'] == 'image': vals = [('ground plate (inline jpeg)' if str(x).startswith('data:') else x) for x in vals]
+            if r['kind'] == 'image': vals = [('ground plate (inline jpeg)' if str(x).startswith('data:') else x) for x in (r['samples'] if r.get('nvals') == 1 else vals)]
             for x in vals:
                 add(a[1], x)
                 if isinstance(x, str) and x.startswith('YOUR READING · ') and 'button.backrow' in r['sel']: add(a[1], 'GUIDANCE · ' + x[len('YOUR READING · '):])
@@ -164,7 +169,7 @@ def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=No
         ords = sorted(f['ords'])
         y = min([raw[o]['y'] for o in ords]) if ords else 10 ** 6
         order.append((y, len(order), f))
-    for _, _, f in sorted(order, key=lambda t: (t[0], t[1])):
+    for _, _, f in (order if declared else sorted(order, key=lambda t: (t[0], t[1]))):
         ords = sorted(f['ords'])
         tiers = set()
         for o in ords:

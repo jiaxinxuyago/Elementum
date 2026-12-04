@@ -1,4 +1,5 @@
 from lib import *
+CS=('derived.circle_seat','which stems stand in the circle: Fuel, Bond, Mirror') if 'derived.circle_seat' in OTHERS else ('STEM.archetype_name','the stems of the circle')
 from need import EL,FN,PCT,ROLE,PROG
 SIG=lambda c: f'journey screen daymaster (the name door .v5-iddoor on the catalogue), card reader page with {c}'
 STAGE=lambda o: F('Page ground: stage painting','image',['image.dm_stage'],[o],singleton=True,note='dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987).')
@@ -73,7 +74,7 @@ P('reading.daymaster.type',SIG('div.dmp-typecard'),[
   F('Need line','text.template',['tpl_ladder · need_pattern',(FN,'fills {Mode}'),(EL,'fills {El}'),('tpl_ladder · need_phrase','fills {phrase}'),('STEM.ladder','fills {phrase} where the stem has its own row')],[8],note='Not drawn on a Balanced chart.'),
   F('Type line (a Balanced chart)','text.template',['tpl_type · pattern',(FN,'fills {Fn}'),('tpl_type · mode','fills {mode}'),('tpl_type · needs','fills {needs}, the form balanced')],[9],note='Drawn in place of the need line, the step and the circle when the chart has no need (MergedViews.jsx:191).'),
   F('Start here: the step','text.reading',[('tpl_ladder · try','the step to grow the function of the needed energy'),('tpl_ladder · try_bridged','when the needed energy is already abundant or dominant'),('tpl_ladder · bridge','the bridging line before a bridged step')],[11],note='Not drawn on a Balanced chart.'),
-  F('Circle: plates of the Day Masters who carry the needed energy','image',['image.stem_medallion'],[16],note='Two plates. Not drawn on a Balanced chart.'),
+  F('Circle: plates of the Day Masters who carry the needed energy','image',['image.stem_medallion',CS],[16],note='Two plates. Not drawn on a Balanced chart.'),
   F('Circle line','text.template',['tpl_type · circle',('STEM.archetype_name','fills {Fuel} in the plural'),(EL,'fills {El}'),('tpl_ladder · circle_close','the closing question')],[14],note='The form head. Not drawn on a Balanced chart.'),
   F('Door: who completes your chart','text.template',['tpl_type · circle'],[18],note='The form cta. One line for every reader.'),
 ],labels_extra=['Your type ·'])

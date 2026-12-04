@@ -1,0 +1,604 @@
+{
+  "variables": [
+    {
+      "id": "code.dayMetrics.labels",
+      "type": "text.vocab",
+      "name": "Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread",
+      "axis": "DAY_MEASURE",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 7,
+      "written": 7,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/dayMetrics.js",
+        "key": "dayMetrics · bars[].label and ends"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "NEW_AXIS": "DAY_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 4 variables wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
+      },
+      "notes": "Units as counted: 5 names and the 2 ends of the one thread. Owner ruling AD4 named the five.",
+      "proof": "engine/dayMetrics.js:153 to 157 writes the five labels and the ends Instinct and Intellect. AlmanacDayB1.jsx:316 prints the label over each measure and line 311 sets two of them into the headline."
+    },
+    {
+      "id": "code.compatMetrics.labels",
+      "type": "text.vocab",
+      "name": "Name of a pair measure (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) and the two ends of a thread",
+      "axis": "PAIR_MEASURE",
+      "count": 7,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 9,
+      "written": 9,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/compatMetrics.js",
+        "key": "compatMetrics · bars[].label and ends"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "NEW_AXIS": "PAIR_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 5 variables wait for content a ruling asks for (CBR-1 A).",
+        "SPECIAL_FAMILY": "PAIR_MEASURE: Its home is two charts at once."
+      },
+      "notes": "Units as counted: 7 names and the 2 ends of a thread. Owner ruling CM3 named the seven.",
+      "proof": "engine/compatMetrics.js:157 to 163 writes the seven labels and the ends You and Them. CompatB1.jsx:307 prints a label over each measure and measuresHead (line 78) sets one or two into the headline."
+    },
+    {
+      "id": "code.almanac.RARITY",
+      "type": "text.vocab",
+      "name": "How often a lead comes round (every 12 days, once a year, once in 12 years)",
+      "axis": "LEAD_KIND",
+      "count": 12,
+      "forms": 3,
+      "form_axis": "PERIOD",
+      "alternates": 1,
+      "units": 27,
+      "written": 27,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/almanac/index.js",
+        "key": "RARITY and RARITY_EXACT"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "NEW_AXIS": "LEAD_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "SPECIAL_FAMILY": "LEAD_KIND: Computed from a period against the chart."
+      },
+      "notes": "Units as counted: 27 cells that hold a phrase, 7 distinct phrases. A quiet period has none.",
+      "proof": "engine/almanac/index.js:47 RARITY holds a phrase for each lead of a day (11), a month (7) and a year (7). Line 54 RARITY_EXACT holds 2 more for an exact pillar repeat. Line 223 picks one. Workings prints it beside \"Where it lands\" (AlmanacViews.jsx:382)."
+    },
+    {
+      "id": "code.AlmanacViews.CODEX_NOTE",
+      "type": "text.vocab",
+      "name": "Topic line of the Codex door behind a reading",
+      "axis": "CODEX_ENTRY",
+      "count": 8,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 4,
+      "written": 4,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacViews.jsx",
+        "key": "CODEX_NOTE"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
+      },
+      "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal.",
+      "proof": "AlmanacViews.jsx:328 CODEX_NOTE holds four topics. Behind (line 364) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:117)."
+    },
+    {
+      "id": "code.CompatB1.TIE",
+      "type": "text.vocab",
+      "name": "The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比)",
+      "axis": "PAIR_RELATION",
+      "count": 5,
+      "forms": 2,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 10,
+      "written": 10,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/tabs/CompatB1.jsx",
+        "key": "TIE"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home.",
+        "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
+      },
+      "notes": "Two forms a relation: the sentence and the sign.",
+      "proof": "CompatB1.jsx:94 TIE holds, for each of the five relations, the sentence said under the mark and its Chinese sign. PairMark prints both in span.rm-cap (lines 121 and 137). The relation comes from computeCompatibility, engine/compatibility.js:42 to 47."
+    },
+    {
+      "id": "code.AlmanacDayB1.condition_head",
+      "type": "text.template",
+      "name": "Headline of the day condition (which measure runs highest and which lowest)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 2,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 2,
+      "written": 2,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacDayB1.jsx",
+        "key": "the headline of the condition tile and page"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Slots: two day measure names (code.dayMetrics.labels). Two frames.",
+      "proof": "AlmanacDayB1.jsx:311 and 371: \"{top.label} runs highest, {low.label} lowest\", or \"Even on every measure\" when the four levels are equal."
+    },
+    {
+      "id": "code.CompatB1.measuresHead",
+      "type": "text.template",
+      "name": "Headline of the pair measures (who gives, who leads, which measure runs highest)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 6,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 6,
+      "written": 6,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/tabs/CompatB1.jsx",
+        "key": "measuresHead, say, FORM"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Slots: pair measure names (code.compatMetrics.labels). Six frames, picked by how the two threads lean.",
+      "proof": "CompatB1.jsx:74 to 88: \"You give more.\" or \"They give more.\", \"You lead.\" or \"They lead.\", \"{label} runs highest.\", \"{top} runs highest, {low} lowest\", \"Even on every measure\", \"Even between you\"."
+    },
+    {
+      "id": "code.almanacResolve.landing_clause",
+      "type": "text.template",
+      "name": "Landing clause of a period (whose energy does what to which gate)",
+      "axis": "EVENT_KIND",
+      "count": 6,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 6,
+      "written": 6,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/almanacResolve.js",
+        "key": "landing · clause, VERB"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "NEW_AXIS": "EVENT_KIND: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of EVENT_KIND_GATE.",
+        "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart."
+      },
+      "notes": "Slots: the period (day, month, year), two element names, the gate name and the life of the gate (code.positions.GATES and GATE_LIFE). Drawn by Workings for Advisor only (AlmanacViews.jsx:384).",
+      "proof": "almanacResolve.js:86: \"{The day's} {ground element} {VERB[kind]} the {seat element} in your {gate name}, which stands for {gate life}.\" VERB (line 32) holds one verb for each of the six landing kinds."
+    },
+    {
+      "id": "code.AlmanacViews.energy_row",
+      "type": "text.template",
+      "name": "Energy row of a period (the element, the element under it, the function, and what the reader does with it)",
+      "axis": "POLE",
+      "count": 3,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacViews.jsx",
+        "key": "Workings · the two rows"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+      },
+      "notes": "Slots: element names and function names. Three phrases, one a pole: grow, release, keep.",
+      "proof": "AlmanacViews.jsx:379 and 380: \"{El}\" or \"{El}, over {El}\", \"{Fn} · you grow it\", \"you release it\" or \"you hold it even\", and \"{El} underneath\" with its function."
+    },
+    {
+      "id": "code.AlmanacViews.also_touched",
+      "type": "text.template",
+      "name": "The line that names the other parts of life (Also touched, Quiet)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacViews.jsx",
+        "key": "TopAreas · p.al-also"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Slots: names of parts of life (code.positions.DOMAIN_TAXONOMY). The census matched one row of it to tpl_year · title.domain, which is wrong (QA2 note 1).",
+      "proof": "AlmanacViews.jsx:348: \"Also touched: {names}. \" and \"Quiet: {names}.\". Line 339: \"All eight parts of your life are quiet {today}.\" AlmanacMonthB1.jsx:141 holds the same two frames for the month (p.amb-rest)."
+    },
+    {
+      "id": "code.AlmanacMonthB1.landHead",
+      "type": "text.template",
+      "name": "Headline of where the month lands (the one or two parts of life that carry the most weight)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacMonthB1.jsx",
+        "key": "landHead"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Slots: one or two names of parts of life, out of the six the month measures (SIX, line 39).",
+      "proof": "AlmanacMonthB1.jsx:86: \"{A} and {B} carry the most weight\", \"{A} carries the most weight\", or \"A quiet month in every part\"."
+    },
+    {
+      "id": "code.AlmanacViews.season_month_line",
+      "type": "text.template",
+      "name": "Birth season line of a month (which elements the season asks for, and whether the month brings them)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 3,
+      "written": 3,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacViews.jsx",
+        "key": "Workings · the season card"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "Slots: element names of the stems the birth season asks for first.",
+      "proof": "AlmanacViews.jsx:388: \"{El} and {El}. This month brings it.\", \"This month holds a trace.\" or \"This month brings none.\". The states come from seasonSlots, almanacResolve.js:126."
+    },
+    {
+      "id": "code.AlmanacDayB1.void_line",
+      "type": "text.reading",
+      "name": "Void day line",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 1,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/AlmanacDayB1.jsx",
+        "key": "voidRow"
+      },
+      "pages": [],
+      "flags": [
+        "NOT_IN_STATION",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file.",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "One line, shown on a Void day only. The station holds the Void lead line as tpl_almanac · TEMPLATED · land (land.void). This second line is written in JSX.",
+      "proof": "AlmanacDayB1.jsx:251: \"A Void day: what starts today arrives late or light.\" It is drawn when m.isVoid (the day's branch is the reader's 空亡), with the sign-void icon."
+    },
+    {
+      "id": "metric.period_landing.gates",
+      "type": "metric",
+      "name": "Where a period lands on the four gates (a line and a sign to each gate it touches)",
+      "axis": "GATE",
+      "count": 4,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 4,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/almanac/index.js",
+        "key": "readPeriod · bonds"
+      },
+      "outcomes": {
+        "axis": "EVENT_KIND",
+        "count": 6,
+        "note": "for each gate: not touched, or one of the six landing kinds"
+      },
+      "pages": [],
+      "flags": [
+        "SPECIAL_FAMILY",
+        "NEW_AXIS"
+      ],
+      "flag_note": {
+        "SPECIAL_FAMILY": "Computed from a period's sign against the chart.",
+        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+      },
+      "notes": "One mark a gate. A chart with no hour has three gates.",
+      "proof": "readPeriod (engine/almanac/index.js:191 to 205) reads the bonds between the period's branch and the branch of each gate. LandMap (AlmanacViews.jsx:127) draws a line to each gate that is hit, with the sign of the kind, and lights the gate."
+    },
+    {
+      "id": "metric.period_mix.adds",
+      "type": "metric",
+      "name": "What a period adds to the five energies (a plus on each element its sign carries)",
+      "axis": "ELEMENT",
+      "count": 5,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 5,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/almanac/index.js",
+        "key": "energyMix"
+      },
+      "outcomes": {
+        "range": "a plus or none for each element",
+        "count": 2
+      },
+      "pages": [],
+      "flags": [
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "SPECIAL_FAMILY": "Keyed by the sign of a date (one of the sixty), not by the chart."
+      },
+      "notes": "One mark an element.",
+      "proof": "energyMix (engine/almanac/index.js:131) gives half to the stem's element and half to the hidden stems of the branch. almanacResolve.js:133 turns it into add, and ChartToday (AlmanacViews.jsx:105) draws a plus where add is above zero."
+    },
+    {
+      "id": "metric.season_month.state",
+      "type": "metric",
+      "name": "Whether a month brings what the birth season asks for (met, a trace, none)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/dashboard/almanac/almanacResolve.js",
+        "key": "seasonSlots"
+      },
+      "outcomes": {
+        "range": "met, trace or none for each stem the season asks for first",
+        "count": 3
+      },
+      "pages": [],
+      "flags": [
+        "SPECIAL_FAMILY",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "SPECIAL_FAMILY": "Computed from a month's sign against the chart's season (調候).",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "One to a few slots a chart. Advisor only, on the month.",
+      "proof": "seasonSlots (almanacResolve.js:126) takes the primary asks of the season (seasonOf, engine/depth) and marks each met when the month's stem is that stem, trace when a hidden stem of its branch is, none otherwise. Workings draws one washed slot a stem (AlmanacViews.jsx:387)."
+    },
+    {
+      "id": "derived.pillar_sign",
+      "type": "derived",
+      "name": "The sign of a pillar, of the chart or of a date (its stem and branch)",
+      "axis": "JIAZI",
+      "count": 60,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 60,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/almanac/index.js",
+        "key": "periodOf"
+      },
+      "pages": [],
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 16 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
+      },
+      "notes": "One of the sixty stem and branch signs. Worked out, never written.",
+      "proof": "periodOf (engine/almanac/index.js:76) gives the stem and branch of a day, a month or a year. AlmanacDayB1.jsx:342 prints the day's two signs after \"What each measure was read from\"."
+    },
+    {
+      "id": "derived.circle_seat",
+      "type": "derived",
+      "name": "The reader's circle: the stems that fuel, bond with and mirror the Day Master, and the seat another person takes in it",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "components/journey/journeyData.js",
+        "key": "buildMergedModel · type.circle"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "Fuel is the stems of the element the chart needs (none for a Balanced chart), Bond the classical stem pair (天干五合), Mirror the reader's own stem. Each stem is one of STEM 10.",
+      "proof": "journeyData.js:1035 builds type.circle (fuel, bond, mirror). useCircle and seatOf (CompatCircle.jsx:27 and 40) read it: the door draws the seats, and the person tile ends \"your Fuel\", \"your Bond\" or \"your Mirror\" when their stem sits in one (CompatB1.jsx:211)."
+    },
+    {
+      "id": "metric.pair_relation.tie",
+      "type": "metric",
+      "name": "The tie between two Day Masters, drawn as a mark (one sign bleeds into the other, cuts a crescent from it, or the two stand side by side)",
+      "axis": "TEMPLATED",
+      "count": 1,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 1,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "engine",
+        "path": "engine/compatibility.js",
+        "key": "computeCompatibility · relation"
+      },
+      "outcomes": {
+        "axis": "PAIR_RELATION",
+        "count": 5
+      },
+      "pages": [],
+      "flags": [
+        "SPECIAL_FAMILY",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8). One outcome a pair, out of the five relations.",
+        "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+      },
+      "notes": "One mark a pair. Its caption is code.CompatB1.TIE.",
+      "proof": "computeCompatibility (engine/compatibility.js:42 to 47) reads the relation of the two Day Master elements. PairMark (CompatB1.jsx:102) draws it with the two stem seals: feeds (the bleed), shapes (the cut) or matches, with the one who acts on the left."
+    }
+  ],
+  "axes_needed": [
+    {
+      "id": "DOMAIN_STATE",
+      "display": "DOMAIN_STATE",
+      "name": "How a period touches a part of life",
+      "kind": "computed",
+      "count": 4,
+      "members": [
+        "quiet",
+        "open",
+        "tested",
+        "mixed"
+      ],
+      "of": [],
+      "basis": "What a day, a month or a year does to one of the eight parts of life: nothing (quiet), a helping touch (open), a hard touch (tested), or both at once (mixed). The engine sums the period's energy, its landings and its star days on each part and reads the sign of the sum.",
+      "count_source": "src/engine/almanac/index.js · readPeriod:230 (r.dir). The words are CUE in components/dashboard/almanac/AlmanacViews.jsx:171",
+      "station_folder": null,
+      "status": "live",
+      "flags": [
+        "NEW_AXIS",
+        "SPECIAL_FAMILY"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "No folder in the station and no name in REA_01. The cue word of a part of life is keyed by it.",
+        "SPECIAL_FAMILY": "Computed from a period against the chart."
+      }
+    }
+  ]
+}
