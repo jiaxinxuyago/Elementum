@@ -6,3 +6,4 @@
 - 11:16 signals: the map's own signals tested (signal_test.py, signal_test.txt). working signals written as data (build_signals_fix.py, signals_fix.json), tested in the page by preds.js, scored by preds_test.py on a second batch (runsig.sh, sig-raw). own_validate.py run. station keys checked direct from the station. QA.md still to write
 - 11:26 second batch done: working signals exact on 125 of 127 pages (the two are the Codex, one screen). sigextra rerun with the final file. vite 5198 stopped. Writing QA.md
 - 11:28 QA.md written: FAIL, 2 blockers (7 fields, tiers), 9 should-fix, 12 notes. DONE
+- 11:40 re-check asked: confirm the applied corrections against the files (QA2.md)
