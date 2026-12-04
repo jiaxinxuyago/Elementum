@@ -8,14 +8,14 @@ Sources: `work/6/MORNING_REPORT.md` sections 5 and 6, `work/6/FINAL_CHECK.md`, `
 
 | # | Item | Why first | Status |
 |---|---|---|---|
-| B1 | A recount inside `npm run check`: the station's lines counted for every variable against `written` and `units`, and every key family of the station that no variable claims listed. Then bring every variable that is behind up to date | Content sessions wrote hundreds of lines on 4 December after the map was counted. Without this the planning numbers decay with every content pass | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
-| B2 | A guard that needs no server, inside `npm run check`: every class, route and reader id that a page signal or a field path names still exists in the app's source | The schema sweep needs a running server, so a renamed class can blind the dev bar's tab on one page without anyone knowing | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
-| B3 | The engine runs that proved eight counts become a slow test in `tools/`, run before a release | Those counts are not proven again by the standing test | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
-| B4 | A count is changed in one place: a helper that changes an axis count on the axis, its variables and their bindings together | Today one count is typed in three files | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
-| B5 | One unit for the flag totals in the document, the workbook and the dev bar, named beside each number | 218, 278 and 256 for the same flag | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
-| B6 | REA_03 opens with the numbers. The small things that age: cited code lines, the file named on the Life Chapters pages, three new labels of the welcome screen, the wording of a year-sign row in `_INDEX.md`, two cosmetic notes of the Phase 3 check | The owner reads the first screen | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
-| B7 | A warning when an axis flagged new has station files of its own | The flag is set by hand and nothing takes it off | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
-| B8 | Walk what can be walked of the seven pages read from code (the meetings page of a year with a chart that has one, the error screen) and add them to the sweep | Seven pages no one stood on | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check running |
+| B1 | A recount inside `npm run check`: the station's lines counted for every variable against `written` and `units`, and every key family of the station that no variable claims listed. Then bring every variable that is behind up to date | Content sessions wrote hundreds of lines on 4 December after the map was counted. Without this the planning numbers decay with every content pass | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
+| B2 | A guard that needs no server, inside `npm run check`: every class, route and reader id that a page signal or a field path names still exists in the app's source | The schema sweep needs a running server, so a renamed class can blind the dev bar's tab on one page without anyone knowing | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
+| B3 | The engine runs that proved eight counts become a slow test in `tools/`, run before a release | Those counts are not proven again by the standing test | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
+| B4 | A count is changed in one place: a helper that changes an axis count on the axis, its variables and their bindings together | Today one count is typed in three files | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
+| B5 | One unit for the flag totals in the document, the workbook and the dev bar, named beside each number | 218, 278 and 256 for the same flag | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
+| B6 | REA_03 opens with the numbers. The small things that age: cited code lines, the file named on the Life Chapters pages, three new labels of the welcome screen, the wording of a year-sign row in `_INDEX.md`, two cosmetic notes of the Phase 3 check | The owner reads the first screen | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
+| B7 | A warning when an axis flagged new has station files of its own | The flag is set by hand and nothing takes it off | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
+| B8 | Walk what can be walked of the seven pages read from code (the meetings page of a year with a chart that has one, the error screen) and add them to the sweep | Seven pages no one stood on | built, gated and pushed in `2c761e3` (22:21 UTC). Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
 
 ## Priority 2. Tidy (the director's own, small)
 
@@ -91,7 +91,7 @@ Recorded as each set came back, in the owner's own choice of option.
 | F7 | The hour finder names the hour by its sign and clock window | doing, dev link only (builder started 22:25 UTC, own worktree) |
 | F8 | The Energy Manual and the Elemental Draw leave the wording of the upgrade sheet, the welcome-back screen and the Mentor's consent, dev link only | doing, dev link only (builder started 22:25 UTC, own worktree) |
 | F9 | The Mentor no longer receives the Self-Report | doing, dev link only (builder started 22:25 UTC, own worktree) |
-| F10 | A brief for a content session: retire the 741 dead units to `__ore` | written (`F10_RETIRE_DEAD_CONTENT_BRIEF.md`, `F10_dead_units.json`): 747 units listed, 328 a content session can retire alone, 382 need a code session in the same change, 34 live in code, 2 held, 1 found reachable and kept. Buddy check running |
+| F10 | A brief for a content session: retire the 741 dead units to `__ore` | written (`F10_RETIRE_DEAD_CONTENT_BRIEF.md`, `F10_dead_units.json`): 747 units listed, 328 a content session can retire alone, 382 need a code session in the same change, 34 live in code, 2 held, 1 found reachable and kept. Buddy check: PASS WITH NOTES, no must fix (`work/7check/CHECK.md`) |
 | F12 | One Day Master reading: the name and the seal both open the six-page reading | todo |
 | F14 | "Seek" and "Ease" become "Grow" and "Release" | doing, dev link only (builder started 22:25 UTC, own worktree) |
 - Q19 The 45 other judgement calls: "A". They stand as taken. Each stays in `Reading/Database/datamap/JUDGEMENT_CALLS.md` with the choice not taken, and any one can be reopened by its number.
@@ -107,3 +107,16 @@ The owner, verbatim: "Now, please check and confirm all the database folders and
 | F15 | The dev bar reads the flag totals from the map copy and no longer counts them itself (left over from B5) | doing, with the dev-link fixes |
 
 State at 22:26 UTC, 4 December. Pushed: B1 to B8 in `2c761e3`, both deploys succeeded, elementum.life checked (no dev bar, no dev hook, no map request). Running: the buddy check of B1 to B8, the builder of B10 and B16, the builder of the dev-link fixes (F1, F2, F6, F7, F8, F9, F14, F15), the writer of the B15 and F10 briefs. Not started: B9, B12, B13, B14, F12, and B11 which waits on the owner.
+
+## The buddy check of B1 to B8 (2026-12-04, 23:00 UTC): PASS WITH NOTES
+
+No must fix. Four should fix, and six notes. Each is now an item.
+
+| # | Item | State |
+|---|---|---|
+| B17 | The dev bar's Flags view still counts for itself (68 axes, 256 fields, 86 variables against 67, 218 and 88 in REA_03 and the workbook). It reads `totals.flags` | doing: it is F15 of the dev-link fixes |
+| B18 | The static guard takes a class as found when any file sets it. 21 of 107 signal classes are set in more than one file, so a rename in one file can pass. It looks in the code that draws the page | doing (the builder of B2, in its own worktree) |
+| B19 | The engine test compares only the number on four of its six axes, because they have no list of members. It compares the cells once B16 lists the members | todo, after B16 |
+| B20 | The sweep passes a page told by its route alone when the page draws nothing (the Mentor screen, the profile). Such a page must show one of its own fields | doing (the builder of B8) |
+| B21 | Six notes of the check, all in the map's tools: the new-axis warning does not see a file put in a card folder. `set-count` exits 0 when the loader still fails. The workbook's Flags sheet says 564 rows where the totals say 552 bindings. The cited-line warning catches only a line past the end of a file. A station file that is not JSON skips the whole recount with exit 0. No check keeps `_recount.json` | todo, after B16 (the same files) |
+
