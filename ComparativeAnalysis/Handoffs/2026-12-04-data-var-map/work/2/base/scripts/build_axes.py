@@ -32,6 +32,18 @@ def default_special(kind):
     return {'computed': 'Keyed by an outcome the engine works out.', 'calendar': 'Keyed by a calendar sign, not by the chart.', 'pair': 'Its home is two charts at once.'}.get(kind)
 by_id = {a['id']: a for a in AXES}
 CLAIMED = {a['folder']: a['id'] for a in AXES if a.get('folder') and a['id'] != a.get('folder') and a['id'] in ('GOD_POSITION', 'TG_PAIRING')}
+SPECIAL_DISPLAY = {'STEM_BAND': 'STEM·BAND', 'ELEMENT_GOD': 'ELEMENT·GOD', 'ELEMENT_PAIR': 'ELEMENT·PAIR', 'GOD_POSITION': 'GOD·POSITION', 'STEM_MONTH': 'STEM·MONTH', 'STEM_BAND_PATTERN': 'STEM·BAND·PATTERN', 'STEM_ELEMENT': 'STEM·ELEMENT', 'ELEMENT_POLARITY': 'ELEMENT·POLARITY'}
+def disp(aid):
+    # the id with a dot between the parts of a compound: an id that splits wholly into other axis ids is shown part by part
+    if aid in SPECIAL_DISPLAY: return SPECIAL_DISPLAY[aid]
+    if not by_id[aid].get('of'): return aid
+    toks = aid.split('_'); segs = []; i = 0
+    while i < len(toks):
+        for j in range(len(toks), i, -1):
+            cand = '_'.join(toks[i:j])
+            if cand in by_id and cand != aid: segs.append(cand); i = j; break
+        else: return aid
+    return '·'.join(disp(x) for x in segs) if len(segs) > 1 else aid
 out = []; moved = []; report = []
 for a in AXES:
     aid = a['id']; one = A1.get(aid, {}); status = a.get('status', 'live')
@@ -46,10 +58,7 @@ for a in AXES:
         if all(parts):
             prod = ['_'.join(map(str, t)) for t in itertools.product(*parts)]
             if len(prod) == a['count']: members = prod
-    row = {'id': aid, 'display': aid.replace('_', '·') if (a['kind'] in ('compound',) or of) else aid, 'name': a['name'], 'kind': a['kind'], 'count': a['count']}
-    if aid in ('STEM_BAND', 'STEM_BAND_PATTERN', 'ELEMENT_GOD', 'ELEMENT_PAIR', 'GOD_POSITION', 'STEM_ELEMENT', 'STEM_MONTH', 'ELEMENT_POLARITY'): row['display'] = aid.replace('_', '·')
-    if of:  # a compound is shown with a dot between its parts, and a part keeps its own underscores
-        row['display'] = '·'.join(of) if len(of) > 1 else aid
+    row = {'id': aid, 'display': disp(aid), 'name': a['name'], 'kind': a['kind'], 'count': a['count']}
     if members is not None and len(members) > 30:
         rule = rule or f'{len(members)} members: ' + ' × '.join(of or [aid]); row['members_rule'] = rule; row['members_sample'] = members[:3] + [members[-1]]
     elif members is not None: row['members'] = members

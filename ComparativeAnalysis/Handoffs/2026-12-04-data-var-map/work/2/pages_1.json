@@ -1,0 +1,646 @@
+{
+  "pages": [
+    {
+      "id": "firstrun.loading",
+      "name": "First run: the loading screen",
+      "area": "firstrun",
+      "kind": "art",
+      "component": "LoadingScreen",
+      "file": "src/components/LoadingScreen.jsx",
+      "reach": "__goto('loading') (it moves on by itself to the revelation)",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route loading (the screen state of App.jsx, FLOW line 260). __goto('loading')",
+      "fields": [
+        {
+          "field": "Five element signs, turning",
+          "vars": [
+            {
+              "var": "icon.el",
+              "axis": "ELEMENT",
+              "count": 5
+            }
+          ],
+          "type": "icon",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > svg",
+          "flags": [],
+          "note": "All five are drawn for every reader and each takes the front in turn (LoadingScreen.jsx ELS, line 42). Not picked by the chart."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Calculating your chart…",
+          "Five pillars gather. Eight characters align. Your signature takes form."
+        ],
+        "icons": [],
+        "images": [
+          "/backgrounds/bg-reveal-03-stacked-horizons.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step1",
+      "name": "First run: birth year",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step1_Year",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step1')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step1 (App.jsx FLOW line 249 to 260). __goto('step1')",
+      "fields": [
+        {
+          "field": "Year wheel: the year picked",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~30/500",
+          "flags": [],
+          "note": "The reader's own input, 1 of about 100 years."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Step 1 of 7",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "When were you born?",
+          "“The year you arrived reveals what you carry from those who came before.”",
+          "▲",
+          "▼",
+          "← Back",
+          "Continue",
+          "→"
+        ],
+        "icons": [
+          "svg:igsspd"
+        ],
+        "images": [
+          "/concept-arts/sections/step_year.png",
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step2",
+      "name": "First run: birth month",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step2_Month",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step2')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step2 (App.jsx FLOW line 249 to 260). __goto('step2')",
+      "fields": [
+        {
+          "field": "Month wheel: the month picked",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~30/500",
+          "flags": [],
+          "note": "The reader's own input, 1 of 12 month names (OnboardingSteps.jsx:84). The census split the wheel in two rows by what the walk picked."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Step 2 of 7",
+          "✓",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "Which month?",
+          "“Your month is the season your soul chose to enter this world.”",
+          "▲",
+          "▼",
+          "← Back",
+          "Continue",
+          "→"
+        ],
+        "icons": [
+          "svg:igsspd"
+        ],
+        "images": [
+          "/concept-arts/sections/step_month.png",
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step3",
+      "name": "First run: birth day",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step3_Day",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step3')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step3 (App.jsx FLOW line 249 to 260). __goto('step3')",
+      "fields": [
+        {
+          "field": "Day wheel: the day picked",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~30/500",
+          "flags": [],
+          "note": "The reader's own input, 1 to 31."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Step 3 of 7",
+          "✓",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "What day?",
+          "“Your day is your core — the essence of who you are at the deepest level.”",
+          "▲",
+          "▼",
+          "← Back",
+          "Continue",
+          "→"
+        ],
+        "icons": [
+          "svg:igsspd"
+        ],
+        "images": [
+          "/concept-arts/sections/step_day.png",
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step4",
+      "name": "First run: birth hour",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step4_Hour",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step4')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step4 (App.jsx FLOW line 249 to 260). __goto('step4')",
+      "fields": [
+        {
+          "field": "Hour wheel: the hour picked",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~30/500",
+          "flags": [],
+          "note": "The reader's own input, 00:00 to 23:00 (OnboardingSteps.jsx:181)."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Step 4 of 7",
+          "✓",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "What time?",
+          "“Your hour reveals how you express your nature outward.”",
+          "▲",
+          "▼",
+          "I only know the general time →",
+          "I have no idea →",
+          "← Back",
+          "Continue",
+          "→"
+        ],
+        "icons": [
+          "svg:igsspd"
+        ],
+        "images": [
+          "/concept-arts/sections/step_hour.png",
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step4a",
+      "name": "First run: part of the day (hour not known exactly)",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step4A_HourWindow",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step4a'), or the link on step4",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step4a (App.jsx FLOW line 249 to 260). __goto('step4a')",
+      "fields": [],
+      "fixed": {
+        "labels": [
+          "Step 4 of 7",
+          "✓",
+          "Year",
+          "Month",
+          "Day",
+          "Hour",
+          "Which part of the day?",
+          "“An approximate window still places you within a true 时辰.”",
+          "Late night",
+          "Early morning",
+          "Morning",
+          "Midday",
+          "Afternoon",
+          "Evening",
+          "11 pm – 3 am",
+          "3 am – 7 am",
+          "7 am – 11 am",
+          "11 am – 3 pm",
+          "3 pm – 7 pm",
+          "7 pm – 11 pm",
+          "子·丑",
+          "寅·卯",
+          "辰·巳",
+          "午·未",
+          "申·酉",
+          "戌·亥",
+          "Each window covers one traditional two-hour 时辰, the unit Chinese astrology has always used",
+          "I have no idea →",
+          "← Back",
+          "Continue",
+          "→"
+        ],
+        "icons": [
+          "svg:1fzmt3k",
+          "svg:10kyjcs",
+          "svg:oll0ax"
+        ],
+        "images": [
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step5",
+      "name": "First run: birth place",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step5_Location",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step5')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step5 (App.jsx FLOW line 249 to 260). __goto('step5')",
+      "fields": [
+        {
+          "field": "City box: what the reader typed",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > input~17/400::value",
+          "flags": [],
+          "note": ""
+        },
+        {
+          "field": "City matches: name, region and country",
+          "vars": [
+            {
+              "var": "derived.place_search",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~15/500",
+          "flags": [],
+          "note": "Up to five rows from the place search."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Step 5 of 7",
+          "Where were you born?",
+          "“We’ll calculate your True Solar Time to place you precisely.”",
+          "Start typing a city, e.g. London",
+          "A note on accuracy",
+          "If we don’t recognise the city, we’ll use the traditional Beijing solar time. You can upda",
+          "← Back",
+          "Continue",
+          "→",
+          "Clock time drifts from the sun by up to sixteen minutes. We’ll use your city’s true longitude to place your chart precisely."
+        ],
+        "icons": [
+          "svg:1gmulsi"
+        ],
+        "images": [
+          "/concept-arts/sections/step_place.png",
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step6",
+      "name": "First run: gender",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step6_Polarity",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step6')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step6 (App.jsx FLOW line 249 to 260). __goto('step6')",
+      "fields": [],
+      "fixed": {
+        "labels": [
+          "Step 6 of 7",
+          "What is your gender?",
+          "“This determines the direction of your Life Chapters (大运).”",
+          "Male",
+          "Female",
+          "Prefer not to specify",
+          "← Back",
+          "Continue",
+          "→"
+        ],
+        "icons": [],
+        "images": [
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": [
+          "Taichi mark, whole (fixed)"
+        ]
+      }
+    },
+    {
+      "id": "firstrun.step6a",
+      "name": "First run: energy current (gender not given)",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step6A_EnergyCurrent",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step6a')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step6a (App.jsx FLOW line 249 to 260). __goto('step6a')",
+      "fields": [],
+      "fixed": {
+        "labels": [
+          "Step 6 of 7",
+          "Which current moves through you?",
+          "“A quiet follow-up — this sets the direction of your Life Chapters.”",
+          "Forward / Yang",
+          "Inward / Yin",
+          "↑ Outward",
+          "↓ Receptive",
+          "Either choice is structural only. We use it to read 大运, not to name you.",
+          "I’m not sure →",
+          "← Back",
+          "Continue",
+          "→"
+        ],
+        "icons": [],
+        "images": [
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step7",
+      "name": "First run: daily reminder",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step7_Notify",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step7')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step7 (App.jsx FLOW line 249 to 260). __goto('step7')",
+      "fields": [],
+      "fixed": {
+        "labels": [
+          "Step 7 of 7",
+          "Stay in tune with your energy?",
+          "“We’ll send you a morning reading each day. Your energy doesn’t wait for you to remember t",
+          "Personalized to your archetype and the day’s energy.",
+          "Morning reading",
+          "Delivered at 8:00 AM",
+          "Change time",
+          "Skip for now",
+          "▼",
+          "← Back",
+          "Reveal My Nature"
+        ],
+        "icons": [
+          "svg:6r69f4"
+        ],
+        "images": [
+          "/concept-arts/sections/step_morning.png",
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.step7a",
+      "name": "First run: reminder time",
+      "area": "firstrun",
+      "kind": "flow",
+      "component": "Step7A_NotifyTime",
+      "file": "src/components/onboarding/OnboardingSteps.jsx",
+      "reach": "__goto('step7a')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route step7a (App.jsx FLOW line 249 to 260). __goto('step7a')",
+      "fields": [
+        {
+          "field": "Delivery time: the time picked",
+          "vars": [
+            {
+              "var": "derived.reader_input",
+              "axis": "NONE",
+              "count": 0
+            }
+          ],
+          "type": "derived",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div~22/400",
+          "flags": [],
+          "note": "The reader's own input: the hour and minute wheels and the time written out above them."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "Stay in tune with your energy?",
+          "Adjust your delivery time.",
+          "Step 7 of 7",
+          "Morning reading",
+          "Hour",
+          "Minute",
+          "—",
+          "▲",
+          "▼",
+          "← Back",
+          "Reveal My Nature"
+        ],
+        "icons": [
+          "svg:igsspd"
+        ],
+        "images": [
+          "/backgrounds/bg-onboarding-04-quiet-paper.png"
+        ],
+        "marks": []
+      }
+    },
+    {
+      "id": "firstrun.welcome",
+      "name": "First run: welcome",
+      "area": "firstrun",
+      "kind": "art",
+      "component": "WelcomeScreen",
+      "file": "src/components/onboarding/WelcomeScreen.jsx",
+      "reach": "__goto('welcome')",
+      "tiers": [
+        "free",
+        "seeker",
+        "advisor"
+      ],
+      "signal": "route welcome (App.jsx line 528). The block div.welcome-tagline holds the plates",
+      "fields": [
+        {
+          "field": "Day Master plate, one of ten in turn",
+          "vars": [
+            {
+              "var": "image.stem_medallion",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "image",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div.welcome-tagline > img~16/400",
+          "flags": [],
+          "note": "All ten plates cross-fade for every reader (WelcomeScreen.jsx WelcomePlates, line 18). Not picked by the chart."
+        },
+        {
+          "field": "Day Master name under the plate",
+          "vars": [
+            {
+              "var": "STEM.archetype_name",
+              "axis": "STEM",
+              "count": 10
+            }
+          ],
+          "type": "text.vocab",
+          "from": "free",
+          "singleton": false,
+          "sel": "div.el-shell > div.el-frame > div.welcome-tagline > span~21/600",
+          "flags": [],
+          "note": "The ten names are typed again in WelcomeScreen.jsx WELCOME_PLATES (line 17), a code copy of the station names. All ten show in turn for every reader."
+        }
+      ],
+      "fixed": {
+        "labels": [
+          "ELEMENTUM",
+          "Ten signs. Five energies. Which one are you?",
+          "Discover Yours",
+          "→",
+          "Already mapped?",
+          "Sign in",
+          "Terms·Privacy",
+          "Continue as {email}",
+          "Your elemental energy, read from the moment you were born. (switch off)"
+        ],
+        "icons": [],
+        "images": [
+          "/backgrounds/bg-reveal-04-mist-veil.png"
+        ],
+        "marks": []
+      }
+    }
+  ]
+}

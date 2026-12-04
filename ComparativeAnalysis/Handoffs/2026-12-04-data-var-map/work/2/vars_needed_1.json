@@ -1,0 +1,50 @@
+{
+  "variables": [
+    {
+      "id": "derived.reader_input",
+      "type": "derived",
+      "name": "What the reader typed or picked (birth year, month, day, hour, city, delivery time)",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "store/chartContext.jsx",
+        "key": "birthData"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "A free value, never written. The picker shows the whole range and the reader picks one.",
+      "proof": "components/onboarding/OnboardingSteps.jsx: each step holds its pick in useState and writes it with updateBirthData (Step1_Year line 37, Step2_Month 82, Step3_Day 126, Step4_Hour 173, Step5_Location 445, Step7A_NotifyTime 1149). Nothing is written for it."
+    },
+    {
+      "id": "derived.place_search",
+      "type": "derived",
+      "name": "City matches from the place search (name, region and country)",
+      "axis": "NONE",
+      "count": 0,
+      "forms": 1,
+      "form_axis": null,
+      "alternates": 1,
+      "units": 0,
+      "written": 0,
+      "status": "live",
+      "source": {
+        "kind": "code",
+        "path": "services/geocoding.js",
+        "key": "searchCities"
+      },
+      "pages": [],
+      "flags": [],
+      "flag_note": {},
+      "notes": "From an outside place search. Never written.",
+      "proof": "components/onboarding/OnboardingSteps.jsx:498 calls searchCities(q, {count: 5}) and line 678 joins admin1 and country with a middle dot."
+    }
+  ]
+}

@@ -178,5 +178,7 @@ TPL = {
  'tpl_codex_tests|allies': (TP, 'Allies test line (得势)', 'TEST_RESULT', 1, None, 1, 2, 0, 'Units 2, not 3: the allies test is passed or failed.'),
  'tpl_type|mode': (V, 'Mode of the type line', 'FAMILY', 1, None, 1, None, 0, ''),
  'tpl_type|needs': (TP, 'Needs clause of the type line', 'NEED_STATE', 1, None, 1, None, 0, ''),
+ 'tpl_hour_chip|pattern': (TP, 'Hour chip line (cast without your hour)', 'TEMPLATED', 1, None, 1, None, 0, ''),
+ 'tpl_relation_row|pattern': (TP, 'Relation sentence (an element is your function)', 'TEMPLATED', 1, None, 1, None, 0, ''),
  'tpl_cycle_line|relation_labels': (V, 'Relation label (what an element is to you)', 'FAMILY', 1, None, 1, None, 0, ''),
 }

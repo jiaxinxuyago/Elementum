@@ -1178,7 +1178,7 @@
     },
     {
       "id": "STEM_BAND",
-      "display": "STEM·CONDITION",
+      "display": "STEM·BAND",
       "name": "Day Master by condition",
       "kind": "compound",
       "count": 30,
@@ -1273,7 +1273,7 @@
     },
     {
       "id": "ELEMENT_PAIR",
-      "display": "ELEMENT·ELEMENT",
+      "display": "ELEMENT·PAIR",
       "name": "Day Master element by energy element",
       "kind": "compound",
       "count": 25,
@@ -1370,7 +1370,7 @@
     },
     {
       "id": "ELEMENT_PAIR_OTHER",
-      "display": "ELEMENT·ELEMENT",
+      "display": "ELEMENT_PAIR_OTHER",
       "name": "Two different elements, in order",
       "kind": "compound",
       "count": 20,
@@ -1402,7 +1402,7 @@
     },
     {
       "id": "ELEMENT_GOD_POLE",
-      "display": "ELEMENT·GOD·DIRECTION",
+      "display": "ELEMENT·GOD·POLE",
       "name": "God by Day Master element, to grow or to release",
       "kind": "compound",
       "count": 100,
@@ -1438,7 +1438,7 @@
     },
     {
       "id": "ELEMENT_PAIR_CARRY_STATE",
-      "display": "ELEMENT_PAIR·CARRY_STATE",
+      "display": "ELEMENT·PAIR·CARRY_STATE",
       "name": "Element pair by carry state",
       "kind": "compound",
       "count": 115,
@@ -1551,7 +1551,7 @@
     },
     {
       "id": "STEM_MONTH",
-      "display": "STEM·BRANCH",
+      "display": "STEM·MONTH",
       "name": "Day Master by birth month",
       "kind": "compound",
       "count": 120,
@@ -1623,7 +1623,7 @@
     },
     {
       "id": "GOD_DOMAIN_PERIOD_SIDE",
-      "display": "GOD_DOMAIN·PERIOD_SIDE",
+      "display": "GOD·DOMAIN·PERIOD_SIDE",
       "name": "God by part of life, helping or heavy",
       "kind": "compound",
       "count": 60,
@@ -1655,7 +1655,7 @@
     },
     {
       "id": "GOD_POSITION_DOMAIN",
-      "display": "GOD_POSITION·DOMAIN",
+      "display": "GOD·POSITION·DOMAIN",
       "name": "Seat by the part of life it rules",
       "kind": "compound",
       "count": 160,
@@ -2476,7 +2476,7 @@
     },
     {
       "id": "FAMILY_PERIOD_POLE",
-      "display": "FAMILY·POLE",
+      "display": "FAMILY·PERIOD·POLE",
       "name": "Function of a period's energy by grow, release, even",
       "kind": "computed",
       "count": 13,
@@ -2678,7 +2678,15 @@
       "name": "What the chart needs",
       "kind": "computed",
       "count": 7,
-      "members_rule": "see count_source",
+      "members": [
+        "absent",
+        "thin",
+        "present",
+        "abundant",
+        "dominant",
+        "same",
+        "balanced"
+      ],
       "of": [],
       "unreachable": null,
       "basis": "The state of the energy a chart most needs, as the type line names it: the five amounts, the same element as the mode, or a balanced chart that needs none.",
@@ -2745,7 +2753,12 @@
       "name": "The outcomes of the strength score",
       "kind": "computed",
       "count": 4,
-      "members_rule": "see count_source",
+      "members": [
+        "season_and_root",
+        "neither",
+        "season_only",
+        "root_only"
+      ],
       "of": [],
       "unreachable": null,
       "basis": "The four ways the 得令 得地 得势 score reads out on the Codex panel.",
@@ -2776,10 +2789,14 @@
       "name": "The result of one strength test",
       "kind": "computed",
       "count": 3,
-      "members_rule": "see count_source",
+      "members": [
+        "pass",
+        "pass_same",
+        "fail"
+      ],
       "of": [],
       "unreachable": null,
-      "basis": "How one of the three strength tests comes out: 得令 (season), 得地 (root), 得势 (allies).",
+      "basis": "How one of the three strength tests (得令 season, 得地 root, 得势 allies) comes out: passed, passed because the season is the Day Master's own element, or failed.",
       "count_source": "src/content/mergedReading.js · CODEX_TESTS:209. Engine: main run: each of the three tests met passed and failed",
       "station_folder": null,
       "status": "live",
@@ -2940,7 +2957,7 @@
     },
     {
       "id": "STRUCTURE_STATE",
-      "display": "STRUCTURE·STRUCTURE_STATUS·BREAKER·BREAKER_DETAIL",
+      "display": "STRUCTURE_STATE",
       "name": "The state of a structure",
       "kind": "computed",
       "count": 87,
@@ -3212,7 +3229,7 @@
     },
     {
       "id": "YEAR_REACTION_FAMILY_STRENGTH",
-      "display": "YEAR_REACTION_FAMILY·STRENGTH",
+      "display": "YEAR_REACTION·FAMILY·STRENGTH",
       "name": "Reaction by function and strength",
       "kind": "computed",
       "count": 42,
@@ -3510,7 +3527,7 @@
     },
     {
       "id": "PERIOD_LEAD",
-      "display": "LEAD_KIND·GATE·MARK·STAR_DAY",
+      "display": "PERIOD_LEAD",
       "name": "The lead of a period, in full",
       "kind": "computed",
       "count": 37,
@@ -3892,7 +3909,7 @@
     },
     {
       "id": "FUNCTION_MEASURE_BAND",
-      "display": "FUNCTION_MEASURE·LEVEL_BAND·DIRECTION",
+      "display": "FUNCTION_MEASURE·BAND",
       "name": "Function measure by band (and side, for a trait)",
       "kind": "computed",
       "count": 75,
@@ -3928,7 +3945,7 @@
     },
     {
       "id": "DAY_MEASURE_BAND",
-      "display": "DAY_MEASURE·LEVEL_BAND",
+      "display": "DAY_MEASURE·BAND",
       "name": "Day measure by band",
       "kind": "computed",
       "count": 15,
@@ -3978,7 +3995,7 @@
     },
     {
       "id": "PAIR_MEASURE_BAND",
-      "display": "PAIR_MEASURE·LEVEL_BAND",
+      "display": "PAIR_MEASURE·BAND",
       "name": "Pair measure by band",
       "kind": "pair",
       "count": 21,
@@ -4034,7 +4051,7 @@
     },
     {
       "id": "DOMAIN_MEASURE_BAND",
-      "display": "DOMAIN_MEASURE·LEVEL_BAND",
+      "display": "DOMAIN_MEASURE·BAND",
       "name": "Domain measure by band",
       "kind": "computed",
       "count": 9,
@@ -4078,7 +4095,7 @@
     },
     {
       "id": "JIAZI",
-      "display": "STEM·BRANCH",
+      "display": "JIAZI",
       "name": "The sixty signs",
       "kind": "calendar",
       "count": 60,
@@ -4350,7 +4367,7 @@
     },
     {
       "id": "JIAZI_LANDING",
-      "display": "JIAZI·EVENT_KIND_GATE",
+      "display": "JIAZI_LANDING",
       "name": "Year sign by its lead landing",
       "kind": "calendar",
       "count": 1180,
@@ -4384,7 +4401,7 @@
     },
     {
       "id": "JIAZI_FAMILY_ENERGY_STATE",
-      "display": "JIAZI·FAMILY_ENERGY_STATE",
+      "display": "JIAZI·FAMILY·ENERGY_STATE",
       "name": "Year sign by function and state of its energy",
       "kind": "calendar",
       "count": 1020,
@@ -4418,7 +4435,7 @@
     },
     {
       "id": "JIAZI_FAMILY_PERIOD_POLE",
-      "display": "JIAZI·FAMILY_PERIOD_POLE",
+      "display": "JIAZI·FAMILY·PERIOD·POLE",
       "name": "Year sign by function and grow, release, even",
       "kind": "calendar",
       "count": 780,
@@ -4486,7 +4503,7 @@
     },
     {
       "id": "ELEMENT_PAIR_UNORDERED",
-      "display": "ELEMENT·ELEMENT",
+      "display": "ELEMENT_PAIR_UNORDERED",
       "name": "Two Day Master elements, in either order",
       "kind": "pair",
       "count": 15,
@@ -4573,7 +4590,7 @@
     },
     {
       "id": "COMPAT_ART",
-      "display": "ELEMENT·ELEMENT",
+      "display": "COMPAT_ART",
       "name": "The picture class of a pair",
       "kind": "pair",
       "count": 11,
@@ -4865,7 +4882,16 @@
       "name": "The entries of the Codex",
       "kind": "primitive",
       "count": 8,
-      "members_rule": "see count_source",
+      "members": [
+        "What is BaZi?",
+        "Day Master",
+        "The Five Elements",
+        "The Council",
+        "Life Chapters",
+        "Clashes & Combinations",
+        "Void & Empty Branch",
+        "Yin / Yang Polarity"
+      ],
       "of": [],
       "unreachable": null,
       "basis": "Not a chart class: the eight teaching entries of the Codex, each a fixed text.",
@@ -4892,7 +4918,7 @@
     },
     {
       "id": "STEM_BAND_PATTERN",
-      "display": "STEM·CONDITION·CHART_PATTERN",
+      "display": "STEM·BAND·PATTERN",
       "name": "Day Master by condition by chart pattern",
       "kind": "compound",
       "count": 150,
@@ -5242,11 +5268,16 @@
       "name": "The presence frames",
       "kind": "computed",
       "count": 4,
-      "members_rule": "the four keys of tpl_presence_frames · clauses, which hold no text",
+      "members": [
+        "dominant",
+        "present",
+        "scarce",
+        "absent"
+      ],
       "of": [],
       "unreachable": null,
       "basis": "Four frames for how much of an energy is present. Planned in REA_03 and never written.",
-      "count_source": "no constant: the four keys of tpl_presence_frames · clauses, which hold no text",
+      "count_source": "no constant: Empty in the station and read by nothing (ruling 23).",
       "station_folder": null,
       "status": "obsolete",
       "flags": [],

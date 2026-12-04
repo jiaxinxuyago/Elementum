@@ -1,0 +1,869 @@
+{
+ "trace": [
+  {
+   "page": "firstrun.loading",
+   "ord": 2,
+   "to": "field",
+   "field": "Five element signs, turning",
+   "folded": false
+  },
+  {
+   "page": "firstrun.loading",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.loading",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.loading",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 7,
+   "to": "field",
+   "field": "Year wheel: the year picked",
+   "folded": false
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 9,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step1",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 8,
+   "to": "field",
+   "field": "Month wheel: the month picked",
+   "folded": true
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 9,
+   "to": "field",
+   "field": "Month wheel: the month picked",
+   "folded": true
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 11,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step2",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 8,
+   "to": "field",
+   "field": "Day wheel: the day picked",
+   "folded": false
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 10,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step3",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 8,
+   "to": "field",
+   "field": "Hour wheel: the hour picked",
+   "folded": false
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 10,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 7,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step4a",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 7,
+   "to": "field",
+   "field": "City box: what the reader typed",
+   "folded": false
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 11,
+   "to": "field",
+   "field": "City matches: name, region and country",
+   "folded": true
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 12,
+   "to": "field",
+   "field": "City matches: name, region and country",
+   "folded": true
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 8,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 13,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 14,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step5",
+   "ord": 15,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 2,
+   "to": "fixed",
+   "list": "marks"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step6a",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 2,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 6,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 11,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7",
+   "ord": 12,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 4,
+   "to": "field",
+   "field": "Delivery time: the time picked",
+   "folded": true
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 8,
+   "to": "field",
+   "field": "Delivery time: the time picked",
+   "folded": true
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 2,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 3,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 7,
+   "to": "fixed",
+   "list": "icons"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.step7a",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 2,
+   "to": "field",
+   "field": "Day Master plate, one of ten in turn",
+   "folded": false
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 3,
+   "to": "field",
+   "field": "Day Master name under the plate",
+   "folded": false
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 1,
+   "to": "fixed",
+   "list": "images"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 4,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 5,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 6,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 7,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 8,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 9,
+   "to": "fixed",
+   "list": "labels"
+  },
+  {
+   "page": "firstrun.welcome",
+   "ord": 10,
+   "to": "fixed",
+   "list": "labels"
+  }
+ ]
+}

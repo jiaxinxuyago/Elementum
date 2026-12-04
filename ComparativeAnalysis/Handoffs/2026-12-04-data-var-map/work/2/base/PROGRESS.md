@@ -5,3 +5,7 @@
 - calendar run done: 20,448 charts over 60 year signs, 36 months, 365 days, 0 errors (calendar_counts.json). dense run (every day 1940 to 2010, 12 double-hours and one no-hour cast) started
 - dense run done: 337,129 charts, 0 errors (dense_counts.json). facts.json written (scripts/facts.py): structure 87 states reached of 88 the code allows, 86 notes asked of 116 written
 - axes.json built (scripts/axes_def.py, build_axes.py): 133 axes. vars_def.py written
+- variables.json built (scripts/vars_def.py, build_vars.py): 266 variables, 13 keys. obsolete.json built (build_obsolete.py): 253 rows
+- check_base.py written and passes. counts.md and SUMMARY.md written by scripts/write_docs.py
+- to rebuild everything from the runs: scripts/build_all.sh. to run the engine again: node scripts/count_engine.mjs <from> <to> <out> full|dense, node scripts/count_calendar.mjs <from> <to> <out>, then scripts/merge_counts.py, merge_dense.py, merge_calendar.py (the run files sit in the scratchpad folder 2a)
+- DONE up to the merge. Waiting for the director's message to merge the three page builders (vars_needed_n.json, pages_n.json, trace_n.json) into work/2/datamap/
