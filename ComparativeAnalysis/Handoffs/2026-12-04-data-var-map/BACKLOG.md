@@ -51,3 +51,46 @@ The 328 units the rulings ordered, and the year signs with their dates (the live
 ## Already settled elsewhere on 4 December, not asked again
 
 ENG1-LIVE (ruled: released with the new version), ENG3, ENG4, ENG5 and the birth instant (built by the QA and code review session, dev only), the housekeeping session's eleven items (the owner: "Backlog the pending items", now PM_02 HK-11).
+
+## The owner's rulings on the questionnaire (2026-12-04, from 21:45 UTC)
+
+Recorded as each set came back, in the owner's own choice of option.
+
+- Q1 File names: "Rename to 00_ (Recommended)". `00_AXES.md`, `00_NEW_AXES/`, `00_INDEX.md`. B10 is now todo.
+- Q2 Where fixes go: "Dev link only (Recommended)". F1 and F2 are fixed behind the design switch and reach readers with the release.
+- Q3 Duplicates: "After the release (Recommended)". F3 and F4 wait for the release.
+- Q4 Code text: "After the release (Recommended)". F11 waits for the release.
+- Q5 Free portrait: "17 cells, two paragraphs (Recommended)". 34 units for the day and 34 for the month, as the map has them.
+- Q6 Day lines: "Two versions, 30 lines (Recommended)". As the map has it.
+- Q7 Dead content: "Retire to __ore (Recommended)". 741 units. A content session does it with the station's tool: F10 becomes a brief for that session.
+- Q8 76 axes: "A row in REA_01, content stays (Recommended)". B11 is now todo: the rows as a one-page proposal first.
+- Q9 Hour name: "Sign and clock, no animal (Recommended)". The hour finder's result reads by the branch character and the clock window. F7 is now todo, dev link only (Q2).
+- Q10 Sold, no door: "Take both out of the wording (Recommended)". The upgrade sheet, the welcome-back screen and the Mentor's consent stop naming the Energy Manual and the Elemental Draw on the dev link. F8 is now todo, dev link only.
+- Q11 Self-Report, in the owner's words: "Stop sending it, self report as a feature is removed from the scope for now". The Mentor no longer receives it. F9 is now todo, dev link only (Q2) unless the owner says both sites.
+- Q12 Empty year: "A plain 'being written' page". A year with no reading opens in the new layout with its name, dates and sign, and one line that the reading is being written. The older layout is never reached. F6 is now todo, dev link only.
+- Q13 Two Day Master pages: "One: the six-page reading (Recommended)". The name and the seal both open the guided reading. What only the seven-section page shows is folded in and shown to the owner before the older page is retired. F12 is now todo, dev link only.
+- Q14 Balanced chart, its own element: "Ask the BaZi reader first (Recommended)". Nothing changes. F5 waits for the reader.
+- Q15 BaZi reader: "Not yet, keep them held (Recommended)". The day and pair measures stay on the dev link. The director prepares the one-page list of rules for the reader, with Q14 on it.
+- Q16 Seek chips, in the owner's words: "Is Seek the right word to use for now? It should be release and grow, correct?" The owner asks about the word, not the chip. Answered below once the code is read.
+- Q16 again, Grow pill: "Rename, keep line signs (Recommended)". "Seek" becomes "Grow" and "Ease" becomes "Release" on Life Chapters and the Blueprint, dev link only. The energies beside the pill stay as line signs. New item F14, todo.
+- Q17 Stale files: "Archive all three (Recommended)". The April profile database page, the 18 prompt field cards for retired fields and the 23 rewrite stations move to `Reading/Database/_archive`, and the four documents that call the profile page a twin of the code are corrected. New item B13, todo.
+- Q18 Retired files: "Move the five dead ones now". The three retired-only templated files (`tpl_carry_row`, `tpl_pool_bridge`, `tpl_pool_note`) and the two empty ones (`tpl_pattern_conclusion`, `tpl_presence_frames`) move to a retired folder, with the tool changes that needs. The files the old design reads stay. New item B14, todo.
+- Q19 The 45 other judgement calls, in the owner's words: "What are the judgement calls? Can you give me examples?" Examples given in the conversation, and the question put again.
+
+## Items added by the rulings
+
+| # | Item | Status |
+|---|---|---|
+| B10 | Rename `_AXES.md`, `_NEW_AXES/`, `_INDEX.md` (and the other generated names that start with an underscore) to `00_`, in the two tools and every citation | todo |
+| B11 | The 76 written axes: a row each in REA_01, as a one-page proposal first | todo |
+| B13 | Archive the April profile page, 18 prompt field cards and 23 rewrite stations. Correct the four documents that cite the page as a twin | todo |
+| B14 | Move the five dead templated files to a retired folder, with the tool changes | todo |
+| B15 | The one-page list of day and pair rules for a BaZi reader, with Q14 on it | todo |
+| F1, F2 | The dead Codex link and Beijing on the profile, dev link only | todo |
+| F6 | A year with no reading: a plain "being written" page in the new layout | todo |
+| F7 | The hour finder names the hour by its sign and clock window | todo |
+| F8 | The Energy Manual and the Elemental Draw leave the wording of the upgrade sheet, the welcome-back screen and the Mentor's consent, dev link only | todo |
+| F9 | The Mentor no longer receives the Self-Report | todo |
+| F10 | A brief for a content session: retire the 741 dead units to `__ore` | todo |
+| F12 | One Day Master reading: the name and the seal both open the six-page reading | todo |
+| F14 | "Seek" and "Ease" become "Grow" and "Release" | todo |
