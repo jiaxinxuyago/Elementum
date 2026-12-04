@@ -1,3 +1,6 @@
 every route, Free and Advisor (owner of a Self-Report), build before against build after: 62 screens identical, 0 different
 free: text of 31 routes, 0 differ []
 advisor: text of 31 routes, 1 differ ['app-daymaster']
+note: the one text that differs (advisor, app-daymaster) is text of a card reader that is off screen. It flips between two states with
+timing on one and the same build: three runs each gave the same two texts on both builds (sha 27160e299d33 and fc0570c7f887, probe7.mjs).
+The screen itself is pixel identical.
