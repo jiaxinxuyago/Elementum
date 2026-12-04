@@ -23,3 +23,6 @@
 - build_outputs.py rewritten: answers yes / no / reader_exists_not_drawn / only-with-the-switch-off, readers named from code, settled table, strict key grammar, axis ids by ruling D. build_outputs2/3 updated (S6, S7, N3, obsolete feed statuses). Deep batch 1 running (about 11 of 66 tasks each), nohour advisor (reading, rest) added
 - probe rules tightened (word runs, slot patterns by fixed words, Chinese labels), readers named from code. B1 rows now read yes on partial deep data
 - deep walks done: ref x free, seeker, advisor (64 tasks each), bal advisor (64), nohour advisor (13), x1 advisor (37). 0 failed steps
+- found: a door that adds pages to a reader (the Advisor's workings) was opened and only its first page read. deepwalk.mjs now walks every page a tap opens. Second deep pass started for reading, almanac, compat (ref advisor, ref seeker, bal advisor)
+- second deep pass done (3 runs, 0 failed). Dev server on 5191 stopped
+- AFTER THE BUDDY CHECK, DONE: all six JSON files and SUMMARY.md rebuilt (section 9 lists each QA finding and the change). Order to make them again: codemap.mjs > inv_station.py (uses keygram.py) > inv_code.mjs > map_content.mjs > assets.py > deepwalk.mjs runs (server on 5191) > probe_walk.py > build_outputs.py > inv_icons.mjs > build_outputs2.py > build_outputs3.py > build_summary.py

@@ -142,8 +142,8 @@ def verdict(vid, key=None, kind='registry', structural=False, has_text=True, res
         r.update(read_by_new_design='no',basis='a key or a list the code reads to pick other text. It is not printed as text of its own'+(' (reader: '+', '.join(rd.get('files',[])[:2])+')' if rd.get('exists') else ''),key_read_by_code=bool(rd.get('exists')))
     elif vid in IN_DOUBT and on:
         yes('pattern match by its fixed words',in_doubt=IN_DOUBT[vid])
-    elif vid in SETTLED and s['deep']==0 and on<=3 and (on==0 or s['probed']>=20 or s['pattern_on']==0 and s['first']<=2):
-        r.update(read_by_new_design=SETTLED[vid][0],basis='settled from the code: '+SETTLED[vid][1]+(f'. The first walk matched {on} of {s["probed"]} strings, which reads as a chance match' if on else ''))
+    elif vid in SETTLED and on<=3 and (s['deep']==0 or (s['probed']>=8 and on/s['probed']<0.1)):
+        r.update(read_by_new_design=SETTLED[vid][0],basis='settled from the code: '+SETTLED[vid][1]+(f'. A walk matched {on} of {s["probed"]} strings, which reads as a chance match' if on else ''))
     elif 0<on<=3 and s['only_before']>=3*on and s['deep']==0:
         r.update(read_by_new_design=OFF,basis=f"text walk: {s['only_before']} variants drawn only with the switch off. {on} seen with it on in the first walk, never in the deep walk",rare_on=on,screens_before=list(s['screens_before'].keys())[:5],confidence='medium')
     elif s['deep']>0: yes('deep walk: text only this variable holds was drawn')
@@ -152,7 +152,7 @@ def verdict(vid, key=None, kind='registry', structural=False, has_text=True, res
     elif s['only_before']>0: r.update(read_by_new_design=OFF,basis='text walk: drawn with the switch off, never with it on',screens_before=list(s['screens_before'].keys())[:5])
     elif vid in SETTLED: r.update(read_by_new_design=SETTLED[vid][0],basis='settled from the code: '+SETTLED[vid][1])
     elif s['probed']==0 and s['pattern_probed']==0 and lab_ok and rd.get('exists') and not structural:
-        yes(f"short labels: {lon} of {lab} seen as whole words, and a reader is named in code ({', '.join(rd.get('tables',[])[:2])} read by {', '.join(rd.get('files',[])[:3])})",confidence='medium')
+        yes((f"short labels: {lon} of {lab} seen as whole words, and a resolver builds this key" if kind=='unit' else f"short labels: {lon} of {lab} seen as whole words, and a reader is named in code ({', '.join(rd.get('tables',[])[:2])} read by {', '.join(rd.get('files',[])[:3])})"),confidence='medium')
     elif s['probed']==0 and lab>=1 and lbf>=max(1,0.6*lab) and (lab<=2 or lbf>=3) and not lab_ok:
         r.update(read_by_new_design=OFF,basis=f'short labels only: {lbf} of {lab} seen with the switch off, {lon} with it on',confidence='weak')
     elif s.get('shared_on') and s['probed'] and s['shared_on']/s['probed']>=0.3 and rd.get('exists'):

@@ -33,10 +33,11 @@ for o in st['ore']:
     sets.append(dict(what=f"{ax} · {k}",axis=ax,set=k,is_note_only=(k in ('note','ore_gifts_shadows_note')),where='top-level __ore' if o['where']==['top'] else 'candidates.__ore' if o['where']==['candidates'] else 'both',files=o['files'],units=o['units'],labels=o['labels'],words=o['words'],content_lives=f"by_axis/json/{ax}/*.json · __ore.{k}" ,example_files=o['example_files'],retired_on=date,why=why or (rul.most_common(1)[0][0] if rul else None),why_source=('the set’s own note' if why else ('$provenance of the same date' if rul else None)),holds=o['holds'],replaced_by=([f"the live field {ax}.{h}" for h in replaced][:6] or None),named_legacy_field=(not date and not replaced)))
 other=[dict(what=f"{o['file']} · {o['key']}",axis=o['axis'],units=o['units'],labels=o['labels'],words=o['words'],content_lives='by_axis/json/'+o['file']+' · '+o['key'],retired_on='2026-10-15 (audit COVERAGE.md)',why=o.get('status'),replaced_by='nothing yet: the measure lines are a gap (COVERAGE.md gap 1)') for o in st['other_retired']]
 # variables no screen of the new design reads. A row with a reader in a switch-on path that no walk drew is kept apart and is not obsolete.
-def status_of(read,basis,with_text=True,key_role=False):
+def status_of(read,basis,with_text=True,key_role=False,axis=None):
     if not with_text: return 'empty','the field holds no text'
     if key_role: return 'key','a key the code reads, not content'
     if 'parked by ruling' in basis: return 'parked_by_ruling','GD14'
+    if read=='only-with-the-switch-off' and axis=='GOD_POSITION': return 'written_no_page','NO_DOOR (ruling 1: the seat fields)'
     if read=='only-with-the-switch-off': return 'old_design_only','NO_DOOR'
     if 'push' in basis: return 'not_a_page','read by the push worker'
     return 'written_no_page','NO_DOOR'
@@ -44,13 +45,13 @@ unread=[]; kept_apart=[]; not_content=[]
 for r in V['registry']:
     row=dict(what=r['id'],type='text',axis=r['axis'],count=r['variant_files'],units=r['units'],content_lives=r['station_path'],code_home=r['code_home'],read=r['read_by_new_design'],basis=r['basis'],screens_before=r.get('screens_before'))
     if r['read_by_new_design'] in ('no','only-with-the-switch-off'):
-        row['status'],row['flag']=status_of(r['read_by_new_design'],r['basis'],r['variants_with_text']>0,'role' in r); (not_content if row['status'] in ('key','empty') else unread).append(row)
+        row['status'],row['flag']=status_of(r['read_by_new_design'],r['basis'],r['variants_with_text']>0,'role' in r,r['axis']); (not_content if row['status'] in ('key','empty','not_a_page') else unread).append(row)
     elif r['read_by_new_design']=='reader_exists_not_drawn': kept_apart.append(row)
 for e in V['templated']:
     for t in e['templates']:
         row=dict(what=f"{e['id']} · {t['name']}",type='text.template',axis='TEMPLATED',count=t.get('units') or t.get('strings'),content_lives=e['station_path'],read=t['read_by_new_design'],basis=t['basis'],screens_before=t.get('screens_before'))
         if t['read_by_new_design'] in ('no','only-with-the-switch-off'):
-            row['status'],row['flag']=status_of(t['read_by_new_design'],t['basis'],bool(t.get('units') or t.get('strings'))); (not_content if row['status'] in ('key','empty') else unread).append(row)
+            row['status'],row['flag']=status_of(t['read_by_new_design'],t['basis'],bool(t.get('units') or t.get('strings'))); (not_content if row['status'] in ('key','empty','not_a_page') else unread).append(row)
         elif t['read_by_new_design']=='reader_exists_not_drawn': kept_apart.append(row)
 outside_unread=[dict(what=o['id'],file=o['file'],axis=o['axis'],units_with_no_station_home=o['in_no_station_file'],units_retired_in_station_but_live_in_code=o['in_station_ore_only'],seen_new_design=o['text_with_no_station_home']['seen_new_design']+o['text_retired_in_station_but_live_in_code']['seen_new_design'],seen_only_switch_off=o['text_with_no_station_home']['seen_only_switch_off']+o['text_retired_in_station_but_live_in_code']['seen_only_switch_off'],importers=o['importers'],note=o['note']) for o in V['outside_station']]
 icons_off=[dict(family=f['family'],name=f['name'],axis=f['axis'],ids=f['not_in_use']) for f in IC['families'] if f['not_in_use']]

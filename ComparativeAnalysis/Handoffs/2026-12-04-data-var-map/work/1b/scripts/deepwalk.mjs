@@ -46,6 +46,7 @@ const tapAll = async (label, reopen, max = 16) => { let items; try { items = awa
   for (const it of items) { if (n >= max) break; if (TAPPED.has(it.sig)) continue; if (SKIP.test(it.txt) || SKIP.test(it.al) || /^https?:|^mailto:/.test(it.href) || /lf-(next|prev)|back|tabbar|devbar/i.test(it.cls)) continue; TAPPED.add(it.sig); n++;
     const before = await text(); let ok = false; try { ok = await tapSig(it.sig); } catch {}
     if (!ok) continue; await sleep(650); const after = await text(); if (after === before) continue; got++; await cap(label); await expand(label); (OPENED.taps ||= []).push(`${label} > ${(it.txt || it.al || it.cls).slice(0, 40)}`);
+    { let k = 0; while (k < 14 && (await next())) { k++; await sleep(380); await cap(label); await expand(label); } if (k) (OPENED.door_pages ||= []).push(`${label} > ${(it.txt || it.al || it.cls).slice(0, 30)}: ${k} more pages`); }
     await closeLayer(); let back = await text(); if (back !== before) { try { await reopen(); } catch {} back = await text(); if (back !== before) { await closeLayer(); try { await reopen(); } catch {} } } }
   return got; };
 const tabsHere = () => count('[role="tab"]');
