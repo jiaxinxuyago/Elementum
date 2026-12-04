@@ -10,3 +10,4 @@
 - 09:06 buddy check FAIL (4 blockers, 10 should fix). Rework started: walker and collector changes, new walks, new build rules
 - 09:09 rework walk launched (jobs3.txt, raw in 1a-raw/v3): two new charts (1984-07-22 09:00 at clock 2026-07-07, 1968-12-25 no hour at clock 2027-03-15) full at three tiers. The Almanac rewalked for every old chart, tier and date, with the door pages and the year templates split
 - 09:16 build2.py (slot-instance labels, one station source or candidates, split slots, composite marks, unproven), fromcode.py, finalize2.py, extras2.mjs written. Station matcher made case-true and blind to id and tag keys
+- 09:49 rework done: 48 walk jobs (v3), 12 add-a-person reruns with three birth dates (v4), 4 extras2 runs, 0 missed, 0 page errors. Second build written: pages.json (140 pages, 4 obsolete), fields_raw.json, walk_log.txt, SUMMARY.md (section 11 answers the eleven corrections). New raw snapshots in raw2/. Server on 5190 stopped

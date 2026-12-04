@@ -1,122 +1,83 @@
-# Phase 1A: the UI field census
+# Phase 1A: the UI field census (second build, after the buddy check)
 
-Made by script from the running build on port 5190, new design on. Scripts in `work/1a/scripts/`. Raw snapshots in the scratchpad folder `1a-raw/all/`.
+Made by script from the running build on port 5190, new design on. Scripts in `work/1a/scripts/`. The buddy check is `QA.md`. Section 11 answers its eleven corrections.
 
 ## 1. What was walked
-- 120 runs, 5015 page snapshots, 0 steps missed, 0 page errors.
-- Charts: the reference chart 1995-04-29 18:00, 1990-09-17 05:00, the balanced chart 1995-05-13 16:00, and 1995-05-05 with no hour. Each at Free, Seeker and Advisor.
-- The Almanac on ten dates: today (2026-12-04) for all twelve chart and tier pairs, plus 2026-01-15, 2026-02-03, 2026-03-21, 2026-05-05, 2026-06-30, 2026-08-08, 2026-09-09, 2026-10-31 and 2027-02-20 (the clock is set in the browser). The year page also through its switch: the year before and the year after.
-- Compatibility with five second persons: one that shapes the reference chart (1995-05-05 12:00), one that feeds it (1995-05-01), one of the same element (1995-04-30), one with no hour (1996-12-14), and 1988-02-14 for the balanced chart.
-- Every card reader was read page by page with its Next button. Every domain was read on its three tabs.
+- 151 runs, 7884 page snapshots used, 0 steps missed, 0 page errors.
+- Six charts, each at Free, Seeker and Advisor: 1995-04-29 18:00 (reference), 1990-09-17 05:00, 1995-05-13 16:00 (balanced), 1995-05-05 with no hour, 1984-07-22 09:00 (clock 2026-07-07) and 1968-12-25 with no hour (clock 2027-03-15). The last two put every page that is not the Almanac on a second and third date.
+- The Almanac on fifteen dates from 2026-01-15 to 2027-03-15, rewalked in full after the check: every reader to its end, the Advisor door pages, the year switch both ways.
+- Compatibility with five second persons. The add-a-person flow with three birth dates, with and without a name. The welcome screen with motion on (20 states).
+- Every disclosure on every page was opened at every tier (section 4).
 
 ## 2. Pages
 
-125 page templates: art 5, catalogue 11, flow 20, reading 82, utility 7. The list with component, file, reach and tiers is `pages.json`.
+140 page templates in `pages.json`: reading 95, flow 20, catalogue 11, utility 8, art 6. 3 of them are read from code only (`profile.recovery`, `upgrade.ceremony`, `app.error`). 4 more are in `obsolete_pages` (`legacy.manual`, `legacy.selfreport`, `legacy.energy.domains`, `almanac.year.old`).
+Pages walked on fewer than two charts (their fields are `unproven`): `almanac.day.sits.days`.
 
 ## 3. Fields
 
-2983 fields (one per distinct slot of a page template) in `fields_raw.json` (1356 KB).
-- By kind of item: icon 597, image 319, mark 323, text 1744.
-- Text fields by classification: LABEL 904, STATION 399, DERIVED 260, CODE-BUILT 167, CODE-DRAWN 14.
-- Icon, image and mark fields: FIXED 811, VARIES 428 (the same on every chart walked, or changing).
-- Distinct text values by classification: STATION 3170, DERIVED 1821, LABEL 1651, CODE-BUILT 1009, CODE-DRAWN 85.
-- Station matches: 224 variable families, 216 with a station file and 8 that live only in `src/content` (named `code:<file>:<export>`). Family names follow the rulings: `<AXIS folder>.<key>`, and `<tpl file>.<AXIS word>:<field>` for a templated unit.
-- The indexes: 10103 live station strings from 253 files, 12208 exported strings of `src/content`, 2105 slot templates, 174 source files.
+3359 fields in `fields_raw.json` (1607 KB). A field is one source in one slot of a page template.
+- By kind: text 2095, icon 622, image 336, mark 306.
+- Text fields by class: LABEL 922, STATION 504, DERIVED 338, CODE-BUILT 282, CODE-DRAWN 28, UNPROVEN 21.
+- Icon, image and mark fields: FIXED 762, VARIES 485, UNPROVEN 17.
+- STATION fields with one proven source (`station`): 482, over 210 variable families. With more than one possible key (`station_candidates`): 22.
+- 234 slots hold more than one source and were split into 647 fields (`part_of` names the slot). 38 fields are `unproven`. 42 fields are `from_code`.
+- Marks: 306, of which 248 carry the measure or figure they draw (`measure`, `aria` or `driven_by`). 110 fields carry `driven_by`.
+- Indexes: 10103 live station strings from 253 files, 12208 strings of `src/content`, 2105 slot templates.
 
-How a text value is classified, in this order:
-1. STATION: the string, one of its sentences, one of its own pieces, or a station line it contains is a live station unit or a built content string. A slot template is matched as a pattern. A string of three words or fewer that is the same on every chart is a LABEL, and the station family is kept as `station_hint`.
-2. LABEL: the same string in at least nine of ten snapshots of the page that show the field, over two charts or more.
-3. DERIVED: a number, percent, date, age, Chinese sign, or a name made only of chart vocabulary.
-4. CODE-BUILT: not in the station, and its frame is found in the source (`frame` is the file and line).
-5. CODE-DRAWN: only the line that draws the slot is found (`code`). The frame was not found. Counted as not classified below.
-6. UNCLASSIFIED: no source found at all.
+How a text value is classed, in this order:
+1. Vocabulary of an axis with no station name key (element, function and domain names): DERIVED, and `vocab` names the axis and the code list it comes from.
+2. STATION: the string, a sentence, a piece of it or a station line inside it equals a live station unit, case and all. Id and tag keys are not matched (`edge.metric`, `edge.domains[]`, `door_note`, `function`, `ruling_domains`, `target_domains`, `dm_element` and snake-case ids). A string of one or two words matches only a name or label key. The field keeps one `station` source when one family alone explains every value in it. Otherwise it lists `station_candidates`. This proof is by coverage of the values. The script does not read the code line.
+3. LABEL: one string in one slot instance on every chart, date, tier and input walked, over two charts or more. A slot that shifts by a row still counts when the fixed strings keep their order.
+4. DERIVED: a number, percent, date, age, Chinese sign, a typed value, or a name made of chart vocabulary.
+5. UNPROVEN: would be a label, seen on fewer than two charts.
+6. CODE-BUILT: a frame was found in the source. `code` is the drawing line and is reliable. `frame` is a guess: confirm it by hand. CODE-DRAWN: only the drawing line was found.
+Icons, images and marks: FIXED when every slot instance holds one value over two charts or more, VARIES otherwise, UNPROVEN under two charts. A composite figure is VARIES by rule, and `driven_by` says what drives it.
 
 ## 4. Disclosures: what each page opens on tap, and that it was opened
 
-Pass 1 opened every tab and every reader page, and tapped every button on the reference chart (three tiers) and on every Advisor run. Pass 2 (after the coordinator's note) tapped every remaining button on the other six chart and tier pairs, and every lock on all twelve. Navigation to a page the walk visits anyway is not listed.
+By a walker step on every run: the wheel switch, the five energy sheets, the share card, the name door and the seal door on `reading.catalogue`. Unroll and the four scenes on `guidance.hub`. The three tabs of every domain. Show every chapter in full. Every Codex entry. The Mentor consent, context row and conversation state. The year switch. Every step of add-a-person and its leave question. The upgrade sheet by hook. At Advisor, the workings door of the Day reading, the day condition and the Month reading, with the reader read to its end.
 
-Opened by a walker step on every run:
-- reading.catalogue: the wheel switch (Dominance, Relations). The five energy dots open reading.sheet. The share button opens reading.share. The name opens reading.daymaster. The seal opens reading.dm.
-- guidance.hub: Unroll, then each of the four scenes. guidance.domain.open: the three tabs (By position, By decade, By year). guidance.chapters.open: Show every chapter in full.
-- codex.hub: every entry, one at a time (codex.entry). guidance.mentor: the consent, the context row, the conversation state.
-- almanac.year: the year switch, both ways. compat.add: every step with and without a name, and the leave question. upgrade.sheet: by the hook, plain and with a feature name.
+Found by tapping every button (snapshots at Free, Seeker, Advisor):
+- almanac.day.cond: al-door (opens in place) 0/0/12; al-door (sheet: upgrade.sheet) 7/11/0; button~13/400 (sheet: upgrade.sheet) 7/0/0
+- almanac.day.cond.why: the workings door (adds page almanac.day.cond.why.1) 0/0/12; the workings door (adds page almanac.day.cond.why.2) 0/0/8
+- almanac.day.sits: al-door (opens in place) 0/0/12; al-door (sheet: upgrade.sheet) 7/11/0; button~13/400 (sheet: upgrade.sheet) 7/11/0
+- almanac.day.sits.work: the workings door (adds page almanac.day.sits.work.energy) 0/0/12; the workings door (adds page almanac.day.sits.work.five) 0/0/12; the workings door (adds page almanac.day.sits.work.land) 0/0/12
+- almanac.month.lands: button~13/400 (sheet: upgrade.sheet) 7/0/0
+- almanac.month.sits: al-door (opens in place) 0/0/12; al-door (sheet: upgrade.sheet) 7/11/0; button~13/400 (sheet: upgrade.sheet) 7/0/0
+- almanac.month.sits.work: the workings door (adds page almanac.month.sits.work.energy) 0/0/12; the workings door (adds page almanac.month.sits.work.five) 0/0/12; the workings door (adds page almanac.month.sits.work.land) 0/0/12
+- almanac.year: locked (sheet: upgrade.sheet) 14/0/0
+- almanac.year.energy: line (sheet: upgrade.sheet) 5/0/0; yc-lockbtn (sheet: upgrade.sheet) 7/10/0
+- almanac.year.measures: yc-lockbtn (sheet: upgrade.sheet) 7/0/0
+- almanac.year.zodiac: yc-lockbtn (sheet: upgrade.sheet) 7/0/0
+- codex.entry: button (the lock in a Code (sheet: upgrade.sheet) 20/0/0
+- compat.fit: cmp-lockgo (sheet: upgrade.sheet) 9/0/0
+- compat.meas: door (opens in place) 0/0/15; door (sheet: upgrade.sheet) 11/11/0
+- guidance.blueprint: dpp-lockbtn (sheet: upgrade.sheet) 6/6/0
+- guidance.chapters: dpp-lockbtn (sheet: upgrade.sheet) 12/12/0
+- guidance.domain: dpp-lockbtn (sheet: upgrade.sheet) 48/24/0
+- guidance.mentor: button~12/400 (opens in place) 6/6/6; button~14/500 (opens in place) 6/6/6
+- guidance.stars: dpp-lockbtn (sheet: upgrade.sheet) 12/6/0
+- profile: button~11/400/uc (sheet: profile.auth) 6/6/6; button~13/400 (sheet: upgrade.sheet) 4/4/6; the sign-in button (sheet: profile.auth) 3/6/3
+- reading.catalogue: cat (sheet: reading.wordsheet) 6/6/6; cond (sheet: reading.wordsheet) 6/6/6; core (sheet: reading.wordsheet) 6/6/6; dp-newword (sheet: reading.wordsheet) 24/24/24; fric (sheet: reading.wordsheet) 6/6/6; mg-wshare (sheet: reading.share) 6/6/6
+- reading.dm: mg-link (opens in place) 6/6/6
+No tappable item other than a button, link or tab exists on the pages checked for pointer-cursor elements. The keyword chips of the function pages are not tappable in the new design.
 
-Found by tapping (page | button | what it does | snapshots by tier):
-- almanac.day.cond | button.al-door | opens in place | free 0 seeker 0 advisor 4
-- almanac.day.cond | button.al-door | sheet upgrade.sheet | free 4 seeker 4 advisor 0
-- almanac.day.cond | button~13/400 | sheet upgrade.sheet | free 5 seeker 0 advisor 0
-- almanac.day.sits | button.al-door | opens in place | free 0 seeker 0 advisor 4
-- almanac.day.sits | button.al-door | sheet upgrade.sheet | free 4 seeker 4 advisor 0
-- almanac.day.sits | button~13/400 | sheet upgrade.sheet | free 5 seeker 5 advisor 0
-- almanac.month.lands | button~13/400 | sheet upgrade.sheet | free 5 seeker 0 advisor 0
-- almanac.month.sits | button.al-door | opens in place | free 0 seeker 0 advisor 4
-- almanac.month.sits | button.al-door | sheet upgrade.sheet | free 4 seeker 4 advisor 0
-- almanac.month.sits | button~13/400 | sheet upgrade.sheet | free 5 seeker 0 advisor 0
-- almanac.year | button.locked | sheet upgrade.sheet | free 8 seeker 0 advisor 0
-- almanac.year.energy | button.yc-lockbtn | sheet upgrade.sheet | free 5 seeker 5 advisor 0
-- almanac.year.energy | button.yc-lockbtn.line | sheet upgrade.sheet | free 4 seeker 0 advisor 0
-- almanac.year.measures | button.yc-lockbtn | sheet upgrade.sheet | free 5 seeker 0 advisor 0
-- almanac.year.zodiac | button.yc-lockbtn | sheet upgrade.sheet | free 5 seeker 0 advisor 0
-- codex.entry | button (the lock in a Codex entry) | sheet upgrade.sheet | free 20 seeker 0 advisor 0
-- compat.fit | button.cmp-lockgo | sheet upgrade.sheet | free 5 seeker 0 advisor 0
-- compat.meas | button.cmp-row.door | opens in place | free 0 seeker 0 advisor 11
-- compat.meas | button.cmp-row.door | sheet upgrade.sheet | free 7 seeker 7 advisor 0
-- guidance.blueprint | button.el-domsheet-cta.dpp-lockbtn | sheet upgrade.sheet | free 4 seeker 4 advisor 0
-- guidance.chapters | button.el-domsheet-cta.dpp-lockbtn | sheet upgrade.sheet | free 8 seeker 8 advisor 0
-- guidance.domain | button.el-domsheet-cta.dpp-lockbtn | sheet upgrade.sheet | free 32 seeker 16 advisor 0
-- guidance.mentor | button~12/400 | opens in place | free 4 seeker 4 advisor 4
-- guidance.mentor | button~14/500 | opens in place | free 4 seeker 4 advisor 4
-- guidance.stars | button.el-domsheet-cta.dpp-lockbtn | sheet upgrade.sheet | free 8 seeker 4 advisor 0
-- profile | button~11/400/uc | sheet profile.auth | free 4 seeker 4 advisor 4
-- profile | button~13/400 | sheet upgrade.sheet | free 4 seeker 4 advisor 6
-- reading.catalogue | button.role-pill.cat | sheet reading.wordsheet | free 4 seeker 4 advisor 4
-- reading.catalogue | button.role-pill.cond | sheet reading.wordsheet | free 4 seeker 4 advisor 4
-- reading.catalogue | button.role-pill.core | sheet reading.wordsheet | free 4 seeker 4 advisor 4
-- reading.catalogue | button.role-pill.core.dp-newword | sheet reading.wordsheet | free 16 seeker 16 advisor 16
-- reading.catalogue | button.role-pill.fric | sheet reading.wordsheet | free 4 seeker 4 advisor 4
-- reading.catalogue | button.sharebtn.iconly.mg-wshare | sheet reading.share | free 4 seeker 4 advisor 4
-- reading.dm | button.mg-link | opens in place | free 4 seeker 4 advisor 4
+## 5. Pages not reached by the walk
 
-No tappable item other than a button, link or tab was found: a check for pointer-cursor elements on the catalogue, the energy tiles, the keyword pages, the Codex, the birth chart and the Almanac hub found only the reader's own page-turn area. The keyword chips of the function pages are not tappable in the new design.
-
-## 5. Pages not reached, and why
-
-- The purchase ceremony (UpgradeModal, state `ceremony`): plays only after a paid purchase. No dev hook. The returning welcome (`upgrade.welcome`) was reached by its hook.
-- PasswordRecoveryModal: opens only from a password reset email.
-- The signed-in profile and the Mentor's live conversation: need an account. The Mentor page shows "Sign in (Profile tab) to consult" after the consent.
-- The error screen (ErrorBoundary): needs a crash.
-- The share card's targets (Instagram, TikTok, X, save, copy) and every purchase button inside the upgrade sheet: not tapped on purpose.
-- First run: each step was captured as it opens for a seeded chart. Its inner states (the place search results, the notification prompt) were not driven.
-- Three things the journey stage still draws but that no door of the new design opens: the energy's domains section (`legacy.energy.domains`, walked by hook), the keyword sheet and the domain sheet (word sheets `kwOpen` and `domSheet` in JourneyStage.jsx, never shown). `legacy.manual` and `legacy.selfreport` open by route only and were walked once per tier on the reference chart.
+Read from code instead and marked `from_code: true`: the purchase ceremony (`upgrade.ceremony`), the signed-in rows of `profile`, the password recovery sheet (`profile.recovery`), the error screen (`app.error`), the Mentor conversation (two greeting sources and the input, on `guidance.mentor`), and the two views of `profile.auth` that need a server answer (confirm your email, check your email).
+Not driven: the inner states of first run (place search results, the notification prompt), the share targets, and every purchase button.
 
 ## 6. Strings not classified
 
-UNCLASSIFIED (no source found): 0 distinct. CODE-DRAWN (drawn by a known line, frame not found): 63 distinct. The 20 most frequent of both:
-- 72 × `Mara` (compat.add.name)
-- 24 × `What is Mara’s gender?` (compat.add.gender)
-- 15 × `Oceans & Rains` (reading.catalogue)
-- 15 × `Vines` (reading.catalogue)
-- 15 × `Oaks` (reading.catalogue)
-- 15 × `Oaks & Vines` (reading.catalogue)
-- 15 × `Suns` (reading.catalogue)
-- 15 × `Suns & Candles` (reading.catalogue)
-- 15 × `Blades` (reading.catalogue)
-- 12 × `Team or Solo` (reading.energy.fn.measures)
-- 12 × `Reserved or Expressive` (reading.energy.fn.measures)
-- 12 × `Focused or Multitasking` (reading.energy.fn.measures)
-- 12 × `Flexible or Structured` (reading.energy.fn.measures)
-- 12 × `Instinct or Research` (reading.energy.fn.measures)
-- 12 × `When was Mara born?` (compat.add.date)
-- 9 × `「木性溫暖，火伏其中」` (reading.energy.own.why)
-- 9 × `「剛勝柔，故金勝木」` (reading.energy.own.why)
-- 6 × `「方以類聚，物以群分」` (reading.energy.own.why)
-- 6 × `「專勝散，故木勝土」` (reading.energy.own.why)
-- 6 × `「因水潤而能生」` (reading.energy.own.why)
-`Mara` is the name the walker typed into the add-a-person step. The plural circle names, the either-or measure names and the classical quotes are built or held in code. The script found the line that draws them, not the table they come from.
+UNCLASSIFIED (no source found): 0 distinct. CODE-DRAWN (the drawing line is known, the frame is not): 75 distinct. The 20 most frequent:
+252 × `Mara` (compat.add.name); 96 × `What is Mara’s gender?` (compat.add.gender); 54 × `Team` (reading.energy); 54 × `Reserved` (reading.energy); 54 × `Expressive` (reading.energy); 54 × `Multitasking` (reading.energy); 54 × `Flexible` (reading.energy); 54 × `Structured` (reading.energy); 54 × `Research` (reading.energy); 36 × `The mood` (almanac.year.energy.signs); 30 × `When was Mara born?` (compat.add.date); 20 × `Revolution` (almanac.year.energy.open); 18 × `Read Family` (guidance.domains); 18 × `Read Health` (guidance.domains); 18 × `Read Wealth` (guidance.domains); 18 × `Read Career` (guidance.domains); 18 × `Read Social` (guidance.domains); 18 × `Read Love` (guidance.domains); 18 × `Read Growth` (guidance.domains); 16 × `At home` (almanac.year.measures.domain).
+`Mara` is the name the walker typed.
 
 ## 7. What looked broken or odd on the build (named, not fixed)
 
 - No page error and no broken render in any run: no empty slot, no unfilled template, no missing picture path shown as text.
+- FOR THE DIRECTOR TO RULE: the Year page falls back to the older layout (AlmanacYearB1, `main.al` with no `yc`) whenever the picked year has no reading. With the clock on 2027-02-20 or 2027-03-15 the switch's year before lands on it. It is drawn with the switch on, so it is filed as `almanac.year.fallback.*`. It looks like an app defect.
 - The Mentor's consent page still names the Energy Manual ("I've read your chart and your Manual", and the context row "Full chart, Energy Manual"). The Energy Manual has no door in the new design.
 - Two Day Master readings are live at once: the name on the catalogue opens the seven-section Day Master page (reading.daymaster), the seal opens the six-page reading (reading.dm). Their content overlaps.
 - JourneyStage.jsx still holds three surfaces that no tap opens under the switch: the energy's domains section (elsec 'dom'), the keyword sheet (kwOpen) and the domain sheet (domSheet).
@@ -124,13 +85,50 @@ UNCLASSIFIED (no source found): 0 distinct. CODE-DRAWN (drawn by a known line, f
 
 ## 8. Self-check
 
-- (a) Every page id in `pages.json` has at least one walked snapshot (125 of 125).
-- (b) Four screenshots were read against the field list (almanac.year, reading.dm.run, compat.reveal, guidance.hub): no visible item missing. A script check on 16 pages for three chart and tier pairs (48 pages) compared every visible text node, image, drawing and background picture the browser holds with what the collector took: no difference.
-- (c) Page errors in all runs: 0. Steps missed: 0. Runs not finished: 0.
-- State classes on a slot (a domain bar that is open, tested, mixed or quiet. A lift arrow up or down) are folded into one field. The states show in `samples` and `evidence`.
-- Field names are made from the page's own class words through a glossary (`scripts/naming.py`). They are plain but mechanical, and the map builder should rename the ones that read badly. Classless screens (first run, Codex, Mentor, profile, upgrade sheet) are keyed by tag and type size (`button~13/400`), so several of their slots share one field. Read `labels` and `samples` there.
-- The collector takes a text block as the nearest block element. A term and its line in one block are also tried piece by piece (`station_part` under 1 means only part of the block is station text).
+- (a) Every page id in `pages.json` has walked snapshots or is marked `from_code`. Runs not finished: 0.
+- (b) Four screenshots were read against the field list in the first build (almanac.year, reading.dm.run, compat.reveal, guidance.hub). A script check on 16 pages for three chart and tier pairs compared every visible text node, image, drawing and background picture with what the collector took: no difference. The checker's own slot comparison found nothing on screen without a field outside the blockers, which this build closes.
+- (c) Page errors in all runs: 0. Steps missed: 0.
+- Field names come from the class words through a glossary (`scripts/naming.py`). They are mechanical: the map builder should rename them. Classless screens (first run, Codex, Mentor, profile, upgrade sheet) are keyed by tag and type size, so read `labels` and `samples` there.
 
-## 9. Files
+## 9. The Almanac ids are sections
 
-The raw snapshots, one file per chart and tier, are in `raw/` (gzip, JSON lines). `pages.json`, `fields_raw.json`, `walk_log.txt`, `PROGRESS.md`, `scripts/` (collector.js, lib.mjs, walk.mjs, extras.mjs, index-content.mjs, textindex.py, pageid.py, build.py, registry.py, naming.py, finalize.py, summary.py, jobs.txt, jobs2.txt).
+A reader page of the Almanac holds one or more sections, and the sections pack onto pages by tier. The page id names the first section on the page. `sections_by_tier` in `pages.json` lists, for each Almanac page, the section headings seen on it at each tier. For the Day and Month readings:
+- `almanac.day.cond.behind`: free: Behind these measures
+- `almanac.day.cond.measures`: free: Drive, Mood, Stamina, Intimacy | seeker: Drive, Mood, Stamina, Intimacy | advisor: Instinct vs Intellect, Behind these measures, Drive, Mood
+- `almanac.day.cond.open`: free: Friday # Dec · a Water day | seeker: Friday # Dec · a Water day | advisor: Friday # Dec · a Water day
+- `almanac.day.cond.why.1`: advisor: What each measure was read fro
+- `almanac.day.sits.behind`: free: Behind this reading | advisor: Behind this reading
+- `almanac.day.sits.days`: advisor: Days to plan around · the next
+- `almanac.day.sits.lands`: seeker: Friday # Dec · a Water day | advisor: Friday # Dec · a Water day
+- `almanac.day.sits.open`: free: Friday # Dec · a Water day | seeker: Friday # Dec · a Water day | advisor: Friday # Dec · a Water day
+- `almanac.day.sits.week`: seeker: Behind this reading, Friday # Dec · a Water day | advisor: Days to plan around · the next, Friday # Dec · a Water day
+- `almanac.day.sits.work.energy`: advisor: Behind this reading, The energy today carries
+- `almanac.day.sits.work.five`: advisor: Behind this reading, Your five energies today
+- `almanac.day.sits.work.land`: advisor: Behind this reading, Where it landsevery # days
+- `almanac.month.lands.domains`: seeker: Family, Career, Social, Mind | advisor: Family, Career, Social, Mind
+- `almanac.month.lands.open`: free: # Nov to # Dec · an Earth mont | seeker: # Nov to # Dec · an Earth mont | advisor: # Nov to # Dec · an Earth mont
+- `almanac.month.sits.behind`: free: Behind this reading | seeker: Behind this reading | advisor: Behind this reading, # Nov to # Dec · an Earth mont
+- `almanac.month.sits.open`: free: Advice, # Nov to # Dec · an Earth mont | seeker: Advice, # Nov to # Dec · an Earth mont | advisor: Advice, # Nov to # Dec · an Earth mont
+- `almanac.month.sits.work.energy`: advisor: Behind this reading, The energy the month carries
+- `almanac.month.sits.work.five`: advisor: Behind this reading, Your five energies this month, What your birth season asks fo
+- `almanac.month.sits.work.land`: advisor: Behind this reading, Where it landsonce a year
+
+## 10. Files
+
+`pages.json` (with `obsolete_pages`), `fields_raw.json`, `walk_log.txt`, `PROGRESS.md`, `QA.md` and `qa/` (the checker's), `raw/` (the first build's snapshots), `scripts/` (collector.js, lib.mjs, walk.mjs, extras.mjs, extras2.mjs, index-content.mjs, textindex.py, pageid.py, build2.py, fromcode.py, registry.py, naming.py, finalize2.py, summary2.py, jobs.txt, jobs2.txt, jobs3.txt. build.py, finalize.py and summary.py are the first build).
+
+## 11. Changes after the buddy check
+
+Totals before and after: pages 125 to 140 (plus 4 obsolete). Fields 2983 to 3359. Text classes before: STATION 399, LABEL 904, DERIVED 260, CODE-BUILT 167, CODE-DRAWN 14. After: LABEL 922, STATION 504, DERIVED 338, CODE-BUILT 282, CODE-DRAWN 28, UNPROVEN 21. FIXED 811 to 762, VARIES 428 to 485.
+
+1. Door pages walked at Advisor on every chart and date, reader to its end: 8 templates (`almanac.day.cond.why.1`, `almanac.day.cond.why.2`, `almanac.day.sits.work.energy`, `almanac.day.sits.work.five`, `almanac.day.sits.work.land`, `almanac.month.sits.work.energy`, `almanac.month.sits.work.five`, `almanac.month.sits.work.land`), 139 snapshots, 168 fields.
+2. The year ids hold only `main.al.yc` now: 13 pages, 414 fields (609 before). The fallback is 5 templates under `almanac.year.fallback.*` with 220 fields and a flag for the director. `almanac.year.old` is in `obsolete_pages`. The walker closes any open sheet before a snapshot, a locked tile's sheet is filed as `upgrade.sheet`, and a snapshot with a sheet over it is not used.
+3. LABEL is tested per slot instance over six charts, three dates for every page outside the Almanac, three birth dates in add-a-person, and the welcome screen with motion on. LABEL 904 to 922. The B3 fields are now DERIVED with `vocab` (function, element and domain names), STATION, or CODE-BUILT. 38 fields are `unproven`.
+4. Station matcher: case kept, id and tag keys skipped, short words only on name keys, axis vocabulary sent to its one source. `station_hint` is gone. 482 fields have one `station` source, 22 have `station_candidates`.
+5. S3: the manifesto is `STEM.manifesto`, the classical quotes `ELEMENT_PAIR.mechanism`, the either-or names `FUNCTION_METRICS.bars` (the two ends joined by "or"), the pairing names `TG_PATTERN.name_en`. The circle names are CODE-BUILT, built from `STEM.archetype_name`.
+6. State-split slots are one field (yin and yang, even and direction, the three pip states, the domain bar states). 110 fields carry `driven_by`. The collector reads the inline style of a mark. 38 fields seen on fewer than two charts are `unproven`.
+7. 248 of 306 marks name their measure or figure (the sibling label where there is no aria). The compatibility measure icons are icons with ids: cm-chemistry, cm-comfort, cm-gives, cm-growth, cm-lasting, cm-leads, cm-trust.
+8. 234 mixed slots became 647 fields, one for each source, each with `part_of`.
+9. `upgrade.welcome` is taken after the sheet has filled. `profile.auth` holds create account, sign in and forgot your password from the walk, and the other views from code. From code: profile.auth 22, profile.recovery 9, app.error 3, guidance.mentor 3, upgrade.ceremony 3, profile 2.
+10. `component` and `file` name the page's own component for every reader and catalogue (a table in `scripts/registry.py`, checked against the function definitions). 4 ids are in `obsolete_pages`.
+11. Section 9 states that the Almanac ids are sections and lists them by tier. `pages.json` carries `sections_by_tier` on every Almanac page.

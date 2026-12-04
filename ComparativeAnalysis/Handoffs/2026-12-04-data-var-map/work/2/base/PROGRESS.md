@@ -1,0 +1,6 @@
+- start: read brief, rulings, phase2, 1b summary, QA3
+- inputs loaded by script, shapes and compact tables printed (87 registry, 181 templates, 19 measure families, 18 icon families, 27 image families, 82 sets, 77 feed, 115 ore)
+- engine harness written (scripts/count_engine.mjs), tested on 1990 (600 charts, 0 errors), full run started in 4 processes plus the 2011 to 2024 supplement
+- main engine run done: 42,600 charts (1,704 with no hour), 0 errors. young supplement 8,400 charts. merged to engine_counts.json. calendar run (count_calendar.mjs) started
+- calendar run done: 20,448 charts over 60 year signs, 36 months, 365 days, 0 errors (calendar_counts.json). dense run (every day 1940 to 2010, 12 double-hours and one no-hour cast) started
+- dense run done: 337,129 charts, 0 errors (dense_counts.json). facts.json written (scripts/facts.py): structure 87 states reached of 88 the code allows, 86 notes asked of 116 written

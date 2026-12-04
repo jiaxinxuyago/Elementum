@@ -64,6 +64,7 @@ def page_id(rec):
     if lab == 'guidance.chapters':
         if 'lc-open' in u: return lab + '.open'
         if 'fit-closing' in u: return lab + '.close'
+        if 'dp-gaprow' in kids: return lab + '.gap'
         for c, n in (('lc-ehead', 'chapter'), ('lc-board', 'board'), ('lc-dec', 'decade'), ('lc-year', 'years'), ('lc-sec', 'sections'), ('lc-line', 'lines'), ('dpp-lock', 'locked')):
             if c in kids: return lab + '.' + n
         return lab + '.page'
@@ -86,6 +87,7 @@ def page_id(rec):
         if re.search(r'sits with you', h, re.I): return lab + '.open'
         if re.search(r'lands', h, re.I): return lab + '.lands'
         if re.search(r'week', h, re.I): return lab + '.week'
+        if re.search(r'days to plan', h + ' ' + ey, re.I): return lab + '.days'
         return lab + '.' + slug(h or ey)
     if lab == 'almanac.day.cond':
         if 'adb-why' in kids: return lab + '.behind'

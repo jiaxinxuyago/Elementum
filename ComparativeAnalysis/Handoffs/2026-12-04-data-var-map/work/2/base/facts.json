@@ -1,0 +1,1920 @@
+{
+ "structure": {
+  "structures_reached": 11,
+  "structure_status_cells": {
+   "possible": 33,
+   "reached_main": 28,
+   "reached_dense": 28,
+   "unreached": [
+    "偏印|broken",
+    "建禄|broken",
+    "月刃|broken",
+    "月劫|broken",
+    "正印|broken"
+   ]
+  },
+  "structure_status_breaker_cells": {
+   "reached_main": 54,
+   "reached_dense": 55
+  },
+  "states_with_path": {
+   "code_allows": 88,
+   "reached_main": 85,
+   "reached_dense": 87,
+   "code_allows_not_reached": [
+    "偏财|formed|none|-"
+   ],
+   "reached_not_in_code_list": [],
+   "rarest": [
+    [
+     "正财|formed|none|-",
+     3
+    ],
+    [
+     "七杀|strained|unchecked|-",
+     8
+    ],
+    [
+     "偏印|formed|none|-",
+     38
+    ],
+    [
+     "偏财|strained|general|-",
+     47
+    ],
+    [
+     "正财|formed|none|output",
+     50
+    ]
+   ]
+  },
+  "status_notes": {
+   "written": 116,
+   "asked_dense": 86,
+   "written_reached": 86,
+   "written_unreached": 30,
+   "unreached_family_level_notes_of_the_older_rules": 19,
+   "unreached_structure_notes_a_path_note_replaces": 11,
+   "asked_not_written": [],
+   "unreached_keys": [
+    "STRUCTURE jianlu_ge · status.formed.none",
+    "STRUCTURE officer · status.broken.unchecked",
+    "STRUCTURE officer · status.broken.virtuoso",
+    "STRUCTURE officer · status.formed.none",
+    "STRUCTURE officer · status.strained.general",
+    "STRUCTURE officer · status.strained.mixed",
+    "STRUCTURE officer · status.strained.unchecked",
+    "STRUCTURE output · status.broken.alchemist",
+    "STRUCTURE output · status.broken.magistrate",
+    "STRUCTURE output · status.formed.none",
+    "STRUCTURE piancai_ge · status.formed.cured",
+    "STRUCTURE pianyin_ge · status.formed.cured",
+    "STRUCTURE qisha_ge · status.formed.cured",
+    "STRUCTURE qisha_ge · status.formed.none",
+    "STRUCTURE seal · status.formed.none",
+    "STRUCTURE seal · status.strained.money",
+    "STRUCTURE seal · status.strained.starved",
+    "STRUCTURE self · status.formed.none",
+    "STRUCTURE self · status.strained.idle",
+    "STRUCTURE shangguan_ge · status.formed.cured",
+    "STRUCTURE wealth · status.broken.peers",
+    "STRUCTURE wealth · status.formed.none",
+    "STRUCTURE wealth · status.formed.peers",
+    "STRUCTURE wealth · status.strained.none",
+    "STRUCTURE wealth · status.strained.peers",
+    "STRUCTURE yuejie_ge · status.formed.none",
+    "STRUCTURE yueren_ge · status.formed.none",
+    "STRUCTURE zhengcai_ge · status.formed.cured",
+    "STRUCTURE zhengguan_ge · status.formed.cured",
+    "STRUCTURE zhengyin_ge · status.formed.cured"
+   ]
+  },
+  "breakers_reached": [
+   "alchemist",
+   "cured",
+   "drained",
+   "excess",
+   "general",
+   "heavy",
+   "heavywealth",
+   "idle",
+   "magistrate",
+   "mixed",
+   "money",
+   "none",
+   "peers",
+   "starved",
+   "unchecked",
+   "virtuoso"
+  ],
+  "breaker_details_reached": [
+   "branch",
+   "drained",
+   "general",
+   "guarded",
+   "jinshui",
+   "officer",
+   "output",
+   "peers",
+   "seal",
+   "shielded",
+   "shuimu",
+   "wealth"
+  ],
+  "structure_rule_reached": [
+   "jie",
+   "lu",
+   "main",
+   "middle",
+   "none",
+   "own",
+   "passed",
+   "ren",
+   "residual"
+  ],
+  "rescue": {
+   "TEMPLATED tpl_depth · rescue.officer": 185,
+   "TEMPLATED tpl_depth · rescue.officer.lived": 154,
+   "TEMPLATED tpl_depth · rescue.officer.none": 39,
+   "TEMPLATED tpl_depth · rescue.output": 334,
+   "TEMPLATED tpl_depth · rescue.output.lived": 303,
+   "TEMPLATED tpl_depth · rescue.output.none": 63,
+   "TEMPLATED tpl_depth · rescue.seal": 1664,
+   "TEMPLATED tpl_depth · rescue.seal.lived": 1181,
+   "TEMPLATED tpl_depth · rescue.seal.none": 182,
+   "TEMPLATED tpl_depth · rescue.wealth": 735,
+   "TEMPLATED tpl_depth · rescue.wealth.lived": 540,
+   "TEMPLATED tpl_depth · rescue.wealth.none": 67,
+   "none": 37153
+  },
+  "bridge": {
+   "TEMPLATED tpl_depth · bridge.season_structure": 7108,
+   "none": 35492
+  }
+ },
+ "season": {
+  "cells_reached_main": 120,
+  "cells_reached_dense": 120,
+  "fewest_charts_in_a_cell_dense": 2698,
+  "asks_a_chart": {
+   "1": 2448,
+   "2": 19206,
+   "3": 15516,
+   "4": 4995,
+   "5": 435
+  },
+  "ask_states": {
+   "absent": 34031,
+   "hidden": 22640,
+   "rooted": 22885,
+   "shown": 30007
+  },
+  "god_by_shown_cells": 40
+ },
+ "carry": {
+  "written_cells_by_state": {
+   "catalyst": 25,
+   "friction": 25,
+   "unrooted": 5,
+   "excess": 25,
+   "thin": 25,
+   "wide": 20,
+   "missing": 20,
+   "spared": 20
+  },
+  "states_the_code_reads": [
+   "excess",
+   "missing",
+   "spared",
+   "thin",
+   "unrooted",
+   "wide"
+  ],
+  "reached_cells_by_state_dense": {
+   "excess": 25,
+   "thin": 25,
+   "unrooted": 5,
+   "missing": 20,
+   "spared": 20,
+   "wide": 20
+  },
+  "cells_read": 115,
+  "cells_never_read": 50,
+  "yin_cells_by_state": {
+   "catalyst": 11,
+   "friction": 14,
+   "wide": 7,
+   "excess": 1
+  },
+  "yin_units_by_state": {
+   "catalyst": 14,
+   "friction": 23,
+   "wide": 14,
+   "excess": 2
+  },
+  "yin_units_read": 16,
+  "yin_units_never_read": 37
+ },
+ "families": {
+  "tpl_depth · GOD · missing": {
+   "written": 10,
+   "reached_main": 10,
+   "reached_with_young": 10,
+   "unreached_keys": []
+  },
+  "tpl_depth · GOD · season_need": {
+   "written": 30,
+   "reached_main": 30,
+   "reached_with_young": 30,
+   "unreached_keys": []
+  },
+  "tpl_depth · GOD · seen": {
+   "written": 20,
+   "reached_main": 20,
+   "reached_with_young": 20,
+   "unreached_keys": []
+  },
+  "tpl_depth · GOD · year_domain": {
+   "written": 30,
+   "reached_main": 30,
+   "reached_with_young": 30,
+   "unreached_keys": []
+  },
+  "tpl_depth · SEASON · reading": {
+   "written": 120,
+   "reached_main": 120,
+   "reached_with_young": 120,
+   "unreached_keys": []
+  },
+  "tpl_depth · STRUCTURE · reading": {
+   "written": 11,
+   "reached_main": 11,
+   "reached_with_young": 11,
+   "unreached_keys": []
+  },
+  "tpl_depth · STRUCTURE · status": {
+   "written": 116,
+   "reached_main": 85,
+   "reached_with_young": 85,
+   "unreached_keys": [
+    "STRUCTURE jianlu_ge · status.formed.none",
+    "STRUCTURE officer · status.broken.unchecked",
+    "STRUCTURE officer · status.broken.virtuoso",
+    "STRUCTURE officer · status.formed.none",
+    "STRUCTURE officer · status.strained.general",
+    "STRUCTURE officer · status.strained.mixed",
+    "STRUCTURE officer · status.strained.unchecked",
+    "STRUCTURE output · status.broken.alchemist",
+    "STRUCTURE output · status.broken.magistrate",
+    "STRUCTURE output · status.formed.none",
+    "STRUCTURE piancai_ge · status.formed.cured",
+    "STRUCTURE pianyin_ge · status.formed.cured",
+    "STRUCTURE qisha_ge · status.formed.cured",
+    "STRUCTURE qisha_ge · status.formed.none",
+    "STRUCTURE qisha_ge · status.strained.unchecked",
+    "STRUCTURE seal · status.formed.none",
+    "STRUCTURE seal · status.strained.money",
+    "STRUCTURE seal · status.strained.starved",
+    "STRUCTURE self · status.formed.none",
+    "STRUCTURE self · status.strained.idle",
+    "STRUCTURE shangguan_ge · status.formed.cured",
+    "STRUCTURE wealth · status.broken.peers",
+    "STRUCTURE wealth · status.formed.none",
+    "STRUCTURE wealth · status.formed.peers",
+    "STRUCTURE wealth · status.strained.none",
+    "STRUCTURE wealth · status.strained.peers",
+    "STRUCTURE yuejie_ge · status.formed.none",
+    "STRUCTURE yueren_ge · status.formed.none",
+    "STRUCTURE zhengcai_ge · status.formed.cured",
+    "STRUCTURE zhengguan_ge · status.formed.cured",
+    "STRUCTURE zhengyin_ge · status.formed.cured"
+   ]
+  },
+  "tpl_depth · TEMPLATED · bond": {
+   "written": 135,
+   "reached_main": 96,
+   "reached_with_young": 98,
+   "unreached_keys": [
+    "TEMPLATED tpl_depth · bond.bind.day_hour",
+    "TEMPLATED tpl_depth · bond.bind.month_day",
+    "TEMPLATED tpl_depth · bond.bind.month_hour",
+    "TEMPLATED tpl_depth · bond.bind.year_day",
+    "TEMPLATED tpl_depth · bond.bind.year_hour",
+    "TEMPLATED tpl_depth · bond.clash.day_hour",
+    "TEMPLATED tpl_depth · bond.clash.month_day",
+    "TEMPLATED tpl_depth · bond.clash.month_hour",
+    "TEMPLATED tpl_depth · bond.clash.year_day",
+    "TEMPLATED tpl_depth · bond.clash.year_hour",
+    "TEMPLATED tpl_depth · bond.clash.year_month",
+    "TEMPLATED tpl_depth · bond.frame.day_hour",
+    "TEMPLATED tpl_depth · bond.frame.month_day",
+    "TEMPLATED tpl_depth · bond.frame.month_day_hour",
+    "TEMPLATED tpl_depth · bond.frame.month_hour",
+    "TEMPLATED tpl_depth · bond.frame.year_day",
+    "TEMPLATED tpl_depth · bond.frame.year_day_hour",
+    "TEMPLATED tpl_depth · bond.frame.year_hour",
+    "TEMPLATED tpl_depth · bond.frame.year_month",
+    "TEMPLATED tpl_depth · bond.frame.year_month_day",
+    "TEMPLATED tpl_depth · bond.frame.year_month_day_hour",
+    "TEMPLATED tpl_depth · bond.frame.year_month_hour",
+    "TEMPLATED tpl_depth · bond.harm.day_hour",
+    "TEMPLATED tpl_depth · bond.harm.month_day",
+    "TEMPLATED tpl_depth · bond.harm.month_hour",
+    "TEMPLATED tpl_depth · bond.harm.year_day",
+    "TEMPLATED tpl_depth · bond.harm.year_hour",
+    "TEMPLATED tpl_depth · bond.punish.day_hour",
+    "TEMPLATED tpl_depth · bond.punish.month_day",
+    "TEMPLATED tpl_depth · bond.punish.month_hour",
+    "TEMPLATED tpl_depth · bond.punish.year_day",
+    "TEMPLATED tpl_depth · bond.punish.year_hour",
+    "TEMPLATED tpl_depth · bond.selfpunish.day_hour",
+    "TEMPLATED tpl_depth · bond.selfpunish.month_day",
+    "TEMPLATED tpl_depth · bond.selfpunish.month_hour",
+    "TEMPLATED tpl_depth · bond.selfpunish.year_day",
+    "TEMPLATED tpl_depth · bond.selfpunish.year_hour"
+   ]
+  },
+  "tpl_depth · TEMPLATED · bridge": {
+   "written": 2,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": [
+    "TEMPLATED tpl_depth · bridge.season_breaker"
+   ]
+  },
+  "tpl_depth · TEMPLATED · rescue": {
+   "written": 12,
+   "reached_main": 12,
+   "reached_with_young": 12,
+   "unreached_keys": []
+  },
+  "tpl_depth · TEMPLATED · season_job": {
+   "written": 18,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "TEMPLATED tpl_depth · season_job.banks.hidden",
+    "TEMPLATED tpl_depth · season_job.banks.rooted",
+    "TEMPLATED tpl_depth · season_job.banks.shown",
+    "TEMPLATED tpl_depth · season_job.cools.hidden",
+    "TEMPLATED tpl_depth · season_job.cools.rooted",
+    "TEMPLATED tpl_depth · season_job.cools.shown",
+    "TEMPLATED tpl_depth · season_job.cuts.hidden",
+    "TEMPLATED tpl_depth · season_job.cuts.rooted",
+    "TEMPLATED tpl_depth · season_job.cuts.shown",
+    "TEMPLATED tpl_depth · season_job.loosens.hidden",
+    "TEMPLATED tpl_depth · season_job.loosens.rooted",
+    "TEMPLATED tpl_depth · season_job.loosens.shown",
+    "TEMPLATED tpl_depth · season_job.moistens.hidden",
+    "TEMPLATED tpl_depth · season_job.moistens.rooted",
+    "TEMPLATED tpl_depth · season_job.moistens.shown",
+    "TEMPLATED tpl_depth · season_job.warms.hidden",
+    "TEMPLATED tpl_depth · season_job.warms.rooted",
+    "TEMPLATED tpl_depth · season_job.warms.shown"
+   ]
+  },
+  "tpl_depth · TEMPLATED · season_need": {
+   "written": 1,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "TEMPLATED tpl_depth · season_need.none"
+   ]
+  },
+  "tpl_depth · TEMPLATED · seat": {
+   "written": 1,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "TEMPLATED tpl_depth · seat.heavy_decade"
+   ]
+  },
+  "tpl_depth · TEMPLATED · seen": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_depth · TEMPLATED · strongest": {
+   "written": 2,
+   "reached_main": 2,
+   "reached_with_young": 2,
+   "unreached_keys": []
+  },
+  "tpl_depth · TEMPLATED · structure_rule": {
+   "written": 9,
+   "reached_main": 9,
+   "reached_with_young": 9,
+   "unreached_keys": []
+  },
+  "tpl_depth · TEMPLATED · year_bond": {
+   "written": 6,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "TEMPLATED tpl_depth · year_bond.bind.day",
+    "TEMPLATED tpl_depth · year_bond.bind.month",
+    "TEMPLATED tpl_depth · year_bond.clash.day",
+    "TEMPLATED tpl_depth · year_bond.clash.month",
+    "TEMPLATED tpl_depth · year_bond.frame.day",
+    "TEMPLATED tpl_depth · year_bond.frame.month"
+   ]
+  },
+  "tpl_depth · TG_PATTERN · blueprint_line": {
+   "written": 9,
+   "reached_main": 9,
+   "reached_with_young": 9,
+   "unreached_keys": []
+  },
+  "tpl_stars · STAR · arriving": {
+   "written": 54,
+   "reached_main": 54,
+   "reached_with_young": 54,
+   "unreached_keys": []
+  },
+  "tpl_stars · STAR · line": {
+   "written": 37,
+   "reached_main": 37,
+   "reached_with_young": 37,
+   "unreached_keys": []
+  },
+  "tpl_stars · STAR · reading": {
+   "written": 190,
+   "reached_main": 156,
+   "reached_with_young": 172,
+   "unreached_keys": [
+    "STAR guasu · reading.hour.lived",
+    "STAR guchen · reading.hour.lived",
+    "STAR hongluan · reading.hour.lived",
+    "STAR huagai · reading.hour.lived",
+    "STAR jiangxing · reading.hour.lived",
+    "STAR jiesha · reading.hour.lived",
+    "STAR jinyu · reading.hour.lived",
+    "STAR kongwang · reading.hour.lived",
+    "STAR lu · reading.hour.lived",
+    "STAR taohua · reading.hour.lived",
+    "STAR tiande · reading.hour.lived",
+    "STAR tianxi · reading.hour.lived",
+    "STAR tianyi · reading.hour.lived",
+    "STAR wangshen · reading.hour.lived",
+    "STAR wenchang · reading.hour.lived",
+    "STAR yangren · reading.hour.lived",
+    "STAR yima · reading.hour.lived",
+    "STAR yuede · reading.hour.lived"
+   ]
+  },
+  "tpl_stars · TEMPLATED · star_void": {
+   "written": 6,
+   "reached_main": 6,
+   "reached_with_young": 6,
+   "unreached_keys": []
+  },
+  "tpl_chapters · ENERGY · chapter": {
+   "written": 100,
+   "reached_main": 91,
+   "reached_with_young": 100,
+   "unreached_keys": []
+  },
+  "tpl_chapters · ENERGY · chapter_domain": {
+   "written": 80,
+   "reached_main": 80,
+   "reached_with_young": 80,
+   "unreached_keys": []
+  },
+  "tpl_chapters · ENERGY · chapter_manual": {
+   "written": 10,
+   "reached_main": 10,
+   "reached_with_young": 10,
+   "unreached_keys": []
+  },
+  "tpl_chapters · ENERGY · decade": {
+   "written": 140,
+   "reached_main": 129,
+   "reached_with_young": 130,
+   "unreached_keys": [
+    "ENERGY action · decade.grow.early.b",
+    "ENERGY action · decade.release.early.b",
+    "ENERGY body · decade.grow.early.b",
+    "ENERGY body · decade.release.early.b",
+    "ENERGY expression · decade.grow.early.b",
+    "ENERGY expression · decade.release.early.b",
+    "ENERGY mind · decade.grow.early.b",
+    "ENERGY mind · decade.release.early.b",
+    "ENERGY order · decade.grow.early.b",
+    "ENERGY order · decade.release.early.b"
+   ]
+  },
+  "tpl_chapters · ENERGY · favours": {
+   "written": 80,
+   "reached_main": 70,
+   "reached_with_young": 70,
+   "unreached_keys": [
+    "ENERGY action · favours.decade.Love.grow",
+    "ENERGY action · favours.decade.Love.release",
+    "ENERGY body · favours.decade.Love.grow",
+    "ENERGY body · favours.decade.Love.release",
+    "ENERGY expression · favours.decade.Love.grow",
+    "ENERGY expression · favours.decade.Love.release",
+    "ENERGY mind · favours.decade.Love.grow",
+    "ENERGY mind · favours.decade.Love.release",
+    "ENERGY order · favours.decade.Love.grow",
+    "ENERGY order · favours.decade.Love.release"
+   ]
+  },
+  "tpl_chapters · ENERGY · year": {
+   "written": 38,
+   "reached_main": 34,
+   "reached_with_young": 34,
+   "unreached_keys": [
+    "ENERGY mind · year.even",
+    "ENERGY mind · year.even.b",
+    "ENERGY order · year.even",
+    "ENERGY order · year.even.b"
+   ]
+  },
+  "tpl_chapters · TEMPLATED · land": {
+   "written": 66,
+   "reached_main": 50,
+   "reached_with_young": 60,
+   "unreached_keys": [
+    "TEMPLATED tpl_almanac · land.year.punish.day.b",
+    "TEMPLATED tpl_almanac · land.year.punish.hour.b",
+    "TEMPLATED tpl_almanac · land.year.punish.month.b",
+    "TEMPLATED tpl_almanac · land.year.punish.month.late.b",
+    "TEMPLATED tpl_almanac · land.year.punish.year.b",
+    "TEMPLATED tpl_almanac · land.year.punish.year.late.b"
+   ]
+  },
+  "tpl_chapters · TEMPLATED · ground": {
+   "written": 40,
+   "reached_main": 39,
+   "reached_with_young": 39,
+   "unreached_keys": [
+    "TEMPLATED tpl_chapters · ground.matches.grow.lived.b"
+   ]
+  },
+  "tpl_almanac · ENERGY · day": {
+   "written": 38,
+   "reached_main": 34,
+   "reached_with_young": 34,
+   "unreached_keys": [
+    "ENERGY mind · day.even.a",
+    "ENERGY mind · day.even.b",
+    "ENERGY order · day.even.a",
+    "ENERGY order · day.even.b"
+   ]
+  },
+  "tpl_almanac · ENERGY · month": {
+   "written": 38,
+   "reached_main": 34,
+   "reached_with_young": 34,
+   "unreached_keys": [
+    "ENERGY mind · month.even",
+    "ENERGY mind · month.even.b",
+    "ENERGY order · month.even",
+    "ENERGY order · month.even.b"
+   ]
+  },
+  "tpl_almanac · ENERGY · year": {
+   "written": 19,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "ENERGY action · year.even",
+    "ENERGY action · year.grow",
+    "ENERGY action · year.heavy",
+    "ENERGY action · year.need",
+    "ENERGY body · year.core_even",
+    "ENERGY body · year.core_over",
+    "ENERGY body · year.core_under",
+    "ENERGY expression · year.even",
+    "ENERGY expression · year.grow",
+    "ENERGY expression · year.heavy",
+    "ENERGY expression · year.need",
+    "ENERGY mind · year.even",
+    "ENERGY mind · year.grow",
+    "ENERGY mind · year.heavy",
+    "ENERGY mind · year.need",
+    "ENERGY order · year.even",
+    "ENERGY order · year.grow",
+    "ENERGY order · year.heavy",
+    "ENERGY order · year.need"
+   ],
+   "shadowed_by": "tpl_chapters · ENERGY · year"
+  },
+  "tpl_almanac · GOD · favours": {
+   "written": 120,
+   "reached_main": 120,
+   "reached_with_young": 120,
+   "unreached_keys": []
+  },
+  "tpl_almanac · PUSH · clash": {
+   "written": 4,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "PUSH · clash.day",
+    "PUSH · clash.hour",
+    "PUSH · clash.month",
+    "PUSH · clash.year"
+   ]
+  },
+  "tpl_almanac · PUSH · mark": {
+   "written": 5,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "PUSH · mark.birthday",
+    "PUSH · mark.decade",
+    "PUSH · mark.gate",
+    "PUSH · mark.month",
+    "PUSH · mark.year"
+   ]
+  },
+  "tpl_almanac · PUSH · punish": {
+   "written": 4,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "PUSH · punish.day",
+    "PUSH · punish.hour",
+    "PUSH · punish.month",
+    "PUSH · punish.year"
+   ]
+  },
+  "tpl_almanac · PUSH · return": {
+   "written": 1,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "PUSH · return"
+   ]
+  },
+  "tpl_almanac · PUSH · turned": {
+   "written": 1,
+   "reached_main": 0,
+   "reached_with_young": 0,
+   "unreached_keys": [
+    "PUSH · turned"
+   ]
+  },
+  "tpl_almanac · STAR · day": {
+   "written": 5,
+   "reached_main": 5,
+   "reached_with_young": 5,
+   "unreached_keys": []
+  },
+  "tpl_almanac · TEMPLATED · echo": {
+   "written": 4,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": []
+  },
+  "tpl_almanac · TEMPLATED · favours_land": {
+   "written": 24,
+   "reached_main": 24,
+   "reached_with_young": 24,
+   "unreached_keys": []
+  },
+  "tpl_almanac · TEMPLATED · ground": {
+   "written": 5,
+   "reached_main": 5,
+   "reached_with_young": 5,
+   "unreached_keys": []
+  },
+  "tpl_almanac · TEMPLATED · head": {
+   "written": 52,
+   "reached_main": 49,
+   "reached_with_young": 49,
+   "unreached_keys": [
+    "TEMPLATED tpl_almanac · head.energy.mind.even",
+    "TEMPLATED tpl_almanac · head.energy.order.even",
+    "TEMPLATED tpl_almanac · head.mark.decade"
+   ]
+  },
+  "tpl_almanac · TEMPLATED · land": {
+   "written": 46,
+   "reached_main": 46,
+   "reached_with_young": 46,
+   "unreached_keys": []
+  },
+  "tpl_almanac · TEMPLATED · mark": {
+   "written": 5,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": [
+    "TEMPLATED tpl_almanac · mark.decade"
+   ]
+  },
+  "tpl_almanac · TEMPLATED · pillar": {
+   "written": 2,
+   "reached_main": 2,
+   "reached_with_young": 2,
+   "unreached_keys": []
+  },
+  "tpl_almanac · TEMPLATED · rule": {
+   "written": 11,
+   "reached_main": 11,
+   "reached_with_young": 11,
+   "unreached_keys": []
+  },
+  "tpl_year · animal": {
+   "written": 50,
+   "reached_main": 42,
+   "reached_with_young": 42,
+   "unreached_keys": [
+    "animal.丁未.repeat.day",
+    "animal.丁未.repeat.hour",
+    "animal.丁未.repeat.month",
+    "animal.丁未.repeat.year",
+    "animal.丙午.repeat.day",
+    "animal.丙午.repeat.hour",
+    "animal.丙午.repeat.month",
+    "animal.丙午.repeat.year"
+   ]
+  },
+  "tpl_year · closing": {
+   "written": 6,
+   "reached_main": 6,
+   "reached_with_young": 6,
+   "unreached_keys": []
+  },
+  "tpl_year · domain": {
+   "written": 30,
+   "reached_main": 30,
+   "reached_with_young": 30,
+   "unreached_keys": []
+  },
+  "tpl_year · feel": {
+   "written": 38,
+   "reached_main": 34,
+   "reached_with_young": 34,
+   "unreached_keys": [
+    "feel.丁未.mind.even",
+    "feel.丁未.order.even",
+    "feel.丙午.mind.even",
+    "feel.丙午.order.even"
+   ]
+  },
+  "tpl_year · hex": {
+   "written": 449,
+   "reached_main": 449,
+   "reached_with_young": 449,
+   "unreached_keys": []
+  },
+  "tpl_year · hexname": {
+   "written": 64,
+   "reached_main": 64,
+   "reached_with_young": 64,
+   "unreached_keys": []
+  },
+  "tpl_year · land": {
+   "written": 24,
+   "reached_main": 24,
+   "reached_with_young": 24,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.animal": {
+   "written": 25,
+   "reached_main": 13,
+   "reached_with_young": 13,
+   "unreached_keys": [
+    "lived.animal.乙巳.bind.day",
+    "lived.animal.乙巳.bind.hour",
+    "lived.animal.乙巳.bind.month",
+    "lived.animal.乙巳.bind.year",
+    "lived.animal.乙巳.harm.day",
+    "lived.animal.乙巳.harm.hour",
+    "lived.animal.乙巳.harm.month",
+    "lived.animal.乙巳.harm.year",
+    "lived.animal.乙巳.repeat.day",
+    "lived.animal.乙巳.repeat.hour",
+    "lived.animal.乙巳.repeat.month",
+    "lived.animal.乙巳.repeat.year"
+   ]
+  },
+  "tpl_year · lived.closing": {
+   "written": 3,
+   "reached_main": 3,
+   "reached_with_young": 3,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.domain": {
+   "written": 30,
+   "reached_main": 30,
+   "reached_with_young": 30,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.feel": {
+   "written": 19,
+   "reached_main": 17,
+   "reached_with_young": 17,
+   "unreached_keys": [
+    "lived.feel.乙巳.mind.even",
+    "lived.feel.乙巳.order.even"
+   ]
+  },
+  "tpl_year · lived.land": {
+   "written": 24,
+   "reached_main": 12,
+   "reached_with_young": 12,
+   "unreached_keys": [
+    "lived.land.bind.day",
+    "lived.land.bind.hour",
+    "lived.land.bind.month",
+    "lived.land.bind.year",
+    "lived.land.harm.day",
+    "lived.land.harm.hour",
+    "lived.land.harm.month",
+    "lived.land.harm.year",
+    "lived.land.repeat.day",
+    "lived.land.repeat.hour",
+    "lived.land.repeat.month",
+    "lived.land.repeat.year"
+   ]
+  },
+  "tpl_year · lived.lunar": {
+   "written": 2,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": [
+    "lived.lunar.after"
+   ]
+  },
+  "tpl_year · lived.makeup": {
+   "written": 19,
+   "reached_main": 17,
+   "reached_with_young": 17,
+   "unreached_keys": [
+    "lived.makeup.乙巳.mind.even",
+    "lived.makeup.乙巳.order.even"
+   ]
+  },
+  "tpl_year · lived.mantra": {
+   "written": 19,
+   "reached_main": 17,
+   "reached_with_young": 17,
+   "unreached_keys": [
+    "lived.mantra.乙巳.mind.even",
+    "lived.mantra.乙巳.order.even"
+   ]
+  },
+  "tpl_year · lived.meet": {
+   "written": 4,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.react": {
+   "written": 44,
+   "reached_main": 41,
+   "reached_with_young": 41,
+   "unreached_keys": [
+    "lived.react.bijie_bang.self.strong",
+    "lived.react.yangren_qisha.officer.strong",
+    "lived.react.yangren_qisha.officer.weak"
+   ]
+  },
+  "tpl_year · lived.seasons": {
+   "written": 15,
+   "reached_main": 13,
+   "reached_with_young": 13,
+   "unreached_keys": [
+    "lived.seasons.乙巳.mind.even",
+    "lived.seasons.乙巳.order.even"
+   ]
+  },
+  "tpl_year · lived.star": {
+   "written": 19,
+   "reached_main": 12,
+   "reached_with_young": 12,
+   "unreached_keys": [
+    "lived.star.guasu",
+    "lived.star.huagai",
+    "lived.star.jiangxing",
+    "lived.star.kuigang",
+    "lived.star.taohua",
+    "lived.star.yangren",
+    "lived.star.yuede"
+   ]
+  },
+  "tpl_year · lived.title.feel": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.title.mantra": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.title.meet": {
+   "written": 4,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.title.react": {
+   "written": 11,
+   "reached_main": 11,
+   "reached_with_young": 11,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.title.seasons": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.title.star": {
+   "written": 9,
+   "reached_main": 6,
+   "reached_with_young": 6,
+   "unreached_keys": [
+    "lived.title.star.jiangxing",
+    "lived.title.star.kuigang",
+    "lived.title.star.yuede"
+   ]
+  },
+  "tpl_year · lived.title.turn": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.title.world": {
+   "written": 6,
+   "reached_main": 6,
+   "reached_with_young": 6,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.turn": {
+   "written": 9,
+   "reached_main": 9,
+   "reached_with_young": 9,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.world": {
+   "written": 10,
+   "reached_main": 10,
+   "reached_with_young": 10,
+   "unreached_keys": []
+  },
+  "tpl_year · lived.worldname": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · lunar": {
+   "written": 2,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": [
+    "lunar.before"
+   ]
+  },
+  "tpl_year · makeup": {
+   "written": 38,
+   "reached_main": 34,
+   "reached_with_young": 34,
+   "unreached_keys": [
+    "makeup.丁未.mind.even",
+    "makeup.丁未.order.even",
+    "makeup.丙午.mind.even",
+    "makeup.丙午.order.even"
+   ]
+  },
+  "tpl_year · mantra": {
+   "written": 38,
+   "reached_main": 34,
+   "reached_with_young": 34,
+   "unreached_keys": [
+    "mantra.丁未.mind.even",
+    "mantra.丁未.order.even",
+    "mantra.丙午.mind.even",
+    "mantra.丙午.order.even"
+   ]
+  },
+  "tpl_year · meet": {
+   "written": 4,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": []
+  },
+  "tpl_year · react": {
+   "written": 44,
+   "reached_main": 42,
+   "reached_with_young": 42,
+   "unreached_keys": [
+    "react.bijie_bang.self.strong",
+    "react.yangren_qisha.officer.weak"
+   ]
+  },
+  "tpl_year · seasons": {
+   "written": 30,
+   "reached_main": 26,
+   "reached_with_young": 26,
+   "unreached_keys": [
+    "seasons.丁未.mind.even",
+    "seasons.丁未.order.even",
+    "seasons.丙午.mind.even",
+    "seasons.丙午.order.even"
+   ]
+  },
+  "tpl_year · star": {
+   "written": 19,
+   "reached_main": 14,
+   "reached_with_young": 14,
+   "unreached_keys": [
+    "star.guchen",
+    "star.jiesha",
+    "star.kuigang",
+    "star.wangshen",
+    "star.yima"
+   ]
+  },
+  "tpl_year · tease": {
+   "written": 4,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": []
+  },
+  "tpl_year · title.animal": {
+   "written": 3,
+   "reached_main": 3,
+   "reached_with_young": 3,
+   "unreached_keys": []
+  },
+  "tpl_year · title.domain": {
+   "written": 8,
+   "reached_main": 7,
+   "reached_with_young": 7,
+   "unreached_keys": [
+    "title.domain.Love"
+   ]
+  },
+  "tpl_year · title.feel": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · title.hex": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · title.hexline": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · title.land": {
+   "written": 4,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": []
+  },
+  "tpl_year · title.makeup": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · title.mantra": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · title.meet": {
+   "written": 4,
+   "reached_main": 4,
+   "reached_with_young": 4,
+   "unreached_keys": []
+  },
+  "tpl_year · title.react": {
+   "written": 22,
+   "reached_main": 22,
+   "reached_with_young": 22,
+   "unreached_keys": []
+  },
+  "tpl_year · title.seasons": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · title.star": {
+   "written": 19,
+   "reached_main": 17,
+   "reached_with_young": 17,
+   "unreached_keys": [
+    "title.star.kuigang",
+    "title.star.wangshen"
+   ]
+  },
+  "tpl_year · title.turn": {
+   "written": 1,
+   "reached_main": 1,
+   "reached_with_young": 1,
+   "unreached_keys": []
+  },
+  "tpl_year · title.world": {
+   "written": 10,
+   "reached_main": 10,
+   "reached_with_young": 10,
+   "unreached_keys": []
+  },
+  "tpl_year · turn": {
+   "written": 9,
+   "reached_main": 9,
+   "reached_with_young": 9,
+   "unreached_keys": []
+  },
+  "tpl_year · world": {
+   "written": 20,
+   "reached_main": 20,
+   "reached_with_young": 20,
+   "unreached_keys": []
+  },
+  "tpl_year · worldname": {
+   "written": 2,
+   "reached_main": 2,
+   "reached_with_young": 2,
+   "unreached_keys": []
+  }
+ },
+ "bond": {
+  "written": 135,
+  "base_keys": 41,
+  "base_keys_shadowed_by_both_tense_keys": 37,
+  "reached_with_young": 98,
+  "unreached_not_shadowed": []
+ },
+ "star_reading": {
+  "written": 190,
+  "hour_lived_written": 18,
+  "year_coming_written": 0,
+  "reached_with_young": 172,
+  "unreached_other": []
+ },
+ "year": {
+  "lead_cells_by_sign": {
+   "丁丑": 21,
+   "丁亥": 21,
+   "丁卯": 21,
+   "丁巳": 13,
+   "丁未": 21,
+   "丁酉": 21,
+   "丙午": 21,
+   "丙子": 21,
+   "丙寅": 17,
+   "丙戌": 21,
+   "丙申": 17,
+   "丙辰": 21,
+   "乙丑": 21,
+   "乙亥": 21,
+   "乙卯": 21,
+   "乙巳": 13,
+   "乙未": 21,
+   "乙酉": 21,
+   "壬午": 21,
+   "壬子": 21,
+   "壬寅": 17,
+   "壬戌": 21,
+   "壬申": 17,
+   "壬辰": 21,
+   "己丑": 21,
+   "己亥": 21,
+   "己卯": 21,
+   "己巳": 13,
+   "己未": 21,
+   "己酉": 21,
+   "庚午": 21,
+   "庚子": 21,
+   "庚寅": 17,
+   "庚戌": 21,
+   "庚申": 17,
+   "庚辰": 21,
+   "戊午": 21,
+   "戊子": 21,
+   "戊寅": 17,
+   "戊戌": 21,
+   "戊申": 17,
+   "戊辰": 21,
+   "甲午": 21,
+   "甲子": 21,
+   "甲寅": 17,
+   "甲戌": 21,
+   "甲申": 17,
+   "甲辰": 21,
+   "癸丑": 21,
+   "癸亥": 21,
+   "癸卯": 21,
+   "癸巳": 13,
+   "癸未": 21,
+   "癸酉": 21,
+   "辛丑": 21,
+   "辛亥": 21,
+   "辛卯": 21,
+   "辛巳": 13,
+   "辛未": 21,
+   "辛酉": 21
+  },
+  "lead_cells_all_signs": 1180,
+  "lead_cells_possible": 1500,
+  "lead_kinds_any_sign": [
+   "bind.day",
+   "bind.hour",
+   "bind.month",
+   "bind.year",
+   "clash.day",
+   "clash.hour",
+   "clash.month",
+   "clash.year",
+   "frame.day",
+   "frame.hour",
+   "frame.month",
+   "frame.year",
+   "harm.day",
+   "harm.hour",
+   "harm.month",
+   "harm.year",
+   "none",
+   "punish.day",
+   "punish.hour",
+   "punish.month",
+   "punish.year"
+  ],
+  "written_signs": {
+   "乙巳": {
+    "lead_cells_reachable": 13,
+    "unreachable_written": [
+     "lived.animal.乙巳.bind.day",
+     "lived.animal.乙巳.bind.hour",
+     "lived.animal.乙巳.bind.month",
+     "lived.animal.乙巳.bind.year",
+     "lived.animal.乙巳.harm.day",
+     "lived.animal.乙巳.harm.hour",
+     "lived.animal.乙巳.harm.month",
+     "lived.animal.乙巳.harm.year",
+     "lived.animal.乙巳.repeat.day",
+     "lived.animal.乙巳.repeat.hour",
+     "lived.animal.乙巳.repeat.month",
+     "lived.animal.乙巳.repeat.year"
+    ]
+   },
+   "丙午": {
+    "lead_cells_reachable": 21,
+    "unreachable_written": [
+     "animal.丙午.repeat.day",
+     "animal.丙午.repeat.hour",
+     "animal.丙午.repeat.month",
+     "animal.丙午.repeat.year"
+    ]
+   },
+   "丁未": {
+    "lead_cells_reachable": 21,
+    "unreachable_written": [
+     "animal.丁未.repeat.day",
+     "animal.丁未.repeat.hour",
+     "animal.丁未.repeat.month",
+     "animal.丁未.repeat.year"
+    ]
+   }
+  },
+  "energy_cells_a_sign": [
+   17
+  ],
+  "seasons_cells_a_sign": [
+   13
+  ],
+  "closing_cells_a_sign": [
+   3
+  ],
+  "stars_that_arrive_with_a_year": [
+   "guasu",
+   "guchen",
+   "hongluan",
+   "huagai",
+   "jiangxing",
+   "jiesha",
+   "jinyu",
+   "kongwang",
+   "lu",
+   "taohua",
+   "tiande",
+   "tianxi",
+   "tianyi",
+   "wangshen",
+   "wenchang",
+   "yangren",
+   "yima",
+   "yuede"
+  ],
+  "landings_any_rank": 24,
+  "god_domain_cells": 30,
+  "reaction_cells": 22,
+  "reaction_strength_cells": 42,
+  "reaction_strength_written_unreached": [
+   "react.bijie_bang.self.strong",
+   "react.yangren_qisha.officer.weak"
+  ],
+  "meet_kinds": [
+   "birth_same",
+   "day_opposed",
+   "day_same",
+   "decade_same"
+  ],
+  "animals": 12,
+  "hexagram_line_cells": 384,
+  "lunar_sides": {
+   "after": 143136,
+   "before": 102240
+  },
+  "turn_cells": 9
+ },
+ "period": {
+  "family_energy_state_cells": {
+   "day": [
+    "action.even",
+    "action.grow",
+    "action.heavy",
+    "action.need",
+    "body.core_even",
+    "body.core_over",
+    "body.core_under",
+    "expression.even",
+    "expression.grow",
+    "expression.heavy",
+    "expression.need",
+    "mind.grow",
+    "mind.heavy",
+    "mind.need",
+    "order.grow",
+    "order.heavy",
+    "order.need"
+   ],
+   "n_day": 17,
+   "n_month": 17,
+   "n_year": 17
+  },
+  "family_pole_cells": [
+   "action.even",
+   "action.grow",
+   "action.release",
+   "body.even",
+   "body.grow",
+   "body.release",
+   "expression.even",
+   "expression.grow",
+   "expression.release",
+   "mind.grow",
+   "mind.release",
+   "order.grow",
+   "order.release"
+  ],
+  "day_lead_kinds": [
+   "bind",
+   "clash",
+   "frame",
+   "harm",
+   "mark",
+   "punish",
+   "quiet",
+   "repeat",
+   "return",
+   "star",
+   "turned",
+   "void"
+  ],
+  "day_leads": [
+   "bind.day",
+   "bind.hour",
+   "bind.month",
+   "bind.year",
+   "clash.day",
+   "clash.hour",
+   "clash.month",
+   "clash.year",
+   "frame.day",
+   "frame.hour",
+   "frame.month",
+   "frame.year",
+   "harm.day",
+   "harm.hour",
+   "harm.month",
+   "harm.year",
+   "mark.birthday",
+   "mark.gate",
+   "mark.month",
+   "mark.year",
+   "punish.day",
+   "punish.hour",
+   "punish.month",
+   "punish.year",
+   "quiet",
+   "repeat.day",
+   "repeat.hour",
+   "repeat.month",
+   "repeat.year",
+   "return",
+   "star.taohua",
+   "star.tiande",
+   "star.tianyi",
+   "star.yima",
+   "star.yuede",
+   "turned",
+   "void"
+  ],
+  "month_lead_kinds": [
+   "bind",
+   "clash",
+   "frame",
+   "harm",
+   "punish",
+   "quiet"
+  ],
+  "month_leads": 21,
+  "marks_that_lead": [
+   "birthday",
+   "gate",
+   "month",
+   "year"
+  ],
+  "stars_that_lead_a_day": [
+   "taohua",
+   "tiande",
+   "tianyi",
+   "yima",
+   "yuede"
+  ],
+  "loud_day": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "loud_month": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "lift_steps": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "ground": [
+   "drains",
+   "feeds",
+   "matches",
+   "presses",
+   "resists"
+  ],
+  "heavy_decade_bow": {
+   "not drawn": 4165,
+   "drawn": 947
+  },
+  "parts_of_life_cells": {
+   "day": [
+    "0|quiet",
+    "1|mixed",
+    "1|open",
+    "1|tested",
+    "2|mixed",
+    "2|open",
+    "2|tested",
+    "3|mixed",
+    "3|open",
+    "3|tested"
+   ],
+   "month": [
+    "0|quiet",
+    "1|open",
+    "1|tested",
+    "2|mixed",
+    "2|open",
+    "2|tested",
+    "3|mixed",
+    "3|open",
+    "3|tested"
+   ],
+   "year": [
+    "0|quiet",
+    "1|open",
+    "1|tested",
+    "2|mixed",
+    "2|open",
+    "2|tested",
+    "3|mixed",
+    "3|open",
+    "3|tested"
+   ]
+  }
+ },
+ "measures": {
+  "function": {
+   "measures": 15,
+   "level_cells_reached": 73,
+   "level_cells_reached_dense": 73,
+   "levels_not_reached": [
+    "Body.solo_team|1",
+    "Body.solo_team|4"
+   ],
+   "band_cells_reached": 75,
+   "band_cells": [
+    "Action.ambition|high|catalyst",
+    "Action.ambition|high|friction",
+    "Action.ambition|low|catalyst",
+    "Action.ambition|low|friction",
+    "Action.ambition|mid|catalyst",
+    "Action.ambition|mid|friction",
+    "Action.discipline|high|catalyst",
+    "Action.discipline|high|friction",
+    "Action.discipline|low|catalyst",
+    "Action.discipline|low|friction",
+    "Action.discipline|mid|catalyst",
+    "Action.discipline|mid|friction",
+    "Action.focused_multitasking|high",
+    "Action.focused_multitasking|low",
+    "Action.focused_multitasking|mid",
+    "Body.competitiveness|high|catalyst",
+    "Body.competitiveness|high|friction",
+    "Body.competitiveness|low|catalyst",
+    "Body.competitiveness|low|friction",
+    "Body.competitiveness|mid|catalyst",
+    "Body.competitiveness|mid|friction",
+    "Body.independence|high|catalyst",
+    "Body.independence|high|friction",
+    "Body.independence|low|catalyst",
+    "Body.independence|low|friction",
+    "Body.independence|mid|catalyst",
+    "Body.independence|mid|friction",
+    "Body.solo_team|high",
+    "Body.solo_team|low",
+    "Body.solo_team|mid",
+    "Expression.creativity|high|catalyst",
+    "Expression.creativity|high|friction",
+    "Expression.creativity|low|catalyst",
+    "Expression.creativity|low|friction",
+    "Expression.creativity|mid|catalyst",
+    "Expression.creativity|mid|friction",
+    "Expression.reserved_expressive|high",
+    "Expression.reserved_expressive|low",
+    "Expression.reserved_expressive|mid",
+    "Expression.warmth|high|catalyst",
+    "Expression.warmth|high|friction",
+    "Expression.warmth|low|catalyst",
+    "Expression.warmth|low|friction",
+    "Expression.warmth|mid|catalyst",
+    "Expression.warmth|mid|friction",
+    "Mind.instinct_research|high",
+    "Mind.instinct_research|low",
+    "Mind.instinct_research|mid",
+    "Mind.intuition|high|catalyst",
+    "Mind.intuition|high|friction",
+    "Mind.intuition|low|catalyst",
+    "Mind.intuition|low|friction",
+    "Mind.intuition|mid|catalyst",
+    "Mind.intuition|mid|friction",
+    "Mind.stability|high|catalyst",
+    "Mind.stability|high|friction",
+    "Mind.stability|low|catalyst",
+    "Mind.stability|low|friction",
+    "Mind.stability|mid|catalyst",
+    "Mind.stability|mid|friction",
+    "Order.flexible_structured|high",
+    "Order.flexible_structured|low",
+    "Order.flexible_structured|mid",
+    "Order.leadership|high|catalyst",
+    "Order.leadership|high|friction",
+    "Order.leadership|low|catalyst",
+    "Order.leadership|low|friction",
+    "Order.leadership|mid|catalyst",
+    "Order.leadership|mid|friction",
+    "Order.responsibility|high|catalyst",
+    "Order.responsibility|high|friction",
+    "Order.responsibility|low|catalyst",
+    "Order.responsibility|low|friction",
+    "Order.responsibility|mid|catalyst",
+    "Order.responsibility|mid|friction"
+   ]
+  },
+  "day": {
+   "measures": 5,
+   "level_cells_reached": 25,
+   "levels_not_reached": []
+  },
+  "pair": {
+   "measures": 7,
+   "level_cells_reached": 35,
+   "levels_not_reached": [],
+   "ring_values": [
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    86
+   ],
+   "ties": [
+    "bind",
+    "clash",
+    "harm",
+    "join",
+    "punish",
+    "repeat",
+    "same"
+   ],
+   "relations": [
+    "same",
+    "they-control",
+    "they-generate",
+    "you-control",
+    "you-generate"
+   ],
+   "unordered_pairs": 15,
+   "score_table_values": 14
+  },
+  "domain": {
+   "weight": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "effort": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "null"
+   ],
+   "weight_cells": 33,
+   "effort_cells": 42,
+   "empty_domains": [
+    "Growth|true",
+    "Health|true",
+    "Mind|true",
+    "Social|true",
+    "Wealth|true"
+   ]
+  },
+  "strength_score": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "codex_tests": [
+   "Allies|false|+0",
+   "Allies|true|+1",
+   "Root|false|+0",
+   "Root|true|+2",
+   "Season|false|+0",
+   "Season|true|+4"
+  ],
+  "star_count": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "life_stage": 12
+ },
+ "compat_art": {
+  "ordered_pairs": 25,
+  "distinct_pictures": 11,
+  "reached_in_run": 11,
+  "on_disk": 11,
+  "files": [
+   "/concept-arts/sections/compat_earth_metal.png",
+   "/concept-arts/sections/compat_earth_water.png",
+   "/concept-arts/sections/compat_fire_earth.png",
+   "/concept-arts/sections/compat_fire_metal.png",
+   "/concept-arts/sections/compat_metal_water.png",
+   "/concept-arts/sections/compat_metal_wood.png",
+   "/concept-arts/sections/compat_same.png",
+   "/concept-arts/sections/compat_water_fire.png",
+   "/concept-arts/sections/compat_water_wood.png",
+   "/concept-arts/sections/compat_wood_earth.png",
+   "/concept-arts/sections/compat_wood_fire.png"
+  ]
+ },
+ "classes": {
+  "STEM": 10,
+  "STEM_BAND": 30,
+  "CONDITION": 3,
+  "STEM_MONTH": 120,
+  "JIAZI.day": 60,
+  "JIAZI.year": 60,
+  "JIAZI.month": 60,
+  "JIAZI.hour": 60,
+  "VOLUME": 5,
+  "ROLE": 3,
+  "POLE": 3,
+  "FAMILY_VOLUME": 25,
+  "FAMILY_LEVEL_BAND": 15,
+  "FAMILY_POLE": 15,
+  "FAMILY_BRIDGE": 10,
+  "CONDITION_FAMILY": 12,
+  "ELEMENT_PAIR": 25,
+  "STEM_ELEMENT": 50,
+  "ELEMENT_GOD": 50,
+  "GOD_POSITION": 70,
+  "STAR.natal": 19,
+  "STRUCTURE_RULE": 9,
+  "ELEMENT_GOD·POLE (catalyst, friction)": 100,
+  "roles": [
+   "catalyst",
+   "core",
+   "friction"
+  ],
+  "core_volume": [
+   "core.absent",
+   "core.abundant",
+   "core.dominant",
+   "core.present",
+   "core.thin"
+  ],
+  "fewest_charts_in_a_STEM_BAND_cell": 797,
+  "band_role_cells": [
+   "balanced|officer|catalyst",
+   "balanced|output|catalyst",
+   "balanced|resource|catalyst",
+   "balanced|self|core",
+   "balanced|wealth|catalyst",
+   "concentrated|officer|catalyst",
+   "concentrated|officer|friction",
+   "concentrated|output|catalyst",
+   "concentrated|output|friction",
+   "concentrated|resource|friction",
+   "concentrated|self|core+excess",
+   "concentrated|wealth|catalyst",
+   "concentrated|wealth|friction",
+   "open|officer|friction",
+   "open|output|friction",
+   "open|resource|catalyst",
+   "open|resource|friction",
+   "open|self|core",
+   "open|wealth|friction"
+  ],
+  "DECADE_LINE (god, part of life, side, tense)": 120,
+  "TYPE.need": {
+   "need": 40625,
+   "none": 1975
+  }
+ },
+ "drafts": {
+  "asked_and_not_written_main": {
+   "lived.title.animal": 1,
+   "lived.title.domain": 7,
+   "lived.title.land": 4,
+   "lived.title.makeup": 1,
+   "lived.title.react": 10,
+   "lived.title.star": 6,
+   "lived.title.world": 4
+  },
+  "asked_and_not_written_young": {
+   "lived.title.animal": 1,
+   "lived.title.domain": 7,
+   "lived.title.land": 3,
+   "lived.title.makeup": 1,
+   "lived.title.react": 10,
+   "lived.title.star": 6,
+   "lived.title.world": 4
+  },
+  "note": "every key here is a lived.title probe of yearResolve.js:32, which falls back to the shared title. No draft line was drawn"
+ },
+ "runs": {
+  "main": {
+   "charts": 42600,
+   "hourless": 1704,
+   "seconds": 870,
+   "errors": {},
+   "years": [
+    [
+     1940,
+     1957
+    ],
+    [
+     1958,
+     1975
+    ],
+    [
+     1976,
+     1993
+    ],
+    [
+     1994,
+     2010
+    ]
+   ]
+  },
+  "young": {
+   "charts": 8400,
+   "hourless": 336,
+   "seconds": 140,
+   "errors": {},
+   "years": [
+    [
+     2011,
+     2024
+    ]
+   ]
+  },
+  "dense": {
+   "charts": 337129,
+   "hourless": 25933,
+   "seconds": 112,
+   "errors": {},
+   "years": [
+    [
+     1940,
+     1957
+    ],
+    [
+     1958,
+     1975
+    ],
+    [
+     1976,
+     1993
+    ],
+    [
+     1994,
+     2010
+    ]
+   ],
+   "mode": "dense"
+  },
+  "calendar": {
+   "charts": 20448,
+   "seconds": 869,
+   "errors": {},
+   "years": [
+    [
+     1940,
+     1957
+    ],
+    [
+     1958,
+     1975
+    ],
+    [
+     1976,
+     1993
+    ],
+    [
+     1994,
+     2010
+    ]
+   ],
+   "span": {
+    "year_signs": "2024 to 2083 (60 signs)",
+    "year_sign_in_full": "2024 to 2035",
+    "months": "February 2025 to January 2028 (36)",
+    "days": "365 from 2026-02-04"
+   }
+  }
+ }
+}
