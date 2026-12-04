@@ -80,11 +80,14 @@ const CompatFriendFlow = lazy(() => import('./components/dashboard/CompatFriendF
 // excluded. First paint is unaffected — this only fires when the main thread
 // is idle.
 let _prefetchedScreens = false;
+let _prefetchingScreens = false;
 function prefetchScreens() {
   if (_prefetchedScreens || typeof window === 'undefined') return;
   _prefetchedScreens = true;
   const run = () => {
-    Promise.all([
+    // allSettled, so the flag stays up until the last chunk has answered
+    _prefetchingScreens = true;
+    Promise.allSettled([
       import('./components/dashboard/CodexScreen.jsx'),
       import('./components/dashboard/ChartResonanceScreen.jsx'),
       import('./components/dashboard/ElementalDrawScreen.jsx'),
@@ -97,7 +100,7 @@ function prefetchScreens() {
       import('./components/reading/ReadingDayMasterScreen.jsx'),
       import('./components/reading/ReadingPillarChartScreen.jsx'),
       import('./components/dashboard/CompatFriendFlow.jsx'),
-    ]).catch(() => {});
+    ]).then(() => { _prefetchingScreens = false; });
   };
   if ('requestIdleCallback' in window) window.requestIdleCallback(run, { timeout: 2000 });
   else setTimeout(run, 600);
@@ -152,16 +155,34 @@ function prefetchBackgrounds() {
 // reload once to re-request the chunk; the sessionStorage stamp caps it at
 // one retry per minute so a truly offline device doesn't reload-loop.
 const CHUNK_WATCHDOG_MS = 10000;
+function reloadForChunk() {
+  try {
+    const last = Number(sessionStorage.getItem('el_chunk_reload') || 0);
+    if (Date.now() - last < 60000) return false;
+    sessionStorage.setItem('el_chunk_reload', String(Date.now()));
+  } catch { /* storage unavailable (private mode) — reload unguarded */ }
+  window.location.reload();
+  return true;
+}
+
+// A deploy invalidates the running session's lazy-chunk URLs: the autoUpdate
+// service worker swaps the precache under the open page, and the old hashed
+// files are gone from the server too. Vite fires vite:preloadError when a
+// dynamic import fails, so reload to pick up the fresh build instead of letting
+// the ErrorBoundary blame the user's birth data for a stale-deploy crash.
+// The reload shares the watchdog's one-per-minute stamp, and a chunk that
+// fails during the idle prefetch reloads nothing: the visitor has not asked
+// for that screen, and a chunk that keeps failing would reload Welcome forever.
+if (typeof window !== 'undefined') {
+  window.addEventListener('vite:preloadError', (event) => {
+    if (_prefetchingScreens) return;
+    if (reloadForChunk()) event.preventDefault();
+  });
+}
+
 function ScreenFallback() {
   useEffect(() => {
-    const t = setTimeout(() => {
-      try {
-        const last = Number(sessionStorage.getItem('el_chunk_reload') || 0);
-        if (Date.now() - last < 60000) return;
-        sessionStorage.setItem('el_chunk_reload', String(Date.now()));
-      } catch { /* storage unavailable (private mode) — reload unguarded */ }
-      window.location.reload();
-    }, CHUNK_WATCHDOG_MS);
+    const t = setTimeout(reloadForChunk, CHUNK_WATCHDOG_MS);
     return () => clearTimeout(t);
   }, []);
   return (
@@ -346,6 +367,12 @@ function PurchaseRedirect() {
     } catch { /* storage unavailable — user can navigate manually */ }
   }, [user]);
 
+  // The poll below starts on mount, before the session is restored, so it reads
+  // the entitlement through a ref: the first render's refreshEntitlements has no
+  // user and returns null on every call.
+  const refreshRef = useRef(refreshEntitlements);
+  useEffect(() => { refreshRef.current = refreshEntitlements; }, [refreshEntitlements]);
+
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const params = new URLSearchParams(window.location.search);
@@ -362,7 +389,7 @@ function PurchaseRedirect() {
     let tries = 0;
     const timer = setInterval(async () => {
       tries += 1;
-      const ent = await refreshEntitlements();
+      const ent = await refreshRef.current();
       if (founding && ent?.tier === 'advisor') { clearInterval(timer); playCeremony(); }
       else if (selfreport && ent?.hasSelfReport) {
         clearInterval(timer);
@@ -400,6 +427,21 @@ function ReturningUserGate({ screen, onEnter }) {
     fired.current = true;
     onEnter();
   }, [ready, user, chart, screen, onEnter]);
+  return null;
+}
+
+// A screen that draws the chart has nothing to show without one (a new device,
+// cleared storage, a shared link), so a chartless visitor is sent to Welcome.
+// The chart lives in ChartProvider, below App, so the guard sits inside it and
+// covers every way in: the hash, setScreen, the tab bar.
+const NEEDS_CHART = ['reveal', 'app-reading', 'app-daymaster', 'app-pillars'];
+function ChartRouteGuard({ screen, onMissing }) {
+  const { chart } = useChart();
+  const missing = !chart && NEEDS_CHART.includes(screen);
+  useLayoutEffect(() => {
+    if (missing) onMissing();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [missing]);
   return null;
 }
 
@@ -505,6 +547,8 @@ export default function App() {
 
   // Back handler: previous in the linear sequence, respecting conditionals
   // (so that a user on step5 who came through step4a returns to step4a).
+  const hourScreenRef = useRef('step4');
+  const leaveHour = (from) => { hourScreenRef.current = from; setScreen('step5'); };
   const back = () => {
     setScreen((s) => {
       switch (s) {
@@ -513,7 +557,7 @@ export default function App() {
         case 'step3':   return 'step2';
         case 'step4':   return 'step3';
         case 'step4a':  return 'step4';
-        case 'step5':   return 'step4';   // 4A is optional; 4 is the main path
+        case 'step5':   return hourScreenRef.current;
         case 'step6':   return 'step5';
         case 'step6a':  return 'step6';
         case 'step7':   return 'step6';
@@ -541,9 +585,9 @@ export default function App() {
       rendered = (
         <Step4_Hour
           onBack={back}
-          onContinue={goto('step5')}
+          onContinue={() => leaveHour('step4')}
           onApproximate={goto('step4a')}
-          onUnknown={goto('step5')}
+          onUnknown={() => leaveHour('step4')}
         />
       );
       break;
@@ -551,8 +595,8 @@ export default function App() {
       rendered = (
         <Step4A_HourWindow
           onBack={back}
-          onContinue={goto('step5')}
-          onUnknown={goto('step5')}
+          onContinue={() => leaveHour('step4a')}
+          onUnknown={() => leaveHour('step4a')}
         />
       );
       break;
@@ -744,6 +788,7 @@ export default function App() {
         <PurchaseRedirect />
         {/* Signed-in + chart on-device + cold open → Loading → catalogue. */}
         <ReturningUserGate screen={screen} onEnter={enterReturning} />
+        <ChartRouteGuard screen={screen} onMissing={goto('welcome')} />
         {/* Dev/test hooks (window.__seedData/__setTier/__buySelfReport/etc.) —
             gated to dev builds so they never ship as a console backdoor. */}
         {IS_DEV && <DevHelpers />}
@@ -754,7 +799,7 @@ export default function App() {
             {/* The key remounts the wrapper per navigation, restarting the
                 fade-through-silk enter animation (global.css .el-screen-enter).
                 The tab bar below is a sibling, so it stays static. */}
-            <ErrorBoundary><Suspense fallback={<ScreenFallback />}>
+            <ErrorBoundary resetKey={screen}><Suspense fallback={<ScreenFallback />}>
               <div key={screen} className={melted ? 'el-screen-settle' : 'el-screen-enter'} style={{ position: 'absolute', inset: 0 }}>{rendered}</div>
             </Suspense></ErrorBoundary>
             {whiteOut > 0 && <div key={whiteOut} className="mo-whiteout" aria-hidden="true" onAnimationEnd={() => setWhiteOut(0)} />}

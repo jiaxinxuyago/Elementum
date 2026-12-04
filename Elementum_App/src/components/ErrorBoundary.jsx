@@ -26,9 +26,17 @@ export default class ErrorBoundary extends React.Component {
     reportError(error, info);
   }
 
+  // The error clears when the route changes (resetKey is App's screen), not on
+  // the tap: cleared while the crashed screen is still mounted, it throws again
+  // and the button needs a second tap.
+  componentDidUpdate(prev) {
+    if (this.state.hasError && prev.resetKey !== this.props.resetKey) this.setState({ hasError: false });
+  }
+
   reset = () => {
-    this.setState({ hasError: false });
-    if (typeof window !== 'undefined') window.location.hash = '#/step1';
+    if (typeof window === 'undefined') return;
+    if (window.location.hash === '#/step1') this.setState({ hasError: false });
+    else window.location.hash = '#/step1';
   };
 
   render() {

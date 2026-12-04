@@ -11,14 +11,4 @@ initMonitoring();
 // 2026-10-21: the sections go live with their drafts); the dev site keeps them.
 if (!IS_DEV_TOOLS && typeof document !== 'undefined') document.documentElement.classList.add('is-live');
 
-// A deploy invalidates the running session's lazy-chunk URLs: the autoUpdate
-// service worker swaps the precache under the open page, and the old hashed
-// files are gone from the server too. Vite fires vite:preloadError when a
-// dynamic import fails — reload to pick up the fresh build instead of letting
-// the ErrorBoundary blame the user's birth data for a stale-deploy crash.
-window.addEventListener('vite:preloadError', (event) => {
-  event.preventDefault();
-  window.location.reload();
-});
-
 createRoot(document.getElementById('root')).render(<App />);

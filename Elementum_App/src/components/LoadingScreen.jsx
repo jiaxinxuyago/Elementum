@@ -67,6 +67,13 @@ export default function LoadingScreen({ onComplete }) {
 
   // Calculate the chart on mount, hold the ceremonial dwell, then flash out.
   useEffect(() => {
+    // Opened with no birth date (a #/loading link on a new device): a chart
+    // computed from empty fields would be stored and crash the reading on
+    // every later open, so nothing is computed and the visitor goes to Welcome.
+    if (![birthData.year, birthData.month, birthData.day].every(Number.isFinite)) {
+      window.location.hash = '#/welcome';
+      return undefined;
+    }
     let cancelled = false;
     const timers = [];
 

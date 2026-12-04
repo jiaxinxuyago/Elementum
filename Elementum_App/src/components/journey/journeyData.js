@@ -23,6 +23,7 @@ import { DM_POOLS } from '../../content/dmPools.js';
 import { FACE_CARD, ENERGY_TILE } from '../../content/reading/index.js';
 import { functionMetrics } from '../../engine/functionMetrics.js';
 import { DP2 } from '../../designPass.js';
+import { IS_DEV_TOOLS } from '../../devtools.js';
 
 // ── element basics ─────────────────────────────────────────────────
 export const EL_NAME = { metal: 'Metal', earth: 'Earth', wood: 'Wood', water: 'Water', fire: 'Fire' };
@@ -811,7 +812,7 @@ export function remedyOf(advise) {
 export function edgeOf(r) {
   const god = r.god || r.faces?.[0]?.god; if (!god) return null;
   const cell = `${r.hz}_${god}`;
-  const preview = (typeof window !== 'undefined' && window.__edgePreview) ? window.__edgePreview[cell] : null;
+  const preview = (IS_DEV_TOOLS && typeof window !== 'undefined' && window.__edgePreview) ? window.__edgePreview[cell] : null;
   const e = preview || K2_CELLS[cell]?.edge || null;   // a preview, where one is injected, wins over the station for the owner's read
   if (!e) return null;
   // v2 (owner 2026-10-15, the same size and format as THE REMEDY): a claim

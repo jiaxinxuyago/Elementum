@@ -163,7 +163,7 @@ export default defineConfig({
         runtimeCaching: [
           {
             // Painted art (plates, library tiles, seals) — immutable PNGs.
-            urlPattern: /\/(assets|backgrounds|concept-arts|icons)\/.*\.png$/i,
+            urlPattern: /\/(art|assets|backgrounds|concept-arts|icons)\/.*\.png$/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'elementum-art',
