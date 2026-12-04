@@ -1,15 +1,15 @@
 {
- "rows": 158,
+ "rows": 169,
  "units in the station": 287,
  "rows per rule (a row may carry several)": {
-  "rule 1": 77,
+  "rule 1": 97,
   "rule 2": 17,
   "rule 3": 29,
   "rule 4": 48,
   "rule 5": 14,
   "rule 6": 5,
   "rule 7": 4,
-  "rule 8": 53
+  "rule 8": 55
  },
  "protected lines changed": [
   "STAR guasu · arriving.year",
@@ -199,28 +199,28 @@
  },
  "joint \", and you\" after": {
   "sentences": 721,
-  "with the joint": 100,
-  "share": 0.139,
+  "with the joint": 95,
+  "share": 0.132,
   "by kind": {
    "decade and year units": {
     "sentences": 108,
-    "with the joint": 21,
-    "share": 0.194
+    "with the joint": 19,
+    "share": 0.176
    },
    "chips and notes": {
     "sentences": 43,
-    "with the joint": 2,
-    "share": 0.047
+    "with the joint": 1,
+    "share": 0.023
    },
    "gate readings": {
     "sentences": 570,
-    "with the joint": 77,
-    "share": 0.135
+    "with the joint": 75,
+    "share": 0.132
    }
   },
   "units with it in two sentences or more": 0,
   "double units": [],
-  "decade and year units that hold it": 21,
+  "decade and year units that hold it": 19,
   "decade and year units": 54,
   "decade and year units with it in both sentences": 0,
   "per guest (units, units that hold it)": {
@@ -234,7 +234,7 @@
    ],
    "guchen": [
     14,
-    6
+    5
    ],
    "hongluan": [
     14,
@@ -258,7 +258,7 @@
    ],
    "kongwang": [
     13,
-    4
+    3
    ],
    "kuigang": [
     4,
@@ -270,11 +270,11 @@
    ],
    "taohua": [
     16,
-    6
+    5
    ],
    "tiande": [
     16,
-    4
+    3
    ],
    "tianxi": [
     14,
@@ -302,7 +302,7 @@
    ],
    "yuede": [
     16,
-    5
+    4
    ]
   },
   "guests over half": []
@@ -326,40 +326,49 @@
   "commonest first two words": [
    "In a",
    8
-  ]
+  ],
+  "opener pattern classes": {
+   "other": 9,
+   "In … you": 8,
+   "You": 1
+  }
  },
  "year openers after": {
   "units": 18,
   "open on a time phrase": 0,
-  "open on \"You\"": 12,
+  "open on \"You\"": 6,
   "first word": {
-   "You": 12,
-   "In": 6
+   "You": 6,
+   "In": 6,
+   "Through": 6
   },
   "first two words": {
+   "Through a": 3,
    "You keep": 1,
    "You draw": 1,
    "In love": 1,
    "You go": 1,
    "In any": 1,
-   "You notice": 1,
+   "Through sheer": 1,
    "In company": 1,
-   "You chase": 1,
+   "Through all": 1,
    "In your": 1,
-   "You win": 1,
-   "In a": 1,
+   "In every": 1,
    "You are": 1,
    "You ask": 1,
-   "You think": 1,
+   "Through long": 1,
    "In reading": 1,
-   "You turn": 1,
-   "You want": 1,
    "You make": 1
   },
   "commonest first two words": [
-   "You keep",
-   1
-  ]
+   "Through a",
+   3
+  ],
+  "opener pattern classes": {
+   "You": 6,
+   "In … you": 6,
+   "Through … you": 6
+  }
  },
  "rule 3 clauses read by hand and left": {
   "STAR tianxi · arriving.decade.now": "What you lose in quiet weeks you gain (object first; the reader is the subject)",
@@ -368,5 +377,345 @@
   "STAR tianyi · arriving.decade.now": "\"What you want from them is a fair look\": the reader's want",
   "STAR guchen · arriving.year": "approved close: \"what you want is time alone\"",
   "STAR tianxi · arriving.year": "sample line, untouched: \"and to set the tone\" continues the reader's own clause"
+ },
+ "repetition by gate and tense before": {
+  "arriving.decade.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "In your next",
+    18
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "In the",
+    1
+   ]
+  },
+  "arriving.decade.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "This decade you",
+    14
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You carry",
+    2
+   ]
+  },
+  "arriving.year": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "In a year",
+    8
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "The people",
+    2
+   ]
+  },
+  "reading.day.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your mid-thirties",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "What you",
+    3
+   ]
+  },
+  "reading.day.lived": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your mid-thirties",
+    5
+   ],
+   "You still closes": 6,
+   "commonest close (2 words)": [
+    "You still",
+    6
+   ]
+  },
+  "reading.day.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "Since your mid-thirties",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You want",
+    8
+   ]
+  },
+  "reading.hour.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your late",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You are",
+    7
+   ]
+  },
+  "reading.hour.lived": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your late",
+    6
+   ],
+   "You still closes": 4,
+   "commonest close (2 words)": [
+    "You still",
+    4
+   ]
+  },
+  "reading.hour.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "At this stage",
+    6
+   ],
+   "You still closes": 1,
+   "commonest close (2 words)": [
+    "You want",
+    4
+   ]
+  },
+  "reading.month.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your late",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You grow",
+    3
+   ]
+  },
+  "reading.month.lived": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "Between your late",
+    4
+   ],
+   "You still closes": 5,
+   "commonest close (2 words)": [
+    "You still",
+    5
+   ]
+  },
+  "reading.month.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "Where you study",
+    5
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You want",
+    4
+   ]
+  },
+  "reading.year.lived": {
+   "units": 14,
+   "commonest opener (3 words)": [
+    "Growing up you",
+    4
+   ],
+   "You still closes": 4,
+   "commonest close (2 words)": [
+    "You still",
+    4
+   ]
+  },
+  "reading.year.now": {
+   "units": 14,
+   "commonest opener (3 words)": [
+    "As a child",
+    4
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You are",
+    3
+   ]
+  }
+ },
+ "repetition by gate and tense after": {
+  "arriving.decade.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "In your next",
+    18
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You answer",
+    1
+   ]
+  },
+  "arriving.decade.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "This decade you",
+    14
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You carry",
+    2
+   ]
+  },
+  "arriving.year": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "You keep more",
+    1
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You hold",
+    2
+   ]
+  },
+  "reading.day.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your mid-thirties",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "What you",
+    3
+   ]
+  },
+  "reading.day.lived": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your mid-thirties",
+    5
+   ],
+   "You still closes": 5,
+   "commonest close (2 words)": [
+    "You still",
+    5
+   ]
+  },
+  "reading.day.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "Since your mid-thirties",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You want",
+    4
+   ]
+  },
+  "reading.hour.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your late",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You are",
+    5
+   ]
+  },
+  "reading.hour.lived": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your late",
+    6
+   ],
+   "You still closes": 4,
+   "commonest close (2 words)": [
+    "You still",
+    4
+   ]
+  },
+  "reading.hour.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "At this stage",
+    6
+   ],
+   "You still closes": 1,
+   "commonest close (2 words)": [
+    "You want",
+    3
+   ]
+  },
+  "reading.month.coming": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your late",
+    6
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You grow",
+    3
+   ]
+  },
+  "reading.month.lived": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "From your late",
+    5
+   ],
+   "You still closes": 5,
+   "commonest close (2 words)": [
+    "You still",
+    5
+   ]
+  },
+  "reading.month.now": {
+   "units": 18,
+   "commonest opener (3 words)": [
+    "In study and",
+    5
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You want",
+    4
+   ]
+  },
+  "reading.year.lived": {
+   "units": 14,
+   "commonest opener (3 words)": [
+    "Growing up you",
+    4
+   ],
+   "You still closes": 4,
+   "commonest close (2 words)": [
+    "You still",
+    4
+   ]
+  },
+  "reading.year.now": {
+   "units": 14,
+   "commonest opener (3 words)": [
+    "As a child",
+    4
+   ],
+   "You still closes": 0,
+   "commonest close (2 words)": [
+    "You are",
+    3
+   ]
+  }
  }
 }

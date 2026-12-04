@@ -1,0 +1,2874 @@
+{
+ "filed": {
+  "MAJOR": 20,
+  "MINOR": 102,
+  "TWEAK": 33
+ },
+ "byGroup": {
+  "G1": {
+   "MAJOR": 6,
+   "MINOR": 27,
+   "TWEAK": 12
+  },
+  "G2": {
+   "MAJOR": 4,
+   "MINOR": 31,
+   "TWEAK": 5
+  },
+  "G3": {
+   "MAJOR": 5,
+   "MINOR": 27,
+   "TWEAK": 6
+  },
+  "G4": {
+   "MAJOR": 5,
+   "MINOR": 17,
+   "TWEAK": 10
+  }
+ },
+ "rows": [
+  {
+   "id": "R1-001",
+   "group": "G1",
+   "severity": "MAJOR",
+   "criterion": "C, B",
+   "pages": "all 30",
+   "key": "ENERGY (any function) · chapter.*, year.*, decade.*.now (every energy line)",
+   "quote": "\"Fire, the energy of Mind,\" and \"your chart\"",
+   "problem": "One formula carries the energy and the direction in every unit, so a page says \"the energy of\" 6 to 10 times and \"your chart\" 8 to 13 times, and it is the reasoning that the person-first ruling keeps off the page.",
+   "fix": "Rule: the label already prints the element, the function and the direction. Keep \"{el}, the energy of {fn}\" for the chapter lines and the first year of a pair. In the .b years and in decades, name the element once and put the direction in the verb. Cap \"your chart\" at one a unit and about six a page. Evidence: 30 of 30 pages, see the count table in part 3.",
+   "units": [
+    "decade.*.now"
+   ]
+  },
+  {
+   "id": "R1-002",
+   "group": "G1",
+   "severity": "MAJOR",
+   "criterion": "C",
+   "pages": "all 30",
+   "key": "ENERGY (any function) · year.* (second sentence) and TEMPLATED tpl_almanac · land.year.*",
+   "quote": "\"You find a gathering of people and effort around your work this year, then choose which part of it to lead.\"",
+   "problem": "Every year line ends \"You do X and do Y\", and every landing is \"You meet X this year, and do Y\", so the year block is ten to twelve units of one sentence shape in a row.",
+   "fix": "Rule: leave the year lines as ruled (last sentence opens on \"You\"). Vary the landings, which the ruling does not fix: write half of the 40 or so landing lines to open on the place or the time (\"At home this year you...\", \"This year, among your older relatives, you...\"), and let a third of them carry the stance in a \"by\" or \"with\" phrase in place of \", and\". Evidence: 149 of 162 landing units on my pages have the shape \"You ... this year ..., and/then ...\", on 30 of 30 pages.",
+   "units": [
+    "land.year.*"
+   ]
+  },
+  {
+   "id": "R1-003",
+   "group": "G1",
+   "severity": "MAJOR",
+   "criterion": "A3, D1",
+   "pages": "L001, L025, L029, L037, L045, L061, L073, L089",
+   "key": "ENERGY (any function) · chapter.*.release.*, chapter_domain.*.release, chapter_manual.release, decade.release.*, year.heavy*",
+   "quote": "L001: \"hearing a partner out\", \"let a colleague finish\", \"holding back the first reply\", \"use fewer words\", \"letting the other person finish first\", \"listen more than you speak\"",
+   "problem": "When one released function holds two or three gates, its single carry act comes back in five to eight units, so the page says one thing many times.",
+   "fix": "Rule: keep one carry family per function (POL A), and give each station a different act inside it: the chapter line the act with a person, the manual the plain rule, the year line a weekly habit, and the domain lines no carry at all (they say only what the chapter favours in that domain). Evidence, by my count of units that state the carry: L001 Expression 8, L037 Expression 7, L045 Order 7, L025 and L073 Mind 6, L029 Action 6, L061 Order 6, L089 Body 5.",
+   "units": [
+    "ENERGY (any function) · chapter.*.release.*",
+    "ENERGY (any function) · chapter_domain.*.release",
+    "ENERGY (any function) · chapter_manual.release",
+    "ENERGY (any function) · decade.release.*",
+    "ENERGY (any function) · year.heavy*"
+   ]
+  },
+  {
+   "id": "R1-004",
+   "group": "G1",
+   "severity": "MAJOR",
+   "criterion": "D2",
+   "pages": "L001, L005, L013, L021, L025, L029, L045, L089, L101, L113, L117",
+   "key": "ENERGY body · chapter.day.release.now, decade.release.coming.a, chapter_domain.Mind.release, decade.release.late.coming.b. ENERGY order · chapter_domain.Love.release, decade.release.coming.b, decade.release.late.lived.a",
+   "quote": "Body: \"You cool things down when you ask what the other person wants before you say what you want.\" Expression: \"You are learning to ask what they want before you object\". Order: \"You get through by saying no to the jobs that belong to other people.\"",
+   "problem": "Body release borrows the listening act of Expression, and Order release borrows the \"say no\" of Action, so three functions read as one force.",
+   "fix": "Rule: check every release unit against the POL A family of its own function. Body carries by yielding and time apart, Order by the reader's own pace. Rewrite these seven units. Example for body chapter.day.release.now: \"Since your mid-thirties you have lived with {el}, your own energy, though your chart has more of it than it needs. At home you rarely give way first, and small matters grow into standoffs. You cool things down when you concede the small point and take an hour on your own.\"",
+   "units": [
+    "ENERGY body · chapter.day.release.now",
+    "ENERGY body · chapter_domain.Mind.release",
+    "ENERGY body · decade.release.coming.a",
+    "ENERGY body · decade.release.late.coming.b",
+    "ENERGY order · chapter_domain.Love.release",
+    "ENERGY order · decade.release.coming.b",
+    "ENERGY order · decade.release.late.lived.a"
+   ]
+  },
+  {
+   "id": "R1-005",
+   "group": "G1",
+   "severity": "MAJOR",
+   "criterion": "A1 (age)",
+   "pages": "L093, L097, L101, L105",
+   "key": "ENERGY (any function) · chapter.day.*.coming, chapter_domain.*, chapter_manual.* on a page for a reader under 16",
+   "quote": "L101: \"what you decide becomes the way the household runs\". L101: \"beside a partner who enjoys you at your liveliest\". L105: \"refuse one claim that is not yours\". L093: \"a partner's expectations and a calendar that rarely clears\"",
+   "problem": "The under-16 rule covers the chapter line, the current decade and the landings, but the domain lines, the manual and the coming Home line on the same page are the adult texts, so a reader of 11 to 15 reads about a partner and about running a household.",
+   "fix": "Rule (a gap between two rulings, not a challenge to either): for a reader under 16, (a) the coming Home Chapter reads a child version that speaks of the home the reader will make and names no partner, ten lines; (b) the domain lines of the current Early Chapter read child versions for Family, Social, Mind, Growth and Health, or are not shown; (c) the manual reads a child version or is not shown. Evidence: 4 of 4 under-16 pages name a partner; 2 of 4 carry a domain or manual line that is false for a child.",
+   "units": [
+    "ENERGY (any function) · chapter.day.*.coming"
+   ]
+  },
+  {
+   "id": "R1-006",
+   "group": "G1",
+   "severity": "MAJOR",
+   "criterion": "A3, C",
+   "pages": "L021, L029, L093, L101",
+   "key": "TEMPLATED tpl_chapters · ground.presses.grow, ground.matches.release, ground.feeds.release",
+   "quote": "L101, twice: \"You notice the strain come back soon after each rest, because the Wood underneath keeps feeding the Fire.\"",
+   "problem": "When one ground key is needed three times on a page, the third use falls back to the first version, so the line still prints twice, which the repetition ruling forbids.",
+   "fix": "Rule: write a third version (.c) for each of the 20 ground keys, or have the resolver give the current decade its own version first. Reader harm shown: on L101 a reader of 12 reads the identical sentence, elements included, three units apart.",
+   "units": [
+    "ground.feeds.release",
+    "ground.matches.release",
+    "ground.presses.grow"
+   ]
+  },
+  {
+   "id": "R1-007",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (age)",
+   "pages": "L105 (2031, age 16)",
+   "key": "TEMPLATED tpl_almanac · land.year.harm.month",
+   "quote": "\"You find something at work souring quietly this year, a colleague or an arrangement, and work around it in your own time.\"",
+   "problem": "The child landing stops at 16, so a reader of 16 reads about a colleague at work (L101 at 17 gets \"a workplace or a team\" from land.year.bind.month the same way).",
+   "fix": "You find something souring quietly this year where you work or study, a person or an arrangement, and work around it in your own time.",
+   "units": [
+    "land.year.harm.month"
+   ]
+  },
+  {
+   "id": "R1-008",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (no forecast)",
+   "pages": "L025, L037, L053, L089",
+   "key": "TEMPLATED tpl_almanac · land.year.bind.day",
+   "quote": "\"and the life you share at home takes a firmer shape\"",
+   "problem": "The line ends on how the year turns out, not on what the reader does.",
+   "fix": "You draw a partner or the household closer this year, and decide what you want your days at home to hold.",
+   "units": [
+    "land.year.bind.day"
+   ]
+  },
+  {
+   "id": "R1-009",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (no forecast)",
+   "pages": "L073",
+   "key": "TEMPLATED tpl_almanac · land.year.bind.year.late",
+   "quote": "\"and it takes little effort to keep\"",
+   "problem": "The close is an outcome with no stance for the reader.",
+   "fix": "You find an old tie with the family you came from growing warm this year, and give it the small regular hours it asks for.",
+   "units": [
+    "land.year.bind.year.late"
+   ]
+  },
+  {
+   "id": "R1-010",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (no forecast)",
+   "pages": "L021, L025, L029, L033, L037, L089, L093, L097",
+   "key": "TEMPLATED tpl_almanac · land.year.clash.year",
+   "quote": "\"a sudden shift in an old family arrangement this year\"",
+   "problem": "It names an event dated to the year, where the other clash lines name a pressure.",
+   "fix": "You meet a sharp pull this year against an old family arrangement, and work through it one conversation after another.",
+   "units": [
+    "land.year.clash.year"
+   ]
+  },
+  {
+   "id": "R1-011",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (no forecast), A2",
+   "pages": "L057, L061, L065, L069, L113, L117",
+   "key": "TEMPLATED tpl_almanac · land.year.clash.year.late",
+   "quote": "\"a new plan or a new place\"",
+   "problem": "It points at a move or a decision as an event, and the loose phrase does not say whose plan or place.",
+   "fix": "You meet a sharp pull this year on an old tie to the family you grew up in, and give ground slowly.",
+   "units": [
+    "land.year.clash.year.late"
+   ]
+  },
+  {
+   "id": "R1-012",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (claim the chart cannot know)",
+   "pages": "L009, L033, L041, L057, L097",
+   "key": "ENERGY order · year.need.b",
+   "quote": "\"You grow used to the role you took on last year\"",
+   "problem": "It presumes the reader took on a role last year, which the chart cannot know, and on L057 the reader is 71.",
+   "fix": "{el} stays with you for a second year, the energy of Order that your chart wants. You keep to the standards you set last year and put your name to work done well.",
+   "units": [
+    "ENERGY order · year.need.b"
+   ]
+  },
+  {
+   "id": "R1-013",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (no forecast)",
+   "pages": "L013",
+   "key": "ENERGY expression · year.need.b",
+   "quote": "\"You reach people who missed last year's work the first time, while your voice grows steadier with use.\"",
+   "problem": "A welcome line must stop before the return, and this one gives two.",
+   "fix": "{el} stays with you into a second year as the energy of Expression, an outlet your chart wants. You show your work again to people who missed it last year and keep your voice in daily use.",
+   "units": [
+    "ENERGY expression · year.need.b"
+   ]
+  },
+  {
+   "id": "R1-014",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "D2 (one act per function)",
+   "pages": "L085",
+   "key": "ENERGY expression · chapter_manual.grow",
+   "quote": "\"You feed it by finishing what you start\"",
+   "problem": "Finishing one thing is the act the rulings give to Action alone.",
+   "fix": "You find Expression easy to reach this chapter, the outlet your chart enjoys. You feed it by making something each week and letting other people see it.",
+   "units": [
+    "ENERGY expression · chapter_manual.grow"
+   ]
+  },
+  {
+   "id": "R1-015",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (ruling: the manual names the energy)",
+   "pages": "L001, L005, L033, L037, L065",
+   "key": "ENERGY expression · chapter_manual.release",
+   "quote": "\"You find your tongue and your appetite looser this chapter than your chart can use.\"",
+   "problem": "The line does not name the energy, which the ruling on \"Working with it\" lines asks for.",
+   "fix": "You have more Expression this chapter than your chart can use, in a loose tongue and a quick appetite. You keep your standing when you use fewer words, since each one lands harder.",
+   "units": [
+    "ENERGY expression · chapter_manual.release"
+   ]
+  },
+  {
+   "id": "R1-016",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "D1, C",
+   "pages": "L013, L021, L025, L081, L101",
+   "key": "ENERGY order · chapter_manual.grow",
+   "quote": "\"You do your hardest and best work when you take a clear role\"",
+   "problem": "It repeats the chapter line above it (\"you do your best work inside its clear lines\"), and \"clear\" appears five or six times on these pages.",
+   "fix": "You have Order to work inside this chapter, a frame your chart is glad of. You get the most from it when you take one defined role and hold to firm dates.",
+   "units": [
+    "ENERGY order · chapter_manual.grow"
+   ]
+  },
+  {
+   "id": "R1-017",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (age)",
+   "pages": "L061",
+   "key": "ENERGY action · favours.decade.Social.release",
+   "quote": "\"A walk with a friend over a networking event\"",
+   "problem": "A reader of 63 to 72 is not choosing between a walk and a networking event.",
+   "fix": "A walk with a friend over a room full of acquaintances",
+   "units": [
+    "ENERGY action · favours.decade.Social.release"
+   ]
+  },
+  {
+   "id": "R1-018",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (age)",
+   "pages": "L049, L053, L061, L065, L117 (domain line), L109, L113 (chip)",
+   "key": "ENERGY (any function) · chapter_domain.Career.* on the Late Chapter now, and ENERGY order · favours.decade.Career.release",
+   "quote": "L117: \"In Career, you earn more from one role done well than from several begun\". L109: \"Work you set yourself over orders from above\"",
+   "problem": "A reader of 64 to 80 is given a Career line or chip written for working life.",
+   "fix": "No rewrite makes these fit. Proposed: from 65 the Late Chapter and the late decades do not draw the Career domain (resolver), or each Career line gets a .late version about work the reader still chooses to do. See part 5.",
+   "units": [
+    "ENERGY (any function) · chapter_domain.Career.*",
+    "ENERGY order · favours.decade.Career.release"
+   ]
+  },
+  {
+   "id": "R1-019",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (age)",
+   "pages": "L093",
+   "key": "ENERGY body · chapter.year.grow.now",
+   "quote": "\"Children your age pull you into their games\"",
+   "problem": "The line serves readers up to 15, and a reader of 15 is not a child at games.",
+   "fix": "Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. Friends your age pull you into their plans, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend.",
+   "units": [
+    "ENERGY body · chapter.year.grow.now"
+   ]
+  },
+  {
+   "id": "R1-020",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "D1, C",
+   "pages": "L097, L101",
+   "key": "ENERGY mind · decade.release.early.now",
+   "quote": "\"You grow braver each time you build, bake or fix something by yourself\"",
+   "problem": "On L097 it follows a chapter line with the same frame (\"You grow surer each time you try something on your own\"), so the decade repeats the chapter.",
+   "fix": "This decade {el} wraps you in more Mind than your chart wants, with grown-ups who do things for you and worries that keep you thinking. You plan a thing for days before you try it. You get going on the afternoons you build, bake or fix something by yourself and show it to someone.",
+   "units": [
+    "ENERGY mind · decade.release.early.now"
+   ]
+  },
+  {
+   "id": "R1-021",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L001, L041, L081",
+   "key": "TEMPLATED tpl_almanac · land.year.punish.year",
+   "quote": "\"You come under a closer eye from the older generation this year\"",
+   "problem": "\"Come under a closer eye from\" is not English idiom.",
+   "fix": "You are watched more closely by the older generation this year, with family expectations pressing hard, and keep your patience through time apart.",
+   "units": [
+    "land.year.punish.year"
+   ]
+  },
+  {
+   "id": "R1-022",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L069",
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month.late",
+   "quote": "\"You find your work under a closer eye this year from the people who share it\"",
+   "problem": "The same broken idiom, with the phrase split by \"this year\".",
+   "fix": "You find the people who share your work watching it more closely this year, and protect your goodwill by taking your time.",
+   "units": [
+    "land.year.punish.month.late"
+   ]
+  },
+  {
+   "id": "R1-023",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L029",
+   "key": "ENERGY action · chapter.hour.release.coming",
+   "quote": "\"Requests and ventures that the people after you set going land with you as well.\"",
+   "problem": "The sentence has to be read twice, and \"in all that still wants tending\" is vague.",
+   "fix": "From your late forties you meet {el}, the energy of Action, in everything that still needs your care, and your chart works against it. The people after you start plans and pass the work on to you. You take it task by task, and the rest keeps until tomorrow.",
+   "units": [
+    "ENERGY action · chapter.hour.release.coming"
+   ]
+  },
+  {
+   "id": "R1-024",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L029",
+   "key": "ENERGY action · chapter_domain.Social.release",
+   "quote": "\"and the ones you hold on to leave your money out of it\"",
+   "problem": "The second half does not make sense on first read.",
+   "fix": "With friends, you keep a few close people rather than a wide circle, and keep money out of the friendships you hold on to.",
+   "units": [
+    "ENERGY action · chapter_domain.Social.release"
+   ]
+  },
+  {
+   "id": "R1-025",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2, A1 (no return)",
+   "pages": "L013, L021, L025, L101",
+   "key": "ENERGY expression · decade.grow.coming.b",
+   "quote": "\"get paid in attention as well as thanks\"",
+   "problem": "Attention and thanks are the same kind of pay, so the contrast is empty, and the line ends on the return.",
+   "fix": "That decade's {el} finds you with a skill ready to show and people keen to learn it from you. You teach, make or perform for them and say yes when they ask to see more.",
+   "units": [
+    "ENERGY expression · decade.grow.coming.b"
+   ]
+  },
+  {
+   "id": "R1-026",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L021",
+   "key": "ENERGY order · chapter_domain.Wealth.grow",
+   "quote": "\"money that arrives on a fixed day rather than by a gamble\"",
+   "problem": "The two halves are not parallel.",
+   "fix": "In Wealth, you build from sums you count on, choosing money that arrives on a fixed day over money that rides on a gamble.",
+   "units": [
+    "ENERGY order · chapter_domain.Wealth.grow"
+   ]
+  },
+  {
+   "id": "R1-027",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L069",
+   "key": "ENERGY expression · decade.grow.late.now",
+   "quote": "\"you have Water as time to cook, sew and make, a voice your chart is glad of\"",
+   "problem": "\"A voice\" is set beside \"time\", so the sentence says that time is a voice.",
+   "fix": "This decade you have {el} as a voice your chart is glad of, with time to cook, sew and make. You find people who want what you make, and your stories hold the table. You enjoy the work without needing it to be perfect.",
+   "units": [
+    "ENERGY expression · decade.grow.late.now"
+   ]
+  },
+  {
+   "id": "R1-028",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A1 (claim the chart cannot know)",
+   "pages": "L057, L069, L085",
+   "key": "ENERGY order · decade.grow.lived.a",
+   "quote": "\"a role with a title, a place in an organisation\"",
+   "problem": "A job title and an employer are claims the chart cannot make about the reader's twenties.",
+   "fix": "You lived with {el} in these years through work with set duties, among people who gave your days a shape. You kept your word to the people above you, and they noticed.",
+   "units": [
+    "ENERGY order · decade.grow.lived.a"
+   ]
+  },
+  {
+   "id": "R1-029",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2, C",
+   "pages": "L009, L041, L057, L097",
+   "key": "ENERGY action · year.grow",
+   "quote": "\"You spend this year reaching with Earth, the energy of Action, and your chart makes good use of it.\"",
+   "problem": "Nobody \"reaches with\" an element, and \"makes good use of\" repeats the Expression year line that these four pages also carry.",
+   "fix": "You have {el} all this year, the energy of Action, and your chart puts it to work. You move practical plans at the speed you set and follow each one up before the week is out.",
+   "units": [
+    "ENERGY action · year.grow"
+   ]
+  },
+  {
+   "id": "R1-030",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L001",
+   "key": "ENERGY action · decade.release.late.coming.b",
+   "quote": "\"You keep a busy house with Water in that decade\"",
+   "problem": "\"Keep a busy house with Water\" reads as if Water were a housemate.",
+   "fix": "In that decade {el} keeps your house busy, with things to fix and move and pay for at once. You do the one that matters most each day and leave the others for another week.",
+   "units": [
+    "ENERGY action · decade.release.late.coming.b"
+   ]
+  },
+  {
+   "id": "R1-031",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L001, L017, L037, L049, L053, L061, L077, L093",
+   "key": "ENERGY body · year.core_under.b (beside ENERGY mind · year.grow.b)",
+   "quote": "\"For a second year running\"",
+   "problem": "Two year lines on one page open with the same five words, and the same pages have \"a whole year\" twice.",
+   "fix": "{el} gives you more of the energy of Body through another year, which your chart wants. You hold your place among equals and speak for yourself where you held back last year.",
+   "units": [
+    "ENERGY body · year.core_under.b",
+    "ENERGY mind · year.grow.b"
+   ]
+  },
+  {
+   "id": "R1-032",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L005",
+   "key": "ENERGY body · chapter.hour.grow.coming (beside chapter.day.grow.coming and chapter_domain.Love.grow)",
+   "quote": "\"You grow surer of yourself with each year that passes.\"",
+   "problem": "\"Surer of yourself\" closes two chapters on the page, and \"surer\" is in the Love line too.",
+   "fix": "From your late forties you welcome {el}, your own energy, and your chart takes to it gladly. The people after you stand at your side, and what you have built gives you a firm floor. You trust your own footing more with each year that passes.",
+   "units": [
+    "ENERGY body · chapter.day.grow.coming",
+    "ENERGY body · chapter.hour.grow.coming",
+    "ENERGY body · chapter_domain.Love.grow"
+   ]
+  },
+  {
+   "id": "R1-033",
+   "group": "G1",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L053",
+   "key": "ENERGY body · decade.grow.late.lived.a",
+   "quote": "\"you found Metal in your say and your own way of doing things\"",
+   "problem": "\"Found Metal in your say\" is not a thing anyone says aloud.",
+   "fix": "In those years {el} gave you a say and your own way of doing things, a strength your chart welcomed. You took back what others used to decide for you.",
+   "units": [
+    "ENERGY body · decade.grow.late.lived.a"
+   ]
+  },
+  {
+   "id": "R1-034",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "ruling (element never follows \"on\")",
+   "pages": "L001, L017, L037, L049, L053, L061, L069, L077, L093, L109",
+   "key": "ENERGY mind · year.grow.b",
+   "quote": "\"you lean on Fire\"",
+   "problem": "The element name follows \"on\", and with Fire it reads \"on Fire\".",
+   "fix": "For a second year running you take in {el}, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves.",
+   "units": [
+    "ENERGY mind · year.grow.b"
+   ]
+  },
+  {
+   "id": "R1-035",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "ruling (element never follows \"on\")",
+   "pages": "L005, L029, L085, L105, L113, L117",
+   "key": "ENERGY mind · year.need.b",
+   "quote": "\"you draw on Fire\"",
+   "problem": "The element name follows \"on\".",
+   "fix": "This is the second year running that you take in {el}, the energy of Mind, which your chart still runs short of. You build on what you started to understand last year and check your thinking with people who know more.",
+   "units": [
+    "ENERGY mind · year.need.b"
+   ]
+  },
+  {
+   "id": "R1-036",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "ruling (element never follows \"on\")",
+   "pages": "L049, L069, L117",
+   "key": "ENERGY body · chapter.day.grow.lived",
+   "quote": "\"you drew on Earth\"",
+   "problem": "The element name follows \"on\".",
+   "fix": "From your mid-thirties to your late forties you had {el} behind you, your own energy, and your chart was the better for it. You stood as an equal at home and said your piece before a household decision was made. You learned to lean on yourself first and on others by choice.",
+   "units": [
+    "ENERGY body · chapter.day.grow.lived"
+   ]
+  },
+  {
+   "id": "R1-037",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "ruling (element never follows \"on\")",
+   "pages": "L117",
+   "key": "ENERGY body · chapter.month.grow.lived",
+   "quote": "\"you leaned on Earth\"",
+   "problem": "The element name follows \"on\".",
+   "fix": "From your late teens to your mid-thirties you were backed by {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself.",
+   "units": [
+    "ENERGY body · chapter.month.grow.lived"
+   ]
+  },
+  {
+   "id": "R1-038",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "A2",
+   "pages": "L005, L017, L029, L045, L053, L077, L093, L109, L113",
+   "key": "ENERGY order · year.heavy",
+   "quote": "\"from above and the side\"",
+   "problem": "The second \"from\" is missing, so it reads as \"above the side\".",
+   "fix": "All year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and from the side, then set your own pace for an evening or talk with someone close.",
+   "units": [
+    "ENERGY order · year.heavy"
+   ]
+  },
+  {
+   "id": "R1-039",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "A2",
+   "pages": "L049, L053",
+   "key": "ENERGY order · chapter.month.release.lived",
+   "quote": "\"you answered to Wood at work, the energy of Order,\"",
+   "problem": "The phrase \"the energy of Order\" sits after \"work\", so it describes the wrong noun.",
+   "fix": "From your late teens to your mid-thirties you answered at work to {el}, the energy of Order, and your chart chafed against it. You met tight rules and managers who watched closely, and bending to fit cost you more than you showed. You stayed level with loyal friends beside you and came out able to stand firm under pressure.",
+   "units": [
+    "ENERGY order · chapter.month.release.lived"
+   ]
+  },
+  {
+   "id": "R1-040",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "C",
+   "pages": "L009, L041",
+   "key": "ENERGY body · chapter.month.release.now",
+   "quote": "\"more drive than it needs\" then \"harder than any job needs\"",
+   "problem": "The same verb closes two sentences running.",
+   "fix": "Since your late teens you have worked with {el}, your own energy, which gives your chart more drive than it needs. Work asks you to prove yourself, and you push harder than any job calls for. You learn where that strength is worth spending each time you let a colleague lead and back them properly.",
+   "units": [
+    "ENERGY body · chapter.month.release.now"
+   ]
+  },
+  {
+   "id": "R1-041",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "C",
+   "pages": "L033",
+   "key": "ENERGY expression · chapter.day.release.coming",
+   "quote": "\"the energy of Expression, an energy your chart does better without\"",
+   "problem": "\"Energy\" twice in six words.",
+   "fix": "From your mid-thirties you meet {el} at home as the energy of Expression, one your chart does better without. Your tongue runs quick, and a partner hears more of your opinions than they asked for. You bring the warmth back when you ask a question after dinner and listen to the whole answer.",
+   "units": [
+    "ENERGY expression · chapter.day.release.coming"
+   ]
+  },
+  {
+   "id": "R1-042",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "C",
+   "pages": "L017, L065, L069, L085",
+   "key": "ENERGY body · decade.grow.late.coming.a",
+   "quote": "\"a firmer will\" then \"You stand firm\"",
+   "problem": "The same word in both sentences.",
+   "fix": "{el} comes to you in that decade in the form of a firmer will and a say in your own affairs. You keep your position in an argument and choose company that treats you as an equal.",
+   "units": [
+    "ENERGY body · decade.grow.late.coming.a"
+   ]
+  },
+  {
+   "id": "R1-043",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "A2",
+   "pages": "L069, L085",
+   "key": "ENERGY body · year.core_even.b",
+   "quote": "\"You spend a second year running with Metal\"",
+   "problem": "It reads as \"running with Metal\" before the reader finds the idiom.",
+   "fix": "You spend a second year in a row with {el}, the energy of Body, and your strength stays level. You keep last year's measure of nerve and use it where you choose, with no point to prove.",
+   "units": [
+    "ENERGY body · year.core_even.b"
+   ]
+  },
+  {
+   "id": "R1-044",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "A2",
+   "pages": "L069, L093, L109, L113",
+   "key": "ENERGY body · chapter_manual.grow",
+   "quote": "\"people who meet you level\"",
+   "problem": "\"Meet you level\" is not standard English.",
+   "fix": "You have more of your own energy to draw on this chapter, which suits your chart. You get the most from it among equals, with people who treat you as one of them and say what they think.",
+   "units": [
+    "ENERGY body · chapter_manual.grow"
+   ]
+  },
+  {
+   "id": "R1-045",
+   "group": "G1",
+   "severity": "TWEAK",
+   "criterion": "A2",
+   "pages": "L017, L085",
+   "key": "ENERGY body · decade.grow.late.coming.b",
+   "quote": "\"old friends and new ones who meet you level\"",
+   "problem": "The same non-standard idiom.",
+   "fix": "Through that decade you find {el} in old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece.",
+   "units": [
+    "ENERGY body · decade.grow.late.coming.b"
+   ]
+  },
+  {
+   "id": "R2-001",
+   "group": "G2",
+   "severity": "MAJOR",
+   "criterion": "A1 tense and age, M5, under-16 ruling",
+   "pages": "L090, L094, L098, L102, L106",
+   "key": "`ENERGY <fn> · chapter_domain.<Family/Social/Health/Mind/Growth>.<dir>` and `ENERGY <fn> · chapter_manual.<dir>` on a current Early Chapter",
+   "quote": "\"At home, you make shared plans rather than private ones and run the household as a joint venture.\" (L098) · \"At home, you count for more by turning up and helping than by sending money.\" (L102) · \"You use it best when you take up an offer the week it comes and do the first piece of work yourself.\" (L098) · \"You keep your standing when you use fewer words, since each one lands harder.\" (L090, L094, L106)",
+   "problem": "The ruling hid Career, Wealth and Love for readers under 16, but the domain and manual lines that remain on their current chapter are the adult lines, so a 12-year-old reads about sending money and a 13-year-old about running a household.",
+   "fix": "Rule: a reader under 16 gets `.early` variants of the five shown domains and of the manual line on the current chapter (5 functions x 2 directions x 6 = up to 60 short lines, school, home and friends only). Until they exist, hide WHERE IT LANDS and WORKING WITH IT on an under-16 current chapter. Evidence: 5 pages, 15 domain lines and 5 manual lines; the two quoted Family lines are the clear failures, the rest are adult in register.",
+   "units": [
+    "ENERGY <fn> · chapter_domain.<Family/Social/Health/Mind/Growth>.<dir>",
+    "ENERGY <fn> · chapter_manual.<dir>"
+   ]
+  },
+  {
+   "id": "R2-002",
+   "group": "G2",
+   "severity": "MAJOR",
+   "criterion": "A1 tense and age, under-16 ruling",
+   "pages": "L090, L094, L098, L102, L106",
+   "key": "`TEMPLATED tpl_almanac · land.year.bind.month`, `land.year.clash.month`, `land.year.clash.day`, `land.year.frame.year`, `land.year.clash.year`, `land.year.bind.year`",
+   "quote": "\"You are pulled more strongly toward a workplace or a team this year, and weigh how much of yourself to promise it.\" (L098, the year she is 16) · \"You meet a sharp strain between yourself and your role or team this year, and work out what you have outgrown before you act on it.\" (L090, L094, L098, L102, at 16 or 17)",
+   "problem": "The ruling says a year's landing reads child lines for a reader under 16, but the page switches to the adult landing in the year the reader turns 16, so 15 of the 27 landings on these five pages are adult lines, and the Month-Gate ones speak of a workplace to a school pupil.",
+   "fix": "Rule, owner to choose: (a) a reader under 16 today reads `.early` landings for all six years, or (b) the switch stays by age in the year and Month-Gate and Day-Gate landings get a 16 to 18 band (school, study, the family home). Counts: L090 5, L094 4, L098 3, L102 2, L106 1. The shared year energy lines have the same gap and no child version: \"You move practical plans at the speed you set\" (`ENERGY action · year.grow`, L106 at 11) and \"You grow used to the role you took on last year\" (`ENERGY order · year.need.b`, L106 at 14).",
+   "units": [
+    "land.year.bind.month",
+    "land.year.bind.year",
+    "land.year.clash.day",
+    "land.year.clash.month",
+    "land.year.clash.year",
+    "land.year.frame.year"
+   ]
+  },
+  {
+   "id": "R2-003",
+   "group": "G2",
+   "severity": "MAJOR",
+   "criterion": "A1 tense and age, M5",
+   "pages": "L050, L054, L062, L066, L070, L074, L110, L114, L118",
+   "key": "`ENERGY <fn> · chapter_domain.Career.<dir>` on a current Late Chapter",
+   "quote": "\"In Career, you get further with a voice in the meeting than with a place in the queue, finding your footing among people who work at your level.\" (L050, age 68) · \"In Career, you earn more from one role done well than from several begun, because the depth you build counts for more than reach.\" (L110 at 80, L114 at 77)",
+   "problem": "M5 gave decades and landings a `.late` version, but the Career domain line has none, so readers of 59 to 80 are told how to find their footing at work.",
+   "fix": "Rule: from 65 the current Late Chapter either drops Career from its three domains (take the next weightiest) or reads a `.late` Career line about the work the reader still chooses and what they hand on (10 lines). Evidence: 9 of my 11 Late-now pages show Career; the misfit is plain on L050, L110 and L114 and mild on the other six.",
+   "units": [
+    "ENERGY <fn> · chapter_domain.Career.<dir>"
+   ]
+  },
+  {
+   "id": "R2-004",
+   "group": "G2",
+   "severity": "MAJOR",
+   "criterion": "C sentence frame",
+   "pages": "all 30",
+   "key": "`TEMPLATED tpl_almanac · land.year.*` and `ENERGY <fn> · year.*`",
+   "quote": "\"You come under closer scrutiny at work this year, with every slip noticed and each rule applied strictly, and take it task by task.\" · \"You face a strong push to change how you live at home this year, and give every choice about it time to settle.\" · \"You meet a sharp strain between yourself and your role or team this year, and work out what you have outgrown before you act on it.\"",
+   "problem": "153 of the 160 landings on my pages are one frame, \"You [meet something] this year, and [do something]\", and 416 of the 520 sentences in the YEAR block open on \"You\", so the last third of every page reads as one sentence said seventeen times.",
+   "fix": "Rule for the landing set: at most half the landings of one bond kind open on \"You\"; the rest open on the place or the time, which the law allows (\"At home this year you...\", \"This year an old family arrangement shifts under you, and you...\" is out under AM4, so use \"then\" or a second verb). Vary the joint as `frame.month` already does with \"then\". Year lines keep the \"You\" last sentence but the first sentence opens on the time phrase or the element, as `year.heavy` (\"All year\") and `year.grow` Expression (\"{el} gives you a year of\") already do. About 60 landing lines to revise; counts per page are in part 3.",
+   "units": [
+    "land.year.*"
+   ]
+  },
+  {
+   "id": "R2-005",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A1 no contradiction, N3, C",
+   "pages": "L002, L018, L030, L050, L062, L074, L090, L094, L102, L114",
+   "key": "`ENERGY body · year.core_under.b`",
+   "quote": "\"You hold your place among equals and speak for yourself where you held back last year.\"",
+   "problem": "The year before, `year.core_under` says \"You stand your ground in more conversations\", so the second line contradicts the first and claims a lack, and on six pages its opener \"For a second year running\" repeats the `year.grow.b` Mind opener two lines above.",
+   "fix": "\"{el} gives you a second year of Body, the energy your chart wants. You hold your place among equals and speak for yourself in one more room than last year.\"",
+   "units": [
+    "ENERGY body · year.core_under.b"
+   ]
+  },
+  {
+   "id": "R2-006",
+   "group": "G2",
+   "severity": "TWEAK",
+   "criterion": "ruling: element names never follow \"on\"",
+   "pages": "L002, L038, L050, L062, L090, L102",
+   "key": "`ENERGY mind · year.grow.b`",
+   "quote": "\"you lean on Earth, the energy of Mind\"",
+   "problem": "The element name follows \"on\".",
+   "fix": "\"For a second year running you take in {el}, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves.\"",
+   "units": [
+    "ENERGY mind · year.grow.b"
+   ]
+  },
+  {
+   "id": "R2-007",
+   "group": "G2",
+   "severity": "TWEAK",
+   "criterion": "ruling: element names never follow \"on\"",
+   "pages": "L018, L030, L074, L094, L114",
+   "key": "`ENERGY mind · year.need.b`",
+   "quote": "\"you draw on Fire, the energy of Mind\"",
+   "problem": "The element name follows \"on\".",
+   "fix": "\"This is the second year running that you turn to {el}, the energy of Mind, which your chart still runs short of. You build on what you started to understand last year and check your thinking with people who know more.\"",
+   "units": [
+    "ENERGY mind · year.need.b"
+   ]
+  },
+  {
+   "id": "R2-008",
+   "group": "G2",
+   "severity": "TWEAK",
+   "criterion": "ruling: element names never follow \"on\"",
+   "pages": "L062",
+   "key": "`ENERGY body · chapter.day.grow.lived`",
+   "quote": "\"you drew on Metal, your own energy\"",
+   "problem": "The element name follows \"on\".",
+   "fix": "\"From your mid-thirties to your late forties you drew strength from {el}, your own energy, and your chart was the better for it. You stood as an equal at home and said your piece before a household decision was made. You learned to lean on yourself first and on others by choice.\"",
+   "units": [
+    "ENERGY body · chapter.day.grow.lived"
+   ]
+  },
+  {
+   "id": "R2-009",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "ruling: \"Working with it\" lines name the energy",
+   "pages": "L030, L090, L094, L106",
+   "key": "`ENERGY expression · chapter_manual.release`",
+   "quote": "\"You find your tongue and your appetite looser this chapter than your chart can use.\"",
+   "problem": "The line never names Expression, the only manual line of the eight I saw that leaves its energy out.",
+   "fix": "\"You have more Expression this chapter than your chart can use, in a looser tongue and a looser appetite. You keep your standing when you use fewer words, since each one lands harder.\"",
+   "units": [
+    "ENERGY expression · chapter_manual.release"
+   ]
+  },
+  {
+   "id": "R2-010",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A1 no claim the chart cannot know, age",
+   "pages": "L010, L014, L034, L042, L046, L086",
+   "key": "`ENERGY action · decade.grow.now`",
+   "quote": "\"in work that pays and chances you take hold of. You earn at a steady pace\"",
+   "problem": "The line states the reader's income as a present fact, and on L042 and L046 it says so to a reader of 23 and 21 in the first years of the decade.",
+   "fix": "\"This decade you live with {el}, the Action your chart thrives on, in practical work and chances you take hold of. You follow an offer up the week it comes and handle money with a surer hand. Each year you reach a little further and look after what you already hold.\"",
+   "units": [
+    "ENERGY action · decade.grow.now"
+   ]
+  },
+  {
+   "id": "R2-011",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "no forecasts, AM1",
+   "pages": "L006, L010, L022, L046, L070, L082",
+   "key": "`TEMPLATED tpl_almanac · land.year.bind.day`",
+   "quote": "\"and the life you share at home takes a firmer shape\"",
+   "problem": "The landing ends on how the year turns out, not on the reader's stance.",
+   "fix": "\"You draw a partner or the household closer this year, and choose which shared plans to put your name to.\"",
+   "units": [
+    "land.year.bind.day"
+   ]
+  },
+  {
+   "id": "R2-012",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "no forecasts, AM1",
+   "pages": "L074, L118",
+   "key": "`TEMPLATED tpl_almanac · land.year.bind.year.late`",
+   "quote": "\"and it takes little effort to keep\"",
+   "problem": "The second clause is an outcome and gives the reader nothing to do.",
+   "fix": "\"You find an old tie with the family you came from growing warm this year, and answer it with a visit or a call.\"",
+   "units": [
+    "land.year.bind.year.late"
+   ]
+  },
+  {
+   "id": "R2-013",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "prediction law: no single event",
+   "pages": "L066",
+   "key": "`ENERGY mind · chapter.month.release.lived`",
+   "quote": "\"Once a friend asked what you were waiting for, you put what you knew to work\"",
+   "problem": "A single remembered event with a second person in it, which the chart cannot know.",
+   "fix": "\"From your late teens to your mid-thirties you carried {el}, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. You got moving on the days you put what you knew to work on something you could finish in a week.\"",
+   "units": [
+    "ENERGY mind · chapter.month.release.lived"
+   ]
+  },
+  {
+   "id": "R2-014",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A1 no claim the chart cannot know, POL A",
+   "pages": "L018",
+   "key": "`ENERGY order · chapter.year.release.lived`",
+   "quote": "\"You had one person there who softened things, and their kindness became a quiet strength of your own.\"",
+   "problem": "The line promises a kind person in a strict first home, and a reader who had none is misread on the tenderest line of the page; the carry is also outside Order's family.",
+   "fix": "\"In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict hours and an older relative who expected more than you could give. You found your ease in hours that were your own, and keeping them became a quiet strength.\"",
+   "units": [
+    "ENERGY order · chapter.year.release.lived"
+   ]
+  },
+  {
+   "id": "R2-015",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "D1, C",
+   "pages": "L042, L070, L078",
+   "key": "`ENERGY order · decade.grow.teen.a` beside `ENERGY order · decade.grow.early.a`",
+   "quote": "\"a teacher who expected a lot. You rose to it and liked being measured against a clear standard.\" then \"a teacher or coach who expected your best. You liked a clear target and worked steadily toward it.\"",
+   "problem": "Two decades in a row say the same thing with the same teacher and the same liking.",
+   "fix": "Teen line: \"You met {el} in those years in exams, a timetable and a captain or coach who set the bar. You trained for a date on the calendar and turned up ready.\"",
+   "units": [
+    "ENERGY order · decade.grow.early.a",
+    "ENERGY order · decade.grow.teen.a"
+   ]
+  },
+  {
+   "id": "R2-016",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L018",
+   "key": "`ENERGY action · decade.release.teen.a` beside `ENERGY action · decade.release.early.a`",
+   "quote": "\"with clubs, plans and errands\" then \"as too many clubs, plans and favours\"",
+   "problem": "The same list opens two decades in a row.",
+   "fix": "Teen line: \"You met {el} in those years as too many invitations, teams and favours pulling at the same week. You got through by dropping one of them and finishing your schoolwork first.\"",
+   "units": [
+    "ENERGY action · decade.release.early.a",
+    "ENERGY action · decade.release.teen.a"
+   ]
+  },
+  {
+   "id": "R2-017",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L010",
+   "key": "`ENERGY expression · decade.grow.teen.a` beside `ENERGY expression · decade.grow.early.a`",
+   "quote": "\"showed it to anyone who would look\" then \"tried it out on anyone who would listen\"",
+   "problem": "The same close on two decades in a row.",
+   "fix": "Teen line: \"You met {el} in those years in a band, a sketchbook or a group of friends who liked your jokes. You worked out how you liked to say things and tried it on a small crowd.\"",
+   "units": [
+    "ENERGY expression · decade.grow.early.a",
+    "ENERGY expression · decade.grow.teen.a"
+   ]
+  },
+  {
+   "id": "R2-018",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A5 age register, D1",
+   "pages": "L090, L094, L106",
+   "key": "`ENERGY expression · chapter.year.release.now`; on L094 also `ENERGY expression · decade.release.early.now`",
+   "quote": "\"You want every treat at once, though your chart pulls the other way.\" · \"a quick tongue and a taste for every treat at once\"",
+   "problem": "\"Treat\" is a word for a six-year-old and these readers are 11 to 15, and on L094 the chapter and the decade make the same two points in the same words.",
+   "fix": "Chapter line: \"Since your first years at home you have lived with {el}, the energy of Expression, and it puts the sharp answer in your mouth before you think. You want the last word and the first turn, though your chart pulls the other way. You calm down when someone listens while you talk it all out, and then you listen back.\"",
+   "units": [
+    "ENERGY expression · chapter.year.release.now",
+    "ENERGY expression · decade.release.early.now"
+   ]
+  },
+  {
+   "id": "R2-019",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A5, age",
+   "pages": "L090, L094, L106",
+   "key": "`ENERGY expression · chapter_domain.Health.release` and `ENERGY expression · favours.decade.Health.release`",
+   "quote": "\"you keep your energy with a steady appetite instead of feasts\" · \"Plain meals over rich food\"",
+   "problem": "Advice to eat less is shown to readers of 11 to 15, the age at which it does most harm.",
+   "fix": "For readers under 16, domain: \"In Health, you keep your energy with nights that end before you have talked yourself tired, and with a quiet hour before bed.\" Chip: \"A full night's sleep over one more hour of talk\".",
+   "units": [
+    "ENERGY expression · chapter_domain.Health.release",
+    "ENERGY expression · favours.decade.Health.release"
+   ]
+  },
+  {
+   "id": "R2-020",
+   "group": "G2",
+   "severity": "TWEAK",
+   "criterion": "A2",
+   "pages": "L102",
+   "key": "`ENERGY mind · chapter.month.grow.coming`",
+   "quote": "\"comes to meet you with a chart that opens its doors to it\"",
+   "problem": "The sentence reads as if the energy brings the chart with it, and has to be read twice.",
+   "fix": "\"From your late teens you meet {el}, the energy of Mind, and your chart opens its doors to it. People who know more than you take an interest, and what you study turns into something you use. You find the people worth learning from, and they find you too.\"",
+   "units": [
+    "ENERGY mind · chapter.month.grow.coming"
+   ]
+  },
+  {
+   "id": "R2-021",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "no forecasts",
+   "pages": "L106",
+   "key": "`ENERGY action · chapter.month.grow.coming`",
+   "quote": "\"the first things you try pay their way\"",
+   "problem": "A promise of a return, made to an 11-year-old.",
+   "fix": "\"From your late teens you go out to meet {el}, the energy of Action, and your chart is ready to use it. You look for work and for money of your own, and try more than one way of earning it. You learn early that a plan only counts once you start it.\"",
+   "units": [
+    "ENERGY action · chapter.month.grow.coming"
+   ]
+  },
+  {
+   "id": "R2-022",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "no forecasts, L5",
+   "pages": "L046",
+   "key": "`ENERGY expression · chapter_domain.Wealth.grow`",
+   "quote": "\"you start to be paid for what you enjoy doing\"",
+   "problem": "A domain line says what a chapter favours, and this one says what will happen.",
+   "fix": "\"In Wealth, you favour earning from a skill you enjoy over earning by the hour, and price your work by what went into it.\"",
+   "units": [
+    "ENERGY expression · chapter_domain.Wealth.grow"
+   ]
+  },
+  {
+   "id": "R2-023",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A1 no claim the chart cannot know, M7",
+   "pages": "L034, L098",
+   "key": "`ENERGY mind · chapter.day.release.coming`",
+   "quote": "\"A careful partner and a quiet household make it easy for you to think things over too long.\"",
+   "problem": "The line names the kind of partner the reader will have, and makes the partner the cause.",
+   "fix": "\"From your mid-thirties you meet {el} at home as the energy of Mind, one your chart does better without. You and a partner keep a quiet household, and you think things over there too long. You keep the days moving when you mend or build one thing in the house before you plan the next.\"",
+   "units": [
+    "ENERGY mind · chapter.day.release.coming"
+   ]
+  },
+  {
+   "id": "R2-024",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A1 the line fits its function, POL A",
+   "pages": "L106",
+   "key": "`ENERGY expression · decade.release.late.coming.b`",
+   "quote": "\"through projects and plans that outrun your energy. You talk each one over with a friend before you start\"",
+   "problem": "Projects and plans are Action's ground, and talking it over is the opposite of Expression's carry, which is listening.",
+   "fix": "\"{el} comes to you in that decade as more to say and more to make than your days hold. You ask a friend what they think before you start, then let half of it go and enjoy the rest for longer.\"",
+   "units": [
+    "ENERGY expression · decade.release.late.coming.b"
+   ]
+  },
+  {
+   "id": "R2-025",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "POL A",
+   "pages": "L030, L090, L094",
+   "key": "`ENERGY order · decade.release.coming.b`",
+   "quote": "\"You get through by saying no to the jobs that belong to other people.\"",
+   "problem": "Saying no is Action's carry; Order's is the reader's own pace and time that is theirs.",
+   "fix": "\"Your name goes on more things in that decade as {el} turns a brighter spotlight on you, with people watching how you handle them. You get through by working at your own pace and keeping one day a week that is yours.\"",
+   "units": [
+    "ENERGY order · decade.release.coming.b"
+   ]
+  },
+  {
+   "id": "R2-026",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A2, F A",
+   "pages": "L062, L066, L114",
+   "key": "`ENERGY order · decade.release.late.now`",
+   "quote": "\"Duties land on you this decade because others expect you to take them, and they come with Fire, an Order that works against your chart.\"",
+   "problem": "The opening sentence explains itself twice and reaches the energy only in its last clause.",
+   "fix": "\"This decade you answer to {el}, an Order that works against your chart, in duties others expect you to take. You fill the family calendar while other people decide how fast it turns. You get by on mornings you keep unbooked and one friend who lets you be idle.\"",
+   "units": [
+    "ENERGY order · decade.release.late.now"
+   ]
+  },
+  {
+   "id": "R2-027",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L062, L066",
+   "key": "`ENERGY order · decade.release.late.coming.a`",
+   "quote": "\"You hold Fire in that decade in the form of a role\"",
+   "problem": "Nobody holds an element in the form of a role; the phrase is written, not said.",
+   "fix": "\"In that decade you meet {el} as a role you did not ask for, keeping everyone else's plans in order. You do it in your own time and turn down whatever belongs to someone else.\"",
+   "units": [
+    "ENERGY order · decade.release.late.coming.a"
+   ]
+  },
+  {
+   "id": "R2-028",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L002, L054, L074 and every Order release page",
+   "key": "`ENERGY order · chapter_manual.release` with `chapter.day.release.now`, `chapter.hour.release.now`, `decade.release.now`, `decade.release.lived.a`, `chapter_domain.Career.release`, `year.heavy`",
+   "quote": "\"You answer to more Order this chapter\" · \"You answer to duties at home\" · \"You answer to pressure from several sides\" · \"All year you answer to Fire\" · \"fewer people to answer to\"",
+   "problem": "Order release has one verb, and a page that carries it in a chapter, a decade and a year says \"answer to\" four or five times (L002 five, L054 five, L074 four).",
+   "fix": "Manual line: \"You carry more Order this chapter than your chart can use, set mostly by others. You hold up best when you slow to your own pace and refuse one claim that is not yours.\" Year line first sentence: \"All year you meet {el}, the energy of Order, as more duty than your chart can use.\"",
+   "units": [
+    "ENERGY order · chapter.day.release.now",
+    "ENERGY order · chapter.hour.release.now",
+    "ENERGY order · chapter_domain.Career.release",
+    "ENERGY order · chapter_manual.release",
+    "ENERGY order · decade.release.lived.a",
+    "ENERGY order · decade.release.now",
+    "ENERGY order · year.heavy"
+   ]
+  },
+  {
+   "id": "R2-029",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L010, L034, L046, L082",
+   "key": "`ENERGY action · year.grow` beside `ENERGY expression · year.grow`",
+   "quote": "\"a voice your chart makes good use of\" then \"and your chart makes good use of it\"",
+   "problem": "Two different energies get the same welcome phrase two years apart.",
+   "fix": "\"You spend this year reaching with {el}, the energy of Action, and your chart is glad of the reach. You move practical plans at the speed you set and follow each one up before the week is out.\"",
+   "units": [
+    "ENERGY action · year.grow",
+    "ENERGY expression · year.grow"
+   ]
+  },
+  {
+   "id": "R2-030",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "N3 A, C",
+   "pages": "L014, L018, L030, L034, L046, L074, L082, L086, L094, L106, L114, L118",
+   "key": "`ENERGY order · year.need`, `ENERGY mind · year.need`, `ENERGY mind · year.need.b`, `ENERGY action · year.need`, `ENERGY expression · year.need`",
+   "quote": "\"a frame your chart runs short of\" · \"a support your chart runs short of\" · \"which your chart still runs short of\" · \"a reach your chart runs short of\" · \"an outlet your chart runs short of\"",
+   "problem": "All five need lines close on the lack phrase N3 took out of the grow lines, and a page with a Mind need pair says it twice in two lines; if the owner means need lines to keep it under M8, only the repeat stands.",
+   "fix": "Keep it on the first year only. Second year, Mind: \"This is the second year running that you turn to {el}, the energy of Mind, which your chart still asks for. You build on what you started to understand last year and check your thinking with people who know more.\"",
+   "units": [
+    "ENERGY action · year.need",
+    "ENERGY expression · year.need",
+    "ENERGY mind · year.need",
+    "ENERGY mind · year.need.b",
+    "ENERGY order · year.need"
+   ]
+  },
+  {
+   "id": "R2-031",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L006, L018, L030, L054, L066, L074, L090, L110, L114",
+   "key": "`ENERGY expression · year.heavy`",
+   "quote": "\"You speak more sharply than you mean and keep your words kind by letting the other person finish first.\"",
+   "problem": "One sentence says the reader speaks sharply and keeps their words kind, with no turn between the two.",
+   "fix": "\"Season by season this year you live with {el}, the energy of Expression, and your chart does better with less of it. You hear your words come out sharper than you mean, then keep them kind by letting the other person finish first.\"",
+   "units": [
+    "ENERGY expression · year.heavy"
+   ]
+  },
+  {
+   "id": "R2-032",
+   "group": "G2",
+   "severity": "TWEAK",
+   "criterion": "A2 word order",
+   "pages": "L010, L014, L022, L026, L034, L090, L102, L106",
+   "key": "`TEMPLATED tpl_almanac · land.year.frame.year`",
+   "quote": "\"You are drawn into a shared family plan this year among your older relatives\"",
+   "problem": "\"this year\" splits the plan from the relatives who share it.",
+   "fix": "\"You are drawn this year into a plan your older relatives share, and choose the part you are willing to play in it.\"",
+   "units": [
+    "land.year.frame.year"
+   ]
+  },
+  {
+   "id": "R2-033",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A2, C",
+   "pages": "L042, L046, L058, L070, L086",
+   "key": "`TEMPLATED tpl_almanac · land.year.punish.day`",
+   "quote": "\"You face small irritations at home this year that grind on, and keep your patience by taking time that is yours.\"",
+   "problem": "\"this year\" splits the noun from its clause, and on L042 \"keep your patience\" also closes the `punish.year` landing three years later.",
+   "fix": "\"You face small irritations at home that grind on this year, and hold steady by taking time that is yours.\"",
+   "units": [
+    "land.year.punish.day"
+   ]
+  },
+  {
+   "id": "R2-034",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A1 no claim the chart cannot know",
+   "pages": "L014, L034, L046, L082, L106",
+   "key": "`ENERGY order · year.need.b`",
+   "quote": "\"You grow used to the role you took on last year\"",
+   "problem": "The line states that the reader took on a role, an event the first-year line never asked for.",
+   "fix": "\"{el} stays with you for a second year, the energy of Order that your chart wants. You settle into the duties you accepted and put your name to work done well.\"",
+   "units": [
+    "ENERGY order · year.need.b"
+   ]
+  },
+  {
+   "id": "R2-035",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L070",
+   "key": "`ENERGY body · year.core_even.b` beside `ENERGY expression · chapter.hour.grow.now`",
+   "quote": "\"with no point left to prove\" then \"with no point to prove\"",
+   "problem": "The same close on the chapter line and a year line.",
+   "fix": "\"You spend a second year running with {el}, the energy of Body, and your strength stays level. You keep last year's measure of nerve and use it where you choose, without a contest.\"",
+   "units": [
+    "ENERGY body · year.core_even.b",
+    "ENERGY expression · chapter.hour.grow.now"
+   ]
+  },
+  {
+   "id": "R2-036",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A5, AM3",
+   "pages": "L058",
+   "key": "`ENERGY mind · chapter.hour.release.now`",
+   "quote": "\"People look after you and advise you from every side\" · \"You find a role beyond being cared for\"",
+   "problem": "The line serves readers from 48 and tells them they are looked after and need a role beyond it, which reads as an amount of care and as a slight.",
+   "fix": "\"Since your late forties you have lived with {el}, the energy of Mind, and your chart wants less of it. People advise you from every side, and what you built runs without much from you. You keep your hand in through small jobs you finish, a hem sewn or a gate rehung.\"",
+   "units": [
+    "ENERGY mind · chapter.hour.release.now"
+   ]
+  },
+  {
+   "id": "R2-037",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L006, L026",
+   "key": "`ENERGY body · chapter.month.grow.now`",
+   "quote": "\"you have done well with Wood, your own energy, and so has your chart\"",
+   "problem": "The reader and the chart are said to do well side by side, as if they were two parties.",
+   "fix": "\"Since your late teens you have had {el}, your own energy, at your back, and your chart is glad of it. Friends and peers stand beside you, and each rival makes you stronger rather than smaller. You stand your ground without first checking who agrees.\"",
+   "units": [
+    "ENERGY body · chapter.month.grow.now"
+   ]
+  },
+  {
+   "id": "R2-038",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L046",
+   "key": "`TEMPLATED tpl_almanac · land.year.repeat.month` beside `land.year.repeat.year`",
+   "quote": "\"a grievance or a habit you thought was settled\" then \"a question you thought was done\"",
+   "problem": "Two landings two years apart share their middle clause.",
+   "fix": "\"You find an old project back on your desk this year, a question left half answered, and give it the hours it wants.\"",
+   "units": [
+    "land.year.repeat.month",
+    "land.year.repeat.year"
+   ]
+  },
+  {
+   "id": "R2-039",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "under-16 ruling, owner's call",
+   "pages": "L094, L098, L102, L106",
+   "key": "`ENERGY expression · chapter.day.release.coming`, `ENERGY mind · chapter.day.release.coming`, `ENERGY order · chapter.day.release.coming`",
+   "quote": "\"a partner hears more of your opinions than they asked for\" · \"a partner's expectations and a calendar that rarely clears\"",
+   "problem": "The Love lines are hidden for these readers, but the coming Home Chapter line still gives readers of 11 to 14 a partner as its central fact.",
+   "fix": "The coming line is true to its ages, so this is a ruling, not an error: either leave it, or give readers under 16 the household wording the now lines use. Example for Expression: \"From your mid-thirties you meet {el} at home as the energy of Expression, an energy your chart does better without. Your tongue runs quick, and the people you live with hear more of your opinions than they asked for. You bring the warmth back when you ask a question after dinner and listen to the whole answer.\"",
+   "units": [
+    "ENERGY expression · chapter.day.release.coming",
+    "ENERGY mind · chapter.day.release.coming",
+    "ENERGY order · chapter.day.release.coming"
+   ]
+  },
+  {
+   "id": "R2-040",
+   "group": "G2",
+   "severity": "MINOR",
+   "criterion": "D1, C",
+   "pages": "L026, L062",
+   "key": "`ENERGY body · decade.grow.early.a` beside `ENERGY body · chapter.year.grow.lived`",
+   "quote": "\"Children your age gave you someone to keep up with, in games you had to push your way into.\" then \"in games and teams at school. You found out early that you held your own among other children.\"",
+   "problem": "The chapter and the decade under it tell the same childhood in the same two nouns.",
+   "fix": "\"In these years you met {el}, a strength your chart was glad of, on the playground and in class. You found out early that you kept up without help.\"",
+   "units": [
+    "ENERGY body · chapter.year.grow.lived",
+    "ENERGY body · decade.grow.early.a"
+   ]
+  },
+  {
+   "id": "R3-001",
+   "group": "G3",
+   "severity": "MAJOR",
+   "criterion": "A1 age",
+   "pages": "L091, L095, L099, L103, L107",
+   "key": "`ENERGY * · year.<state>` and `.b` (shared with Your Almanac)",
+   "quote": "\"You face more tasks than days to give them and keep your week in hand with a short list and a plain no.\" (L107, age 10) · \"You earn and spend at your usual rate\" (L095 2028, L103 2030) · \"You speak and spend much as you did last year\" (L095 2027, L103 2029, age 15) · \"You meet claims on your time from above and the side\" (L107 2028, age 12)",
+   "problem": "The year energy lines have no child version, so 16 year lines on these five pages speak to a child in an adult voice, three of them about earning and spending.",
+   "fix": "Rule: a year in which the reader is under 16 reads a child year line (`year.<state>.early`), as the landing already does. Until those are written, hide the year energy line for those years and keep the landing. Count: L091 1 year, L095 2, L099 3, L103 4, L107 6.",
+   "units": [
+    "ENERGY * · year.<state>"
+   ]
+  },
+  {
+   "id": "R3-002",
+   "group": "G3",
+   "severity": "MAJOR",
+   "criterion": "A1 age",
+   "pages": "L091, L095, L099, L103",
+   "key": "`TEMPLATED tpl_almanac · land.year.punish.month`, `land.year.frame.month`, `land.year.harm.month`, `land.year.bind.day`",
+   "quote": "\"You come under closer scrutiny at work this year\" (L091 2028, age 17; L095 2028, age 16) · \"You find a gathering of people and effort around your work this year, then choose which part of it to lead.\" (L095 2029, age 17) · \"a colleague or an arrangement\" (L103 2031, age 17) · \"You draw a partner or the household closer this year\" (L099 2029, age 16)",
+   "problem": "The child landings stop at 15, so a reader who is 13 today reads a partner landing for the year they turn 16, and work landings arrive at 16 and 17.",
+   "fix": "Rule: Month-Gate and Day-Gate landings read the `.early` line until the reader is 18, and no Day-Gate landing names a partner before 18. Count: 6 landings on 4 pages.",
+   "units": [
+    "land.year.bind.day",
+    "land.year.frame.month",
+    "land.year.harm.month",
+    "land.year.punish.month"
+   ]
+  },
+  {
+   "id": "R3-003",
+   "group": "G3",
+   "severity": "MAJOR",
+   "criterion": "A1 age",
+   "pages": "L051, L063, L071, L111, L115, L119 (domain lines); L063, L075 (chips)",
+   "key": "`ENERGY * · chapter_domain.Career.*`, `ENERGY mind · favours.decade.Wealth.grow`, `ENERGY mind · favours.decade.Career.grow`",
+   "quote": "\"finding your footing among people who work at your level\" (L051, age 68) · \"because the depth you build counts for more than reach\" (L111, age 80) · \"In Career, you do your best work when the effort goes into making something rather than beating someone.\" (L115, age 77) · \"A course that pays off later over quick cash now\" (L063, decade 64 to 73) · \"Being shown the ropes over a grander title\" (L075, decade 54 to 63)",
+   "problem": "The domain lines and chips have no late version, so readers of 60 to 80 are told how to build a career.",
+   "fix": "Rule: for a reader of 65 or over, and for a chip on a decade from 55, skip Career when choosing domains, or write `.late` Career lines about the work a person still chooses. Count: 6 pages of 6 with a Late Chapter now and a reader over 59, plus 2 chips.",
+   "units": [
+    "ENERGY * · chapter_domain.Career.*",
+    "ENERGY mind · favours.decade.Career.grow",
+    "ENERGY mind · favours.decade.Wealth.grow"
+   ]
+  },
+  {
+   "id": "R3-004",
+   "group": "G3",
+   "severity": "MAJOR",
+   "criterion": "C, D1",
+   "pages": "L023, L011, L031, L059, L027, L079 (worst cases)",
+   "key": "all release keys of one function on one page",
+   "quote": "L023: \"ask what they want before you object\", \"let a colleague finish and answer in fewer words\", \"share less\", \"use fewer words\", \"ask before you argued\", \"ask them a question before you offer a view\", \"holding back the first reply\", \"letting the other person finish first\", \"listen more than you speak\" · L059: \"a kite, a den or a broken toy\", \"a fence put up or a wall painted\", \"a hem sewn or a gate rehung\", \"a shelf mended or a meal cooked from scratch\", \"a loaf baked or a border weeded\", \"a drawer cleared or a call made\"",
+   "problem": "When a chapter, its decade, a later chapter and two years share a function, the single carry act is said five to ten times on one page, and the Mind family closes each time on the same pair of small jobs.",
+   "fix": "Rule in the resolver: on one page the carry is spelled out in the chapter line and the manual. A decade or year of the same function then reads a variant that names the cost and a second act from the same family, and at most two units a page end on a list of examples. Counts of units with the same act: L023 10, L059 8, L031 7, L011 6, L027 6, L079 5.",
+   "units": []
+  },
+  {
+   "id": "R3-005",
+   "group": "G3",
+   "severity": "MAJOR",
+   "criterion": "A1, Pillar 3",
+   "pages": "21 pages (every page with a landing of these kinds)",
+   "key": "`land.year.clash.year`, `land.year.clash.year.late`, `land.year.frame.year`, `land.year.frame.year.late`, `land.year.frame.month.late`, `land.year.bind.month.late`, `land.year.bind.year.late`, `land.year.clash.month.late`, `land.year.bind.day`",
+   "quote": "See R3-008 to R3-014",
+   "problem": "Nine landing keys still name an event (\"a sudden shift\", \"a shared family plan\", \"a new plan or a new place\") or end on an outcome or on what other people do, where the ruling asks for a pressure and the reader's stance.",
+   "fix": "Rule for the gate: a landing's second clause has the reader as its subject and a verb of stance (choose, weigh, give, keep, take). The first clause names a pull, a push or a strain, never a thing that happens. Rewrites follow.",
+   "units": [
+    "land.year.bind.day",
+    "land.year.bind.month.late",
+    "land.year.bind.year.late",
+    "land.year.clash.month.late",
+    "land.year.clash.year",
+    "land.year.clash.year.late",
+    "land.year.frame.month.late",
+    "land.year.frame.year",
+    "land.year.frame.year.late"
+   ]
+  },
+  {
+   "id": "R3-006",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "C",
+   "pages": "L031, L035",
+   "key": "`TEMPLATED tpl_chapters · ground.matches.release` (L031), `ground.resists.grow` (L035)",
+   "quote": "\"You get no let-up in the strain, because the Water underneath matches the Water over it and pulls the same way.\" then \"You get no let-up in the strain, because the Metal underneath matches the Metal over it and pulls the same way.\"",
+   "problem": "The chapter and its current decade print the same ground line word for word, and the `.b` version is only used for the third occurrence.",
+   "fix": "Resolver: the second occurrence on a page takes `.b`. A third occurrence needs a `.c`, so write one for each of the ten release and grow grounds.",
+   "units": [
+    "ground.matches.release",
+    "ground.resists.grow"
+   ]
+  },
+  {
+   "id": "R3-007",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1",
+   "pages": "L003, L007, L023, L063, L067, L091, L111, L119",
+   "key": "`ENERGY body · year.core_under.b`",
+   "quote": "\"You hold your place among equals and speak for yourself where you held back last year.\"",
+   "problem": "It says the reader held back last year, and the line for last year on the same page says \"You stand your ground in more conversations\".",
+   "fix": "\"For a second year running {el} gives you more of the energy of Body, which your chart wants. You hold your place among equals and speak for yourself in more rooms than last year.\"",
+   "units": [
+    "ENERGY body · year.core_under.b"
+   ]
+  },
+  {
+   "id": "R3-008",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, Pillar 3",
+   "pages": "L023, L027, L031, L035, L039, L087, L091, L095, L099",
+   "key": "`TEMPLATED tpl_almanac · land.year.clash.year`",
+   "quote": "\"You come up against a sudden shift in an old family arrangement this year, and work through it one conversation after another.\"",
+   "problem": "\"A sudden shift\" this year is a dated event, where the other clash lines name a push or a strain.",
+   "fix": "\"You face a strong pull this year to change an old family arrangement, and work through it one conversation after another.\"",
+   "units": [
+    "land.year.clash.year"
+   ]
+  },
+  {
+   "id": "R3-009",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, Pillar 3",
+   "pages": "L059, L067, L115",
+   "key": "`TEMPLATED tpl_almanac · land.year.clash.year.late`",
+   "quote": "\"You meet a shift this year in an old tie to the family you grew up in, a new plan or a new place, and give ground slowly.\"",
+   "problem": "\"A new plan or a new place\" forecasts a move, and the sentence needs two readings.",
+   "fix": "\"You face a pull this year to loosen an old tie to the family you grew up in, and give ground slowly.\"",
+   "units": [
+    "land.year.clash.year.late"
+   ]
+  },
+  {
+   "id": "R3-010",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, M5",
+   "pages": "L003, L023, L099, L115, L119",
+   "key": "`TEMPLATED tpl_almanac · land.year.bind.day`",
+   "quote": "\"You draw a partner or the household closer this year, and the life you share at home takes a firmer shape.\"",
+   "problem": "It names a partner to readers of 16 (L099) and 82 (L115), and the second clause is an outcome with the home as subject.",
+   "fix": "\"You are drawn closer to the people you live with this year, and choose what you build into the days you share.\"",
+   "units": [
+    "land.year.bind.day"
+   ]
+  },
+  {
+   "id": "R3-011",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, Pillar 3",
+   "pages": "L015, L031, L091",
+   "key": "`TEMPLATED tpl_almanac · land.year.frame.year`",
+   "quote": "\"You are drawn into a shared family plan this year among your older relatives, and choose the part you are willing to play in it.\"",
+   "problem": "\"A shared family plan\" is an event the chart cannot know.",
+   "fix": "\"You meet a pull this year to join in with what your older relatives are planning, and choose the part you are willing to play in it.\"",
+   "units": [
+    "land.year.frame.year"
+   ]
+  },
+  {
+   "id": "R3-012",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, Pillar 3",
+   "pages": "L051, L059, L063, L067, L071, L111, L115",
+   "key": "`TEMPLATED tpl_almanac · land.year.frame.year.late`",
+   "quote": "\"You help shape a plan this year that draws your wider family together, with old ties gathering around it.\"",
+   "problem": "It states what happens and how it turns out, with no stance for the reader.",
+   "fix": "\"You are asked into your wider family's plans this year as old ties gather, and choose how much of the shaping to take on.\"",
+   "units": [
+    "land.year.frame.year.late"
+   ]
+  },
+  {
+   "id": "R3-013",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, A4",
+   "pages": "L071, L075, L119",
+   "key": "`TEMPLATED tpl_almanac · land.year.frame.month.late`",
+   "quote": "\"You see friends and younger hands gather this year around work you care about, bringing their effort to what you have built.\"",
+   "problem": "The second half is what other people do, and the reader has no stance.",
+   "fix": "\"You see friends and younger hands gather this year around work you care about, and choose how much of it to hand on.\"",
+   "units": [
+    "land.year.frame.month.late"
+   ]
+  },
+  {
+   "id": "R3-014",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, Pillar 3",
+   "pages": "L055, L063, L075, L119 (bind.month.late); L067, L071 (bind.year.late); L063, L071, L075, L119 (clash.month.late)",
+   "key": "`TEMPLATED tpl_almanac · land.year.bind.month.late`, `land.year.bind.year.late`, `land.year.clash.month.late`",
+   "quote": "\"while the people beside you come to rely on what you give\" · \"and it takes little effort to keep\" · \"and let a settled place go one step at a time\"",
+   "problem": "Each ends on how the year turns out: others come to rely on the reader, the tie is easy to keep, the reader gives up a place.",
+   "fix": "bind.month.late: \"You are drawn more deeply this year into the work you choose, and weigh how much to promise the people beside you.\" · bind.year.late: \"You find an old tie with the family you came from growing warm this year, and give it the small effort it asks.\" · clash.month.late: \"You meet a sharp strain this year on your work or the part you play in the world, and take each choice about it one step at a time.\"",
+   "units": [
+    "land.year.bind.month.late",
+    "land.year.bind.year.late",
+    "land.year.clash.month.late"
+   ]
+  },
+  {
+   "id": "R3-015",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1, Pillar 3",
+   "pages": "L027, L031, L039, L043, L047, L055, L059, L087, L095 (year.grow, .b); L019, L035, L115 (year.need.b)",
+   "key": "`ENERGY order · year.grow`, `year.grow.b`, `year.need.b`",
+   "quote": "\"You take on a role with clear edges, where others know what to bring you.\" · \"give the newer parts of the role your full attention\" · \"You grow used to the role you took on last year and put your name to work done well.\"",
+   "problem": "Three Order year lines state that the reader takes a role, which is an event. At 82 (L115, 2031) \"the role you took on last year\" is also wrong for the age.",
+   "fix": "year.grow: \"All year you keep to {el}, the energy of Order, a firm frame your chart leans on. You work inside clear edges and let others know what to bring you.\" · year.grow.b: \"You have Order from {el} for one more year, and the frame holds. You let last year's duties settle into habit and give the newer ones your full attention.\" · year.need.b: \"{el} stays with you for a second year, the energy of Order that your chart wants. You grow used to the frame you kept to last year and put your name to work done well.\"",
+   "units": [
+    "ENERGY order · year.grow",
+    "ENERGY order · year.grow.b",
+    "ENERGY order · year.need.b"
+   ]
+  },
+  {
+   "id": "R3-016",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1 age",
+   "pages": "L107 (age 10, current chapter); also L099 (coming), L007, L011, L067, L071, L111",
+   "key": "`ENERGY action · chapter_domain.Family.release`",
+   "quote": "\"At home, you count for more by turning up and helping than by sending money.\"",
+   "problem": "A reader of ten is told not to send money home.",
+   "fix": "\"At home, you count for more by turning up and helping with one thing than by promising many.\"",
+   "units": [
+    "ENERGY action · chapter_domain.Family.release"
+   ]
+  },
+  {
+   "id": "R3-017",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1 age",
+   "pages": "L099 (age 13, current decade)",
+   "key": "`ENERGY action · favours.decade.Social.release`",
+   "quote": "\"A walk with a friend over a networking event\"",
+   "problem": "A networking event on a thirteen-year-old's current decade.",
+   "fix": "\"A walk with a friend over a full diary\"",
+   "units": [
+    "ENERGY action · favours.decade.Social.release"
+   ]
+  },
+  {
+   "id": "R3-018",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1 age",
+   "pages": "L107 (decade from age 14)",
+   "key": "`ENERGY body · decade.grow.coming.a`",
+   "quote": "\"You stand by your own judgement at work and at home, and approval matters less to you.\"",
+   "problem": "The decade starts at 14, and the line puts the reader at work.",
+   "fix": "\"Over that decade {el} lends you a sturdier sense of yourself. You stand by your own judgement wherever you are, and approval matters less to you.\"",
+   "units": [
+    "ENERGY body · decade.grow.coming.a"
+   ]
+  },
+  {
+   "id": "R3-019",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "Person first, M9",
+   "pages": "L099",
+   "key": "`ENERGY action · chapter.month.release.coming`",
+   "quote": "\"because Earth brings the energy of Action into a chart that works against it. Each offer wants your time and a share of what you earn.\"",
+   "problem": "The first sentence gives the chart's reasoning, and an under-16 line talks about earnings.",
+   "fix": "\"From your late teens you meet {el}, the energy of Action, as offers on every side, and your chart works against it. Each offer wants your time and your attention. You do best when you say no more often than yes and finish one thing before the next.\"",
+   "units": [
+    "ENERGY action · chapter.month.release.coming"
+   ]
+  },
+  {
+   "id": "R3-020",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "Person first",
+   "pages": "L011",
+   "key": "`ENERGY action · chapter.month.release.now`",
+   "quote": "\"you have had more to chase than you catch because Earth, the energy of Action, works against your chart\"",
+   "problem": "The sentence explains the line by the chart (\"because\"), which the person-first ruling keeps for the Advisor layer.",
+   "fix": "\"Since your late teens you have had more to chase than you catch with {el}, the energy of Action, which works against your chart. Offers and side plans come at you, along with people who want your time. You get through by finishing what you started before you take on the next thing.\"",
+   "units": [
+    "ENERGY action · chapter.month.release.now"
+   ]
+  },
+  {
+   "id": "R3-021",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "Pillar 3",
+   "pages": "L047",
+   "key": "`ENERGY action · chapter.day.grow.coming`",
+   "quote": "\"You and a partner widen your reach together, with more coming in and more to look after.\"",
+   "problem": "\"More coming in\" promises a gain.",
+   "fix": "\"From your mid-thirties you make your home with {el}, the energy of Action, and your chart is glad of it. You and a partner widen your reach together and take on more to look after. You take on the house as a shared project, and the effort shows in every corner of it.\"",
+   "units": [
+    "ENERGY action · chapter.day.grow.coming"
+   ]
+  },
+  {
+   "id": "R3-022",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "Pillar 3",
+   "pages": "L087",
+   "key": "`ENERGY action · decade.grow.now`",
+   "quote": "\"in work that pays and chances you take hold of. You earn at a steady pace\"",
+   "problem": "The line states income, which the chart cannot know and the welcome rule stops short of.",
+   "fix": "\"This decade you live with {el}, the Action your chart thrives on, in practical work and chances you take hold of. You handle money and daily life with a surer hand. Each year you reach a little further and look after what you already hold.\"",
+   "units": [
+    "ENERGY action · decade.grow.now"
+   ]
+  },
+  {
+   "id": "R3-023",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "Pillar 3",
+   "pages": "L035, L047, L095",
+   "key": "`ENERGY action · chapter.hour.grow.coming`",
+   "quote": "\"You pick the few that matter and make them pay off.\"",
+   "problem": "The last sentence ends on the return.",
+   "fix": "\"From your late forties you live with {el}, the energy of Action, and your chart is still glad of it. You keep meeting new chances, and the people after you bring many of them. You pick the few that matter and give them your full effort.\"",
+   "units": [
+    "ENERGY action · chapter.hour.grow.coming"
+   ]
+  },
+  {
+   "id": "R3-024",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1 age",
+   "pages": "L027",
+   "key": "`ENERGY mind · chapter.hour.release.coming`",
+   "quote": "\"The people after you fuss over you more than you need, and the slow days pile up.\"",
+   "problem": "This reads as old age, and the chapter starts at 48.",
+   "fix": "\"From your late forties {el} comes into your life as the energy of Mind, and you meet it against the pull of your chart. The people after you offer more help and advice than you need, and plans wait while you think them over. You stay sharp by baking, planting or repairing one thing before noon each day.\"",
+   "units": [
+    "ENERGY mind · chapter.hour.release.coming"
+   ]
+  },
+  {
+   "id": "R3-025",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L003",
+   "key": "`ENERGY expression · chapter.day.release.now`",
+   "quote": "\"you have kept a house full of appetite and opinion with Earth, the energy of Expression, which your chart cannot use in full. Your restlessness sets the tone at home.\"",
+   "problem": "\"Kept a house full of appetite and opinion with Earth\" needs two readings, and the middle sentence has no act.",
+   "fix": "\"Since your mid-thirties you have lived at home with {el}, the energy of Expression, which your chart cannot use in full. You bring appetite and opinion to every room, and your restlessness sets the tone. You settle it by asking about someone else's day first and are learning to wait for the answer.\"",
+   "units": [
+    "ENERGY expression · chapter.day.release.now"
+   ]
+  },
+  {
+   "id": "R3-026",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "D2",
+   "pages": "L019, L043, L047",
+   "key": "`ENERGY body · decade.release.coming.a`",
+   "quote": "\"You loosen it by letting the other person finish before you decide the matter.\"",
+   "problem": "Letting the other person finish is Expression's carry (\"letting the other person finish first\" in the Expression year), so Body borrows another function's act.",
+   "fix": "\"You get more {el} in that decade than your chart needs, a grip that holds harder than the moment asks. You loosen it by giving way on the first small point before you decide the matter.\"",
+   "units": [
+    "ENERGY body · decade.release.coming.a"
+   ]
+  },
+  {
+   "id": "R3-027",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "N3, C",
+   "pages": "L007, L075",
+   "key": "`ENERGY mind · year.need.b`",
+   "quote": "\"This is the second year running that you draw on Fire, the energy of Mind, which your chart still runs short of.\"",
+   "problem": "\"Still runs short of\" repeats last year's phrase and tells the reader the first year did not help. An element also follows \"on\".",
+   "fix": "\"This is the second year running that you take in {el}, the energy of Mind, a support your chart wants. You build on what you started to understand last year and check your thinking with people who know more.\"",
+   "units": [
+    "ENERGY mind · year.need.b"
+   ]
+  },
+  {
+   "id": "R3-028",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L003, L007, L011, L023, L051, L067, L071, L079, L099, L111, L119",
+   "key": "`ENERGY expression · year.heavy`",
+   "quote": "\"You speak more sharply than you mean and keep your words kind by letting the other person finish first.\"",
+   "problem": "One sentence says the reader speaks sharply and keeps their words kind, joined by \"and\", so it reads as a contradiction.",
+   "fix": "\"Season by season this year you live with {el}, the energy of Expression, and your chart does better with less of it. You catch yourself speaking more sharply than you mean, then let the other person finish before you answer.\"",
+   "units": [
+    "ENERGY expression · year.heavy"
+   ]
+  },
+  {
+   "id": "R3-029",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A2",
+   "pages": "L003, L015, L019, L027, L039, L043, L103",
+   "key": "`TEMPLATED tpl_almanac · land.year.harm.month`",
+   "quote": "\"You find something at work souring quietly this year, a colleague or an arrangement, and work around it in your own time.\"",
+   "problem": "A colleague does not sour, and \"work\" is used twice in two senses.",
+   "fix": "\"You find something at work souring quietly this year, a friendship or an arrangement, and give it room in your own time.\"",
+   "units": [
+    "land.year.harm.month"
+   ]
+  },
+  {
+   "id": "R3-030",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1 age",
+   "pages": "L047 (age 20, current chapter); coming on L103",
+   "key": "`ENERGY order · chapter_domain.Family.grow`",
+   "quote": "\"what you decide becomes the way the household runs\"",
+   "problem": "It overclaims for a reader of 20, and it reads as a result.",
+   "fix": "\"At home, you favour set routines over loose ones, and you keep to the ones you agree with the people you live with.\"",
+   "units": [
+    "ENERGY order · chapter_domain.Family.grow"
+   ]
+  },
+  {
+   "id": "R3-031",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "A1 age",
+   "pages": "L091 (age 15)",
+   "key": "`ENERGY body · chapter.year.grow.now`",
+   "quote": "\"Children your age pull you into their games, where you learn to hold your own.\"",
+   "problem": "The under-16 line serves readers of 10 to 15, and \"children\" and \"games\" are too young for 14 and 15.",
+   "fix": "\"Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. People your age pull you into what they are doing, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend.\"",
+   "units": [
+    "ENERGY body · chapter.year.grow.now"
+   ]
+  },
+  {
+   "id": "R3-032",
+   "group": "G3",
+   "severity": "MINOR",
+   "criterion": "D4, A1 age",
+   "pages": "L107 (2030, age 14)",
+   "key": "`TEMPLATED tpl_almanac · land.year.harm.day.early`",
+   "quote": "\"You sense a small hurt at home going unspoken this year, and name the trouble before it grows.\"",
+   "problem": "It puts the repair of a household hurt on a child.",
+   "fix": "\"You sense a small hurt at home going unspoken this year, and tell someone you trust about it.\"",
+   "units": [
+    "land.year.harm.day.early"
+   ]
+  },
+  {
+   "id": "R3-033",
+   "group": "G3",
+   "severity": "TWEAK",
+   "criterion": "D2, C",
+   "pages": "L047 (also L015, L039, L103 without the clash)",
+   "key": "`ENERGY expression · decade.grow.late.coming.b`",
+   "quote": "\"You say yes to the invitation and come home with a story to tell.\"",
+   "problem": "On L047 it repeats the Action Social line \"saying yes to the invitation\" word for word.",
+   "fix": "\"{el} gives you an appetite in that decade for new tastes, new places and an evening out for no reason. You go when you are asked and come home with a story to tell.\"",
+   "units": [
+    "ENERGY expression · decade.grow.late.coming.b"
+   ]
+  },
+  {
+   "id": "R3-034",
+   "group": "G3",
+   "severity": "TWEAK",
+   "criterion": "Law: element after \"on\"",
+   "pages": "L003, L119",
+   "key": "`ENERGY body · chapter.month.grow.lived`",
+   "quote": "\"you leaned on Fire\"",
+   "problem": "An element name follows \"on\", which the ruling forbids when read literally.",
+   "fix": "\"From your late teens to your mid-thirties you had {el} at your back, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself.\"",
+   "units": [
+    "ENERGY body · chapter.month.grow.lived"
+   ]
+  },
+  {
+   "id": "R3-035",
+   "group": "G3",
+   "severity": "TWEAK",
+   "criterion": "Law: element after \"on\"",
+   "pages": "L067",
+   "key": "`ENERGY body · chapter.day.grow.lived`",
+   "quote": "\"you drew on Fire\"",
+   "problem": "An element name follows \"on\".",
+   "fix": "\"From your mid-thirties to your late forties you drew strength from {el}, your own energy, and your chart was the better for it. You stood as an equal at home and said your piece before a household decision was made. You learned to lean on yourself first and on others by choice.\"",
+   "units": [
+    "ENERGY body · chapter.day.grow.lived"
+   ]
+  },
+  {
+   "id": "R3-036",
+   "group": "G3",
+   "severity": "TWEAK",
+   "criterion": "Law: element after \"on\"",
+   "pages": "L039, L063, L087, L091, L107, L111, L119",
+   "key": "`ENERGY mind · year.grow.b`",
+   "quote": "\"you lean on Metal\"",
+   "problem": "An element name follows \"on\".",
+   "fix": "\"For a second year running you have {el} to steady you, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves.\"",
+   "units": [
+    "ENERGY mind · year.grow.b"
+   ]
+  },
+  {
+   "id": "R3-037",
+   "group": "G3",
+   "severity": "TWEAK",
+   "criterion": "A2",
+   "pages": "L107",
+   "key": "`ENERGY mind · chapter.month.grow.coming`",
+   "quote": "\"Metal, the energy of Mind, comes to meet you with a chart that opens its doors to it\"",
+   "problem": "\"With a chart\" attaches to the element, so it reads as if Metal brings the chart.",
+   "fix": "\"From your late teens {el}, the energy of Mind, comes to meet you, and your chart opens its doors to it. People who know more than you take an interest, and what you study turns into something you use. You find the people worth learning from, and they find you too.\"",
+   "units": [
+    "ENERGY mind · chapter.month.grow.coming"
+   ]
+  },
+  {
+   "id": "R3-038",
+   "group": "G3",
+   "severity": "TWEAK",
+   "criterion": "C",
+   "pages": "L027, L031 (body); L071, L075 (order)",
+   "key": "`ENERGY body · chapter.month.release.now` and `ENERGY order · chapter.day.release.lived`",
+   "quote": "\"more drive than it needs. Work asks you to prove yourself, and you push harder than any job needs.\" · \"You met duties at home, standards set by others ... put down duties that belonged to others.\"",
+   "problem": "A content word repeats in neighbouring sentences (\"needs\" twice; \"duties\" and \"others\" twice each).",
+   "fix": "Body: \"Since your late teens you have worked with {el}, your own energy, which gives your chart more drive than it needs. Work asks you to prove yourself, and you push harder than any job asks. You learn where that strength is worth spending each time you let a colleague lead and back them properly.\" · Order: \"Between your mid-thirties and your late forties you ran a home with {el}, the energy of Order, though it worked against your chart. You met duties at home, standards set by others and a household that expected you on time. You learned to work at your own speed and to put down the tasks that belonged to someone else.\"",
+   "units": [
+    "ENERGY body · chapter.month.release.now",
+    "ENERGY order · chapter.day.release.lived"
+   ]
+  },
+  {
+   "id": "R4-001",
+   "group": "G4",
+   "severity": "MAJOR",
+   "criterion": "A1 (age), ruling \"Readers under 16\"",
+   "pages": "L092, L096, L100, L104",
+   "key": "`[TEMPLATED tpl_almanac · land.year.bind.day]`, also `land.year.harm.month`, `land.year.frame.month`, `land.year.frame.day`, `land.year.harm.hour`, `land.year.clash.year`, `land.year.clash.day`",
+   "quote": "\"You draw a partner or the household closer this year, and the life you share at home takes a firmer shape.\" · \"You find something at work souring quietly this year, a colleague or an arrangement\" · \"You find a gathering of people and effort around your work this year, then choose which part of it to lead.\"",
+   "problem": "The child version of a landing is chosen by the reader's age in that year, not the reader's age today, so a reader of 12 (L104, 2030), 13 (L100, 2030) and 15 (L092, 2027) reads about drawing a partner closer, and readers of 12 to 15 read about a colleague, leading at work and \"someone you have helped along\" for the years they turn 16 and over. 13 adult landings on 4 of my 5 under-16 pages; L108 is clean only because all six of its years fall before 16.",
+   "fix": "Rule: when the reader is under 16 today, all six years read the `.early` landing (every bond and gate has one or can take one; `bind.day.early` already exists and is right). Until the resolver changes, R4-009 at least takes the fact about a partner out of the adult line.",
+   "units": [
+    "land.year.bind.day",
+    "land.year.clash.day",
+    "land.year.clash.year",
+    "land.year.frame.day",
+    "land.year.frame.month",
+    "land.year.harm.hour",
+    "land.year.harm.month"
+   ]
+  },
+  {
+   "id": "R4-002",
+   "group": "G4",
+   "severity": "MAJOR",
+   "criterion": "A1 (age), A5",
+   "pages": "L092, L096, L100, L104, L108",
+   "key": "`[ENERGY order · year.heavy]`, `[ENERGY body · year.core_over]`, `[ENERGY body · year.core_over.b]`, `[ENERGY action · year.need]`, `[ENERGY action · year.heavy]`, `[ENERGY expression · year.heavy.b]` and the other year lines",
+   "quote": "\"You meet claims on your time from above and the side, then set your own pace for an evening\" (age 12) · \"You meet each exchange as a contest of wills, then keep it small by letting minor points go and giving others the floor.\" (age 10) · \"You put your effort into offers and practical plans, and each one asks you to follow it up the same week.\" (age 14) · \"You weigh your words against the goodwill they cost\" (age 13)",
+   "problem": "The ruling gives a reader under 16 child lines for the current decade and for the landings, but the six year energy lines above them have one version for every age, written in workplace words; all 30 year lines on the five child pages are adult lines, and they sit directly beside child landings about homework.",
+   "fix": "Rule: either write an `.early` pair for each year state, with school, home and friends as the ground, or hold the shared year lines to words a reader of 10 meets (no \"claims on your time\", \"exchange\", \"offers\", \"goodwill\", \"giving others the floor\"). Example, `body · year.core_over.early`: \"Through the year you live with {el}, your own energy, and it is more than your chart needs. You want to win each game and each argument, then find it goes better when you let someone else choose first.\"",
+   "units": [
+    "ENERGY action · year.heavy",
+    "ENERGY action · year.need",
+    "ENERGY body · year.core_over",
+    "ENERGY body · year.core_over.b",
+    "ENERGY expression · year.heavy.b",
+    "ENERGY order · year.heavy"
+   ]
+  },
+  {
+   "id": "R4-003",
+   "group": "G4",
+   "severity": "MAJOR",
+   "criterion": "C, D6",
+   "pages": "all 30",
+   "key": "`[TEMPLATED tpl_almanac · land.year.*]` and `[ENERGY * · year.*]`",
+   "quote": "\"You find something at work souring quietly this year, … and work around it in your own time.\" · \"You face small irritations at home this year that grind on, and keep your patience by taking time that is yours.\" · \"You sense a quiet coolness … this year, and keep each visit short and kind.\"",
+   "problem": "145 of 156 landings are one sentence shape, \"You [meet] … this year, and [stance]\", and 403 of the 516 sentences in the year blocks (78%) open on \"You\"; a page shows up to six of these landings and twelve year sentences in a row, so the last screen of every page reads as a list from one mould.",
+   "fix": "Rule: no more than half of a page's landings close on \", and [verb]\". The shapes already exist in the set and work: \"…, then choose which part of it to lead\" (`frame.month`), a time opener (\"This year you …\"), the stance first (\"You give every choice about home time to settle this year, under a strong push to change how you live there.\"). Give each bond's `.b` text a different shape from its `.a`, and let the resolver alternate shapes down the page, not only avoid a repeated key. The year energy lines want two or three time-phrase openers per six (\"Season by season this year you …\" is the model; only 1 in 5 year sentences has one).",
+   "units": [
+    "land.year.*"
+   ]
+  },
+  {
+   "id": "R4-004",
+   "group": "G4",
+   "severity": "MAJOR",
+   "criterion": "A2, ruling \"Repetition\" (a decade to come opens \"In that decade\")",
+   "pages": "L004, L008, L012, L016, L020, L024, L028, L032, L036, L040, L044, L048, L056, L060, L064, L072, L076, L080, L084, L088, L092, L096, L100, L104, L108",
+   "key": "25 of the 33 coming-decade keys on my pages, worst: `[ENERGY expression · decade.release.coming.a]`, `[ENERGY body · decade.release.late.coming.a]`, `[ENERGY order · decade.release.late.coming.a]`, `[ENERGY mind · decade.grow.late.coming.a]`, `[ENERGY expression · decade.grow.late.coming.a]`, `[ENERGY expression · decade.grow.coming.a]`",
+   "quote": "\"Water gives you a voice in that decade that runs faster than your patience.\" · \"Wood leaves you with the urge in that decade to carry every load and win every point.\" · \"You hold Fire in that decade in the form of a role\" · \"You find Earth in that decade in unhurried time for learning\" · \"Later, in that decade, you meet Metal in the pleasure of\" · \"You find an outlet in Earth in that decade, one your chart takes to.\"",
+   "problem": "\"in that decade\" was dropped into the middle of the clause in 25 of 33 coming lines; it splits a noun from its clause (\"a voice in that decade that runs\"), stacks two \"in\" phrases, or reads as \"the decade that runs faster\". Only one key (`order · decade.release.coming.a`) opens \"In that decade\" as ruled, and 7 more open on another time phrase.",
+   "fix": "Rule: the time phrase leads the sentence, from a set of four so that a page with four or five coming decades does not open them alike: \"In that decade\", \"Over that decade\", \"Through that decade\", \"That decade's {el}\". Examples: \"In that decade {el} gives you a voice that runs faster than your patience.\" · \"Through that decade {el} leaves you with the urge to carry every load and win every point.\" · \"Over that decade you hold {el} in the form of a role, keeping everyone else's plans in order.\"",
+   "units": [
+    "ENERGY body · decade.release.late.coming.a",
+    "ENERGY expression · decade.grow.coming.a",
+    "ENERGY expression · decade.grow.late.coming.a",
+    "ENERGY expression · decade.release.coming.a",
+    "ENERGY mind · decade.grow.late.coming.a",
+    "ENERGY order · decade.release.late.coming.a"
+   ]
+  },
+  {
+   "id": "R4-005",
+   "group": "G4",
+   "severity": "MAJOR",
+   "criterion": "A3, D1, C",
+   "pages": "L016, L032, L040, L048, L068, L080, L088, L104 (and in a lighter form L012, L092, L100)",
+   "key": "the chapter line, `chapter_domain.*`, `chapter_manual.*`, `decade.*.now` and `favours.decade.*` of one function, for example `[ENERGY expression · chapter.day.release.now]`, `[ENERGY expression · chapter_domain.Love.release]`, `[ENERGY expression · chapter_domain.Career.release]`, `[ENERGY expression · chapter_domain.Family.release]`, `[ENERGY expression · chapter_manual.release]`, `[ENERGY expression · decade.release.now]`, `[ENERGY expression · decade.release.coming.a]` on L088",
+   "quote": "L088: \"asking about someone else's day first\" · \"hearing a partner out\" · \"let a colleague finish and answer in fewer words\" · \"holding back the first reply\" · \"use fewer words\" · \"saying a thing once and letting it rest\" · \"hearing the other person out and sending the shorter reply\". L104: \"until one plan is finished\" · \"doing one thing slowly and well\" · \"finish one thing and say a plain no to the next\" · \"pick one, finish it and tell the next one to wait\" · \"One decision at a time\". L040: \"a rough first version\" · \"one real attempt\" · \"once you make a decision\" · \"settle one question and make one plain thing\"",
+   "problem": "Each function now owns one act, so every line of that function on a page prescribes the same act; inside one chapter block the reader is told it four or five times, and seven times where the current decade has the chapter's function and direction (L088, L104, L068).",
+   "fix": "Rule, two parts. (a) Inside a release function the domain lines keep the function's carry family but each names what the energy costs in that domain, and only the manual states the act (the chapter line shows it once as a scene). (b) When the current decade has the same function and direction as the current chapter, the decade reads a second-angle text that does not restate the carry (a `.same` variant, 10 units), and its favours are still shown.",
+   "units": [
+    "ENERGY expression · chapter.day.release.now",
+    "ENERGY expression · chapter_domain.Career.release",
+    "ENERGY expression · chapter_domain.Family.release",
+    "ENERGY expression · chapter_domain.Love.release",
+    "ENERGY expression · chapter_manual.release",
+    "ENERGY expression · decade.release.coming.a",
+    "ENERGY expression · decade.release.now",
+    "decade.*.now",
+    "favours.decade.*"
+   ]
+  },
+  {
+   "id": "R4-006",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "A1 (age)",
+   "pages": "L092 (15), L100 (13), L104 (12), L048 (18); also L004, L032, L060, L084, L096",
+   "key": "`[ENERGY action · chapter_domain.Family.release]`",
+   "quote": "\"At home, you count for more by turning up and helping than by sending money.\"",
+   "problem": "On the current chapter of readers of 12, 13 and 15, and of a reader of 18, the line assumes an adult who sends money home.",
+   "fix": "\"At home, you count for more by turning up and helping than by anything you pay for or arrange.\"",
+   "units": [
+    "ENERGY action · chapter_domain.Family.release"
+   ]
+  },
+  {
+   "id": "R4-007",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "A2, A1 (age)",
+   "pages": "L100 (13, current chapter); L016, L032, L048, L096, L104",
+   "key": "`[ENERGY action · chapter_domain.Social.release]`",
+   "quote": "\"and the ones you hold on to leave your money out of it\"",
+   "problem": "The close needs a second read and implies that the reader's other friends are after their money; on L100 it is said to a reader of 13.",
+   "fix": "\"With friends, you keep a few close people rather than a wide circle, the ones who ask for your company and not for a favour.\"",
+   "units": [
+    "ENERGY action · chapter_domain.Social.release"
+   ]
+  },
+  {
+   "id": "R4-008",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "ruling \"Working with it\" (names the energy)",
+   "pages": "L088",
+   "key": "`[ENERGY expression · chapter_manual.release]`",
+   "quote": "\"You find your tongue and your appetite looser this chapter than your chart can use.\"",
+   "problem": "The other manual lines name their energy (\"more Action\", \"more Mind\", \"more Order\", \"Expression easy to reach\"); this one does not, so the WORKING WITH IT line on an Expression page never says Expression.",
+   "fix": "\"You have more Expression this chapter than your chart can use, in a looser tongue and a bigger appetite. You keep your standing when you use fewer words, since each one lands harder.\"",
+   "units": [
+    "ENERGY expression · chapter_manual.release"
+   ]
+  },
+  {
+   "id": "R4-009",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "AM1, N1 (never how it ends), ruling \"No forecasts\"",
+   "pages": "L008, L044, L052, L056, L092, L100, L104",
+   "key": "`[TEMPLATED tpl_almanac · land.year.bind.day]`",
+   "quote": "\"and the life you share at home takes a firmer shape\"",
+   "problem": "The second clause is a result with \"the life\" as its subject, where every other landing closes on the reader's stance.",
+   "fix": "\"You draw a partner or the household closer this year, and decide what more of your life to share at home.\"",
+   "units": [
+    "land.year.bind.day"
+   ]
+  },
+  {
+   "id": "R4-010",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "prediction law (no dated event), ruling \"No forecasts\"",
+   "pages": "L020, L024, L032, L036, L048, L092, L096, L100",
+   "key": "`[TEMPLATED tpl_almanac · land.year.clash.year]`",
+   "quote": "\"You come up against a sudden shift in an old family arrangement this year\"",
+   "problem": "\"A sudden shift … this year\" states an event that will happen, where the Day Gate clash beside it names a pressure (\"a strong push to change\").",
+   "fix": "\"You come up against strong pressure this year to change an old family arrangement, and work through it one conversation after another.\"",
+   "units": [
+    "land.year.clash.year"
+   ]
+  },
+  {
+   "id": "R4-011",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "AM1, N1",
+   "pages": "L064, L068, L072, L116",
+   "key": "`[TEMPLATED tpl_almanac · land.year.clash.month.late]`",
+   "quote": "\"You meet a sharp change in your work or the part you play in the world this year, and let a settled place go one step at a time.\"",
+   "problem": "It states a change as fact and its stance presumes the ending, that the reader gives the place up.",
+   "fix": "\"You meet strong pressure this year to change your work or the part you play in the world, and decide one step at a time what to keep.\"",
+   "units": [
+    "land.year.clash.month.late"
+   ]
+  },
+  {
+   "id": "R4-012",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "AM1, last clause on the reader",
+   "pages": "L068",
+   "key": "`[TEMPLATED tpl_almanac · land.year.bind.year.late]`",
+   "quote": "\"and it takes little effort to keep\"",
+   "problem": "The close is an outcome with \"it\" as subject and gives the reader no stance.",
+   "fix": "\"You find an old tie with the family you came from growing warm this year, and give it a little regular time.\"",
+   "units": [
+    "land.year.bind.year.late"
+   ]
+  },
+  {
+   "id": "R4-013",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "AM1, ruling \"No forecasts\" (pressure and stance)",
+   "pages": "L064, L112 · L068, L072",
+   "key": "`[TEMPLATED tpl_almanac · land.year.frame.year.late]` · `[TEMPLATED tpl_almanac · land.year.frame.month.late]`",
+   "quote": "\"with old ties gathering around it\" · \"bringing their effort to what you have built\"",
+   "problem": "Both late frame landings end on what other people do and leave out the reader's stance. (Their shape is a welcome break from the \", and\" frame; keep the shape, add the stance.)",
+   "fix": "\"You help shape a plan this year that draws your wider family together, choosing the one part of it you will carry.\" · \"You see friends and younger hands gather this year around work you care about, then tell them where their effort is wanted.\"",
+   "units": [
+    "land.year.frame.month.late",
+    "land.year.frame.year.late"
+   ]
+  },
+  {
+   "id": "R4-014",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "A1 (a line must not contradict itself)",
+   "pages": "L032, L048, L060, L072, L076, L084, L092, L096, L100",
+   "key": "`[ENERGY expression · year.heavy]`",
+   "quote": "\"You speak more sharply than you mean and keep your words kind by letting the other person finish first.\"",
+   "problem": "One sentence says the reader speaks sharply and keeps their words kind, as two facts side by side.",
+   "fix": "\"Season by season this year you live with {el}, the energy of Expression, and your chart does better with less of it. You hear your words come out sharper than you mean, then let the other person finish before you answer.\"",
+   "units": [
+    "ENERGY expression · year.heavy"
+   ]
+  },
+  {
+   "id": "R4-015",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "ruling \"No forecasts\" (a welcome line stops before the return)",
+   "pages": "L008, L024",
+   "key": "`[ENERGY expression · year.need.b]`",
+   "quote": "\"You reach people who missed last year's work the first time, while your voice grows steadier with use.\"",
+   "problem": "The line ends on the gain.",
+   "fix": "\"{el} stays with you into a second year as the energy of Expression, an outlet your chart wants. You take last year's work to people who missed it and say the next thing aloud.\"",
+   "units": [
+    "ENERGY expression · year.need.b"
+   ]
+  },
+  {
+   "id": "R4-016",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "A1 (a lived line fits its ages)",
+   "pages": "L056 (ages 29 to 38), L068 (ages 39 to 48); fits on L008, L024",
+   "key": "`[ENERGY action · decade.grow.lived.a]`",
+   "quote": "\"You met Earth in these years through a job that paid for effort. You learned to handle money, and it stayed handled.\"",
+   "problem": "It reads as a first job and first wage, and it serves decades that began at 29 and 39.",
+   "fix": "\"You met {el} in those years through work that paid for effort. You handled money with care, and it stayed handled.\"",
+   "units": [
+    "ENERGY action · decade.grow.lived.a"
+   ]
+  },
+  {
+   "id": "R4-017",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "A2 (tense and deixis)",
+   "pages": "24 of 30 pages",
+   "key": "26 lived decade keys, for example `[ENERGY mind · decade.grow.lived.a]`, `[ENERGY order · decade.release.lived.a]`, `[ENERGY action · decade.grow.early.a]`, `[ENERGY mind · decade.release.late.lived.b]`",
+   "quote": "\"Metal came to you in these years through study\" (ages 18 to 27, reader 68) · \"In these years you met Earth in chores and errands\" (ages 6 to 15, reader 80)",
+   "problem": "26 lived decade keys say \"these years\" for years the reader left decades ago, while the lived chapter lines, the lived UNDERNEATH lines and the other lived decade keys on the same pages say \"those years\".",
+   "fix": "In the 26 lived keys, \"these years\" becomes \"those years\", with no other change. Example: \"{el} came to you in those years through study, a course or a training that fitted. You picked up a way of thinking that you still use.\"",
+   "units": [
+    "ENERGY action · decade.grow.early.a",
+    "ENERGY mind · decade.grow.lived.a",
+    "ENERGY mind · decade.release.late.lived.b",
+    "ENERGY order · decade.release.lived.a"
+   ]
+  },
+  {
+   "id": "R4-018",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "A5 (reader harm), Pillar 3 guardrail",
+   "pages": "L096 (girl of 14), L108 (girl of 10); adult pages L052, L060, L088 are fine",
+   "key": "`[ENERGY expression · favours.decade.Health.release]`, `[ENERGY order · favours.decade.Health.grow]`",
+   "quote": "\"Plain meals over rich food\" · \"A set training plan over exercise when you like\"",
+   "problem": "A food-restriction chip is the only favour shown to a girl of 14, and a training-plan chip the only favour shown to a girl of 10; I file it because of the reader, not the wording.",
+   "fix": "Hide the Health chip under 16, as Career, Wealth and Love are hidden; or give the two keys child pairs: \"Eating at the table over eating on the run\" · \"A set time for sport over sport when you like\".",
+   "units": [
+    "ENERGY expression · favours.decade.Health.release",
+    "ENERGY order · favours.decade.Health.grow"
+   ]
+  },
+  {
+   "id": "R4-019",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "M5 (roles fit the reader's age)",
+   "pages": "L112 (80), L116 (74) · L052 (decade 68 to 77), L120 (decade 69 to 78)",
+   "key": "`[ENERGY body · chapter_domain.Career.release]` · `[ENERGY expression · favours.decade.Career.release]`, `[ENERGY mind · favours.decade.Career.release]`",
+   "quote": "\"In Career, you do your best work when the effort goes into making something rather than beating someone.\"",
+   "problem": "A Career line or chip is one of three shown on the current chapter or decade of readers of 68 to 80.",
+   "fix": "Resolver: from 70 the current chapter and decade skip Career when another domain is free (each of these pages has one). If Career must show, a `.late` text: \"In Career, you do your best with the work you still choose when the effort goes into making something rather than beating someone.\"",
+   "units": [
+    "ENERGY body · chapter_domain.Career.release",
+    "ENERGY expression · favours.decade.Career.release",
+    "ENERGY mind · favours.decade.Career.release"
+   ]
+  },
+  {
+   "id": "R4-020",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "A1 (no line contradicts another)",
+   "pages": "L020",
+   "key": "`[ENERGY mind · chapter_manual.grow]` against `[ENERGY mind · year.need]`",
+   "quote": "\"You have Mind in good supply this chapter\" · \"a support your chart runs short of\"",
+   "problem": "On one page the reader has Mind \"in good supply\" and, four screens on, runs \"short of\" it.",
+   "fix": "\"You have Mind to draw from this chapter, the learning, help and rest your chart thrives on. You get the most from it when you study slowly and stay close to the people who back you.\"",
+   "units": [
+    "ENERGY mind · chapter_manual.grow",
+    "ENERGY mind · year.need"
+   ]
+  },
+  {
+   "id": "R4-021",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "M9, A5 (register for 13 to 15)",
+   "pages": "L092 (15)",
+   "key": "`[ENERGY mind · decade.grow.early.now]`",
+   "quote": "\"grown-ups who explain things\" · \"read past your bedtime\"",
+   "problem": "The line serves a decade of ages 14 to 23 and a reader of 15 in words pitched at a child of 8.",
+   "fix": "\"This decade {el} gives you Mind your chart soaks up, in books, patient teachers and adults who explain things. You ask why until you understand and read on after lights out. You take help when it is offered and thank the person who gave it.\"",
+   "units": [
+    "ENERGY mind · decade.grow.early.now"
+   ]
+  },
+  {
+   "id": "R4-022",
+   "group": "G4",
+   "severity": "MINOR",
+   "criterion": "M9, A5 (register for 13 to 15)",
+   "pages": "L096 (14)",
+   "key": "`[ENERGY expression · decade.release.early.now]`",
+   "quote": "\"a taste for every treat at once\"",
+   "problem": "Same: the reader is 14 and the decade runs to 18.",
+   "fix": "\"This decade {el} hands you more Expression than your chart wants, a quick tongue and a wish to try everything at once. You answer back in class before you have thought it through. You get on better when you ask a friend what they think and wait for the whole answer.\"",
+   "units": [
+    "ENERGY expression · decade.release.early.now"
+   ]
+  },
+  {
+   "id": "R4-023",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "ruling \"Element names\" (never after \"on\")",
+   "pages": "L004, L016, L044, L052, L064",
+   "key": "`[ENERGY mind · year.grow.b]`",
+   "quote": "\"you lean on Earth\"",
+   "problem": "The element follows \"on\", and \"lean on Earth\" reads as the planet.",
+   "fix": "\"For a second year running you turn to {el}, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves.\"",
+   "units": [
+    "ENERGY mind · year.grow.b"
+   ]
+  },
+  {
+   "id": "R4-024",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "ruling \"Element names\"",
+   "pages": "L020, L060, L084, L088, L100, L104",
+   "key": "`[ENERGY mind · year.need.b]`",
+   "quote": "\"you draw on Metal\"",
+   "problem": "The element follows \"on\".",
+   "fix": "\"This is the second year running that you reach for {el}, the energy of Mind, which your chart still runs short of. You build on what you started to understand last year and check your thinking with people who know more.\"",
+   "units": [
+    "ENERGY mind · year.need.b"
+   ]
+  },
+  {
+   "id": "R4-025",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "ruling \"Element names\"",
+   "pages": "L052, L076",
+   "key": "`[ENERGY body · chapter.month.grow.lived]`",
+   "quote": "\"you leaned on Water\"",
+   "problem": "The element follows \"on\".",
+   "fix": "\"From your late teens to your mid-thirties you carried {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself.\"",
+   "units": [
+    "ENERGY body · chapter.month.grow.lived"
+   ]
+  },
+  {
+   "id": "R4-026",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "A2 (idiom)",
+   "pages": "L004, L016, L020, L032, L044, L052, L064, L088, L104",
+   "key": "`[ENERGY order · year.heavy]`",
+   "quote": "\"from above and the side\"",
+   "problem": "Broken parallel.",
+   "fix": "\"All year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and from the side, then set your own pace for an evening or talk with someone close.\"",
+   "units": [
+    "ENERGY order · year.heavy"
+   ]
+  },
+  {
+   "id": "R4-027",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "A2 (grammar)",
+   "pages": "L020, L048, L088",
+   "key": "`[ENERGY expression · chapter_domain.Career.release]`",
+   "quote": "\"and most for the work you hand in quietly\"",
+   "problem": "The close has no parallel to attach to and is read twice.",
+   "fix": "\"In Career, you earn more trust when you let a colleague finish and answer in fewer words, and most of all for the work you hand in quietly.\"",
+   "units": [
+    "ENERGY expression · chapter_domain.Career.release"
+   ]
+  },
+  {
+   "id": "R4-028",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "C (word clash with its own chip)",
+   "pages": "L096, L100, L104",
+   "key": "`[ENERGY action · chapter_domain.Growth.release]`",
+   "quote": "\"In Growth, you grow by\"",
+   "problem": "\"Growth, you grow\".",
+   "fix": "\"In Growth, you gain most by staying with what you already have, doing one thing slowly and well instead of starting fresh each season.\"",
+   "units": [
+    "ENERGY action · chapter_domain.Growth.release"
+   ]
+  },
+  {
+   "id": "R4-029",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "C (word clash)",
+   "pages": "L044",
+   "key": "`[ENERGY mind · chapter_domain.Wealth.grow]`",
+   "quote": "\"by learning slowly … and you learn where your money goes\"",
+   "problem": "\"learn\" twice in one sentence.",
+   "fix": "\"In Wealth, you build up more by learning slowly than by chasing quick gains, and you find out where your money goes before you move it.\"",
+   "units": [
+    "ENERGY mind · chapter_domain.Wealth.grow"
+   ]
+  },
+  {
+   "id": "R4-030",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "C (word clash)",
+   "pages": "L036",
+   "key": "`[ENERGY mind · chapter_domain.Health.release]`",
+   "quote": "\"busy before noon\"",
+   "problem": "Its chapter line three lines above ends \"one thing before noon each day\".",
+   "fix": "\"In Health, you are brightest on days your body has been busy early, since getting up and out does more for you than lying low.\"",
+   "units": [
+    "ENERGY mind · chapter_domain.Health.release"
+   ]
+  },
+  {
+   "id": "R4-031",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "A2 (idiom)",
+   "pages": "L036, L044, L104",
+   "key": "`[TEMPLATED tpl_almanac · land.year.frame.month]`",
+   "quote": "\"You find a gathering of people and effort around your work this year\"",
+   "problem": "\"A gathering of … effort\" is not English.",
+   "fix": "\"You find people and effort gathering around your work this year, then choose which part of it to lead.\"",
+   "units": [
+    "land.year.frame.month"
+   ]
+  },
+  {
+   "id": "R4-032",
+   "group": "G4",
+   "severity": "TWEAK",
+   "criterion": "A2 (sense on first read)",
+   "pages": "L999 (unreached, read raw)",
+   "key": "`[TEMPLATED tpl_chapters · ground.presses.release.lived.b]`",
+   "quote": "\"as the {e} wore itself out on the {g} underneath it held down\"",
+   "problem": "\"the {g} underneath it held down\" is read twice, and the locked relation word is split.",
+   "fix": "\"You had an easier time of the strain then, as the {e} wore itself out holding down the {g} underneath.\"",
+   "units": [
+    "ground.presses.release.lived.b"
+   ]
+  }
+ ],
+ "byUnit": {
+  "decade.*.now": [
+   "R1-001",
+   "R4-005"
+  ],
+  "land.year.*": [
+   "R1-002",
+   "R2-004",
+   "R4-003"
+  ],
+  "ENERGY (any function) · chapter.*.release.*": [
+   "R1-003"
+  ],
+  "ENERGY (any function) · chapter_domain.*.release": [
+   "R1-003"
+  ],
+  "ENERGY (any function) · chapter_manual.release": [
+   "R1-003"
+  ],
+  "ENERGY (any function) · decade.release.*": [
+   "R1-003"
+  ],
+  "ENERGY (any function) · year.heavy*": [
+   "R1-003"
+  ],
+  "ENERGY body · chapter.day.release.now": [
+   "R1-004"
+  ],
+  "ENERGY body · chapter_domain.Mind.release": [
+   "R1-004"
+  ],
+  "ENERGY body · decade.release.coming.a": [
+   "R1-004",
+   "R3-026"
+  ],
+  "ENERGY body · decade.release.late.coming.b": [
+   "R1-004"
+  ],
+  "ENERGY order · chapter_domain.Love.release": [
+   "R1-004"
+  ],
+  "ENERGY order · decade.release.coming.b": [
+   "R1-004",
+   "R2-025"
+  ],
+  "ENERGY order · decade.release.late.lived.a": [
+   "R1-004"
+  ],
+  "ENERGY (any function) · chapter.day.*.coming": [
+   "R1-005"
+  ],
+  "ground.feeds.release": [
+   "R1-006"
+  ],
+  "ground.matches.release": [
+   "R1-006",
+   "R3-006"
+  ],
+  "ground.presses.grow": [
+   "R1-006"
+  ],
+  "land.year.harm.month": [
+   "R1-007",
+   "R3-002",
+   "R3-029",
+   "R4-001"
+  ],
+  "land.year.bind.day": [
+   "R1-008",
+   "R2-011",
+   "R3-002",
+   "R3-005",
+   "R3-010",
+   "R4-001",
+   "R4-009"
+  ],
+  "land.year.bind.year.late": [
+   "R1-009",
+   "R2-012",
+   "R3-005",
+   "R3-014",
+   "R4-012"
+  ],
+  "land.year.clash.year": [
+   "R1-010",
+   "R2-002",
+   "R3-005",
+   "R3-008",
+   "R4-001",
+   "R4-010"
+  ],
+  "land.year.clash.year.late": [
+   "R1-011",
+   "R3-005",
+   "R3-009"
+  ],
+  "ENERGY order · year.need.b": [
+   "R1-012",
+   "R2-034",
+   "R3-015"
+  ],
+  "ENERGY expression · year.need.b": [
+   "R1-013",
+   "R4-015"
+  ],
+  "ENERGY expression · chapter_manual.grow": [
+   "R1-014"
+  ],
+  "ENERGY expression · chapter_manual.release": [
+   "R1-015",
+   "R2-009",
+   "R4-005",
+   "R4-008"
+  ],
+  "ENERGY order · chapter_manual.grow": [
+   "R1-016"
+  ],
+  "ENERGY action · favours.decade.Social.release": [
+   "R1-017",
+   "R3-017"
+  ],
+  "ENERGY (any function) · chapter_domain.Career.*": [
+   "R1-018"
+  ],
+  "ENERGY order · favours.decade.Career.release": [
+   "R1-018"
+  ],
+  "ENERGY body · chapter.year.grow.now": [
+   "R1-019",
+   "R3-031"
+  ],
+  "ENERGY mind · decade.release.early.now": [
+   "R1-020"
+  ],
+  "land.year.punish.year": [
+   "R1-021"
+  ],
+  "land.year.punish.month.late": [
+   "R1-022"
+  ],
+  "ENERGY action · chapter.hour.release.coming": [
+   "R1-023"
+  ],
+  "ENERGY action · chapter_domain.Social.release": [
+   "R1-024",
+   "R4-007"
+  ],
+  "ENERGY expression · decade.grow.coming.b": [
+   "R1-025"
+  ],
+  "ENERGY order · chapter_domain.Wealth.grow": [
+   "R1-026"
+  ],
+  "ENERGY expression · decade.grow.late.now": [
+   "R1-027"
+  ],
+  "ENERGY order · decade.grow.lived.a": [
+   "R1-028"
+  ],
+  "ENERGY action · year.grow": [
+   "R1-029",
+   "R2-029"
+  ],
+  "ENERGY action · decade.release.late.coming.b": [
+   "R1-030"
+  ],
+  "ENERGY body · year.core_under.b": [
+   "R1-031",
+   "R2-005",
+   "R3-007"
+  ],
+  "ENERGY mind · year.grow.b": [
+   "R1-031",
+   "R1-034",
+   "R2-006",
+   "R3-036",
+   "R4-023"
+  ],
+  "ENERGY body · chapter.day.grow.coming": [
+   "R1-032"
+  ],
+  "ENERGY body · chapter.hour.grow.coming": [
+   "R1-032"
+  ],
+  "ENERGY body · chapter_domain.Love.grow": [
+   "R1-032"
+  ],
+  "ENERGY body · decade.grow.late.lived.a": [
+   "R1-033"
+  ],
+  "ENERGY mind · year.need.b": [
+   "R1-035",
+   "R2-007",
+   "R2-030",
+   "R3-027",
+   "R4-024"
+  ],
+  "ENERGY body · chapter.day.grow.lived": [
+   "R1-036",
+   "R2-008",
+   "R3-035"
+  ],
+  "ENERGY body · chapter.month.grow.lived": [
+   "R1-037",
+   "R3-034",
+   "R4-025"
+  ],
+  "ENERGY order · year.heavy": [
+   "R1-038",
+   "R2-028",
+   "R4-002",
+   "R4-026"
+  ],
+  "ENERGY order · chapter.month.release.lived": [
+   "R1-039"
+  ],
+  "ENERGY body · chapter.month.release.now": [
+   "R1-040",
+   "R3-038"
+  ],
+  "ENERGY expression · chapter.day.release.coming": [
+   "R1-041",
+   "R2-039"
+  ],
+  "ENERGY body · decade.grow.late.coming.a": [
+   "R1-042"
+  ],
+  "ENERGY body · year.core_even.b": [
+   "R1-043",
+   "R2-035"
+  ],
+  "ENERGY body · chapter_manual.grow": [
+   "R1-044"
+  ],
+  "ENERGY body · decade.grow.late.coming.b": [
+   "R1-045"
+  ],
+  "ENERGY <fn> · chapter_domain.<Family/Social/Health/Mind/Growth>.<dir>": [
+   "R2-001"
+  ],
+  "ENERGY <fn> · chapter_manual.<dir>": [
+   "R2-001"
+  ],
+  "land.year.bind.month": [
+   "R2-002"
+  ],
+  "land.year.bind.year": [
+   "R2-002"
+  ],
+  "land.year.clash.day": [
+   "R2-002",
+   "R4-001"
+  ],
+  "land.year.clash.month": [
+   "R2-002"
+  ],
+  "land.year.frame.year": [
+   "R2-002",
+   "R2-032",
+   "R3-005",
+   "R3-011"
+  ],
+  "ENERGY <fn> · chapter_domain.Career.<dir>": [
+   "R2-003"
+  ],
+  "ENERGY action · decade.grow.now": [
+   "R2-010",
+   "R3-022"
+  ],
+  "ENERGY mind · chapter.month.release.lived": [
+   "R2-013"
+  ],
+  "ENERGY order · chapter.year.release.lived": [
+   "R2-014"
+  ],
+  "ENERGY order · decade.grow.early.a": [
+   "R2-015"
+  ],
+  "ENERGY order · decade.grow.teen.a": [
+   "R2-015"
+  ],
+  "ENERGY action · decade.release.early.a": [
+   "R2-016"
+  ],
+  "ENERGY action · decade.release.teen.a": [
+   "R2-016"
+  ],
+  "ENERGY expression · decade.grow.early.a": [
+   "R2-017"
+  ],
+  "ENERGY expression · decade.grow.teen.a": [
+   "R2-017"
+  ],
+  "ENERGY expression · chapter.year.release.now": [
+   "R2-018"
+  ],
+  "ENERGY expression · decade.release.early.now": [
+   "R2-018",
+   "R4-022"
+  ],
+  "ENERGY expression · chapter_domain.Health.release": [
+   "R2-019"
+  ],
+  "ENERGY expression · favours.decade.Health.release": [
+   "R2-019",
+   "R4-018"
+  ],
+  "ENERGY mind · chapter.month.grow.coming": [
+   "R2-020",
+   "R3-037"
+  ],
+  "ENERGY action · chapter.month.grow.coming": [
+   "R2-021"
+  ],
+  "ENERGY expression · chapter_domain.Wealth.grow": [
+   "R2-022"
+  ],
+  "ENERGY mind · chapter.day.release.coming": [
+   "R2-023",
+   "R2-039"
+  ],
+  "ENERGY expression · decade.release.late.coming.b": [
+   "R2-024"
+  ],
+  "ENERGY order · decade.release.late.now": [
+   "R2-026"
+  ],
+  "ENERGY order · decade.release.late.coming.a": [
+   "R2-027",
+   "R4-004"
+  ],
+  "ENERGY order · chapter.day.release.now": [
+   "R2-028"
+  ],
+  "ENERGY order · chapter.hour.release.now": [
+   "R2-028"
+  ],
+  "ENERGY order · chapter_domain.Career.release": [
+   "R2-028"
+  ],
+  "ENERGY order · chapter_manual.release": [
+   "R2-028"
+  ],
+  "ENERGY order · decade.release.lived.a": [
+   "R2-028",
+   "R4-017"
+  ],
+  "ENERGY order · decade.release.now": [
+   "R2-028"
+  ],
+  "ENERGY expression · year.grow": [
+   "R2-029"
+  ],
+  "ENERGY action · year.need": [
+   "R2-030",
+   "R4-002"
+  ],
+  "ENERGY expression · year.need": [
+   "R2-030"
+  ],
+  "ENERGY mind · year.need": [
+   "R2-030",
+   "R4-020"
+  ],
+  "ENERGY order · year.need": [
+   "R2-030"
+  ],
+  "ENERGY expression · year.heavy": [
+   "R2-031",
+   "R3-028",
+   "R4-014"
+  ],
+  "land.year.punish.day": [
+   "R2-033"
+  ],
+  "ENERGY expression · chapter.hour.grow.now": [
+   "R2-035"
+  ],
+  "ENERGY mind · chapter.hour.release.now": [
+   "R2-036"
+  ],
+  "ENERGY body · chapter.month.grow.now": [
+   "R2-037"
+  ],
+  "land.year.repeat.month": [
+   "R2-038"
+  ],
+  "land.year.repeat.year": [
+   "R2-038"
+  ],
+  "ENERGY order · chapter.day.release.coming": [
+   "R2-039"
+  ],
+  "ENERGY body · chapter.year.grow.lived": [
+   "R2-040"
+  ],
+  "ENERGY body · decade.grow.early.a": [
+   "R2-040"
+  ],
+  "ENERGY * · year.<state>": [
+   "R3-001"
+  ],
+  "land.year.frame.month": [
+   "R3-002",
+   "R4-001",
+   "R4-031"
+  ],
+  "land.year.punish.month": [
+   "R3-002"
+  ],
+  "ENERGY * · chapter_domain.Career.*": [
+   "R3-003"
+  ],
+  "ENERGY mind · favours.decade.Career.grow": [
+   "R3-003"
+  ],
+  "ENERGY mind · favours.decade.Wealth.grow": [
+   "R3-003"
+  ],
+  "all release keys of one function on one page": [
+   "R3-004"
+  ],
+  "land.year.bind.month.late": [
+   "R3-005",
+   "R3-014"
+  ],
+  "land.year.clash.month.late": [
+   "R3-005",
+   "R3-014",
+   "R4-011"
+  ],
+  "land.year.frame.month.late": [
+   "R3-005",
+   "R3-013",
+   "R4-013"
+  ],
+  "land.year.frame.year.late": [
+   "R3-005",
+   "R3-012",
+   "R4-013"
+  ],
+  "ground.resists.grow": [
+   "R3-006"
+  ],
+  "ENERGY order · year.grow": [
+   "R3-015"
+  ],
+  "ENERGY order · year.grow.b": [
+   "R3-015"
+  ],
+  "ENERGY action · chapter_domain.Family.release": [
+   "R3-016",
+   "R4-006"
+  ],
+  "ENERGY body · decade.grow.coming.a": [
+   "R3-018"
+  ],
+  "ENERGY action · chapter.month.release.coming": [
+   "R3-019"
+  ],
+  "ENERGY action · chapter.month.release.now": [
+   "R3-020"
+  ],
+  "ENERGY action · chapter.day.grow.coming": [
+   "R3-021"
+  ],
+  "ENERGY action · chapter.hour.grow.coming": [
+   "R3-023"
+  ],
+  "ENERGY mind · chapter.hour.release.coming": [
+   "R3-024"
+  ],
+  "ENERGY expression · chapter.day.release.now": [
+   "R3-025",
+   "R4-005"
+  ],
+  "ENERGY order · chapter_domain.Family.grow": [
+   "R3-030"
+  ],
+  "land.year.harm.day.early": [
+   "R3-032"
+  ],
+  "ENERGY expression · decade.grow.late.coming.b": [
+   "R3-033"
+  ],
+  "ENERGY order · chapter.day.release.lived": [
+   "R3-038"
+  ],
+  "land.year.frame.day": [
+   "R4-001"
+  ],
+  "land.year.harm.hour": [
+   "R4-001"
+  ],
+  "ENERGY action · year.heavy": [
+   "R4-002"
+  ],
+  "ENERGY body · year.core_over": [
+   "R4-002"
+  ],
+  "ENERGY body · year.core_over.b": [
+   "R4-002"
+  ],
+  "ENERGY expression · year.heavy.b": [
+   "R4-002"
+  ],
+  "ENERGY body · decade.release.late.coming.a": [
+   "R4-004"
+  ],
+  "ENERGY expression · decade.grow.coming.a": [
+   "R4-004"
+  ],
+  "ENERGY expression · decade.grow.late.coming.a": [
+   "R4-004"
+  ],
+  "ENERGY expression · decade.release.coming.a": [
+   "R4-004",
+   "R4-005"
+  ],
+  "ENERGY mind · decade.grow.late.coming.a": [
+   "R4-004"
+  ],
+  "ENERGY expression · chapter_domain.Career.release": [
+   "R4-005",
+   "R4-027"
+  ],
+  "ENERGY expression · chapter_domain.Family.release": [
+   "R4-005"
+  ],
+  "ENERGY expression · chapter_domain.Love.release": [
+   "R4-005"
+  ],
+  "ENERGY expression · decade.release.now": [
+   "R4-005"
+  ],
+  "favours.decade.*": [
+   "R4-005"
+  ],
+  "ENERGY action · decade.grow.lived.a": [
+   "R4-016"
+  ],
+  "ENERGY action · decade.grow.early.a": [
+   "R4-017"
+  ],
+  "ENERGY mind · decade.grow.lived.a": [
+   "R4-017"
+  ],
+  "ENERGY mind · decade.release.late.lived.b": [
+   "R4-017"
+  ],
+  "ENERGY order · favours.decade.Health.grow": [
+   "R4-018"
+  ],
+  "ENERGY body · chapter_domain.Career.release": [
+   "R4-019"
+  ],
+  "ENERGY expression · favours.decade.Career.release": [
+   "R4-019"
+  ],
+  "ENERGY mind · favours.decade.Career.release": [
+   "R4-019"
+  ],
+  "ENERGY mind · chapter_manual.grow": [
+   "R4-020"
+  ],
+  "ENERGY mind · decade.grow.early.now": [
+   "R4-021"
+  ],
+  "ENERGY action · chapter_domain.Growth.release": [
+   "R4-028"
+  ],
+  "ENERGY mind · chapter_domain.Wealth.grow": [
+   "R4-029"
+  ],
+  "ENERGY mind · chapter_domain.Health.release": [
+   "R4-030"
+  ],
+  "ground.presses.release.lived.b": [
+   "R4-032"
+  ]
+ }
+}

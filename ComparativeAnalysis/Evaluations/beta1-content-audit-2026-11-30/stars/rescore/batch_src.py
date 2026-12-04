@@ -137,8 +137,8 @@ e('jiesha · arriving.decade.coming', '3', 'RC-003 RC-031 RD-001',
   [('Work you send out that fast carries no name, and you mind when the credit lands elsewhere.', 'You move too fast to put your name on what you start and mind afterwards that you left it unsigned.')],
   '"Work" was the subject and the credit "landed"; "work you send out" did not hold for a reader of 8 or 90.')
 e('jiesha · arriving.year', '2 3', 'RB-001 RC-003 RD-001',
-  'You notice a chance and grab it before most people have looked up. You leave what you began open to claim, holding on to more of it when you mark your work early.',
-  'No time opener; "What you began stays open for whoever speaks first" had a thing and a third person acting.')
+  'Through sheer speed you take each chance before most people have looked up. You move on before you have signed what you started, keeping more of it whenever you mark your work early.',
+  'No time opener; "What you began stays open for whoever speaks first" had a thing and a third person acting. Opens on "Through" and a manner so "You" leads no more than a third of the year units.')
 
 # ── jinyu · the Golden Courtier ──
 e('jinyu · reading.year.now', '8', 'RD-025',
@@ -153,7 +153,7 @@ e('jinyu · reading.month.lived', '4 5', 'RB-035 RC-002',
 e('jinyu · reading.day.lived', '8 1', 'RA-030',
   'Across your mid-thirties and forties you kept things gentle and polished at home, choosing almost everything in it by eye. You let some of your drive go slack in the ease of those years. You make any home you walk into feel easier to this day.',
   'RA-030: one "You still" close fewer in the Day Gate lived group, which stood at its cap. The reader is the subject of the middle sentence.')
-e('jinyu · reading.hour.coming', '8', 'RA-038', [('a slower pulse', 'a slower pace')], 'TWEAK: "pulse" read as the body.')
+e('jinyu · reading.hour.coming', '8', 'RA-038 RA-031', [('a slower pulse', 'a slower pace'), ('You are well placed in those years to pass your taste on.', 'You pass your taste on in those years to anyone who asks for it.')], 'TWEAK: "pulse" read as the body. RA-031: one "You are … in those years" close fewer in the Hour Gate coming group.')
 e('jinyu · reading.hour.now', '4 1', 'RA-011',
   [('Since your late forties you have chosen good things with a sure eye, and you have kept an easy', 'In your late forties and after, you choose good things with a sure eye and keep an easy')], 'A reader of 48 has no "since".')
 e('jinyu · reading.hour.lived', '4', 'RD-006', [('Once you were past your late forties', 'Once you reached your late forties')], 'Span opener only.')
@@ -188,8 +188,8 @@ e('kongwang · arriving.decade.coming', '3 8', 'RA-028 RB-005 RC-035 RD-031',
   'In your next decade you reach for things and get them late or thinner than you hope. You feel the rough stretches of those years less too, taking both more calmly than you used to.',
   'One text from four: nothing arrives, the stretches no longer act, and "hope" is in the tense of a decade ahead (RC-035).')
 e('kongwang · arriving.year', '2 3', 'RA-027 RB-004 RD-031 RB-001',
-  'You chase things and get them later or lighter than you planned. You feel the hard parts less as well, carrying them with less strain than usual.',
-  'One text from three: no time opener, nothing arrives, the hard parts no longer act.')
+  'Through all your chasing you get things later or lighter than you planned. You feel the hard parts less as well, carrying them with less strain than usual.',
+  'One text from three: no time opener, nothing arrives, the hard parts no longer act. Opens on "Through" and a manner so "You" leads no more than a third of the year units.')
 
 # ── kuigang · the Thunder Champion ──
 e('kuigang · reading.day.coming', '1', 'RC-001', [('People at home hand you the hard calls, and you carry them.', 'You carry the hard calls that people at home hand you.')], 'One joint of two; the reader leads the close.')
@@ -202,8 +202,8 @@ e('lu · reading.month.coming', '4', 'RB-035', [('In study and in your first job
 e('lu · reading.month.lived', '4', 'RB-035', [('study and first jobs', 'study and early work')], 'Span frame only.')
 e('lu · reading.day.coming', '4', 'RA-010 RB-021 RD-005', [('late thirties', 'mid-thirties')], 'The Day Gate opens at 35.')
 e('lu · reading.hour.coming', '8', 'RA-041 RC-030 RD-024',
-  [('The years you spent learning it start to pay you back, and people notice them.', 'You get back the years you spent learning it and see them in everything you finish.')],
-  'One text from three: "people notice them" pointed at the years.')
+  [('The years you spent learning it start to pay you back, and people notice them.', 'You get back the years you spent learning it and see them in everything you finish.'), ('You are strongest in these years doing the work you already know.', 'You do best in those years at the work you already know.')],
+  'One text from three: "people notice them" pointed at the years. RA-031: one "You are … in these years" close fewer, and "those years" for a span ahead.')
 e('lu · reading.hour.now', '8', 'RB-032', [('You want to stand on what you earned, and at this stage you do.', 'You stand on what you earned at this stage and ask for little.')],
   'RB-032: the "you want X, and you have it" close landed twice on a page. Kept on the Swift Hunter, the Bright Scholar and the Blossom Charmer (three auditors name the Charmer\'s close among the best lines).')
 e('lu · reading.hour.lived', '4', 'RD-006', [('In the years after your late forties you lived', 'In your late forties and after, you lived')], 'Span opener only.')
@@ -239,8 +239,8 @@ e('taohua · arriving.decade.coming', '8 1', 'RA-040 RC-048 RD-023 RC-001',
   'In your next decade you draw people in and make friends with less effort than before. You get more notice than you have time to sort through, and you find it hard to turn a kind face away.',
   'One text from three TWEAKs: "it" had no noun.')
 e('taohua · arriving.year', '2 3 1', 'RB-001 RC-001',
-  'You win people over more quickly than usual and are wanted in more places than you have evenings for. You get some notice you never asked for, giving it less time than it wants.',
-  'A double unit; no time opener; "Some of the notice you draw" was the subject.')
+  'In every circle you join, you win people over more quickly than usual and are wanted in more places than you have evenings for. You get some notice you never asked for, giving it less time than it wants.',
+  'A double unit; no time opener; "Some of the notice you draw" was the subject. Opens on a place phrase so "You" leads no more than a third of the year units.')
 
 # ── tiande · the Heavenly Guardian ──
 e('tiande · line', '6', 'RC-012',
@@ -250,8 +250,8 @@ e('tiande · reading.year.lived', '5 8', 'RA-023 RB-011 RC-047 RD pattern 6',
   'As a child you shook off upsets at home and at school faster than other children did. You were back at play before you had thought about what went wrong, without needing to learn why. You grew into someone who trusts that things come right in the end.',
   'One text from three: no presupposed hard childhood, no household "others", "grew" once.')
 e('tiande · reading.month.coming', '4', 'RB-035',
-  [('In study and in your first jobs you get off lightly from the mistakes you make.', 'From your late teens into your early thirties you get off lightly from the mistakes you make in study and at work.')], '"First jobs" is false at 30.')
-e('tiande · reading.day.now', '1', 'RC-001', [(' much harm, and you put it', ' much harm and put it')], 'One joint of two.')
+  [('In study and in your first jobs you get off lightly from the mistakes you make.', 'Through your late teens, your twenties and your early thirties you get off lightly from the mistakes you make in study and at work.')], '"First jobs" is false at 30. The span opener differs from "From your late teens", which would otherwise lead more than a third of the Month Gate coming readings.')
+e('tiande · reading.day.now', '1 8', 'RC-001 RA-031', [(' much harm, and you put it', ' much harm and put it'), ('You want safety at home, and you have more of it than you think.', 'You have more safety at home than you think.')], 'One joint of two; RA-031 takes one "You want X, and you Y" close out of the Day Gate now group.')
 e('tiande · reading.hour.coming', '8', 'RC-037', [('and after you meet', 'and after, you meet')], 'TWEAK: the comma that stops "after you meet".')
 e('tiande · reading.hour.now', '4', 'RA-011', [('Since your late forties you have come through', 'In your late forties and after, you come through')], 'A reader of 48 has no "since".')
 e('tiande · reading.hour.lived', '4 1', 'RD-006', [('Once you were past your late forties you came through rough patches lightly, and you steadied', 'Once you reached your late forties you came through rough patches lightly and steadied')], 'Span opener; joint dropped.')
@@ -259,8 +259,8 @@ e('tiande · arriving.decade.now', '8 1', 'RB-030 RC-032 RB-031',
   'In this decade you find a setback smaller than you feared and are back on your feet quickly. You feel safer in these years than you did before and show it in the risks you accept.',
   'One text from two: the broken comparison ("more lightly than it first looked") is gone, and the first sentence no longer repeats the chip.')
 e('tiande · arriving.year', '2 3 1', 'RB-012 RB-001 RC-001',
-  'In a tight spot you steady yourself quickly, taking bad news more calmly than you thought you would. You move on without dwelling on what went wrong.',
-  'A double unit. RB-012: it forecast near misses and said one thing twice. No time opener.')
+  'Through a tight spot you keep steady, taking bad news more calmly than you thought you would. You move on without dwelling on what went wrong.',
+  'A double unit. RB-012: it forecast near misses and said one thing twice. No time opener; "Through" and a place keeps "In" under a third of the year units.')
 
 # ── tianxi · the Joyful Herald ──
 e('tianxi · line', '6', 'RA-014 RB-034 RC-010 RD-020',
@@ -272,7 +272,7 @@ e('tianxi · reading.month.now', '8', 'RA-032',
   'RA-032: the card stated one cost twice in the same words. Its first sentence is one side of RA-001 and is left for the ruling.')
 e('tianxi · reading.month.lived', '4', 'RB-035', [('Through study and your first jobs', 'In your years of study and early work')], 'Span frame only. The rest is one side of RA-001 and is left for the ruling.')
 e('tianxi · reading.day.now', '1', 'RC-001',
-  [(' it comes, and you open', ' it comes and open'), (' to do it, and you keep too few', ' to do it, keeping too few')], 'A unit RC-001 quotes: both joints recast.')
+  [(' it comes, and you open', ' it comes and open'), (' to do it, and you keep too few', ' to do it, keeping too few'), ('You want joy that is shared, and at home it starts with you.', 'You start most of the shared joy at home and like it that way.')], 'A unit RC-001 quotes: both joints recast. RA-031: one "You want" close fewer in the Day Gate now group, and the reader is the subject of the last sentence.')
 e('tianxi · reading.day.lived', '4', 'RA-010 RB-021', [('late thirties', 'mid-thirties')], 'The Day Gate opens at 35. Its first clause is RB-024\'s blur and is left for the ruling.')
 e('tianxi · reading.hour.lived', '4', 'RD-006', [('In the years after your late forties you gave', 'In your late forties and after, you gave')], 'Span opener only.')
 e('tianxi · arriving.decade.coming', '3 8', 'RB-041 RC-034 RD-037 RC-003',
@@ -286,8 +286,8 @@ e('tianyi · line', '6', 'RA-015 RC-011',
 e('tianyi · reading.year.now', '1', 'RC-001',
   [(' at school, and you turn to them', ' at school and turn to them'), (' from it, and you find it easy', ' from it and find it easy')], 'Both joints dropped.')
 e('tianyi · reading.month.coming', '4 8', 'RD-008',
-  'From your late teens into your early thirties you win backing from people of standing at work and in study, before you have shown them much. You let them speak for you, and that ease tempts you to put in less. You grow fastest in those years when each favour rests on work you did yourself.',
-  'RD-008: the span starts at 16, and "a manager or tutor" is a person the chart cannot know.')
+  'Through study and into work you gain backing from people with standing before you have shown them much. You let them speak for you, and that ease tempts you to put in less. You grow fastest in those years when each favour rests on work you did yourself.',
+  'RD-008: the span starts at 16, and "a manager or tutor" is a person the chart cannot know. "Through study and into work" keeps "From your late teens" under a third of the Month Gate coming openers.')
 e('tianyi · reading.month.now', '1', 'RC-001', [(' quickly, and you ask for', ' quickly and ask for')], SM + 'rule 1, one joint of two.')
 e('tianyi · reading.month.lived', '4 1', 'RB-035 RC-001',
   [('As a student and in your first jobs you', 'As a student and then at work you'), (' with standing, and you let them', ' with standing and let them'), (' not open, and you skipped', ' not open, skipping'), (' helped, and you pass', ' helped and pass')],
@@ -326,8 +326,8 @@ e('wangshen · arriving.decade.coming', '3 1', 'RA-005 RC-016 RD-032 RC-003',
   'In your next decade you keep more of your thinking to yourself and plan well beyond what you show. You tell the people close to you late, finding the silence harder on them than on you.',
   '"Your choices reach the people close to you late": the subject and the verb the ruling names.')
 e('wangshen · arriving.year', '2 3 1', 'RA-007 RC-013 RD-034 RB-001',
-  'You think long and quietly, planning far past anything you say at the table. You keep your reasons back from the people closest to you and feel the distance the wait opens.',
-  'One text from three: no time opener, no third person hears, the close is not a charge (RC-013), and it no longer repeats the decade unit\'s sentence.')
+  'Through long, quiet thinking you plan far past anything you say at the table. You hold your reasons back from the people closest to you and feel the distance the wait opens.',
+  'One text from three: no time opener, no third person hears, the close is not a charge (RC-013), and it no longer repeats the decade unit\'s sentence. Opens on "Through" and a manner, so "You" leads no more than a third of the year units.')
 
 # ── wenchang · the Bright Scholar ──
 e('wenchang · line', '8', 'RA-016 RB-033',
@@ -365,8 +365,8 @@ e('yangren · arriving.decade.now', '3 1', 'RA-008 RB-020 RD-001',
 e('yangren · arriving.decade.coming', '3', 'RD-001',
   [('That grip pushes back people who meant to help, and you choose', 'You push away some people who meant to help, and you choose')], '"That grip" was the subject.')
 e('yangren · arriving.year', '2 3', 'RA-009 RC-015 RD-033 RB-001',
-  'You turn hard and quick whenever something of yours feels at risk. You push back before you have weighed it, holding your ground best on the few things worth guarding.',
-  'One text from three: no time opener, no third person feels or gets behind, and the close is the blade held in check, not the Banner Captain\'s rally (RC-015).')
+  'Through a fierce will you push back fast whenever something of yours feels at risk. You hold your ground best on the few things truly worth guarding.',
+  'One text from three: no time opener, no third person feels or gets behind, and the close is the blade held in check, not the Banner Captain\'s rally (RC-015). Opens on "Through" and a manner so "You" leads no more than a third of the year units.')
 
 # ── yima · the Post Rider ──
 e('yima · reading.year.now', '8 1', 'RD-041',
@@ -379,12 +379,14 @@ e('yima · reading.hour.coming', '1', 'RC-001', [(' new ground, and you keep put
 e('yima · reading.hour.lived', '4 1', 'RD-006', [('In the years after your late forties you kept moving, and you took', 'In your late forties and after, you kept moving and took')], 'Span opener; joint dropped.')
 e('yima · arriving.decade.coming', '1', 'RC-001', [(' energy, and you say yes', ' energy and say yes')], SM + 'rule 1, one joint of two. RB-031 (the first sentence repeats the chip) waits for the owner.')
 e('yima · arriving.year', '2 3 1', 'RD-040 RC-003 RD-001 RB-001',
-  'You want to move, whether to a new place or a new way of filling your days. You put off settling a little longer and are happier for the motion than you guessed.',
-  'RD-040\'s rewrite without the time opener: "a new address" and "the roots you planned" did not hold at 12 or 82, and the roots were the subject.')
+  'Through a restless streak you look for a new place or a new way of filling your days. You put off settling a little longer and are happier for the motion than you guessed.',
+  'RD-040\'s rewrite without the time opener: "a new address" and "the roots you planned" did not hold at 12 or 82, and the roots were the subject. Opens on "Through" and a manner so "You" leads no more than a third of the year units.')
 
 # ── yuede · the Moon Mender ──
+e('yuede · reading.day.now', '8', 'RA-031', [('You want a home made whole, and you are making one.', 'You are making your home whole, and that is what you want most.')],
+  'RA-031: with the Heavenly Guardian and the Joyful Herald, takes the Day Gate now "You want" closes from seven to four.')
 e('yuede · reading.month.coming', '4 1', 'RD-011',
-  [('When study and first jobs begin you turn false starts into useful lessons, and you get back', 'From your late teens into your early thirties you turn false starts into useful lessons and get back')], 'A reader of 8 to 12 is already at school.')
+  [('When study and first jobs begin you turn false starts into useful lessons, and you get back', 'Through your studies and your work you turn false starts into useful lessons and get back')], 'A reader of 8 to 12 is already at school. Not "From your late teens", which would lead more than a third of the Month Gate coming openers.')
 e('yuede · reading.month.lived', '4 5 1', 'RB-035 RC-002',
   [('study and first jobs', 'study and early work'), ('People brought you their messes, and you mended more than your part.', 'You took on other people\'s messes and mended more than your part.')],
   SM + 'rule 4 takes "first jobs" and rule 5 names the middle sentence (people "brought").')
@@ -400,3 +402,64 @@ e('yuede · arriving.decade.coming', '8 1', 'RB-031',
 e('yuede · arriving.year', '2 1', 'RB-001 RC-001',
   'You make something of whatever goes wrong and waste little of a bad patch. In kindness you go further than the moment asks, picking up a few repairs that are not yours.',
   'A double unit on RC-001\'s list; no time opener.')
+
+# ── rule 1, the second half: vary the sentence build ──
+# Recasting the joint and turning every clause to the reader (rules 3 and 5) took the share of sentences that open on
+# "You" from 39% to 61% of a page (every chip, 94% of the second sentences of year units). These entries open some of
+# the most printed chips and second sentences on an adjective, a participle, a clause of place or kind, or the object,
+# with the reader still the subject. Owner-approved and sample lines are not touched here.
+V = []
+def v(key, old, new, why=''): V.append((key, old, new, why))
+VN = 'Rule 1: the sentence build varies ({}), so "You" does not open every sentence on the page.'
+# gate chips
+v('yuede · line', 'You make something useful out of a bad turn, quietly.', 'Quietly, you make something useful out of a bad turn.', 'an adverb first')
+v('jiangxing · line', 'You lead easily and hold a group together once it forms.', 'A natural lead, you hold a group together once it forms.', 'a noun phrase first')
+v('taohua · line', 'You draw people in with an easy, warm charm.', 'Easy and warm, you draw people in without trying.', 'an adjective phrase first')
+v('yima · line', 'You carry a restless gift for new ground and movement.', 'Drawn to new ground, you move more readily than most.', 'a participle first')
+v('tiande · line', 'You come through trouble lightly, with less harm than you braced for.', 'Whatever the trouble, you come through with less harm than you braced for.', 'a clause of kind first')
+v('wenchang · line', 'You have a quick mind that works best in words.', 'Sharp with words, you think fastest on paper.', 'an adjective phrase first')
+v('guchen · line', 'You keep an observer\'s eye and need quiet even inside closeness.', 'Watchful even inside closeness, you need your quiet.', 'an adjective phrase first')
+v('jinyu · line', 'You carry good taste and a gentle, easy manner.', 'Gentle in manner, you carry good taste with ease.', 'an adjective phrase first')
+# decade chips
+v('huagai · line.arriving', 'You turn your attention inward, to art and solitary thought.', 'Turned inward, you give your attention to art and solitary thought.', 'a participle first')
+v('wangshen · line.arriving', 'You plan further and keep the plan behind a calm face.', 'Behind a calm face, you plan further than you show.', 'a place phrase first')
+v('tianxi · line.arriving', 'You mark every piece of good news and gather people for it.', 'For every piece of good news, you gather people to mark it.', 'the object first')
+v('guchen · line.arriving', 'You watch more than you join, and you need your quiet.', 'More watcher than joiner, you keep a quiet space around you.', 'a noun phrase first; the joint goes too')
+v('jinyu · line.arriving', 'You grow more polished, with a surer eye and an easier manner.', 'Surer of eye and easier in manner, you grow more polished.', 'an adjective phrase first')
+# second sentences of year units
+v('jiangxing · arriving.year', 'You make the call when nobody else does, feeling responsible for every person who follows it.', 'Where nobody else makes the call, you make it and feel responsible for every person who follows.', 'a clause of place first')
+v('taohua · arriving.year', 'You get some notice you never asked for, giving it less time than it wants.', 'To notice you never asked for, you give less time than it wants.', 'the object first')
+v('jinyu · arriving.year', 'You get further on manner than on effort, noticing how little you have to push.', 'Relying on manner more than effort, you notice how little you have to push.', 'a participle first')
+v('hongluan · arriving.year', 'You find it easier to feel than to say, carrying more of it than you tell that person.', 'Slow to say it, you carry more of that love than you ever tell.', 'an adjective phrase first')
+v('tiande · arriving.year', 'You move on without dwelling on what went wrong.', 'Without dwelling on what went wrong, you move on.', 'a phrase of manner first')
+v('kongwang · arriving.year', 'You feel the hard parts less as well, carrying them with less strain than usual.', 'The hard parts you feel less as well, carrying them with less strain than usual.', 'the object first')
+# second sentences of decade units
+v('huagai · arriving.decade.now', 'You spend longer alone than you planned and do your truest work in those hours.', 'Alone for longer than you planned, you do your truest work in those hours.', 'an adjective phrase first')
+v('taohua · arriving.decade.now', 'You draw more eyes than you want, tiring of the ones you never asked for.', 'Drawing more eyes than you want, you tire of the ones you never asked for.', 'a participle first')
+v('kongwang · arriving.decade.now', 'You tire of the waiting, and you take the rough stretches more lightly too.', 'Tired of the waiting, you take the rough stretches more lightly too.', 'a participle first; the joint goes too')
+v('jinyu · arriving.decade.now', 'You enjoy the ease, losing some of your hunger for hard work inside it.', 'Enjoying the ease, you lose some of your hunger for hard work inside it.', 'a participle first')
+v('taohua · arriving.decade.coming', 'You get more notice than you have time to sort through, and you find it hard', 'With more notice than you have time for, you find it hard', 'a phrase first; the joint goes too')
+v('wangshen · arriving.decade.coming', 'You tell the people close to you late, finding the silence harder on them than on you.', 'Late in telling the people close to you, you find the silence harder on them than on you.', 'an adjective phrase first')
+v('jiangxing · arriving.decade.coming', 'You carry the weight of everyone who follows, holding steady under it.', 'Carrying the weight of everyone who follows, you hold steady under it.', 'a participle first')
+v('jiesha · arriving.decade.coming', 'You move too fast to put your name on what you start and mind afterwards', 'Too fast to put your name on what you start, you mind afterwards', 'an adjective phrase first')
+v('yuede · arriving.decade.coming', 'You come out of each loss with something,', 'From each loss you come away with something,', 'a phrase first')
+
+# lived readings, middle sentences
+v('tiande · reading.year.lived', 'You were back at play before you had thought about what went wrong, without needing to learn why.', 'Back at play before you had thought about what went wrong, you felt no need to learn why.', 'an adjective phrase first')
+v('jiesha · reading.year.lived', 'You were on to the next idea before you had claimed the last, leaving your part unsaid.', 'On to the next idea before you had claimed the last, you left your part unsaid.', 'a phrase first')
+v('taohua · reading.month.lived', 'You drew more attention than you asked for and learned to tell the kind from the rest.', 'Drawing more attention than you asked for, you learned to tell the kind from the rest.', 'a participle first')
+v('wangshen · reading.month.lived', 'You told friends and colleagues what you meant to do only once it was done.', 'Only once it was done did you tell friends and colleagues what you meant to do.', 'an inverted sentence')
+v('wangshen · reading.day.lived', 'You announced a decision only after you had made it, leaving the household guessing until then.', 'Each decision you announced only after you had made it, leaving the household guessing until then.', 'the object first')
+
+_by = {x[0]: i for i, x in enumerate(E)}
+for key, old, new, why in V:
+    if key in _by:
+        k0, rules, findings, cur, note = E[_by[key]]
+        if isinstance(cur, str):
+            assert cur.count(old) == 1, (key, old); cur = cur.replace(old, new)
+        else: cur = cur + [(old, new)]
+        if '1' not in rules.split(): rules = rules + ' 1'
+        if 'RC-001' not in findings.split(): findings = findings + ' RC-001'
+        E[_by[key]] = (k0, rules, findings, cur, note + ' ' + VN.format(why))
+    else:
+        E.append((key, '1', 'RC-001', [(old, new)], VN.format(why))); _by[key] = len(E) - 1

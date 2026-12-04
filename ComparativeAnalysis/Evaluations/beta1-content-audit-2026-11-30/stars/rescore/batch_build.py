@@ -99,12 +99,19 @@ def year_openers(units):
 ys, Y1 = year_openers(over); _, Y0 = year_openers(live)
 for k, t in ys.items():
     if re.match(TIME_OPEN, t) or re.search(r'\b(year|months|during that time|seasons)\b', t, re.I): problems.append(f'rule 2: time word in a year unit: {k}')
-    if not re.match(r'^(You|In (\S+ ){1,4}you)\b', t): problems.append(f'rule 2: a year unit opens on "You" or on a short clause and then "you": {k}')
+    if not re.match(r"^(You\b|(In|Through|Across) (\S+ ){1,4}?you\b)", t): problems.append(f'rule 2: a year unit opens on "You" or on a short non-time phrase and then "you" (the gate\'s P-2 shape): {k}')
 if Y1['commonest first two words'][1] > len(ys) // 3: problems.append(f'rule 2: an opener pattern leads more than a third: {Y1["commonest first two words"]}')
+# opener pattern classes: "You …", "In <noun> you …", and the rest (a participle, an adjective phrase, a clause of place or kind, object first)
+YCLS = lambda t: 'You' if t.startswith('You ') else 'In … you' if re.match(r'^In (\S+ ){1,4}?you\b', t) else 'Through … you' if re.match(r'^Through (\S+ ){1,4}?you\b', t) else 'other'
+for side, units in (('before', live), ('after', over)):
+    c = collections.Counter(YCLS(t) for k, t in units.items() if tail(k) == 'arriving.year')
+    (Y0 if side == 'before' else Y1)['opener pattern classes'] = dict(c)
+for cls, n in Y1['opener pattern classes'].items():
+    if n > len(ys) // 3: problems.append(f'rule 2: the opener pattern "{cls}" leads {n} of {len(ys)} year units')
 
 # ── rule 3: no forecasts in decade and year units and in every chip ──
 ARRIVE = r'\b(arrives?|arrived|comes|came|(?<!you )reach(es|ed)?|finds you|find you|brought|brings|lands?|landed|visits)\b'
-SUBJ_OK = r"^(you|what you|most of it you|in [a-z' ]{1,30} you|after an hour alone you|without giving a reason you|with each move you|on the evenings when nobody calls, you|in kindness you|until then you|underneath it you|in (these|those) years you|this decade you|in this decade you|in your next decade you)\b"
+SUBJ_OK = r"^(you|what you|most of it you|in [a-z' ]{1,30} you|after an hour alone you|without giving a reason you|with each move you|on the evenings when nobody calls, you|in kindness you|until then you|underneath it you|in (these|those) years you|this decade you|in this decade you|in your next decade you|[a-z' ]{2,60}, you|most of your thinking you|the hard parts you|from each loss you|through [a-z', ]{1,40}? you)\b"
 REVIEWED = {  # clauses read by hand and left: the subject is the reader's own want or gain, or the line is one side of RA-001
     'STAR tianxi · arriving.decade.now': 'What you lose in quiet weeks you gain (object first; the reader is the subject)',
     'STAR jiesha · arriving.decade.now': 'owner-approved; "because what you want most is the next chance": the reader\'s want',
@@ -139,13 +146,34 @@ if re.search(r'\bdraw', over['STAR hongluan · line']): problems.append('rule 6:
 for k, t in over.items():
     if 'star_void' in k and re.search(r'\b(because|since|this seat|than it reads)\b', t): problems.append(f'rule 7: {k}')
 
+# ── the repetition ruling (RESCORE_NOTE): within one gate and tense no opening phrase on more than a third of the units,
+#    "You still" on at most a third of the lived closes; and RA-031's close types held to a third of a gate and tense ──
+def reps(units):
+    grp = collections.defaultdict(list)
+    for k, t in units.items():
+        tl = tail(k)
+        if tl.startswith('reading.') or tl.startswith('arriving.'): grp[tl].append(t)
+    out = {}
+    for g, L in sorted(grp.items()):
+        op = collections.Counter(' '.join(t.split()[:3]) for t in L).most_common(1)[0]
+        cl = collections.Counter(' '.join(sents(t)[-1].split()[:2]) for t in L).most_common(1)[0]
+        out[g] = {'units': len(L), 'commonest opener (3 words)': list(op), 'You still closes': sum(sents(t)[-1].startswith('You still') for t in L), 'commonest close (2 words)': list(cl)}
+    return out
+R0, R1 = reps(live), reps(over)
+MANDATED = {'arriving.decade.now', 'arriving.decade.coming'}  # the brief fixes "This decade" / "In your next decade" (REPORT, needs a ruling)
+for g, v in R1.items():
+    if g not in MANDATED and v['commonest opener (3 words)'][1] * 3 > v['units']: problems.append(f'repetition: "{v["commonest opener (3 words)"][0]}" opens {v["commonest opener (3 words)"][1]} of {v["units"]} {g}')
+    if v['You still closes'] * 3 > v['units']: problems.append(f'repetition: "You still" closes {v["You still closes"]} of {v["units"]} {g}')
+    if v['commonest close (2 words)'][1] * 3 > v['units']: problems.append(f'repetition (RA-031): "{v["commonest close (2 words)"][0]}" closes {v["commonest close (2 words)"][1]} of {v["units"]} {g}')
+
 by = collections.Counter()
 for r in rows:
     for x in r['rule'].split(' + '): by[x] += 1
 measures = {'rows': len(rows), 'units in the station': len(live), 'rows per rule (a row may carry several)': dict(sorted(by.items())),
             'protected lines changed': sorted(r['key'] for r in rows if r['key'] in protected), 'protected lines in the station': len(protected),
             'joint ", and you" before': J0, 'joint ", and you" after': J1, 'year openers before': Y0, 'year openers after': Y1,
-            'rule 3 clauses read by hand and left': REVIEWED}
+            'rule 3 clauses read by hand and left': REVIEWED,
+            'repetition by gate and tense before': R0, 'repetition by gate and tense after': R1}
 json.dump(measures, open(HERE + 'batch-measures.json', 'w', encoding='utf8'), indent=1, ensure_ascii=False)
 print('rows', len(rows), '| by rule:', dict(sorted(by.items())), '| protected changed', len(measures['protected lines changed']))
 print('joint before', J0['with the joint'], '/', J0['sentences'], J0['share'], '| after', J1['with the joint'], '/', J1['sentences'], J1['share'])
