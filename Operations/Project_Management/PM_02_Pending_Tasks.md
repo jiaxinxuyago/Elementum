@@ -249,6 +249,26 @@ Therapist/psychic register: analytical personality truth + ONE tendency-framed p
 | HK-8 | Optional: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (stops Windows fighting dev .ps1 tooling) |
 | HK-10 | **Customer-data backup task — ⏸ FORMALLY DISABLED 2026-07-27 (owner ruling during the workflow revision; supersedes the 07-21 hibernate call).** `schtasks /Change /TN "Elementum Customer Data Backup" /DISABLE` executed; the routine no longer counts toward the daily stack and agents must NOT flag its silence. **Revive trigger = first real users onboard / before beta:** `/ENABLE` the task, flip the three power flags (`AllowStartIfOnBatteries` + `DontStopIfGoingOnBatteries` + `StartWhenAvailable` — the proven fix from the 07-27 dispatch diagnosis), run once by hand to back-fill, verify both destinations, then correct `PM_01` §3.6. Backup script `tools/backup-customer-data.mjs` stays HANDS-OFF forever. |
 
+### HK-11 · Housekeeping, round 2: the items kept on 2026-12-04 ⏳ BACKLOG (owner 2026-12-04: "Backlog the pending items, I need to revisit to them soon")
+Record: `Memory/handoffs/_HOUSEKEEPING_2026-12-04.md` (what was deleted and moved, every stale citation, and why each item below was kept). Round 1 moved the handoffs to `Memory/handoffs/` and removed 783 files (20 MB). Each item below needs an owner decision before anything is deleted.
+
+| # | Item | Size | The decision |
+|---|---|---|---|
+| a | `ComparativeAnalysis/Prompts/out/` | 37 MB | Outputs of rounds that landed. Hundreds of station files name a path in it as `rewrite_station`. Keep the pointers, or drop both. |
+| b | `Design/Library/Elementum Design Handoff_JourneyCatalogue/` | 53 MB | An old design handoff, still cited by DES_13 and the Library pages. Delete once its work is confirmed in the app. |
+| c | `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/` and `section-audit-2026-10-21/` | 73 MB | Were in use on 2026-12-04. One cleanup pass when the Beta 1 audit closes. |
+| d | `ComparativeAnalysis/Evaluations/final-audit-2026-10-17/round-2` to `round-4` | 3.8 MB | Superseded by round 5. Kept because four one-time `package.mjs` scripts read them. |
+| e | Four handoff folders a tool reads (`2026-10-17-domains`, `2026-12-02-year-reading`, `2026-11-29-humanized-language`, `2026-10-01-geng-golden-v07`) | 7 MB | Move the data the tools read into `Reading/Database/`, change the tools, then move or delete the folders. |
+| f | `ComparativeAnalysis/Prompts/handoff.mjs` | | Still writes new packages to `ComparativeAnalysis/Handoffs/`. Decide where generated packages go. |
+| g | The five September notes in `Memory/` | 57 KB | Superseded by the newest note. Delete once no ruling is found to live only there. |
+| h | `ComparativeAnalysis/Reference/competitor-voice/owner-screenshots/` | 10.5 MB | The owner's own screenshots. Keep, compress or remove. |
+| i | The older evaluation records (batches 1 to 5, the domains audit, the September evaluation) | 9 MB | All cited as records. Move to an archive, or leave. |
+| j | The Design Library pages kept twice (`Design/Library/` and `Elementum_App/public/Library/`) | 15 MB | The two copies have drifted apart. Name the source side. |
+| k | `Design/Library/Library_Screens/Reading_Journey.html` | 4.6 MB | Captures of the app from 2026-07-28. Re-capture or remove. |
+| l | The stale citations left by round 1 | 125 lines | One documentation sweep: `ComparativeAnalysis/Handoffs/<name>` to `Memory/handoffs/<name>` for the nine moved folders. The list is in the record. |
+| m | The three handoff folders that were in use (`2026-12-04-data-var-map`, `2026-12-03-content-coverage`, `2026-11-29-pre-beta`) | | The design pass session moves them to `Memory/handoffs/` when its task ends. |
+| n | A citation that was already broken | | DES_15 and this file (STORE-3) cite `2026-10-22-capacitor-shell/STEPS.md`, which exists only on the branch `capacitor-shell`. |
+
 ---
 
 ## Completed log
