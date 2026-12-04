@@ -1426,3 +1426,10 @@ The owner is asleep. No owner message since "Good night, show me the full report
 - The director's rulings on axes and classes are 1 to 25 in `01_AXIS_RULINGS.md` (the owner gave leave to decide these without asking). Flags for the owner so far: the new axis `PERIOD_SIDE` × 2, two sentences written in page code with an unread station twin, and the year switch falling back to the older year layout from 4 February 2027.
 - Phase 2 started 09:58 UTC: builder 2A (the variable base, counts proven by the engine) and four page builders (2P1 to 2P4), then a merge and a buddy check. Plans: `02_PHASE2.md`, `02b_PAGE_BUILDER_TASK.md`, `03_PHASES_3_TO_5.md`.
 - Nothing in the app has changed tonight. Every push so far is documents in the data map folder.
+
+### 2026-12-04, 11:44 UTC: the data variable map, Phase 2 passed
+
+No owner message since the good night. Record:
+- Phase 2 passed its buddy check at 11:44 UTC. The source is in `Reading/Database/datamap/` (axes.json, variables.json, pages.json, obsolete.json): 133 axes, 358 variables and 14 keys, 135 pages, 1,042 fields, 265 obsolete rows. The rulings are 1 to 61 in `01_AXIS_RULINGS.md`.
+- For the owner in the morning: 101 new axes in three tiers (11 with content to write, 76 written and in need of a home, 14 parts), 217 fields on a special family, 88 variables read from code, 328 units missing (all ordered by rulings already made), and a list of 46 defects and duplicates found on the way (`work/2/FOUND_ON_THE_WAY.md`), none fixed in this task.
+- Phases 3, 4 and 5 started at 11:44 UTC, three builders at once with separate files (`03_PHASES_3_TO_5.md`, section 7). App tooling and generated database files are held in the working tree until every gate passes. Only the data map folder is pushed in the meantime.
