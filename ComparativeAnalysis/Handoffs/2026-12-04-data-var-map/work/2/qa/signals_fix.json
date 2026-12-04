@@ -1,0 +1,1146 @@
+{
+ "note": "Writes signals_fix.json: one working signal a page, in a form a script can apply. preds.js reads this same file in the page, so what is tested is what is written.\nKeys of `test`, all of which must hold: hash (the route), screen (window.__journeyScreen), reader (a regex on data-leaf of the card reader on screen),\nvisible (a CSS selector with a match on screen), absent (selectors with no match on screen), text {sel, re}, no_text [{sel, re}], guide (a regex on the part guide of the reader),\nno_guide (no part guide on screen), tab and no_tab (a regex on the chosen tab of a domain page, read from the DOM whether it is on screen or not).\n\"On screen\" leaves out an inactive journey screen (.jscreen:not(.active)) and a card the reader has turned off ([data-lf-off]).",
+ "signals": [
+  {
+   "id": "firstrun.loading",
+   "test": {
+    "hash": "loading"
+   }
+  },
+  {
+   "id": "firstrun.step1",
+   "test": {
+    "hash": "step1"
+   }
+  },
+  {
+   "id": "firstrun.step2",
+   "test": {
+    "hash": "step2"
+   }
+  },
+  {
+   "id": "firstrun.step3",
+   "test": {
+    "hash": "step3"
+   }
+  },
+  {
+   "id": "firstrun.step4",
+   "test": {
+    "hash": "step4"
+   }
+  },
+  {
+   "id": "firstrun.step4a",
+   "test": {
+    "hash": "step4a"
+   }
+  },
+  {
+   "id": "firstrun.step5",
+   "test": {
+    "hash": "step5"
+   }
+  },
+  {
+   "id": "firstrun.step6",
+   "test": {
+    "hash": "step6"
+   }
+  },
+  {
+   "id": "firstrun.step6a",
+   "test": {
+    "hash": "step6a"
+   }
+  },
+  {
+   "id": "firstrun.step7",
+   "test": {
+    "hash": "step7"
+   }
+  },
+  {
+   "id": "firstrun.step7a",
+   "test": {
+    "hash": "step7a"
+   }
+  },
+  {
+   "id": "firstrun.welcome",
+   "test": {
+    "hash": "welcome"
+   }
+  },
+  {
+   "id": "revelation.naming",
+   "test": {
+    "visible": ".rvl-overlay",
+    "absent": [
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "revelation.story.cond",
+   "test": {
+    "visible": ".mg-fr.t-cond"
+   }
+  },
+  {
+   "id": "revelation.story.energy",
+   "test": {
+    "visible": ".mg-fr.t-energy"
+   }
+  },
+  {
+   "id": "revelation.story.model",
+   "test": {
+    "visible": ".mg-fr.t-model"
+   }
+  },
+  {
+   "id": "revelation.story.rx",
+   "test": {
+    "visible": ".mg-fr.t-rx"
+   }
+  },
+  {
+   "id": "revelation.story.who",
+   "test": {
+    "visible": ".mg-fr.t-who"
+   }
+  },
+  {
+   "id": "reading.catalogue",
+   "test": {
+    "screen": "catalogue",
+    "visible": ".jscreen.active[data-screen=\"catalogue\"] .v5-hub",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr",
+     ".mg-sheetwrap.wm-on",
+     ".scov",
+     ".wordpop.open",
+     "[role=\"dialog\"][aria-label=\"Upgrade\"]"
+    ]
+   }
+  },
+  {
+   "id": "reading.daymaster.claims",
+   "test": {
+    "screen": "daymaster",
+    "visible": "ul.dmp-claims",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.daymaster.edge",
+   "test": {
+    "screen": "daymaster",
+    "visible": ".dmp-inked:not(.dmp-signcard)",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.daymaster.five",
+   "test": {
+    "screen": "daymaster",
+    "visible": ".dmp-five",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.daymaster.head",
+   "test": {
+    "screen": "daymaster",
+    "visible": ".dmp-head",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.daymaster.run",
+   "test": {
+    "screen": "daymaster",
+    "visible": ".dmp-sec:not(.dmp-typecard) > .dmp-doors",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.daymaster.sign",
+   "test": {
+    "screen": "daymaster",
+    "visible": ".dmp-signcard",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.daymaster.type",
+   "test": {
+    "screen": "daymaster",
+    "visible": ".dmp-typecard",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.dm.condition",
+   "test": {
+    "screen": "run",
+    "reader": "^run$",
+    "visible": "section.dmr-p4",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.dm.core",
+   "test": {
+    "screen": "run",
+    "reader": "^run$",
+    "visible": "section.dmr-p2",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.dm.energies",
+   "test": {
+    "screen": "run",
+    "reader": "^run$",
+    "visible": "section.dmr-p5, section.dmr-p6",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.dm.run",
+   "test": {
+    "screen": "run",
+    "reader": "^run$",
+    "visible": "section.dmr-p3",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.dm.who",
+   "test": {
+    "screen": "run",
+    "reader": "^run$",
+    "visible": "section.dmr-p1",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.energy",
+   "test": {
+    "screen": "element",
+    "visible": ".ej-tile-energy",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "reading.energy.fn.keywords",
+   "test": {
+    "reader": "^fn-(wood|fire|earth|metal|water)$",
+    "visible": "section.fnp-kwpage"
+   }
+  },
+  {
+   "id": "reading.energy.fn.measures",
+   "test": {
+    "reader": "^fn-(wood|fire|earth|metal|water)$",
+    "visible": "section.fnp-measures"
+   }
+  },
+  {
+   "id": "reading.energy.fn.open",
+   "test": {
+    "reader": "^fn-(wood|fire|earth|metal|water)$",
+    "visible": "section.fnp-page > .fnp-open"
+   }
+  },
+  {
+   "id": "reading.energy.fn.remedy",
+   "test": {
+    "reader": "^fn-(wood|fire|earth|metal|water)$",
+    "visible": "section.fnp-measures + section.fnp-remedy"
+   }
+  },
+  {
+   "id": "reading.energy.fn.where",
+   "test": {
+    "reader": "^fn-(wood|fire|earth|metal|water)$",
+    "visible": "section.fnp-remedy + section.fnp-remedy"
+   }
+  },
+  {
+   "id": "reading.energy.own.hold",
+   "test": {
+    "reader": "^en-(wood|fire|earth|metal|water)$",
+    "visible": "section.enp-hold"
+   }
+  },
+  {
+   "id": "reading.energy.own.nature",
+   "test": {
+    "reader": "^en-(wood|fire|earth|metal|water)$",
+    "visible": "section.enp-page:not(.enp-hold):not(.enp-why)"
+   }
+  },
+  {
+   "id": "reading.energy.own.why",
+   "test": {
+    "reader": "^en-(wood|fire|earth|metal|water)$",
+    "visible": "section.enp-why"
+   }
+  },
+  {
+   "id": "reading.share",
+   "test": {
+    "visible": "div.scov"
+   }
+  },
+  {
+   "id": "reading.sheet",
+   "test": {
+    "visible": "div.mg-sheetwrap.wm-on"
+   }
+  },
+  {
+   "id": "reading.wordsheet",
+   "test": {
+    "visible": "div.wordpop.open"
+   }
+  },
+  {
+   "id": "guidance.blueprint.open",
+   "test": {
+    "reader": "^blueprint$",
+    "visible": ".dpp-page.dpp-bpopen"
+   }
+  },
+  {
+   "id": "guidance.blueprint.pairings",
+   "test": {
+    "reader": "^blueprint$",
+    "absent": [
+     ".dpp-page.dpp-bpopen"
+    ],
+    "text": {
+     "sel": ".dpp-page .fit-top .paper-ey",
+     "re": "Pairings"
+    }
+   }
+  },
+  {
+   "id": "guidance.blueprint.runs",
+   "test": {
+    "reader": "^blueprint$",
+    "absent": [
+     ".dpp-page.dpp-bpopen"
+    ],
+    "text": {
+     "sel": ".dpp-page .fit-top .paper-ey",
+     "re": "runs on"
+    }
+   }
+  },
+  {
+   "id": "guidance.blueprint.season",
+   "test": {
+    "reader": "^blueprint$",
+    "absent": [
+     ".dpp-page.dpp-bpopen"
+    ],
+    "text": {
+     "sel": ".dpp-page .fit-top .paper-ey",
+     "re": "season asks"
+    }
+   }
+  },
+  {
+   "id": "guidance.blueprint.seen",
+   "test": {
+    "reader": "^blueprint$",
+    "absent": [
+     ".dpp-page.dpp-bpopen"
+    ],
+    "text": {
+     "sel": ".dpp-page .fit-top .paper-ey",
+     "re": "·\\s*Seen"
+    }
+   }
+  },
+  {
+   "id": "guidance.blueprint.structure",
+   "test": {
+    "reader": "^blueprint$",
+    "absent": [
+     ".dpp-page.dpp-bpopen"
+    ],
+    "text": {
+     "sel": ".dpp-page .fit-top .paper-ey",
+     "re": "Your structure"
+    }
+   }
+  },
+  {
+   "id": "guidance.blueprint.unseen",
+   "test": {
+    "reader": "^blueprint$",
+    "absent": [
+     ".dpp-page.dpp-bpopen"
+    ],
+    "text": {
+     "sel": ".dpp-page .fit-top .paper-ey",
+     "re": "Unseen"
+    }
+   }
+  },
+  {
+   "id": "guidance.chapters.board",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-page .lc-board",
+    "absent": [
+     ".dpp-chapters .dpp-page .dp-gaprow",
+     ".dpp-page .lc-ehead"
+    ]
+   }
+  },
+  {
+   "id": "guidance.chapters.chapter",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-page .lc-ehead",
+    "absent": [
+     ".dpp-chapters .dpp-page .dp-gaprow"
+    ]
+   }
+  },
+  {
+   "id": "guidance.chapters.close",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-page.lc-pg.fit-closing"
+   }
+  },
+  {
+   "id": "guidance.chapters.decade",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-page .lc-dec",
+    "absent": [
+     ".dpp-chapters .dpp-page .dp-gaprow",
+     ".dpp-page .lc-ehead",
+     ".dpp-page .lc-board"
+    ]
+   }
+  },
+  {
+   "id": "guidance.chapters.gap",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-chapters .dpp-page .dp-gaprow",
+    "absent": [
+     ".dpp-page.fit-closing"
+    ]
+   }
+  },
+  {
+   "id": "guidance.chapters.open",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-page.lc-open"
+   }
+  },
+  {
+   "id": "guidance.chapters.sections",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-page .lc-sec, .dpp-page .lc-line",
+    "absent": [
+     ".dpp-chapters .dpp-page .dp-gaprow",
+     ".dpp-page.lc-open",
+     ".dpp-page.fit-closing",
+     ".dpp-page .lc-ehead",
+     ".dpp-page .lc-board",
+     ".dpp-page .lc-dec",
+     ".dpp-page .lc-years"
+    ]
+   }
+  },
+  {
+   "id": "guidance.chapters.years",
+   "test": {
+    "reader": "^chapters$",
+    "visible": ".dpp-page .lc-years",
+    "absent": [
+     ".dpp-chapters .dpp-page .dp-gaprow",
+     ".dpp-page .lc-ehead",
+     ".dpp-page .lc-board",
+     ".dpp-page .lc-dec"
+    ]
+   }
+  },
+  {
+   "id": "guidance.domain.decade",
+   "test": {
+    "reader": "^domain-(Career|Wealth|Love|Family|Health|Mind|Social|Growth)$",
+    "absent": [
+     ".dpp-page.dpp-open",
+     ".dpp-page .dpp-lock"
+    ],
+    "tab": "decade"
+   }
+  },
+  {
+   "id": "guidance.domain.how",
+   "test": {
+    "reader": "^domain-(Career|Wealth|Love|Family|Health|Mind|Social|Growth)$",
+    "absent": [
+     ".dpp-page.dpp-open",
+     ".dpp-page .dpp-lock"
+    ],
+    "no_tab": "decade|year",
+    "text": {
+     "sel": ".dpp-page .fit-top .paper-ey",
+     "re": "^How you are"
+    }
+   }
+  },
+  {
+   "id": "guidance.domain.locked",
+   "test": {
+    "reader": "^domain-(Career|Wealth|Love|Family|Health|Mind|Social|Growth)$",
+    "visible": ".dpp-page .dpp-lock",
+    "absent": [
+     ".dpp-page.dpp-open"
+    ]
+   }
+  },
+  {
+   "id": "guidance.domain.open",
+   "test": {
+    "reader": "^domain-(Career|Wealth|Love|Family|Health|Mind|Social|Growth)$",
+    "visible": ".dpp-page.dpp-open"
+   }
+  },
+  {
+   "id": "guidance.domain.seats",
+   "test": {
+    "reader": "^domain-(Career|Wealth|Love|Family|Health|Mind|Social|Growth)$",
+    "absent": [
+     ".dpp-page.dpp-open",
+     ".dpp-page .dpp-lock"
+    ],
+    "no_tab": "decade|year",
+    "no_text": [
+     {
+      "sel": ".dpp-page .fit-top .paper-ey",
+      "re": "^How you are"
+     }
+    ]
+   }
+  },
+  {
+   "id": "guidance.domain.year",
+   "test": {
+    "reader": "^domain-(Career|Wealth|Love|Family|Health|Mind|Social|Growth)$",
+    "absent": [
+     ".dpp-page.dpp-open",
+     ".dpp-page .dpp-lock"
+    ],
+    "tab": "year"
+   }
+  },
+  {
+   "id": "guidance.domains",
+   "test": {
+    "screen": "domains",
+    "visible": "div.dp-scrolls",
+    "absent": [
+     ".rvl-overlay",
+     ".mg-fr"
+    ]
+   }
+  },
+  {
+   "id": "guidance.hub",
+   "test": {
+    "visible": "div.gh",
+    "absent": [
+     "[role=\"dialog\"][aria-label=\"Upgrade\"]"
+    ]
+   }
+  },
+  {
+   "id": "guidance.mentor",
+   "test": {
+    "hash": "app-consultant"
+   }
+  },
+  {
+   "id": "guidance.stars.close",
+   "test": {
+    "reader": "^stars$",
+    "visible": ".dpp-page.dpp-starpage.fit-closing"
+   }
+  },
+  {
+   "id": "guidance.stars.guests",
+   "test": {
+    "reader": "^stars$",
+    "visible": ".dpp-page.dpp-starpage.help:not(.fit-closing), .dpp-page.dpp-starpage.test:not(.fit-closing), .dpp-page.dpp-starpage.come:not(.fit-closing)"
+   }
+  },
+  {
+   "id": "guidance.stars.open",
+   "test": {
+    "reader": "^stars$",
+    "visible": ".dpp-stars .dpp-page.dpp-open"
+   }
+  },
+  {
+   "id": "guidance.stars.years",
+   "test": {
+    "reader": "^stars$",
+    "visible": ".dpp-page.dpp-starpage.years:not(.fit-closing)"
+   }
+  },
+  {
+   "id": "codex.entry",
+   "test": {
+    "hash": "app-codex",
+    "visible": "[data-codex] .mo-in"
+   }
+  },
+  {
+   "id": "codex.hub",
+   "test": {
+    "hash": "app-codex"
+   }
+  },
+  {
+   "id": "almanac.day",
+   "test": {
+    "visible": "main.al.adb.adb-cat:not(.amb)"
+   }
+  },
+  {
+   "id": "almanac.day.cond.behind",
+   "test": {
+    "reader": "^almanac-day-cond-",
+    "visible": "section.alp .al-behind:not(.al-card)",
+    "absent": [
+     "section.alp .adb-m"
+    ]
+   }
+  },
+  {
+   "id": "almanac.day.cond.measures",
+   "test": {
+    "reader": "^almanac-day-cond-",
+    "visible": "section.alp .adb-m"
+   }
+  },
+  {
+   "id": "almanac.day.cond.open",
+   "test": {
+    "reader": "^almanac-day-cond-",
+    "visible": "section.alp .adb-bars"
+   }
+  },
+  {
+   "id": "almanac.day.cond.why.1",
+   "test": {
+    "reader": "^almanac-day-cond-",
+    "visible": "section.alp .adb-why .paper-ey"
+   }
+  },
+  {
+   "id": "almanac.day.cond.why.2",
+   "test": {
+    "reader": "^almanac-day-cond-",
+    "visible": "section.alp .adb-why",
+    "absent": [
+     "section.alp .adb-why .paper-ey"
+    ]
+   }
+  },
+  {
+   "id": "almanac.day.sits.behind",
+   "test": {
+    "reader": "^almanac-day-sits-",
+    "visible": "section.alp .al-card.al-behind",
+    "absent": [
+     "section.alp .al-signs",
+     "section.alp .alp-sec > .al-list"
+    ]
+   }
+  },
+  {
+   "id": "almanac.day.sits.lands",
+   "test": {
+    "reader": "^almanac-day-sits-",
+    "visible": "section.alp .al-top2, section.alp p.al-also"
+   }
+  },
+  {
+   "id": "almanac.day.sits.open",
+   "test": {
+    "reader": "^almanac-day-sits-",
+    "visible": "section.alp .adb-flow"
+   }
+  },
+  {
+   "id": "almanac.day.sits.week",
+   "test": {
+    "reader": "^almanac-day-sits-",
+    "visible": "section.alp .al-signs, section.alp .alp-sec > .al-list"
+   }
+  },
+  {
+   "id": "almanac.day.sits.work.energy",
+   "test": {
+    "reader": "^almanac-day-sits-",
+    "visible": "section.alp .alp-work.w1"
+   }
+  },
+  {
+   "id": "almanac.day.sits.work.five",
+   "test": {
+    "reader": "^almanac-day-sits-",
+    "visible": "section.alp .alp-work.w3"
+   }
+  },
+  {
+   "id": "almanac.day.sits.work.land",
+   "test": {
+    "reader": "^almanac-day-sits-",
+    "visible": "section.alp .alp-work.w2"
+   }
+  },
+  {
+   "id": "almanac.hub",
+   "test": {
+    "visible": "main.al.ahb"
+   }
+  },
+  {
+   "id": "almanac.month",
+   "test": {
+    "visible": "main.al.adb.amb.adb-cat"
+   }
+  },
+  {
+   "id": "almanac.month.lands.domains",
+   "test": {
+    "reader": "^almanac-month-lands-",
+    "visible": "section.alp .amb-part"
+   }
+  },
+  {
+   "id": "almanac.month.lands.open",
+   "test": {
+    "reader": "^almanac-month-lands-",
+    "visible": "section.alp .amb-bars"
+   }
+  },
+  {
+   "id": "almanac.month.sits.behind",
+   "test": {
+    "reader": "^almanac-month-sits-",
+    "visible": "section.alp .al-card.al-behind, section.alp .alp-sec > .al-list",
+    "absent": [
+     "section.alp img.amb-art"
+    ]
+   }
+  },
+  {
+   "id": "almanac.month.sits.open",
+   "test": {
+    "reader": "^almanac-month-sits-",
+    "visible": "section.alp img.amb-art"
+   }
+  },
+  {
+   "id": "almanac.month.sits.work.energy",
+   "test": {
+    "reader": "^almanac-month-sits-",
+    "visible": "section.alp .alp-work.w1"
+   }
+  },
+  {
+   "id": "almanac.month.sits.work.five",
+   "test": {
+    "reader": "^almanac-month-sits-",
+    "visible": "section.alp .alp-work.w3"
+   }
+  },
+  {
+   "id": "almanac.month.sits.work.land",
+   "test": {
+    "reader": "^almanac-month-sits-",
+    "visible": "section.alp .alp-work.w2"
+   }
+  },
+  {
+   "id": "almanac.year",
+   "test": {
+    "visible": "main.al.yc",
+    "absent": [
+     "main.al.yc .lf"
+    ]
+   }
+  },
+  {
+   "id": "almanac.year.energy.close",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-energy$",
+    "guide": "close"
+   }
+  },
+  {
+   "id": "almanac.year.energy.open",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-energy$",
+    "visible": ".alp-sec > .yc-openrow"
+   }
+  },
+  {
+   "id": "almanac.year.energy.portrait",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-energy$",
+    "guide": "portrait"
+   }
+  },
+  {
+   "id": "almanac.year.energy.reactions",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-energy$",
+    "guide": "reaction"
+   }
+  },
+  {
+   "id": "almanac.year.energy.signs",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-energy$",
+    "guide": "sign"
+   }
+  },
+  {
+   "id": "almanac.year.measures.domain",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-measures$",
+    "visible": ".alp-guide"
+   }
+  },
+  {
+   "id": "almanac.year.measures.open",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-measures$",
+    "visible": ".alp-sec .yc-sixbox",
+    "no_guide": true
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.animal",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-zodiac$",
+    "guide": "animal"
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.months",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-zodiac$",
+    "guide": "month"
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.open",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-zodiac$",
+    "visible": ".alp-sec .yc-art",
+    "no_guide": true
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.stars",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-zodiac$",
+    "guide": "star"
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.meetings",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-zodiac$",
+    "guide": "meeting"
+   }
+  },
+  {
+   "id": "almanac.year.zodiac.turns",
+   "test": {
+    "reader": "^almanac-year-(before|now|after)-zodiac$",
+    "guide": "^(the )?turning"
+   }
+  },
+  {
+   "id": "compat.add.current",
+   "test": {
+    "visible": "div.cfb[data-phase=\"current\"]",
+    "absent": [
+     ".cfb-ask[role=\"dialog\"]"
+    ]
+   }
+  },
+  {
+   "id": "compat.add.date",
+   "test": {
+    "visible": "div.cfb[data-phase=\"date\"]",
+    "absent": [
+     ".cfb-ask[role=\"dialog\"]"
+    ]
+   }
+  },
+  {
+   "id": "compat.add.gender",
+   "test": {
+    "visible": "div.cfb[data-phase=\"gender\"]",
+    "absent": [
+     ".cfb-ask[role=\"dialog\"]"
+    ]
+   }
+  },
+  {
+   "id": "compat.add.hour",
+   "test": {
+    "visible": "div.cfb[data-phase=\"hour\"]",
+    "absent": [
+     ".cfb-ask[role=\"dialog\"]"
+    ]
+   }
+  },
+  {
+   "id": "compat.add.hourwindow",
+   "test": {
+    "visible": "div.cfb[data-phase=\"hourwindow\"]",
+    "absent": [
+     ".cfb-ask[role=\"dialog\"]"
+    ]
+   }
+  },
+  {
+   "id": "compat.add.leave",
+   "test": {
+    "visible": ".cfb-ask[role=\"dialog\"]"
+   }
+  },
+  {
+   "id": "compat.add.name",
+   "test": {
+    "visible": "div.cfb[data-phase=\"name\"]",
+    "absent": [
+     ".cfb-ask[role=\"dialog\"]"
+    ]
+   }
+  },
+  {
+   "id": "compat.door",
+   "test": {
+    "visible": "main.cmp.cmp-door"
+   }
+  },
+  {
+   "id": "compat.fit.open",
+   "test": {
+    "reader": "^compat-fit$",
+    "visible": "section.cmp-leaf:not(.cmp-leaf-read)"
+   }
+  },
+  {
+   "id": "compat.fit.reading",
+   "test": {
+    "reader": "^compat-fit$",
+    "visible": "section.cmp-leaf.cmp-leaf-read"
+   }
+  },
+  {
+   "id": "compat.meas.behind",
+   "test": {
+    "reader": "^compat-meas$",
+    "visible": "section.cmp-leaf .cmp-behind",
+    "absent": [
+     "section.cmp-leaf .cmp-measures"
+    ]
+   }
+  },
+  {
+   "id": "compat.meas.measure",
+   "test": {
+    "reader": "^compat-meas$",
+    "visible": "section.cmp-leaf .cmp-measures"
+   }
+  },
+  {
+   "id": "compat.meas.open",
+   "test": {
+    "reader": "^compat-meas$",
+    "visible": "section.cmp-leaf .cmp-bars"
+   }
+  },
+  {
+   "id": "compat.reveal",
+   "test": {
+    "visible": "main.cmp.cmp-cat"
+   }
+  },
+  {
+   "id": "profile",
+   "test": {
+    "hash": "app-profile",
+    "absent": [
+     "[role=\"dialog\"]"
+    ]
+   }
+  },
+  {
+   "id": "profile.auth",
+   "test": {
+    "visible": "div[role=\"dialog\"][aria-label=\"Sign in\"]"
+   }
+  },
+  {
+   "id": "profile.chart",
+   "test": {
+    "hash": "app-pillars"
+   }
+  },
+  {
+   "id": "profile.hour.intro",
+   "test": {
+    "hash": "chart-resonance",
+    "no_text": [
+     {
+      "sel": ".el-frame",
+      "re": "Your hour resonates with"
+     },
+     {
+      "sel": ".el-frame",
+      "re": "[123] of 3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "profile.hour.question",
+   "test": {
+    "hash": "chart-resonance",
+    "text": {
+     "sel": ".el-frame",
+     "re": "[123] of 3"
+    },
+    "no_text": [
+     {
+      "sel": ".el-frame",
+      "re": "Your hour resonates with"
+     }
+    ]
+   }
+  },
+  {
+   "id": "profile.hour.result",
+   "test": {
+    "hash": "chart-resonance",
+    "text": {
+     "sel": ".el-frame",
+     "re": "Your hour resonates with"
+    }
+   }
+  },
+  {
+   "id": "profile.recovery",
+   "test": {
+    "visible": "div[role=\"dialog\"][aria-label=\"Set a new password\"]"
+   }
+  },
+  {
+   "id": "upgrade.ceremony",
+   "test": {
+    "text": {
+     "sel": "body",
+     "re": "Your reading has been unsealed\\."
+    }
+   }
+  },
+  {
+   "id": "upgrade.sheet",
+   "test": {
+    "visible": "div[role=\"dialog\"][aria-label=\"Upgrade\"]"
+   }
+  },
+  {
+   "id": "upgrade.welcome",
+   "test": {
+    "text": {
+     "sel": "body",
+     "re": "Welcome back, "
+    }
+   }
+  },
+  {
+   "id": "app.error",
+   "test": {
+    "text": {
+     "sel": "body",
+     "re": "A small adjustment"
+    }
+   }
+  },
+  {
+   "id": "app.tabbar",
+   "test": {
+    "visible": "nav.tabbar"
+   }
+  }
+ ]
+}

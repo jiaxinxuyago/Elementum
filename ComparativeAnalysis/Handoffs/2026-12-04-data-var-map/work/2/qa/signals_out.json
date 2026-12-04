@@ -1,0 +1,4306 @@
+{
+ "firstrun.loading": {
+  "snaps": 6,
+  "own_selector_missed": 6,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/loading"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step1": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step1"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step2": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step2"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step3": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step3"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step4": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step4"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step4a": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step4a"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step5": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step5"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step6": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step6"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step6a": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step6a"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step7": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step7"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.step7a": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/step7a"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "firstrun.welcome": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/welcome"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "revelation.naming": {
+  "snaps": 9,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/reveal"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "revelation.story.cond": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/reveal"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "revelation.story.energy": {
+  "snaps": 15,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.rx": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/reveal"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "revelation.story.model": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/reveal"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "revelation.story.rx": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/reveal"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "revelation.story.who": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "revelation.naming": 9,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/reveal"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "reading.catalogue": {
+  "snaps": 12,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.share": 6,
+   "reading.sheet": 30,
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "reading.daymaster.claims": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "daymaster"
+   ],
+   "jsact": [
+    "daymaster"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "daymaster"
+   ]
+  }
+ },
+ "reading.daymaster.edge": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.daymaster.sign": 6
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "daymaster"
+   ],
+   "jsact": [
+    "daymaster"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "daymaster"
+   ]
+  }
+ },
+ "reading.daymaster.five": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "daymaster"
+   ],
+   "jsact": [
+    "daymaster"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "daymaster"
+   ]
+  }
+ },
+ "reading.daymaster.head": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "daymaster"
+   ],
+   "jsact": [
+    "daymaster"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "daymaster"
+   ]
+  }
+ },
+ "reading.daymaster.run": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.daymaster.type": 6
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "daymaster"
+   ],
+   "jsact": [
+    "daymaster"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "daymaster"
+   ]
+  }
+ },
+ "reading.daymaster.sign": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "daymaster"
+   ],
+   "jsact": [
+    "daymaster"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "daymaster"
+   ]
+  }
+ },
+ "reading.daymaster.type": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "daymaster"
+   ],
+   "jsact": [
+    "daymaster"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "daymaster"
+   ]
+  }
+ },
+ "reading.dm.condition": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "run"
+   ],
+   "jsact": [
+    "run"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "run"
+   ]
+  }
+ },
+ "reading.dm.core": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "run"
+   ],
+   "jsact": [
+    "run"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "run"
+   ]
+  }
+ },
+ "reading.dm.energies": {
+  "snaps": 12,
+  "own_selector_missed": 6,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "run"
+   ],
+   "jsact": [
+    "run"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "run"
+   ]
+  }
+ },
+ "reading.dm.run": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "run"
+   ],
+   "jsact": [
+    "run"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "run"
+   ]
+  }
+ },
+ "reading.dm.who": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "run"
+   ],
+   "jsact": [
+    "run"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "run"
+   ]
+  }
+ },
+ "reading.energy": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "element"
+   ],
+   "jsact": [
+    "element"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "reading.energy.fn.keywords": {
+  "snaps": 60,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "fn-earth",
+    "fn-fire",
+    "fn-metal",
+    "fn-water",
+    "fn-wood"
+   ]
+  }
+ },
+ "reading.energy.fn.measures": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "fn-earth",
+    "fn-fire",
+    "fn-metal",
+    "fn-water",
+    "fn-wood"
+   ]
+  }
+ },
+ "reading.energy.fn.open": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.energy.fn.keywords": 60,
+   "reading.energy.fn.measures": 30,
+   "reading.energy.fn.remedy": 30,
+   "reading.energy.fn.where": 13
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "fn-earth",
+    "fn-fire",
+    "fn-metal",
+    "fn-water",
+    "fn-wood"
+   ]
+  }
+ },
+ "reading.energy.fn.remedy": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.energy.fn.where": 13
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "fn-earth",
+    "fn-fire",
+    "fn-metal",
+    "fn-water",
+    "fn-wood"
+   ]
+  }
+ },
+ "reading.energy.fn.where": {
+  "snaps": 13,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.energy.fn.remedy": 30
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "fn-earth",
+    "fn-fire",
+    "fn-metal",
+    "fn-water",
+    "fn-wood"
+   ]
+  }
+ },
+ "reading.energy.own.hold": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "en-earth",
+    "en-fire",
+    "en-metal",
+    "en-water",
+    "en-wood"
+   ]
+  }
+ },
+ "reading.energy.own.nature": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.energy.own.hold": 30,
+   "reading.energy.own.why": 30
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "en-earth",
+    "en-fire",
+    "en-metal",
+    "en-water",
+    "en-wood"
+   ]
+  }
+ },
+ "reading.energy.own.why": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "elsec"
+   ],
+   "jsact": [
+    "elsec"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "en-earth",
+    "en-fire",
+    "en-metal",
+    "en-water",
+    "en-wood"
+   ]
+  }
+ },
+ "reading.share": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    "Your identity card/scov open"
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "reading.sheet": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "catalogue"
+   ],
+   "jsact": [
+    "catalogue"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    "Earth channels the Rain/mg-sheetwrap wm-on",
+    "Earth cradles the Jewel/mg-sheetwrap wm-on",
+    "Earth deepens the Field/mg-sheetwrap wm-on",
+    "Earth is bound by the Oak/mg-sheetwrap wm-on",
+    "Fire clears the Jewel/mg-sheetwrap wm-on",
+    "Fire enriches the Field/mg-sheetwrap wm-on"
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "reading.wordsheet": {
+  "snaps": 0,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {}
+ },
+ "guidance.blueprint.open": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "blueprint"
+   ],
+   "jsact": [
+    "blueprint"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "blueprint"
+   ]
+  }
+ },
+ "guidance.blueprint.pairings": {
+  "snaps": 4,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.structure": 4,
+   "guidance.blueprint.runs": 4,
+   "guidance.blueprint.season": 5,
+   "guidance.blueprint.seen": 3,
+   "guidance.blueprint.unseen": 4
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "blueprint"
+   ],
+   "jsact": [
+    "blueprint"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "blueprint"
+   ]
+  }
+ },
+ "guidance.blueprint.runs": {
+  "snaps": 4,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.structure": 4,
+   "guidance.blueprint.season": 5,
+   "guidance.blueprint.seen": 3,
+   "guidance.blueprint.unseen": 4,
+   "guidance.blueprint.pairings": 4
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "blueprint"
+   ],
+   "jsact": [
+    "blueprint"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "blueprint"
+   ]
+  }
+ },
+ "guidance.blueprint.season": {
+  "snaps": 5,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.structure": 4,
+   "guidance.blueprint.runs": 4,
+   "guidance.blueprint.seen": 3,
+   "guidance.blueprint.unseen": 4,
+   "guidance.blueprint.pairings": 4
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "blueprint"
+   ],
+   "jsact": [
+    "blueprint"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "blueprint"
+   ]
+  }
+ },
+ "guidance.blueprint.seen": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.structure": 4,
+   "guidance.blueprint.runs": 4,
+   "guidance.blueprint.season": 5,
+   "guidance.blueprint.unseen": 4,
+   "guidance.blueprint.pairings": 4
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "blueprint"
+   ],
+   "jsact": [
+    "blueprint"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "blueprint"
+   ]
+  }
+ },
+ "guidance.blueprint.structure": {
+  "snaps": 4,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.runs": 4,
+   "guidance.blueprint.season": 5,
+   "guidance.blueprint.seen": 3,
+   "guidance.blueprint.unseen": 4,
+   "guidance.blueprint.pairings": 4
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "blueprint"
+   ],
+   "jsact": [
+    "blueprint"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "blueprint"
+   ]
+  }
+ },
+ "guidance.blueprint.unseen": {
+  "snaps": 4,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.structure": 4,
+   "guidance.blueprint.runs": 4,
+   "guidance.blueprint.season": 5,
+   "guidance.blueprint.seen": 3,
+   "guidance.blueprint.pairings": 4
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "blueprint"
+   ],
+   "jsact": [
+    "blueprint"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "blueprint"
+   ]
+  }
+ },
+ "guidance.chapters.board": {
+  "snaps": 26,
+  "own_selector_missed": 26,
+  "selector_also_matches": {},
+  "invalid_css": true,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.chapters.chapter": {
+  "snaps": 46,
+  "own_selector_missed": 46,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.chapters.close": {
+  "snaps": 4,
+  "own_selector_missed": 4,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.chapters.decade": {
+  "snaps": 35,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.chapters.chapter": 17,
+   "guidance.chapters.board": 8,
+   "guidance.chapters.gap": 2
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.chapters.gap": {
+  "snaps": 2,
+  "own_selector_missed": 2,
+  "selector_also_matches": {},
+  "invalid_css": true,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.chapters.open": {
+  "snaps": 12,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.chapters.sections": {
+  "snaps": 10,
+  "own_selector_missed": 10,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.chapters.years": {
+  "snaps": 30,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.chapters.decade": 4
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "chapters"
+   ],
+   "jsact": [
+    "chapters"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "chapters"
+   ]
+  }
+ },
+ "guidance.domain.decade": {
+  "snaps": 29,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.domain.open": 168,
+   "guidance.domain.how": 56,
+   "guidance.domain.seats": 39,
+   "guidance.domain.year": 27,
+   "guidance.domain.locked": 79
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "domain"
+   ],
+   "jsact": [
+    "domain"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "domain-Career",
+    "domain-Family",
+    "domain-Growth",
+    "domain-Health",
+    "domain-Love",
+    "domain-Mind"
+   ]
+  }
+ },
+ "guidance.domain.how": {
+  "snaps": 56,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.domain.open": 168,
+   "guidance.domain.seats": 39,
+   "guidance.domain.decade": 29,
+   "guidance.domain.year": 27,
+   "guidance.domain.locked": 79
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "domain"
+   ],
+   "jsact": [
+    "domain"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "domain-Career",
+    "domain-Family",
+    "domain-Growth",
+    "domain-Health",
+    "domain-Love",
+    "domain-Mind"
+   ]
+  }
+ },
+ "guidance.domain.locked": {
+  "snaps": 79,
+  "own_selector_missed": 79,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "domain"
+   ],
+   "jsact": [
+    "domain"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "domain-Career",
+    "domain-Family",
+    "domain-Growth",
+    "domain-Health",
+    "domain-Love",
+    "domain-Mind"
+   ]
+  }
+ },
+ "guidance.domain.open": {
+  "snaps": 168,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.chapters.open": 12,
+   "guidance.stars.open": 7,
+   "guidance.blueprint.open": 7
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "domain"
+   ],
+   "jsact": [
+    "domain"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "domain-Career",
+    "domain-Family",
+    "domain-Growth",
+    "domain-Health",
+    "domain-Love",
+    "domain-Mind"
+   ]
+  }
+ },
+ "guidance.domain.seats": {
+  "snaps": 39,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.domain.open": 168,
+   "guidance.domain.how": 56,
+   "guidance.domain.decade": 29,
+   "guidance.domain.year": 27,
+   "guidance.domain.locked": 79
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "domain"
+   ],
+   "jsact": [
+    "domain"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "domain-Career",
+    "domain-Family",
+    "domain-Growth",
+    "domain-Health",
+    "domain-Love",
+    "domain-Mind"
+   ]
+  }
+ },
+ "guidance.domain.year": {
+  "snaps": 27,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.domain.open": 168,
+   "guidance.domain.how": 56,
+   "guidance.domain.seats": 39,
+   "guidance.domain.decade": 29,
+   "guidance.domain.locked": 79
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "domain"
+   ],
+   "jsact": [
+    "domain"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "domain-Career",
+    "domain-Family",
+    "domain-Growth",
+    "domain-Health",
+    "domain-Love",
+    "domain-Mind"
+   ]
+  }
+ },
+ "guidance.domains": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "domains"
+   ],
+   "jsact": [
+    "domains"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "domains"
+   ]
+  }
+ },
+ "guidance.hub": {
+  "snaps": 42,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "upgrade.sheet": 26
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-guidance"
+   ],
+   "js": [
+    "gcat"
+   ],
+   "jsact": [
+    "gcat"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "guidance.mentor": {
+  "snaps": 21,
+  "own_selector_missed": 21,
+  "selector_also_matches": {},
+  "invalid_css": true,
+  "probe": {
+   "hash": [
+    "#/app-consultant"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "guidance.stars.close": {
+  "snaps": 4,
+  "own_selector_missed": 4,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "stars"
+   ],
+   "jsact": [
+    "stars"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "stars"
+   ]
+  }
+ },
+ "guidance.stars.guests": {
+  "snaps": 50,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "guidance.chapters.years": 23,
+   "guidance.chapters.decade": 3,
+   "guidance.stars.open": 7
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "stars"
+   ],
+   "jsact": [
+    "stars"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "stars"
+   ]
+  }
+ },
+ "guidance.stars.open": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "stars"
+   ],
+   "jsact": [
+    "stars"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "stars"
+   ]
+  }
+ },
+ "guidance.stars.years": {
+  "snaps": 11,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-reading"
+   ],
+   "js": [
+    "stars"
+   ],
+   "jsact": [
+    "stars"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "stars"
+   ]
+  }
+ },
+ "codex.entry": {
+  "snaps": 56,
+  "own_selector_missed": 56,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-codex"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "codex.hub": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "codex.entry": 56
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-codex"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "almanac.day": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-cat"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "almanac.day.cond.behind": {
+  "snaps": 2,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.day.cond.measures": 5
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-cond-DATE"
+   ]
+  }
+ },
+ "almanac.day.cond.measures": {
+  "snaps": 12,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-cond-DATE"
+   ]
+  }
+ },
+ "almanac.day.cond.open": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-cond-DATE"
+   ]
+  }
+ },
+ "almanac.day.cond.why.1": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": true,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-cond-DATE"
+   ]
+  }
+ },
+ "almanac.day.cond.why.2": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": true,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-cond-DATE"
+   ]
+  }
+ },
+ "almanac.day.sits.behind": {
+  "snaps": 5,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.month.sits.behind": 7,
+   "almanac.day.sits.week": 2
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-sits-DATE"
+   ]
+  }
+ },
+ "almanac.day.sits.lands": {
+  "snaps": 5,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-sits-DATE"
+   ]
+  }
+ },
+ "almanac.day.sits.open": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-sits-DATE"
+   ]
+  }
+ },
+ "almanac.day.sits.week": {
+  "snaps": 6,
+  "own_selector_missed": 6,
+  "selector_also_matches": {},
+  "invalid_css": true,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-sits-DATE"
+   ]
+  }
+ },
+ "almanac.day.sits.work.energy": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.month.sits.work.energy": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-sits-DATE"
+   ]
+  }
+ },
+ "almanac.day.sits.work.five": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.month.sits.work.five": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-sits-DATE"
+   ]
+  }
+ },
+ "almanac.day.sits.work.land": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.month.sits.work.land": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-day"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-day-sits-DATE"
+   ]
+  }
+ },
+ "almanac.hub": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "app.tabbar": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-today"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al ahb"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "almanac.month": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-cat"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "almanac.month.lands.domains": {
+  "snaps": 5,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-month-lands-DATE"
+   ]
+  }
+ },
+ "almanac.month.lands.open": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-month-lands-DATE"
+   ]
+  }
+ },
+ "almanac.month.sits.behind": {
+  "snaps": 7,
+  "own_selector_missed": 7,
+  "selector_also_matches": {},
+  "invalid_css": true,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-month-sits-DATE"
+   ]
+  }
+ },
+ "almanac.month.sits.open": {
+  "snaps": 7,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-month-sits-DATE"
+   ]
+  }
+ },
+ "almanac.month.sits.work.energy": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.day.sits.work.energy": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-month-sits-DATE"
+   ]
+  }
+ },
+ "almanac.month.sits.work.five": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.day.sits.work.five": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-month-sits-DATE"
+   ]
+  }
+ },
+ "almanac.month.sits.work.land": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.day.sits.work.land": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-month"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al adb amb adb-page"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-month-sits-DATE"
+   ]
+  }
+ },
+ "almanac.year": {
+  "snaps": 21,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "almanac.year.energy.close": {
+  "snaps": 21,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-energy",
+    "almanac-year-before-energy",
+    "almanac-year-now-energy"
+   ]
+  }
+ },
+ "almanac.year.energy.open": {
+  "snaps": 21,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-energy",
+    "almanac-year-before-energy",
+    "almanac-year-now-energy"
+   ]
+  }
+ },
+ "almanac.year.energy.portrait": {
+  "snaps": 63,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-energy",
+    "almanac-year-before-energy",
+    "almanac-year-now-energy"
+   ]
+  }
+ },
+ "almanac.year.energy.reactions": {
+  "snaps": 38,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-energy",
+    "almanac-year-before-energy",
+    "almanac-year-now-energy"
+   ]
+  }
+ },
+ "almanac.year.energy.signs": {
+  "snaps": 77,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-energy",
+    "almanac-year-before-energy",
+    "almanac-year-now-energy"
+   ]
+  }
+ },
+ "almanac.year.measures.domain": {
+  "snaps": 57,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-measures",
+    "almanac-year-before-measures",
+    "almanac-year-now-measures"
+   ]
+  }
+ },
+ "almanac.year.measures.open": {
+  "snaps": 21,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-measures",
+    "almanac-year-before-measures",
+    "almanac-year-now-measures"
+   ]
+  }
+ },
+ "almanac.year.zodiac.animal": {
+  "snaps": 42,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-zodiac",
+    "almanac-year-before-zodiac",
+    "almanac-year-now-zodiac"
+   ]
+  }
+ },
+ "almanac.year.zodiac.months": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-now-zodiac"
+   ]
+  }
+ },
+ "almanac.year.zodiac.open": {
+  "snaps": 21,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-zodiac",
+    "almanac-year-before-zodiac",
+    "almanac-year-now-zodiac"
+   ]
+  }
+ },
+ "almanac.year.zodiac.stars": {
+  "snaps": 25,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-zodiac",
+    "almanac-year-before-zodiac",
+    "almanac-year-now-zodiac"
+   ]
+  }
+ },
+ "almanac.year.zodiac.meetings": {
+  "snaps": 0,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {}
+ },
+ "almanac.year.zodiac.turns": {
+  "snaps": 13,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-year"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al yc"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "almanac-year-after-zodiac",
+    "almanac-year-before-zodiac",
+    "almanac-year-now-zodiac"
+   ]
+  }
+ },
+ "compat.add.current": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "compat.add.leave": 3
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/compat-friends"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "current"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.add.date": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/compat-friends"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "date"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.add.gender": {
+  "snaps": 15,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/compat-friends"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "gender"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.add.hour": {
+  "snaps": 12,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/compat-friends"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "hour"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.add.hourwindow": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/compat-friends"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "hourwindow"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.add.leave": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/compat-friends"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    "Leave the joining?/cfb-ask"
+   ],
+   "phase": [
+    "current"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.add.name": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/compat-friends"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "name"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.door": {
+  "snaps": 9,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-compat"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "cmp cmp-door",
+    "cmp cmp-door has"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "compat.fit.open": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "compat.meas.open": 6,
+   "compat.meas.measure": 18,
+   "compat.meas.behind": 6
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-compat"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "cmp cmp-page cmp-read"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "compat-fit"
+   ]
+  }
+ },
+ "compat.fit.reading": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-compat"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "cmp cmp-page cmp-read"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "compat-fit"
+   ]
+  }
+ },
+ "compat.meas.behind": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-compat"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "cmp cmp-page cmp-read"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "compat-meas"
+   ]
+  }
+ },
+ "compat.meas.measure": {
+  "snaps": 18,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-compat"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "cmp cmp-page cmp-read"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "compat-meas"
+   ]
+  }
+ },
+ "compat.meas.open": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-compat"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "cmp cmp-page cmp-read"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "compat-meas"
+   ]
+  }
+ },
+ "compat.reveal": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-compat"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "cmp cmp-cat"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "profile": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-profile"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "profile.auth": {
+  "snaps": 0,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {}
+ },
+ "profile.chart": {
+  "snaps": 6,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-pillars"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "profile.hour.intro": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/chart-resonance"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "profile.hour.question": {
+  "snaps": 9,
+  "own_selector_missed": 9,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/chart-resonance"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "profile.hour.result": {
+  "snaps": 3,
+  "own_selector_missed": 3,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/chart-resonance"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "profile.recovery": {
+  "snaps": 0,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {}
+ },
+ "upgrade.ceremony": {
+  "snaps": 0,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {}
+ },
+ "upgrade.sheet": {
+  "snaps": 26,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-guidance"
+   ],
+   "js": [
+    "gcat"
+   ],
+   "jsact": [
+    "gcat"
+   ],
+   "mains": [
+    ""
+   ],
+   "dlg": [
+    "Upgrade/mo-modal-sheet"
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ },
+ "upgrade.welcome": {
+  "snaps": 0,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {}
+ },
+ "app.error": {
+  "snaps": 0,
+  "own_selector_missed": 0,
+  "selector_also_matches": {},
+  "invalid_css": false,
+  "probe": {}
+ },
+ "app.tabbar": {
+  "snaps": 3,
+  "own_selector_missed": 0,
+  "selector_also_matches": {
+   "reading.catalogue": 12,
+   "reading.share": 6,
+   "reading.sheet": 30,
+   "reading.energy": 30,
+   "reading.energy.own.nature": 30,
+   "reading.energy.own.hold": 30,
+   "reading.energy.own.why": 30,
+   "reading.energy.fn.open": 30,
+   "reading.energy.fn.keywords": 60,
+   "reading.energy.fn.measures": 30,
+   "reading.energy.fn.remedy": 30,
+   "reading.energy.fn.where": 13,
+   "reading.dm.who": 6,
+   "reading.dm.core": 6,
+   "reading.dm.run": 6,
+   "reading.dm.condition": 6,
+   "reading.dm.energies": 12,
+   "reading.daymaster.head": 6,
+   "reading.daymaster.sign": 6,
+   "reading.daymaster.claims": 6,
+   "reading.daymaster.five": 6,
+   "reading.daymaster.run": 6,
+   "reading.daymaster.edge": 6,
+   "reading.daymaster.type": 6,
+   "profile.chart": 6,
+   "guidance.hub": 42,
+   "guidance.domains": 7,
+   "guidance.domain.open": 168,
+   "guidance.domain.how": 56,
+   "guidance.domain.seats": 39,
+   "guidance.domain.decade": 29,
+   "guidance.domain.year": 27,
+   "guidance.chapters.open": 12,
+   "guidance.chapters.chapter": 46,
+   "guidance.chapters.decade": 35,
+   "guidance.chapters.board": 26,
+   "guidance.chapters.sections": 10,
+   "guidance.chapters.years": 30,
+   "guidance.chapters.close": 4,
+   "guidance.stars.open": 7,
+   "guidance.stars.guests": 50,
+   "guidance.stars.years": 11,
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.structure": 4,
+   "guidance.blueprint.runs": 4,
+   "guidance.blueprint.season": 5,
+   "guidance.blueprint.seen": 3,
+   "guidance.blueprint.unseen": 4,
+   "guidance.blueprint.pairings": 4,
+   "codex.hub": 7,
+   "codex.entry": 56,
+   "guidance.mentor": 21,
+   "upgrade.sheet": 26,
+   "almanac.hub": 7,
+   "almanac.day": 7,
+   "almanac.day.sits.open": 7,
+   "almanac.day.sits.lands": 5,
+   "almanac.day.sits.week": 6,
+   "almanac.day.sits.behind": 5,
+   "almanac.day.sits.work.energy": 3,
+   "almanac.day.sits.work.land": 3,
+   "almanac.day.sits.work.five": 3,
+   "almanac.day.cond.open": 7,
+   "almanac.day.cond.measures": 12,
+   "almanac.day.cond.why.1": 3,
+   "almanac.day.cond.why.2": 3,
+   "almanac.month": 7,
+   "almanac.month.sits.open": 7,
+   "almanac.month.sits.behind": 7,
+   "almanac.month.sits.work.energy": 3,
+   "almanac.month.sits.work.land": 3,
+   "almanac.month.sits.work.five": 3,
+   "almanac.month.lands.open": 7,
+   "almanac.month.lands.domains": 5,
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57,
+   "compat.door": 9,
+   "compat.reveal": 6,
+   "compat.fit.open": 6,
+   "compat.fit.reading": 6,
+   "compat.meas.open": 6,
+   "compat.meas.measure": 18,
+   "compat.meas.behind": 6,
+   "profile": 3,
+   "guidance.domain.locked": 79,
+   "guidance.stars.close": 4,
+   "almanac.day.cond.behind": 2,
+   "guidance.chapters.gap": 2
+  },
+  "invalid_css": false,
+  "probe": {
+   "hash": [
+    "#/app-today"
+   ],
+   "js": [
+    ""
+   ],
+   "jsact": [
+    ""
+   ],
+   "mains": [
+    "al ahb"
+   ],
+   "dlg": [
+    ""
+   ],
+   "phase": [
+    "None"
+   ],
+   "leaf": [
+    "None"
+   ]
+  }
+ }
+}

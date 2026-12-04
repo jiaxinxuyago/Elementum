@@ -1,0 +1,101 @@
+pages with a snapshot 128 | signal exact on every snapshot and on no other page 36
+GOOD: firstrun.loading, firstrun.step1, firstrun.step2, firstrun.step3, firstrun.step4, firstrun.step4a, firstrun.step5, firstrun.step6, firstrun.step6a, firstrun.step7, firstrun.step7a, firstrun.welcome, reading.daymaster.claims, reading.daymaster.five, reading.daymaster.head, reading.daymaster.sign, reading.daymaster.type, reading.dm.condition, reading.dm.core, reading.dm.run, reading.dm.who, reading.energy, reading.energy.fn.keywords, reading.energy.fn.measures, reading.energy.own.hold, reading.energy.own.why, reading.share, reading.sheet, compat.add.date, compat.add.gender, compat.add.hour, compat.add.hourwindow, compat.add.leave, compat.add.name, profile.chart, upgrade.sheet
+revelation.naming | also revelation.story.who:3,revelation.story.model:3,revelation.story.cond:3,revelation.story.energy:15,revelation.story.rx:3 | untestable: screen reveal
+revelation.story.cond | also revelation.naming:9,revelation.story.who:3,revelation.story.model:3,revelation.story.energy:15,revelation.story.rx:3 | untestable: screen reveal
+revelation.story.energy | also revelation.naming:9,revelation.story.who:3,revelation.story.model:3,revelation.story.cond:3,revelation.story.rx:3 | untestable: screen reveal
+revelation.story.model | also revelation.naming:9,revelation.story.who:3,revelation.story.cond:3,revelation.story.energy:15,revelation.story.rx:3 | untestable: screen reveal
+revelation.story.rx | also revelation.naming:9,revelation.story.who:3,revelation.story.model:3,revelation.story.cond:3,revelation.story.energy:15 | untestable: screen reveal
+revelation.story.who | also revelation.naming:9,revelation.story.model:3,revelation.story.cond:3,revelation.story.energy:15,revelation.story.rx:3 | untestable: screen reveal
+reading.catalogue | also reading.share:6,reading.sheet:30
+reading.daymaster.edge | also reading.daymaster.sign:6
+reading.daymaster.run | also reading.daymaster.type:6
+reading.dm.energies | misses own 6/12
+reading.energy.fn.open | also reading.energy.fn.keywords:60,reading.energy.fn.measures:30,reading.energy.fn.remedy:30,reading.energy.fn.where:13
+reading.energy.fn.remedy | also reading.energy.fn.where:13
+reading.energy.fn.where | also reading.energy.fn.remedy:30
+reading.energy.own.nature | also reading.energy.own.hold:30,reading.energy.own.why:30
+reading.wordsheet | no snapshot
+guidance.blueprint.open | misses own 7/7
+guidance.blueprint.pairings | misses own 4/4
+guidance.blueprint.runs | misses own 4/4
+guidance.blueprint.season | misses own 5/5
+guidance.blueprint.seen | misses own 3/3
+guidance.blueprint.structure | misses own 4/4
+guidance.blueprint.unseen | misses own 4/4
+guidance.chapters.board | misses own 26/26 | untestable: selector is not CSS
+guidance.chapters.chapter | misses own 46/46
+guidance.chapters.close | misses own 4/4
+guidance.chapters.decade | misses own 35/35
+guidance.chapters.gap | misses own 2/2 | untestable: selector is not CSS
+guidance.chapters.open | misses own 12/12
+guidance.chapters.sections | misses own 10/10
+guidance.chapters.years | misses own 30/30
+guidance.domain.decade | misses own 29/29
+guidance.domain.how | misses own 56/56
+guidance.domain.locked | misses own 79/79
+guidance.domain.open | misses own 168/168
+guidance.domain.seats | misses own 39/39
+guidance.domain.year | misses own 27/27
+guidance.domains | misses own 7/7
+guidance.hub | also upgrade.sheet:26 | untestable: screen gcat
+guidance.mentor | untestable: selector is not CSS
+guidance.stars.close | misses own 4/4
+guidance.stars.guests | misses own 50/50
+guidance.stars.open | misses own 7/7
+guidance.stars.years | misses own 11/11
+codex.entry | misses own 56/56
+codex.hub | also codex.entry:56
+almanac.day | untestable: screen cat
+almanac.day.cond.behind | also almanac.day.cond.measures:5 | untestable: screen cond
+almanac.day.cond.measures | untestable: screen cond
+almanac.day.cond.open | untestable: screen cond
+almanac.day.cond.why.1 | also almanac.day.cond.open:7,almanac.day.cond.measures:12,almanac.day.cond.why.2:3,almanac.day.cond.behind:2 | untestable: screen cond; selector is not CSS
+almanac.day.cond.why.2 | also almanac.day.cond.open:7,almanac.day.cond.measures:12,almanac.day.cond.why.1:3,almanac.day.cond.behind:2 | untestable: screen cond; selector is not CSS
+almanac.day.sits.behind | also almanac.day.sits.week:2 | untestable: screen sits
+almanac.day.sits.lands | untestable: screen sits
+almanac.day.sits.open | untestable: screen sits
+almanac.day.sits.week | also almanac.day.sits.open:7,almanac.day.sits.lands:5,almanac.day.sits.behind:5,almanac.day.sits.work.energy:3,almanac.day.sits.work.land:3 ... | untestable: screen sits; selector is not CSS
+almanac.day.sits.work.energy | untestable: screen sits
+almanac.day.sits.work.five | untestable: screen sits
+almanac.day.sits.work.land | untestable: screen sits
+almanac.hub | also app.tabbar:3
+almanac.month | untestable: screen cat
+almanac.month.lands.domains | untestable: screen lands
+almanac.month.lands.open | untestable: screen lands
+almanac.month.sits.behind | also almanac.month.sits.open:7,almanac.month.sits.work.energy:3,almanac.month.sits.work.land:3,almanac.month.sits.work.five:3 | untestable: screen sits; selector is not CSS
+almanac.month.sits.open | untestable: screen sits
+almanac.month.sits.work.energy | untestable: screen sits
+almanac.month.sits.work.five | untestable: screen sits
+almanac.month.sits.work.land | untestable: screen sits
+almanac.year | also almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21,almanac.year.energy.signs:77 ...
+almanac.year.energy.close | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.signs:77 ...
+almanac.year.energy.open | also almanac.year:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21,almanac.year.energy.signs:77 ...
+almanac.year.energy.portrait | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.reactions:38,almanac.year.energy.close:21,almanac.year.energy.signs:77 ...
+almanac.year.energy.reactions | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.close:21,almanac.year.energy.signs:77 ...
+almanac.year.energy.signs | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.measures.domain | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.measures.open | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.zodiac.animal | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.zodiac.months | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.zodiac.open | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.zodiac.stars | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.zodiac.meetings | no snapshot | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+almanac.year.zodiac.turns | also almanac.year:21,almanac.year.energy.open:21,almanac.year.energy.portrait:63,almanac.year.energy.reactions:38,almanac.year.energy.close:21 ...
+compat.add.current | also compat.add.leave:3
+compat.door | untestable: screen door
+compat.fit.open | untestable: screen fit
+compat.fit.reading | untestable: screen fit
+compat.meas.behind | untestable: screen meas
+compat.meas.measure | untestable: screen meas
+compat.meas.open | untestable: screen meas
+compat.reveal | untestable: screen reveal
+profile | untestable: text
+profile.auth | no snapshot
+profile.hour.intro | also profile.hour.question:9,profile.hour.result:3 | untestable: text
+profile.hour.question | also profile.hour.intro:3,profile.hour.result:3 | untestable: text
+profile.hour.result | also profile.hour.intro:3,profile.hour.question:9 | untestable: text
+profile.recovery | no snapshot
+upgrade.ceremony | no snapshot | untestable: nothing testable; text
+upgrade.welcome | no snapshot | untestable: nothing testable; text
+app.error | no snapshot | untestable: nothing testable; text
+app.tabbar | also reading.catalogue:12,reading.share:6,reading.sheet:30,reading.energy:30,reading.energy.own.nature:30 ...

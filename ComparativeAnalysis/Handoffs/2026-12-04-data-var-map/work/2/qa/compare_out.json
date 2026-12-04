@@ -1,0 +1,1479 @@
+{
+ "new": [
+  [
+   "guidance.chapters.open",
+   "text",
+   "div.paper.dpp-page.dpp-open > div.lc-ages.many > span.lc-age.l > b~11/600",
+   [
+    "advisor",
+    "seeker"
+   ],
+   4,
+   [
+    "14 to 23"
+   ]
+  ],
+  [
+   "guidance.chapters.open",
+   "text",
+   "div.paper.dpp-page.dpp-open > div.lc-ages.many > span.lc-age.l > span.lc-agenow",
+   [
+    "advisor",
+    "seeker"
+   ],
+   4,
+   [
+    "now, you are 23"
+   ]
+  ],
+  [
+   "guidance.chapters.open",
+   "text",
+   "div.paper.dpp-page.dpp-open > div.lc-ages.many > span.lc-age.r > b~11/600",
+   [
+    "free",
+    "seeker"
+   ],
+   3,
+   [
+    "63 to 72"
+   ]
+  ],
+  [
+   "guidance.chapters.open",
+   "text",
+   "div.paper.dpp-page.dpp-open > div.lc-ages.many > span.lc-age.r > span.lc-agenow",
+   [
+    "free",
+    "seeker"
+   ],
+   3,
+   [
+    "now, you are 64"
+   ]
+  ],
+  [
+   "guidance.chapters.open",
+   "text",
+   "div.paper.dpp-page.dpp-open > div.lc-ages > span.lc-age.l > b~12/600",
+   [
+    "advisor"
+   ],
+   2,
+   [
+    "18 to 27"
+   ]
+  ],
+  [
+   "guidance.chapters.open",
+   "text",
+   "div.paper.dpp-page.dpp-open > div.lc-ages > span.lc-age.l > span.lc-agenow",
+   [
+    "advisor"
+   ],
+   2,
+   [
+    "now, you are 27"
+   ]
+  ]
+ ],
+ "fixedvary": [
+  [
+   "profile.chart",
+   "text",
+   "div.screen-pad > div.bazi-chart > div.bz-col > div.bz-cap",
+   3,
+   [
+    "Hour",
+    "Month",
+    "Year"
+   ],
+   "new values:0"
+  ],
+  [
+   "profile.chart",
+   "text",
+   "div.reading > div.reading-fill > div.screen-pad > div~11/400",
+   2,
+   [
+    "Each of the eight characters pairs with its element. The day stem is your Day Master.",
+    "Each of the eight characters pairs with its element. The day stem is your Day Master. The Hour pillar completes once your birth time is set."
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.domain.how",
+   "text",
+   "div.scr2 > div.jstage > div.lf-foot > span.lf-hint",
+   2,
+   [
+    "Tap to go on",
+    "The end of this section"
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.domain.seats",
+   "text",
+   "div.scr2 > div.jstage > div.lf-foot > span.lf-hint",
+   2,
+   [
+    "Tap to go on",
+    "The end of this section"
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.domain.year",
+   "text",
+   "div.scr2 > div.jstage > div.lf-foot > span.lf-hint",
+   2,
+   [
+    "Tap to go on",
+    "The end of this section"
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.chapters.chapter",
+   "text",
+   "div.scr2 > div.jstage > div.lf-foot > span.lf-hint",
+   2,
+   [
+    "Tap to go on",
+    "The end of this section"
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.chapters.decade",
+   "text",
+   "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec",
+   4,
+   [
+    "The energy",
+    "The years of this decade",
+    "This decade favours",
+    "Working with it"
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.chapters.decade",
+   "text",
+   "div.scr2 > div.jstage > div.lf-foot > span.lf-hint",
+   2,
+   [
+    "Tap to go on",
+    "The end of this section"
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.chapters.sections",
+   "text",
+   "div.dpp.dpp-chapters > div.paper.dpp-page.lc-pg > div.fit-b > span.lc-sec",
+   3,
+   [
+    "The years of this decade",
+    "This decade favours",
+    "Working with it"
+   ],
+   "new values:0"
+  ],
+  [
+   "guidance.blueprint.structure",
+   "text",
+   "div.paper.dpp-page > div.fit-b > div.dpp-item > span.dpp-meta",
+   2,
+   [
+    "what protects it · Alchemist decade 2077 to 2086",
+    "why · the revealed-stem rule"
+   ],
+   "new values:1"
+  ],
+  [
+   "guidance.blueprint.pairings",
+   "text",
+   "div.bpf.bpf-gates.m-ties > div.bpf-row.bpf-branches > span.bpf-cell > small~9/400/uc",
+   4,
+   [
+    "Day",
+    "Hour",
+    "Month",
+    "Year"
+   ],
+   "new values:1"
+  ],
+  [
+   "guidance.blueprint.pairings",
+   "text",
+   "div.scr2 > div.jstage > div.lf-foot > span.lf-hint",
+   2,
+   [
+    "Tap to go on",
+    "The end of this section"
+   ],
+   "new values:0"
+  ],
+  [
+   "upgrade.sheet",
+   "text",
+   "div.el-frame > div~16/400 > div~16/400 > button~11/400/uc",
+   4,
+   [
+    "Available after beta",
+    "Become a Founding member",
+    "Current plan",
+    "You have full access"
+   ],
+   "new values:1"
+  ],
+  [
+   "almanac.day.sits.week",
+   "text",
+   "main.al.adb.adb-page > div.alp-host > div.lf-foot > span.lf-hint",
+   2,
+   [
+    "Tap to go on",
+    "The end of this section"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.day.sits.behind",
+   "icon",
+   "div.al-card.al-behind > button.al-door > span.al-doorgo > svg",
+   3,
+   [
+    "jny-ico-arrow-r",
+    "jny-ico-chev-r",
+    "jny-ico-lock"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.day.sits.work.land",
+   "text",
+   "div.al-land > div.al-landrow > span.al-landgate.hit > small~9/400/uc",
+   3,
+   [
+    "Day Gate",
+    "Month Gate",
+    "Year Gate"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.day.sits.work.land",
+   "text",
+   "div.al-land > div.al-landrow > span.al-landgate > small~9/400/uc",
+   3,
+   [
+    "Day Gate",
+    "Hour Gate",
+    "Year Gate"
+   ],
+   "new values:1"
+  ],
+  [
+   "almanac.day.cond.measures",
+   "text",
+   "div.al-behind > button.al-door > span.al-doortxt > small~13/400",
+   3,
+   [
+    "The seats, the gods and the stars behind the five measures",
+    "The seats, the gods and the stars behind the five measures. With Advisor",
+    "The ten gods"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.day.cond.measures",
+   "icon",
+   "div.al-behind > button.al-door > span.al-doorgo > svg",
+   3,
+   [
+    "jny-ico-arrow-r",
+    "jny-ico-chev-r",
+    "jny-ico-lock"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.month.sits.behind",
+   "icon",
+   "div.al-card.al-behind > button.al-door > span.al-doorgo > svg",
+   3,
+   [
+    "jny-ico-arrow-r",
+    "jny-ico-chev-r",
+    "jny-ico-lock"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.month.sits.work.land",
+   "text",
+   "div.al-land > div.al-landrow > span.al-landgate > small~9/400/uc",
+   3,
+   [
+    "Day Gate",
+    "Month Gate",
+    "Year Gate"
+   ],
+   "new values:1"
+  ],
+  [
+   "almanac.month.sits.work.land",
+   "text",
+   "div.al-land > div.al-landrow > span.al-landgate.hit > small~9/400/uc",
+   4,
+   [
+    "Day Gate",
+    "Hour Gate",
+    "Month Gate",
+    "Year Gate"
+   ],
+   "new values:1"
+  ],
+  [
+   "almanac.year.energy.open",
+   "text",
+   "ol.alp-toc > button.alp-tocrow > span.t > b~20/600",
+   5,
+   [
+    "The close",
+    "The portrait",
+    "The reactions",
+    "The sign of that year",
+    "The two signs"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.energy.open",
+   "icon",
+   "div.alp-sec > ol.alp-toc > button.alp-tocrow > svg",
+   2,
+   [
+    "jny-ico-chev-r",
+    "jny-ico-lock"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.zodiac.open",
+   "text",
+   "div.alp-sec > ol.alp-toc > button.alp-tocrow > span.n",
+   4,
+   [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "new values:1"
+  ],
+  [
+   "almanac.year.zodiac.open",
+   "text",
+   "ol.alp-toc > button.alp-tocrow > span.t > b~20/600",
+   4,
+   [
+    "Month by month",
+    "The animal and the seasons",
+    "The stars",
+    "The turning points"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.zodiac.open",
+   "icon",
+   "div.alp-sec > ol.alp-toc > button.alp-tocrow > svg",
+   2,
+   [
+    "jny-ico-chev-r",
+    "jny-ico-lock"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.zodiac.animal",
+   "text",
+   "div.alp-host > section.alp.paper > div.alp-guide.one > span~9/400/uc",
+   3,
+   [
+    "Part 1 of 2",
+    "Part 1 of 3",
+    "Part 1 of 4"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.zodiac.stars",
+   "text",
+   "div.alp-host > section.alp.paper > div.alp-guide.one > b~9/500/uc",
+   2,
+   [
+    "The stars",
+    "The stars and the turning points"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.zodiac.stars",
+   "text",
+   "div.alp-host > section.alp.paper > div.alp-guide.one > span~9/400/uc",
+   3,
+   [
+    "Part 2 of 2",
+    "Part 2 of 3",
+    "Part 2 of 4"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.zodiac.turns",
+   "text",
+   "div.alp-host > section.alp.paper > div.alp-guide.one > span~9/400/uc",
+   2,
+   [
+    "Part 3 of 3",
+    "Part 3 of 4"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.measures.open",
+   "text",
+   "div.alp-sec > div.paper-data.yc-sixbox > div.al-l > span~10/600/uc",
+   2,
+   [
+    "Six parts of your life",
+    "Six parts of your life · tap to read"
+   ],
+   "new values:0"
+  ],
+  [
+   "compat.add.name",
+   "mark",
+   "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > svg.cfb-ringsvg",
+   4,
+   [
+    "You, The Field. Mara, not yet known.",
+    "You, The Field. Them, not yet known.",
+    "You, The Rain. Mara, not yet known.",
+    "You, The Rain. Them, not yet known."
+   ],
+   "new values:4"
+  ],
+  [
+   "compat.add.date",
+   "mark",
+   "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > svg.cfb-ringsvg",
+   4,
+   [
+    "You, The Field. Mara, not yet known.",
+    "You, The Field. Them, not yet known.",
+    "You, The Rain. Mara, not yet known.",
+    "You, The Rain. Them, not yet known."
+   ],
+   "new values:4"
+  ],
+  [
+   "compat.add.hour",
+   "mark",
+   "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > svg.cfb-ringsvg",
+   7,
+   [
+    "You, The Field. Mara, The Blade.",
+    "You, The Field. Mara, The Field.",
+    "You, The Field. Mara, The Ocean.",
+    "You, The Field. Them, The Jewel.",
+    "You, The Rain. Mara, The Oak."
+   ],
+   "new values:7"
+  ],
+  [
+   "compat.add.gender",
+   "mark",
+   "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > svg.cfb-ringsvg",
+   7,
+   [
+    "You, The Field. Mara, The Blade.",
+    "You, The Field. Mara, The Field.",
+    "You, The Field. Mara, The Ocean.",
+    "You, The Field. Them, The Jewel.",
+    "You, The Rain. Mara, The Oak."
+   ],
+   "new values:7"
+  ],
+  [
+   "compat.add.hourwindow",
+   "mark",
+   "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > svg.cfb-ringsvg",
+   3,
+   [
+    "You, The Field. Mara, The Blade.",
+    "You, The Field. Mara, The Ocean.",
+    "You, The Rain. Mara, The Sun."
+   ],
+   "new values:3"
+  ],
+  [
+   "compat.add.current",
+   "mark",
+   "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > svg.cfb-ringsvg",
+   5,
+   [
+    "You, The Field. Mara, The Blade.",
+    "You, The Field. Mara, The Ocean.",
+    "You, The Field. Them, The Jewel.",
+    "You, The Rain. Mara, The Sun.",
+    "You, The Rain. Them, The Jewel."
+   ],
+   "new values:5"
+  ],
+  [
+   "compat.meas.behind",
+   "text",
+   "div.cmp-behind > button.cmp-row.door > span.cmp-rowtxt > small~13/400",
+   3,
+   [
+    "Clashes and combinations",
+    "The seats and the signs behind the seven measures",
+    "The seats and the signs behind the seven measures. With Advisor"
+   ],
+   "new values:0"
+  ],
+  [
+   "compat.meas.behind",
+   "icon",
+   "div.cmp-behind > button.cmp-row.door > span.cmp-rowgo > svg",
+   3,
+   [
+    "ico-arrow-r",
+    "ico-chev-r",
+    "ico-lock"
+   ],
+   "new values:0"
+  ],
+  [
+   "profile",
+   "text",
+   "div.el-shell > div.el-frame > span~12/500/uc",
+   4,
+   [
+    "Advisor · $19.99/mo",
+    "Free · $0",
+    "◦",
+    "✦"
+   ],
+   "new values:1"
+  ],
+  [
+   "guidance.stars.close",
+   "text",
+   "div.paper.dpp-page.dpp-starpage > div.fit-b.fit-tail > div.dpp-lock > button.el-domsheet-cta.dpp-lockbtn",
+   2,
+   [
+    "Open with Advisor",
+    "Open with Seeker"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.energy.reactions",
+   "text",
+   "section.alp.paper > div.alp-sec > div.yc-lock > button.yc-lockbtn",
+   2,
+   [
+    "Open with Advisor",
+    "Open with Seeker"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.energy.signs",
+   "text",
+   "div.alp-host > section.alp.paper > div.alp-sec > button.yc-lockbtn",
+   2,
+   [
+    "Open with Advisor",
+    "Read your sign with Advisor"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.zodiac.stars",
+   "text",
+   "section.alp.paper > div.alp-sec > div.yc-lock > button.yc-lockbtn",
+   2,
+   [
+    "Open with Advisor",
+    "Open with Seeker"
+   ],
+   "new values:0"
+  ],
+  [
+   "almanac.year.measures.open",
+   "text",
+   "section.alp.paper > div.alp-sec > div.yc-lock > button.yc-lockbtn",
+   2,
+   [
+    "Open with Advisor",
+    "Open with Seeker"
+   ],
+   "new values:0"
+  ]
+ ],
+ "tier": [
+  [
+   "guidance.chapters.board",
+   "Underneath heading of the chapter",
+   "from",
+   "seeker",
+   "seen at",
+   [
+    "advisor",
+    "free",
+    "seeker"
+   ]
+  ],
+  [
+   "almanac.year.energy.signs",
+   "Own sign: paragraphs",
+   "from",
+   "advisor",
+   "seen at",
+   [
+    "advisor",
+    "seeker"
+   ]
+  ],
+  [
+   "almanac.year.energy.signs",
+   "World’s sign: part paragraph",
+   "from",
+   "advisor",
+   "seen at",
+   [
+    "advisor",
+    "seeker"
+   ]
+  ],
+  [
+   "almanac.year.energy.signs",
+   "World’s sign: part heading",
+   "from",
+   "advisor",
+   "seen at",
+   [
+    "advisor",
+    "seeker"
+   ]
+  ],
+  [
+   "almanac.year.energy.signs",
+   "Own sign: heading with no birth hour",
+   "from",
+   "advisor",
+   "seen at",
+   [
+    "advisor",
+    "seeker"
+   ]
+  ],
+  [
+   "almanac.year.energy.signs",
+   "Own sign: line heading",
+   "from",
+   "advisor",
+   "seen at",
+   [
+    "advisor",
+    "seeker"
+   ]
+  ],
+  [
+   "compat.fit.reading",
+   "The reading of the pair",
+   "from",
+   "seeker",
+   "seen at",
+   [
+    "advisor",
+    "free"
+   ]
+  ],
+  [
+   "almanac.year.energy.reactions",
+   "Lock line: the whole year opens with Advisor",
+   "from",
+   "seeker",
+   "seen at",
+   [
+    "free",
+    "seeker"
+   ]
+  ],
+  [
+   "almanac.year.zodiac.stars",
+   "Lock line: the whole year opens with Advisor",
+   "from",
+   "seeker",
+   "seen at",
+   [
+    "free",
+    "seeker"
+   ]
+  ],
+  [
+   "almanac.year.measures.open",
+   "Lock line: the whole year opens with Advisor",
+   "from",
+   "seeker",
+   "seen at",
+   [
+    "free",
+    "seeker"
+   ]
+  ]
+ ],
+ "unseen": [
+  [
+   "reading.daymaster.type",
+   "Type line (a Balanced chart)",
+   "free",
+   "text.template"
+  ],
+  [
+   "reading.dm.energies",
+   "Heading of a Balanced chart",
+   "free",
+   "text.template"
+  ],
+  [
+   "reading.dm.run",
+   "Codex: how the condition works",
+   "free",
+   "text.reading"
+  ],
+  [
+   "reading.dm.run",
+   "Codex: which element is Body and which is Mind",
+   "free",
+   "text.template"
+  ],
+  [
+   "reading.dm.run",
+   "Codex: score line",
+   "free",
+   "text.template"
+  ],
+  [
+   "reading.dm.run",
+   "Codex: test row, passed or not and its points",
+   "free",
+   "derived"
+  ],
+  [
+   "reading.dm.run",
+   "Codex: test row, the line",
+   "free",
+   "text.template"
+  ],
+  [
+   "reading.energy.fn.measures",
+   "Measure: the line for your level (planned)",
+   "free",
+   "text.reading"
+  ],
+  [
+   "guidance.blueprint.structure",
+   "What protects it",
+   "advisor",
+   "text.template"
+  ],
+  [
+   "guidance.chapters.board",
+   "Years of this decade: year",
+   "free",
+   "derived"
+  ],
+  [
+   "guidance.chapters.board",
+   "Years of this decade: ink dot",
+   "free",
+   "image"
+  ],
+  [
+   "guidance.chapters.board",
+   "Years of this decade: lift arrows",
+   "free",
+   "metric"
+  ],
+  [
+   "guidance.chapters.board",
+   "Lock line of the years",
+   "free",
+   "text.template"
+  ],
+  [
+   "guidance.chapters.chapter",
+   "Decade line",
+   "seeker",
+   "text.reading"
+  ],
+  [
+   "guidance.chapters.decade",
+   "Year card: new decade line",
+   "advisor",
+   "text.template"
+  ],
+  [
+   "guidance.chapters.years",
+   "This decade favours: lean into and over",
+   "seeker",
+   "text.reading"
+  ],
+  [
+   "guidance.chapters.years",
+   "This decade favours: part-of-life mark",
+   "seeker",
+   "icon"
+  ],
+  [
+   "guidance.domain.open",
+   "Measure line (planned)",
+   "free",
+   "text.reading"
+  ],
+  [
+   "guidance.domain.open",
+   "Measure ask line (planned)",
+   "free",
+   "text.reading"
+  ],
+  [
+   "guidance.domains",
+   "Scroll: seat pips",
+   "free",
+   "derived"
+  ],
+  [
+   "guidance.mentor",
+   "Conversation: your messages",
+   "advisor",
+   "derived"
+  ],
+  [
+   "guidance.mentor",
+   "Conversation: the Mentor's answers",
+   "advisor",
+   "derived"
+  ],
+  [
+   "guidance.mentor",
+   "Mentor context (sent to the model, never drawn)",
+   "advisor",
+   "text.reading"
+  ],
+  [
+   "compat.meas.behind",
+   "Eyebrow of the facts: the two Day Master stems",
+   "advisor",
+   "derived"
+  ],
+  [
+   "compat.meas.behind",
+   "Facts each measure was read from",
+   "advisor",
+   "text.template"
+  ],
+  [
+   "compat.reveal",
+   "Them: Day Master seal",
+   "free",
+   "image"
+  ],
+  [
+   "compat.reveal",
+   "Them: archetype name",
+   "free",
+   "text.vocab"
+  ],
+  [
+   "compat.reveal",
+   "Them: sign in words",
+   "free",
+   "derived"
+  ],
+  [
+   "profile",
+   "Signed in line: the account email",
+   "free",
+   "derived"
+  ],
+  [
+   "upgrade.sheet",
+   "Resume card: the account email",
+   "free",
+   "derived"
+  ]
+ ],
+ "page_tiers": {
+  "reading.catalogue": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.share": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.sheet": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.own.nature": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.own.hold": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.own.why": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.fn.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.fn.keywords": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.fn.measures": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.fn.remedy": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.energy.fn.where": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.dm.who": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.dm.core": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.dm.run": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.dm.condition": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.dm.energies": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.daymaster.head": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.daymaster.sign": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.daymaster.claims": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.daymaster.five": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.daymaster.run": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.daymaster.edge": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "reading.daymaster.type": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "profile.chart": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.hub": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.domains": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.domain.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.domain.how": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.domain.seats": [
+   "advisor",
+   "seeker"
+  ],
+  "guidance.domain.decade": [
+   "advisor"
+  ],
+  "guidance.domain.year": [
+   "advisor"
+  ],
+  "guidance.chapters.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.chapters.chapter": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.chapters.decade": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.chapters.board": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.chapters.sections": [
+   "advisor",
+   "seeker"
+  ],
+  "guidance.chapters.years": [
+   "advisor"
+  ],
+  "guidance.chapters.close": [
+   "advisor",
+   "seeker"
+  ],
+  "guidance.stars.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.stars.guests": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.stars.years": [
+   "advisor"
+  ],
+  "guidance.blueprint.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.blueprint.structure": [
+   "advisor"
+  ],
+  "guidance.blueprint.runs": [
+   "advisor"
+  ],
+  "guidance.blueprint.season": [
+   "advisor"
+  ],
+  "guidance.blueprint.seen": [
+   "advisor"
+  ],
+  "guidance.blueprint.unseen": [
+   "advisor"
+  ],
+  "guidance.blueprint.pairings": [
+   "advisor"
+  ],
+  "codex.hub": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "codex.entry": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "guidance.mentor": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "upgrade.sheet": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.hub": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.day": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.day.sits.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.day.sits.lands": [
+   "advisor",
+   "seeker"
+  ],
+  "almanac.day.sits.week": [
+   "advisor",
+   "seeker"
+  ],
+  "almanac.day.sits.behind": [
+   "advisor",
+   "free"
+  ],
+  "almanac.day.sits.work.energy": [
+   "advisor"
+  ],
+  "almanac.day.sits.work.land": [
+   "advisor"
+  ],
+  "almanac.day.sits.work.five": [
+   "advisor"
+  ],
+  "almanac.day.cond.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.day.cond.measures": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.day.cond.why.1": [
+   "advisor"
+  ],
+  "almanac.day.cond.why.2": [
+   "advisor"
+  ],
+  "almanac.month": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.month.sits.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.month.sits.behind": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.month.sits.work.energy": [
+   "advisor"
+  ],
+  "almanac.month.sits.work.land": [
+   "advisor"
+  ],
+  "almanac.month.sits.work.five": [
+   "advisor"
+  ],
+  "almanac.month.lands.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.month.lands.domains": [
+   "advisor",
+   "seeker"
+  ],
+  "almanac.year": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.energy.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.energy.portrait": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.energy.reactions": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.energy.close": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.energy.signs": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.zodiac.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.zodiac.animal": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.zodiac.stars": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.zodiac.turns": [
+   "advisor",
+   "seeker"
+  ],
+  "almanac.year.zodiac.months": [
+   "advisor"
+  ],
+  "almanac.year.measures.open": [
+   "advisor",
+   "free",
+   "seeker"
+  ],
+  "almanac.year.measures.domain": [
+   "advisor",
+   "seeker"
+  ],
+  "compat.door": [
+   "advisor",
+   "free"
+  ],
+  "compat.add.name": [
+   "advisor",
+   "free"
+  ],
+  "compat.add.date": [
+   "advisor",
+   "free"
+  ],
+  "compat.add.hour": [
+   "advisor",
+   "free"
+  ],
+  "compat.add.gender": [
+   "advisor",
+   "free"
+  ],
+  "compat.add.hourwindow": [
+   "advisor",
+   "free"
+  ],
+  "compat.add.current": [
+   "advisor",
+   "free"
+  ],
+  "compat.add.leave": [
+   "advisor",
+   "free"
+  ],
+  "compat.reveal": [
+   "advisor",
+   "free"
+  ],
+  "compat.fit.open": [
+   "advisor",
+   "free"
+  ],
+  "compat.fit.reading": [
+   "advisor",
+   "free"
+  ],
+  "compat.meas.open": [
+   "advisor",
+   "free"
+  ],
+  "compat.meas.measure": [
+   "advisor",
+   "free"
+  ],
+  "compat.meas.behind": [
+   "advisor",
+   "free"
+  ],
+  "profile": [
+   "advisor",
+   "free"
+  ],
+  "profile.hour.intro": [
+   "advisor",
+   "free"
+  ],
+  "profile.hour.question": [
+   "advisor",
+   "free"
+  ],
+  "profile.hour.result": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.welcome": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step1": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step2": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step3": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step4": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step4a": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step5": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step6": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step6a": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step7": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.step7a": [
+   "advisor",
+   "free"
+  ],
+  "firstrun.loading": [
+   "advisor",
+   "free"
+  ],
+  "revelation.naming": [
+   "advisor",
+   "free"
+  ],
+  "revelation.story.who": [
+   "advisor",
+   "free"
+  ],
+  "revelation.story.model": [
+   "advisor",
+   "free"
+  ],
+  "revelation.story.cond": [
+   "advisor",
+   "free"
+  ],
+  "revelation.story.energy": [
+   "advisor",
+   "free"
+  ],
+  "revelation.story.rx": [
+   "advisor",
+   "free"
+  ],
+  "app.tabbar": [
+   "advisor",
+   "free"
+  ],
+  "guidance.domain.locked": [
+   "free",
+   "seeker"
+  ],
+  "guidance.stars.close": [
+   "free",
+   "seeker"
+  ],
+  "almanac.day.cond.behind": [
+   "free"
+  ],
+  "guidance.chapters.gap": [
+   "advisor"
+  ]
+ }
+}

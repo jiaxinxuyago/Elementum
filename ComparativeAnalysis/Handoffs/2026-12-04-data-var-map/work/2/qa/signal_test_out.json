@@ -1,0 +1,1290 @@
+{
+ "firstrun.loading": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step1": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step2": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step3": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step4": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step4a": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step5": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step6": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step6a": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step7": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.step7a": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "firstrun.welcome": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "revelation.naming": {
+  "own_snaps": 9,
+  "own_hit": 9,
+  "also": {
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "untestable": [
+   "screen reveal"
+  ]
+ },
+ "revelation.story.cond": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "untestable": [
+   "screen reveal"
+  ]
+ },
+ "revelation.story.energy": {
+  "own_snaps": 15,
+  "own_hit": 15,
+  "also": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.rx": 3
+  },
+  "untestable": [
+   "screen reveal"
+  ]
+ },
+ "revelation.story.model": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "untestable": [
+   "screen reveal"
+  ]
+ },
+ "revelation.story.rx": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "revelation.naming": 9,
+   "revelation.story.who": 3,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15
+  },
+  "untestable": [
+   "screen reveal"
+  ]
+ },
+ "revelation.story.who": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "revelation.naming": 9,
+   "revelation.story.model": 3,
+   "revelation.story.cond": 3,
+   "revelation.story.energy": 15,
+   "revelation.story.rx": 3
+  },
+  "untestable": [
+   "screen reveal"
+  ]
+ },
+ "reading.catalogue": {
+  "own_snaps": 12,
+  "own_hit": 12,
+  "also": {
+   "reading.share": 6,
+   "reading.sheet": 30
+  },
+  "untestable": []
+ },
+ "reading.daymaster.claims": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.daymaster.edge": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {
+   "reading.daymaster.sign": 6
+  },
+  "untestable": []
+ },
+ "reading.daymaster.five": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.daymaster.head": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.daymaster.run": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {
+   "reading.daymaster.type": 6
+  },
+  "untestable": []
+ },
+ "reading.daymaster.sign": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.daymaster.type": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.dm.condition": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.dm.core": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.dm.energies": {
+  "own_snaps": 12,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.dm.run": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.dm.who": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.energy": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {},
+  "untestable": []
+ },
+ "reading.energy.fn.keywords": {
+  "own_snaps": 60,
+  "own_hit": 60,
+  "also": {},
+  "untestable": []
+ },
+ "reading.energy.fn.measures": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {},
+  "untestable": []
+ },
+ "reading.energy.fn.open": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {
+   "reading.energy.fn.keywords": 60,
+   "reading.energy.fn.measures": 30,
+   "reading.energy.fn.remedy": 30,
+   "reading.energy.fn.where": 13
+  },
+  "untestable": []
+ },
+ "reading.energy.fn.remedy": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {
+   "reading.energy.fn.where": 13
+  },
+  "untestable": []
+ },
+ "reading.energy.fn.where": {
+  "own_snaps": 13,
+  "own_hit": 13,
+  "also": {
+   "reading.energy.fn.remedy": 30
+  },
+  "untestable": []
+ },
+ "reading.energy.own.hold": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {},
+  "untestable": []
+ },
+ "reading.energy.own.nature": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {
+   "reading.energy.own.hold": 30,
+   "reading.energy.own.why": 30
+  },
+  "untestable": []
+ },
+ "reading.energy.own.why": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {},
+  "untestable": []
+ },
+ "reading.share": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "reading.sheet": {
+  "own_snaps": 30,
+  "own_hit": 30,
+  "also": {},
+  "untestable": []
+ },
+ "reading.wordsheet": {
+  "own_snaps": 0,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.blueprint.open": {
+  "own_snaps": 7,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.blueprint.pairings": {
+  "own_snaps": 4,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.blueprint.runs": {
+  "own_snaps": 4,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.blueprint.season": {
+  "own_snaps": 5,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.blueprint.seen": {
+  "own_snaps": 3,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.blueprint.structure": {
+  "own_snaps": 4,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.blueprint.unseen": {
+  "own_snaps": 4,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.chapters.board": {
+  "own_snaps": 26,
+  "own_hit": 0,
+  "also": {},
+  "untestable": [
+   "selector is not CSS"
+  ]
+ },
+ "guidance.chapters.chapter": {
+  "own_snaps": 46,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.chapters.close": {
+  "own_snaps": 4,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.chapters.decade": {
+  "own_snaps": 35,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.chapters.gap": {
+  "own_snaps": 2,
+  "own_hit": 0,
+  "also": {},
+  "untestable": [
+   "selector is not CSS"
+  ]
+ },
+ "guidance.chapters.open": {
+  "own_snaps": 12,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.chapters.sections": {
+  "own_snaps": 10,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.chapters.years": {
+  "own_snaps": 30,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.domain.decade": {
+  "own_snaps": 29,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.domain.how": {
+  "own_snaps": 56,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.domain.locked": {
+  "own_snaps": 79,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.domain.open": {
+  "own_snaps": 168,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.domain.seats": {
+  "own_snaps": 39,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.domain.year": {
+  "own_snaps": 27,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.domains": {
+  "own_snaps": 7,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.hub": {
+  "own_snaps": 42,
+  "own_hit": 42,
+  "also": {
+   "upgrade.sheet": 26
+  },
+  "untestable": [
+   "screen gcat"
+  ]
+ },
+ "guidance.mentor": {
+  "own_snaps": 21,
+  "own_hit": 21,
+  "also": {},
+  "untestable": [
+   "selector is not CSS"
+  ]
+ },
+ "guidance.stars.close": {
+  "own_snaps": 4,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.stars.guests": {
+  "own_snaps": 50,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.stars.open": {
+  "own_snaps": 7,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "guidance.stars.years": {
+  "own_snaps": 11,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "codex.entry": {
+  "own_snaps": 56,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "codex.hub": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {
+   "codex.entry": 56
+  },
+  "untestable": []
+ },
+ "almanac.day": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {},
+  "untestable": [
+   "screen cat"
+  ]
+ },
+ "almanac.day.cond.behind": {
+  "own_snaps": 2,
+  "own_hit": 2,
+  "also": {
+   "almanac.day.cond.measures": 5
+  },
+  "untestable": [
+   "screen cond"
+  ]
+ },
+ "almanac.day.cond.measures": {
+  "own_snaps": 12,
+  "own_hit": 12,
+  "also": {},
+  "untestable": [
+   "screen cond"
+  ]
+ },
+ "almanac.day.cond.open": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {},
+  "untestable": [
+   "screen cond"
+  ]
+ },
+ "almanac.day.cond.why.1": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "almanac.day.cond.open": 7,
+   "almanac.day.cond.measures": 12,
+   "almanac.day.cond.why.2": 3,
+   "almanac.day.cond.behind": 2
+  },
+  "untestable": [
+   "screen cond",
+   "selector is not CSS"
+  ]
+ },
+ "almanac.day.cond.why.2": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "almanac.day.cond.open": 7,
+   "almanac.day.cond.measures": 12,
+   "almanac.day.cond.why.1": 3,
+   "almanac.day.cond.behind": 2
+  },
+  "untestable": [
+   "screen cond",
+   "selector is not CSS"
+  ]
+ },
+ "almanac.day.sits.behind": {
+  "own_snaps": 5,
+  "own_hit": 5,
+  "also": {
+   "almanac.day.sits.week": 2
+  },
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.day.sits.lands": {
+  "own_snaps": 5,
+  "own_hit": 5,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.day.sits.open": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.day.sits.week": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {
+   "almanac.day.sits.open": 7,
+   "almanac.day.sits.lands": 5,
+   "almanac.day.sits.behind": 5,
+   "almanac.day.sits.work.energy": 3,
+   "almanac.day.sits.work.land": 3,
+   "almanac.day.sits.work.five": 3
+  },
+  "untestable": [
+   "screen sits",
+   "selector is not CSS"
+  ]
+ },
+ "almanac.day.sits.work.energy": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.day.sits.work.five": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.day.sits.work.land": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.hub": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {
+   "app.tabbar": 3
+  },
+  "untestable": []
+ },
+ "almanac.month": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {},
+  "untestable": [
+   "screen cat"
+  ]
+ },
+ "almanac.month.lands.domains": {
+  "own_snaps": 5,
+  "own_hit": 5,
+  "also": {},
+  "untestable": [
+   "screen lands"
+  ]
+ },
+ "almanac.month.lands.open": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {},
+  "untestable": [
+   "screen lands"
+  ]
+ },
+ "almanac.month.sits.behind": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {
+   "almanac.month.sits.open": 7,
+   "almanac.month.sits.work.energy": 3,
+   "almanac.month.sits.work.land": 3,
+   "almanac.month.sits.work.five": 3
+  },
+  "untestable": [
+   "screen sits",
+   "selector is not CSS"
+  ]
+ },
+ "almanac.month.sits.open": {
+  "own_snaps": 7,
+  "own_hit": 7,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.month.sits.work.energy": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.month.sits.work.five": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.month.sits.work.land": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": [
+   "screen sits"
+  ]
+ },
+ "almanac.year": {
+  "own_snaps": 21,
+  "own_hit": 21,
+  "also": {
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.energy.close": {
+  "own_snaps": 21,
+  "own_hit": 21,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.energy.open": {
+  "own_snaps": 21,
+  "own_hit": 21,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.energy.portrait": {
+  "own_snaps": 63,
+  "own_hit": 63,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.energy.reactions": {
+  "own_snaps": 38,
+  "own_hit": 38,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.energy.signs": {
+  "own_snaps": 77,
+  "own_hit": 77,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.measures.domain": {
+  "own_snaps": 57,
+  "own_hit": 57,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21
+  },
+  "untestable": []
+ },
+ "almanac.year.measures.open": {
+  "own_snaps": 21,
+  "own_hit": 21,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.zodiac.animal": {
+  "own_snaps": 42,
+  "own_hit": 42,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.zodiac.months": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.zodiac.open": {
+  "own_snaps": 21,
+  "own_hit": 21,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.zodiac.stars": {
+  "own_snaps": 25,
+  "own_hit": 25,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.zodiac.meetings": {
+  "own_snaps": 0,
+  "own_hit": 0,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "almanac.year.zodiac.turns": {
+  "own_snaps": 13,
+  "own_hit": 13,
+  "also": {
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57
+  },
+  "untestable": []
+ },
+ "compat.add.current": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {
+   "compat.add.leave": 3
+  },
+  "untestable": []
+ },
+ "compat.add.date": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "compat.add.gender": {
+  "own_snaps": 15,
+  "own_hit": 15,
+  "also": {},
+  "untestable": []
+ },
+ "compat.add.hour": {
+  "own_snaps": 12,
+  "own_hit": 12,
+  "also": {},
+  "untestable": []
+ },
+ "compat.add.hourwindow": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "compat.add.leave": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": []
+ },
+ "compat.add.name": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "compat.door": {
+  "own_snaps": 9,
+  "own_hit": 9,
+  "also": {},
+  "untestable": [
+   "screen door"
+  ]
+ },
+ "compat.fit.open": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": [
+   "screen fit"
+  ]
+ },
+ "compat.fit.reading": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": [
+   "screen fit"
+  ]
+ },
+ "compat.meas.behind": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": [
+   "screen meas"
+  ]
+ },
+ "compat.meas.measure": {
+  "own_snaps": 18,
+  "own_hit": 18,
+  "also": {},
+  "untestable": [
+   "screen meas"
+  ]
+ },
+ "compat.meas.open": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": [
+   "screen meas"
+  ]
+ },
+ "compat.reveal": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": [
+   "screen reveal"
+  ]
+ },
+ "profile": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {},
+  "untestable": [
+   "text"
+  ]
+ },
+ "profile.auth": {
+  "own_snaps": 0,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "profile.chart": {
+  "own_snaps": 6,
+  "own_hit": 6,
+  "also": {},
+  "untestable": []
+ },
+ "profile.hour.intro": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "profile.hour.question": 9,
+   "profile.hour.result": 3
+  },
+  "untestable": [
+   "text"
+  ]
+ },
+ "profile.hour.question": {
+  "own_snaps": 9,
+  "own_hit": 9,
+  "also": {
+   "profile.hour.intro": 3,
+   "profile.hour.result": 3
+  },
+  "untestable": [
+   "text"
+  ]
+ },
+ "profile.hour.result": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "profile.hour.intro": 3,
+   "profile.hour.question": 9
+  },
+  "untestable": [
+   "text"
+  ]
+ },
+ "profile.recovery": {
+  "own_snaps": 0,
+  "own_hit": 0,
+  "also": {},
+  "untestable": []
+ },
+ "upgrade.ceremony": {
+  "own_snaps": 0,
+  "own_hit": 0,
+  "also": {},
+  "untestable": [
+   "nothing testable",
+   "text"
+  ]
+ },
+ "upgrade.sheet": {
+  "own_snaps": 26,
+  "own_hit": 26,
+  "also": {},
+  "untestable": []
+ },
+ "upgrade.welcome": {
+  "own_snaps": 0,
+  "own_hit": 0,
+  "also": {},
+  "untestable": [
+   "nothing testable",
+   "text"
+  ]
+ },
+ "app.error": {
+  "own_snaps": 0,
+  "own_hit": 0,
+  "also": {},
+  "untestable": [
+   "nothing testable",
+   "text"
+  ]
+ },
+ "app.tabbar": {
+  "own_snaps": 3,
+  "own_hit": 3,
+  "also": {
+   "reading.catalogue": 12,
+   "reading.share": 6,
+   "reading.sheet": 30,
+   "reading.energy": 30,
+   "reading.energy.own.nature": 30,
+   "reading.energy.own.hold": 30,
+   "reading.energy.own.why": 30,
+   "reading.energy.fn.open": 30,
+   "reading.energy.fn.keywords": 60,
+   "reading.energy.fn.measures": 30,
+   "reading.energy.fn.remedy": 30,
+   "reading.energy.fn.where": 13,
+   "reading.dm.who": 6,
+   "reading.dm.core": 6,
+   "reading.dm.run": 6,
+   "reading.dm.condition": 6,
+   "reading.dm.energies": 12,
+   "reading.daymaster.head": 6,
+   "reading.daymaster.sign": 6,
+   "reading.daymaster.claims": 6,
+   "reading.daymaster.five": 6,
+   "reading.daymaster.run": 6,
+   "reading.daymaster.edge": 6,
+   "reading.daymaster.type": 6,
+   "profile.chart": 6,
+   "guidance.hub": 42,
+   "guidance.domains": 7,
+   "guidance.domain.open": 168,
+   "guidance.domain.how": 56,
+   "guidance.domain.seats": 39,
+   "guidance.domain.decade": 29,
+   "guidance.domain.year": 27,
+   "guidance.chapters.open": 12,
+   "guidance.chapters.chapter": 46,
+   "guidance.chapters.decade": 35,
+   "guidance.chapters.board": 26,
+   "guidance.chapters.sections": 10,
+   "guidance.chapters.years": 30,
+   "guidance.chapters.close": 4,
+   "guidance.stars.open": 7,
+   "guidance.stars.guests": 50,
+   "guidance.stars.years": 11,
+   "guidance.blueprint.open": 7,
+   "guidance.blueprint.structure": 4,
+   "guidance.blueprint.runs": 4,
+   "guidance.blueprint.season": 5,
+   "guidance.blueprint.seen": 3,
+   "guidance.blueprint.unseen": 4,
+   "guidance.blueprint.pairings": 4,
+   "codex.hub": 7,
+   "codex.entry": 56,
+   "guidance.mentor": 21,
+   "upgrade.sheet": 26,
+   "almanac.hub": 7,
+   "almanac.day": 7,
+   "almanac.day.sits.open": 7,
+   "almanac.day.sits.lands": 5,
+   "almanac.day.sits.week": 6,
+   "almanac.day.sits.behind": 5,
+   "almanac.day.sits.work.energy": 3,
+   "almanac.day.sits.work.land": 3,
+   "almanac.day.sits.work.five": 3,
+   "almanac.day.cond.open": 7,
+   "almanac.day.cond.measures": 12,
+   "almanac.day.cond.why.1": 3,
+   "almanac.day.cond.why.2": 3,
+   "almanac.month": 7,
+   "almanac.month.sits.open": 7,
+   "almanac.month.sits.behind": 7,
+   "almanac.month.sits.work.energy": 3,
+   "almanac.month.sits.work.land": 3,
+   "almanac.month.sits.work.five": 3,
+   "almanac.month.lands.open": 7,
+   "almanac.month.lands.domains": 5,
+   "almanac.year": 21,
+   "almanac.year.energy.open": 21,
+   "almanac.year.energy.portrait": 63,
+   "almanac.year.energy.reactions": 38,
+   "almanac.year.energy.close": 21,
+   "almanac.year.energy.signs": 77,
+   "almanac.year.zodiac.open": 21,
+   "almanac.year.zodiac.animal": 42,
+   "almanac.year.zodiac.stars": 25,
+   "almanac.year.zodiac.turns": 13,
+   "almanac.year.zodiac.months": 6,
+   "almanac.year.measures.open": 21,
+   "almanac.year.measures.domain": 57,
+   "compat.door": 9,
+   "compat.reveal": 6,
+   "compat.fit.open": 6,
+   "compat.fit.reading": 6,
+   "compat.meas.open": 6,
+   "compat.meas.measure": 18,
+   "compat.meas.behind": 6,
+   "profile": 3,
+   "guidance.domain.locked": 79,
+   "guidance.stars.close": 4,
+   "almanac.day.cond.behind": 2,
+   "guidance.chapters.gap": 2
+  },
+  "untestable": []
+ }
+}
