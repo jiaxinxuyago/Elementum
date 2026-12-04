@@ -3,6 +3,10 @@
   // that sends the daily date-based reading reminder to matching subscriptions.
   // Deploy:  npx wrangler deploy --config workers/push/wrangler.jsonc
   //
+  // Plan: Workers Free (50 subrequests per invocation). CRON_ROW_LIMIT and
+  // SUBREQUEST_BUDGET in index.js are sized to it (PUSH-1). Raise both there
+  // if the account moves to Workers Paid.
+  //
   // Secrets (wrangler secret put <NAME> --config <this file>):
   //   SUPABASE_SERVICE_ROLE_KEY — reads/writes push_subscriptions
   //   VAPID_PRIVATE_JWK         — ES256 private key (JWK JSON) for VAPID auth

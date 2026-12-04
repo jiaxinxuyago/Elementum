@@ -1,18 +1,28 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // ELEMENTUM · Web Push service (INF_01 §4.4)
 // ─────────────────────────────────────────────────────────────────────────────
-// Three jobs:
+// Routes and jobs:
 //   POST /subscribe    {subscription, utcHour, userId?} → upsert push_subscriptions
 //   POST /unsubscribe  {endpoint}                       → delete row
 //   POST /schedule     {endpoint, schedule, tzOffset}   → Your Almanac codes (ALMANAC_PUSH=1 only)
-//   GET  /message      → today's DATE-BASED reading hook (no PII — same for all)
-//   cron (hourly)      → an encrypted push to every sub whose utc_hour matches;
-//                        the service worker shows the payload (/message is the
-//                        fallback text source).
+//   POST /send-now     {endpoint}                       → one preview push to a stored row
+//   POST /report       {subject, text} + x-report-key   → QA report email to the owner
+//   GET  /message      → today's DATE-BASED reading hook (no PII, the same for all)
+//   cron (hourly)      → an encrypted push to the subs whose utc_hour matches, up
+//                        to CRON_ROW_LIMIT a run. The service worker shows the
+//                        payload (/message is the fallback text source).
 //
 // Sends carry RFC 8291 aes128gcm payloads with VAPID auth (ES256 JWT): Apple
 // silently drops payload-less pushes (INF_01 §4.4). Dead subscriptions (404/410
-// from the push service) are pruned.
+// from the push service) and rows whose keys cannot encrypt are pruned.
+//
+// Input rules (PUSH-1 A, owner 2026-12-04, DEV_03 S5): every route that takes an
+// endpoint accepts only an https URL on PUSH_SERVICE_HOSTS, bodies and fields
+// are size capped, and /subscribe checks the key lengths before it writes. The
+// worker never fetches a URL a caller chose outside that list.
+//
+// Secrets and vars: see wrangler.jsonc (SUPABASE_SERVICE_ROLE_KEY,
+// VAPID_PRIVATE_JWK, REPORT_KEY, and the public vars).
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { ALMANAC_COPY } from './almanacCopy.js';
@@ -107,13 +117,28 @@ async function hkdf(salt, ikm, info, bits) {
   return new Uint8Array(await crypto.subtle.deriveBits({ name: 'HKDF', hash: 'SHA-256', salt, info }, key, bits));
 }
 
+// PUSH-1: a row whose own keys cannot encrypt can never receive a push, so the
+// callers delete it. Only the steps that read the row's keys raise this error
+// (decode, the RFC 8291 lengths, the curve import, the ECDH step). A fault in
+// our own VAPID key or in the network must never look like a bad row, or one
+// bad deploy would empty the table.
+export class BadKeysError extends Error {}
+// A stored endpoint that is off PUSH_SERVICE_HOSTS: skipped, never fetched.
+export class OffListError extends Error {}
+
 async function encryptPayload(sub, plaintextStr) {
-  const uaPub = fromB64u(sub.p256dh);          // user agent public key (65B)
-  const authSecret = fromB64u(sub.auth);       // 16B auth secret
-  const uaKey = await crypto.subtle.importKey('raw', uaPub, { name: 'ECDH', namedCurve: 'P-256' }, false, []);
   const eph = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, true, ['deriveBits']);
   const asPub = new Uint8Array(await crypto.subtle.exportKey('raw', eph.publicKey));
-  const ecdh = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: uaKey }, eph.privateKey, 256));
+  let uaPub, authSecret, ecdh;
+  try {
+    uaPub = fromB64u(String(sub.p256dh));        // user agent public key (65B)
+    authSecret = fromB64u(String(sub.auth));     // 16B auth secret
+    if (uaPub.length !== P256DH_BYTES || authSecret.length !== AUTH_BYTES) throw new Error('key length');
+    const uaKey = await crypto.subtle.importKey('raw', uaPub, { name: 'ECDH', namedCurve: 'P-256' }, false, []);
+    ecdh = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: uaKey }, eph.privateKey, 256));
+  } catch (err) {
+    throw new BadKeysError(`subscription keys cannot encrypt: ${String(err).slice(0, 120)}`);
+  }
 
   // IKM = HKDF(authSecret, ecdh, "WebPush: info" || 0x00 || uaPub || asPub)
   const ikm = await hkdf(authSecret, ecdh, concat(enc.encode('WebPush: info\0'), uaPub, asPub), 256);
@@ -133,7 +158,12 @@ async function encryptPayload(sub, plaintextStr) {
 }
 
 // Encrypted push (RFC 8291): the notification content rides in the body.
+// The endpoint is checked again here, at the one place the worker fetches a
+// stored URL, so a row planted before PUSH-1 cannot be used as a relay either.
+// Throws OffListError or BadKeysError before any network call.
 async function sendPush(sub, env, message) {
+  const offList = endpointProblem(sub.endpoint);
+  if (offList) throw new OffListError(offList);
   const audience = new URL(sub.endpoint).origin;
   const body = await encryptPayload(sub, JSON.stringify(message));
   const res = await fetch(sub.endpoint, {
@@ -149,6 +179,133 @@ async function sendPush(sub, env, message) {
   });
   return res.status;
 }
+
+// ── Input validation (PUSH-1 A, owner 2026-12-04, DEV_03 S5) ────────────────
+// The write routes are unauthenticated by design (a reader subscribes before
+// any account exists), so what they accept is the whole defence. Before PUSH-1
+// a caller could store any URL with keys of any size, which let a script fill
+// the table, stall an hour's sends, and make the worker POST to a URL of its
+// choice.
+
+// The Web Push services browsers really hand out. An entry with a leading dot
+// matches any subdomain of that name, any other entry matches the exact host.
+// A new browser's service is added here and nowhere else.
+export const PUSH_SERVICE_HOSTS = [
+  'fcm.googleapis.com',                // Chrome and the Chromium browsers on Firebase Cloud Messaging
+  'updates.push.services.mozilla.com', // Firefox (Mozilla autopush)
+  '.push.apple.com',                   // Safari and the installed iOS PWA (web.push.apple.com)
+  '.notify.windows.com',               // Edge on Windows (WNS, wns2-*.notify.windows.com)
+];
+// Longest endpoint accepted. Real ones run about 120 to 600 characters (WNS is
+// the long one), and the column is the table's primary key.
+const MAX_ENDPOINT_CHARS = 2048;
+// RFC 8291: p256dh is an uncompressed P-256 point (65 bytes, first byte 0x04)
+// and auth is 16 bytes. As unpadded base64url that is 87 and 22 characters, so
+// the string caps below refuse a megabyte value before any decoding.
+const P256DH_BYTES = 65;
+const AUTH_BYTES = 16;
+const MAX_P256DH_CHARS = 100;
+const MAX_AUTH_CHARS = 32;
+// Request body caps, enforced while reading. A subscription is under 1 KB.
+// /schedule carries up to 40 date and code pairs, about 3 KB.
+const MAX_BODY_BYTES = 8 * 1024;
+const MAX_SCHEDULE_BODY_BYTES = 16 * 1024;
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const B64U_RE = /^[A-Za-z0-9_-]+={0,2}$/;
+const TZ_OFFSET_MAX = 840; // minutes, the same bound as the tz_offset check in migration 0004
+
+export function pushHostAllowed(hostname) {
+  return PUSH_SERVICE_HOSTS.some((h) => (h.startsWith('.')
+    ? hostname.length > h.length && hostname.endsWith(h)   // the dot stops attackerpush.apple.com
+    : hostname === h));                                    // exact, so a.b.attacker.net never passes
+}
+
+// Returns null when the endpoint is acceptable, or a short reason.
+export function endpointProblem(endpoint) {
+  if (typeof endpoint !== 'string' || !endpoint) return 'endpoint required';
+  if (endpoint.length > MAX_ENDPOINT_CHARS) return 'endpoint too long';
+  if (!/^[\x21-\x7e]+$/.test(endpoint)) return 'endpoint has invalid characters';
+  let u;
+  try { u = new URL(endpoint); } catch { return 'endpoint is not a URL'; }
+  if (u.protocol !== 'https:') return 'endpoint must be https';
+  if (u.username || u.password) return 'endpoint must not carry credentials';
+  if (!pushHostAllowed(u.hostname)) return 'endpoint host is not a known push service';
+  // The raw text must open with exactly https://host/ so that no port (even
+  // :443), no userinfo and no parser trick sits between the scheme and the path.
+  if (!endpoint.toLowerCase().startsWith(`https://${u.hostname}/`)) return 'endpoint must be https://host/path with no port';
+  return null;
+}
+
+function decodeKey(value, maxChars) {
+  if (typeof value !== 'string' || !value || value.length > maxChars || !B64U_RE.test(value)) return null;
+  try { return fromB64u(value.replace(/=+$/, '')); } catch { return null; }
+}
+
+// Returns null when the keys are a usable RFC 8291 pair, or a short reason.
+export async function keysProblem(keys) {
+  if (!keys || typeof keys !== 'object') return 'subscription keys required';
+  const pub = decodeKey(keys.p256dh, MAX_P256DH_CHARS);
+  if (!pub || pub.length !== P256DH_BYTES || pub[0] !== 0x04) return 'p256dh must be a 65 byte P-256 point in base64url';
+  const auth = decodeKey(keys.auth, MAX_AUTH_CHARS);
+  if (!auth || auth.length !== AUTH_BYTES) return 'auth must be 16 bytes in base64url';
+  // The import refuses a point that is not on the curve, which is the same
+  // failure the send would hit later.
+  try { await crypto.subtle.importKey('raw', pub, { name: 'ECDH', namedCurve: 'P-256' }, false, []); }
+  catch { return 'p256dh is not a valid P-256 point'; }
+  return null;
+}
+
+// Reads at most maxBytes of the body and parses it. Returns { body } or
+// { error }. The count happens while reading, so an oversized post is dropped
+// without being buffered or parsed.
+async function readJson(request, maxBytes) {
+  if (Number(request.headers.get('Content-Length')) > maxBytes) return { error: 'body too large' };
+  const reader = request.body?.getReader();
+  if (!reader) return { error: 'bad json' };
+  const chunks = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.length;
+    if (size > maxBytes) { try { await reader.cancel(); } catch { /* already closed */ } return { error: 'body too large' }; }
+    chunks.push(value);
+  }
+  let body;
+  try { body = JSON.parse(new TextDecoder().decode(concat(...chunks))); } catch { return { error: 'bad json' }; }
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return { error: 'bad json' };
+  return { body };
+}
+
+// tzOffset as stored: an integer inside the column's check, 0 when absent or
+// not an integer (as before), and undefined when out of range so the route
+// answers 400 where the database would have answered 500.
+function cleanTzOffset(v) {
+  if (!Number.isInteger(v)) return 0;
+  return Math.abs(v) <= TZ_OFFSET_MAX ? v : undefined;
+}
+
+// Constant time comparison for the shared secret on /report (review S-16).
+// Both sides are hashed first, so the loop length never depends on the input.
+async function sameSecret(a, b) {
+  const [x, y] = await Promise.all([a, b].map(async (v) => new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(String(v))))));
+  let diff = 0;
+  for (let i = 0; i < x.length; i++) diff |= x[i] ^ y[i];
+  return diff === 0;
+}
+
+// ── Cron limits ──────────────────────────────────────────────────────────────
+// The worker runs on the Workers Free plan (INF_02 §1.2, Workers Paid deferred
+// 2026-10-23), which allows 50 subrequests per invocation. One cron run spends
+// 1 on the select and 1 per send, and 1 more for each row it prunes. So a run
+// reads at most CRON_ROW_LIMIT rows for the hour, oldest first, and keeps the
+// remaining 9 calls for prunes. Prunes past the budget wait for the next run.
+// Before PUSH-1 the select had no order and no limit, so past this size the
+// loop died part way through on whichever rows the database returned first.
+// On Workers Paid (1,000 subrequests) raise both numbers together and keep
+// CRON_ROW_LIMIT below SUBREQUEST_BUDGET.
+const SUBREQUEST_BUDGET = 50;
+export const CRON_ROW_LIMIT = 40;
 
 // ── Supabase REST (service-role) ─────────────────────────────────────────────
 const sb = (env) => ({
@@ -184,17 +341,34 @@ export default {
       return json(dailyMessage(), 200, cors);
     }
 
-    // Auth model: deliberately unauthenticated write. A hostile caller can
-    // only add a subscription row for an endpoint THEY name — the cron sends
-    // by utc_hour, the payload is the fixed public daily message (no PII, no
-    // spend), and dead endpoints self-prune on 404/410. Signed-in users pass
-    // userId for their own row; it grants nothing.
+    // Auth model (DEV_03 S5, PUSH-1 A): unauthenticated write, bounded by
+    // validation. A reader subscribes before any account exists, so there is
+    // no caller to authenticate. What is enforced instead: the body is at most
+    // MAX_BODY_BYTES, the endpoint is an https URL on PUSH_SERVICE_HOSTS with
+    // no port or credentials, p256dh is a 65 byte P-256 point and auth is 16
+    // bytes, utcHour is an integer 0 to 23 (8 when absent), userId is a UUID
+    // or absent. Anything else is answered 400 and nothing is written. A row
+    // is therefore small, can only ever make the worker POST to a real push
+    // service, and carries the fixed public daily message (no PII, no spend).
+    // userId grants nothing. Not enforced: a rate limit. A script can still
+    // add well formed rows with made up tokens. Those prune on the push
+    // service's 404 or 410 and sort after older rows in the cron.
     if (request.method === 'POST' && pathname === '/subscribe') {
-      let body;
-      try { body = await request.json(); } catch { return json({ error: 'bad json' }, 400, cors); }
-      const s = body?.subscription;
-      if (!s?.endpoint || !s?.keys?.p256dh || !s?.keys?.auth) return json({ error: 'bad subscription' }, 400, cors);
-      const utcHour = Number.isInteger(body.utcHour) && body.utcHour >= 0 && body.utcHour <= 23 ? body.utcHour : 8;
+      const parsed = await readJson(request, MAX_BODY_BYTES);
+      if (parsed.error) return json({ error: parsed.error }, 400, cors);
+      const body = parsed.body;
+      const s = body.subscription;
+      if (!s || typeof s !== 'object') return json({ error: 'bad subscription' }, 400, cors);
+      const problem = endpointProblem(s.endpoint) || await keysProblem(s.keys);
+      if (problem) return json({ error: problem }, 400, cors);
+      let utcHour = 8;
+      if (body.utcHour != null) {
+        if (!Number.isInteger(body.utcHour) || body.utcHour < 0 || body.utcHour > 23) return json({ error: 'utcHour must be an integer 0 to 23' }, 400, cors);
+        utcHour = body.utcHour;
+      }
+      if (body.userId && (typeof body.userId !== 'string' || !UUID_RE.test(body.userId))) return json({ error: 'userId must be a UUID' }, 400, cors);
+      const tzOffset = cleanTzOffset(body.tzOffset);
+      if (tzOffset === undefined) return json({ error: 'tzOffset out of range' }, 400, cors);
       const { url, headers } = sb(env);
       const res = await fetch(`${url}?on_conflict=endpoint`, {
         method: 'POST',
@@ -202,49 +376,78 @@ export default {
         body: JSON.stringify([{
           endpoint: s.endpoint, p256dh: s.keys.p256dh, auth: s.keys.auth,
           user_id: body.userId || null, utc_hour: utcHour,
-          ...(almanacOn(env) && cleanSchedule(body.schedule) ? { schedule: cleanSchedule(body.schedule), tz_offset: Number.isInteger(body.tzOffset) ? body.tzOffset : 0 } : {}),
+          ...(almanacOn(env) && cleanSchedule(body.schedule) ? { schedule: cleanSchedule(body.schedule), tz_offset: tzOffset } : {}),
         }]),
       });
       return json({ ok: res.ok }, res.ok ? 200 : 500, cors);
     }
 
     // Your Almanac: the phone refreshes its schedule each time the app opens.
-    // Same capability-URL reasoning as /unsubscribe: only the endpoint's owner
-    // can name it, and the row holds dates and codes, never birth data.
+    // Auth model (DEV_03 S5): unguessable capability URL, the same reasoning
+    // as /unsubscribe. Only the endpoint's owner can name it, and the row
+    // holds dates and codes, never birth data. Enforced (PUSH-1 A): body at
+    // most MAX_SCHEDULE_BODY_BYTES, endpoint on PUSH_SERVICE_HOSTS, schedule
+    // cut to 40 well formed entries, tzOffset inside the column's range.
     if (request.method === 'POST' && pathname === '/schedule') {
       if (!almanacOn(env)) return json({ ok: false, disabled: true }, 200, cors);
-      let body;
-      try { body = await request.json(); } catch { return json({ error: 'bad json' }, 400, cors); }
-      const schedule = cleanSchedule(body?.schedule);
-      if (!body?.endpoint || !schedule) return json({ error: 'endpoint and schedule required' }, 400, cors);
+      const parsed = await readJson(request, MAX_SCHEDULE_BODY_BYTES);
+      if (parsed.error) return json({ error: parsed.error }, 400, cors);
+      const body = parsed.body;
+      const schedule = cleanSchedule(body.schedule);
+      if (!body.endpoint || !schedule) return json({ error: 'endpoint and schedule required' }, 400, cors);
+      const problem = endpointProblem(body.endpoint);
+      if (problem) return json({ error: problem }, 400, cors);
+      const tzOffset = cleanTzOffset(body.tzOffset);
+      if (tzOffset === undefined) return json({ error: 'tzOffset out of range' }, 400, cors);
       const { url, headers } = sb(env);
       const res = await fetch(`${url}?endpoint=eq.${encodeURIComponent(body.endpoint)}`, {
         method: 'PATCH', headers: { ...headers, Prefer: 'return=minimal' },
-        body: JSON.stringify({ schedule, tz_offset: Number.isInteger(body.tzOffset) ? body.tzOffset : 0 }),
+        body: JSON.stringify({ schedule, tz_offset: tzOffset }),
       });
       return json({ ok: res.ok }, res.ok ? 200 : 500, cors);
     }
 
     // One-off send to a single subscription (testing / "send me a preview").
-    // Push endpoints are unguessable capability URLs — only their owner (or
-    // our own server) can name one, and the content is the fixed daily message.
+    // Auth model (DEV_03 S5): unguessable capability URL. Only the endpoint's
+    // owner (or our own server) can name a stored one, and the content is the
+    // fixed daily message. Enforced (PUSH-1 A): the endpoint must be on
+    // PUSH_SERVICE_HOSTS before the row is even looked up, and sendPush checks
+    // the stored value again, so this route can only ever POST to a real push
+    // service and report that service's status. Before PUSH-1, /subscribe
+    // followed by /send-now was an open relay and a status oracle. A row whose
+    // keys cannot encrypt is deleted here as in the cron.
     if (request.method === 'POST' && pathname === '/send-now') {
-      let body;
-      try { body = await request.json(); } catch { return json({ error: 'bad json' }, 400, cors); }
-      if (!body?.endpoint) return json({ error: 'endpoint required' }, 400, cors);
+      const parsed = await readJson(request, MAX_BODY_BYTES);
+      if (parsed.error) return json({ error: parsed.error }, 400, cors);
+      const body = parsed.body;
+      const problem = endpointProblem(body.endpoint);
+      if (problem) return json({ error: problem }, 400, cors);
       const { url, headers } = sb(env);
       const res = await fetch(`${url}?endpoint=eq.${encodeURIComponent(body.endpoint)}&select=endpoint,p256dh,auth`, { headers });
       const subs = res.ok ? await res.json() : [];
       if (!subs.length) return json({ error: 'unknown subscription' }, 404, cors);
-      const status = await sendPush(subs[0], env, dailyMessage());
-      return json({ pushServiceStatus: status }, 200, cors);
+      try {
+        const status = await sendPush(subs[0], env, dailyMessage());
+        return json({ pushServiceStatus: status }, 200, cors);
+      } catch (err) {
+        if (err instanceof BadKeysError) {
+          await fetch(`${url}?endpoint=eq.${encodeURIComponent(subs[0].endpoint)}`, { method: 'DELETE', headers });
+          return json({ error: 'subscription keys unusable, row removed' }, 410, cors);
+        }
+        if (err instanceof OffListError) return json({ error: err.message }, 400, cors);
+        // Network failure or a fault on our side: the row stays.
+        console.error('send-now failed', String(err));
+        return json({ error: 'push send failed' }, 502, cors);
+      }
     }
 
     // QA report → email. Called by tools/daily-qa-routine.ps1 and the daily
-    // triage agent; guarded by the REPORT_KEY secret and only ever sends to
-    // the fixed owner address (REPORT_TO var) — not an open relay.
+    // triage agent. Auth model (DEV_03 S5): shared secret header. The
+    // x-report-key header must equal the REPORT_KEY secret, compared in
+    // constant time (review S-16), and the mail only ever goes to the fixed
+    // owner address (REPORT_TO var), so this is not an open relay.
     if (request.method === 'POST' && pathname === '/report') {
-      if (!env.REPORT_KEY || request.headers.get('x-report-key') !== env.REPORT_KEY) {
+      if (!env.REPORT_KEY || !(await sameSecret(request.headers.get('x-report-key') || '', env.REPORT_KEY))) {
         return json({ error: 'unauthorized' }, 401, cors);
       }
       let body;
@@ -263,13 +466,18 @@ export default {
       }
     }
 
-    // Auth model: unguessable capability URL — same reasoning as /send-now:
-    // only the endpoint's owner (or our own server) can name it, and deleting
-    // a row you can name is at worst self-service unsubscribe.
+    // Auth model (DEV_03 S5): unguessable capability URL, the same reasoning
+    // as /send-now. Only the endpoint's owner (or our own server) can name it,
+    // and deleting a row you can name is at worst self-service unsubscribe.
+    // Enforced (PUSH-1 A): body at most MAX_BODY_BYTES and an endpoint on
+    // PUSH_SERVICE_HOSTS, so the value that reaches the database filter is a
+    // bounded, well formed URL.
     if (request.method === 'POST' && pathname === '/unsubscribe') {
-      let body;
-      try { body = await request.json(); } catch { return json({ error: 'bad json' }, 400, cors); }
-      if (!body?.endpoint) return json({ error: 'endpoint required' }, 400, cors);
+      const parsed = await readJson(request, MAX_BODY_BYTES);
+      if (parsed.error) return json({ error: parsed.error }, 400, cors);
+      const body = parsed.body;
+      const problem = endpointProblem(body.endpoint);
+      if (problem) return json({ error: problem }, 400, cors);
       const { url, headers } = sb(env);
       const res = await fetch(`${url}?endpoint=eq.${encodeURIComponent(body.endpoint)}`, { method: 'DELETE', headers });
       return json({ ok: res.ok }, res.ok ? 200 : 500, cors);
@@ -278,17 +486,33 @@ export default {
     return json({ service: 'elementum-push', today: dailyMessage().title }, 200, cors);
   },
 
-  // Hourly: send to every subscription whose preferred UTC hour is now.
+  // Hourly: send to the subscriptions whose preferred UTC hour is now, oldest
+  // first, at most CRON_ROW_LIMIT a run (see Cron limits above, DEV_03 P7).
+  // Pruned here: 404 or 410 from the push service, and rows whose keys cannot
+  // encrypt (PUSH-1). Kept: rows that hit a network failure or a 5xx, since
+  // those say nothing about the row.
   async scheduled(_event, env, ctx) {
     ctx.waitUntil((async () => {
       const hour = new Date().getUTCHours();
       const { url, headers } = sb(env);
       const cols = almanacOn(env) ? 'endpoint,p256dh,auth,schedule,tz_offset' : 'endpoint,p256dh,auth';
-      const res = await fetch(`${url}?utc_hour=eq.${hour}&select=${cols}`, { headers });
+      // One row past the limit is asked for so an overflow is seen, and
+      // count=exact puts the hour's true total in Content-Range at no extra call.
+      const res = await fetch(
+        `${url}?utc_hour=eq.${hour}&select=${cols}&order=created_at.asc,endpoint.asc&limit=${CRON_ROW_LIMIT + 1}`,
+        { headers: { ...headers, Prefer: 'count=exact' } },
+      );
       if (!res.ok) { console.error('sub fetch failed', res.status); return; }
-      const subs = await res.json();
+      const rows = await res.json();
+      const subs = rows.slice(0, CRON_ROW_LIMIT);
+      if (rows.length > CRON_ROW_LIMIT) {
+        const total = (res.headers.get('Content-Range') || '').split('/')[1] || `more than ${CRON_ROW_LIMIT}`;
+        console.error(`PUSH CRON OVER LIMIT hour=${hour} rows=${total} limit=${CRON_ROW_LIMIT}: only the oldest ${CRON_ROW_LIMIT} subscriptions get today's push. Raise CRON_ROW_LIMIT (needs Workers Paid) or check the table for a flood.`);
+      }
       const daily = dailyMessage();
-      let sent = 0, pruned = 0, quiet = 0;
+      let sent = 0, pruned = 0, quiet = 0, skipped = 0, deferred = 0;
+      let calls = 1;        // subrequests spent so far: the select
+      const toPrune = [];   // deleted after the sends, so a prune never costs a live row its push
       for (const sub of subs) {
         let message = daily;
         if (almanacOn(env) && Array.isArray(sub.schedule) && sub.schedule.length) {
@@ -299,15 +523,41 @@ export default {
           else if (current) { quiet += 1; continue; }   // a quiet day inside a current schedule
         }
         try {
-          const status = await sendPush(sub, env, message);
-          if (status === 404 || status === 410) {
-            await fetch(`${url}?endpoint=eq.${encodeURIComponent(sub.endpoint)}`, { method: 'DELETE', headers });
-            pruned += 1;
-          } else if (status >= 200 && status < 300) sent += 1;
+          let status;
+          try { status = await sendPush(sub, env, message); }
+          catch (err) {
+            if (err instanceof BadKeysError) {
+              // The row's own keys cannot encrypt: it can never get a push.
+              console.warn('push keys unusable, pruning', String(sub.endpoint).slice(0, 60));
+              toPrune.push(sub);
+              continue;
+            }
+            if (err instanceof OffListError) {
+              // A row stored before PUSH-1 with a host off the list. Never
+              // fetched, and kept so the owner can judge it: a real service
+              // missing from PUSH_SERVICE_HOSTS shows up in this line.
+              skipped += 1;
+              console.error('push endpoint off the allow list, skipped', String(sub.endpoint).slice(0, 80));
+              continue;
+            }
+            calls += 1;   // the fetch was attempted, or a fault on our side: keep the row
+            throw err;
+          }
+          calls += 1;
+          if (status === 404 || status === 410) toPrune.push(sub);
+          else if (status >= 200 && status < 300) sent += 1;
           else console.warn('push non-2xx', status, sub.endpoint.slice(0, 60));
         } catch (err) { console.error('push failed', String(err)); }
       }
-      console.log(`push cron hour=${hour} subs=${subs.length} sent=${sent} quiet=${quiet} pruned=${pruned}`);
+      for (const sub of toPrune) {
+        if (calls >= SUBREQUEST_BUDGET) { deferred += 1; continue; }   // the next run retries it
+        calls += 1;
+        try {
+          await fetch(`${url}?endpoint=eq.${encodeURIComponent(sub.endpoint)}`, { method: 'DELETE', headers });
+          pruned += 1;
+        } catch (err) { console.error('prune failed', String(err)); }
+      }
+      console.log(`push cron hour=${hour} subs=${subs.length} sent=${sent} quiet=${quiet} pruned=${pruned} skipped=${skipped} pruneDeferred=${deferred}`);
     })());
   },
 };
