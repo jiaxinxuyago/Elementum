@@ -4,3 +4,4 @@
 - 06:57 restarted the full walk after fixing text joining (collector) and the codex step; build.py, pageid.py, textindex.py written and tested on trial data
 - 07:00 registry.py, naming.py, finalize.py written (tested on trial data). Waiting on the full walk
 - 07:06 second restart of the full walk: the collector dropped blank text nodes, which fused words. Fixed. Page rules and classifier patched (pageid.py, build.py)
+- 07:22 extras.mjs run for ref/seeker, ref/advisor, bal/free: self-check of 16 pages each found no visible text line missing from the collection

@@ -17,6 +17,7 @@ def derived(v):
     if re.fullmatch(r'[一-鿿·\s]+', t): return 'zh'
     w = T.words(t)
     if not w: return 'symbol' if len(t) <= 3 else None
+    if len(t) <= 2: return 'symbol'
     rest = [x for x in w if not x.isdigit() and x not in VOCAB and not re.fullmatch(r'\d+(st|nd|rd|th|s)?', x)]
     if not rest and (any(x.isdigit() or re.match(r'\d', x) for x in w) or any(x in MONTHS or x in DAYS for x in w)): return 'date/number'
     if not rest: return 'name'
@@ -56,6 +57,10 @@ print('snapshots', len(snaps), 'jobs', len(runs))
 KIND = {'t': 'text', 'i': 'icon', 'g': 'image', 'm': 'mark'}
 # ---- aggregate ------------------------------------------------------------
 pages = collections.defaultdict(lambda: {'snaps': 0, 'tiers': collections.Counter(), 'charts': set(), 'dates': set(), 'subs': set(), 'states': collections.Counter(), 'jobs': set()})
+STATE = [(re.compile(r'\.d-(open|tested|mixed|quiet)(?![\w-])'), '.d-{state}'), (re.compile(r'\.t-(core|cond|cat|fric)(?![\w-])'), '.t-{tone}'), (re.compile(r'\.(catalyst|friction)(?![\w-])'), '.{role}'), (re.compile(r'\.(up|down)(?![\w-])'), '.{dir}'), (re.compile(r'\.(major|need|wm-dim|wm-focus|fut|now|pick|go|line|painted|aged)(?![\w-])'), ''), (re.compile(r'\.(help|test|come)(?![\w-])'), '.{group}'), (re.compile(r'\.dmr-p[1-6](?![\w-])'), '')]
+def normp(p):
+    for rx, to in STATE: p = rx.sub(to, p)
+    return p
 F = {}; SEGS = {}
 for si, r in enumerate(snaps):
     pid = r['_pid']; run = r['run']; tier = run['tier']; chart = run['chart']
@@ -68,6 +73,7 @@ for si, r in enumerate(snaps):
         k = it['k']
         if k == 'i' and it.get('mk') and not it.get('use'): k = 'm'
         if it['p'].startswith('nav.tabbar') and pid != 'app.tabbar': continue
+        it['p'] = normp(it['p'])
         key = (pid, k, it['p'])
         f = F.get(key)
         if f is None:

@@ -15,3 +15,4 @@
 - dev server on 5191 stopped. To make every output again, in this order (the walks need a dev server on port 5191):
   node scripts/codemap.mjs (from Elementum_App) > python3 scripts/inv_station.py > node scripts/inv_code.mjs > node scripts/map_content.mjs > importers (inline in the session log, kept in tmp/importers.json) > python3 scripts/assets.py > node scripts/textwalk.mjs <charts> <tiers> <out> all <on|before> > node scripts/yearwalk.mjs > node scripts/seatwalk.mjs > python3 scripts/probe_walk.py > python3 scripts/build_outputs.py > node scripts/inv_icons.mjs > python3 scripts/build_outputs2.py > python3 scripts/build_outputs3.py > python3 scripts/build_summary.py
 - DONE: variables_existing.json, metrics_existing.json, icons_existing.json, images_existing.json, retired.json, axes_existing.json, SUMMARY.md
+- buddy check FAILED (4 blockers). Reading QA.md and 01_AXIS_RULINGS.md
