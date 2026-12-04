@@ -1340,3 +1340,32 @@ Note on the previous push, `d218b78` (the function icons): GitHub started only t
 ### App Map version 6, 2026-12-04, same link
 
 https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J (Version 6). 88 screens recaptured from `a087ae7`: the reading tab and the energy sheet, all five energies, the six Day Master pages, every Life Chapters page (Seeker, Advisor, Free) with the marks figure, the wheel loops and the decade tile's screen. "What changed" adds the function icons wherever a function is named and the ink dot for a period's energy. Measured: the two-tile energy page scrolls 122 px at 667 (it was 124). The owner's comment thread on Life Chapters was answered twice: when the change went into build, and when it was done and recaptured. The thread is left open for the owner to resolve.
+
+### Owner brief, 2026-12-04: the data variable map (DVM)
+
+Owner, verbatim:
+"Since our design can be locked into a good state right now, next up we need to some substantial data field mapping from our UI data field into our archetype data variable base.
+
+1. Locate to our data map and database files, find out if we have a data map documentation, which is a catalogue like file that records all the reading data variables for the reading content template, including each data field and the archetype axis it belongs to.
+2. Once you locate that file, start working on it, and let me know if we do not have that file (go through all the folders from documents to codes, we should have both json and md files for this data var map).
+3. Find out all the data fields from our UI and match each fields to a data variable that we need. There are mainly 3-4 types of data vars, now the database only covers one, the text reading data. Overall, it should have text-based reading data (written content including both teaser and the actual reading page), metrics, icons and illustration images.
+4. Each data field should find its archetype axis family so that it helps us to determine how many archetype class we need to have and each archetype will home how many variants in it, for example, 5 energies, 10 gods, ten god positioning, stems x bands, etc.
+5. Eventually each data field should be a struct of variables that contains:
+   1. UI Data Field Name (where the variable will be presented)
+   2. Variable Names (the actual variable)
+   3. Axis family its belongs to
+   4. Variable total counts in that axis family
+6. The data will be presented as [UI Field] - [Var] - [Axis] X [Counts]
+
+The final deliverable should include:
+
+1. A full data var map include all the data we have from our app UI and its axis family catalogue
+2. Fully functional Dev bar panel on the dev link should reveal each pages UI field, its variable name, axis tag x counts on the schema tab for every single pages. If a page is a reading catalogue or an art page, we only need to show singleton persistent data, such as a dominance wheel, etc.
+3. All the axis and variable folders should be updated with the new UI layout's variable sort-out, all the files in the database folder needs to be squared away for this.
+4. Make a huge obsolete session for the retired fields. Those fields that are not used in our current app needs a obsolete section to house in for reference purposes.
+5. New data fields need to be recorded on each template (by vars needs a new file, by axis needs a new section or excel column. Find the best format for each file, if it needs to be md, excel sheet, etc..)
+6. Use your reasoning, deep research, and all knwoledge about Bazi and our app production knowledge, find the archetype classes, and their axis and counts for new data variables that is being introduced from the UI
+
+This is a substantial task, do you have any questions? Any approvals needed? You can ask me for directions but no need for me to approve each axis or classification decisions, go ahead with your most recommended and reasonable choices. Most importantly, budget the token and Opus 5.5's capability to give me an estimate and eval about this task first before proceed"
+
+Step one, as asked: an estimate and an evaluation before any work starts.
