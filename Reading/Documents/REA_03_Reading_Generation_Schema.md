@@ -77,9 +77,9 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 01523eed669f). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
 
-The map holds 133 axes, 358 variables, 135 pages and 1,045 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 218 fields home to a special family.
+The map holds 133 axes, 359 variables, 135 pages and 1,045 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 218 fields home to a special family.
 
 Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.
 
@@ -243,7 +243,7 @@ Five compounds are new by ruling 55: their content is written and drawn, and it 
 | `DIRECTION` | 2 | primitive | 1 | none | icon icons/readingIcons.js | 18: reading.catalogue, reading.daymaster.five and 16 more |
 | `VOLUME` | 5 | primitive | 1 | none | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
 | `GATE` | 4 | primitive | 7 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json and 3 more | 21: almanac.day.sits.open, almanac.year.measures.domain and 19 more |
-| `DOMAIN` | 8 | primitive | 11 | none | station TEMPLATED/tpl_domains.json, station TEMPLATED/tpl_year.json and 6 more | 21: guidance.domain.how, guidance.domain.open and 19 more |
+| `DOMAIN` | 8 | primitive | 12 | none | station TEMPLATED/tpl_domains.json, station TEMPLATED/tpl_year.json and 6 more | 21: guidance.domain.how, guidance.domain.open and 19 more |
 | `STAR` | 19 | primitive | 8 | none | station TEMPLATED/tpl_stars.json, station TEMPLATED/tpl_year.json and 2 more | 8: guidance.stars.guests, guidance.stars.years and 6 more |
 | `STAR_KIND` | 2 | primitive | 1 | none | station TEMPLATED/tpl_stars.json | 1: guidance.stars.guests |
 | `STAR_FAMILY` (S) | 8 | primitive | 1 | none | asset /concept-arts/sections/star_{family}.png | 2: guidance.hub, guidance.stars.guests |
@@ -409,7 +409,7 @@ An axis whose count or name in the older map (REA_01, the REA_03 of before 2026-
 - `FAMILY × 5` (live): REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions. Variables: 14.
 - `CONDITION × 3` (live): REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2). Variables: 10.
 - `REMEDY × 2` (live): REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2). Variables: 2.
-- `DOMAIN × 8` (live): The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). Variables: 11.
+- `DOMAIN × 8` (live): The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). Variables: 12.
 - `TG_PAIRING × 9` (live): REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D). Variables: 4.
 - `GOD·POSITION × 70` (live): REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). Variables: 3.
 - `TEMPLATED × 1` (live): REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. Variables: 75.
@@ -634,14 +634,14 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 01523eed669f). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
 | Axes | 133 | By kind: primitive 37, computed 46, compound 29, pair 7, calendar 8, form 5, alternate 1. By status: live 122, obsolete 11. New: 101 (to write 11, to home 76, part only 14) |
-| Variables | 358 | By status: live 331, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
+| Variables | 359 | By status: live 332, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
 | Pages | 135 | By area: firstrun 12, revelation 6, reading 25, guidance 28, codex 2, almanac 36, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 90, catalogue 11, utility 8. Read from code and not walked: 7 |
-| Fields | 1,045 | 1,606 bindings to variables. By type: text.reading 156, text.vocab 213, text.template 125, text.teaser 19, icon 95, image 144, metric 85, derived 208. Singleton 239, shown whole 9 |
+| Fields | 1,045 | 1,609 bindings to variables. By type: text.reading 159, text.vocab 213, text.template 122, text.teaser 19, icon 95, image 144, metric 85, derived 208. Singleton 239, shown whole 9 |
 | Obsolete rows | 265 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 120, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
 
 ### Variables by type and status, and their units
@@ -650,7 +650,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 
 | Type | Variables | Live | Partial | Planned | Dormant | Units | Written | Missing | Never written | Dormant units | Need of one year | Written over the years |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `text.reading` | 137 | 122 | 2 | 11 | 2 | 6,440 | 6,112 | 328 | 0 | 23 | 170 | 235 |
+| `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,450 | 6,122 | 328 | 0 | 23 | 170 | 235 |
 | `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,051 | 1,051 | 0 | 0 | 389 | 3 | 6 |
 | `text.template` | 68 | 66 | 0 | 0 | 2 | 383 | 383 | 0 | 0 | 8 | 34 | 51 |
 | `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 |
@@ -658,7 +658,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 | `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 |
 | `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 |
 | `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 358 | 331 | 7 | 11 | 9 | 8,115 | 7,787 | 328 | 480 | 420 | 210 | 297 |
+| **all** | 359 | 332 | 7 | 11 | 9 | 8,125 | 7,797 | 328 | 480 | 420 | 210 | 297 |
 
 **Planned and not written:** 11 variables, 328 units. CBR-1 A: `MEASURES.function_line` 75. CBR-1 A: `MEASURES.day_line` 30. CBR-1 A: `MEASURES.pair_line` 21. CBR-1 A: `MEASURES.domain_line` 9. CBR-1 A: `MEASURES.day_ask` 5. CBR-1 A: `MEASURES.pair_ask` 7. CBR-1 A: `MEASURES.domain_ask` 3. CBR-2 A: `tpl_almanac · GOD · month_line` 60. CBR-3 A: `ELEMENT_GOD.edge_latent` 50. UX7 A: `tpl_almanac · ENERGY · day_portrait` 34. UX7 A: `tpl_almanac · ENERGY · month_portrait` 34.
 
@@ -688,7 +688,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 ### Flags, counted
 
 - On axes: NEW_AXIS 101, AXIS_CHANGED 10, SPECIAL_FAMILY 67.
-- On variables: AXIS_CHANGED 119, NEW_AXIS 187, SPECIAL_FAMILY 116, NOT_IN_STATION 88, COUNT_UNPROVEN 2.
+- On variables: AXIS_CHANGED 120, NEW_AXIS 188, SPECIAL_FAMILY 116, NOT_IN_STATION 88, COUNT_UNPROVEN 2.
 - On fields: NEW_AXIS 445, NOT_IN_STATION 311, SPECIAL_FAMILY 218, COUNT_UNPROVEN 4.
 - `NO_DOOR` sits on 78 rows of the obsolete list and on no variable.
 
@@ -699,7 +699,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 | First run | 12 | 11 | 11 |
 | The revelation | 6 | 55 | 74 |
 | Reading | 25 | 285 | 409 |
-| Guidance | 28 | 275 | 479 |
+| Guidance | 28 | 275 | 482 |
 | Codex | 2 | 8 | 16 |
 | Almanac | 36 | 272 | 458 |
 | Compatibility | 14 | 107 | 122 |
@@ -714,7 +714,7 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 01523eed669f). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -741,7 +741,7 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `VOLUME` | How much of an energy | 5 |   |   | 1 | 1 | NEW_AXIS (to home) |
 | `POSITION` | The seven seats | 7 |   |   | 1 | 1 |   |
 | `GATE` | The four gates (life chapters) | 4 |   |   | 7 | 35 | NEW_AXIS (to home) |
-| `DOMAIN` | The eight parts of life | 8 |   |   | 11 | 77 | NEW_AXIS (to home), AXIS_CHANGED |
+| `DOMAIN` | The eight parts of life | 8 |   |   | 12 | 80 | NEW_AXIS (to home), AXIS_CHANGED |
 | `STAR` | The nineteen stars | 19 |   |   | 8 | 16 | NEW_AXIS (to home) |
 | `STAR_KIND` | Helping and testing stars | 2 |   |   | 1 | 1 | NEW_AXIS (to home) |
 | `STAR_FAMILY` | The painting families of the stars | 8 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
@@ -1194,13 +1194,13 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 01523eed669f). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
 
-358 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
+359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
 How to read a row. **Axis × count** is the number of archetypes that each need their own content. **Units** is written of needed: the count times the forms a variant holds (a tense, a part, a tier) times its alternates (a and b versions of a line). A source that starts with `station` is under `Reading/Database/templates/by_axis/json/`, one that starts with `code` or `engine` is under `Elementum_App/src/`, and an `asset` is under `Elementum_App/public/`.
 
-### Reading text · `text.reading` · 135 variables
+### Reading text · `text.reading` · 136 variables
 
 Written text of a reading page.
 
@@ -1233,6 +1233,7 @@ Written text of a reading page.
 | `tpl_domains · domain_unruled_headline` | Unruled part of life, headline | `DOMAIN × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_unruled_headline | NEW_AXIS, AXIS_CHANGED |
 | `tpl_domains · domain_waiting` | Part of life still waiting | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting | NEW_AXIS, AXIS_CHANGED |
 | `tpl_domains · domain_waiting_headline` | Part of life still waiting, headline | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting_headline | NEW_AXIS, AXIS_CHANGED |
+| `tpl_domains · domain_note` | Closing note of a part of life | `DOMAIN × 8` | 10 of 10 (3 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.domain_note | NEW_AXIS, AXIS_CHANGED |
 | `tpl_stars · STAR · arriving` | Arriving star reading (with a decade, with a year) | `STAR × 19 (18 to write)` | 54 of 54 (3 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · arriving.decade.coming"] and its family | NEW_AXIS |
 | `tpl_stars · STAR · line` | Star line (in the chart, and arriving) | `STAR × 19` | 37 of 37 (2 forms) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · line"] and its family | NEW_AXIS |
 | `tpl_year · lived.star` | Arriving star reading, lived form | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.star.guasu"] and its family | NEW_AXIS |
@@ -1711,7 +1712,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 01523eed669f). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
 
 135 pages and 1,045 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1776,10 +1777,10 @@ These never change with the chart, so they are not variables. A page counts them
 | Guidance | [`guidance.chapters.sections`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-sections) | Life Chapters: sections page | reading | Seeker, Advisor | 17 | 29 |
 | Guidance | [`guidance.chapters.years`](REA_03A_Data_Variable_Map_Pages.md#guidance-chapters-years) | Life Chapters: years page | reading | Advisor | 17 | 25 |
 | Guidance | [`guidance.domain.decade`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-decade) | A domain: by decade (Advisor tab) | reading | Advisor | 5 | 9 |
-| Guidance | [`guidance.domain.how`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-how) | A domain: how you are | reading | Free, Seeker, Advisor | 12 | 25 |
-| Guidance | [`guidance.domain.locked`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-locked) | A domain: an Advisor tab, locked | reading | Free, Seeker | 10 | 21 |
+| Guidance | [`guidance.domain.how`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-how) | A domain: how you are | reading | Free, Seeker, Advisor | 12 | 26 |
+| Guidance | [`guidance.domain.locked`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-locked) | A domain: an Advisor tab, locked | reading | Free, Seeker | 10 | 22 |
 | Guidance | [`guidance.domain.open`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-open) | A domain: the opening page | reading | Free, Seeker, Advisor | 13 | 20 |
-| Guidance | [`guidance.domain.seats`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-seats) | A domain: the seats that rule it | reading | Seeker, Advisor | 11 | 23 |
+| Guidance | [`guidance.domain.seats`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-seats) | A domain: the seats that rule it | reading | Seeker, Advisor | 11 | 24 |
 | Guidance | [`guidance.domain.year`](REA_03A_Data_Variable_Map_Pages.md#guidance-domain-year) | A domain: by year (Advisor tab) | reading | Advisor | 5 | 9 |
 | Guidance | [`guidance.domains`](REA_03A_Data_Variable_Map_Pages.md#guidance-domains) | Guidance: the domains hub | catalogue | Free, Seeker, Advisor | 8 | 13 |
 | Guidance | [`guidance.hub`](REA_03A_Data_Variable_Map_Pages.md#guidance-hub) | Guidance: the hub (the scroll and the desk) | catalogue | Free, Seeker, Advisor | 8 | 17 |
@@ -1860,7 +1861,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 01523eed669f). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash ea3b60056739). Do not edit between the marks. -->
 
 265 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

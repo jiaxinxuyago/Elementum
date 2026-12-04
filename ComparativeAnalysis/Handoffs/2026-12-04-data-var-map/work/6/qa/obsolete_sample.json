@@ -1,0 +1,208 @@
+[
+ {
+  "id": "tpl_element_verdict · clauses",
+  "what": "variable",
+  "type": "text.template",
+  "axis": "ROLE_STATE",
+  "count": 8,
+  "units": 6,
+  "words": 54,
+  "lives_in": "TEMPLATED/tpl_element_verdict.json · candidates.clauses",
+  "status": "written_no_page",
+  "retired": null,
+  "why": "Written, and no page of the new design draws it (ruling 11). no reader in code: no table in src holds its text",
+  "replaced_by": null,
+  "flags": [
+   "NO_DOOR"
+  ]
+ },
+ {
+  "id": "tpl_cast_line · example",
+  "what": "variable",
+  "type": "text.template",
+  "axis": "TEMPLATED",
+  "count": 1,
+  "units": 1,
+  "words": 8,
+  "lives_in": "TEMPLATED/tpl_cast_line.json · candidates.example",
+  "status": "written_no_page",
+  "retired": null,
+  "why": "Written, and no page of the new design draws it (ruling 11). settled from the code: an example of the pattern, not read",
+  "replaced_by": null,
+  "flags": [
+   "NO_DOOR"
+  ]
+ },
+ {
+  "id": "CONDITION.zh",
+  "what": "variable",
+  "type": "text.vocab",
+  "axis": "CONDITION",
+  "count": 3,
+  "units": 5,
+  "words": 0,
+  "lives_in": "CONDITION/*.json · candidates.zh",
+  "status": "written_no_page",
+  "retired": null,
+  "why": "Written, and no page of the new design draws it (ruling 11). no reader in code: no table in src holds its text",
+  "replaced_by": null,
+  "flags": [
+   "NO_DOOR"
+  ],
+  "code_home": []
+ },
+ {
+  "id": "tpl_verdict_line · clauses",
+  "what": "variable",
+  "type": "text.template",
+  "axis": "ROLE_STATE",
+  "count": 8,
+  "units": 12,
+  "words": 24,
+  "lives_in": "TEMPLATED/tpl_verdict_line.json · candidates.clauses",
+  "status": "old_design_only",
+  "retired": null,
+  "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: static: the pole and verb line of the older shelf pills",
+  "replaced_by": null,
+  "flags": [
+   "NO_DOOR"
+  ]
+ },
+ {
+  "id": "GOD.domains",
+  "what": "variable",
+  "type": "text.vocab",
+  "axis": "GOD",
+  "count": 10,
+  "units": 30,
+  "words": 33,
+  "lives_in": "GOD/*.json · candidates.domains",
+  "status": "old_design_only",
+  "retired": null,
+  "why": "Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: vocabulary of the older seats list (Savings, Steady love, Self-reliance): its one reader is journeyData.js:768 for JourneyStage.jsx:1585, which has no door with the switch on (QA2 B5)",
+  "replaced_by": null,
+  "flags": [
+   "NO_DOOR"
+  ],
+  "code_home": [
+   "journeyData.js · FAMILY_FN",
+   "journeyData.js · KEYWORD",
+   "journeyData.js · POLE_CATALYST",
+   "k2.js · GOD_DOMAINS",
+   "k2.js · GOD_RULING_DOMAINS"
+  ]
+ },
+ {
+  "id": "ore.GOD.frictions.in_candidates",
+  "what": "variable",
+  "type": "text.reading",
+  "axis": "GOD",
+  "count": null,
+  "units": 60,
+  "words": 584,
+  "lives_in": "GOD/*.json · __ore.frictions",
+  "file_names": "all 10 files of GOD",
+  "status": "retired_ore",
+  "retired": null,
+  "why": "Retired content, kept in the station.",
+  "replaced_by": null,
+  "flags": [],
+  "files": 10
+ },
+ {
+  "id": "ore.TEMPLATED.retired_2026-11-29_r4.in_candidates",
+  "what": "variable",
+  "type": "text.reading",
+  "axis": "TEMPLATED",
+  "count": null,
+  "units": 1,
+  "words": 60,
+  "lives_in": "TEMPLATED/*.json · __ore.retired_2026-11-29_r4",
+  "file_names": [
+   "tpl_depth"
+  ],
+  "status": "retired_ore",
+  "retired": "2026-11-29",
+  "why": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\"",
+  "replaced_by": null,
+  "flags": [],
+  "files": 1
+ },
+ {
+  "id": "icon.dm-geng",
+  "what": "icon",
+  "type": "icon",
+  "axis": "STEM",
+  "count": null,
+  "units": 1,
+  "words": null,
+  "lives_in": "public/icons.svg",
+  "status": "icon_unused",
+  "retired": null,
+  "why": "Day Master line marks (older): no page of the new design draws it.",
+  "replaced_by": null,
+  "flags": []
+ },
+ {
+  "id": "image.fan_painting",
+  "what": "image",
+  "type": "image",
+  "axis": "STEM_ELEMENT",
+  "count": 50,
+  "units": 5,
+  "words": null,
+  "lives_in": "Elementum_App/public/concept-arts/pairs/fan_{py}_{el}.png",
+  "status": "image_unused",
+  "retired": null,
+  "why": "no file in src names fan_",
+  "replaced_by": null,
+  "flags": []
+ },
+ {
+  "id": "tpl_self_report · domain_element",
+  "what": "variable",
+  "type": "text.template",
+  "axis": "SELF_REPORT_DOMAIN_ELEMENT",
+  "count": 25,
+  "units": 25,
+  "words": 762,
+  "lives_in": "TEMPLATED/tpl_self_report.json · candidates.domain_element",
+  "status": "parked_by_ruling",
+  "retired": null,
+  "why": "Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22).",
+  "replaced_by": null,
+  "flags": []
+ },
+ {
+  "id": "tpl_pattern_conclusion · clauses",
+  "what": "variable",
+  "type": "text.template",
+  "axis": "TEMPLATED",
+  "count": 1,
+  "units": 0,
+  "words": 0,
+  "lives_in": "TEMPLATED/tpl_pattern_conclusion.json · candidates.clauses",
+  "status": "held_empty",
+  "retired": null,
+  "why": "The template is held in the station and holds no text. REA_03 lists it as planned. No page of the new design reads it.",
+  "replaced_by": null,
+  "flags": []
+ },
+ {
+  "id": "axis.SCHEMA_LIFE_DOMAIN",
+  "what": "axis",
+  "type": null,
+  "axis": "SCHEMA_LIFE_DOMAIN",
+  "count": 4,
+  "units": null,
+  "words": null,
+  "lives_in": "src/contract/archetypeSchema.js · VARY_CARDINALITY:97. the count is VARY_CARDINALITY.lifeDomain = 4. The four names are in the comment of VARY_DIMENSIONS at line 91",
+  "status": "axis_obsolete",
+  "retired": null,
+  "why": "The contract file gives lifeDomain 4. The engine has DOMAIN 8.",
+  "replaced_by": null,
+  "flags": [
+   "AXIS_CHANGED"
+  ]
+ }
+]

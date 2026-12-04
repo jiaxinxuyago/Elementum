@@ -1,0 +1,192 @@
+{
+  "$variable": "tpl_domains · domain_note",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). Do not hand-edit. Change the map, then run node tools/build-template-twins.mjs.",
+  "map": {
+    "id": "tpl_domains · domain_note",
+    "type": "text.reading",
+    "name": "Closing note of a part of life",
+    "axis": "DOMAIN",
+    "count": 8,
+    "shown_as": "DOMAIN × 8",
+    "forms": 3,
+    "form_axis": "PART",
+    "alternates": 1,
+    "units": 10,
+    "units_reason": "Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35).",
+    "written": 10,
+    "missing": 0,
+    "status": "live",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.domain_note"
+    },
+    "flags": [
+      "NEW_AXIS",
+      "AXIS_CHANGED"
+    ],
+    "flag_note": {
+      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+      "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+    },
+    "notes": "Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35). Written on 2026-12-04, after the map was counted (the final check, finding 1). The code reads these lines first and falls back to the sentences of code.domainsResolve.notes (components/reading/domainsResolve.js:182 to 189).",
+    "pages": [
+      "guidance.domain.how",
+      "guidance.domain.locked",
+      "guidance.domain.seats"
+    ],
+    "new_since_beta1": true
+  },
+  "fields": [
+    {
+      "page": "guidance.domain.how",
+      "field": "Closing note",
+      "shown": "Closing note - tpl_domains · domain_note - DOMAIN × 8",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the station line of the part of life, where one is written",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.domain.locked",
+      "field": "Closing note",
+      "shown": "Closing note - tpl_domains · domain_note - DOMAIN × 8",
+      "type": "text.reading",
+      "from": "free",
+      "when": "the station line of the part of life, where one is written",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    },
+    {
+      "page": "guidance.domain.seats",
+      "field": "Closing note",
+      "shown": "Closing note - tpl_domains · domain_note - DOMAIN × 8",
+      "type": "text.reading",
+      "from": "seeker",
+      "when": "the station line of the part of life, where one is written",
+      "flags": [
+        "NEW_AXIS"
+      ]
+    }
+  ],
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "kind": "primitive",
+    "count": 8,
+    "members": [
+      "Career",
+      "Wealth",
+      "Love",
+      "Family",
+      "Social",
+      "Health",
+      "Mind",
+      "Growth"
+    ]
+  },
+  "members": [
+    {
+      "member": "Career",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Career",
+          "form": "ahead",
+          "text": "From here your work moves with the rest of your life."
+        }
+      ]
+    },
+    {
+      "member": "Wealth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Wealth",
+          "form": "ahead",
+          "text": "From here your money follows the life you are living, and you shape it with the choices you make."
+        }
+      ]
+    },
+    {
+      "member": "Love",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Love",
+          "form": "ahead",
+          "text": "From here your love life follows what you learn about yourself."
+        },
+        {
+          "key": "domain_note.love.before35",
+          "form": "before35",
+          "text": "What you look for in love is already part of you, and it grows clearer with the years."
+        },
+        {
+          "key": "domain_note.love.from35",
+          "form": "from35",
+          "text": "What you look for in love holds steady through the years."
+        }
+      ]
+    },
+    {
+      "member": "Family",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Family",
+          "form": "ahead",
+          "text": "From here you shape your family ties by how you show up for them."
+        }
+      ]
+    },
+    {
+      "member": "Social",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Social",
+          "form": "ahead",
+          "text": "From here your circle follows the life you lead."
+        }
+      ]
+    },
+    {
+      "member": "Health",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Health",
+          "form": "ahead",
+          "text": "From here your body follows the habits you keep."
+        }
+      ]
+    },
+    {
+      "member": "Mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Mind",
+          "form": "ahead",
+          "text": "From here your mind follows the questions your life puts to you."
+        }
+      ]
+    },
+    {
+      "member": "Growth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_note.ahead.Growth",
+          "form": "ahead",
+          "text": "From here you grow through the choices you make, one year at a time."
+        }
+      ]
+    }
+  ]
+}

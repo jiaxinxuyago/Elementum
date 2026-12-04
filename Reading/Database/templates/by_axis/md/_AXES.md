@@ -43,7 +43,7 @@ A new axis with no folder has its card under `_NEW_AXES/`, in one of three folde
 | `DIRECTION` Grow or release | 2 | primitive | 1 | the icon set | [_NEW_AXES/2_TO_HOME/DIRECTION/](_NEW_AXES/2_TO_HOME/DIRECTION/README.md) |
 | `VOLUME` How much of an energy | 5 | primitive | 1 | `TEMPLATED/tpl_now_line.json` | [_NEW_AXES/2_TO_HOME/VOLUME/](_NEW_AXES/2_TO_HOME/VOLUME/README.md) |
 | `GATE` The four gates (life chapters) | 4 | primitive | 7 | `TEMPLATED/tpl_almanac.json`, `TEMPLATED/tpl_year.json`, picture files, code, the engine (computed) | [_NEW_AXES/2_TO_HOME/GATE/](_NEW_AXES/2_TO_HOME/GATE/README.md) |
-| `DOMAIN` The eight parts of life | 8 | primitive | 11 | `TEMPLATED/tpl_domains.json`, `TEMPLATED/tpl_year.json`, the engine (computed), the icon set, picture files, code | [_NEW_AXES/2_TO_HOME/DOMAIN/](_NEW_AXES/2_TO_HOME/DOMAIN/README.md) |
+| `DOMAIN` The eight parts of life | 8 | primitive | 12 | `TEMPLATED/tpl_domains.json`, `TEMPLATED/tpl_year.json`, the engine (computed), the icon set, picture files, code | [_NEW_AXES/2_TO_HOME/DOMAIN/](_NEW_AXES/2_TO_HOME/DOMAIN/README.md) |
 | `STAR` The nineteen stars | 19 | primitive | 8 | `TEMPLATED/tpl_stars.json`, `TEMPLATED/tpl_year.json`, code | [_NEW_AXES/2_TO_HOME/STAR/](_NEW_AXES/2_TO_HOME/STAR/README.md) |
 | `STAR_KIND` Helping and testing stars | 2 | primitive | 1 | `TEMPLATED/tpl_stars.json` | [_NEW_AXES/2_TO_HOME/STAR_KIND/](_NEW_AXES/2_TO_HOME/STAR_KIND/README.md) |
 | `STAR_FAMILY` The painting families of the stars | 8 | primitive | 1 | picture files | [_NEW_AXES/2_TO_HOME/STAR_FAMILY/](_NEW_AXES/2_TO_HOME/STAR_FAMILY/README.md) |
@@ -152,7 +152,7 @@ A new axis with no folder has its card under `_NEW_AXES/`, in one of three folde
 | 13 | `VOLUME` | How much of an energy | 5 | primitive | NEW, to home | 1 |   | [_NEW_AXES/2_TO_HOME/VOLUME/](_NEW_AXES/2_TO_HOME/VOLUME/README.md) |
 | 14 | `POSITION` | The seven seats | 7 | primitive | named, no folder | 1 |   | no card |
 | 15 | `GATE` | The four gates (life chapters) | 4 | primitive | NEW, to home | 7 |   | [_NEW_AXES/2_TO_HOME/GATE/](_NEW_AXES/2_TO_HOME/GATE/README.md) |
-| 16 | `DOMAIN` | The eight parts of life | 8 | primitive | NEW, to home | 11 | AXIS_CHANGED | [_NEW_AXES/2_TO_HOME/DOMAIN/](_NEW_AXES/2_TO_HOME/DOMAIN/README.md) |
+| 16 | `DOMAIN` | The eight parts of life | 8 | primitive | NEW, to home | 12 | AXIS_CHANGED | [_NEW_AXES/2_TO_HOME/DOMAIN/](_NEW_AXES/2_TO_HOME/DOMAIN/README.md) |
 | 17 | `STAR` | The nineteen stars | 19 | primitive | NEW, to home | 8 |   | [_NEW_AXES/2_TO_HOME/STAR/](_NEW_AXES/2_TO_HOME/STAR/README.md) |
 | 18 | `STAR_KIND` | Helping and testing stars | 2 | primitive | NEW, to home | 1 |   | [_NEW_AXES/2_TO_HOME/STAR_KIND/](_NEW_AXES/2_TO_HOME/STAR_KIND/README.md) |
 | 19 | `STAR_FAMILY` | The painting families of the stars | 8 | primitive | NEW, to home | 1 | SPECIAL_FAMILY | [_NEW_AXES/2_TO_HOME/STAR_FAMILY/](_NEW_AXES/2_TO_HOME/STAR_FAMILY/README.md) |

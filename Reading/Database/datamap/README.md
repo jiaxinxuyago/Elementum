@@ -58,3 +58,17 @@ Then set `written` to the count, less `written_unreachable` where the record has
 ## What the map does not hold
 
 The reading text itself. The station, `Reading/Database/templates/by_axis/json/`, stays the one place where text is written and edited. The map records where each line lives, how many must exist and how many are written.
+
+## Known to be behind the station (the final check, evening of 2026-12-04)
+
+Content sessions wrote into the station after the map was counted. The map holds the new family `tpl_domains · domain_note` (added the same evening). It does not yet hold these, and no check can notice:
+
+| Variable | What the station gained | What the map still says |
+|---|---|---|
+| `tpl_chapters · ENERGY · year` | 38 keys `.early` and `.b.early`: the year line for a reader under sixteen (`chaptersResolve.js`:201) | 1 form, 2 alternates, 34 units |
+| `tpl_chapters · ENERGY · chapter` | 10 keys `chapter.day.{side}.coming.early` (`chaptersResolve.js`:154) | 100 units |
+| `tpl_chapters · TEMPLATED · ground` | 4 keys | 39 units |
+| `tpl_chapters · TEMPLATED · land` | 1 key | 60 units |
+| a bond line of `tpl_depth` | 1 key | as counted at midday |
+
+No axis count is wrong. To bring a row up to date: recount the keys in the station file, then edit `forms`, `units`, `written` and `units_reason` on the variable, and run the two tools. The lasting cure is a recount inside `tools/qa-data-var-map.mjs`: count the station's lines for each variable from its `source`, compare with `written` and `units`, and list every key family of the station that no variable claims. It is not built.

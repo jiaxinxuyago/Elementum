@@ -1,0 +1,1526 @@
+[
+ {
+  "label": "reading catalogue",
+  "expect": "^reading\\.catalogue$",
+  "ids": [
+   "reading.catalogue"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 18,
+  "lines": 24,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 18 of 23 fields."
+  ],
+  "everyBtn": true,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": null,
+   "heads": []
+  },
+  "first": [
+   "Identity: Day Master seal - image.stem_seal - STEM × 10",
+   "Identity: Day Master name - STEM.archetype_name - STEM × 10"
+  ]
+ },
+ {
+  "label": "dm run p1",
+  "expect": "^reading\\.dm\\.",
+  "ids": [
+   "reading.dm.who"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 8,
+  "lines": 8,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 6 · 2 min",
+    "Your Day Master",
+    "The Ocean"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Back row: Day Master name - STEM.archetype_name - STEM × 10"
+  ]
+ },
+ {
+  "label": "dm run p2",
+  "expect": "^reading\\.dm\\.",
+  "ids": [
+   "reading.dm.core"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 12,
+  "lines": 20,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 6 · 2 min",
+    "The Ocean · its core energy",
+    "Water widens the Ocean",
+    "Its character"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Back row: Day Master name - STEM.archetype_name - STEM × 10"
+  ]
+ },
+ {
+  "label": "dm run p3",
+  "expect": "^reading\\.dm\\.",
+  "ids": [
+   "reading.dm.run"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 17,
+  "lines": 28,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "3 of 6 · 2 min",
+    "How you are running",
+    "You run Underfueled: your Water spends more than it takes in",
+    "You will recognise it"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Back row: Day Master name - STEM.archetype_name - STEM × 10"
+  ]
+ },
+ {
+  "label": "energy hub fire",
+  "expect": "^reading\\.energy$",
+  "ids": [
+   "reading.energy"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 11,
+  "lines": 16,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 11 of 24 fields."
+  ],
+  "everyBtn": true,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": null,
+   "heads": []
+  },
+  "first": [
+   "Energy tile: share of the chart - derived.percent_of_chart - no axis",
+   "Energy tile: ink dot - image.dot_sign - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "function reading p1",
+  "expect": "^reading\\.energy\\.fn\\.open$",
+  "ids": [
+   "reading.energy.fn.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 8,
+  "lines": 11,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 5 · 1 min",
+    "The function",
+    "Fire is your Action.",
+    "In you it shows as"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "function reading p2",
+  "expect": "^reading\\.energy\\.fn\\.",
+  "ids": [
+   "reading.energy.fn.keywords"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 7,
+  "lines": 7,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 5 · 1 min",
+    "How it shows in you · 1 of 2"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "function reading p3",
+  "expect": "^reading\\.energy\\.fn\\.",
+  "ids": [
+   "reading.energy.fn.keywords"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 7,
+  "lines": 7,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "3 of 5 · 1 min",
+    "How it shows in you · 2 of 2"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "energy own p1",
+  "expect": "^reading\\.energy\\.own\\.",
+  "ids": [
+   "reading.energy.own.nature"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 11,
+  "lines": 16,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 3 · 1 min",
+    "WATER AND YOU",
+    "Water widens the Ocean"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "element sheet",
+  "expect": "^reading\\.sheet$",
+  "ids": [
+   "reading.sheet"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 24,
+  "lines": 34,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": null,
+   "heads": []
+  },
+  "first": [
+   "Raised wheel: dominance wheel - metric.element_share.percent - ELEMENT × 5",
+   "Raised wheel: release and grow zones - metric.role.pole - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "day master page 1",
+  "expect": "^reading\\.daymaster\\.",
+  "ids": [
+   "reading.daymaster.head"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 9,
+  "lines": 10,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 7 · 3 min",
+    "The Ocean"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Page ground: stage painting - image.dm_stage - STEM × 10"
+  ]
+ },
+ {
+  "label": "day master page 2",
+  "expect": "^reading\\.daymaster\\.",
+  "ids": [
+   "reading.daymaster.sign"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 9,
+  "lines": 9,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 7 · 3 min"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Page ground: stage painting - image.dm_stage - STEM × 10"
+  ]
+ },
+ {
+  "label": "guidance hub",
+  "expect": "^guidance\\.hub$",
+  "ids": [
+   "guidance.hub"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 8,
+  "lines": 17,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 8 of 8 fields."
+  ],
+  "everyBtn": true,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-guidance",
+   "screen": "app-guidance",
+   "reader": null,
+   "heads": [
+    "Guidance"
+   ]
+  },
+  "first": [
+   "Scene painting - image.domain - DOMAIN × 8",
+   "Scene painting - image.life_chapter - GATE × 4"
+  ]
+ },
+ {
+  "label": "domains catalogue",
+  "expect": "^guidance\\.domains$",
+  "ids": [
+   "guidance.domains"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 2,
+  "lines": 5,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 2 of 8 fields."
+  ],
+  "everyBtn": true,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf",
+   "heads": []
+  },
+  "first": [
+   "Scroll: headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160",
+   "Scroll: headline - tpl_domains · domain_unruled_headline - DOMAIN × 8 (5 to write)"
+  ]
+ },
+ {
+  "label": "domain Career p1",
+  "expect": "^guidance\\.domain\\.open$",
+  "ids": [
+   "guidance.domain.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 13,
+  "lines": 20,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 3 · 1 min",
+    "The domains · Career",
+    "You do your best work under real pressure."
+   ]
+  },
+  "first": [
+   "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
+   "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8"
+  ]
+ },
+ {
+  "label": "domain Career p2",
+  "expect": "^guidance\\.domain\\.",
+  "ids": [
+   "guidance.domain.how"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 12,
+  "lines": 25,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 3 · 1 min",
+    "How you are",
+    "The three seats that rule your Career"
+   ]
+  },
+  "first": [
+   "Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1",
+   "Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8"
+  ]
+ },
+ {
+  "label": "life chapters p1",
+  "expect": "^guidance\\.chapters\\.open$",
+  "ids": [
+   "guidance.chapters.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 9,
+  "lines": 14,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 13 · 4 min",
+    "Your life chapters",
+    "You are in your Home Chapter, carrying Earth, in a Fire deca"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Claim headline - code.chaptersResolve.claim - TEMPLATED × 1"
+  ]
+ },
+ {
+  "label": "life chapters p2",
+  "expect": "^guidance\\.chapters\\.",
+  "ids": [
+   "guidance.chapters.chapter"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 19,
+  "lines": 36,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 13 · 4 min"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Chapter painting - image.life_chapter - GATE × 4"
+  ]
+ },
+ {
+  "label": "life chapters p3",
+  "expect": "^guidance\\.chapters\\.",
+  "ids": [
+   "guidance.chapters.decade"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 33,
+  "lines": 58,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "3 of 13 · 4 min",
+    "The Early Chapter · Birth to age 15"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Chapter name and age span (running head) - code.positions.GATES - GATE × 4"
+  ]
+ },
+ {
+  "label": "stars p1",
+  "expect": "^guidance\\.stars\\.open$",
+  "ids": [
+   "guidance.stars.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 3,
+  "lines": 5,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 10 · 2 min",
+    "Your stars",
+    "Three guests sit in your chart, and a helper is on the way.",
+    "Guests who help",
+    "Guests on their way"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Claim headline - code.depthResolve.stars_claim - TEMPLATED × 1"
+  ]
+ },
+ {
+  "label": "stars p2",
+  "expect": "^guidance\\.stars\\.",
+  "ids": [
+   "guidance.stars.guests"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 9,
+  "lines": 14,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 10 · 2 min",
+    "Guests who help"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Star family painting - image.star_family - STAR_FAMILY × 8"
+  ]
+ },
+ {
+  "label": "blueprint p1",
+  "expect": "^guidance\\.blueprint\\.open$",
+  "ids": [
+   "guidance.blueprint.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 4,
+  "lines": 4,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 10 · 3 min",
+    "Your energy blueprint",
+    "A General structure"
+   ]
+  },
+  "first": [
+   "Opening painting - image.dm_painting - STEM × 10",
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis"
+  ]
+ },
+ {
+  "label": "blueprint p2",
+  "expect": "^guidance\\.blueprint\\.",
+  "ids": [
+   "guidance.blueprint.structure"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 8,
+  "lines": 18,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-reading",
+   "screen": "app-reading",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 10 · 3 min",
+    "1 · Your structure"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1"
+  ]
+ },
+ {
+  "label": "mentor",
+  "expect": "^guidance\\.mentor$",
+  "ids": [
+   "guidance.mentor"
+  ],
+  "kinds": [
+   "utility"
+  ],
+  "named": true,
+  "rows": 3,
+  "lines": 15,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-consultant",
+   "screen": "app-consultant",
+   "reader": null,
+   "heads": [
+    "Your Mentor"
+   ]
+  },
+  "first": [
+   "Conversation: your messages - derived.reader_input - no axis",
+   "Conversation: the Mentor's answers - derived.mentor_reply - no axis"
+  ]
+ },
+ {
+  "label": "codex hub",
+  "expect": "^codex\\.hub$",
+  "ids": [
+   "codex.entry",
+   "codex.hub"
+  ],
+  "kinds": [
+   "reading",
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 5,
+  "lines": 13,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 1 of 4 fields."
+  ],
+  "everyBtn": true,
+  "singOk": false,
+  "screen": {
+   "hash": "#/app-codex",
+   "screen": "app-codex",
+   "reader": null,
+   "heads": [
+    "The Codex"
+   ]
+  },
+  "first": [
+   "Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+   "Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8"
+  ]
+ },
+ {
+  "label": "almanac hub",
+  "expect": "^almanac\\.hub$",
+  "ids": [
+   "almanac.hub"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 18,
+  "lines": 36,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "No singleton on this page: every field is shown."
+  ],
+  "everyBtn": false,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-today",
+   "screen": "app-today",
+   "reader": null,
+   "heads": [
+    "Across time"
+   ]
+  },
+  "first": [
+   "Day tile: painting - image.energy_hero - ELEMENT·POLARITY × 10",
+   "Day tile: element ink dot - image.dot_sign - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "almanac day",
+  "expect": "^almanac\\.day$",
+  "ids": [
+   "almanac.day"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 11,
+  "lines": 24,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "No singleton on this page: every field is shown."
+  ],
+  "everyBtn": false,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-day",
+   "screen": "app-day",
+   "reader": null,
+   "heads": [
+    "Water steadies you, and the young test your patience"
+   ]
+  },
+  "first": [
+   "Header: element ink dot - image.dot_sign - ELEMENT × 5",
+   "Header: element ink dot - icon.el - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "day reading p1",
+  "expect": "^almanac\\.day\\.sits\\.",
+  "ids": [
+   "almanac.day.sits.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 9,
+  "lines": 18,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-day",
+   "screen": "app-day",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 4 · 1 min",
+    "Friday 4 Dec · a Water day",
+    "How today sits with you"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Eyebrow: the date and the element of the day - derived.date - no axis"
+  ]
+ },
+ {
+  "label": "day reading p2",
+  "expect": "^almanac\\.day\\.sits\\.",
+  "ids": [
+   "almanac.day.sits.lands"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 8,
+  "lines": 11,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-day",
+   "screen": "app-day",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 4 · 1 min",
+    "Friday 4 Dec · a Water day",
+    "Where today lands in your life"
+   ]
+  },
+  "first": [
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis",
+   "Eyebrow: the date and the element of the day - derived.date - no axis"
+  ]
+ },
+ {
+  "label": "almanac month",
+  "expect": "^almanac\\.month$",
+  "ids": [
+   "almanac.month"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 13,
+  "lines": 22,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "No singleton on this page: every field is shown."
+  ],
+  "everyBtn": false,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-month",
+   "screen": "app-month",
+   "reader": null,
+   "heads": [
+    "Earth presses on you, and plans for later gain strength"
+   ]
+  },
+  "first": [
+   "Header: element ink dot - image.dot_sign - ELEMENT × 5",
+   "Header: element ink dot - icon.el - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "almanac year",
+  "expect": "^almanac\\.year$",
+  "ids": [
+   "almanac.year"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 16,
+  "lines": 22,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "No singleton on this page: every field is shown."
+  ],
+  "everyBtn": false,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-year",
+   "screen": "app-year",
+   "reader": null,
+   "heads": []
+  },
+  "first": [
+   "Year switch: year names - derived.year_name - JIAZI × 60",
+   "Energy tile: scroll strip - image.scroll_strip - STEM·ELEMENT × 50"
+  ]
+ },
+ {
+  "label": "year energy p1",
+  "expect": "^almanac\\.year\\.energy\\.",
+  "ids": [
+   "almanac.year.energy.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 9,
+  "lines": 24,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-year",
+   "screen": "app-year",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 16 · 5 min",
+    "3 Feb 2026 to 3 Feb 2027",
+    "The Fire Horse year"
+   ]
+  },
+  "first": [
+   "Back row: year name - derived.year_name - JIAZI × 60",
+   "Page count and minutes - derived.reader_progress - no axis"
+  ]
+ },
+ {
+  "label": "year energy p2",
+  "expect": "^almanac\\.year\\.energy\\.",
+  "ids": [
+   "almanac.year.energy.portrait"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 8,
+  "lines": 16,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-year",
+   "screen": "app-year",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 16 · 5 min",
+    "A line to keep this year"
+   ]
+  },
+  "first": [
+   "Back row: year name - derived.year_name - JIAZI × 60",
+   "Page count and minutes - derived.reader_progress - no axis"
+  ]
+ },
+ {
+  "label": "year zodiac p1",
+  "expect": "^almanac\\.year\\.zodiac\\.",
+  "ids": [
+   "almanac.year.zodiac.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 7,
+  "lines": 17,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-year",
+   "screen": "app-year",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 9 · 2 min",
+    "3 Feb 2026 to 3 Feb 2027",
+    "The Fire Horse year"
+   ]
+  },
+  "first": [
+   "Back row: year name - derived.year_name - JIAZI × 60",
+   "Page count and minutes - derived.reader_progress - no axis"
+  ]
+ },
+ {
+  "label": "compat door",
+  "expect": "^compat\\.door$",
+  "ids": [
+   "compat.door"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 3,
+  "lines": 7,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 3 of 9 fields."
+  ],
+  "everyBtn": true,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-compat",
+   "screen": "app-compat",
+   "reader": null,
+   "heads": [
+    "Who completesyour chart?"
+   ]
+  },
+  "first": [
+   "Add tile: who the reader's chart looks for - tpl_type · circle - TEMPLATED × 1",
+   "Add tile: who the reader's chart looks for - STEM.archetype_name - STEM × 10"
+  ]
+ },
+ {
+  "label": "compat reveal",
+  "expect": "^compat\\.(reveal|door)$",
+  "ids": [
+   "compat.reveal"
+  ],
+  "kinds": [
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 3,
+  "lines": 3,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 3 of 18 fields."
+  ],
+  "everyBtn": true,
+  "singOk": true,
+  "screen": {
+   "hash": "#/app-compat",
+   "screen": "app-compat",
+   "reader": null,
+   "heads": [
+    "The Rains"
+   ]
+  },
+  "first": [
+   "You: Day Master seal - image.stem_seal - STEM × 10",
+   "You: archetype name - STEM.archetype_name - STEM × 10"
+  ]
+ },
+ {
+  "label": "compat fit p1",
+  "expect": "^compat\\.fit\\.",
+  "ids": [
+   "compat.fit.open"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 9,
+  "lines": 10,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-compat",
+   "screen": "app-compat",
+   "reader": "lf lf-cards",
+   "heads": [
+    "1 of 2 · 1 min",
+    "You and them · Water meets Wood",
+    "The Rains"
+   ]
+  },
+  "first": [
+   "Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis"
+  ]
+ },
+ {
+  "label": "compat fit p2",
+  "expect": "^compat\\.fit\\.",
+  "ids": [
+   "compat.fit.reading"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 5,
+  "lines": 6,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-compat",
+   "screen": "app-compat",
+   "reader": "lf lf-cards",
+   "heads": [
+    "2 of 2 · 1 min",
+    "The reading"
+   ]
+  },
+  "first": [
+   "Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15",
+   "Reader progress (page k of n, minutes) - derived.reader_progress - no axis"
+  ]
+ },
+ {
+  "label": "profile",
+  "expect": "^profile$",
+  "ids": [
+   "profile"
+  ],
+  "kinds": [
+   "utility"
+  ],
+  "named": true,
+  "rows": 5,
+  "lines": 6,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-profile",
+   "screen": "app-profile",
+   "reader": null,
+   "heads": [
+    "Account & Settings"
+   ]
+  },
+  "first": [
+   "Birth data: date, time and true solar time - derived.reader_input - no axis",
+   "Birth data: date, time and true solar time - derived.true_solar_time - no axis"
+  ]
+ },
+ {
+  "label": "birth chart",
+  "expect": "^profile\\.chart$",
+  "ids": [
+   "profile.chart"
+  ],
+  "kinds": [
+   "reading"
+  ],
+  "named": true,
+  "rows": 11,
+  "lines": 14,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-pillars",
+   "screen": "app-pillars",
+   "reader": null,
+   "heads": []
+  },
+  "first": [
+   "Four pillars: stem and branch characters - derived.birth_chart - no axis",
+   "Four pillars: element mark of each character - icon.el - ELEMENT × 5"
+  ]
+ },
+ {
+  "label": "hour finder",
+  "expect": "^profile\\.hour\\.",
+  "ids": [
+   "profile.hour.intro"
+  ],
+  "kinds": [
+   "flow"
+  ],
+  "named": true,
+  "rows": 0,
+  "lines": 0,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/chart-resonance",
+   "screen": "chart-resonance",
+   "reader": null,
+   "heads": [
+    "Discover your birth hour"
+   ]
+  },
+  "first": []
+ },
+ {
+  "label": "welcome",
+  "expect": "^firstrun\\.welcome$",
+  "ids": [
+   "firstrun.welcome"
+  ],
+  "kinds": [
+   "art"
+  ],
+  "named": true,
+  "rows": 2,
+  "lines": 2,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "No singleton on this page: every field is shown."
+  ],
+  "everyBtn": false,
+  "singOk": true,
+  "screen": {
+   "hash": "#/welcome",
+   "screen": "welcome",
+   "reader": null,
+   "heads": []
+  },
+  "first": [
+   "Day Master plate, one of ten in turn - image.stem_medallion - STEM × 10",
+   "Day Master name under the plate - STEM.archetype_name - STEM × 10"
+  ]
+ },
+ {
+  "label": "step1",
+  "expect": "^firstrun\\.step1$",
+  "ids": [
+   "firstrun.step1"
+  ],
+  "kinds": [
+   "flow"
+  ],
+  "named": true,
+  "rows": 1,
+  "lines": 1,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/step1",
+   "screen": "step1",
+   "reader": null,
+   "heads": [
+    "When were you born?"
+   ]
+  },
+  "first": [
+   "Year wheel: the year picked - derived.reader_input - no axis"
+  ]
+ },
+ {
+  "label": "step3",
+  "expect": "^firstrun\\.step3$",
+  "ids": [
+   "firstrun.step3"
+  ],
+  "kinds": [
+   "flow"
+  ],
+  "named": true,
+  "rows": 1,
+  "lines": 1,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/step3",
+   "screen": "step3",
+   "reader": null,
+   "heads": [
+    "What day?"
+   ]
+  },
+  "first": [
+   "Day wheel: the day picked - derived.reader_input - no axis"
+  ]
+ },
+ {
+  "label": "step5",
+  "expect": "^firstrun\\.step5$",
+  "ids": [
+   "firstrun.step5"
+  ],
+  "kinds": [
+   "flow"
+  ],
+  "named": true,
+  "rows": 2,
+  "lines": 2,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/step5",
+   "screen": "step5",
+   "reader": null,
+   "heads": [
+    "Where were you born?"
+   ]
+  },
+  "first": [
+   "City box: what the reader typed - derived.reader_input - no axis",
+   "City matches: name, region and country - derived.place_search - no axis"
+  ]
+ },
+ {
+  "label": "step7a",
+  "expect": "^firstrun\\.step7a$",
+  "ids": [
+   "firstrun.step7a"
+  ],
+  "kinds": [
+   "flow"
+  ],
+  "named": true,
+  "rows": 1,
+  "lines": 1,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/step7a",
+   "screen": "step7a",
+   "reader": null,
+   "heads": [
+    "Stay in tune with your energy?"
+   ]
+  },
+  "first": [
+   "Delivery time: the time picked - derived.reader_input - no axis"
+  ]
+ },
+ {
+  "label": "revelation",
+  "expect": "^revelation\\.",
+  "ids": [
+   "revelation.naming"
+  ],
+  "kinds": [
+   "art"
+  ],
+  "named": true,
+  "rows": 6,
+  "lines": 6,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 6 of 10 fields."
+  ],
+  "everyBtn": true,
+  "singOk": true,
+  "screen": {
+   "hash": "#/reveal",
+   "screen": "reveal",
+   "reader": null,
+   "heads": []
+  },
+  "first": [
+   "Stage painting behind the name - image.dm_stage - STEM × 10",
+   "Day Master plate - image.stem_medallion - STEM × 10"
+  ]
+ },
+ {
+  "label": "codex entry (Free, a Seeker entry)",
+  "expect": "^codex\\.(entry|hub)$",
+  "ids": [
+   "codex.entry",
+   "codex.hub"
+  ],
+  "kinds": [
+   "reading",
+   "catalogue"
+  ],
+  "named": true,
+  "rows": 5,
+  "lines": 13,
+  "badForm": 0,
+  "bad": [],
+  "single": [
+   "Singletons only: 1 of 4 fields."
+  ],
+  "everyBtn": true,
+  "singOk": false,
+  "screen": {
+   "hash": "#/app-codex",
+   "screen": "app-codex",
+   "reader": null,
+   "heads": [
+    "The Codex"
+   ]
+  },
+  "first": [
+   "Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8",
+   "Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8"
+  ]
+ },
+ {
+  "label": "upgrade sheet",
+  "expect": "^upgrade\\.sheet$",
+  "ids": [
+   "upgrade.sheet"
+  ],
+  "kinds": [
+   "utility"
+  ],
+  "named": true,
+  "rows": 2,
+  "lines": 2,
+  "badForm": 0,
+  "bad": [],
+  "single": [],
+  "everyBtn": false,
+  "singOk": null,
+  "screen": {
+   "hash": "#/app-codex",
+   "screen": "app-codex",
+   "reader": null,
+   "heads": [
+    "The Codex",
+    "the BaZi Codex"
+   ]
+  },
+  "first": [
+   "Feature ticks: colour of the Day Master element - derived.element_colour - ELEMENT × 5",
+   "Resume card: the account email - derived.account_email - no axis"
+  ]
+ }
+]

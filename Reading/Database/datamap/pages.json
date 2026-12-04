@@ -18268,13 +18268,24 @@
           "field": "Closing note",
           "vars": [
             {
+              "var": "tpl_domains · domain_note",
+              "type": "text.reading",
+              "axis": "DOMAIN",
+              "count": 8,
+              "flags": [
+                "NEW_AXIS"
+              ],
+              "when": "the station line of the part of life, where one is written"
+            },
+            {
               "var": "code.domainsResolve.notes",
               "type": "text.template",
               "axis": "TEMPLATED",
               "count": 1,
               "flags": [
                 "NOT_IN_STATION"
-              ]
+              ],
+              "when": "the notes still built in code (the birth hour not known, and the fallbacks)"
             },
             {
               "var": "code.domainsResolve.OWN",
@@ -18287,7 +18298,7 @@
               ]
             }
           ],
-          "type": "text.template",
+          "type": "text.reading",
           "from": "free",
           "locked_for": [],
           "singleton": false,
@@ -18300,7 +18311,7 @@
             "NEW_AXIS": "DOMAIN × 8 (to_home).",
             "NOT_IN_STATION": "code.domainsResolve.notes: the text is held in code. code.domainsResolve.OWN: the text is held in code."
           },
-          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182)."
+          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182). The station line is read first (tpl_domains · domain_note, since 2026-12-04)."
         },
         {
           "field": "Seat: reading",
@@ -18688,13 +18699,24 @@
           "field": "Closing note",
           "vars": [
             {
+              "var": "tpl_domains · domain_note",
+              "type": "text.reading",
+              "axis": "DOMAIN",
+              "count": 8,
+              "flags": [
+                "NEW_AXIS"
+              ],
+              "when": "the station line of the part of life, where one is written"
+            },
+            {
               "var": "code.domainsResolve.notes",
               "type": "text.template",
               "axis": "TEMPLATED",
               "count": 1,
               "flags": [
                 "NOT_IN_STATION"
-              ]
+              ],
+              "when": "the notes still built in code (the birth hour not known, and the fallbacks)"
             },
             {
               "var": "code.domainsResolve.OWN",
@@ -18707,7 +18729,7 @@
               ]
             }
           ],
-          "type": "text.template",
+          "type": "text.reading",
           "from": "free",
           "locked_for": [],
           "singleton": false,
@@ -18720,7 +18742,7 @@
             "NEW_AXIS": "DOMAIN × 8 (to_home).",
             "NOT_IN_STATION": "code.domainsResolve.notes: the text is held in code. code.domainsResolve.OWN: the text is held in code."
           },
-          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182)."
+          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182). The station line is read first (tpl_domains · domain_note, since 2026-12-04)."
         },
         {
           "field": "Door to Life Chapters",
@@ -19635,13 +19657,24 @@
           "field": "Closing note",
           "vars": [
             {
+              "var": "tpl_domains · domain_note",
+              "type": "text.reading",
+              "axis": "DOMAIN",
+              "count": 8,
+              "flags": [
+                "NEW_AXIS"
+              ],
+              "when": "the station line of the part of life, where one is written"
+            },
+            {
               "var": "code.domainsResolve.notes",
               "type": "text.template",
               "axis": "TEMPLATED",
               "count": 1,
               "flags": [
                 "NOT_IN_STATION"
-              ]
+              ],
+              "when": "the notes still built in code (the birth hour not known, and the fallbacks)"
             },
             {
               "var": "code.domainsResolve.OWN",
@@ -19654,7 +19687,7 @@
               ]
             }
           ],
-          "type": "text.template",
+          "type": "text.reading",
           "from": "seeker",
           "locked_for": [],
           "singleton": false,
@@ -19667,7 +19700,7 @@
             "NEW_AXIS": "DOMAIN × 8 (to_home).",
             "NOT_IN_STATION": "code.domainsResolve.notes: the text is held in code. code.domainsResolve.OWN: the text is held in code."
           },
-          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182)."
+          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182). The station line is read first (tpl_domains · domain_note, since 2026-12-04)."
         },
         {
           "field": "Door to Life Chapters",

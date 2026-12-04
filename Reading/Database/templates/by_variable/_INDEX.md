@@ -4,7 +4,7 @@
 
 Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
 
-The map holds 358 variables. 48 sit in a pivot file the twin tool writes from the station (91 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 310 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
+The map holds 359 variables. 48 sit in a pivot file the twin tool writes from the station (91 pivot files, one a station key). Each of those files carries a block "In the data variable map". The other 311 have a record file written from the map: the map's record, the fields that draw it and one row for each member of its axis.
 
 The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Each file lists the fields that draw the variable, as `[UI Field] - [Var] - [AXIS] × [Count]`.
 
@@ -16,7 +16,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `tpl_compat · teaser` | Pair teaser | PAIR_RELATION × 5 | 5 | 5 | 0 | live | NEW_AXIS, SPECIAL_FAMILY | [md](md/tpl_compat.teaser.md) · [json](json/tpl_compat.teaser.json) | map record with station text |
 | `tpl_year · tease` | Year teaser for the next tier | JIAZI × 60 | 120 | 4 | 116 | partial | NEW_AXIS, SPECIAL_FAMILY | [md](md/tpl_year.tease.md) · [json](json/tpl_year.tease.json) | map record with station text |
 
-## Reading text: `text.reading` (137)
+## Reading text: `text.reading` (138)
 
 | Variable | Name | Axis and count | Units | Written | Missing | Status | Flags | File | Kind of file |
 |---|---|---|---|---|---|---|---|---|---|
@@ -94,6 +94,7 @@ The columns "Variable" and "Axis and count" give `[Var] - [AXIS] × [Count]`. Ea
 | `tpl_domains · domain_unruled_headline` | Unruled part of life, headline | DOMAIN × 8 (5 to write) | 5 | 5 | 0 | live | NEW_AXIS, AXIS_CHANGED | [md](md/tpl_domains.domain_unruled_headline.md) · [json](json/tpl_domains.domain_unruled_headline.json) | map record with station text |
 | `tpl_domains · domain_waiting` | Part of life still waiting | DOMAIN × 8 (7 to write) | 7 | 7 | 0 | live | NEW_AXIS, AXIS_CHANGED | [md](md/tpl_domains.domain_waiting.md) · [json](json/tpl_domains.domain_waiting.json) | map record with station text |
 | `tpl_domains · domain_waiting_headline` | Part of life still waiting, headline | DOMAIN × 8 (7 to write) | 7 | 7 | 0 | live | NEW_AXIS, AXIS_CHANGED | [md](md/tpl_domains.domain_waiting_headline.md) · [json](json/tpl_domains.domain_waiting_headline.json) | map record with station text |
+| `tpl_domains · domain_note` | Closing note of a part of life | DOMAIN × 8 | 10 | 10 | 0 | live | NEW_AXIS, AXIS_CHANGED | [md](md/tpl_domains.domain_note.md) · [json](json/tpl_domains.domain_note.json) | map record with station text |
 | `tpl_ladder · naming_footnote` | ladder: naming footnote | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/tpl_ladder.naming_footnote.md) · [json](json/tpl_ladder.naming_footnote.json) | map record with station text |
 | `tpl_ladder · model_heading` | ladder: model heading | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/tpl_ladder.model_heading.md) · [json](json/tpl_ladder.model_heading.json) | map record with station text |
 | `tpl_ladder · model_close` | ladder: model close | TEMPLATED × 1 | 1 | 1 | 0 | live | AXIS_CHANGED | [md](md/tpl_ladder.model_close.md) · [json](json/tpl_ladder.model_close.json) | map record with station text |

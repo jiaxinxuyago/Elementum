@@ -1,0 +1,269 @@
+{
+ "seq": [
+  {
+   "i": 1,
+   "route": "step5",
+   "want": "firstrun.step5",
+   "tab": "firstrun.step5",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step5"
+  },
+  {
+   "i": 2,
+   "route": "welcome",
+   "want": "firstrun.welcome",
+   "tab": "firstrun.welcome",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/welcome"
+  },
+  {
+   "i": 3,
+   "route": "step4",
+   "want": "firstrun.step4",
+   "tab": "firstrun.step4",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step4"
+  },
+  {
+   "i": 4,
+   "route": "step2",
+   "want": "firstrun.step2",
+   "tab": "firstrun.step2",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step2"
+  },
+  {
+   "i": 5,
+   "route": "step5",
+   "want": "firstrun.step5",
+   "tab": "firstrun.step5",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step5"
+  },
+  {
+   "i": 6,
+   "route": "step7a",
+   "want": "firstrun.step7a",
+   "tab": "firstrun.step7a",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step7a"
+  },
+  {
+   "i": 7,
+   "route": "app-codex",
+   "want": "codex.hub",
+   "tab": "codex.entry+codex.hub",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/app-codex"
+  },
+  {
+   "i": 8,
+   "route": "step2",
+   "want": "firstrun.step2",
+   "tab": "firstrun.step2",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step2"
+  },
+  {
+   "i": 9,
+   "route": "step7a",
+   "want": "firstrun.step7a",
+   "tab": "firstrun.step7a",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step7a"
+  },
+  {
+   "i": 10,
+   "route": "step3",
+   "want": "firstrun.step3",
+   "tab": "firstrun.step3",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step3"
+  },
+  {
+   "i": 11,
+   "route": "step5",
+   "want": "firstrun.step5",
+   "tab": "firstrun.step5",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step5"
+  },
+  {
+   "i": 12,
+   "route": "step2",
+   "want": "firstrun.step2",
+   "tab": "firstrun.step2",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step2"
+  },
+  {
+   "i": 13,
+   "route": "step3",
+   "want": "firstrun.step3",
+   "tab": "firstrun.step3",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step3"
+  },
+  {
+   "i": 14,
+   "route": "step5",
+   "want": "firstrun.step5",
+   "tab": "firstrun.step5",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step5"
+  },
+  {
+   "i": 15,
+   "route": "app-pillars",
+   "want": "profile.chart",
+   "tab": "profile.chart",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/app-pillars"
+  },
+  {
+   "i": 16,
+   "route": "step4",
+   "want": "firstrun.step4",
+   "tab": "firstrun.step4",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step4"
+  },
+  {
+   "i": 17,
+   "route": "step5",
+   "want": "firstrun.step5",
+   "tab": "firstrun.step5",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step5"
+  },
+  {
+   "i": 18,
+   "route": "step1",
+   "want": "firstrun.step1",
+   "tab": "firstrun.step1",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/step1"
+  },
+  {
+   "i": 19,
+   "route": "app-pillars",
+   "want": "profile.chart",
+   "tab": "profile.chart",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/app-pillars"
+  },
+  {
+   "i": 20,
+   "route": "welcome",
+   "want": "firstrun.welcome",
+   "tab": "firstrun.welcome",
+   "ok": true,
+   "stayed": false,
+   "hash": "#/welcome"
+  }
+ ],
+ "lit": [
+  {
+   "label": "reading.catalogue",
+   "k": 0,
+   "boxes": 1,
+   "box": {
+    "x": 688,
+    "y": 113,
+    "w": 48,
+    "h": 48
+   },
+   "field": "Identity: Day Master seal - image.stem_seal - STEM × 10 image from Fre",
+   "says": ""
+  },
+  {
+   "label": "reading.catalogue",
+   "k": 3,
+   "boxes": 1,
+   "box": {
+    "x": 704,
+    "y": 305,
+    "w": 326,
+    "h": 326
+   },
+   "field": "Dominance wheel - metric.element_share.percent - ELEMENT × 5 metric fr",
+   "says": ""
+  },
+  {
+   "label": "profile.chart",
+   "k": 1,
+   "boxes": 8,
+   "box": {
+    "x": 707,
+    "y": 172,
+    "w": 25,
+    "h": 25
+   },
+   "field": "Four pillars: element mark of each character - icon.el - ELEMENT × 5 i",
+   "says": ""
+  },
+  {
+   "label": "profile.chart",
+   "k": 4,
+   "boxes": 5,
+   "box": {
+    "x": 717,
+    "y": 480,
+    "w": 42,
+    "h": 30
+   },
+   "field": "Seat row: seat in Chinese - POSITION.slot_zh - POSITION × 7 text.vocab",
+   "says": ""
+  },
+  {
+   "label": "reading.energy.fn.open",
+   "k": 2,
+   "boxes": 1,
+   "box": {
+    "x": 685,
+    "y": 167,
+    "w": 46,
+    "h": 46
+   },
+   "field": "Function emblem - icon.fn - FAMILY × 5 icon from Free singleton",
+   "says": ""
+  },
+  {
+   "label": "reading.energy.fn.open",
+   "k": 4,
+   "boxes": 1,
+   "box": {
+    "x": 695,
+    "y": 227,
+    "w": 344,
+    "h": 94
+   },
+   "field": "Definition: lead sentence - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 ",
+   "says": ""
+  }
+ ],
+ "cx": {
+  "moIn": 1,
+  "vis": 1,
+  "bodyParas": 3
+ }
+}

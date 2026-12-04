@@ -21,9 +21,9 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Flags | `NEW_AXIS`: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`AXIS_CHANGED`: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). |
 | Part of | `GOD_DOMAIN`, `GOD_POSITION_DOMAIN`, `TG_PAIRING_DOMAIN`, `DOMAIN_GATE`, `FAMILY_DOMAIN_DIRECTION`, `DOMAIN_MEASURE` |
 
-## Variables homed here (11)
+## Variables homed here (12)
 
-### Text (7)
+### Text (8)
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`tpl_domains · domain_unruled_headline`](../../../../../by_variable/md/tpl_domains.domain_unruled_headline.md) | Unruled part of life, headline | text.reading | DOMAIN × 8 (5 to write) | 1 | 1 | 5 | 5 | 0 | live | station: `TEMPLATED/tpl_domains.json`, key `domain_unruled_headline` | guidance.domain.open, guidance.domains |
 | [`tpl_domains · domain_waiting`](../../../../../by_variable/md/tpl_domains.domain_waiting.md) | Part of life still waiting | text.reading | DOMAIN × 8 (7 to write) | 1 | 1 | 7 | 7 | 0 | live | station: `TEMPLATED/tpl_domains.json`, key `domain_waiting` | guidance.domain.how |
 | [`tpl_domains · domain_waiting_headline`](../../../../../by_variable/md/tpl_domains.domain_waiting_headline.md) | Part of life still waiting, headline | text.reading | DOMAIN × 8 (7 to write) | 1 | 1 | 7 | 7 | 0 | live | station: `TEMPLATED/tpl_domains.json`, key `domain_waiting_headline` | guidance.domain.open, guidance.domains |
+| [`tpl_domains · domain_note`](../../../../../by_variable/md/tpl_domains.domain_note.md) | Closing note of a part of life | text.reading | DOMAIN × 8 | 3 | 1 | 10 | 10 | 0 | live | station: `TEMPLATED/tpl_domains.json`, key `domain_note` | guidance.domain.how, guidance.domain.locked, guidance.domain.seats |
 | [`tpl_year · title.domain`](../../../../../by_variable/md/tpl_year.title.domain.md) | Title of a part-of-life section | text.vocab | DOMAIN × 8 (7 to write) | 1 | 1 | 7 | 7 | 0 | live | station: `TEMPLATED/tpl_year.json`, key `units["title.domain.Career"] and its family` | almanac.year.measures.domain |
 | [`code.positions.DOMAIN_TAXONOMY`](../../../../../by_variable/md/code.positions.DOMAIN_TAXONOMY.md) | Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth) | text.vocab | DOMAIN × 8 | 1 | 1 | 8 | 8 | 0 | live | code: `src/content/positions.js`, DOMAIN_TAXONOMY. Also in: engine/almanac/index.js:29 DOMAINS (what the Almanac reads) | reading.dm.energies, guidance.chapters.board, guidance.domain.decade, guidance.domain.how, guidance.domain.locked, guidance.domain.open and 11 more |
 | [`code.domainsResolve.OWN`](../../../../../by_variable/md/code.domainsResolve.OWN.md) | A part of life in the reader's words (your money, your work, your body, ...) | text.vocab | DOMAIN × 8 | 1 | 1 | 8 | 8 | 0 | live | code: `src/components/reading/domainsResolve.js`, OWN | guidance.domain.how, guidance.domain.locked, guidance.domain.seats |
@@ -54,7 +55,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`image.domain`](../../../../../by_variable/md/image.domain.md) | Part-of-life painting | image | DOMAIN × 8 | 1 | 1 | 8 | 8 | 0 | live | picture files: `public/concept-arts/sections/dom_{domain}.png` | guidance.domain.open, guidance.domains, guidance.hub |
 
-## New since the Beta 1 design (11)
+## New since the Beta 1 design (12)
 
 No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
 
@@ -62,6 +63,7 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`tpl_domains · domain_unruled_headline`](../../../../../by_variable/md/tpl_domains.domain_unruled_headline.md) (text.reading, live): Unruled part of life, headline
 - [`tpl_domains · domain_waiting`](../../../../../by_variable/md/tpl_domains.domain_waiting.md) (text.reading, live): Part of life still waiting
 - [`tpl_domains · domain_waiting_headline`](../../../../../by_variable/md/tpl_domains.domain_waiting_headline.md) (text.reading, live): Part of life still waiting, headline
+- [`tpl_domains · domain_note`](../../../../../by_variable/md/tpl_domains.domain_note.md) (text.reading, live): Closing note of a part of life
 - [`tpl_year · title.domain`](../../../../../by_variable/md/tpl_year.title.domain.md) (text.vocab, live): Title of a part-of-life section
 - [`metric.parts_of_life.level`](../../../../../by_variable/md/metric.parts_of_life.level.md) (metric, live): The eight parts of life of a period
 - [`icon.dom`](../../../../../by_variable/md/icon.dom.md) (icon, live): Part-of-life mark

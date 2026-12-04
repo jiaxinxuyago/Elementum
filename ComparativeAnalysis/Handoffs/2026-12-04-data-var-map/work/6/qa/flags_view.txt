@@ -1,0 +1,46 @@
+DEV ONLY · NOT SHIPPED
+Chart
+Schema
+Page
+Axes · 133
+Flags
+What needs a decision or a hand. A new axis is a class with no station folder and no name in REA_01. A special family is a field whose home is not a plain class of one chart. Each field row opens its page in the picker.
+▾ New axes: content to write
+11
+GOD·DOMAIN·PERIOD_SIDE × 60 God by part of life, helping or heavy
+4 fields · 3 variables · 1 to write
+FAMILY·ENERGY_STATE × 17 Function by the state of its energy
+10 fields · 12 variables · 2 to write
+DAY_MEASURE × 5 The five day measures
+13 fields · 5 variables · 1 to write
+PAIR_MEASURE × 7 The seven pair measures
+12 fields · 5 variables · 1 to write
+DOMAIN_MEASURE × 3 The three measures of a part of life
+4 fields · 2 variables · 1 to write
+FUNCTION_MEASURE·BAND × 75 Function measure by band (and side, for a trait)
+1 field · 1 variable · 1 to write
+DAY_MEASURE·BAND × 15 Day measure by band
+2 fields · 1 variable · 1 to write
+PAIR_MEASURE·BAND × 21 Pair measure by band
+1 field · 1 variable · 1 to write
+DOMAIN_MEASURE·BAND × 9 Domain measure by band
+1 field · 1 variable · 1 to write
+JIAZI × 60 The sixty signs
+32 fields · 5 variables · 3 to write
+WORLD_YEAR × 9 The years with a world hexagram
+4 fields · 5 variables · 4 to write
+▸ New axes: written, in need of a name and a home
+76
+▸ New axes: a part of a compound only
+14
+▸ Special families and their fields
+68 axes · 256 fields
+▸ Count not proven
+4
+▸ Axis changed since the old map
+10 axes · 119 variables
+▸ Text a reader sees that is not in the station
+86 variables
+135 pages · 1045 fields · 358 variables · 133 axes
+265 obsolete rows, kept for reference in Reading/Database/datamap/obsolete.json
+map 01523eed669f

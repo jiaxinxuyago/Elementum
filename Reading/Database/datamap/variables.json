@@ -4006,6 +4006,45 @@
       "station_units": 7
     },
     {
+      "id": "tpl_domains · domain_note",
+      "type": "text.reading",
+      "name": "Closing note of a part of life",
+      "axis": "DOMAIN",
+      "count": 8,
+      "shown_as": "DOMAIN × 8",
+      "forms": 3,
+      "form_axis": "PART",
+      "alternates": 1,
+      "units": 10,
+      "units_reason": "Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35).",
+      "written": 10,
+      "status": "live",
+      "source": {
+        "kind": "station",
+        "path": "TEMPLATED/tpl_domains.json",
+        "key": "candidates.domain_note"
+      },
+      "pages": [
+        "guidance.domain.how",
+        "guidance.domain.locked",
+        "guidance.domain.seats"
+      ],
+      "flags": [
+        "NEW_AXIS",
+        "AXIS_CHANGED"
+      ],
+      "flag_note": {
+        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
+        "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+      },
+      "notes": "Units as counted, 10: one line for each of the 8 parts of life for what lies ahead, and two more forms for Love alone, by the age of the reader (before 35, from 35). Written on 2026-12-04, after the map was counted (the final check, finding 1). The code reads these lines first and falls back to the sentences of code.domainsResolve.notes (components/reading/domainsResolve.js:182 to 189).",
+      "read": "yes",
+      "reader": [
+        "components/reading/domainsResolve.js"
+      ],
+      "station_units": 10
+    },
+    {
       "id": "tpl_hour_chip · pattern",
       "type": "text.template",
       "name": "Hour chip line (cast without your hour)",

@@ -1,0 +1,781 @@
+[
+ {
+  "page": "compat.fit.reading",
+  "file": "src/components/dashboard/tabs/CompatB1.jsx",
+  "field": {
+   "field": "Painting of the pair, at the foot",
+   "vars": [
+    {
+     "var": "image.compat",
+     "type": "image",
+     "axis": "COMPAT_ART",
+     "count": 11,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+     ]
+    }
+   ],
+   "type": "image",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.el-frame > main.cmp.cmp-page.cmp-read > section.cmp-leaf.paper.cmp-leaf-read > img.paper-art.cmp-footart",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "COMPAT_ART × 11 (to_home).",
+    "SPECIAL_FAMILY": "COMPAT_ART: Its home is two charts at once (ruling 8)."
+   },
+   "note": "compatArt(user.element, other.element) (inkArt.jsx:80): one painting for a match and one for each of the ten pairs of unlike elements, 11 in all."
+  }
+ },
+ {
+  "page": "compat.fit.reading",
+  "file": "src/components/dashboard/tabs/CompatB1.jsx",
+  "field": {
+   "field": "Teaser of the pair (Free)",
+   "vars": [
+    {
+     "var": "tpl_compat · teaser",
+     "type": "text.teaser",
+     "axis": "PAIR_RELATION",
+     "count": 5,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+     ]
+    },
+    {
+     "var": "code.archetypeSchema.ELEMENTS",
+     "type": "text.vocab",
+     "axis": "ELEMENT",
+     "count": 5,
+     "flags": [
+      "NOT_IN_STATION"
+     ],
+     "when": "slots {You} and {They}: the two elements"
+    }
+   ],
+   "type": "text.teaser",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.el-frame > main.cmp.cmp-page.cmp-read > section.cmp-leaf.paper.cmp-leaf-read > p.paper-lead",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY",
+    "NOT_IN_STATION"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "PAIR_RELATION × 5 (to_home).",
+    "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8).",
+    "NOT_IN_STATION": "code.archetypeSchema.ELEMENTS: the text is held in code."
+   },
+   "note": "r.teaser (CompatB1.jsx:273): COMPAT_TEASER by the relation of the two Day Master elements, 5 in all. Free reads it with a lock line. Seeker and Advisor read the full reading in its place."
+  }
+ },
+ {
+  "page": "revelation.naming",
+  "file": "src/components/journey/JourneyStage.jsx",
+  "field": {
+   "field": "Day Master name",
+   "vars": [
+    {
+     "var": "STEM.archetype_name",
+     "type": "text.vocab",
+     "axis": "STEM",
+     "count": 10,
+     "flags": []
+    }
+   ],
+   "type": "text.vocab",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.jstage > div.rvl-overlay > div.rvl-inner.ladder > h2.rvl-name",
+   "flags": [],
+   "flag_note": {},
+   "note": ""
+  }
+ },
+ {
+  "page": "revelation.naming",
+  "file": "src/components/journey/JourneyStage.jsx",
+  "field": {
+   "field": "Five energies: element name",
+   "vars": [
+    {
+     "var": "code.archetypeSchema.ELEMENTS",
+     "type": "text.vocab",
+     "axis": "ELEMENT",
+     "count": 5,
+     "flags": [
+      "NOT_IN_STATION"
+     ]
+    }
+   ],
+   "type": "text.vocab",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.rvl-inner.ladder > div.rvl-dist > span.rvl-dot > span~9/400/uc",
+   "flags": [
+    "NOT_IN_STATION"
+   ],
+   "flag_note": {
+    "NOT_IN_STATION": "code.archetypeSchema.ELEMENTS: the text is held in code."
+   },
+   "note": "×5."
+  }
+ },
+ {
+  "page": "profile.chart",
+  "file": "src/components/reading/ReadingPillarChartScreen.jsx",
+  "field": {
+   "field": "Four pillars: hidden stems",
+   "vars": [
+    {
+     "var": "derived.birth_chart",
+     "type": "derived",
+     "axis": "NONE",
+     "count": 0,
+     "flags": []
+    }
+   ],
+   "type": "derived",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.bz-col > div.bz-hidden > div.bz-hrow.e-{el} > span.bz-hc",
+   "flags": [],
+   "flag_note": {},
+   "note": "One to three a branch (HIDDEN_STEMS). A fact of the branch, the same for every chart that holds it."
+  }
+ },
+ {
+  "page": "profile.chart",
+  "file": "src/components/reading/ReadingPillarChartScreen.jsx",
+  "field": {
+   "field": "Energy map: five shares",
+   "vars": [
+    {
+     "var": "metric.element_share.percent",
+     "type": "metric",
+     "axis": "ELEMENT",
+     "count": 5,
+     "flags": []
+    },
+    {
+     "var": "derived.percent_of_chart",
+     "type": "derived",
+     "axis": "NONE",
+     "count": 0,
+     "flags": []
+    }
+   ],
+   "type": "metric",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.reading-fill > div.screen-pad > div.layer > div~9/400",
+   "flags": [],
+   "flag_note": {},
+   "note": "One bar in five parts and five percents (ReadingPillarChartCard.jsx:102 to 111), from ec.energies[].presence."
+  }
+ },
+ {
+  "page": "upgrade.welcome",
+  "file": "src/components/dashboard/UpgradeModal.jsx",
+  "field": {
+   "field": "Screen wash: colour of the Day Master element",
+   "vars": [
+    {
+     "var": "derived.element_colour",
+     "type": "derived",
+     "axis": "ELEMENT",
+     "count": 5,
+     "flags": []
+    }
+   ],
+   "type": "derived",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.el-shell > div.el-frame > div[role=button][aria-label=Continue]",
+   "flags": [],
+   "flag_note": {},
+   "note": "Not in the census: FLOOD_COLOR[element], UpgradeModal.jsx:594."
+  }
+ },
+ {
+  "page": "upgrade.welcome",
+  "file": "src/components/dashboard/UpgradeModal.jsx",
+  "field": {
+   "field": "Day Master seal",
+   "vars": [
+    {
+     "var": "image.stem_seal",
+     "type": "image",
+     "axis": "STEM",
+     "count": 10,
+     "flags": []
+    }
+   ],
+   "type": "image",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.el-shell > div.el-frame > img~16/400",
+   "flags": [],
+   "flag_note": {},
+   "note": "StemSeal, the seal of the Day Master stem (components/shared/StemSeal.jsx)."
+  }
+ },
+ {
+  "page": "codex.entry",
+  "file": "src/components/dashboard/CodexScreen.jsx",
+  "field": {
+   "field": "Entry explanation",
+   "vars": [
+    {
+     "var": "code.CodexScreen.ENTRIES",
+     "type": "text.reading",
+     "axis": "CODEX_ENTRY",
+     "count": 8,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+     ]
+    }
+   ],
+   "type": "text.reading",
+   "from": "free",
+   "locked_for": [
+    "free"
+   ],
+   "singleton": false,
+   "sel": "div.el-shell > div.el-frame > div~16/400 > p~14/400",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY",
+    "NOT_IN_STATION"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "CODEX_ENTRY × 8 (to_home).",
+    "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
+    "NOT_IN_STATION": "code.CodexScreen.ENTRIES: the text is held in code."
+   },
+   "note": "e.body: two paragraphs (CodexScreen.jsx:206 to 231). For the five Seeker entries Free sees them blurred, with the button \"Unlock with Seeker\". The three basic entries are open to Free. from and locked_for both hold free on purpose: three of the eight entries are Free's and five are Seeker's (CodexScreen.jsx:31 to 116), so Free reads some and meets a lock on the others (ruling 54)."
+  }
+ },
+ {
+  "page": "codex.entry",
+  "file": "src/components/dashboard/CodexScreen.jsx",
+  "field": {
+   "field": "Entry title and sign",
+   "vars": [
+    {
+     "var": "code.CodexScreen.ENTRIES",
+     "type": "text.reading",
+     "axis": "CODEX_ENTRY",
+     "count": 8,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY",
+      "NOT_IN_STATION"
+     ]
+    }
+   ],
+   "type": "text.reading",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "all_shown": true,
+   "sel": "div.el-shell > div.el-frame > span~19/500",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY",
+    "NOT_IN_STATION"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "CODEX_ENTRY × 8 (to_home).",
+    "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
+    "NOT_IN_STATION": "code.CodexScreen.ENTRIES: the text is held in code."
+   },
+   "note": "The eight rows of the list: the Chinese sign and the title of each entry (CodexScreen.jsx:176 to 181). All eight show at once. Five carry \"◆ Seeker\"."
+  }
+ },
+ {
+  "page": "guidance.chapters.years",
+  "file": "src/components/journey/DepthViews.jsx",
+  "field": {
+   "field": "Reader progress (page k of n, minutes)",
+   "vars": [
+    {
+     "var": "derived.reader_progress",
+     "type": "derived",
+     "axis": "NONE",
+     "count": 0,
+     "flags": []
+    }
+   ],
+   "type": "derived",
+   "from": "advisor",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "flags": [],
+   "flag_note": {},
+   "note": "The dots and the line \"k of n · m min\" of the card reader. The page count and the minutes change with the chart and the tier."
+  }
+ },
+ {
+  "page": "guidance.chapters.years",
+  "file": "src/components/journey/DepthViews.jsx",
+  "field": {
+   "field": "Year card: function",
+   "vars": [
+    {
+     "var": "code.k2.K2_FUNCTIONS",
+     "type": "text.vocab",
+     "axis": "FAMILY",
+     "count": 5,
+     "flags": [
+      "NOT_IN_STATION"
+     ]
+    }
+   ],
+   "type": "text.vocab",
+   "from": "advisor",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.lc-years > div.lc-year > div.lc-yh > small~11/400/uc",
+   "flags": [
+    "NOT_IN_STATION"
+   ],
+   "flag_note": {
+    "NOT_IN_STATION": "code.k2.K2_FUNCTIONS: the text is held in code."
+   },
+   "note": "The function the year's element is to the reader, with \"now · \" before it on this year's card."
+  }
+ },
+ {
+  "page": "reading.daymaster.run",
+  "file": "src/components/journey/MergedViews.jsx",
+  "field": {
+   "field": "Headline: how you run",
+   "vars": [
+    {
+     "var": "tpl_ladder · condition",
+     "type": "text.reading",
+     "axis": "CONDITION",
+     "count": 3,
+     "flags": []
+    }
+   ],
+   "type": "text.reading",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec > p.dmp-ins",
+   "flags": [],
+   "flag_note": {},
+   "note": "The form heading."
+  }
+ },
+ {
+  "page": "reading.daymaster.run",
+  "file": "src/components/journey/MergedViews.jsx",
+  "field": {
+   "field": "Reader progress (page k of n, minutes)",
+   "vars": [
+    {
+     "var": "derived.reader_progress",
+     "type": "derived",
+     "axis": "NONE",
+     "count": 0,
+     "flags": []
+    }
+   ],
+   "type": "derived",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.scr2 > div.jstage > div.lf-bar > div.lf-prog",
+   "flags": [],
+   "flag_note": {},
+   "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and :142). The page count and the minutes change with the chart and the tier."
+  }
+ },
+ {
+  "page": "almanac.year.zodiac.meetings",
+  "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+  "field": {
+   "field": "Back row: year name",
+   "vars": [
+    {
+     "var": "derived.year_name",
+     "type": "derived",
+     "axis": "JIAZI",
+     "count": 60,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+     ]
+    }
+   ],
+   "type": "derived",
+   "from": "seeker",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "JIAZI × 60 (to_write).",
+    "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+   },
+   "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106)."
+  }
+ },
+ {
+  "page": "almanac.year.zodiac.meetings",
+  "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+  "field": {
+   "field": "Meeting heading",
+   "vars": [
+    {
+     "var": "tpl_year · title.meet",
+     "type": "text.vocab",
+     "axis": "MEET_KIND",
+     "count": 4,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+     ],
+     "when": "for this year and the year after"
+    },
+    {
+     "var": "tpl_year · lived.title.meet",
+     "type": "text.vocab",
+     "axis": "MEET_KIND",
+     "count": 4,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+     ],
+     "when": "for the year before, read in the past tense (Seeker and Advisor)"
+    }
+   ],
+   "type": "text.vocab",
+   "from": "seeker",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "MEET_KIND × 4 (to_home).",
+    "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
+   },
+   "note": "Not met in the walk: a rare meeting of the year with the reader’s own pillars, four kinds (yearSign.js:53 to 56). Drawn by the same topic() call as a star, under the part The meetings (AlmanacYearB2.jsx:256), on a page of its own."
+  }
+ },
+ {
+  "page": "reading.daymaster.edge",
+  "file": "src/components/journey/MergedViews.jsx",
+  "field": {
+   "field": "Page ground: stage painting",
+   "vars": [
+    {
+     "var": "image.dm_stage",
+     "type": "image",
+     "axis": "STEM",
+     "count": 10,
+     "flags": []
+    }
+   ],
+   "type": "image",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.el-frame > div.scr2 > div.jstage > img.ground-img2.dmp-stage",
+   "flags": [],
+   "flag_note": {},
+   "note": "dmStage(m.stem) behind every page of this reading (JourneyStage.jsx:987)."
+  }
+ },
+ {
+  "page": "reading.daymaster.edge",
+  "file": "src/components/journey/MergedViews.jsx",
+  "field": {
+   "field": "Edge painting",
+   "vars": [
+    {
+     "var": "image.dm_painting",
+     "type": "image",
+     "axis": "STEM",
+     "count": 10,
+     "flags": []
+    }
+   ],
+   "type": "image",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.jstage > div.dmp > div.cardstock.dmp-sec.dmp-inked > img.dmp-ink.edge",
+   "flags": [],
+   "flag_note": {},
+   "note": "The third of the three paintings."
+  }
+ },
+ {
+  "page": "almanac.year.zodiac.animal",
+  "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+  "field": {
+   "field": "Section heading",
+   "vars": [
+    {
+     "var": "tpl_year · title.animal",
+     "type": "text.vocab",
+     "axis": "JIAZI",
+     "count": 60,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+     ]
+    },
+    {
+     "var": "tpl_year · title.seasons",
+     "type": "text.vocab",
+     "axis": "TEMPLATED",
+     "count": 1,
+     "flags": []
+    },
+    {
+     "var": "tpl_year · lived.title.seasons",
+     "type": "text.vocab",
+     "axis": "TEMPLATED",
+     "count": 1,
+     "flags": [],
+     "when": "for the year before, read in the past tense (Seeker and Advisor)"
+    }
+   ],
+   "type": "text.vocab",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.alp-host > section.alp.paper > div.alp-sec > h2.paper-h2.yc-h2",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "JIAZI × 60 (to_write).",
+    "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+   },
+   "note": "Two sections. `title.animal.<year sign>` holds its own past form for a year already lived (What the Snake brought)."
+  }
+ },
+ {
+  "page": "almanac.year.zodiac.animal",
+  "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+  "field": {
+   "field": "Back row: year name",
+   "vars": [
+    {
+     "var": "derived.year_name",
+     "type": "derived",
+     "axis": "JIAZI",
+     "count": 60,
+     "flags": [
+      "NEW_AXIS",
+      "SPECIAL_FAMILY"
+     ]
+    }
+   ],
+   "type": "derived",
+   "from": "free",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.el-shell > div.el-frame > main.al.yc > button.al-back",
+   "flags": [
+    "NEW_AXIS",
+    "SPECIAL_FAMILY"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "JIAZI × 60 (to_write).",
+    "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+   },
+   "note": "`{Fire Horse year} · The energy` and the like. The name drops its leading The (AlmanacYearB2.jsx:106)."
+  }
+ },
+ {
+  "page": "profile.chart",
+  "file": "src/components/reading/ReadingPillarChartScreen.jsx",
+  "field": {
+   "field": "Four pillars: element mark of each hidden stem",
+   "vars": [
+    {
+     "var": "icon.el",
+     "type": "icon",
+     "axis": "ELEMENT",
+     "count": 5,
+     "flags": []
+    }
+   ],
+   "type": "icon",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.bz-col > div.bz-hidden > div.bz-hrow.e-{el} > svg.bz-hico",
+   "flags": [],
+   "flag_note": {},
+   "note": ""
+  }
+ },
+ {
+  "page": "almanac.year.zodiac.meetings",
+  "file": "src/components/dashboard/almanac/AlmanacYearB2.jsx",
+  "field": {
+   "field": "Page count and minutes",
+   "vars": [
+    {
+     "var": "derived.reader_progress",
+     "type": "derived",
+     "axis": "NONE",
+     "count": 0,
+     "flags": []
+    }
+   ],
+   "type": "derived",
+   "from": "seeker",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.alp-host > div.lf-bar > div.lf-meta > span~12/400",
+   "flags": [],
+   "flag_note": {},
+   "note": "`k of n · m min` from the card reader. The count changes with the tier and with how many sections the chart draws."
+  }
+ },
+ {
+  "page": "revelation.naming",
+  "file": "src/components/journey/JourneyStage.jsx",
+  "field": {
+   "field": "Stage painting behind the name",
+   "vars": [
+    {
+     "var": "image.dm_stage",
+     "type": "image",
+     "axis": "STEM",
+     "count": 10,
+     "flags": []
+    }
+   ],
+   "type": "image",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.scr2 > div.jstage > div.rvl-overlay > img.rvl-stage",
+   "flags": [],
+   "flag_note": {},
+   "note": "dmStage(m.stem), JourneyStage.jsx:717."
+  }
+ },
+ {
+  "page": "profile.chart",
+  "file": "src/components/reading/ReadingPillarChartScreen.jsx",
+  "field": {
+   "field": "Seat row: seat name",
+   "vars": [
+    {
+     "var": "POSITION.term",
+     "type": "text.vocab",
+     "axis": "GOD_POSITION",
+     "count": 70,
+     "flags": [
+      "NOT_IN_STATION"
+     ]
+    },
+    {
+     "var": "GOD.persona_name",
+     "type": "text.vocab",
+     "axis": "GOD",
+     "count": 10,
+     "flags": [],
+     "when": "the persona name the code joins in"
+    },
+    {
+     "var": "code.positions.GATES",
+     "type": "text.vocab",
+     "axis": "GATE",
+     "count": 4,
+     "flags": [
+      "NEW_AXIS",
+      "NOT_IN_STATION"
+     ],
+     "when": "the gate name the code joins in"
+    }
+   ],
+   "type": "text.vocab",
+   "from": "free",
+   "locked_for": [],
+   "singleton": true,
+   "sel": "div.pos-list > div.pos-row > div.pos-head > span.pos-term",
+   "flags": [
+    "NEW_AXIS",
+    "NOT_IN_STATION"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "GATE × 4 (to_home).",
+    "NOT_IN_STATION": "POSITION.term: the text is held in code. code.positions.GATES: the text is held in code."
+   },
+   "note": "One of 70 for each seat (resolvePositions, positionsResolve.js:32). The page does not read the station key: positionTerm (content/positions.js:47) builds `{persona} at or inside the {Gate}` and the station holds the same 70 names as its twin. See disputes_4.md."
+  }
+ },
+ {
+  "page": "guidance.chapters.years",
+  "file": "src/components/journey/DepthViews.jsx",
+  "field": {
+   "field": "Year card: grow or release arrow",
+   "vars": [
+    {
+     "var": "icon.ar",
+     "type": "icon",
+     "axis": "DIRECTION",
+     "count": 2,
+     "flags": [
+      "NEW_AXIS"
+     ]
+    },
+    {
+     "var": "metric.role.pole",
+     "type": "metric",
+     "axis": "ELEMENT",
+     "count": 5,
+     "flags": []
+    }
+   ],
+   "type": "icon",
+   "from": "advisor",
+   "locked_for": [],
+   "singleton": false,
+   "sel": "div.lc-yh > span.lc-ink.lc-ink-s > span.lc-dir.release > svg",
+   "flags": [
+    "NEW_AXIS"
+   ],
+   "flag_note": {
+    "NEW_AXIS": "DIRECTION × 2 (to_home)."
+   },
+   "note": "ar-up or ar-down on the year's dot."
+  }
+ }
+]

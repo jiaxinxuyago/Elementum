@@ -240,7 +240,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_world_wood-snake_lived` | variable | retired_ore | 1 | TEMPLATED/*.json · __ore.replaced_2026-12-02_2026-12-02_world_wood-snake_lived | Retired content, kept in the station. |   |
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_rename_54` | variable | retired_ore | 1 | TEMPLATED/*.json · __ore.replaced_2026-12-02_2026-12-02_rename_54 | Retired content, kept in the station. |   |
 
-## Other classes with content in this folder's files (115)
+## Other classes with content in this folder's files (116)
 
 The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains, the year and the first reading. Each family is keyed by its own axis, and most of those axes are new and have their card under `_NEW_AXES`. One row a variable, by file.
 
@@ -298,6 +298,7 @@ The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapter
 | `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_unruled_headline`](../../../by_variable/md/tpl_domains.domain_unruled_headline.md) | text.reading | DOMAIN × 8 (5 to write) | 5 | 5 | 0 | live |
 | `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_waiting`](../../../by_variable/md/tpl_domains.domain_waiting.md) | text.reading | DOMAIN × 8 (7 to write) | 7 | 7 | 0 | live |
 | `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_waiting_headline`](../../../by_variable/md/tpl_domains.domain_waiting_headline.md) | text.reading | DOMAIN × 8 (7 to write) | 7 | 7 | 0 | live |
+| `TEMPLATED/tpl_domains.json` | [`tpl_domains · domain_note`](../../../by_variable/md/tpl_domains.domain_note.md) | text.reading | DOMAIN × 8 | 10 | 10 | 0 | live |
 | `TEMPLATED/tpl_ladder.json` | [`tpl_ladder · element_heading`](../../../by_variable/md/tpl_ladder.element_heading.md) | text.vocab | ELEMENT × 5 | 5 | 5 | 0 | live |
 | `TEMPLATED/tpl_ladder.json` | [`tpl_ladder · function_plain`](../../../by_variable/md/tpl_ladder.function_plain.md) | text.vocab | FAMILY × 5 | 5 | 5 | 0 | live |
 | `TEMPLATED/tpl_ladder.json` | [`tpl_ladder · function_short`](../../../by_variable/md/tpl_ladder.function_short.md) | text.vocab | FAMILY × 5 | 5 | 5 | 0 | live |

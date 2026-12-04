@@ -1,0 +1,24 @@
+DEV ONLY · NOT SHIPPED
+Chart
+Schema
+Page
+Axes · 133
+Flags
+What needs a decision or a hand. A new axis is a class with no station folder and no name in REA_01. A special family is a field whose home is not a plain class of one chart. Each field row opens its page in the picker.
+▸ New axes: content to write
+11
+▸ New axes: written, in need of a name and a home
+76
+▸ New axes: a part of a compound only
+14
+▸ Special families and their fields
+68 axes · 256 fields
+▸ Count not proven
+4
+▸ Axis changed since the old map
+10 axes · 119 variables
+▸ Text a reader sees that is not in the station
+86 variables
+135 pages · 1045 fields · 358 variables · 133 axes
+265 obsolete rows, kept for reference in Reading/Database/datamap/obsolete.json
+map 01523eed669f
