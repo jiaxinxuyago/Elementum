@@ -1,0 +1,42 @@
+{
+ "domain Love card 2": {
+  "tail": 0,
+  "doors": []
+ },
+ "domain Love card 3": {
+  "tail": 1,
+  "doors": [
+   "div.dpp.dpp-domain > div.paper.dpp-page.dpp-ruled > div.fit-b.fit-tail > button.dpp-door > span :: See your Love across your Life Chapters"
+  ]
+ },
+ "run card 1": {
+  "tests": 0,
+  "tests_in_dom": 0,
+  "codex_buttons": []
+ },
+ "run card 2": {
+  "tests": 0,
+  "tests_in_dom": 0,
+  "codex_buttons": []
+ },
+ "run card 3": {
+  "tests": 0,
+  "tests_in_dom": 0,
+  "codex_buttons": []
+ },
+ "run card 4": {
+  "tests": 0,
+  "tests_in_dom": 0,
+  "codex_buttons": []
+ },
+ "run card 5": {
+  "tests": 0,
+  "tests_in_dom": 0,
+  "codex_buttons": []
+ },
+ "run card 6": {
+  "tests": 0,
+  "tests_in_dom": 0,
+  "codex_buttons": []
+ }
+}

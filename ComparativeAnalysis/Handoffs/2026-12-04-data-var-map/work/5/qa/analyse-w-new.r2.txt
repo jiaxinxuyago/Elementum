@@ -1,6 +1,6 @@
 coverage {"shown_and_equal":{"fields":970,"bindings":1497,"to_write":46,"per_year_sign":12,"no_axis":222,"flagged":781,"locked":56,"all_shown":8,"singleton":235},"source":{"fields":1042,"bindings":1600,"to_write":47,"per_year_sign":12,"no_axis":235,"flagged":837,"locked":57,"all_shown":9,"singleton":239}}
-early {"changes":860,"still_old_at_the_early_read":27,"early_read_ms":[274,925]}
-{"stops":1145,"right":1145,"wrong":0,"untold":0,"rowdiff":10,"hookdiff":0,"earlyStale":27,"lateStale":0,"slow":0,"none":6,"changes":860,"changesEarlyStale":27,"inherited":5}
+early {"changes":907,"still_old_at_the_early_read":27,"early_read_ms":[274,925]}
+{"stops":1201,"right":1201,"wrong":0,"untold":0,"rowdiff":10,"hookdiff":0,"earlyStale":27,"lateStale":0,"slow":0,"none":6,"changes":907,"changesEarlyStale":27,"inherited":5}
 pages reached 130 never reached almanac.day.cond.why.2, profile.recovery, upgrade.ceremony, app.error, app.tabbar
 wrong 0
 untold 0
@@ -23,6 +23,6 @@ blocks on the page by the checker that the tab does not name, with elements of t
   X guidance.domain.locked <- guidance.domain.year | stops 8 | Empty tab line 8 | e.g. A:free:667 domain Love tab 2 card 2
   X guidance.chapters.years <- guidance.chapters.sections | stops 2 | Working with it line 2 | e.g. A:advisor:844 chapters card 7
   X guidance.chapters.gap <- guidance.chapters.decade | stops 1 | Chapter energy reading 1 / Working with it line 1 | e.g. C:advisor:844 chapters in full card 17
-selectors: fields 1042 on a walked page 1038 found 953 not found 82 no selector 3 the two readers disagree 65
+selectors: fields 1042 on a walked page 1038 found 957 not found 78 no selector 3 the two readers disagree 65
 errors 0 []
 could not 0 []

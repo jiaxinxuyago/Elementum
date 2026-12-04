@@ -2,14 +2,14 @@
  "totals": {
   "fields": 1042,
   "on_a_walked_page": 1040,
-  "found": 1017,
-  "not_found": 20,
+  "found": 1021,
+  "not_found": 16,
   "no_selector": 3,
   "never_on_a_walked_page": 2
  },
  "why": {
   "not met on these charts and tiers, or opens on a tap": {
-   "n": 15,
+   "n": 11,
    "fields": [
     "reading.dm.run · Codex: how the condition works",
     "reading.dm.run · Codex: which element is Body and which is Mind",
@@ -17,10 +17,6 @@
     "reading.sheet · Raised wheel: role pip of each node",
     "reading.sheet · Raised wheel: function name of each node",
     "guidance.chapters.decade · Year card: new decade line",
-    "guidance.domain.how · Seat: name",
-    "guidance.domain.how · Seat: chapter, ages and tense",
-    "guidance.domain.how · Seat: reading",
-    "almanac.day.sits.open · Void day line",
     "almanac.year.energy.close · Next row: headline of the zodiac reading",
     "compat.add.hour · Their seat: birth hour",
     "compat.add.hourwindow · Their seat: birth hour",
@@ -366,12 +362,9 @@
   },
   "guidance.domain.how": {
    "walked": 12,
-   "found": 8,
+   "found": 11,
    "not_found": [
-    "Door to Life Chapters",
-    "Seat: name",
-    "Seat: chapter, ages and tense",
-    "Seat: reading"
+    "Door to Life Chapters"
    ]
   },
   "guidance.domain.locked": {
@@ -484,10 +477,8 @@
   },
   "almanac.day.sits.open": {
    "walked": 9,
-   "found": 8,
-   "not_found": [
-    "Void day line"
-   ]
+   "found": 9,
+   "not_found": []
   },
   "almanac.day.sits.week": {
    "walked": 7,

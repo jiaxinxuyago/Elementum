@@ -1,11 +1,11 @@
-totals {"fields":1042,"on_a_walked_page":1040,"resolved":1017,"resolved_by_the_tabs_reader":963,"resolved_by_the_checkers_reader_only_row_not_shown":54,"not_resolved":20,"no_selector":3,"tab_no_checker_yes":0,"tab_yes_checker_no":6}
-{"fields":1042,"walked":1040,"found":1017,"notFound":20,"noSel":3}
-15 not met on these charts and tiers, or opens on a tap
+totals {"fields":1042,"on_a_walked_page":1040,"resolved":1021,"resolved_by_the_tabs_reader":967,"resolved_by_the_checkers_reader_only_row_not_shown":54,"not_resolved":16,"no_selector":3,"tab_no_checker_yes":0,"tab_yes_checker_no":6}
+{"fields":1042,"walked":1040,"found":1021,"notFound":16,"noSel":3}
+11 not met on these charts and tiers, or opens on a tap
 3 a class that changes with the chart, written as fixed
 2 a selector with brackets, read with child steps
 3 no selector in the map (read from code)
-pages with a field not found: 13
-reading.dm.run 12 of 17 | reading.sheet 22 of 24 | guidance.chapters.decade 32 of 33 | guidance.domain.how 8 of 12 | guidance.mentor 1 of 3 | almanac.day.sits.open 8 of 9 | almanac.year.energy.close 3 of 4 | compat.add.hour 9 of 10 | compat.add.hourwindow 8 of 9 | compat.meas.behind 3 of 5 | profile 4 of 5 | profile.auth 0 of 1 | upgrade.sheet 1 of 2
+pages with a field not found: 12
+reading.dm.run 12 of 17 | reading.sheet 22 of 24 | guidance.chapters.decade 32 of 33 | guidance.domain.how 11 of 12 | guidance.mentor 1 of 3 | almanac.year.energy.close 3 of 4 | compat.add.hour 9 of 10 | compat.add.hourwindow 8 of 9 | compat.meas.behind 3 of 5 | profile 4 of 5 | profile.auth 0 of 1 | upgrade.sheet 1 of 2
 a class that changes with the chart:
    reading.dm.run | Codex: test row, passed or not and its points | div.paper-data.mg-tests (never seen: mg-tests)
    reading.dm.run | Codex: test row, the line | div.paper-data.mg-tests (never seen: mg-tests)

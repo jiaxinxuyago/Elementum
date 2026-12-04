@@ -1,6 +1,6 @@
 coverage {"shown_and_equal":{"fields":972,"bindings":1503,"to_write":46,"per_year_sign":12,"no_axis":223,"flagged":785,"locked":56,"all_shown":8,"singleton":235},"source":{"fields":1042,"bindings":1600,"to_write":47,"per_year_sign":12,"no_axis":235,"flagged":837,"locked":57,"all_shown":9,"singleton":239}}
-early {"changes":1749,"still_old_at_the_early_read":97,"early_read_ms":[254,925]}
-{"stops":2351,"right":2335,"wrong":16,"untold":0,"rowdiff":52,"hookdiff":0,"earlyStale":96,"lateStale":0,"slow":0,"none":12,"changes":1749,"inherited":10,"changesEarlyStale":97}
+early {"changes":1796,"still_old_at_the_early_read":97,"early_read_ms":[254,925]}
+{"stops":2407,"right":2391,"wrong":16,"untold":0,"rowdiff":52,"hookdiff":0,"earlyStale":96,"lateStale":0,"slow":0,"none":12,"changes":1796,"inherited":10,"changesEarlyStale":97}
 pages reached 131 never reached profile.recovery, upgrade.ceremony, app.error, app.tabbar
 wrong 16
   W A:advisor:667 chapters card 5 (app-reading/chapters/chapters 5 of 19 · 4 min): the tab shows guidance.chapters.sections, the checker sees guidance.chapters.chapter
@@ -42,6 +42,6 @@ blocks on the page by the checker that the tab does not name, with elements of t
   X guidance.chapters.sections <- guidance.chapters.chapter | stops 16 | Underneath heading of the chapter 16 | e.g. A:advisor:667 chapters card 5
   X guidance.chapters.years <- guidance.chapters.sections | stops 4 | Working with it line 4 | e.g. A:advisor:667 chapters card 10
   X guidance.chapters.gap <- guidance.chapters.decade | stops 1 | Chapter energy reading 1 / Working with it line 1 | e.g. C:advisor:844 chapters in full card 17
-selectors: fields 1042 on a walked page 1040 found 963 not found 74 no selector 3 the two readers disagree 60
+selectors: fields 1042 on a walked page 1040 found 967 not found 70 no selector 3 the two readers disagree 60
 errors 0 []
 could not 0 []
