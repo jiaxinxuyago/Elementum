@@ -1,0 +1,23 @@
+LABEL fields in walked areas 795 checked (same slot seen by me, no non-label field on the slot) 393 slots that show other strings 22
+  almanac.day.sits | ('span~10/600/uc', 'div.al-l') | census: ["Advice", "Behind this reading"] | mine extra 3 : {"The energy today carries": ["q5/advisor", "ref/advisor"], "Where it lands": ["q5/advisor", "ref/advisor"], "Your five energies today": ["q5/advisor", "ref/advisor"]}
+  almanac.day.sits | ('p.al-t', 'div.al-card') | census: ["The days to plan around in the next five weeks open with Advisor.", "The two parts of your life today touche | mine extra 5 : {"Water brings Order, an energy your chart wants. You work inside a frame of rules and set times today and see each task through.": ["q5/advisor"], "Under it runs more Water. You take it at full strength.": ["q5/advisor", "ref/adv
+  almanac.day.sits | ('small~9/400/uc', 'button.al-sc') | census: ["Mo", "Su", "Th", "Tu"] | mine extra 2 : {"Fr": ["q5/seeker", "q6/advisor"], "Sa": ["q5/seeker", "q6/advisor", "ref/advisor"]}
+  almanac.month | ('em~9/400/uc', 'div.amb-bar') | census: ["Quiet", "Tested"] | mine extra 1 : {"Open": ["q5/seeker", "ref/advisor", "ref/free"]}
+  almanac.month.lands | ('small~10/400/uc', 'div.amb-parthead') | census: ["Tested"] | mine extra 1 : {"Open": ["q5/seeker", "ref/advisor"]}
+  almanac.month.lands | ('em~9/400/uc', 'div.amb-bar') | census: ["Quiet", "Tested"] | mine extra 1 : {"Open": ["q5/seeker", "ref/advisor", "ref/free"]}
+  almanac.year | ('em~9/400/uc', 'div.yc-bar') | census: ["Open", "Quiet"] | mine extra 2 : {"Tested": ["q5/seeker"], "Mixed": ["q6/advisor"]}
+  almanac.year.energy | ('b~20/600', 'span.t') | census: ["The close", "The portrait", "The reactions"] | mine extra 1 : {"The two signs": ["q6/advisor", "ref/advisor"]}
+  almanac.year.energy | ('button.yc-lockbtn', 'div.alp-sec') | census: ["Read your sign with Advisor"] | mine extra 1 : {"Open with Advisor": ["q5/seeker"]}
+  almanac.year.measures | ('em~9/400/uc', 'button.yc-bar') | census: ["Open"] | mine extra 2 : {"Tested": ["q5/seeker"], "Mixed": ["q6/advisor"]}
+  almanac.year.measures | ('b~18/600', 'span.t') | census: ["Social"] | mine extra 1 : {"Growth": ["q6/advisor", "ref/advisor"]}
+  almanac.year.zodiac | ('small~9/400/uc', 'div.al-sc') | census: ["A", "D", "J", "M"] | mine extra 2 : {"F": ["q6/advisor", "ref/advisor"], "N": ["q6/advisor"]}
+  almanac.year.zodiac | ('b~20/600', 'span.t') | census: ["The animal and the seasons", "The turning points"] | mine extra 2 : {"The stars": ["q5/seeker", "q6/advisor", "ref/advisor"], "Month by month": ["q6/advisor", "ref/advisor"]}
+  almanac.year.zodiac | ('span.n', 'button.alp-tocrow') | census: ["1", "2"] | mine extra 2 : {"3": ["q5/seeker", "q6/advisor", "ref/advisor"], "4": ["q6/advisor", "ref/advisor"]}
+  compat.door | ('span.lab', 'span.cmp-seat') | census: ["Bond", "Mirror"] | mine extra 1 : {"Fuel": ["q6/advisor", "ref/advisor", "ref/free"]}
+  compat.door | ('small~12/400', 'span.cmp-seat') | census: ["the one you bind with", "your own kind"] | mine extra 1 : {"bring what you lack": ["q6/advisor", "ref/advisor", "ref/free"]}
+  firstrun.welcome | ('p.welcome-tagline', 'div.welcome-wordmark') | census: ["Ten signs. Five energies. Which one are you?"] | mine extra 1 : {"Ten signs. Five energies.Which one are you?": ["q5/seeker", "q6/advisor", "ref/advisor", "ref/free"]}
+  profile.chart | ('span.pos-gatezh', 'div.pos-head') | census: ["年干", "年支", "日支", "月干"] | mine extra 2 : {"时干": ["q5/seeker", "ref/advisor", "ref/free"], "时支": ["q5/seeker", "ref/advisor", "ref/free"]}
+  profile.chart | ('span.pos-dom', 'span.pos-doms') | census: ["Career", "Family", "Health", "Love"] | mine extra 2 : {"Mind": ["q5/seeker", "ref/advisor", "ref/free"], "Growth": ["q5/seeker", "q6/advisor", "ref/advisor", "ref/free"]}
+  reading.energy.own | ('span.v5-alab', 'button.v5-arow') | census: ["When it comes"] | mine extra 1 : {"When it returns": ["q5/seeker", "q6/advisor", "ref/advisor", "ref/free"]}
+  reading.share | ('span.sn-tag', 'span.sn-cell') | census: ["Your mode"] | mine extra 1 : {"You need": ["q6/advisor", "ref/advisor", "ref/free"]}
+  reading.share | ('span.ty-ch', 'button.ty-cc') | census: ["Bond", "Mirror"] | mine extra 1 : {"Fuel": ["q6/advisor", "ref/advisor", "ref/free"]}

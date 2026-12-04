@@ -1,0 +1,372 @@
+## almanac.day: my snaps 4, census fields 29, my keys 28, census keys 17 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## almanac.day.cond: my snaps 24, census fields 68, my keys 48, census keys 27 | on screen no field 8 | drawn mark no field 0 | census not seen by me 1
+   MISS text button~16/400 | n 18 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 14 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   MISS text p~14/400 | n 8 | div~16/400 > div.mo-in > p~14/400 | "They translate raw elements into life meaning: the same Metal that is “Metal” in the abst | 4 runs  
+   MISS text h1~30/500 | n 4 | div~16/400 > div~16/400 > h1~30/500 | "The Codex" | 4 runs  
+   MISS text p~13/400 | n 4 | div~16/400 > div~16/400 > p~13/400 | "The eight characters, explained plainly" | 4 runs  
+   MISS text p~15/400 | n 4 | div~16/400 > div.mo-in > p~15/400 | "Your council (十神) is the ten relational roles every other stem can play toward your Day M | 4 runs  
+   MISS text div~10/500/uc | n 4 | div.mo-in > div~16/400 > div~10/500/uc | "In your chart" | 4 runs  
+   MISS text div~14/400 | n 4 | div.mo-in > div~16/400 > div~14/400 | "Active in your chart: The Sage, The Horizon." | 4 runs  
+   NOTSEEN mark div.lf-prog | almanac.day.cond.behind | reader bar: progress dots mark | seen [12, 12] tiers af | ["lf-prog"]
+## almanac.day.sits: my snaps 27, census fields 83, my keys 60, census keys 36 | on screen no field 10 | drawn mark no field 1 | census not seen by me 2
+   MISS text button~16/400 | n 19 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text p~14/400 | n 8 | div~16/400 > div.mo-in > p~14/400 | "Combinations bind energies together; clashes set them in motion; penalties build friction | 4 runs  
+   MISS text h1~30/500 | n 4 | div~16/400 > div~16/400 > h1~30/500 | "The Codex" | 4 runs  
+   MISS text p~13/400 | n 4 | div~16/400 > div~16/400 > p~13/400 | "The eight characters, explained plainly" | 4 runs  
+   MISS text p~15/400 | n 4 | div~16/400 > div.mo-in > p~15/400 | "Earthly Branches relate to one another — combining (合), clashing (冲), penalising (刑), or  | 4 runs  
+   MISS text div~10/500/uc | n 4 | div.mo-in > div~16/400 > div~10/500/uc | "In your chart" | 4 runs  
+   MISS text div~14/400 | n 4 | div.mo-in > div~16/400 > div~14/400 | "Your chart has 1 active pattern between its branches." | 4 runs  
+   MISS text span.r | n 2 | div.al-card.al-work > div.al-l > span.r | "2 days in 12" | 2 runs  
+   MISS text em~9/400 | n 2 | div.al-landrow > span.al-landgate > em~9/400 | "you · 42" | 2 runs  
+   MISS text b~19/600 | n 2 | div.al-fivecell > span.al-fivedot > b~19/600 | "+" | 2 runs  
+   MARK? svg.ink-ripples | n 2 | div.al-l > span.al-ripple > svg.ink-ripples | aria Loudness 2 of 5 | nodes 6
+   NOTSEEN mark div.lf-prog | almanac.day.sits.behind | reader bar: progress dots mark | seen [15, 15] tiers af | ["lf-prog"]
+   NOTSEEN text span.al-t | almanac.day.sits.open | row: t "A Void day: what starts today ar | seen [3, 21] tiers fs | ["A Void day: what starts today arrives late or light."]
+## almanac.hub: my snaps 4, census fields 28, my keys 16, census keys 12 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## almanac.month: my snaps 4, census fields 24, my keys 26, census keys 17 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## almanac.month.lands: my snaps 7, census fields 33, my keys 23, census keys 18 | on screen no field 2 | drawn mark no field 0 | census not seen by me 1
+   MISS text button~16/400 | n 7 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 6 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   NOTSEEN mark div.lf-prog | almanac.month.lands.domains | reader bar: progress dots mark | seen [16, 16] tiers as | ["lf-prog"]
+## almanac.month.sits: my snaps 22, census fields 79, my keys 57, census keys 38 | on screen no field 7 | drawn mark no field 0 | census not seen by me 1
+   MISS text button~16/400 | n 14 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text p~14/400 | n 8 | div~16/400 > div.mo-in > p~14/400 | "Combinations bind energies together; clashes set them in motion; penalties build friction | 4 runs  
+   MISS text h1~30/500 | n 4 | div~16/400 > div~16/400 > h1~30/500 | "The Codex" | 4 runs  
+   MISS text p~13/400 | n 4 | div~16/400 > div~16/400 > p~13/400 | "The eight characters, explained plainly" | 4 runs  
+   MISS text p~15/400 | n 4 | div~16/400 > div.mo-in > p~15/400 | "Earthly Branches relate to one another — combining (合), clashing (冲), penalising (刑), or  | 4 runs  
+   MISS text div~10/500/uc | n 4 | div.mo-in > div~16/400 > div~10/500/uc | "In your chart" | 4 runs  
+   MISS text div~14/400 | n 4 | div.mo-in > div~16/400 > div~14/400 | "Your chart has 1 active pattern between its branches." | 4 runs  
+   NOTSEEN mark div.lf-prog | almanac.month.sits.behind | reader bar: progress dots mark | seen [31, 31] tiers afs | ["lf-prog"]
+## almanac.year: my snaps 4, census fields 84, my keys 27, census keys 40 | on screen no field 2 | drawn mark no field 0 | census not seen by me 19
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   NOTSEEN text div~10/500/uc | almanac.year | frame: block (10px caps) "Unlock" | seen [10, 63] tiers f | ["Unlock"]
+   NOTSEEN text h2~28/400 | almanac.year | frame: heading (28px) "Seeker" | seen [10, 63] tiers f | ["Seeker"]
+   NOTSEEN text span~20/400 | almanac.year | frame: text (20px) | seen [10, 63] tiers f | ["$9 once", "$9.99/mo"]
+   NOTSEEN text span~12/500/uc | almanac.year | frame: text (12px caps) | seen [10, 63] tiers f | ["⟡ Founding Pass", "◆ Seeker"]
+   NOTSEEN text li~14/400 | almanac.year | frame: list item (14px) | seen [10, 63] tiers f | ["Seeker for life: every full reading, forever", "Advisor for your first 12 months: your M
+   NOTSEEN text span~14/600 | almanac.year | frame: text (14px) "✓" | seen [10, 63] tiers f | ["✓"]
+   NOTSEEN text button~11/400/uc | almanac.year | frame: button (11px caps) "Available aft | seen [10, 63] tiers f | ["Available after beta", "Become a Founding member"]
+   NOTSEEN text div.e | almanac.year | herorow: e | seen [3, 63] tiers s | ["The Wood Snake year · 3 Feb 2025 to 2 Feb 2026"]
+   NOTSEEN text h1~23/600 | almanac.year | herorow: headline (23px) | seen [3, 63] tiers s | ["Wood widens your reach, and an old row at home flares up"]
+   NOTSEEN text p.al-t | almanac.year | card lock box: t | seen [3, 63] tiers s | ["The year's energy, where it lands, your domains and its twelve months open with Advisor.
+   NOTSEEN text button~13/400 | almanac.year | card lock box: button (13px) | seen [3, 63] tiers s | ["Open with Advisor"]
+   NOTSEEN text h1~27/600 | almanac.year | herorow: headline (27px) | seen [1, 63] tiers s | ["The Fire Goat year"]
+   NOTSEEN text p.yr-lunar | almanac.year | hero opening block: lunar year line | seen [1, 63] tiers s | ["The Fire Goat year begins at the start of spring, 4 February 2027. Lunar New Year follow
+   NOTSEEN mark div.lf-prog | almanac.year | reader bar: progress dots mark | seen [1, 63] tiers s | ["lf-prog"]
+   NOTSEEN text span~12/400 | almanac.year | page count and minutes: text (12px) | seen [1, 63] tiers s | ["1 of 19 · 5 min"]
+   NOTSEEN text p.yr-mantra | almanac.year | card sec: line to keep | seen [1, 63] tiers s | ["Someone is counting on you now. Let it steady you."]
+   NOTSEEN text small~10/500/uc | almanac.year | line to keep: small text (10px caps) | seen [1, 63] tiers s | ["A line to keep this year"]
+   NOTSEEN text h3~21/600 | almanac.year | card sec: heading (21px) | seen [1, 63] tiers s | ["How this year feels"]
+   NOTSEEN text span.lf-hint | almanac.year | reader foot: reader hint "Tap to go on" | seen [1, 63] tiers s | ["Tap to go on"]
+## almanac.year.energy: my snaps 46, census fields 213, my keys 38, census keys 66 | on screen no field 2 | drawn mark no field 0 | census not seen by me 33
+   MISS text button~16/400 | n 46 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text button.on | n 42 | section.alp.paper > div.alp-guide > button.on | "portrait" | 4 runs  
+   NOTSEEN mark div.lf-prog | almanac.year.energy.close | reader bar: progress dots mark | seen [59, 59] tiers afs | ["lf-prog"]
+   NOTSEEN text b~17/600 | almanac.year.energy.open | year switch: bold text (17px) | seen [19, 81] tiers s | ["Fire Horse", "Earth Monkey"]
+   NOTSEEN text em~9/400/uc | almanac.year.energy.open | year switch: emphasis text (9px caps) | seen [19, 81] tiers s | ["from 1 July"]
+   NOTSEEN text h1~27/600 | almanac.year.energy.open | herorow: headline (27px) | seen [19, 81] tiers s | ["The Fire Goat year"]
+   NOTSEEN text p.yr-lunar | almanac.year.energy.open | hero opening block: lunar year line | seen [19, 81] tiers s | ["The Fire Goat year begins at the start of spring, 4 February 2027. Lunar New Year follow
+   NOTSEEN text div~10/500/uc | almanac.year.energy.close | frame: block (10px caps) "Unlock" | seen [10, 59] tiers f | ["Unlock"]
+   NOTSEEN text h2~28/400 | almanac.year.energy.close | frame: heading (28px) "Seeker" | seen [10, 59] tiers f | ["Seeker"]
+   NOTSEEN text span~20/400 | almanac.year.energy.close | frame: text (20px) | seen [10, 59] tiers f | ["$9 once", "$9.99/mo"]
+   NOTSEEN text span~12/500/uc | almanac.year.energy.close | frame: text (12px caps) | seen [10, 59] tiers f | ["⟡ Founding Pass", "◆ Seeker"]
+   NOTSEEN text li~14/400 | almanac.year.energy.close | frame: list item (14px) | seen [10, 59] tiers f | ["Seeker for life: every full reading, forever", "Advisor for your first 12 months: your M
+   NOTSEEN text span~14/600 | almanac.year.energy.close | frame: text (14px) "✓" | seen [10, 59] tiers f | ["✓"]
+   NOTSEEN text button~11/400/uc | almanac.year.energy.close | frame: button (11px caps) "Available aft | seen [10, 59] tiers f | ["Available after beta", "Become a Founding member"]
+   NOTSEEN text button~13/400 | almanac.year.energy.close | frame: button (13px) "Not now" | seen [10, 59] tiers f | ["Not now"]
+   NOTSEEN text b~9/500/uc | almanac.year.energy.close | alp part guide one: bold text (9px caps) | seen [6, 59] tiers a | ["The close"]
+   NOTSEEN text span~9/400/uc | almanac.year.energy.close | alp part guide one: text (9px caps) "Par | seen [6, 59] tiers a | ["Part 3 of 4"]
+   NOTSEEN text span.yr-mark | almanac.year.energy.open | card sec: mark | seen [5, 81] tiers s | ["财生官杀", "官印相生"]
+   NOTSEEN image div.sec-art | almanac.year.energy.open | hero opening block: section painting ban | seen [3, 81] tiers s | ["/concept-arts/sections/year_wood.png"]
+   NOTSEEN text div.e | almanac.year.energy.open | herorow: e | seen [3, 81] tiers s | ["The Wood Snake year · 3 Feb 2025 to 2 Feb 2026"]
+   NOTSEEN text h1~23/600 | almanac.year.energy.open | herorow: headline (23px) | seen [3, 81] tiers s | ["Wood widens your reach, and an old row at home flares up"]
+   NOTSEEN text p.al-t | almanac.year.energy.open | card lock box: t | seen [3, 81] tiers s | ["The year's energy, where it lands, your domains and its twelve months open with Advisor.
+   NOTSEEN text h3~21/600 | almanac.year.energy.open | card lock box: heading (21px) "The year’ | seen [1, 81] tiers s | ["The year’s two signs"]
+   NOTSEEN text p~20/400 | almanac.year.energy.open | card closing line: paragraph (20px) | seen [1, 81] tiers s | ["I will tend what warms me and let it grow slowly."]
+   NOTSEEN text p.yr-mantra | almanac.year.energy.open | card sec: line to keep | seen [1, 81] tiers s | ["Someone is counting on you now. Let it steady you."]
+   NOTSEEN text span~10/600/uc | almanac.year.energy.open | l: text (10px caps) "Where the year land | seen [1, 81] tiers s | ["Where the year lands in your life"]
+   NOTSEEN mark span.yr-hex | almanac.year.energy.open | two signs row: hex mark | seen [1, 81] tiers s | ["yr-hex"]
+   NOTSEEN text small~10/500/uc | almanac.year.energy.open | line to keep: small text (10px caps) | seen [1, 81] tiers s | ["A line to keep this year"]
+   NOTSEEN text b~21/600 | almanac.year.energy.open | areahead: bold text (21px) | seen [1, 81] tiers s | ["Career", "Family"]
+   NOTSEEN text em~10/400/uc | almanac.year.energy.open | areahead: emphasis text (10px caps) | seen [1, 81] tiers s | ["Open"]
+   NOTSEEN text button.yr-signlock | almanac.year.energy.open | card sec: signlock "Read your sign with  | seen [1, 81] tiers s | ["Read your sign with Advisor"]
+   NOTSEEN mark span.ink-level | almanac.year.energy.open | area {state}: brush level mark | seen [1, 81] tiers s | ["ink-level"]
+   NOTSEEN text p.al-also | almanac.year.energy.open | card: also | seen [1, 81] tiers s | ["Also touched: Social. Quiet: Wealth, Love, Health, Mind, Growth."]
+   NOTSEEN text span.d | almanac.year.energy.open | turn: d | seen [1, 81] tiers s | ["7 Jul", "7 Aug"]
+   NOTSEEN text i~11/400 | almanac.year.energy.open | d: mark (11px) | seen [1, 81] tiers s | ["to 6 Aug", "to 6 Sep"]
+## almanac.year.measures: my snaps 17, census fields 120, my keys 26, census keys 60 | on screen no field 2 | drawn mark no field 0 | census not seen by me 40
+   MISS text button~16/400 | n 17 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text button.on | n 13 | section.alp.paper > div.alp-guide > button.on | "Career" | 3 runs  
+   NOTSEEN mark div.lf-prog | almanac.year.measures.domain | reader bar: progress dots mark | seen [166, 166] tiers as | ["lf-prog"]
+   NOTSEEN text small~9/400/uc | almanac.year.measures.open | year switch: small text (9px caps) | seen [19, 81] tiers s | ["The year before", "The year after"]
+   NOTSEEN text b~17/600 | almanac.year.measures.open | year switch: bold text (17px) | seen [19, 81] tiers s | ["Fire Horse", "Earth Monkey"]
+   NOTSEEN text h1~27/600 | almanac.year.measures.open | herorow: headline (27px) | seen [19, 81] tiers s | ["The Fire Goat year"]
+   NOTSEEN text p.yr-lunar | almanac.year.measures.open | hero opening block: lunar year line | seen [19, 81] tiers s | ["The Fire Goat year begins at the start of spring, 4 February 2027. Lunar New Year follow
+   NOTSEEN text div~10/500/uc | almanac.year.measures.open | frame: block (10px caps) "Unlock" | seen [10, 81] tiers f | ["Unlock"]
+   NOTSEEN text h2~28/400 | almanac.year.measures.open | frame: heading (28px) "Seeker" | seen [10, 81] tiers f | ["Seeker"]
+   NOTSEEN text span~20/400 | almanac.year.measures.open | frame: text (20px) | seen [10, 81] tiers f | ["$9 once", "$9.99/mo"]
+   NOTSEEN text span~12/500/uc | almanac.year.measures.open | frame: text (12px caps) | seen [10, 81] tiers f | ["⟡ Founding Pass", "◆ Seeker"]
+   NOTSEEN text li~14/400 | almanac.year.measures.open | frame: list item (14px) | seen [10, 81] tiers f | ["Seeker for life: every full reading, forever", "Advisor for your first 12 months: your M
+   NOTSEEN text span~14/600 | almanac.year.measures.open | frame: text (14px) "✓" | seen [10, 81] tiers f | ["✓"]
+   NOTSEEN text button~11/400/uc | almanac.year.measures.open | frame: button (11px caps) "Available aft | seen [10, 81] tiers f | ["Available after beta", "Become a Founding member"]
+   NOTSEEN text span.yr-mark | almanac.year.measures.open | card sec: mark | seen [5, 81] tiers s | ["财生官杀", "官印相生"]
+   NOTSEEN image div.sec-art | almanac.year.measures.open | hero opening block: section painting ban | seen [3, 81] tiers s | ["/concept-arts/sections/year_wood.png"]
+   NOTSEEN text div.e | almanac.year.measures.open | herorow: e | seen [3, 81] tiers s | ["The Wood Snake year · 3 Feb 2025 to 2 Feb 2026"]
+   NOTSEEN text h1~23/600 | almanac.year.measures.open | herorow: headline (23px) | seen [3, 81] tiers s | ["Wood widens your reach, and an old row at home flares up"]
+   NOTSEEN image span.al-dot | almanac.year.measures.open | herorow: ink dot inkdot image | seen [3, 81] tiers s | ["/concept-arts/dots/dotf-wood.png"]
+   NOTSEEN text span~15/500 | almanac.year.measures.open | three words: text (15px) | seen [3, 81] tiers s | ["Discipline", "Leadership"]
+   NOTSEEN text p.al-t | almanac.year.measures.open | card lock box: t | seen [3, 81] tiers s | ["The year's energy, where it lands, your domains and its twelve months open with Advisor.
+   NOTSEEN text button~13/400 | almanac.year.measures.open | card lock box: button (13px) | seen [3, 81] tiers s | ["Open with Advisor"]
+   NOTSEEN text h3~21/600 | almanac.year.measures.open | card lock box: heading (21px) "The year’ | seen [1, 81] tiers s | ["The year’s two signs"]
+   NOTSEEN text p~20/400 | almanac.year.measures.open | card closing line: paragraph (20px) | seen [1, 81] tiers s | ["I will tend what warms me and let it grow slowly."]
+   NOTSEEN text p.yr-mantra | almanac.year.measures.open | card sec: line to keep | seen [1, 81] tiers s | ["Someone is counting on you now. Let it steady you."]
+   NOTSEEN mark span.yr-hex | almanac.year.measures.open | two signs row: hex mark | seen [1, 81] tiers s | ["yr-hex"]
+   NOTSEEN text small~10/500/uc | almanac.year.measures.open | line to keep: small text (10px caps) | seen [1, 81] tiers s | ["A line to keep this year"]
+   NOTSEEN text small~10/400/uc | almanac.year.measures.open | two signs row: small text (10px caps) | seen [1, 81] tiers s | ["Your own sign this year"]
+   NOTSEEN text b~24/600 | almanac.year.measures.open | two signs row: bold text (24px) | seen [1, 81] tiers s | ["The Encounter"]
+   NOTSEEN text span.al-doorseal | almanac.year.measures.open | door row: doorseal | seen [1, 81] tiers s | ["典"]
+   NOTSEEN text b~21/600 | almanac.year.measures.open | areahead: bold text (21px) | seen [1, 81] tiers s | ["Career", "Family"]
+   NOTSEEN text small~13/400 | almanac.year.measures.open | doortxt: small text (13px) | seen [1, 81] tiers s | ["Decades and years"]
+   NOTSEEN text em~10/400/uc | almanac.year.measures.open | areahead: emphasis text (10px caps) | seen [1, 81] tiers s | ["Open"]
+   NOTSEEN text button.yr-signlock | almanac.year.measures.open | card sec: signlock "Read your sign with  | seen [1, 81] tiers s | ["Read your sign with Advisor"]
+   NOTSEEN mark div.al-lift | almanac.year.measures.open | card sec: lift meter mark | seen [1, 81] tiers s | ["Leans with you"]
+   NOTSEEN mark span.ink-thread | almanac.year.measures.open | lift meter: thread and bead wash mark | seen [1, 81] tiers s | ["ink-thread wash"]
+   NOTSEEN mark svg.ink-bead | almanac.year.measures.open | thread and bead wash: bead mark | seen [1, 81] tiers s | ["Leans with you"]
+   NOTSEEN text b~14/700 | almanac.year.measures.open | lift meter labels: bold text (14px) "Lea | seen [1, 81] tiers s | ["Leans with you"]
+   NOTSEEN text span~11/400/uc | almanac.year.measures.open | lift meter labels: text (11px caps) "wei | seen [1, 81] tiers s | ["weighs", "lifts"]
+   NOTSEEN text p.al-also | almanac.year.measures.open | card: also | seen [1, 81] tiers s | ["Also touched: Social. Quiet: Wealth, Love, Health, Mind, Growth."]
+   NOTSEEN text span.d | almanac.year.measures.open | turn: d | seen [1, 81] tiers s | ["7 Jul", "7 Aug"]
+   NOTSEEN text i~11/400 | almanac.year.measures.open | d: mark (11px) | seen [1, 81] tiers s | ["to 6 Aug", "to 6 Sep"]
+## almanac.year.zodiac: my snaps 26, census fields 192, my keys 34, census keys 68 | on screen no field 1 | drawn mark no field 0 | census not seen by me 38
+   MISS text button~16/400 | n 26 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   NOTSEEN mark div.lf-prog | almanac.year.zodiac.animal | reader bar: progress dots mark | seen [118, 118] tiers afs | ["lf-prog"]
+   NOTSEEN text div~10/500/uc | almanac.year.zodiac.animal | frame: block (10px caps) "Unlock" | seen [20, 118] tiers f | ["Unlock"]
+   NOTSEEN text h2~28/400 | almanac.year.zodiac.animal | frame: heading (28px) "Seeker" | seen [20, 118] tiers f | ["Seeker"]
+   NOTSEEN text span~20/400 | almanac.year.zodiac.animal | frame: text (20px) | seen [20, 118] tiers f | ["$9 once", "$9.99/mo"]
+   NOTSEEN text span~12/500/uc | almanac.year.zodiac.animal | frame: text (12px caps) | seen [20, 118] tiers f | ["⟡ Founding Pass", "◆ Seeker"]
+   NOTSEEN text li~14/400 | almanac.year.zodiac.animal | frame: list item (14px) | seen [20, 118] tiers f | ["Seeker for life: every full reading, forever", "Advisor for your first 12 months: your M
+   NOTSEEN text span~14/600 | almanac.year.zodiac.animal | frame: text (14px) "✓" | seen [20, 118] tiers f | ["✓"]
+   NOTSEEN text button~11/400/uc | almanac.year.zodiac.animal | frame: button (11px caps) "Available aft | seen [20, 118] tiers f | ["Available after beta", "Become a Founding member"]
+   NOTSEEN text button~13/400 | almanac.year.zodiac.animal | frame: button (13px) "Not now" | seen [20, 118] tiers f | ["Not now"]
+   NOTSEEN text b~17/600 | almanac.year.zodiac.open | year switch: bold text (17px) | seen [19, 81] tiers s | ["Fire Horse", "Earth Monkey"]
+   NOTSEEN text em~9/400/uc | almanac.year.zodiac.open | year switch: emphasis text (9px caps) | seen [19, 81] tiers s | ["from 1 July"]
+   NOTSEEN text h1~27/600 | almanac.year.zodiac.open | herorow: headline (27px) | seen [19, 81] tiers s | ["The Fire Goat year"]
+   NOTSEEN text p.yr-lunar | almanac.year.zodiac.open | hero opening block: lunar year line | seen [19, 81] tiers s | ["The Fire Goat year begins at the start of spring, 4 February 2027. Lunar New Year follow
+   NOTSEEN text button~9/400/uc | almanac.year.zodiac.animal | alp part guide: button (9px caps) "anima | seen [12, 118] tiers as | ["animal and the seasons", "turning points"]
+   NOTSEEN text span.yr-mark | almanac.year.zodiac.open | card sec: mark | seen [5, 81] tiers s | ["财生官杀", "官印相生"]
+   NOTSEEN image div.sec-art | almanac.year.zodiac.open | hero opening block: section painting ban | seen [3, 81] tiers s | ["/concept-arts/sections/year_wood.png"]
+   NOTSEEN text div.e | almanac.year.zodiac.open | herorow: e | seen [3, 81] tiers s | ["The Wood Snake year · 3 Feb 2025 to 2 Feb 2026"]
+   NOTSEEN text h1~23/600 | almanac.year.zodiac.open | herorow: headline (23px) | seen [3, 81] tiers s | ["Wood widens your reach, and an old row at home flares up"]
+   NOTSEEN text span~15/500 | almanac.year.zodiac.open | three words: text (15px) | seen [3, 81] tiers s | ["Discipline", "Leadership"]
+   NOTSEEN text h3~21/600 | almanac.year.zodiac.open | card lock box: heading (21px) "The year’ | seen [1, 81] tiers s | ["The year’s two signs"]
+   NOTSEEN text p~20/400 | almanac.year.zodiac.open | card closing line: paragraph (20px) | seen [1, 81] tiers s | ["I will tend what warms me and let it grow slowly."]
+   NOTSEEN text p.yr-mantra | almanac.year.zodiac.open | card sec: line to keep | seen [1, 81] tiers s | ["Someone is counting on you now. Let it steady you."]
+   NOTSEEN text span~10/600/uc | almanac.year.zodiac.open | l: text (10px caps) "Where the year land | seen [1, 81] tiers s | ["Where the year lands in your life"]
+   NOTSEEN mark span.yr-hex | almanac.year.zodiac.open | two signs row: hex mark | seen [1, 81] tiers s | ["yr-hex"]
+   NOTSEEN text small~10/500/uc | almanac.year.zodiac.open | line to keep: small text (10px caps) | seen [1, 81] tiers s | ["A line to keep this year"]
+   NOTSEEN text small~10/400/uc | almanac.year.zodiac.open | two signs row: small text (10px caps) | seen [1, 81] tiers s | ["Your own sign this year"]
+   NOTSEEN text b~24/600 | almanac.year.zodiac.open | two signs row: bold text (24px) | seen [1, 81] tiers s | ["The Encounter"]
+   NOTSEEN text span.al-doorseal | almanac.year.zodiac.open | door row: doorseal | seen [1, 81] tiers s | ["典"]
+   NOTSEEN text b~21/600 | almanac.year.zodiac.open | areahead: bold text (21px) | seen [1, 81] tiers s | ["Career", "Family"]
+   NOTSEEN text em~10/400/uc | almanac.year.zodiac.open | areahead: emphasis text (10px caps) | seen [1, 81] tiers s | ["Open"]
+   NOTSEEN text button.yr-signlock | almanac.year.zodiac.open | card sec: signlock "Read your sign with  | seen [1, 81] tiers s | ["Read your sign with Advisor"]
+   NOTSEEN mark span.ink-level | almanac.year.zodiac.open | area {state}: brush level mark | seen [1, 81] tiers s | ["ink-level"]
+   NOTSEEN mark div.al-lift | almanac.year.zodiac.open | card sec: lift meter mark | seen [1, 81] tiers s | ["Leans with you"]
+   NOTSEEN mark span.ink-thread | almanac.year.zodiac.open | lift meter: thread and bead wash mark | seen [1, 81] tiers s | ["ink-thread wash"]
+   NOTSEEN mark svg.ink-bead | almanac.year.zodiac.open | thread and bead wash: bead mark | seen [1, 81] tiers s | ["Leans with you"]
+   NOTSEEN text b~14/700 | almanac.year.zodiac.open | lift meter labels: bold text (14px) "Lea | seen [1, 81] tiers s | ["Leans with you"]
+   NOTSEEN text span~11/400/uc | almanac.year.zodiac.open | lift meter labels: text (11px caps) "wei | seen [1, 81] tiers s | ["weighs", "lifts"]
+   NOTSEEN text p.al-also | almanac.year.zodiac.open | card: also | seen [1, 81] tiers s | ["Also touched: Social. Quiet: Wealth, Love, Health, Mind, Growth."]
+## app.tabbar: my snaps 4, census fields 1, my keys 1, census keys 1 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## codex.entry: my snaps 12, census fields 14, my keys 16, census keys 13 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## codex.hub: my snaps 4, census fields 12, my keys 15, census keys 12 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## compat.add: my snaps 24, census fields 142, my keys 57, census keys 30 | on screen no field 14 | drawn mark no field 2 | census not seen by me 7
+   MISS text span.ink-lab | n 28 | div.cmp-bars.ink-rows > div.ink-row > span.ink-lab | "Chemistry" | 4 runs  
+   MISS text button~16/400 | n 24 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 18 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   MISS text span~10/400/uc | n 12 | main.cmp.cmp-cat > div.cmp-bond > span~10/400/uc | "Fire meets Metal" | 4 runs  
+   MISS text span.cmp-lab | n 8 | div.cmp-pair > div.cmp-who > span.cmp-lab | "You" | 4 runs  
+   MISS text span.cmp-ey | n 8 | span.cmp-tbody > span.cmp-trow > span.cmp-ey | "How you two fit" | 4 runs  
+   MISS text b.cmp-thead | n 8 | div.cmp-tile.cmp-tile-fit.painted > span.cmp-tbody > b.cmp-thead | "Challenging but Growth-Focused" | 4 runs  
+   MISS text button.cmp-back | n 4 | div~16/400 > main.cmp.cmp-cat > button.cmp-back | "Your Circle" | 4 runs  
+   MISS text b~24/500 | n 4 | span.ink-ringin > span.cmp-num > b~24/500 | "68" | 4 runs  
+   MISS text small~11/400 | n 4 | span.ink-ringin > span.cmp-num > small~11/400 | "%" | 4 runs  
+   MISS text h1~28/500 | n 4 | main.cmp.cmp-cat > div.cmp-bond > h1~28/500 | "The Forge" | 4 runs  
+   MISS image span.cmp-thumb | n 4 | main.cmp.cmp-cat > div.cmp-tile.cmp-tile-fit.painted > span.cmp-thumb | "/concept-arts/sections/compat_fire_metal.png" | 4 runs  
+   MISS text b~12/500 | n 4 | span.rm.rmB.rm-sm.shapes.by-fire > span.rm-cap > b~12/500 | "克" | 4 runs  
+   MISS text em~9/400/uc | n 4 | span.rm.rmB.rm-sm.shapes.by-fire > span.rm-cap > em~9/400/uc | "You shape them" | 4 runs  
+   MARK? svg.cm-ico | n 28 | div.ink-row > span.ink-lab > svg.cm-ico | aria Chemistry: level 4 of 5 | nodes 5
+   MARK? svg.ink-bead | n 8 | span.cmp-thread > span.ink-thread > svg.ink-bead | aria Who gives: Them, a little | nodes 1
+   NOTSEEN text small~13/400 | compat.add.current | option: small text (13px) "Outward" | seen [24, 24] tiers afs | ["Outward", "Receptive"]
+   NOTSEEN text input~31/500 | compat.add.name | input: input (31px) (placeholder) "Their | seen [24, 24] tiers afs | ["Their name"]
+   NOTSEEN text b~21/500 | compat.add.leave | Mentor tile: bold text (21px) "Leave the | seen [12, 12] tiers afs | ["Leave the joining?"]
+   NOTSEEN text p~15/400 | compat.add.leave | Mentor tile: paragraph (15px) "Their det | seen [12, 12] tiers afs | ["Their details will not be saved."]
+   NOTSEEN text button~13/400/uc | compat.add.leave | Mentor tile: button (13px caps) "Stay" | seen [12, 12] tiers afs | ["Stay"]
+   NOTSEEN text button.dark | compat.add.leave | Mentor tile: button "Leave" | seen [12, 12] tiers afs | ["Leave"]
+   NOTSEEN text input~31/500::value | compat.add.name | input: input (31px) (value) | seen [12, 24] tiers afs | ["Mara"]
+## compat.door: my snaps 12, census fields 30, my keys 24, census keys 19 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 12 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 9 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## compat.fit: my snaps 16, census fields 38, my keys 23, census keys 20 | on screen no field 2 | drawn mark no field 0 | census not seen by me 1
+   MISS text button~16/400 | n 16 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 12 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   NOTSEEN mark div.lf-prog | compat.fit.open | reader bar: progress dots mark | seen [33, 33] tiers afs | ["lf-prog"]
+## compat.meas: my snaps 54, census fields 67, my keys 53, census keys 29 | on screen no field 13 | drawn mark no field 0 | census not seen by me 1
+   MISS text span~18/400 | n 64 | div~16/400 > button~13/400 > span~18/400 | "四柱" | 4 runs  
+   MISS text span~19/500 | n 64 | div~16/400 > button~13/400 > span~19/500 | "What is BaZi?" | 4 runs  
+   MISS text button~16/400 | n 52 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 40 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   MISS text span~9/400/uc | n 40 | div~16/400 > button~13/400 > span~9/400/uc | "◆ Seeker" | 4 runs  
+   MISS text p~14/400 | n 16 | div~16/400 > div.mo-in > p~14/400 | "Combinations bind energies together; clashes set them in motion; penalties build friction | 4 runs  
+   MISS text span~10/600/uc | n 8 | div~16/400 > div~16/400 > span~10/600/uc | "The Reference" | 4 runs  
+   MISS text h1~30/500 | n 8 | div~16/400 > div~16/400 > h1~30/500 | "The Codex" | 4 runs  
+   MISS text p~13/400 | n 8 | div~16/400 > div~16/400 > p~13/400 | "The eight characters, explained plainly" | 4 runs  
+   MISS text p~15/400 | n 8 | div~16/400 > div.mo-in > p~15/400 | "Earthly Branches relate to one another — combining (合), clashing (冲), penalising (刑), or  | 4 runs  
+   MISS text div~10/500/uc | n 8 | div.mo-in > div~16/400 > div~10/500/uc | "In your chart" | 4 runs  
+   MISS text div~14/400 | n 8 | div.mo-in > div~16/400 > div~14/400 | "Your chart has 1 active pattern between its branches." | 4 runs  
+   MISS text button~13/400 | n 2 | div.mo-in > div~16/400 > button~13/400 | "Unlock with Seeker" | 1 runs  
+   NOTSEEN mark div.lf-prog | compat.meas.behind | reader bar: progress dots mark | seen [44, 44] tiers afs | ["lf-prog"]
+## compat.reveal: my snaps 8, census fields 42, my keys 35, census keys 26 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 8 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 6 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.loading: my snaps 4, census fields 4, my keys 8, census keys 4 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step1: my snaps 4, census fields 12, my keys 17, census keys 12 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step2: my snaps 4, census fields 13, my keys 18, census keys 13 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step3: my snaps 4, census fields 13, my keys 18, census keys 13 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step4: my snaps 4, census fields 15, my keys 20, census keys 15 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step4a: my snaps 4, census fields 15, my keys 19, census keys 15 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step5: my snaps 4, census fields 15, my keys 16, census keys 15 | on screen no field 2 | drawn mark no field 0 | census not seen by me 3
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   NOTSEEN text input~17/400::value | firstrun.step5 | frame: input (17px) (value) | seen [12, 12] tiers afs | ["Beijing"]
+   NOTSEEN text div~15/500 | firstrun.step5 | frame: block (15px) "Beijing" | seen [12, 12] tiers afs | ["Beijing"]
+   NOTSEEN text div~12/400 | firstrun.step5 | frame: block (12px) | seen [12, 12] tiers afs | ["Beijing Municipality · China", "Shanxi · China"]
+## firstrun.step6: my snaps 4, census fields 11, my keys 18, census keys 11 | on screen no field 1 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+## firstrun.step6a: my snaps 4, census fields 11, my keys 15, census keys 11 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step7: my snaps 4, census fields 12, my keys 17, census keys 12 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.step7a: my snaps 4, census fields 10, my keys 16, census keys 10 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## firstrun.welcome: my snaps 4, census fields 5, my keys 8, census keys 4 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## guidance.blueprint: my snaps 22, census fields 185, my keys 34, census keys 32 | on screen no field 0 | drawn mark no field 0 | census not seen by me 2
+   NOTSEEN image div.plateimg | guidance.blueprint.open | page: page ground plate rice image | seen [12, 12] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | guidance.blueprint.open | reader bar: progress dots mark | seen [4, 12] tiers a | ["lf-prog"]
+## guidance.chapters: my snaps 113, census fields 280, my keys 65, census keys 60 | on screen no field 0 | drawn mark no field 1 | census not seen by me 3
+   MARK? svg.off | n 103 | span.lc-age.l > span.ink-lift.up > svg.off | aria Leans with you | nodes 3
+   NOTSEEN image div.plateimg | guidance.chapters.board | page: page ground plate rice image | seen [42, 42] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | guidance.chapters.board | reader bar: progress dots mark | seen [42, 42] tiers afs | ["lf-prog"]
+   NOTSEEN image span.node | guidance.chapters.open | gseats: wheel node n image | seen [20, 20] tiers afs | ["data:image/png;base64,iVBORw0K#3qt52d", "data:image/png;base64,iVBORw0K#15a0boa"]
+## guidance.domain: my snaps 117, census fields 117, my keys 37, census keys 32 | on screen no field 0 | drawn mark no field 0 | census not seen by me 3
+   NOTSEEN image span.node | guidance.domain.how | gseats: wheel node n image | seen [79, 96] tiers afs | ["data:image/png;base64,iVBORw0K#3qt52d", "data:image/png;base64,iVBORw0K#15a0boa"]
+   NOTSEEN image div.plateimg | guidance.domain.decade | page: page ground plate rice image | seen [41, 41] tiers a | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | guidance.domain.decade | reader bar: progress dots mark | seen [41, 41] tiers a | ["lf-prog"]
+## guidance.domains: my snaps 4, census fields 19, my keys 15, census keys 14 | on screen no field 0 | drawn mark no field 0 | census not seen by me 1
+   NOTSEEN image div.plateimg | guidance.domains | page: page ground plate rice image | seen [12, 12] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+## guidance.hub: my snaps 8, census fields 35, my keys 10, census keys 24 | on screen no field 2 | drawn mark no field 0 | census not seen by me 16
+   MISS text i.on | n 4 | span.gh-view > span.gh-life > i.on | "Home" | 4 runs  
+   MISS text button.on | n 4 | div.gh-nav > div.gh-idx > button.on | "运" | 4 runs  
+   NOTSEEN image div.plateimg | guidance.hub | page: page ground plate rice image | seen [72, 72] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN text h1~34/500 | guidance.hub | head: headline (34px) "Guidance" | seen [72, 72] tiers afs | ["Guidance"]
+   NOTSEEN text p~15/400 | guidance.hub | head: paragraph (15px) "You know your fi | seen [72, 72] tiers afs | ["You know your five energies. Four readings look at the same chart from a new side."]
+   NOTSEEN text span.gh-zh | guidance.hub | view: zh | seen [72, 72] tiers afs | ["七杀格", "食神格"]
+   NOTSEEN image img~16/400 | guidance.hub | opening block: image (16px) | seen [72, 72] tiers afs | ["/concept-arts/stems/yi.png", "/concept-arts/stems/jia.png"]
+   NOTSEEN text small~8/400/uc | guidance.hub | opening block: small text (8px caps) "Th | seen [72, 72] tiers afs | ["The scroll opens with"]
+   NOTSEEN text b~24/500 | guidance.hub | opening block: bold text (24px) | seen [72, 72] tiers afs | ["The Vine", "The Oak"]
+   NOTSEEN icon svg | guidance.hub | doms: drawing icon | seen [72, 72] tiers afs | ["jny-dom-family", "jny-dom-health"]
+   NOTSEEN text span~14/400 | guidance.hub | opening block: text (14px) "and your fiv | seen [72, 72] tiers afs | ["and your five energies"]
+   NOTSEEN text em~8/400/uc | guidance.hub | q: emphasis text (8px caps) "Advisor" | seen [72, 72] tiers afs | ["Advisor"]
+   NOTSEEN text button.gh-unroll | guidance.hub | opening block: unroll button "Unroll" | seen [72, 72] tiers afs | ["Unroll"]
+   NOTSEEN text b~18/500 | guidance.hub | codextxt: bold text (18px) "BaZi Codex" | seen [72, 72] tiers afs | ["BaZi Codex"]
+   NOTSEEN text b~25/500 | guidance.hub | asktxt: bold text (25px) "Ask your Mento | seen [72, 72] tiers afs | ["Ask your Mentor"]
+   NOTSEEN text small~13/400 | guidance.hub | codextxt: small text (13px) "The concept | seen [72, 72] tiers afs | ["The concepts, in plain words"]
+   NOTSEEN text span~15/400 | guidance.hub | input: text (15px) "What is on your mind | seen [72, 72] tiers afs | ["What is on your mind?"]
+   NOTSEEN text em~9/400/uc | guidance.hub | tv: emphasis text (9px caps) "Advisor" | seen [48, 72] tiers fs | ["Advisor"]
+## guidance.mentor: my snaps 8, census fields 10, my keys 13, census keys 10 | on screen no field 0 | drawn mark no field 0 | census not seen by me 2
+   NOTSEEN text input~14/400 | guidance.mentor | frame: input (14px) (placeholder) "Sign  | seen [36, 60] tiers afs | ["Sign in (Profile tab) to consult…"]
+   NOTSEEN text div~12/400 | guidance.mentor | frame: block (12px) "✓ Full chart · ✓ En | seen [24, 60] tiers afs | ["✓ Full chart · ✓ Energy Manual"]
+## guidance.stars: my snaps 46, census fields 67, my keys 21, census keys 22 | on screen no field 0 | drawn mark no field 0 | census not seen by me 2
+   NOTSEEN image div.plateimg | guidance.stars.close | page: page ground plate rice image | seen [8, 8] tiers fs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | guidance.stars.close | reader bar: progress dots mark | seen [8, 8] tiers fs | ["lf-prog"]
+## legacy.energy.domains: my snaps 20, census fields 24, my keys 22, census keys 20 | on screen no field 1 | drawn mark no field 0 | census not seen by me 1
+   MISS text span.on | n 52 | div.cardstock > div.ej-dmap > span.on | "Family" | 4 runs  
+   NOTSEEN image div.plateimg | legacy.energy.domains | page: page ground plate rice image | seen [6, 6] tiers fas | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+## profile: my snaps 4, census fields 14, my keys 21, census keys 14 | on screen no field 2 | drawn mark no field 0 | census not seen by me 0
+   MISS text button~16/400 | n 4 | div~16/400 > div~16/400 > button~16/400 | "See what's waiting for you →" | 4 runs  
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+## profile.chart: my snaps 4, census fields 32, my keys 27, census keys 22 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## profile.hour: my snaps 4, census fields 20, my keys 10, census keys 12 | on screen no field 1 | drawn mark no field 0 | census not seen by me 5
+   MISS text span~15/400 | n 3 | div~16/400 > div~15/400 > span~15/400 | "Life Chapters: your decade-by-decade arc" | 3 runs  
+   NOTSEEN text div~11/400 | profile.hour.question | frame: block (11px) | seen [36, 36] tiers afs | ["1 of 3", "2 of 3"]
+   NOTSEEN text div~56/400 | profile.hour.result | frame: block (56px) "巳" | seen [12, 12] tiers afs | ["巳"]
+   NOTSEEN text div~26/400 | profile.hour.result | frame: block (26px) "The Snake Hour" | seen [12, 12] tiers afs | ["The Snake Hour"]
+   NOTSEEN text div~13/400 | profile.hour.result | frame: block (13px) "9–11am" | seen [12, 12] tiers afs | ["9–11am"]
+   NOTSEEN text span~12/400 | profile.hour.result | frame: text (12px) "also resonant · 丑 Ox | seen [12, 12] tiers afs | ["also resonant · 丑 Ox", "also resonant · 卯 Rabbit"]
+## reading.catalogue: my snaps 8, census fields 63, my keys 34, census keys 33 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## reading.daymaster: my snaps 34, census fields 129, my keys 38, census keys 33 | on screen no field 0 | drawn mark no field 0 | census not seen by me 2
+   NOTSEEN image div.plateimg | reading.daymaster.claims | page: page ground plate rice image | seen [12, 12] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | reading.daymaster.claims | reader bar: progress dots mark | seen [12, 12] tiers afs | ["lf-prog"]
+## reading.dm: my snaps 28, census fields 124, my keys 45, census keys 42 | on screen no field 0 | drawn mark no field 0 | census not seen by me 2
+   NOTSEEN image div.plateimg | reading.dm.condition | page: page ground plate rice image | seen [12, 12] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | reading.dm.condition | reader bar: progress dots mark | seen [12, 12] tiers afs | ["lf-prog"]
+## reading.energy: my snaps 20, census fields 49, my keys 36, census keys 28 | on screen no field 0 | drawn mark no field 0 | census not seen by me 1
+   NOTSEEN image div.plateimg | reading.energy | page: page ground plate rice image | seen [60, 60] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+## reading.energy.fn: my snaps 113, census fields 94, my keys 34, census keys 28 | on screen no field 1 | drawn mark no field 0 | census not seen by me 2
+   MISS text i.on | n 61 | section.fnp-page.paper.fnp-kwpage > span.fnp-kwrow > i.on | "Passes it on" | 4 runs  
+   NOTSEEN image div.plateimg | reading.energy.fn.keywords | page: page ground plate rice image | seen [120, 120] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | reading.energy.fn.keywords | reader bar: progress dots mark | seen [120, 120] tiers afs | ["lf-prog"]
+## reading.energy.own: my snaps 60, census fields 65, my keys 31, census keys 29 | on screen no field 0 | drawn mark no field 0 | census not seen by me 2
+   NOTSEEN image div.plateimg | reading.energy.own.hold | page: page ground plate rice image | seen [60, 60] tiers afs | ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+   NOTSEEN mark div.lf-prog | reading.energy.own.hold | reader bar: progress dots mark | seen [60, 60] tiers afs | ["lf-prog"]
+## reading.share: my snaps 4, census fields 33, my keys 22, census keys 20 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## reading.sheet: my snaps 20, census fields 45, my keys 26, census keys 25 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## reading.wordsheet: my snaps 32, census fields 15, my keys 6, census keys 6 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## revelation.naming: my snaps 4, census fields 15, my keys 16, census keys 13 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## revelation.story: my snaps 36, census fields 65, my keys 48, census keys 41 | on screen no field 0 | drawn mark no field 0 | census not seen by me 1
+   NOTSEEN mark span.mg-dbar | revelation.story.energy | in you figure: dominance bar mark | seen [60, 60] tiers afs | ["mg-dbar"]
+## upgrade.sheet: my snaps 4, census fields 9, my keys 11, census keys 9 | on screen no field 0 | drawn mark no field 0 | census not seen by me 0
+## upgrade.welcome: my snaps 4, census fields 5, my keys 23, census keys 5 | on screen no field 18 | drawn mark no field 0 | census not seen by me 0
+   MISS icon svg | n 54 | div.gh-open > button.gh-unroll > svg~9/400/uc | "#jny-ico-chev-r" | 4 runs  
+   MISS image div.sec-art | n 12 | button.gh-scene > span.gh-view > div.sec-art.scene | "/concept-arts/sections/dom_family.png" | 4 runs  
+   MISS text span.gh-seal | n 12 | button.gh-scene > span.gh-cap > span.gh-seal | "宫" | 4 runs  
+   MISS text button~14/400 | n 12 | div.gh-nav > div.gh-idx > button~14/400 | "运" | 4 runs  
+   MISS text h1~34/500 | n 4 | div.gh > header.gh-head > h1~34/500 | "Guidance" | 4 runs  
+   MISS text p~15/400 | n 4 | div.gh > header.gh-head > p~15/400 | "You know your five energies. Four readings look at the same chart from a new side." | 4 runs  
+   MISS text small~8/400/uc | n 4 | div.gh-paper > div.gh-open > small~8/400/uc | "The scroll opens with" | 4 runs  
+   MISS text b~24/500 | n 4 | div.gh-paper > div.gh-open > b~24/500 | "The Candle" | 4 runs  
+   MISS text span~14/400 | n 4 | div.gh-paper > div.gh-open > span~14/400 | "and your five energies" | 4 runs  
+   MISS text button.gh-unroll | n 4 | div.gh-paper > div.gh-open > button.gh-unroll | "Unroll" | 4 runs  
+   MISS text span.gh-q | n 4 | span.gh-cap > span.gh-capt > span.gh-q | "Where" | 4 runs  
+   MISS text b.gh-n | n 4 | span.gh-cap > span.gh-capt > b.gh-n | "Domains" | 4 runs  
+   MISS text span.gh-l | n 4 | div.gh-paper > button.gh-scene > span.gh-l | "Family carries the most weight in your life" | 4 runs  
+   MISS text button.on | n 4 | div.gh-nav > div.gh-idx > button.on | "宫" | 4 runs  
+   MISS text b~25/500 | n 4 | button.cardstock.gh-ask > span.gh-asktxt > b~25/500 | "Ask your Mentor" | 4 runs  
+   MISS text b~18/500 | n 4 | button.cardstock.gh-codex > span.gh-codextxt > b~18/500 | "BaZi Codex" | 4 runs  
+   MISS text small~13/400 | n 4 | button.cardstock.gh-codex > span.gh-codextxt > small~13/400 | "The concepts, in plain words" | 4 runs  
+   MISS text em~9/400/uc | n 2 | span.gh-deskart > span.gh-tv > em~9/400/uc | "Advisor" | 2 runs  

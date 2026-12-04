@@ -1,0 +1,156 @@
+## reading.catalogue: my snapshots 8 tiers ['advisor', 'free', 'seeker'] | census fields 63 | on screen, no field at this slot 4 | census field (seen on most snapshots) not on my screen 2
+     + ('text', 'small~8/400/uc', 'span~16/400') | n 22 | "Bond"
+     + ('text', 'em~14/600', 'span~16/400') | n 22 | "The Ocean"
+     + ('image', 'img.ground-img2', 'div.jscreen') | n 8 | "/backgrounds/bg-energymap-01-top-band.png"
+     + ('icon', 'svg', 'b~24/500') | n 8 | "#jny-ico-chev-r"
+     - ('mark', 'div.wheel', 'div.cardstock') | wheel tile: dominance wheel mark [24, 24] ["Dominance wheel: tap any energy to open its sheet"]
+     - ('image', 'button.node', 'div.wheel') | dominance wheel: wheel node n image [24, 24] ["data:image/png;base64,iVBORw0K#3qt52d", "data:image/png;base64,iVBOR
+## reading.sheet: my snapshots 20 tiers ['advisor', 'free', 'seeker'] | census fields 45 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 3
+     - ('mark', 'div.wheel', 'div.wm-rise') | rise: dominance wheel mark [60, 60] ["Dominance wheel: tap any energy to open its sheet"]
+     - ('image', 'button.node', 'div.wheel') | dominance wheel: wheel node n image [60, 60] ["data:image/png;base64,iVBORw0K#3qt52d", "data:image/png;base64,iVBOR
+     - ('mark', 'span.rm', 'div.wm-eq') | eq: rm rmB mark [48, 60] ["You feed Fire", "You shape Earth"]
+## reading.wordsheet: my snapshots 32 tiers ['advisor', 'free', 'seeker'] | census fields 15 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 0
+## reading.energy: my snapshots 20 tiers ['advisor', 'free', 'seeker'] | census fields 49 | on screen, no field at this slot 1 | census field (seen on most snapshots) not on my screen 5
+     + ('icon', 'svg', 'button~13/400') | n 40 | "#jny-ico-chev-l"
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [60, 60] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'span.rm', 'span.ej-tmarkrow') | tmarkrow: rm rmB [48, 60] ["You feed Fire", "You shape Earth"]
+     - ('mark', 'div.ink-row', 'div.el-metrics') | metrics measure: measure row mark [60, 60] ["Warmth: level 2 of 5", "Creativity: level 2 of 5"]
+     - ('mark', 'span.ink-level', 'div.ink-row') | measure row: brush level mark [60, 60] ["ink-level"]
+     - ('mark', 'span.ink-thread', 'span.ink-ended') | ended: thread and bead mark [60, 60] ["ink-thread"]
+## reading.energy.own.hold: my snapshots 20 tiers ['advisor', 'free', 'seeker'] | census fields 17 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 4
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [60, 60] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [60, 60] ["lf-prog"]
+     - ('mark', 'div.enp-share', 'section.enp-page') | page hold: share figure data box mar [60, 60] ["12 percent of you", "0 percent of you"]
+     - ('mark', 'span.ink-level', 'span.enp-sharetxt') | sharetxt: brush level mark [60, 60] ["ink-level"]
+## reading.energy.own.why: my snapshots 20 tiers ['advisor', 'free', 'seeker'] | census fields 23 | on screen, no field at this slot 2 | census field (seen on most snapshots) not on my screen 2
+     + ('image', 'span.v5-dot', 'span.on') | n 30 | "/concept-arts/dots/dotf-wood.png"
+     + ('text', 'small~10/400', 'span.on') | n 30 | "25"
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [60, 60] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [60, 60] ["lf-prog"]
+## reading.energy.fn.measures: my snapshots 20 tiers ['advisor', 'free', 'seeker'] | census fields 19 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 4
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [60, 60] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [60, 60] ["lf-prog"]
+     - ('mark', 'span.ink-level', 'div.ej-mrow') | mrow: brush level mark [60, 60] ["ink-level"]
+     - ('mark', 'span.ink-thread', 'span.ink-ended') | ended: thread and bead mark [60, 60] ["ink-thread"]
+## reading.energy.fn.keywords: my snapshots 40 tiers ['advisor', 'free', 'seeker'] | census fields 14 | on screen, no field at this slot 1 | census field (seen on most snapshots) not on my screen 2
+     + ('text', 'i.on', 'span.fnp-kwrow') | n 61 | "Passes it on"
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [120, 120] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [120, 120] ["lf-prog"]
+## reading.dm.run: my snapshots 8 tiers ['advisor', 'free', 'seeker'] | census fields 36 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 5
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [24, 24] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [24, 24] ["lf-prog"]
+     - ('mark', 'div.paper-data', 'section.paper') | page: data box run gauge mark [24, 24] ["Underfueled. What adds to you is 11 percent of your chart. What spen
+     - ('mark', 'span.ink-level', 'span.dmr-io') | takes in or spends: brush level mark [24, 24] ["ink-level"]
+     - ('text', 'div~16/400', 'dl.dmr-scenes') | scenes: block (16px) [24, 24] ["At work You say yes to the extra project. Then you carry it alone in
+## reading.dm.energies: my snapshots 8 tiers ['advisor', 'free', 'seeker'] | census fields 36 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 2
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [24, 24] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [24, 24] ["lf-prog"]
+## reading.daymaster.five: my snapshots 2 tiers ['advisor', 'seeker'] | census fields 27 | on screen, no field at this slot 1 | census field (seen on most snapshots) not on my screen 2
+     + ('image', 'img.ground-img2', 'div.jscreen') | n 2 | "/concept-arts/stems/dm/ding-stage.png"
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [12, 12] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [12, 12] ["lf-prog"]
+## guidance.domain.open: my snapshots 16 tiers ['advisor', 'free', 'seeker'] | census fields 25 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 5
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [288, 288] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [288, 288] ["lf-prog"]
+     - ('mark', 'div.ink-row', 'div.dp-measure') | measure: measure row three mark [288, 288] ["This year: Quiet, weight 0 of 3", "Weight: level 3 of 5"]
+     - ('mark', 'span.ink-level', 'div.ink-row') | measure row three: brush level mark [288, 288] ["ink-level"]
+     - ('mark', 'span.ink-thread', 'span.ink-ended') | ended: thread and bead mark [252, 288] ["ink-thread"]
+## guidance.chapters.open: my snapshots 13 tiers ['advisor', 'free', 'seeker'] | census fields 58 | on screen, no field at this slot 1 | census field (seen on most snapshots) not on my screen 5
+     + ('mark', 'svg.off', 'span.ink-lift') | n 45 | "Leans with you"
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [20, 20] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [20, 20] ["lf-prog"]
+     - ('mark', 'div.dp-life', 'div.paper-data') | data box life line box: life life lg [20, 20] ["dp-life dp-life-lg"]
+     - ('image', 'span.node', 'span.dp-gseats') | gseats: wheel node n image [20, 20] ["data:image/png;base64,iVBORw0K#3qt52d", "data:image/png;base64,iVBOR
+     - ('mark', 'span.ink-lift', 'span.lc-age') | age: lift meter {dir} mark [15, 20] ["Leans against you", "Leans with you"]
+## guidance.stars.open: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 14 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 2
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [12, 12] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [12, 12] ["lf-prog"]
+## guidance.blueprint.structure: my snapshots 2 tiers ['advisor'] | census fields 39 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 3
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [4, 4] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [4, 4] ["lf-prog"]
+     - ('mark', 'div.bpf', 'div.fit-b') | page block page top block: bpf gates [4, 4] ["Your four gates, with your strongest seat marked at the Month branch
+## guidance.blueprint.season: my snapshots 3 tiers ['advisor'] | census fields 26 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 3
+     - ('image', 'div.plateimg', 'div.jstage') | page: page ground plate rice image [6, 6] ["data:image/jpeg;base64,/9j/4AA#lwp1du"]
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [6, 6] ["lf-prog"]
+     - ('mark', 'div.bpf', 'div.fit-b') | page block page top block: bpf seaso [4, 6] ["Your birth month 酉 and the stems its season asks for: 癸 壬", "Your bi
+## almanac.day: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 29 | on screen, no field at this slot 5 | census field (seen on most snapshots) not on my screen 3
+     + ('image', 'div~16/400', 'div~16/400') | n 4 | "/backgrounds/bg-energymap-02-corner-quartet.png"
+     + ('text', 'div.e', 'div~16/400') | n 4 | "Tuesday 7 Jul · a Water day"
+     + ('text', 'h1~23/600', 'div~16/400') | n 4 | "Water sharpens you, and a new month begins"
+     + ('text', 'button~16/400', 'div~16/400') | n 4 | "See what's waiting for you →"
+     + ('text', 'span~15/400', 'div~15/400') | n 3 | "Life Chapters: your decade-by-decade arc"
+     - ('mark', 'span.ink-thread', 'span.ink-ended') | ended: thread and bead wash mark [21, 21] ["ink-thread wash"]
+     - ('mark', 'div.ink-row', 'div.adb-bars') | domain bars measure rows: measure ro [21, 21] ["Mood: level 4 of 5", "Drive: level 3 of 5"]
+     - ('mark', 'span.ink-level', 'div.ink-row') | measure row: brush level mark [21, 21] ["ink-level"]
+## almanac.hub: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 28 | on screen, no field at this slot 3 | census field (seen on most snapshots) not on my screen 2
+     + ('image', 'div~16/400', 'div~16/400') | n 4 | "/backgrounds/bg-onboarding-04-quiet-paper.png"
+     + ('text', 'button~16/400', 'div~16/400') | n 4 | "See what's waiting for you →"
+     + ('text', 'span~15/400', 'div~15/400') | n 3 | "Life Chapters: your decade-by-decade arc"
+     - ('text', 'header.al-header', 'main.al') | al ahb: header "Your Almanac" [21, 21] ["Your Almanac"]
+     - ('mark', 'span.ink-count', 'span.ahb-drow') | drow: bead count mark [21, 21] ["ink-count"]
+## almanac.month: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 24 | on screen, no field at this slot 5 | census field (seen on most snapshots) not on my screen 2
+     + ('image', 'div~16/400', 'div~16/400') | n 4 | "/backgrounds/bg-energymap-02-corner-quartet.png"
+     + ('text', 'div.e', 'div~16/400') | n 4 | "7 Jul to 6 Aug · a Wood month"
+     + ('text', 'h1~23/600', 'div~16/400') | n 4 | "Wood feeds your thinking, and an older relative's remark hurts"
+     + ('text', 'button~16/400', 'div~16/400') | n 4 | "See what's waiting for you →"
+     + ('text', 'span~15/400', 'div~15/400') | n 3 | "Life Chapters: your decade-by-decade arc"
+     - ('mark', 'span.ink-thread', 'span.ink-ended') | ended: thread and bead wash mark [21, 21] ["ink-thread wash"]
+     - ('mark', 'span.ink-level', 'div.amb-bar') | domain bar {state}: brush level mark [21, 21] ["ink-level"]
+## almanac.year: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 84 | on screen, no field at this slot 7 | census field (seen on most snapshots) not on my screen 3
+     + ('image', 'div~16/400', 'div~16/400') | n 4 | "/backgrounds/bg-energymap-02-corner-quartet.png"
+     + ('text', 'small~9/400/uc', 'button.on') | n 4 | "This year"
+     + ('text', 'b~17/600', 'button.on') | n 4 | "Fire Horse"
+     + ('text', 'button~16/400', 'div~16/400') | n 4 | "See what's waiting for you →"
+     + ('text', 'span~15/400', 'div~15/400') | n 3 | "Life Chapters: your decade-by-decade arc"
+     + ('icon', 'svg', 'em~9/400/uc') | n 2 | "#jny-ico-lock"
+     + ('text', 'em~9/400/uc', 'button~16/400') | n 1 | "from 1 July"
+     - ('mark', 'div.al-lift', 'span.yc-tmark') | tmark: lift meter [59, 63] ["Leans with you", "Even"]
+     - ('mark', 'span.ink-thread', 'div.al-lift') | lift meter: thread and bead wash mar [59, 63] ["ink-thread wash"]
+     - ('mark', 'span.ink-level', 'div.yc-bar') | domain bar {state}: brush level mark [59, 63] ["ink-level"]
+## compat.reveal: my snapshots 8 tiers ['advisor', 'free', 'seeker'] | census fields 42 | on screen, no field at this slot 3 | census field (seen on most snapshots) not on my screen 6
+     + ('image', 'div~16/400', 'div~16/400') | n 8 | "/backgrounds/bg-energymap-03-center-glow.png"
+     + ('text', 'button~16/400', 'div~16/400') | n 8 | "See what's waiting for you →"
+     + ('text', 'span~15/400', 'div~15/400') | n 6 | "Life Chapters: your decade-by-decade arc"
+     - ('mark', 'span.ink-ring', 'div.cmp-pair') | pair: ring mark [33, 33] ["ink-ring"]
+     - ('text', 'div.cmp-bond', 'main.cmp') | cmp catalogue: bond [33, 33] ["Wood meets Fire", "Wood meets Earth"]
+     - ('mark', 'span.rm', 'span.cmp-tbody') | tbody: rm rmB mark [33, 33] ["You match", "You feed them"]
+     - ('mark', 'div.ink-row', 'div.cmp-bars') | domain bars measure rows: measure ro [33, 33] ["Trust: level 3 of 5", "Growth: level 4 of 5"]
+     - ('mark', 'span.ink-level', 'div.ink-row') | measure row: brush level mark [33, 33] ["ink-level"]
+     - ('mark', 'span.ink-thread', 'span.cmp-thread') | measure row style: thread and bead m [33, 33] ["ink-thread"]
+## compat.fit.reading: my snapshots 8 tiers ['advisor', 'free', 'seeker'] | census fields 18 | on screen, no field at this slot 3 | census field (seen on most snapshots) not on my screen 1
+     + ('image', 'div~16/400', 'div~16/400') | n 8 | "/backgrounds/bg-energymap-03-center-glow.png"
+     + ('text', 'button~16/400', 'div~16/400') | n 8 | "See what's waiting for you →"
+     + ('text', 'span~15/400', 'div~15/400') | n 6 | "Life Chapters: your decade-by-decade arc"
+     - ('mark', 'div.lf-prog', 'div.lf-bar') | reader bar: progress dots mark [33, 33] ["lf-prog"]
+## profile.chart: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 32 | on screen, no field at this slot 2 | census field (seen on most snapshots) not on my screen 0
+     + ('text', 'div~9/400', 'div~16/400') | n 20 | "37%"
+     + ('icon', 'svg', 'div~9/400') | n 20 | "#el-earth"
+## upgrade.sheet: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 9 | on screen, no field at this slot 5 | census field (seen on most snapshots) not on my screen 0
+     + ('text', 'li~14/400', 'ul~16/400') | n 44 | "Seeker for life: every full reading, forever"
+     + ('icon', 'svg', 'button~13/400') | n 4 | "/icons.svg#ico-dismiss"
+     + ('text', 'div~10/500/uc', 'div.mo-modal-sheet') | n 4 | "Unlock"
+     + ('text', 'h2~28/400', 'div.mo-modal-sheet') | n 4 | "Ask your Mentor"
+     + ('text', 'button~13/400', 'div.mo-modal-sheet') | n 4 | "Not now"
+## firstrun.step4: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 15 | on screen, no field at this slot 16 | census field (seen on most snapshots) not on my screen 0
+     + ('text', 'div~30/500', 'div~16/400') | n 68 | "00:00"
+     + ('text', 'span~8/400/uc', 'span~16/400') | n 16 | "Year"
+     + ('text', 'span~17/400', 'span~16/400') | n 12 | "✓"
+     + ('text', 'button~14/400', 'div~16/400') | n 8 | "▲"
+     + ('image', 'img~16/400', 'div~16/400') | n 4 | "/backgrounds/bg-onboarding-04-quiet-paper.png"
+     + ('image', 'img.dp-stepart', 'div~16/400') | n 4 | "/concept-arts/sections/step_hour.png"
+     + ('text', 'div.dp-stepcount', 'div~16/400') | n 4 | "Step 4 of 7"
+     + ('text', 'h1~27/500', 'div~16/400') | n 4 | "What time?"
+     + ('text', 'p~15/400', 'div~16/400') | n 4 | "“Your hour reveals how you expressyour nature outward.”"
+## revelation.naming: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 15 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 0
+## reading.share: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 33 | on screen, no field at this slot 0 | census field (seen on most snapshots) not on my screen 0
+## codex.hub: my snapshots 4 tiers ['advisor', 'free', 'seeker'] | census fields 12 | on screen, no field at this slot 11 | census field (seen on most snapshots) not on my screen 0
+     + ('text', 'span~18/400', 'button~13/400') | n 32 | "四柱"
+     + ('text', 'span~19/500', 'button~13/400') | n 32 | "What is BaZi?"
+     + ('icon', 'svg', 'span~13/400') | n 32 | "/icons.svg#ico-chev-r"
+     + ('text', 'span~9/400/uc', 'button~13/400') | n 20 | "◆ Seeker"
+     + ('image', 'div~16/400', 'div~16/400') | n 8 | "/art/cloud-veil.png"
+     + ('text', 'p~14/400', 'div.mo-in') | n 8 | "Two characters per pillar, four pillars: eight characters in total. Together th
+     + ('icon', 'svg', 'button~13/400') | n 4 | "#ico-chev-l"
+     + ('text', 'span~10/600/uc', 'div~16/400') | n 4 | "The Reference"
+     + ('text', 'h1~30/500', 'div~16/400') | n 4 | "The Codex"
+templates 28 | slots on screen with no field 70 | fields not on screen 66
