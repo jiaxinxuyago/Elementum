@@ -1441,3 +1441,13 @@ No owner message since the good night. Record:
 - What is on main: `Reading/Database/datamap/` (the source and its READMEs, `JUDGEMENT_CALLS.md`, `FOUND_ON_THE_WAY.md`), `Elementum_App/tools/build-data-var-map.mjs` with `tools/datamap/`, `tools/qa-data-var-map.mjs`, REA_03 rebuilt with its companion REA_03A, the workbook, the axis cards and by-variable records under `Reading/Database/templates/`, the old REA_03 and workbook archived.
 - The director's own changes: `vite.config.js` (the dev bar's chunk out of the precache, the map's slim copy deleted from a build without dev tools), and three member lists added to the source (`work/6/patch_members.py`).
 - Phase 5 (the dev bar's Schema tab) failed its buddy check on three blockers in the page finder (cold open, Life Chapters and the Almanac month at frame height 667). The builder is fixing them. It is not pushed.
+
+### 2026-12-04, 20:40 UTC: the data variable map, Phase 5 pushed
+
+No message from the owner in this session since the good night. The owner switched this session's model twice (to Opus 5.5 at about 17:40 UTC after the Fable limit stopped the work at 14:35, and back to Fable 5.2 at about 18:10), and other sessions have been pushing all afternoon. Record:
+- The usage limit stopped the Phase 5 builder for three hours. The work resumed at 17:43 UTC.
+- Two source corrections from the dev bar's check, at a short frame, pushed as `ad0d9fa` (1,045 fields now).
+- Phase 5, the dev bar's Schema tab, pushed as `4c17d71` after three buddy checks. Gates on the tree at the remote head: eslint, `npm run check`, both builds, journey sweep 17 of 17, route sweep clean, the switch-off check, the tap-out test, the schema sweep (the full run of 3,862 stops passed before the last three-line cure, and the short form of 646 stops and the tab run passed after it). Both deploys succeeded. Seen on dev.elementum.life: the tab names the page and loads the map on demand. On elementum.life: no dev bar, no hook, no map.
+- App code touched by this task, all dev-only: one effect in `src/App.jsx` that sets `window.__screen` behind the dev flag (about 70 bytes in the readers' entry chunk, never run there), the `__schemaPage` hook in `src/devtools.js`, `src/components/dev/`. Build config: the dev bar's chunk is out of the readers' precache, and a build without dev tools deletes the map's copy.
+- The director's own mistakes tonight, each recovered: a rebase that stashed the working tree under a running dev server (12:33 UTC, one sweep run cut), and a twin tool run after the map tool had refused a source edit (18:45 UTC, the map's generated views deleted and written again by the next run).
+- Phase 6, the final independent check, started at 20:40 UTC.
