@@ -224,7 +224,7 @@
       "lines": [
         {
           "key": "ENERGY body · chapter_domain.Mind.release",
-          "text": "In your thinking, you hear the other side out before defending your first answer, and thinking grows clearer once you allow yourself to be wrong out loud."
+          "text": "In your thinking, you get clearer once you give up a point you were sure of and let yourself be wrong out loud."
         }
       ]
     },
@@ -274,7 +274,7 @@
       "lines": [
         {
           "key": "ENERGY mind · chapter_domain.Wealth.grow",
-          "text": "In Wealth, you build up more by learning slowly than by chasing quick gains, and you learn where your money goes before you move it."
+          "text": "In Wealth, you build up more by learning slowly than by chasing quick gains, and you find out where your money goes before you move it."
         }
       ]
     },
@@ -364,7 +364,7 @@
       "lines": [
         {
           "key": "ENERGY mind · chapter_domain.Health.release",
-          "text": "In Health, you are brightest on days your body has been busy before noon, since getting up and out does more for you than lying low."
+          "text": "In Health, you are brightest on days your body has been busy early, since getting up and out does more for you than lying low."
         }
       ]
     },
@@ -434,7 +434,7 @@
       "lines": [
         {
           "key": "ENERGY expression · chapter_domain.Wealth.grow",
-          "text": "In Wealth, you start to be paid for what you enjoy doing, earning from a skill more than by the hour."
+          "text": "In Wealth, you favour earning from a skill you enjoy over earning by the hour, and price your work by what went into it."
         }
       ]
     },
@@ -644,7 +644,7 @@
       "lines": [
         {
           "key": "ENERGY action · chapter_domain.Family.release",
-          "text": "At home, you count for more by turning up and helping than by sending money."
+          "text": "At home, you count for more by turning up and helping with one thing than by promising many."
         }
       ]
     },
@@ -664,7 +664,7 @@
       "lines": [
         {
           "key": "ENERGY action · chapter_domain.Social.release",
-          "text": "With friends, you keep a few close people rather than a wide circle, and the ones you hold on to leave your money out of it."
+          "text": "With friends, you keep a few close people rather than a wide circle, the ones who ask for your company and not for a favour."
         }
       ]
     },
@@ -724,7 +724,7 @@
       "lines": [
         {
           "key": "ENERGY action · chapter_domain.Growth.release",
-          "text": "In Growth, you grow by staying with what you already have, doing one thing slowly and well instead of starting fresh each season."
+          "text": "In Growth, you gain most by staying with what you already have, doing one thing slowly and well instead of starting fresh each season."
         }
       ]
     },
@@ -754,7 +754,7 @@
       "lines": [
         {
           "key": "ENERGY order · chapter_domain.Wealth.grow",
-          "text": "In Wealth, you build from sums you count on, money that arrives on a fixed day rather than by a gamble."
+          "text": "In Wealth, you build from sums you count on, choosing money that arrives on a fixed day over money that rides on a gamble."
         }
       ]
     },
@@ -784,7 +784,7 @@
       "lines": [
         {
           "key": "ENERGY order · chapter_domain.Love.release",
-          "text": "In Love, you stay close by saying no out loud and disagreeing in the open, instead of going along in silence."
+          "text": "In Love, you stay close by keeping some time that is yours and saying where you stand, instead of going along in silence."
         }
       ]
     },
@@ -794,7 +794,7 @@
       "lines": [
         {
           "key": "ENERGY order · chapter_domain.Family.grow",
-          "text": "At home, you favour set routines over loose ones, and what you decide becomes the way the household runs."
+          "text": "At home, you favour set routines over loose ones, and you keep to the ones you agree with the people you live with."
         }
       ]
     },

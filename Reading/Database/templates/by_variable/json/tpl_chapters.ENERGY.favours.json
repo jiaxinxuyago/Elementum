@@ -569,7 +569,7 @@
         {
           "key": "ENERGY expression · favours.decade.Health.release",
           "form": "decade",
-          "text": "Plain meals|rich food"
+          "text": "Meals at the table|meals on the run"
         }
       ]
     },
@@ -723,7 +723,7 @@
         {
           "key": "ENERGY action · favours.decade.Social.release",
           "form": "decade",
-          "text": "A walk with a friend|a networking event"
+          "text": "A walk with a friend|a full diary"
         }
       ]
     },
@@ -910,7 +910,7 @@
         {
           "key": "ENERGY order · favours.decade.Health.grow",
           "form": "decade",
-          "text": "A set training plan|exercise when you like"
+          "text": "A set time for exercise|exercise when you like"
         }
       ]
     },

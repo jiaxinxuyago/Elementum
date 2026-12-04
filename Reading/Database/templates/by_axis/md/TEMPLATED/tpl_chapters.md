@@ -16,22 +16,22 @@
 
 | Variable | Value |
 |---|---|
-| `units.ENERGY action · chapter.day.grow.coming` | From your mid-thirties you make your home with {el}, the energy of Action, and your chart is glad of it. You and a partner widen your reach together, with more coming in and more to look after. You take on the house as a shared project, and the effort shows in every corner of it. |
+| `units.ENERGY action · chapter.day.grow.coming` | From your mid-thirties you make your home with {el}, the energy of Action, and your chart is glad of it. You and a partner widen your reach together, with more to look after. You take on the house as a shared project, and the effort shows in every corner of it. |
 | `units.ENERGY action · chapter.day.grow.lived` | From your mid-thirties to your late forties you ran a busy household with {el}, the energy of Action, and your chart made use of all of it. You treated the home as a working concern and built something with real weight there. You left those years with a home that stood firmly on its own. |
 | `units.ENERGY action · chapter.day.grow.now` | Since your mid-thirties you have kept house with {el}, the energy of Action, and your chart takes it in gladly. You make things work at home and take on more to manage each year. You put steady work into the place and mend what needs mending the week you notice it. |
-| `units.ENERGY action · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Action, which your chart does better without. The household asks you for steady effort, with bills to meet and plans to fund beside your own. You take on fewer of the jobs, share the rest with someone close and get your weekends back. |
+| `units.ENERGY action · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Action, with more to run than you would choose. The household asks you for steady effort, with bills to meet and plans to fund beside your own. You take on fewer of the jobs, share the rest with someone close and get your weekends back. |
 | `units.ENERGY action · chapter.day.release.lived` | Between your mid-thirties and your late forties you kept a household going with {el}, the energy of Action, while your chart worked against it. You covered the costs and juggled plans that pulled in different directions. You learned to measure a week by what you finished and to leave the rest unstarted. |
 | `units.ENERGY action · chapter.day.release.now` | Since your mid-thirties your home has asked you for {el}, the energy of Action, and your chart pulls the other way. Every week you fetch and fix and pay, while the errands and accounts keep coming. You let a job wait and win back an evening, and the house runs no worse for it. |
-| `units.ENERGY action · chapter.hour.grow.coming` | From your late forties you live with {el}, the energy of Action, and your chart is still glad of it. You keep meeting new chances, and the people after you bring many of them. You pick the few that matter and make them pay off. |
+| `units.ENERGY action · chapter.hour.grow.coming` | From your late forties you live with {el}, the energy of Action, and your chart is still glad of it. You keep meeting new chances, and the people after you bring many of them. You pick the few that matter and give them your full effort. |
 | `units.ENERGY action · chapter.hour.grow.now` | Since your late forties you have filled your days with {el}, the energy of Action, and your chart is still eager for it. You tend what you built and take up the fresh plans that reach you from the people after you. You stay busy by choice, which is a different thing from being kept busy. |
-| `units.ENERGY action · chapter.hour.release.coming` | From your late forties you meet {el} as the energy of Action in all that still wants tending, and your chart works against it. Requests and ventures that the people after you set going land with you as well. You take it task by task, and the rest keeps until tomorrow. |
+| `units.ENERGY action · chapter.hour.release.coming` | From your late forties you meet {el}, the energy of Action, as more that needs your care than your chart wants. The people after you start plans and pass the work on to you. You take it task by task, and the rest keeps until tomorrow. |
 | `units.ENERGY action · chapter.hour.release.now` | Since your late forties you have lived with a steady pull from {el}, the energy of Action, though your chart leans away from it. You manage the accounts and settle what the people after you ask for. You answer one request a day and tell the others plainly that they wait their turn. |
-| `units.ENERGY action · chapter.month.grow.coming` | From your late teens you go out to meet {el}, the energy of Action, and your chart is ready to use it. You find work and earn your own money, and the first things you try pay their way. You learn early that a plan only counts once you start it. |
+| `units.ENERGY action · chapter.month.grow.coming` | From your late teens you go out to meet {el}, the energy of Action, and your chart is ready to use it. You look for work and for money of your own, and try more than one way of earning it. You learn early that a plan only counts once you start it. |
 | `units.ENERGY action · chapter.month.grow.lived` | From your late teens to your mid-thirties you reached for {el}, the energy of Action, and your chart welcomed every bit of it. You kept finding a chance to earn or a door that opened when you pushed. You came out of those years sure of your own hands. |
 | `units.ENERGY action · chapter.month.grow.now` | Since your late teens you have taken hold of {el}, the energy of Action, and your chart puts it to good use. Work and study keep handing you things to grasp, your own wage or a venture that pays its way. You stretch a little further each year and learn as much from the misses as from the catches. |
-| `units.ENERGY action · chapter.month.release.coming` | From your late teens you meet offers on every side, because {el} brings the energy of Action into a chart that works against it. Each offer wants your time and a share of what you earn. You do best when you say no more often than yes and finish one thing before the next. |
+| `units.ENERGY action · chapter.month.release.coming` | From your late teens you meet {el}, the energy of Action, as offers on every side your chart could do without. Each offer wants your time and your attention. You do best when you say no more than you say yes and finish one thing before the next. |
 | `units.ENERGY action · chapter.month.release.lived` | Between your late teens and your mid-thirties you met {el}, the energy of Action, and your chart wanted less of it. Work came with too many openings at once, each one asking for a piece of you. You leaned on a friend with a level head and learned from them which chances to let pass. |
-| `units.ENERGY action · chapter.month.release.now` | Since your late teens you have had more to chase than you catch because {el}, the energy of Action, works against your chart. Offers and side plans come at you, along with people who want your time. You get through by finishing what you started before you take on the next thing. |
+| `units.ENERGY action · chapter.month.release.now` | Since your late teens you have had more to chase than you catch with {el}, the energy of Action, which works against your chart. Offers and side plans come at you, along with people who want your time. You get through by finishing what you started before you take on the next thing. |
 | `units.ENERGY action · chapter.year.grow.lived` | From your first years you lived with {el}, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort got you what you wanted. |
 | `units.ENERGY action · chapter.year.grow.now` | Since your first years you have lived with {el}, the energy of Action, and your chart takes to it gladly. You would rather do things than watch them, building and fixing and saving up for what you want. You learn by trying, and each thing you finish shows you what your hands can do. |
 | `units.ENERGY action · chapter.year.release.lived` | As a child you met {el}, the energy of Action, in a chart that did better without it. Your first home was busy with getting and keeping, and the grown-ups around you counted every effort. You grew up restless, and an older relative's patience taught you to slow your reach. |
@@ -39,9 +39,9 @@
 | `units.ENERGY action · chapter_domain.Career.grow` | In Career, you keep more than one thing running, choosing work that pays as it goes over work that pays at the end. |
 | `units.ENERGY action · chapter_domain.Career.release` | In Career, you earn more from one role done well than from several begun, because the depth you build counts for more than reach. |
 | `units.ENERGY action · chapter_domain.Family.grow` | At home, you make shared plans rather than private ones and run the household as a joint venture. |
-| `units.ENERGY action · chapter_domain.Family.release` | At home, you count for more by turning up and helping than by sending money. |
+| `units.ENERGY action · chapter_domain.Family.release` | At home, you count for more by turning up and helping with one thing than by promising many. |
 | `units.ENERGY action · chapter_domain.Growth.grow` | In Growth, you learn by doing rather than from a book, picking things up from tasks set just beyond your reach. |
-| `units.ENERGY action · chapter_domain.Growth.release` | In Growth, you grow by staying with what you already have, doing one thing slowly and well instead of starting fresh each season. |
+| `units.ENERGY action · chapter_domain.Growth.release` | In Growth, you gain most by staying with what you already have, doing one thing slowly and well instead of starting fresh each season. |
 | `units.ENERGY action · chapter_domain.Health.grow` | In Health, you have the most energy when you are busy with something real and you move through the day rather than saving yourself for later. |
 | `units.ENERGY action · chapter_domain.Health.release` | In Health, you have more energy once the list stops growing and you let one errand wait until tomorrow. |
 | `units.ENERGY action · chapter_domain.Love.grow` | In Love, you show care through the things you fix and pay for more than through fine words. |
@@ -49,34 +49,34 @@
 | `units.ENERGY action · chapter_domain.Mind.grow` | In your thinking, you trust the ideas you test within a week, and a problem you solve today draws you more than a question with no end. |
 | `units.ENERGY action · chapter_domain.Mind.release` | In your thinking, you see most clearly on an unplanned afternoon, when the day asks little of you and the list stays short. |
 | `units.ENERGY action · chapter_domain.Social.grow` | With friends, you do better saying yes to the invitation than staying in, because people you meet in passing open doors you would not find by yourself. |
-| `units.ENERGY action · chapter_domain.Social.release` | With friends, you keep a few close people rather than a wide circle, and the ones you hold on to leave your money out of it. |
+| `units.ENERGY action · chapter_domain.Social.release` | With friends, you keep a few close people rather than a wide circle, the ones who ask for your company and not for a favour. |
 | `units.ENERGY action · chapter_domain.Wealth.grow` | In Wealth, you favour money you put to work over money left to sit, keeping a close eye on where each piece of it goes. |
 | `units.ENERGY action · chapter_domain.Wealth.release` | In Wealth, you rest easier with a clear budget than with a bigger income, once every bill has a name and a date. |
 | `units.ENERGY action · chapter_manual.grow` | You have Action on your side this chapter, the reach your chart welcomes. You use it best when you take up an offer the week it comes and do the first piece of work yourself. |
 | `units.ENERGY action · chapter_manual.release` | You have more Action to chase this chapter than your chart has use for, and it spreads you thin. You hold your ground when you finish one thing and say a plain no to the next. |
-| `units.ENERGY action · decade.grow.coming.a` | You meet {el} in that decade through practical work that asks for steady care, a trade, a household or savings you tend. You give it that care week by week and keep your own accounts. |
-| `units.ENERGY action · decade.grow.coming.b` | {el} reaches you in that decade through chances that open sideways, a neighbour's idea or a skill someone asks you for. You follow up the ones that suit you and look in places you had passed over. |
-| `units.ENERGY action · decade.grow.early.a` | In these years you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you. |
-| `units.ENERGY action · decade.grow.early.b` | {el} drew you out of the house in these years, with trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing. |
-| `units.ENERGY action · decade.grow.late.coming.a` | Over that decade you find {el} in the upkeep of what you have built, a house, a plot or a set of accounts. You spend with a clear head and choose where to be generous. |
-| `units.ENERGY action · decade.grow.late.coming.b` | You find {el} in that decade in practical chances, a plan with friends or a use for something you own. You say yes to the ones you have the time and strength to finish. |
-| `units.ENERGY action · decade.grow.late.lived.a` | In these years you lived with {el} in practical plans you saw through, a house put in order and accounts kept straight. You took hold of what you had built and gave it your working days. |
-| `units.ENERGY action · decade.grow.late.lived.b` | In these years {el} came to you through projects you could finish yourself, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly. |
+| `units.ENERGY action · decade.grow.coming.a` | You find {el} through practical work that asks for steady care, a trade, a household or savings you tend. You give it that care week by week and keep your own accounts. |
+| `units.ENERGY action · decade.grow.coming.b` | You come across {el} in chances that open sideways, a neighbour's idea or a skill someone asks you for. You follow up the ones that suit you and look in places you had passed over. |
+| `units.ENERGY action · decade.grow.early.a` | Back then you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you. |
+| `units.ENERGY action · decade.grow.early.b` | {el} drew you out of the house in those years, with trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing. |
+| `units.ENERGY action · decade.grow.late.coming.a` | You keep up what you have built with {el}, a house, a plot or a set of accounts. You spend with a clear head and choose where to be generous. |
+| `units.ENERGY action · decade.grow.late.coming.b` | You take up {el} in practical chances, a plan with friends or a use for something you own. You say yes to the ones you have the time and strength to finish. |
+| `units.ENERGY action · decade.grow.late.lived.a` | Back then you lived with {el} in practical plans you saw through, a house put in order and accounts kept straight. You took hold of what you had built and gave it your working days. |
+| `units.ENERGY action · decade.grow.late.lived.b` | Back then {el} came to you through projects you could finish yourself, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly. |
 | `units.ENERGY action · decade.grow.late.now` | This decade you fill your days with {el}, an Action your chart wants, in plans for the house and money you send where you choose. You look after what you built earlier and keep it in use. You take on the projects you choose and see each one through. |
-| `units.ENERGY action · decade.grow.lived.a` | You met {el} in these years through a job that paid for effort. You learned to handle money, and it stayed handled. |
-| `units.ENERGY action · decade.grow.lived.b` | {el} gave you a stretch of ventures and practical wins in these years. You took hold of chances others passed over, and several of them paid. |
-| `units.ENERGY action · decade.grow.now` | This decade you live with {el}, the Action your chart thrives on, in work that pays and chances you take hold of. You earn at a steady pace and handle practical life with a surer hand. Each year you reach a little further and look after what you already hold. |
-| `units.ENERGY action · decade.release.coming.a` | {el} pulls you in several directions at once in that decade, with demands from every side. You keep your footing by taking one task, finishing it and only then picking up the next. |
-| `units.ENERGY action · decade.release.coming.b` | Through that decade you live with {el} as more to earn and more to spend, and every gain costs you an afternoon. You take on less and turn down the offers that cost more than they give. |
-| `units.ENERGY action · decade.release.early.a` | In these years {el} pulled you different ways at once, with clubs, plans and errands. With a close friend beside you, you learned to choose one thing and stay with it. |
-| `units.ENERGY action · decade.release.early.b` | You grew up with {el} in these years, in a busy home where the grown-ups worked and counted. You found ease with a cousin or a close friend and grew capable sooner than a child needs to. |
-| `units.ENERGY action · decade.release.late.coming.a` | {el} comes at you in that decade as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want. |
-| `units.ENERGY action · decade.release.late.coming.b` | You keep a busy house with {el} in that decade, with things to fix and move and pay for at once. You do the one that matters most each day and leave the others for another week. |
-| `units.ENERGY action · decade.release.late.lived.a` | Through these years you met {el} as repairs, errands and accounts that kept piling up. You got through it by doing one job each morning and leaving the rest for the next day. |
-| `units.ENERGY action · decade.release.late.lived.b` | {el} reached you in these years through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free. |
+| `units.ENERGY action · decade.grow.lived.a` | You met {el} back then through work that paid for effort. You handled money with care, and it stayed handled. |
+| `units.ENERGY action · decade.grow.lived.b` | {el} gave you a stretch of ventures and practical wins in those years. You took hold of chances others passed over, and several of them paid. |
+| `units.ENERGY action · decade.grow.now` | This decade you live with {el}, the Action your chart thrives on, in practical work and chances you take hold of. You follow up an offer within the week and handle money with a surer hand. Each year you reach a little further and look after what you already hold. |
+| `units.ENERGY action · decade.release.coming.a` | You are pulled in several directions at once by {el}, with demands from every side. You keep your footing by taking one task, finishing it and only then picking up the next. |
+| `units.ENERGY action · decade.release.coming.b` | You have more to earn and more to spend with {el}, and every gain costs you an afternoon. You take on less and turn down the offers that cost more than they give. |
+| `units.ENERGY action · decade.release.early.a` | Back then {el} pulled you different ways at once, with clubs, plans and errands. With a close friend beside you, you learned to choose one thing and stay with it. |
+| `units.ENERGY action · decade.release.early.b` | You grew up with {el} in those years, in a busy home where the grown-ups worked and counted. You found ease with a cousin or a close friend and grew capable sooner than a child needs to. |
+| `units.ENERGY action · decade.release.late.coming.a` | You find {el} in offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want. |
+| `units.ENERGY action · decade.release.late.coming.b` | You meet {el} in the busy running of a house, with things to fix and move and pay for at once. You do the one that matters most each day and leave the others for another week. |
+| `units.ENERGY action · decade.release.late.lived.a` | Through that time you met {el} as repairs, errands and accounts that kept piling up. You got through it by doing one job each morning and leaving the rest for the next day. |
+| `units.ENERGY action · decade.release.late.lived.b` | {el} reached you in those years through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free. |
 | `units.ENERGY action · decade.release.late.now` | This decade {el} weighs on you as an Action that works against your chart, with a house to manage and money the people after you lean on. Each week brings another bill, another repair or another request. You get through with help from someone close and by letting some things wait. |
-| `units.ENERGY action · decade.release.lived.a` | {el} came at you in these years as bills, offers and chances that all wanted a piece of your time. You got through by saying no and by dropping whatever did not matter. |
-| `units.ENERGY action · decade.release.lived.b` | You shouldered {el} in these years as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked. |
+| `units.ENERGY action · decade.release.lived.a` | {el} came at you in those years as bills, offers and chances that all wanted a piece of your time. You got through by saying no and by dropping whatever did not matter. |
+| `units.ENERGY action · decade.release.lived.b` | You shouldered {el} back then as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked. |
 | `units.ENERGY action · decade.release.now` | This decade you live with {el}, an Action that pulls against your chart, with money to manage and a household that leans on it. Each gain asks more work of you than it asks of others. You split the chores with someone close and keep a clear count of what your life costs to run. |
 | `units.ENERGY action · favours.decade.Career.grow` | Two things on the go\|one slow project |
 | `units.ENERGY action · favours.decade.Career.release` | One piece of work finished\|two half started |
@@ -91,35 +91,35 @@
 | `units.ENERGY action · favours.decade.Mind.grow` | A problem you fix by hand\|an idea on paper |
 | `units.ENERGY action · favours.decade.Mind.release` | One decision at a time\|ten open questions |
 | `units.ENERGY action · favours.decade.Social.grow` | Friends who do business\|friends who just chat |
-| `units.ENERGY action · favours.decade.Social.release` | A walk with a friend\|a networking event |
+| `units.ENERGY action · favours.decade.Social.release` | A walk with a friend\|a full diary |
 | `units.ENERGY action · favours.decade.Wealth.grow` | Money from two places\|more from one |
 | `units.ENERGY action · favours.decade.Wealth.release` | Clearing a debt\|signing for a new one |
-| `units.ENERGY action · year.even` | You live this year with {el}, the energy of Action, as an even weight on the practical side of your chart. You earn and spend at your usual rate and notice how much of your week runs without a push. |
-| `units.ENERGY action · year.even.b` | Again this year you live with {el}, the energy of Action, and your practical life keeps level. You earn, fix and arrange at last year's rate and put the spare effort where you choose. |
-| `units.ENERGY action · year.grow` | You spend this year reaching with {el}, the energy of Action, and your chart makes good use of it. You move practical plans at the speed you set and follow each one up before the week is out. |
-| `units.ENERGY action · year.grow.b` | You go into a second year of {el}, the energy of Action, with your reach still holding. You keep last year's plan going and widen it with care, one new piece each season. |
-| `units.ENERGY action · year.heavy` | Month after month this year {el} gives you more Action to chase than your chart wants. You face more tasks than days to give them and keep your week in hand with a short list and a plain no. |
-| `units.ENERGY action · year.heavy.b` | You live another year with {el}, the energy of Action, and your chart pulls against it. You bring last year's list into this one and cross off what does not matter. |
+| `units.ENERGY action · year.even` | All year you live with {el}, the energy of Action, as an even weight in your practical life. You notice how much of your week runs without a push, putting the spare effort where you like. |
+| `units.ENERGY action · year.even.b` | Again this year you hold {el} at the same easy weight in practical things. You fix and arrange at last year's rate, then spend the effort you save where you choose. |
+| `units.ENERGY action · year.grow` | You have {el} to work with all year, the energy of Action and a reach that suits you. You move practical plans at the speed you set, following each one up before the week is out. |
+| `units.ENERGY action · year.grow.b` | Well into a second year of {el}, you find your reach still holding. You keep last year's plan going, widening it with care one new piece each season. |
+| `units.ENERGY action · year.heavy` | Month after month this year you meet {el}, the energy of Action, in more to chase than suits you. You face more tasks than days to give them, then keep your week in hand with a short list and a plain no. |
+| `units.ENERGY action · year.heavy.b` | Still busy with {el} this year, you carry more errands than you would choose. You bring last year's list into this one by crossing off what does not matter. |
 | `units.ENERGY action · year.need` | This whole year you take in {el}, the energy of Action, a reach your chart runs short of. You put your effort into offers and practical plans, and each one asks you to follow it up the same week. |
-| `units.ENERGY action · year.need.b` | You work with {el} for a second year, the energy of Action and a reach your chart wants. You go back to what you opened last year and give each piece the steady hours it asks for. |
+| `units.ENERGY action · year.need.b` | For a second year you work with {el}, a reach you still want more of. You go back to what you opened last year until each piece has the steady hours it asks for. |
 | `units.ENERGY body · chapter.day.grow.coming` | From your mid-thirties you take in {el}, your own energy, and your chart puts the support to use. A partner stands with you as an equal, and the household gives your strength somewhere to gather. You meet the years at home surer of yourself and of what is yours. |
-| `units.ENERGY body · chapter.day.grow.lived` | From your mid-thirties to your late forties you drew on {el}, your own energy, and your chart was the better for it. You stood as an equal at home and said your piece before a household decision was made. You learned to lean on yourself first and on others by choice. |
+| `units.ENERGY body · chapter.day.grow.lived` | From your mid-thirties to your late forties you drew strength from {el}, your own energy, and your chart was the better for it. You stood as an equal at home and said your piece before a household decision was made. You learned to lean on yourself first and on others by choice. |
 | `units.ENERGY body · chapter.day.grow.now` | Since your mid-thirties you have taken in {el}, your own energy, and your chart is glad to have it. You have an equal say in how your home runs, and your strength gathers there. You walk out of your own door each morning surer of where you stand. |
 | `units.ENERGY body · chapter.day.release.coming` | From your mid-thirties you meet {el}, your own energy, in a home life that gets more of it than your chart needs. Two strong wills share one household, and a partner who feels like an equal is also a rival. You get further at home when you let a partner win the small points and say so out loud. |
 | `units.ENERGY body · chapter.day.release.lived` | From your mid-thirties to your late forties you took in {el}, your own energy, and it was more than your chart needed. Home was a place of strong wills and long standoffs, where you rarely backed down first. You got through by learning to let someone else have the last word before a row set hard. |
-| `units.ENERGY body · chapter.day.release.now` | Since your mid-thirties you have lived with {el}, your own energy, though your chart has more of it than it needs. At home you rarely give way first, and small matters grow into standoffs. You cool things down when you ask what the other person wants before you say what you want. |
-| `units.ENERGY body · chapter.hour.grow.coming` | From your late forties you welcome {el}, your own energy, and your chart takes to it gladly. The people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with each year that passes. |
+| `units.ENERGY body · chapter.day.release.now` | Since your mid-thirties you have lived with {el}, your own energy, though your chart has more of it than it needs. At home you rarely give way first, and small matters grow into standoffs. You cool things down when you concede the small point and take an hour on your own. |
+| `units.ENERGY body · chapter.hour.grow.coming` | From your late forties you welcome {el}, your own energy, and your chart takes to it gladly. The people after you stand at your side, and what you have built gives you a firm floor. You trust your own footing more with each year that passes. |
 | `units.ENERGY body · chapter.hour.grow.now` | Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the backing of the people after you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide. |
 | `units.ENERGY body · chapter.hour.release.coming` | From your late forties you meet {el}, your own energy, and it brings more push than your chart needs. You hold tight to what you have built, while the people after you want a hand on it too. Once you give way in the small fights, you keep your strength for the few that count. |
 | `units.ENERGY body · chapter.hour.release.now` | Since your late forties you have lived with {el}, your own energy, while your chart has all the strength it needs. You guard what you built closely, even from the people after you who want a hand in it. Each time you yield a piece of the work to younger hands, you find that a lighter grip holds more. |
 | `units.ENERGY body · chapter.month.grow.coming` | From your late teens you take up {el}, your own energy, and your chart is ready for it. Friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first. |
-| `units.ENERGY body · chapter.month.grow.lived` | From your late teens to your mid-thirties you leaned on {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself. |
-| `units.ENERGY body · chapter.month.grow.now` | Since your late teens you have done well with {el}, your own energy, and so has your chart. Friends and peers stand beside you, and each rival makes you stronger rather than smaller. You stand your ground without first checking who agrees. |
+| `units.ENERGY body · chapter.month.grow.lived` | From your late teens to your mid-thirties you had {el} at your back, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself. |
+| `units.ENERGY body · chapter.month.grow.now` | Since your late teens you have had {el} on your side as your own energy, and your chart welcomes it. Friends and peers stand beside you, and each rival makes you stronger rather than smaller. You stand your ground without first checking who agrees. |
 | `units.ENERGY body · chapter.month.release.coming` | From your late teens you get {el}, your own energy, in a larger measure than your chart needs. Every class and every job turns into a contest, with friends who are also rivals. You win more by choosing your fights and by cheering when a friend takes first place. |
 | `units.ENERGY body · chapter.month.release.lived` | Between your late teens and your mid-thirties you lived with {el}, your own energy, in a chart that needed no more of it. Your friends doubled as rivals while you competed for every piece of work. You grew tougher and choosier about your fights, and learned to share the credit with the person beside you. |
-| `units.ENERGY body · chapter.month.release.now` | Since your late teens you have worked with {el}, your own energy, which gives your chart more drive than it needs. Work asks you to prove yourself, and you push harder than any job needs. You learn where that strength is worth spending each time you let a colleague lead and back them properly. |
+| `units.ENERGY body · chapter.month.release.now` | Since your late teens you have worked with {el}, your own energy, which gives your chart more drive than it needs. Work asks you to prove yourself, and you push harder than any job calls for. You learn where that strength is worth spending each time you let a colleague lead and back them properly. |
 | `units.ENERGY body · chapter.year.grow.lived` | In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You came out of those years steadier on your own feet than you began. |
-| `units.ENERGY body · chapter.year.grow.now` | Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. Children your age pull you into their games, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend. |
+| `units.ENERGY body · chapter.year.grow.now` | Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. People your age pull you into what they are doing, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend. |
 | `units.ENERGY body · chapter.year.release.lived` | Through your school years you had more {el}, your own energy, than your chart needed. You fought for your place among the children around you and rarely gave an inch. With an older relative who listened when you dug in, you learned to stand on your own feet without standing against everyone. |
 | `units.ENERGY body · chapter.year.release.now` | Since your first years {el} has given you more energy of your own than your chart needs. You want to win every game and have the last word at home. You are easier with the children around you after you let another child choose the game. |
 | `units.ENERGY body · chapter_domain.Career.grow` | In Career, you get further with a voice in the meeting than with a place in the queue, finding your footing among people who work at your level. |
@@ -133,31 +133,31 @@
 | `units.ENERGY body · chapter_domain.Love.grow` | In Love, you stand beside a partner rather than behind them, and you grow surer of your own place in the pair. |
 | `units.ENERGY body · chapter_domain.Love.release` | In Love, you meet a partner halfway rather than hold your line, softening once you stop counting who gave way. |
 | `units.ENERGY body · chapter_domain.Mind.grow` | In your thinking, you trust your own read of a situation over a vote of everyone you know, and the decisions you back yourself hold up. |
-| `units.ENERGY body · chapter_domain.Mind.release` | In your thinking, you hear the other side out before defending your first answer, and thinking grows clearer once you allow yourself to be wrong out loud. |
+| `units.ENERGY body · chapter_domain.Mind.release` | In your thinking, you get clearer once you give up a point you were sure of and let yourself be wrong out loud. |
 | `units.ENERGY body · chapter_domain.Social.grow` | With friends, you seek out peers who challenge you more than people who admire you, gaining nerve from every friendly contest. |
 | `units.ENERGY body · chapter_domain.Social.release` | With friends, you gain more from a shared meal than from a friendly contest, since what you give up in winning comes back as company. |
 | `units.ENERGY body · chapter_domain.Wealth.grow` | In Wealth, you trust money you made yourself over money that comes as a gift, because you trace each sum to your own effort. |
 | `units.ENERGY body · chapter_domain.Wealth.release` | In Wealth, you keep more in an account in your own name than in a pot shared with friends, since only you draw on it. |
-| `units.ENERGY body · chapter_manual.grow` | You have more of your own energy to draw on this chapter, which suits your chart. You get the most from it among equals, with people who meet you level and say what they think. |
+| `units.ENERGY body · chapter_manual.grow` | You have more of your own energy to draw on this chapter, which suits your chart. You get the most from it among equals who treat you as one of them and say what they think. |
 | `units.ENERGY body · chapter_manual.release` | You bring more of your own energy to this chapter than your chart needs, and it shows as stubbornness. You settle it when you give way to someone first on a small point. |
-| `units.ENERGY body · decade.grow.coming.a` | Over that decade {el} lends you a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you. |
-| `units.ENERGY body · decade.grow.coming.b` | You meet {el} in that decade through friends and rivals who keep you sharp. You compete in the open and enjoy the contest whichever way it goes. |
-| `units.ENERGY body · decade.grow.early.a` | In these years you met {el}, a strength your chart was glad of, in games and teams at school. You found out early that you held your own among other children. |
+| `units.ENERGY body · decade.grow.coming.a` | You take in {el} and find a sturdier sense of yourself. You stand by your own judgement wherever you are, and approval matters less to you. |
+| `units.ENERGY body · decade.grow.coming.b` | You sharpen up with {el} among friends and rivals who keep you on your toes. You compete in the open and enjoy the contest whichever way it goes. |
+| `units.ENERGY body · decade.grow.early.a` | In those years you met {el}, a strength your chart was glad of, on the playground and in class. You found out early that you kept up without help. |
 | `units.ENERGY body · decade.grow.early.b` | As a child you met {el} through classmates who wanted the same place and the same turn. You learned to stand up for your share and kept the habit. |
-| `units.ENERGY body · decade.grow.late.coming.a` | {el} comes to you in that decade in the form of a firmer will and a say in your own affairs. You stand firm in an argument and choose company that treats you as an equal. |
-| `units.ENERGY body · decade.grow.late.coming.b` | Through that decade you find {el} in old friends and new ones who meet you level. You take your seat where the family decisions get made and say your piece. |
-| `units.ENERGY body · decade.grow.late.lived.a` | In those years you found {el} in your say and your own way of doing things, a strength your chart welcomed. You took back what others used to decide for you. |
+| `units.ENERGY body · decade.grow.late.coming.a` | You gain {el} in a firmer will and a say in your own affairs. You keep your position in an argument and choose company that treats you as an equal. |
+| `units.ENERGY body · decade.grow.late.coming.b` | You find {el} in old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece. |
+| `units.ENERGY body · decade.grow.late.lived.a` | Back then {el} gave you a say and your own way of doing things, a strength your chart welcomed. You took back what others used to decide for you. |
 | `units.ENERGY body · decade.grow.late.lived.b` | You found {el} in that decade among friends your own age who kept pace with you. You held your place at the table among equals and spoke up when it counted. |
 | `units.ENERGY body · decade.grow.late.now` | This decade you live with {el}, your own energy, as a backbone your chart has use for. You keep your own counsel and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close. |
 | `units.ENERGY body · decade.grow.lived.a` | In those years {el} gave you the company of equals, colleagues and friends who kept up with you. You found a firmness in yourself and kept it. |
 | `units.ENERGY body · decade.grow.lived.b` | With {el} came a stretch when you trusted your own judgement first. You struck out on your own terms and held your position against people who doubted you. |
 | `units.ENERGY body · decade.grow.now` | You live this decade with {el}, your own energy, and your chart is glad of it. You stand straighter among peers and hold ground you once gave away. You share the credit with equals and lose nothing by it. |
-| `units.ENERGY body · decade.release.coming.a` | You get more {el} in that decade than your chart needs, a grip that holds harder than the moment asks. You loosen it by letting the other person finish before you decide the matter. |
-| `units.ENERGY body · decade.release.coming.b` | When that decade comes you meet {el} as a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win. |
+| `units.ENERGY body · decade.release.coming.a` | You get more {el} than your chart needs, a grip that holds harder than the moment asks. You loosen it by giving way on the first small point before you decide the matter. |
+| `units.ENERGY body · decade.release.coming.b` | You show {el} in a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win. |
 | `units.ENERGY body · decade.release.early.a` | In these years {el} gave you more force than a child could hold, and every game turned into a contest. You worked off the extra in hours outdoors on your own and learned to win without a fight. |
-| `units.ENERGY body · decade.release.early.b` | {el} gave you a stubborn streak in these years, one that pushed against the grown-ups at home. You found that giving in on a small thing cooled you faster than winning any argument. |
-| `units.ENERGY body · decade.release.late.coming.a` | {el} leaves you with the urge in that decade to carry every load and win every point. You hand the heavier jobs to whoever offers and save your strength for the tasks you choose. |
-| `units.ENERGY body · decade.release.late.coming.b` | {el} arrives in that decade as a stubborn streak you show friends and the people after you. You let more quarrels go once you start asking them how they would do it. |
+| `units.ENERGY body · decade.release.early.b` | {el} gave you a stubborn streak in those years, one that pushed against the grown-ups at home. You found that giving in on a small thing cooled you faster than winning any argument. |
+| `units.ENERGY body · decade.release.late.coming.a` | You get the urge from {el} to carry every load and win every point. You hand the heavier jobs to whoever offers and save your strength for the tasks you choose. |
+| `units.ENERGY body · decade.release.late.coming.b` | You dig in with {el}, a stubborn streak that friends and the people after you notice. You let more quarrels go once you give way on the small things and step back for a day. |
 | `units.ENERGY body · decade.release.late.lived.a` | Those years added {el} to a chart with more strength of its own than it needed, and you lifted every heavy thing yourself. You learned to let someone close take the other end of the load. |
 | `units.ENERGY body · decade.release.late.lived.b` | In that decade you held {el} as a stubborn grip on how things were done at home. Once you slowed down, you let the people after you do things their own way. |
 | `units.ENERGY body · decade.release.late.now` | This decade you keep a firm hand on how home and family should run, a surplus of {el} your chart does better without. The people after you push back, and every small choice turns into a stand. You find more peace on the days you let one of them have the final say on a small matter. |
@@ -180,23 +180,23 @@
 | `units.ENERGY body · favours.decade.Social.release` | Cheering others on\|keeping score |
 | `units.ENERGY body · favours.decade.Wealth.grow` | Paying your own way\|someone else picking up the bill |
 | `units.ENERGY body · favours.decade.Wealth.release` | Separate savings\|a kitty with friends |
-| `units.ENERGY body · year.core_even` | Through the year you hold {el}, the energy of Body, at an even level for your chart. You meet equals as one of them and notice which arguments you no longer need to win. |
-| `units.ENERGY body · year.core_even.b` | You spend a second year running with {el}, the energy of Body, and your strength stays level. You keep last year's measure of nerve and use it where you choose, with no point to prove. |
-| `units.ENERGY body · year.core_over` | Through the year you live with {el}, your own energy, and it is more than your chart needs. You meet each exchange as a contest of wills, then keep it small by letting minor points go and giving others the floor. |
-| `units.ENERGY body · year.core_over.b` | For a second year running you get {el}, the energy of Body, as strength your chart has enough of. You watch rivalries you thought had cooled flare up, then calm them by giving ground first and slowing down beside someone close. |
+| `units.ENERGY body · year.core_even` | Through the year you have {el} as the energy of Body, enough to stand level with anyone. You meet equals on level terms, noticing which arguments you no longer need to win. |
+| `units.ENERGY body · year.core_even.b` | For one more year you stand at an even strength with {el}. You keep last year's measure of nerve and use it where you choose, without a contest. |
+| `units.ENERGY body · year.core_over` | All through the year you live with {el}, your own energy, at a strength beyond what your chart needs. You meet each exchange as a contest of wills, then keep it small by letting minor points go. |
+| `units.ENERGY body · year.core_over.b` | Again this year you carry {el} as extra force your chart could do without. You calm old rivalries when they flare by giving ground first and slowing down beside someone close. |
 | `units.ENERGY body · year.core_under` | Over a whole year you meet {el}, the energy of Body, a strength your chart welcomes. You stand your ground in more conversations and take your place among equals without waiting to be asked. |
-| `units.ENERGY body · year.core_under.b` | For a second year running {el} gives you more of the energy of Body, which your chart wants. You hold your place among equals and speak for yourself where you held back last year. |
+| `units.ENERGY body · year.core_under.b` | Into a second year you keep {el} close, a strength you welcome. You hold your place among equals wherever you go, speaking up for yourself more than last year. |
 | `units.ENERGY expression · chapter.day.grow.coming` | From your mid-thirties you live with {el}, the energy of Expression, and your chart is eager for it. You fill the house with good food and music, beside a partner who enjoys you at your liveliest. You make the household a warm place to come back to. |
 | `units.ENERGY expression · chapter.day.grow.lived` | Between your mid-thirties and your late forties you kept a lively home with {el}, the energy of Expression, and your chart blossomed. You told your stories at a table set for guests and laughed as hard as anyone there. You left those years knowing how to make a house feel like yours. |
 | `units.ENERGY expression · chapter.day.grow.now` | Since your mid-thirties {el}, the energy of Expression, has kept you cooking and laughing at home in a chart that warms to it. You make things there, and they spread through the house. You let yourself enjoy all of it in these years without first earning it. |
-| `units.ENERGY expression · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Expression, an energy your chart does better without. Your tongue runs quick, and a partner hears more of your opinions than they asked for. You bring the warmth back when you ask a question after dinner and listen to the whole answer. |
+| `units.ENERGY expression · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Expression, one your chart does better without. Your tongue runs quick, and a partner hears more of your opinions than they asked for. You bring the warmth back when you ask a question after dinner and listen to the whole answer. |
 | `units.ENERGY expression · chapter.day.release.lived` | From your mid-thirties to your late forties {el} came home with you as the energy of Expression, and your chart worked better without it. You said what you thought at home and spent on whatever pleased you. You wore the urge down by hearing others out first and came away choosing your words with more care. |
-| `units.ENERGY expression · chapter.day.release.now` | Since your mid-thirties you have kept a house full of appetite and opinion with {el}, the energy of Expression, which your chart cannot use in full. Your restlessness sets the tone at home. You settle it by asking about someone else's day first and are learning to wait for the answer. |
+| `units.ENERGY expression · chapter.day.release.now` | Since your mid-thirties you have lived at home with {el}, the energy of Expression, which your chart cannot use in full. You bring appetite and opinion to every corner of the house, and your restlessness sets the tone. You settle it by asking about someone else's day first and are learning to wait for the answer. |
 | `units.ENERGY expression · chapter.hour.grow.coming` | From your late forties {el}, the energy of Expression, gives you the time and skill to make what is in your head. Your chart is ready for all of it, and the people after you learn by watching. You stop saving your ideas for later. |
 | `units.ENERGY expression · chapter.hour.grow.now` | Since your late forties you have spent your days with {el}, the energy of Expression, and your chart sings with it. You teach or perform for the people after you, and they carry your style on. You make things for the pleasure of it, with no point left to prove. |
 | `units.ENERGY expression · chapter.hour.release.coming` | From your late forties you meet {el}, the energy of Expression, as one that works against your chart. You hold opinions on how the people after you live and voice them freely. You ask them a question before you offer a view, and they listen better when you say less. |
 | `units.ENERGY expression · chapter.hour.release.now` | Since your late forties you have spent freely on pleasures with {el}, the energy of Expression, against the lean of your chart. You tell the people after you exactly what you think. You leave a night between a thought and its saying, and your words carry further when there are fewer of them. |
-| `units.ENERGY expression · chapter.month.grow.coming` | From your late teens you draw on {el}, the energy of Expression, for what you make and say. Your chart takes to it, and people want more of what you make. You find your own way of saying things, and people start to quote it back to you. |
+| `units.ENERGY expression · chapter.month.grow.coming` | From your late teens you take up {el}, the energy of Expression, for what you make and say. Your chart takes to it, and people want more of what you make. You find your own way of saying things, and people start to quote it back to you. |
 | `units.ENERGY expression · chapter.month.grow.lived` | From your late teens to your mid-thirties you made things and spoke up with {el}, the energy of Expression, and your chart came alive with it. You found friends who liked your work. You left that chapter with a voice people recognised. |
 | `units.ENERGY expression · chapter.month.grow.now` | Since your late teens {el}, the energy of Expression, has brought listeners to what you make. You find them at work and among friends who ask what comes next, and your chart comes alive with it. You show your work before it is perfect, and it lands anyway. |
 | `units.ENERGY expression · chapter.month.release.coming` | From your late teens {el}, the energy of Expression, pushes you to say and try it all against the grain of your chart. Those in charge do not welcome all of it. You do your best talking after you have let the other person finish, when the first heat has gone. |
@@ -205,7 +205,7 @@
 | `units.ENERGY expression · chapter.year.grow.lived` | Before you turned sixteen you lived with {el}, the energy of Expression, and your chart was glad of the outlet. You drew, sang and told stories, and the grown-ups at home clapped for each one. You left childhood sure that your voice was worth hearing. |
 | `units.ENERGY expression · chapter.year.grow.now` | Since your first years you have sung and drawn with {el}, the energy of Expression. Your chart opens up to it as you tell stories and make up games for anyone who joins in. You speak your mind out loud, and people at home have learned to stop and listen. |
 | `units.ENERGY expression · chapter.year.release.lived` | As a child you met {el}, the energy of Expression, in a chart that pulled against it. You talked back, tested each rule and wanted it all at once. You learned when to speak and when to wait from an older relative who heard you out before answering. |
-| `units.ENERGY expression · chapter.year.release.now` | Since your first years at home you have lived with {el}, the energy of Expression, and it puts the sharp answer in your mouth before you think. You want every treat at once, though your chart pulls the other way. You calm down when someone listens while you talk it all out, and then you listen back. |
+| `units.ENERGY expression · chapter.year.release.now` | Since your first years at home you have lived with {el}, the energy of Expression, and it puts the sharp answer in your mouth before you think. You want the last word and the first turn, though your chart pulls the other way. You calm down when someone listens while you talk it all out, and then you listen back. |
 | `units.ENERGY expression · chapter_domain.Career.grow` | In Career, you get noticed for work with your name on it, more than for work that disappears into the whole. |
 | `units.ENERGY expression · chapter_domain.Career.release` | In Career, you earn more trust when you let a colleague finish and answer in fewer words, and most for the work you hand in quietly. |
 | `units.ENERGY expression · chapter_domain.Family.grow` | At home, you cook and make things together, and a tidy place matters less to you than a house full of what you made. |
@@ -220,33 +220,33 @@
 | `units.ENERGY expression · chapter_domain.Mind.release` | In your thinking, you get further when you try an idea on one listener and take in the reply, giving your best thought the time it needs to ripen. |
 | `units.ENERGY expression · chapter_domain.Social.grow` | With friends, you become the one who gets everyone talking, at a lively table more than on a quiet evening in. |
 | `units.ENERGY expression · chapter_domain.Social.release` | With friends, you do better on a long walk with one person than on a big night with many, and people trust you more when you share less. |
-| `units.ENERGY expression · chapter_domain.Wealth.grow` | In Wealth, you start to be paid for what you enjoy doing, earning from a skill more than by the hour. |
+| `units.ENERGY expression · chapter_domain.Wealth.grow` | In Wealth, you favour earning from a skill you enjoy over earning by the hour, and price your work by what went into it. |
 | `units.ENERGY expression · chapter_domain.Wealth.release` | In Wealth, you keep more by buying once rather than often, letting a treat wait until the end of the month. |
-| `units.ENERGY expression · chapter_manual.grow` | You find Expression easy to reach this chapter, the outlet your chart enjoys. You feed it by finishing what you start and letting other people see it. |
-| `units.ENERGY expression · chapter_manual.release` | You find your tongue and your appetite looser this chapter than your chart can use. You keep your standing when you use fewer words, since each one lands harder. |
-| `units.ENERGY expression · decade.grow.coming.a` | You find an outlet in {el} in that decade, one your chart takes to. You say what you think the moment you think it, and the words come out whole. |
-| `units.ENERGY expression · decade.grow.coming.b` | That decade's {el} finds you with a skill ready to show and people keen to learn it from you. You teach, make or perform for them and get paid in attention as well as thanks. |
-| `units.ENERGY expression · decade.grow.early.a` | In these years you met {el} in games you made up and things you built from scraps. You hit on something you were good at and showed it to anyone who would look. |
+| `units.ENERGY expression · chapter_manual.grow` | You find Expression easy to reach this chapter, the outlet your chart enjoys. You feed it by making something each week and letting other people see it. |
+| `units.ENERGY expression · chapter_manual.release` | You have more Expression this chapter than your chart can use, in a loose tongue and a quick appetite. You keep your standing when you use fewer words, since each one lands harder. |
+| `units.ENERGY expression · decade.grow.coming.a` | You find an outlet in {el}, one your chart takes to. You say what you think the moment you think it, and the words come out whole. |
+| `units.ENERGY expression · decade.grow.coming.b` | You have a skill ready to show with {el}, and people keen to learn it. You teach, make or perform for them and say yes when they ask to see more. |
+| `units.ENERGY expression · decade.grow.early.a` | Back then you met {el} in games you made up and things you built from scraps. You hit on something you were good at and showed it to anyone who would look. |
 | `units.ENERGY expression · decade.grow.early.b` | At school {el} gave you a louder voice, in class and among friends. You kept telling your stories, because someone in your first home enjoyed them. |
-| `units.ENERGY expression · decade.grow.late.coming.a` | Later, in that decade, you meet {el} in the pleasure of showing someone younger how a thing is made. You teach by doing as much as by telling and take your time over each step. |
-| `units.ENERGY expression · decade.grow.late.coming.b` | {el} gives you an appetite in that decade for new tastes, new places and an evening out for no reason. You say yes to the invitation and come home with a story to tell. |
-| `units.ENERGY expression · decade.grow.late.lived.a` | In these years {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away. |
-| `units.ENERGY expression · decade.grow.late.lived.b` | You met {el} in these years at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name. |
-| `units.ENERGY expression · decade.grow.late.now` | This decade you have {el} as time to cook, sew and make, a voice your chart is glad of. You find people who want what you make, and your stories hold the table. You enjoy the work without needing it to be perfect. |
-| `units.ENERGY expression · decade.grow.lived.a` | You lived with {el} in these years through work that let you make things your own way. You found your style, and people began to ask for it. |
-| `units.ENERGY expression · decade.grow.lived.b` | {el} made these years a lighter stretch for you, with good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first. |
+| `units.ENERGY expression · decade.grow.late.coming.a` | You take pleasure in {el} by showing someone younger how a thing is made. You teach by doing as much as by telling and take your time over each step. |
+| `units.ENERGY expression · decade.grow.late.coming.b` | You get an appetite from {el} for new tastes, new places and an evening out for no reason. You go when you are asked and come home with a story to tell. |
+| `units.ENERGY expression · decade.grow.late.lived.a` | Back then {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away. |
+| `units.ENERGY expression · decade.grow.late.lived.b` | You met {el} back then at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name. |
+| `units.ENERGY expression · decade.grow.late.now` | This decade you have {el} as a voice your chart is glad of, with time to cook, sew and make. You find people who want what you make, and your stories hold the table. You enjoy the work without needing it to be perfect. |
+| `units.ENERGY expression · decade.grow.lived.a` | You lived with {el} in those years through work that let you make things your own way. You found your style, and people began to ask for it. |
+| `units.ENERGY expression · decade.grow.lived.b` | {el} made those years a lighter stretch for you, with good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first. |
 | `units.ENERGY expression · decade.grow.now` | This decade you turn ideas into finished things with {el}, the Expression your chart welcomes. Food tastes better to you, and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first. |
-| `units.ENERGY expression · decade.release.coming.a` | {el} gives you a voice in that decade that runs faster than your patience. You keep your standing by hearing the other person out and sending the shorter reply. |
-| `units.ENERGY expression · decade.release.coming.b` | Through that decade {el} shows itself to you as ideas you want to say aloud before they are ready. You try each one on a single listener first and wait for what comes back. |
+| `units.ENERGY expression · decade.release.coming.a` | You speak with {el} in a voice that runs faster than your patience. You keep your standing by hearing the other person out and sending the shorter reply. |
+| `units.ENERGY expression · decade.release.coming.b` | You have ideas from {el} that you want to say aloud before they are ready. You try each one on a single listener first and wait for what comes back. |
 | `units.ENERGY expression · decade.release.early.a` | {el} rushed into your school years as a quick tongue that got you into trouble in class. You learned to ask before you argued, and the trouble grew rarer. |
-| `units.ENERGY expression · decade.release.early.b` | You were a restless child in these years, and {el} made you want to try it all at once. You slowed down beside an older relative who listened to the whole plan and asked which part came first. |
-| `units.ENERGY expression · decade.release.late.coming.a` | You live with {el} in that decade as a restless wish to say what you have kept to yourself. You ask first how the other person is, then choose your moment and say it kindly. |
-| `units.ENERGY expression · decade.release.late.coming.b` | {el} comes to you in that decade through projects and plans that outrun your energy. You talk each one over with a friend before you start, then let half of them go and enjoy the rest for longer. |
-| `units.ENERGY expression · decade.release.late.lived.a` | At the family table in these years you showed {el} as a sharp tongue with an opinion on each topic. You kept your welcome by letting the people after you finish their sentences. |
-| `units.ENERGY expression · decade.release.late.lived.b` | {el} reached you in these years through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure once you showed one to a friend and heard their view. |
+| `units.ENERGY expression · decade.release.early.b` | You were a restless child in those years, and {el} made you want to try it all at once. You slowed down beside an older relative who listened to the whole plan and asked which part came first. |
+| `units.ENERGY expression · decade.release.late.coming.a` | You live with {el} as a restless wish to say what you have kept to yourself. You ask first how the other person is, then choose your moment and say it kindly. |
+| `units.ENERGY expression · decade.release.late.coming.b` | You get more to say and more to make from {el} than your days hold. You check with a friend before you start, then let half of it go and enjoy the rest for longer. |
+| `units.ENERGY expression · decade.release.late.lived.a` | At the family table in those years you showed {el} as a sharp tongue with an opinion on each topic. You kept your welcome by letting the people after you finish their sentences. |
+| `units.ENERGY expression · decade.release.late.lived.b` | {el} reached you in those years through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure once you showed one to a friend and heard their view. |
 | `units.ENERGY expression · decade.release.late.now` | This decade you live with {el}, an Expression that works against your chart, as a busy tongue and an appetite that spends quickly. You give your view on other people's lives before anyone asks. You get your patience back on the days you ask one question and hear the whole answer. |
-| `units.ENERGY expression · decade.release.lived.a` | At work in these years you lived with {el} as a fast answer, and it grated on the people above you. You won respect on the days you heard the whole brief before you answered it. |
-| `units.ENERGY expression · decade.release.lived.b` | You knew {el} in these years as a spell of appetite and easy spending. You listened to friends who kept you honest and held on to the fun without losing your footing. |
+| `units.ENERGY expression · decade.release.lived.a` | At work in those years you lived with {el} as a fast answer, and it grated on the people above you. You won respect on the days you heard the whole brief before you answered it. |
+| `units.ENERGY expression · decade.release.lived.b` | You knew {el} in those years as a spell of appetite and easy spending. You listened to friends who kept you honest and held on to the fun without losing your footing. |
 | `units.ENERGY expression · decade.release.now` | You meet {el} this decade as an Expression your chart does better without, with a sharp voice and little patience for rules you did not write. You say what others only think, and it costs you goodwill. You keep the friendships that matter by saying a thing once and letting it rest. |
 | `units.ENERGY expression · favours.decade.Career.grow` | Showing your work\|keeping it in a drawer |
 | `units.ENERGY expression · favours.decade.Career.release` | Saying it once\|saying it twice |
@@ -255,7 +255,7 @@
 | `units.ENERGY expression · favours.decade.Growth.grow` | A public showing\|private practice |
 | `units.ENERGY expression · favours.decade.Growth.release` | Getting it right\|getting it seen |
 | `units.ENERGY expression · favours.decade.Health.grow` | A dance class\|a gym routine |
-| `units.ENERGY expression · favours.decade.Health.release` | Plain meals\|rich food |
+| `units.ENERGY expression · favours.decade.Health.release` | Meals at the table\|meals on the run |
 | `units.ENERGY expression · favours.decade.Love.grow` | Saying how you feel\|hoping it shows |
 | `units.ENERGY expression · favours.decade.Love.release` | A quiet evening in\|a big night out |
 | `units.ENERGY expression · favours.decade.Mind.grow` | Making something\|studying how it is made |
@@ -264,29 +264,29 @@
 | `units.ENERGY expression · favours.decade.Social.release` | Listening first\|the last word |
 | `units.ENERGY expression · favours.decade.Wealth.grow` | Selling what you make\|a fixed wage |
 | `units.ENERGY expression · favours.decade.Wealth.release` | Waiting a week before buying\|buying on the spot |
-| `units.ENERGY expression · year.even` | You spend this year with {el}, the energy of Expression, and your chart neither needs it nor minds it. You say what you mean at the length you mean it and make things when the mood takes you. |
-| `units.ENERGY expression · year.even.b` | Once more you meet {el} as the energy of Expression, which neither pushes your chart nor holds it back. You speak and spend much as you did last year and notice which pleasures you go back to. |
-| `units.ENERGY expression · year.grow` | {el} gives you a year of Expression, a voice your chart makes good use of. You say and make what you mean and enjoy the making as much as the result. |
-| `units.ENERGY expression · year.grow.b` | You keep making and saying what you like through a second year of {el}, the energy of Expression. You take a skill you kept for pleasure a step further and show the new work to more people than last year. |
-| `units.ENERGY expression · year.heavy` | Season by season this year you live with {el}, the energy of Expression, and your chart does better with less of it. You speak more sharply than you mean and keep your words kind by letting the other person finish first. |
-| `units.ENERGY expression · year.heavy.b` | You live with {el} again this year, the energy of Expression and a voice your chart pulls against. You weigh your words against the goodwill they cost and listen more than you speak. |
-| `units.ENERGY expression · year.need` | From the start of this year you meet {el}, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out and show what you make beyond your own circle. |
-| `units.ENERGY expression · year.need.b` | {el} stays with you into a second year as the energy of Expression, an outlet your chart wants. You reach people who missed last year's work the first time, while your voice grows steadier with use. |
+| `units.ENERGY expression · year.even` | You spend this year with {el}, the energy of Expression, at an easy level that neither pushes nor holds you back. You say what you mean at the length you mean it, making things when the mood takes you. |
+| `units.ENERGY expression · year.even.b` | Once more you meet {el} at an easy pitch this year. You speak and spend much as you did last year, then notice which pleasures you go back to. |
+| `units.ENERGY expression · year.grow` | From the start of this year you have {el}, the energy of Expression, as a voice you enjoy using. You say and make what you mean, enjoying the making as much as the result. |
+| `units.ENERGY expression · year.grow.b` | You keep making and saying what you like through a second year of {el}. You take a skill you kept for pleasure a step further, then show the new work to more people than last year. |
+| `units.ENERGY expression · year.heavy` | Season by season this year you live with {el}, the energy of Expression, and your chart does better with less of it. You hear your words come out sharper than you mean, then wait until the other person has finished. |
+| `units.ENERGY expression · year.heavy.b` | Still living with {el} this year, you find your tongue quicker than you like. You listen more than you speak, weighing each word against the goodwill it costs. |
+| `units.ENERGY expression · year.need` | This year you meet {el}, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out, then show what you make beyond your own circle. |
+| `units.ENERGY expression · year.need.b` | You keep {el} for a second year, an outlet you still want. You take last year's work to people who missed it before you say the next thing aloud. |
 | `units.ENERGY mind · chapter.day.grow.coming` | From your mid-thirties you make your home with {el}, the energy of Mind, and your chart is ready for it. You find a place there to rest and think, with a partner who cares for you as much as you care for them. Whatever the rest of life asks of you, you recover from it at home. |
 | `units.ENERGY mind · chapter.day.grow.lived` | Between your mid-thirties and your late forties you lived with {el}, the energy of Mind, and your chart took in all of it. You made home the quiet place where you read and got your strength back. You left those years able to say what you need without apology. |
 | `units.ENERGY mind · chapter.day.grow.now` | Since your mid-thirties you have come home to {el}, the energy of Mind, and your chart is grateful for it. You read and rest there and take each worry to the people closest to you before it grows. You think things through aloud now, and the answers come quicker. |
-| `units.ENERGY mind · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Mind, one your chart does better without. A careful partner and a quiet household make it easy for you to think things over too long. You keep the days moving when you mend or build one thing in the house before you plan the next. |
+| `units.ENERGY mind · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Mind, one your chart does better without. You and a partner keep a quiet household, and you think things over there too long. You keep the days moving when you mend or build one thing in the house before you plan the next. |
 | `units.ENERGY mind · chapter.day.release.lived` | From your mid-thirties to your late forties you lived with {el}, the energy of Mind, while your chart worked better without it. The household was soft and settled, with every choice thought over twice. You got out of your head through one practical project, a fence put up or a wall painted, and learned that thinking needs a task. |
 | `units.ENERGY mind · chapter.day.release.now` | Since your mid-thirties you have lived at home with {el}, the energy of Mind, which works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day and act on it before supper, a bill paid or a tap fixed, and your judgement comes back with use. |
 | `units.ENERGY mind · chapter.hour.grow.coming` | From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You learn for the pleasure of it, and the people after you come to you for advice. You become the one others think things through with. |
 | `units.ENERGY mind · chapter.hour.grow.now` | Since your late forties you have had {el}, the energy of Mind, and your chart has welcomed it. You read more, rest better and have found a patient voice with the people after you. You give good advice now because you finally take your own. |
-| `units.ENERGY mind · chapter.hour.release.coming` | From your late forties {el} comes into your life as the energy of Mind, and you meet it against the pull of your chart. The people after you fuss over you more than you need, and the slow days pile up. You stay sharp by baking, planting or repairing one thing before noon each day. |
-| `units.ENERGY mind · chapter.hour.release.now` | Since your late forties you have lived with {el}, the energy of Mind, and your chart wants less of it. People look after you and advise you from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs you finish, a hem sewn or a gate rehung. |
-| `units.ENERGY mind · chapter.month.grow.coming` | From your late teens {el}, the energy of Mind, comes to meet you with a chart that opens its doors to it. People who know more than you take an interest, and what you study turns into something you use. You find the people worth learning from, and they find you too. |
+| `units.ENERGY mind · chapter.hour.release.coming` | From your late forties {el} comes into your life as the energy of Mind, and you meet it against the pull of your chart. The people after you offer more help and advice than you need, and plans wait while you think them over. You stay sharp by baking, planting or repairing one thing before noon each day. |
+| `units.ENERGY mind · chapter.hour.release.now` | Since your late forties you have lived with {el}, the energy of Mind, and your chart wants less of it. People advise you from every side, and what you built runs without much from you. You keep your hand in through small jobs you finish, a hem sewn or a gate rehung. |
+| `units.ENERGY mind · chapter.month.grow.coming` | From your late teens you meet {el}, the energy of Mind, and your chart opens its doors to it. People who know more than you take an interest, and what you study turns into something you use. You find the people worth learning from, and they find you too. |
 | `units.ENERGY mind · chapter.month.grow.lived` | From your late teens to your mid-thirties you met {el}, the energy of Mind, and your chart took it in gladly. A teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of that stretch well taught and well backed. |
 | `units.ENERGY mind · chapter.month.grow.now` | Since your late teens you have made good use of {el}, the energy of Mind, and your chart takes in every bit of it. You go to teachers and courses when a question outgrows you, and you stay until you have the answer. You learn in step with what you need, and what you study gets put to use. |
 | `units.ENERGY mind · chapter.month.release.coming` | From your late teens you meet {el}, the energy of Mind, and your chart would rather go without it. There is one more course to finish and one more opinion to ask before you begin. You get going by building and trying things half prepared, a model, a draft or a first sale. |
-| `units.ENERGY mind · chapter.month.release.lived` | From your late teens to your mid-thirties you carried {el}, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. Once a friend asked what you were waiting for, you put what you knew to work on something you could finish in a week. |
+| `units.ENERGY mind · chapter.month.release.lived` | From your late teens to your mid-thirties you carried {el}, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. You got moving on the days you put what you knew to work on something you could finish in a week. |
 | `units.ENERGY mind · chapter.month.release.now` | Since your late teens you have lived beside {el}, the energy of Mind, and your chart leans away from it. You gather qualifications and advice faster than chances to use them. You are learning to act before you feel ready, with one small thing made and shown to someone each week. |
 | `units.ENERGY mind · chapter.year.grow.lived` | Up to fifteen you grew up with {el}, the energy of Mind, and your chart drank it in. There were books and teachers, and an older relative who made time to explain things. You came out of childhood with a habit of asking why that stayed with you. |
 | `units.ENERGY mind · chapter.year.grow.now` | Since your first years {el} has reached you as the energy of Mind, and your chart soaks it up. Someone at home makes time to answer your questions, and books keep you company on slow days. You think things through before you speak, and you notice what others pass over. |
@@ -299,40 +299,40 @@
 | `units.ENERGY mind · chapter_domain.Growth.grow` | In Growth, you move faster by asking for help than by working it out by yourself, since a good teacher saves you years. |
 | `units.ENERGY mind · chapter_domain.Growth.release` | In Growth, you learn more from practice than from theory, and one real attempt at the thing teaches more than a shelf of advice. |
 | `units.ENERGY mind · chapter_domain.Health.grow` | In Health, you gather strength by resting before you are tired rather than pushing through, helped by long sleeps and slow mornings. |
-| `units.ENERGY mind · chapter_domain.Health.release` | In Health, you are brightest on days your body has been busy before noon, since getting up and out does more for you than lying low. |
+| `units.ENERGY mind · chapter_domain.Health.release` | In Health, you are brightest on days your body has been busy early, since getting up and out does more for you than lying low. |
 | `units.ENERGY mind · chapter_domain.Love.grow` | In Love, you let a partner look after you without keeping score, which suits you better than proving you manage by yourself. |
 | `units.ENERGY mind · chapter_domain.Love.release` | In Love, you grow closer to a partner by giving care rather than waiting for it, best of all when you cook or fix something side by side. |
 | `units.ENERGY mind · chapter_domain.Mind.grow` | In your thinking, you take in more through slow reading than quick answers, and what you learn from books and patient people stays with you. |
 | `units.ENERGY mind · chapter_domain.Mind.release` | In your thinking, you see further once you make a decision than while you keep a question open, because the first step shows you the next. |
 | `units.ENERGY mind · chapter_domain.Social.grow` | With friends, you prefer a long talk with someone wise to a noisy night, and the few people you lean on are the ones who see you clearly. |
 | `units.ENERGY mind · chapter_domain.Social.release` | With friends, you do more good by making plans than by mulling them over, as the one who books the table and turns up first. |
-| `units.ENERGY mind · chapter_domain.Wealth.grow` | In Wealth, you build up more by learning slowly than by chasing quick gains, and you learn where your money goes before you move it. |
+| `units.ENERGY mind · chapter_domain.Wealth.grow` | In Wealth, you build up more by learning slowly than by chasing quick gains, and you find out where your money goes before you move it. |
 | `units.ENERGY mind · chapter_domain.Wealth.release` | In Wealth, you do better acting on a plan than perfecting it, because the first small move teaches you more than weeks of reading. |
-| `units.ENERGY mind · chapter_manual.grow` | You have Mind in good supply this chapter, the learning, help and rest your chart thrives on. You get the most from it when you study slowly and stay close to the people who back you. |
+| `units.ENERGY mind · chapter_manual.grow` | You have Mind to draw from this chapter, the learning, help and rest your chart thrives on. You get the most from it when you study slowly and stay close to the people who back you. |
 | `units.ENERGY mind · chapter_manual.release` | You have more Mind around you this chapter than your chart has use for, as thought and shelter. You are lighter on the days you settle one question and make one plain thing. |
-| `units.ENERGY mind · decade.grow.coming.a` | That decade's {el} gives you the chance to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you. |
-| `units.ENERGY mind · decade.grow.coming.b` | {el} arrives in that decade as help you are free to take, from people further along than you. You accept support without keeping score and rest when you are tired. |
-| `units.ENERGY mind · decade.grow.early.a` | In these years you met {el} in grown-ups who had time for you and let you learn at your own speed. You took their help without fuss and kept what they taught you. |
-| `units.ENERGY mind · decade.grow.early.b` | In these years {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you. |
-| `units.ENERGY mind · decade.grow.late.coming.a` | You find {el} in that decade in unhurried time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger. |
+| `units.ENERGY mind · decade.grow.coming.a` | You get the chance with {el} to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you. |
+| `units.ENERGY mind · decade.grow.coming.b` | You take {el} as help offered freely by people further along than you. You accept support without keeping score and rest when you are tired. |
+| `units.ENERGY mind · decade.grow.early.a` | Back then you met {el} in grown-ups who had time for you and let you learn at your own speed. You took their help without fuss and kept what they taught you. |
+| `units.ENERGY mind · decade.grow.early.b` | Back then {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you. |
+| `units.ENERGY mind · decade.grow.late.coming.a` | You find {el} in unhurried time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger. |
 | `units.ENERGY mind · decade.grow.late.coming.b` | In that decade you take in {el} by letting friends and younger relatives look in on you and stay for tea. You accept their care easily and ask them back the same month. |
-| `units.ENERGY mind · decade.grow.late.lived.a` | In these years you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them. |
-| `units.ENERGY mind · decade.grow.late.lived.b` | In these years your days held {el} through people who looked out for you, a friend at the door and help before you asked. You took the care you were given and slept better for it. |
+| `units.ENERGY mind · decade.grow.late.lived.a` | Back then you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them. |
+| `units.ENERGY mind · decade.grow.late.lived.b` | In those years {el} came to you through people who looked out for you, a friend at the door and help before you asked. You took the care you were given and slept better for it. |
 | `units.ENERGY mind · decade.grow.late.now` | This decade you live with {el}, a Mind your chart takes in gladly, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks. |
-| `units.ENERGY mind · decade.grow.lived.a` | {el} came to you in these years through study, a course or a training that fitted. You picked up a way of thinking that you still use. |
-| `units.ENERGY mind · decade.grow.lived.b` | In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and learned that the cost was small. |
+| `units.ENERGY mind · decade.grow.lived.a` | {el} came to you in those years through study, a course or a training that fitted. You picked up a way of thinking that you still use. |
+| `units.ENERGY mind · decade.grow.lived.b` | Back then you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and learned that the cost was small. |
 | `units.ENERGY mind · decade.grow.now` | This decade you have {el} around you, the Mind your chart is glad of, in study and people who look out for you. You take up a course or a good adviser's offer that you had walked past. You learn steadily and rest without apology. |
-| `units.ENERGY mind · decade.release.coming.a` | You hear {el} in that decade as advice you did not ask for, from people who mean well. You trust your own reading of things once you have built or repaired something that day. |
-| `units.ENERGY mind · decade.release.coming.b` | {el} fills your shelves with reading in that decade and leaves you with plans that stall before they start. You get unstuck by making or mending one small thing before you plan another. |
-| `units.ENERGY mind · decade.release.early.a` | In these years {el} gave you more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try things before you felt sure. |
-| `units.ENERGY mind · decade.release.early.b` | In these years you lived with {el} as grown-ups who did the things you could already do yourself. Out of doors, you found out what you could build and climb without help. |
-| `units.ENERGY mind · decade.release.late.coming.a` | You spend long afternoons with {el} in that decade, turning the past over and over. You keep the thinking in its place with one job a day, a loaf baked or a border weeded. |
-| `units.ENERGY mind · decade.release.late.coming.b` | You watch plans for the house and the garden stay on paper in that decade, with {el} behind the delay. You get them moving by doing the first plain step yourself, a post set or a cupboard cleared. |
-| `units.ENERGY mind · decade.release.late.lived.a` | Through these years you worried more with {el} than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you. |
-| `units.ENERGY mind · decade.release.late.lived.b` | {el} showed up in these years as care you did not need, people doing for you what you could still do. You kept cooking and mending for yourself and kindly turned down the help you did not want. |
+| `units.ENERGY mind · decade.release.coming.a` | You hear {el} as advice you did not ask for, from people who mean well. You trust your own reading of things once you have built or repaired something that day. |
+| `units.ENERGY mind · decade.release.coming.b` | You meet {el} as full shelves of reading and plans that stall before they start. You get unstuck by making or mending one small thing before you plan another. |
+| `units.ENERGY mind · decade.release.early.a` | Back then {el} gave you more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try things before you felt sure. |
+| `units.ENERGY mind · decade.release.early.b` | Back then you lived with {el} as grown-ups who did the things you could already do yourself. Out of doors, you found out what you could build and climb without help. |
+| `units.ENERGY mind · decade.release.late.coming.a` | You spend long afternoons with {el}, turning the past over and over. You keep the thinking in its place with one job a day, a loaf baked or a border weeded. |
+| `units.ENERGY mind · decade.release.late.coming.b` | You watch plans for the house and the garden stay on paper, with {el} behind the delay. You get them moving by doing the first plain step yourself, a post set or a cupboard cleared. |
+| `units.ENERGY mind · decade.release.late.lived.a` | Through that time you worried more with {el} than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you. |
+| `units.ENERGY mind · decade.release.late.lived.b` | {el} showed up in those years as care you did not need, people doing for you what you could still do. You kept cooking and mending for yourself and kindly turned down the help you did not want. |
 | `units.ENERGY mind · decade.release.late.now` | This decade {el} comes to you as worry for the people after you and care pressed on you unasked, a Mind that works against your chart. Your days fill with thinking while the doing waits. You find your footing in plain work, a shelf mended or a meal cooked from scratch. |
-| `units.ENERGY mind · decade.release.lived.a` | You lived with {el} in these years as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep. |
-| `units.ENERGY mind · decade.release.lived.b` | {el} gave you a comfortable shelter in these years that made it easy to stay put. You stepped out of it on the days you had something to build or deliver, and found yourself braver than you thought. |
+| `units.ENERGY mind · decade.release.lived.a` | You lived with {el} back then as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep. |
+| `units.ENERGY mind · decade.release.lived.b` | {el} gave you a comfortable shelter in those years that made it easy to stay put. You stepped out of it on the days you had something to build or deliver, and found yourself braver than you thought. |
 | `units.ENERGY mind · decade.release.now` | This decade you meet {el}, a Mind that pulls against your chart, in plans that stay plans and help that comes unasked. You think a step too long before each move. You get the plans going by finishing one plain job a day, a shelf put up or a letter posted. |
 | `units.ENERGY mind · favours.decade.Career.grow` | Being shown the ropes\|a grander title |
 | `units.ENERGY mind · favours.decade.Career.release` | Making a start\|waiting until you are ready |
@@ -350,83 +350,83 @@
 | `units.ENERGY mind · favours.decade.Social.release` | Setting a date to meet\|meaning to get in touch |
 | `units.ENERGY mind · favours.decade.Wealth.grow` | A course that pays off later\|quick cash now |
 | `units.ENERGY mind · favours.decade.Wealth.release` | Moving the money\|reading about where to move it |
-| `units.ENERGY mind · year.even` | Across the year you meet {el} as the energy of Mind, neither a lift nor a load for your chart. You take advice and rest as they come and notice which questions you settle without asking anyone. |
-| `units.ENERGY mind · year.even.b` | You have {el} for a second year running as the energy of Mind, steady support your chart takes in its stride. You keep last year's reading, rest and advisers, and choose one of them to give more time. |
+| `units.ENERGY mind · year.even` | Across the year you meet {el} as the energy of Mind, neither a lift nor a load. You take advice and rest as they come, noticing which questions you settle without asking anyone. |
+| `units.ENERGY mind · year.even.b` | You take {el} in your stride again this year, steady support at an even level. You keep last year's reading, rest and advisers, and give one of them more time. |
 | `units.ENERGY mind · year.grow` | You have a whole year of {el}, the energy of Mind, a shelter your chart welcomes. You slow your thinking to a useful pace and say yes to help when someone offers it. |
-| `units.ENERGY mind · year.grow.b` | For a second year running you lean on {el}, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves. |
+| `units.ENERGY mind · year.grow.b` | For a second year running you take in {el}, and the help holds. You give a question you opened last year the time it deserves, with someone you trust close by. |
 | `units.ENERGY mind · year.heavy` | You spend the year with {el}, the energy of Mind, as thought that works against your chart. You leave your plans on paper until you take up one plain task and see it through, a drawer cleared or a call made. |
-| `units.ENERGY mind · year.heavy.b` | You carry {el} through a second year as the energy of Mind, and its comfort pulls against your chart. You talk last year's lingering doubts through with a friend and then build or plant something to work them off. |
+| `units.ENERGY mind · year.heavy.b` | You carry {el} through a second year, a comfort that slows you more than it helps. You talk last year's lingering doubts through with a friend, then build or plant something to work them off. |
 | `units.ENERGY mind · year.need` | All through this year you live with {el}, the energy of Mind, a support your chart runs short of. You take your questions to people who know the answers and stay until you understand them. |
-| `units.ENERGY mind · year.need.b` | This is the second year running that you draw on {el}, the energy of Mind, which your chart still runs short of. You build on what you started to understand last year and check your thinking with people who know more. |
+| `units.ENERGY mind · year.need.b` | This is the second year running that you turn to {el}, a support you still want. You build on what you started to understand last year by checking your thinking with people who know more. |
 | `units.ENERGY order · chapter.day.grow.coming` | From your mid-thirties you meet {el} at home, the energy of Order, and your chart leans into it. You give the household a firmer shape, with a partner who keeps you to your word and duties that frame the week. You settle into it, and the relief surprises you. |
 | `units.ENERGY order · chapter.day.grow.lived` | From your mid-thirties to your late forties you made your home with {el}, the energy of Order, whose firm hand your chart welcomed. You kept the agreements you made at home and did each task on the day you had named. You came away with a household in good order and a reputation for doing what you said. |
 | `units.ENERGY order · chapter.day.grow.now` | Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart welcomes. You hold a clear place there, with duties that are plainly yours and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it. |
 | `units.ENERGY order · chapter.day.release.coming` | From your mid-thirties you keep a household with {el}, the energy of Order, against the grain of your chart. You face obligation on obligation, a partner's expectations and a calendar that rarely clears. You keep your temper where others lose theirs by leaving one day a week that nobody else fills. |
-| `units.ENERGY order · chapter.day.release.lived` | Between your mid-thirties and your late forties you ran a home with {el}, the energy of Order, though it worked against your chart. You met duties at home, standards set by others and a household that expected you on time. You learned to work at your own speed and to put down duties that belonged to others. |
+| `units.ENERGY order · chapter.day.release.lived` | Between your mid-thirties and your late forties you ran a home with {el}, the energy of Order, though it worked against your chart. You met duties at home, standards set by others and a household that expected you on time. You learned to work at your own speed and to put down the tasks that belonged to someone else. |
 | `units.ENERGY order · chapter.day.release.now` | Since your mid-thirties you have lived at home with {el}, the energy of Order, which works against your chart. You answer to duties at home, to other people's standards and to a household that runs to the clock. You bend more than you would choose, then take back your own pace on the evenings you keep free. |
 | `units.ENERGY order · chapter.hour.grow.coming` | From your late forties you live with {el}, the energy of Order, and your chart still has use for it. What you have built gives you a standing others look to, and the people after you ask how things should be done. You give them rules worth keeping and keep the first one yourself. |
 | `units.ENERGY order · chapter.hour.grow.now` | Since your late forties you have lived by {el}, the energy of Order, and your chart has been glad of it. You hold a settled place as the one whose word decides, whose standards the people after you take up. You give that authority daily attention and carry it lightly. |
 | `units.ENERGY order · chapter.hour.release.coming` | From your late forties duty follows you in the form of {el}, the energy of Order, though your chart would rather do without it. You answer for a name you are expected to uphold and for the people after you. You find time for something of your own, and the weight is lighter on the days you do. |
-| `units.ENERGY order · chapter.hour.release.now` | Since your late forties you have answered to {el}, the energy of Order, and your chart leans the other way. You are the one held responsible for what you built and for how the people after you turn out. You turn down the smaller claims and find a freedom in no longer having the final word. |
+| `units.ENERGY order · chapter.hour.release.now` | Since your late forties you have carried {el}, the energy of Order, and your chart leans the other way. You are the one held responsible for what you built and for how the people after you turn out. You turn down the smaller claims and find a freedom in no longer having the final word. |
 | `units.ENERGY order · chapter.month.grow.coming` | From your late teens you take your shape from {el}, the energy of Order, one your chart wants. You meet clear tasks in study and work, and someone older backs you once you prove reliable. You keep your word, and before long people trust you with more. |
 | `units.ENERGY order · chapter.month.grow.lived` | Between your late teens and your mid-thirties you grew into {el}, the energy of Order, and your chart took to it at once. You found roles that fitted, with standards to meet and someone senior who noticed. You left those years with a name people trusted. |
 | `units.ENERGY order · chapter.month.grow.now` | Since your late teens you have lived with {el}, the energy of Order, and you do your best work inside its clear lines. You take on set tasks at work and in study, and answer to people who hold you to account. You learn a little more of who you are with each role you take on. |
 | `units.ENERGY order · chapter.month.release.coming` | From your late teens you meet {el} as the energy of Order wherever you work or study, and your chart pushes back against it. You work for people who watch closely, with a calendar that seldom clears. You stay yourself on the evenings you spend with an old friend, far from any title. |
-| `units.ENERGY order · chapter.month.release.lived` | From your late teens to your mid-thirties you answered to {el} at work, the energy of Order, and your chart chafed against it. You met tight rules and managers who watched closely, and bending to fit cost you more than you showed. You stayed level with loyal friends beside you and came out able to stand firm under pressure. |
+| `units.ENERGY order · chapter.month.release.lived` | From your late teens to your mid-thirties you answered at work to {el}, the energy of Order, and your chart chafed against it. You met tight rules and managers who watched closely, and bending to fit cost you more than you showed. You stayed level with loyal friends beside you and came out able to stand firm under pressure. |
 | `units.ENERGY order · chapter.month.release.now` | Since your late teens your work and study have put you up against {el}, the energy of Order, in a chart that does better without it. You answer to managers, tutors and deadlines that rarely let up. With friends who knew you before any of it, you keep a part of yourself that no role can claim. |
 | `units.ENERGY order · chapter.year.grow.lived` | You grew up with {el}, the energy of Order, and your chart was the better for it. At home an older relative's word counted and everyone kept the rules, while school gave each day a set shape. You knew where you stood, and that knowing held you upright. |
 | `units.ENERGY order · chapter.year.grow.now` | Since your first years home and school have given you {el}, the energy of Order, which steadies your chart. You keep set hours and have a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to. |
-| `units.ENERGY order · chapter.year.release.lived` | In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict hours and an older relative who expected more than you could give. You had one person there who softened things, and their kindness became a quiet strength of your own. |
+| `units.ENERGY order · chapter.year.release.lived` | In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict hours and an older relative who expected more than you could give. You found your ease in hours that were your own, and keeping them became a quiet strength. |
 | `units.ENERGY order · chapter.year.release.now` | Since your first years {el} has set a high bar for you as the energy of Order, and your chart does better with less. You keep strict hours and chase marks that do not seem high enough. You breathe out on the days a kind friend makes you laugh at all of it. |
 | `units.ENERGY order · chapter_domain.Career.grow` | In Career, you do well in a role with clear duties rather than a free hand, and you earn a name for keeping your promises. |
 | `units.ENERGY order · chapter_domain.Career.release` | In Career, you work best at a pace you set yourself, with fewer people to answer to and without the tasks that belong to someone else. |
-| `units.ENERGY order · chapter_domain.Family.grow` | At home, you favour set routines over loose ones, and what you decide becomes the way the household runs. |
+| `units.ENERGY order · chapter_domain.Family.grow` | At home, you favour set routines over loose ones, and you keep to the ones you agree with the people you live with. |
 | `units.ENERGY order · chapter_domain.Family.release` | At home, you relax in a house that forgives a little mess, letting small things slide instead of keeping every standard. |
 | `units.ENERGY order · chapter_domain.Growth.grow` | In Growth, you rise fastest against a clear standard, when someone you respect tests what you know instead of leaving you to guess at your progress. |
 | `units.ENERGY order · chapter_domain.Growth.release` | In Growth, you learn in your own time instead of chasing approval, and grow most in places where your work goes unmarked. |
 | `units.ENERGY order · chapter_domain.Health.grow` | In Health, you have more energy once your days run to a pattern, with regular meals and set times instead of grazing. |
 | `units.ENERGY order · chapter_domain.Health.release` | In Health, you recover faster by resting instead of testing how much strain you will stand. |
 | `units.ENERGY order · chapter_domain.Love.grow` | In Love, you feel safest when you and a partner make firm plans and agree on how the house runs. |
-| `units.ENERGY order · chapter_domain.Love.release` | In Love, you stay close by saying no out loud and disagreeing in the open, instead of going along in silence. |
+| `units.ENERGY order · chapter_domain.Love.release` | In Love, you stay close by keeping some time that is yours and saying where you stand, instead of going along in silence. |
 | `units.ENERGY order · chapter_domain.Mind.grow` | In your thinking, you get further with a clear method than with loose ideas, given a plain goal and a date to meet it. |
 | `units.ENERGY order · chapter_domain.Mind.release` | In your thinking, you trust your own judgement over other people's expectations, and think most freely on an afternoon that belongs only to you. |
 | `units.ENERGY order · chapter_domain.Social.grow` | With friends, you value people who turn up on time more than people who keep you amused, and groups with a purpose give you standing. |
 | `units.ENERGY order · chapter_domain.Social.release` | With friends, you prefer easy company to clubs with duties, and you recover from a demanding week among people who want no formality from you. |
-| `units.ENERGY order · chapter_domain.Wealth.grow` | In Wealth, you build from sums you count on, money that arrives on a fixed day rather than by a gamble. |
+| `units.ENERGY order · chapter_domain.Wealth.grow` | In Wealth, you build from sums you count on, choosing money that arrives on a fixed day over money that rides on a gamble. |
 | `units.ENERGY order · chapter_domain.Wealth.release` | In Wealth, you breathe easier with fewer loans and contracts in your name and money you control rather than money tied to someone else's terms. |
-| `units.ENERGY order · chapter_manual.grow` | You have Order to work inside this chapter, a frame your chart is glad of. You do your hardest and best work when you take a clear role and hold to firm dates. |
+| `units.ENERGY order · chapter_manual.grow` | You have Order to work inside this chapter, a frame your chart is glad of. You get the most from it when you take one defined role and hold to firm dates. |
 | `units.ENERGY order · chapter_manual.release` | You answer to more Order this chapter than your chart can use, set mostly by others. You hold up best when you slow to your own pace and refuse one claim that is not yours. |
-| `units.ENERGY order · decade.grow.coming.a` | You meet {el} in that decade as pressure you put to use, a hard deadline or a role with stakes. You think more clearly with the clock running. |
-| `units.ENERGY order · decade.grow.coming.b` | When that decade comes {el} gives you a reputation that arrives before you do, with people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience. |
+| `units.ENERGY order · decade.grow.coming.a` | You put {el} to use as pressure, a hard deadline or a role with stakes. You think more clearly with the clock running. |
+| `units.ENERGY order · decade.grow.coming.b` | You earn a name with {el}, one that arrives before you do, among people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience. |
 | `units.ENERGY order · decade.grow.early.a` | At school you met {el} in the rules and a teacher who expected a lot. You rose to it and liked being measured against a clear standard. |
-| `units.ENERGY order · decade.grow.early.b` | In these years {el} reached you through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it. |
-| `units.ENERGY order · decade.grow.late.coming.a` | Over that decade you settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you. |
-| `units.ENERGY order · decade.grow.late.coming.b` | {el} comes to you in that decade through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel. |
-| `units.ENERGY order · decade.grow.late.lived.a` | In these years {el} gave you standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones. |
-| `units.ENERGY order · decade.grow.late.lived.b` | You knew {el} in these years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you. |
+| `units.ENERGY order · decade.grow.early.b` | Back then {el} reached you through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it. |
+| `units.ENERGY order · decade.grow.late.coming.a` | You settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you. |
+| `units.ENERGY order · decade.grow.late.coming.b` | You come by {el} through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel. |
+| `units.ENERGY order · decade.grow.late.lived.a` | Back then {el} gave you standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones. |
+| `units.ENERGY order · decade.grow.late.lived.b` | You knew {el} in those years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you. |
 | `units.ENERGY order · decade.grow.late.now` | This decade you find {el} in your place in the family and among friends, the Order your chart wants. People count on you to keep things fair and on time, which gives your days a frame. You take the duty seriously and find it asks something of you each week. |
-| `units.ENERGY order · decade.grow.lived.a` | You lived with {el} in these years through a role with a title, a place in an organisation that gave your days a shape. You kept your word to the people above you, and they noticed. |
-| `units.ENERGY order · decade.grow.lived.b` | You met {el} in these years in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight. |
+| `units.ENERGY order · decade.grow.lived.a` | You lived with {el} in those years through work with set duties, among people who gave your days a shape. You kept your word to the people above you, and they noticed. |
+| `units.ENERGY order · decade.grow.lived.b` | You met {el} back then in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight. |
 | `units.ENERGY order · decade.grow.now` | Your strength takes a shape this decade as you live with {el}, the Order your chart welcomes. You hold a clear role, and people rely on you to keep it. You take on more than you planned, and the weight steadies you. |
 | `units.ENERGY order · decade.release.coming.a` | In that decade you face {el} in deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and go back to the pressure fresher than those around you. |
-| `units.ENERGY order · decade.release.coming.b` | Your name goes on more things in that decade as {el} turns a brighter spotlight on you, with people watching how you handle them. You get through by saying no to the jobs that belong to other people. |
+| `units.ENERGY order · decade.release.coming.b` | You find your name on more things as {el} turns a brighter spotlight on you. You get through by working to your own clock and keeping a free day each week for yourself. |
 | `units.ENERGY order · decade.release.early.a` | In your school years you lived with {el} as strict rules and grown-ups who were quick to correct you. You kept a corner of calm for yourself, a place nobody else set the rules for. |
-| `units.ENERGY order · decade.release.early.b` | {el} weighed on you at school in these years, through tests and comparisons. You had help from someone at home who let you go slowly, and learned that slow was not the same as wrong. |
-| `units.ENERGY order · decade.release.late.coming.a` | You hold {el} in that decade in the form of a role, keeping everyone else's plans in order. You meet it in your own time and turn down whatever belongs to someone else. |
-| `units.ENERGY order · decade.release.late.coming.b` | {el} hands you a name to live up to in that decade, with eyes on how you carry it. You set it down each evening with someone close who wants you and not your name. |
-| `units.ENERGY order · decade.release.late.lived.a` | {el} came in these years as duties to the people after you and a calendar others filled. You learned to say no without guilt and kept one day a week for yourself. |
-| `units.ENERGY order · decade.release.late.lived.b` | Family and neighbours pressed {el} on you in these years, each of them sure of what you owed. You found rest with a friend who wanted only your company. |
-| `units.ENERGY order · decade.release.late.now` | Duties land on you this decade because others expect you to take them, and they come with {el}, an Order that works against your chart. You fill the family calendar while other people decide how fast it turns. You get by on mornings you keep unbooked and one friend who lets you be idle. |
-| `units.ENERGY order · decade.release.lived.a` | You answered to {el} from above in these years, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself. |
+| `units.ENERGY order · decade.release.early.b` | {el} weighed on you at school in those years, through tests and comparisons. You had help from someone at home who let you go slowly, and learned that slow was not the same as wrong. |
+| `units.ENERGY order · decade.release.late.coming.a` | You shoulder {el} in a role you did not ask for, keeping everyone else's plans in order. You do it in your own time and turn down whatever belongs to someone else. |
+| `units.ENERGY order · decade.release.late.coming.b` | You carry {el} as a name to live up to, with eyes on how you hold it. You set it down each evening with someone close who wants you and not your name. |
+| `units.ENERGY order · decade.release.late.lived.a` | {el} came to you in those years as duties to the people after you and a calendar others filled. You kept one day a week for yourself and stopped apologising for it. |
+| `units.ENERGY order · decade.release.late.lived.b` | Family and neighbours pressed {el} on you in those years, each of them sure of what you owed. You found rest with a friend who wanted only your company. |
+| `units.ENERGY order · decade.release.late.now` | This decade you answer to {el}, an Order that works against your chart, in duties others expect you to take. You fill the family calendar while other people decide how fast it turns. You get by on mornings you keep unbooked and one friend who lets you be idle. |
+| `units.ENERGY order · decade.release.lived.a` | You met {el} from above in those years, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself. |
 | `units.ENERGY order · decade.release.lived.b` | You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and took your own time over each of them. |
-| `units.ENERGY order · decade.release.now` | This decade you live with {el}, an Order your chart does better without, in deadlines and people who judge your work. You answer to pressure from several sides at once. You get through by handing back the tasks that are not yours and keeping your weekends unbooked. |
+| `units.ENERGY order · decade.release.now` | This decade you live with {el}, an Order your chart does better without, in deadlines and people who judge your work. You take pressure from several sides at once. You get through by handing back the tasks that are not yours and keeping your weekends unbooked. |
 | `units.ENERGY order · favours.decade.Career.grow` | Keeping a role\|starting a new one |
 | `units.ENERGY order · favours.decade.Career.release` | Work you set yourself\|orders from above |
 | `units.ENERGY order · favours.decade.Family.grow` | Keeping your word at home\|winning a point |
 | `units.ENERGY order · favours.decade.Family.release` | Letting the dishes wait\|a rota for everything |
 | `units.ENERGY order · favours.decade.Growth.grow` | A standard to meet\|a path of your own |
 | `units.ENERGY order · favours.decade.Growth.release` | Learning for the fun of it\|being marked on it |
-| `units.ENERGY order · favours.decade.Health.grow` | A set training plan\|exercise when you like |
+| `units.ENERGY order · favours.decade.Health.grow` | A set time for exercise\|exercise when you like |
 | `units.ENERGY order · favours.decade.Health.release` | A day with no alarm\|a packed schedule |
 | `units.ENERGY order · favours.decade.Love.grow` | Keeping your word to a partner\|leaving things vague |
 | `units.ENERGY order · favours.decade.Love.release` | Easy evenings\|rules about who does what |
@@ -436,50 +436,50 @@
 | `units.ENERGY order · favours.decade.Social.release` | Friends with no agenda\|people who want something |
 | `units.ENERGY order · favours.decade.Wealth.grow` | Money on the same day each month\|money when it comes |
 | `units.ENERGY order · favours.decade.Wealth.release` | A budget you set\|bills set for you |
-| `units.ENERGY order · year.even` | All year you live with {el}, the energy of Order, neither a prop nor a burden for your chart. You keep your duties at their usual size and notice which of them you would choose again. |
-| `units.ENERGY order · year.even.b` | You keep {el}, the energy of Order, for another year as a steady frame for your chart. You hold last year's roles at the same size, with no new title to chase and none to defend. |
-| `units.ENERGY order · year.grow` | All year you keep to {el}, the energy of Order, a firm frame your chart leans on. You take on a role with clear edges, where others know what to bring you. |
-| `units.ENERGY order · year.grow.b` | You have Order from {el} for one more year, and the frame holds. You let last year's duties settle into habit and give the newer parts of the role your full attention. |
+| `units.ENERGY order · year.even` | You live this year with {el}, the energy of Order, as a frame of ordinary weight. You keep your duties at their usual size, noticing which of them you would choose again. |
+| `units.ENERGY order · year.even.b` | For another year you keep {el} as a steady frame. You hold last year's roles at the same size, with no new title to chase and none to defend. |
+| `units.ENERGY order · year.grow` | Through the year you keep to {el}, the energy of Order, a firm frame that suits you. You work inside clear edges, letting others know what to bring you. |
+| `units.ENERGY order · year.grow.b` | Into one more year with {el}, you find the frame still holding. You let last year's duties settle into habit, then give the newer ones your full attention. |
 | `units.ENERGY order · year.heavy` | All year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then set your own pace for an evening or talk with someone close. |
 | `units.ENERGY order · year.heavy.b` | You carry {el}, the energy of Order, into a second year and the weight does not lift. You meet the same demands again and guard a few unhurried hours each week on purpose. |
-| `units.ENERGY order · year.need` | All year you meet {el}, the energy of Order and a frame your chart runs short of. You give your strength a shape inside clear tasks and fair rules and keep your word in the small things. |
-| `units.ENERGY order · year.need.b` | {el} stays with you for a second year, the energy of Order that your chart wants. You grow used to the role you took on last year and put your name to work done well. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.day` | You draw a partner or the household closer this year, and the life you share at home takes a firmer shape. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.hour` | You draw the people after you closer this year, and give a younger relative or someone you train more of your time. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.month` | You are pulled more strongly toward a workplace or a team this year, and weigh how much of yourself to promise it. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.month.late` | You commit more deeply this year to the work you choose, while the people beside you come to rely on what you give. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.year` | You draw closer this year to an older relative, and give the time you spend together more of your attention. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.year.late` | You find an old tie with the family you came from growing warm this year, and it takes little effort to keep. |
+| `units.ENERGY order · year.need` | All year you meet {el}, the energy of Order and a frame your chart runs short of. You give your strength a shape inside clear tasks and fair rules, keeping your word in the small things. |
+| `units.ENERGY order · year.need.b` | You stay with {el} for a second year, a frame you still want. You hold to the standards you set last year by putting your name to work done well. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.day` | At home this year, you are drawn closer to those you live with and decide what you want your days there to hold. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.hour` | You draw the people after you closer this year by giving a younger relative or someone you train more of your time. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.month` | You weigh how much of yourself to promise a workplace or a team this year, as the pull toward it grows. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.month.late` | Through this year you are pulled deeper into the work you choose and weigh how much to promise the people beside you. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.year` | Pulled closer to an older relative, you give the time you spend together more of your attention this year. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.year.late` | You give a little regular time this year to an old tie with the family you came from, now that it grows warm. |
 | `units.TEMPLATED tpl_almanac · land.year.clash.day` | You face a strong push to change how you live at home this year, and give every choice about it time to settle. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.hour` | You watch someone you look out for pull sharply in a new direction this year, and stay close by asking more and advising less. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.hour` | As you watch someone you look out for pull sharply in a new direction this year, you stay close by asking more and advising less. |
 | `units.TEMPLATED tpl_almanac · land.year.clash.month` | You meet a sharp strain between yourself and your role or team this year, and work out what you have outgrown before you act on it. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.month.late` | You meet a sharp change in your work or the part you play in the world this year, and let a settled place go one step at a time. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.year` | You come up against a sudden shift in an old family arrangement this year, and work through it one conversation after another. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.year.late` | You meet a shift this year in an old tie to the family you grew up in, a new plan or a new place, and give ground slowly. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.day` | You meet more calls on your home this year from friends and family, and decide how wide to open the door. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.hour` | You bring the people after you into one shared project this year, with their effort and yours pulling the same way. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.month` | You find a gathering of people and effort around your work this year, then choose which part of it to lead. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.month.late` | You see friends and younger hands gather this year around work you care about, bringing their effort to what you have built. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.year` | You are drawn into a shared family plan this year among your older relatives, and choose the part you are willing to play in it. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.year.late` | You help shape a plan this year that draws your wider family together, with old ties gathering around it. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.day` | You notice a small resentment growing at home this year, unspoken, and give the place you rest more care. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.hour` | You meet a silence this year from someone you have helped along, harder than an open quarrel, and give it time rather than chasing it. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.month` | You find something at work souring quietly this year, a colleague or an arrangement, and work around it in your own time. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.month.late` | You notice a shared effort you value cooling quietly this year, with no one saying why, and keep doing your own part with care. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.year` | You sense a quiet coolness between you and an older relative this year, and keep each visit short and kind. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.year.late` | You find a warmth cooling this year in the family you were born into, one you had counted on, and reach for it with small gestures. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.day` | You face small irritations at home this year that grind on, and keep your patience by taking time that is yours. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.hour` | You have your standards tested this year by someone you train or a younger relative, and hold them firm one calm talk at a time. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.month` | You come under closer scrutiny at work this year, with every slip noticed and each rule applied strictly, and take it task by task. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.month.late` | You find your work under a closer eye this year from the people who share it, and protect your goodwill by taking your time. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.year` | You come under a closer eye from the older generation this year, with family expectations pressing hard, and keep your patience through time apart. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.year.late` | You come up against an old standard this year, set long ago in your first home, and give it a calm answer. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.day` | You come back to an old question at home this year, a habit or a plan set aside, and give it an evening or two. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.hour` | You pick up something left unfinished with the people after you this year, and go over it a piece at a time. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.month` | You find an old project back on your desk this year, a question you thought was done, and give it the hours it wants. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.month.late` | You see an old piece of unfinished business come round in your work this year, and finish it in short spells that leave your rest alone. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.year` | You go back over something from your first home this year, a grievance or a habit you thought was settled, one memory at a time. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.year.late` | You return this year to a story from your family's past, an old promise or a family habit, and give it a second look. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.month.late` | Pressed this year to change the part you play, you decide step by step which work to keep. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.year` | All this year, you meet strong pressure to change an old family arrangement and talk it through one conversation after another. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.year.late` | You face a pull this year to loosen an old tie to the family you grew up in and give ground slowly. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.day` | Through this year you meet more calls on your home from friends and family and decide how wide to open the door. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.hour` | With the people after you drawing together this year, you choose the part of the shared work you want to carry. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.month` | You find people and effort gathering around your work this year, then choose which part of it to lead. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.month.late` | You see friends and younger hands gather this year around work you care about, then choose how much of it to hand on. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.year` | Among your older relatives this year, you meet a pull to join in with what they are planning and choose the part you will play. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.year.late` | Drawn into your wider family's plans this year, you choose how much of the shaping to take on. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.day` | Inside your home this year, you notice a small resentment growing unspoken and give the place you rest more care. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.hour` | Facing a silence this year from someone you helped along, you give it time rather than chasing it. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.month` | You deal with something souring quietly where you work or study this year by giving it time and not forcing it. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.month.late` | All through this year, you keep doing your own part with care while a shared effort you value cools with no one saying why. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.year` | You sense a quiet coolness between you and an older relative this year, then keep each visit short and kind. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.year.late` | You reach with small gestures toward a warmth you had counted on in the family you were born into, as it cools this year. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.day` | You hold steady this year whenever small irritations at home grind on, taking time that is yours. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.hour` | You find your standards tested this year by someone you train or a younger relative, then hold them with one calm talk after another. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.month` | At work this year, you meet closer scrutiny and answer it task by task, with every slip noticed. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.month.late` | You protect your goodwill this year by taking your time, as those you work beside look more closely at what you do. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.year` | You keep your patience this year by taking time apart, as the older generation watches you more closely and family expectations press hard. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.year.late` | You give a calm answer to an old standard this year, one that was set long ago in your first home. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.day` | Around the house this year, you return to a habit or a plan set aside and give it an evening or two. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.hour` | You pick up something you left unfinished alongside the people after you this year, then go over it piece by piece. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.month` | You give an old project the hours it wants this year, now that a question left half answered is back on your desk. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.month.late` | Once more this year, you take up a piece of unfinished business in your work and give it short spells that leave your rest alone. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.year` | Again this year, you meet an old grievance or habit from your first home and go over it one memory at a time. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.year.late` | You return this year to a story from your family's past, an old promise or a habit, then give it a second look. |
 | `units.TEMPLATED tpl_chapters · ground.drains.grow` | You get a little less of that help than you count on, because the {g} underneath draws some of the {e} off. |
 | `units.TEMPLATED tpl_chapters · ground.drains.grow.lived` | You made do with a smaller share of that help back then, because the {g} underneath drew part of the {e} off. |
 | `units.TEMPLATED tpl_chapters · ground.drains.release` | You notice the strain ease a little as time goes on, since the {g} underneath draws the {e} off. |
@@ -503,52 +503,52 @@
 | `units.ENERGY action · decade.grow.early.now` | This decade {el} gives you Action that suits your chart, in chores, projects and small plans of your own. You put money by for the thing you want and offer to help when something needs doing. You try things out and start the next one as soon as the last is done. |
 | `units.ENERGY action · decade.release.early.now` | This decade {el} fills your week with Action your chart does better without, in clubs, chores and plans that all want you at once. You start more things than a week has afternoons for. You get further when you pick one, finish it and tell the next one to wait. |
 | `units.ENERGY action · decade.grow.teen.a` | In those years you met {el} in weekend work that paid, a team to help run or money you saved yourself. You liked earning your own way and kept at it. |
-| `units.ENERGY action · decade.release.teen.a` | You met {el} in those years as too many clubs, plans and favours pulling at the same week. You got through by dropping one of them and finishing your schoolwork first. |
+| `units.ENERGY action · decade.release.teen.a` | You met {el} in those years as too many invitations, teams and favours pulling at the same week. You got through by dropping one of them and finishing your schoolwork first. |
 | `units.ENERGY body · decade.grow.early.now` | This decade gives you more of {el}, your own energy, which your chart wants. You hold your own in class and on a team and say what you think when friends disagree. You share each win with the others, a fair price for a place among them. |
 | `units.ENERGY body · decade.release.early.now` | This decade {el} hands you more fight than your chart needs, your own energy doubled, and it comes out as a wish to win. You argue the rules of every game and dig in when a grown-up says no. You have an easier week when you let a friend go first and cheer for them. |
 | `units.ENERGY body · decade.grow.teen.a` | Through those years you met {el} in friends and classmates who matched your pace, on a team or across a desk. You learned to hold your ground with people your own age, and the habit stayed. |
 | `units.ENERGY body · decade.release.teen.a` | {el} gave you more fight in those years than your chart needed, and friends turned into rivals over marks and places on a team. You kept your friends by letting one of them win and meaning it. |
 | `units.ENERGY expression · decade.grow.early.now` | This decade {el} gives you Expression your chart enjoys, in drawing, music and games you invent. You show people what you make and tell stories to anyone who will sit still. You try new things for the fun of it and keep the ones you like. |
-| `units.ENERGY expression · decade.release.early.now` | This decade {el} hands you more Expression than your chart wants, a quick tongue and a taste for every treat at once. You answer back in class before you have thought it through. You get on better when you ask a friend what they think and wait for the whole answer. |
-| `units.ENERGY expression · decade.grow.teen.a` | You met {el} in those years in a band, a sketchbook or a group of friends who liked your jokes. You worked out how you liked to say things and tried it out on anyone who would listen. |
+| `units.ENERGY expression · decade.release.early.now` | This decade {el} hands you more Expression than your chart wants, a quick tongue and an urge to have a go at everything. You answer back in class before you have thought it through. You get on better when you ask a friend what they think and wait for the whole answer. |
+| `units.ENERGY expression · decade.grow.teen.a` | You met {el} in those years in a band, a sketchbook or a group of friends who liked your jokes. You worked out how you liked to say things and tried it on a small crowd. |
 | `units.ENERGY expression · decade.release.teen.a` | In those years {el} gave you a sharp answer for every teacher and a wish to try everything at once. You kept out of trouble when you let a friend finish before you spoke. |
-| `units.ENERGY mind · decade.grow.early.now` | This decade {el} gives you Mind your chart soaks up, in books, patient teachers and grown-ups who explain things. You ask why until you understand and read past your bedtime. You take help when it is offered and thank the person who gave it. |
-| `units.ENERGY mind · decade.release.early.now` | This decade {el} wraps you in more Mind than your chart wants, with grown-ups who do things for you and worries that keep you thinking. You plan a thing for days before you try it. You grow braver each time you build, bake or fix something by yourself and show it to someone. |
+| `units.ENERGY mind · decade.grow.early.now` | This decade {el} gives you Mind your chart soaks up, in books, patient teachers and adults who explain things. You ask why until you understand and read on after lights out. You take help when it is offered and thank the person who gave it. |
+| `units.ENERGY mind · decade.release.early.now` | This decade {el} wraps you in more Mind than your chart wants, with grown-ups who do things for you and worries that keep you thinking. You plan a thing for days before you try it. You get going on the afternoons you build, bake or fix something by yourself and show it to someone. |
 | `units.ENERGY mind · decade.grow.teen.a` | Through those years {el} reached you in a teacher who took you seriously and subjects you read beyond the lesson. You asked for help when you were stuck and used it. |
 | `units.ENERGY mind · decade.release.teen.a` | You lived with {el} in those years as long revision, second thoughts and adults who decided for you. You found your nerve when you made something yourself, a meal, a model or a mended bike. |
 | `units.ENERGY order · decade.grow.early.now` | This decade {el} gives you Order that suits your chart, in clear rules at school and grown-ups who mean what they say. You like knowing the rules and do things properly. You take on a task at home or in class and keep at it until it is done. |
 | `units.ENERGY order · decade.release.early.now` | This decade {el} puts more Order on you than your chart wants, in strict marking, full timetables and grown-ups who expect a lot. You try hard to get everything right and worry when you slip. You breathe easier when you slow one piece of work right down and say which tasks are not yours. |
-| `units.ENERGY order · decade.grow.teen.a` | You met {el} in those years in exams, a timetable and a teacher or coach who expected your best. You liked a clear target and worked steadily toward it. |
+| `units.ENERGY order · decade.grow.teen.a` | You met {el} in those years in exams, a timetable and a captain or coach who set the bar. You trained for a date on the calendar and turned up ready. |
 | `units.ENERGY order · decade.release.teen.a` | In these years you answered to {el} through strict marking, exam dates and adults who set your timetable. You got through by keeping a pace of your own outside school hours. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.year.early` | You spend more time beside a grown-up in your family this year, and listen to the stories they tell. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.month.early` | You tie yourself more closely to a class, a team or a group of friends this year, and turn up for them each week. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.day.early` | You grow closer to the people you live with this year, and take a bigger part in how the days at home go. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.year.early` | You meet a sudden change in how the grown-ups in your family arrange things this year, and ask your questions out loud. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.year.early` | You spend more time beside a grown-up in your family this year, listening to the stories they tell. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.month.early` | You grow closer to a class, a team or a group of friends this year by turning up for them each week. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.day.early` | Through this year you take a bigger part in how the days at home go, as the people you live with draw closer. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.year.early` | You ask your questions out loud this year when the grown-ups in your family push to change how things are arranged. |
 | `units.TEMPLATED tpl_almanac · land.year.clash.month.early` | You find school changing sharply this year, in a class or among friends, and take it one week at a time. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.day.early` | You meet a strong push this year to change something in your daily life at home, and give yourself time to get used to it. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.year.early` | You come in for closer watching from older relatives this year, and keep your temper by asking what they want. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.month.early` | You get your work at school checked more strictly this year, with small slips picked up, and take it one piece of homework after another. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.day.early` | You run into small rubs with the people at home this year, the same ones again and again, and cool off before you answer. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.day.early` | You meet a push this year to change your daily life at home and give yourself time to get used to it. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.year.early` | You keep your temper this year by asking what older relatives want when they watch you more closely. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.month.early` | At school this year, you have your work checked more strictly and take it one piece of homework after another. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.day.early` | You run into the same small rubs with your family this year, then cool off before you answer. |
 | `units.TEMPLATED tpl_almanac · land.year.harm.year.early` | You notice an older relative grow a little distant this year, and stay kind on the days you see them. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.month.early` | You notice a friendship or a class at school going sour quietly this year, and spend your breaks where you get a welcome. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.day.early` | You sense a small hurt at home going unspoken this year, and name the trouble before it grows. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.year.early` | You get pulled into a plan your whole family shares this year, and choose a part in it that you want to do. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.month.early` | You find classmates and friends gathering around a shared plan this year, and decide what to bring to it. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.month.early` | You spend your breaks where you get a welcome this year, while a friendship or a class at school sours quietly. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.day.early` | Sensing a small hurt at home going unspoken this year, you tell someone you trust about it. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.year.early` | You get pulled into a plan your whole family shares this year, then choose a part in it you want to do. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.month.early` | You decide what to bring this year as classmates and friends gather around a shared plan. |
 | `units.TEMPLATED tpl_almanac · land.year.frame.day.early` | You see more people coming and going through your home this year, and find where your own corner fits among them. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.year.early` | You go back to an old family habit or an old argument this year, and look at it again with older eyes. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.month.early` | You meet a lesson or a skill you thought you had finished with again this year, and try it more slowly than before. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.year.early` | You go back to an old family habit or argument this year, looking at it again with older eyes. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.month.early` | Back at an old lesson or skill this year, you take it more slowly than before. |
 | `units.TEMPLATED tpl_almanac · land.year.repeat.day.early` | You pick up an old habit of your own again at home this year, then decide whether to keep it. |
 | `units.TEMPLATED tpl_almanac · land.year.frame.day.b` | You find more people looking to your home this year, then keep some evenings for yourself. |
 | `units.TEMPLATED tpl_almanac · land.year.frame.hour.b` | You see the people after you pulling together around one aim this year, and add your effort where they ask for it. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.month.b` | You watch support collect around something you are working on this year, and share the lead with those who offer help. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.month.b` | You share the lead this year with those who offer help, as support collects around something you are working on. |
 | `units.TEMPLATED tpl_almanac · land.year.frame.month.late.b` | You find others rallying to work you care about this year, and pass part of it to those who want to learn. |
 | `units.TEMPLATED tpl_almanac · land.year.frame.year.b` | You find your older relatives rallying around one family matter this year, and say plainly how much of it is yours to do. |
 | `units.TEMPLATED tpl_almanac · land.year.frame.year.late.b` | You are asked into a plan that gathers your wider family this year, and give it the time you choose. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.day.b` | You meet the same small rub at home again and again this year, and let one point go each week. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.day.b` | You let one point go each week as the same small rub at home comes round again and again this year. |
 | `units.TEMPLATED tpl_almanac · land.year.punish.hour.b` | You find someone younger pressing against your standards this year, and explain each one once, calmly. |
 | `units.TEMPLATED tpl_almanac · land.year.punish.month.b` | You have your work measured against a stricter rule this year, and check each piece before it leaves you. |
 | `units.TEMPLATED tpl_almanac · land.year.punish.month.late.b` | You notice the people who share your work looking harder at it this year, and answer each question without hurry. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.year.b` | You meet firm expectations this year from the older generation, and pick the ones you will answer. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.year.b` | You weigh the firm expectations of the older generation and pick the ones you will answer this year. |
 | `units.TEMPLATED tpl_almanac · land.year.punish.year.late.b` | You find an old family rule pressing again this year, and decide calmly how much of it still holds. |
 | `units.TEMPLATED tpl_chapters · ground.feeds.grow.b` | You draw on that help again and it is not used up, since the {e} is fed by the {g} underneath. |
 | `units.TEMPLATED tpl_chapters · ground.feeds.grow.lived.b` | You kept finding that help when you went back for it, since the {g} underneath never stopped feeding the {e}. |
@@ -561,15 +561,63 @@
 | `units.TEMPLATED tpl_chapters · ground.presses.grow.b` | You do part of the work yourself here before that help arrives, because holding down the {g} underneath keeps the {e} occupied. |
 | `units.TEMPLATED tpl_chapters · ground.presses.grow.lived.b` | You topped up that help with work of your own then, since holding down the {g} underneath took some of the {e}. |
 | `units.TEMPLATED tpl_chapters · ground.presses.release.b` | You have less of the strain to answer here, with the {e} kept busy by the {g} underneath that it holds down. |
-| `units.TEMPLATED tpl_chapters · ground.presses.release.lived.b` | You had an easier time of the strain then, as the {e} wore itself out on the {g} underneath it held down. |
+| `units.TEMPLATED tpl_chapters · ground.presses.release.lived.b` | You had an easier time of the strain then, as the {e} wore itself out holding down the {g} underneath. |
 | `units.TEMPLATED tpl_chapters · ground.resists.grow.b` | You push a little for that help here too, since the {e} meets the {g} underneath pushing back. |
 | `units.TEMPLATED tpl_chapters · ground.resists.grow.lived.b` | You pushed for that help then as well, with the {g} underneath set against the {e} and pushing back. |
 | `units.TEMPLATED tpl_chapters · ground.resists.release.b` | You get some relief from the strain here, as the {g} underneath pushes back and takes the edge off the {e}. |
 | `units.TEMPLATED tpl_chapters · ground.resists.release.lived.b` | You were spared part of the strain then, once the {g} underneath pushed back and blunted the {e}. |
 | `units.TEMPLATED tpl_chapters · ground.matches.grow.b` | You have that help undiluted here, since the {g} underneath is the same energy as the {e}. |
 | `units.TEMPLATED tpl_chapters · ground.matches.grow.lived.b` | You had that help in full then, with the {e} and the {g} underneath made of one energy. |
-| `units.TEMPLATED tpl_chapters · ground.matches.release.b` | You meet the strain here with nothing to soften it, as the {e} sits on a matching {g} underneath. |
+| `units.TEMPLATED tpl_chapters · ground.matches.release.b` | You meet the strain here with nothing to soften it, since the {g} underneath pulls the same way as the {e}. |
 | `units.TEMPLATED tpl_chapters · ground.matches.release.lived.b` | You took the strain undivided then, since the {e} was matched all the way down by the {g} underneath. |
+| `units.ENERGY action · year.even.early` | You go through this year with {el}, the energy of Action, at an easy level. You get chores and homework done at your usual speed, noticing how much happens without a push. |
+| `units.ENERGY action · year.even.b.early` | For another year you keep a steady pace with {el} in the busy part of your week. You finish clubs and chores as you did last year, then spend the spare time however you like. |
+| `units.ENERGY action · year.grow.early` | Through the year you get things moving with {el}, the energy of Action, and it suits you. You turn plans with friends into real outings, following them through before starting another. |
+| `units.ENERGY action · year.grow.b.early` | You keep your plans moving for another year with {el}. You add one new club or skill each term while keeping the old ones going. |
+| `units.ENERGY action · year.need.early` | This year you get going with {el}, the energy of Action, a push you could use more of. You start the things you keep talking about, following each one up the same week. |
+| `units.ENERGY action · year.need.b.early` | You stay with {el} for a second year, a push you still want. You return to the projects you began last year, giving each one a regular afternoon. |
+| `units.ENERGY action · year.heavy.early` | Week by week this year you find {el}, the energy of Action, filling your days with more to do than you want. You face more plans than afternoons, then make the week fit by dropping one and finishing another. |
+| `units.ENERGY action · year.heavy.b.early` | You live another busy year with {el}, with clubs and plans all wanting the same afternoons. You keep one free afternoon for doing nothing much by crossing off whatever matters least. |
+| `units.ENERGY body · year.core_even.early` | You spend the year with {el}, the energy of Body, at an even strength. You keep up with friends as an equal, letting the small arguments go unwon. |
+| `units.ENERGY body · year.core_even.b.early` | For another year you hold a level strength with {el}. You stand up for yourself when it counts and let the rest slide without a fuss. |
+| `units.ENERGY body · year.core_over.early` | This year you meet {el}, your own energy, as extra fight your chart does not need. You want to win each game and each argument, then find it goes better when you let someone else choose first. |
+| `units.ENERGY body · year.core_over.b.early` | You start a second year with more fight in you than your chart needs, from {el}. You cool old squabbles with friends by giving way first and taking some time on your own. |
+| `units.ENERGY body · year.core_under.early` | All year you grow stronger with {el}, your own energy, which you welcome. You speak up in class and among friends before anyone has to ask you. |
+| `units.ENERGY body · year.core_under.b.early` | For a second year you stand firmer with {el}. You keep your place in the group, speaking your mind more readily than last year. |
+| `units.ENERGY expression · year.even.early` | Across this year you live with {el}, the energy of Expression, without much push either way. You speak your mind, drawing, writing or building whenever the mood takes you. |
+| `units.ENERGY expression · year.even.b.early` | You keep {el} steady for another year. You talk and make things at last year's pace, noticing which hobbies keep pulling you back. |
+| `units.ENERGY expression · year.grow.early` | This year you find {el}, the energy of Expression, easy to use and fun to share. You draw, write, sing or build and show what you make to friends. |
+| `units.ENERGY expression · year.grow.b.early` | You keep up your drawing, music or making for another year of {el}. You take one skill a step further before you show it to a few more friends this time. |
+| `units.ENERGY expression · year.heavy.early` | All year you live with {el}, the energy of Expression, and speak before you think. You catch yourself answering back before you have thought, then hear your friend out before you reply. |
+| `units.ENERGY expression · year.heavy.b.early` | You go into another year of {el} with words that come out quicker than you mean. You weigh what you say before you send it and hear others out before you talk. |
+| `units.ENERGY expression · year.need.early` | This year you reach for {el}, the energy of Expression, an outlet you could use more of. You share the drawings, songs or stories you kept to yourself and let friends see them. |
+| `units.ENERGY expression · year.need.b.early` | You stay with {el} for another year, a voice you still want to use. You show what you made last year to friends who missed it, then start the next piece. |
+| `units.ENERGY mind · year.even.early` | You go through this year with {el}, the energy of Mind, at an even level. You take help and rest when they come and notice which homework questions you work out alone. |
+| `units.ENERGY mind · year.even.b.early` | For a second year you keep {el} as steady support. You keep last year's books, helpers and habits, giving the best of them extra time. |
+| `units.ENERGY mind · year.grow.early` | All year you soak up {el}, the energy of Mind, from books and people who help. You slow down over hard work and say yes when a teacher or a friend offers to explain. |
+| `units.ENERGY mind · year.grow.b.early` | Into a second year with {el}, you keep the help you found. You give an old question the time it needs, with a trusted friend beside you. |
+| `units.ENERGY mind · year.heavy.early` | This year you meet {el}, the energy of Mind, as worry that slows you down. You think a plan over for days, then start once you make one small part of it. |
+| `units.ENERGY mind · year.heavy.b.early` | You go into another year of {el} with worries going round your head. You talk them over with a friend, then go outside and build or climb something. |
+| `units.ENERGY mind · year.need.early` | This year you look to {el}, the energy of Mind, for help you could use more of. You bring your questions to a teacher or someone at home and keep asking until it makes sense. |
+| `units.ENERGY mind · year.need.b.early` | Again this year you turn to {el} for help you still want. You build on last year's learning by checking your answers with someone who knows more. |
+| `units.ENERGY order · year.even.early` | Across this year you live by {el}, the energy of Order, at its usual weight. You keep up with homework and chores as before, finding out which ones you like doing. |
+| `units.ENERGY order · year.even.b.early` | You keep the same steady rules with {el} for another year. You stick to last year's routines and enjoy not chasing anything new. |
+| `units.ENERGY order · year.grow.early` | This year you work well with {el}, the energy of Order, a frame that suits you. You are happy knowing the rules at school and at home and what is expected of you. |
+| `units.ENERGY order · year.grow.b.early` | You keep good order through a second year of {el}. You let last year's rules become habit, then give your full attention to the new ones. |
+| `units.ENERGY order · year.heavy.early` | This year you work under strict rules and high marks with {el}, the energy of Order. You do your best to get things right, then let go of it with a friend who makes you laugh. |
+| `units.ENERGY order · year.heavy.b.early` | You go into another year of {el} with the same strict rules. You keep one afternoon a week that belongs to you and nobody else. |
+| `units.ENERGY order · year.need.early` | This year you look for {el}, the energy of Order, a shape you could use more of. You give your week a shape with a set time for homework, sticking to what you promise. |
+| `units.ENERGY order · year.need.b.early` | You keep {el} for another year, the shape your days still want. You stay with last year's habits, taking care over your work. |
+| `units.ENERGY action · chapter.day.grow.coming.early` | From your mid-thirties you make a home of your own with {el}, the energy of Action, and your chart likes it. You fill it with projects and practical plans, and the busy days suit you. You treat the house as something to build on, one corner at a time. |
+| `units.ENERGY action · chapter.day.release.coming.early` | From your mid-thirties you keep a full and busy home with {el}, the energy of Action, more than your chart wants. The house keeps asking for one more errand and one more plan. You do fewer of them, share the rest with the people you live with and keep your weekends free. |
+| `units.ENERGY body · chapter.day.grow.coming.early` | From your mid-thirties you build a home of your own with {el}, your own energy, and your chart grows stronger for it. You run things your own way there and say what you want for the place. You meet those years surer of what is yours. |
+| `units.ENERGY body · chapter.day.release.coming.early` | From your mid-thirties you meet {el}, your own energy, as more push at home than your chart needs. You like things done your way at home and dig in over small points. You keep the peace when you let the small points go and take an hour to yourself. |
+| `units.ENERGY expression · chapter.day.grow.coming.early` | From your mid-thirties you fill a home of your own with {el}, the energy of Expression, and your chart warms to it. You cook, make music and have friends round, and the house feels lively. You make it a place people like coming back to. |
+| `units.ENERGY expression · chapter.day.release.coming.early` | From your mid-thirties you live in your own home with {el}, the energy of Expression, a little more of it than your chart wants. You say a lot there, quickly, and the people you live with hear plenty of your opinions. You keep it warm by asking a question and listening to the whole answer. |
+| `units.ENERGY mind · chapter.day.grow.coming.early` | From your mid-thirties you settle into a home of your own with {el}, the energy of Mind, and your chart welcomes it. You find a quiet place there to rest, read and think. You come home from a full day and get your strength back there. |
+| `units.ENERGY mind · chapter.day.release.coming.early` | From your mid-thirties you keep a quiet home with {el}, the energy of Mind, more of it than your chart wants. You turn things over in your head there and take your time before you act. You get things moving by mending one thing first and planning after. |
+| `units.ENERGY order · chapter.day.grow.coming.early` | From your mid-thirties you run a home of your own with {el}, the energy of Order, and your chart likes the shape it gives. You set routines that frame the week and keep the promises you make there. You find the order a relief more than a weight. |
+| `units.ENERGY order · chapter.day.release.coming.early` | From your mid-thirties you run a busy home with {el}, the energy of Order, more of it than your chart wants. The home asks a lot of you, with a full calendar and plenty of rules to keep. You stay calm by keeping a day each week that nobody else plans. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -6475,3 +6523,1118 @@
 | `retired[1179].replaced_by` | Beta 1 content audit, ruling P-4 (LC-R313) |
 | `retired[1179].why` | Beta 1 content audit 2026-11-30: the Life Chapters rewrite batch (owner CS-ALL A, 2026-12-01). "a slower pace" reworded: "pace" stood a third time on three audit pages beside two of the owner's sample lines. Shared with Your Almanac's Year page. |
 | `retired[1179].date` | 2026-12-03 |
+| `retired[1180].key` | TEMPLATED tpl_almanac · land.year.bind.year |
+| `retired[1180].text` | You draw closer this year to an older relative, and give the time you spend together more of your attention. |
+| `retired[1180].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS001) |
+| `retired[1180].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1180].date` | 2026-12-04 |
+| `retired[1181].key` | TEMPLATED tpl_almanac · land.year.bind.month |
+| `retired[1181].text` | You are pulled more strongly toward a workplace or a team this year, and weigh how much of yourself to promise it. |
+| `retired[1181].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS002) |
+| `retired[1181].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1181].date` | 2026-12-04 |
+| `retired[1182].key` | TEMPLATED tpl_almanac · land.year.bind.day |
+| `retired[1182].text` | You draw a partner or the household closer this year, and the life you share at home takes a firmer shape. |
+| `retired[1182].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS003) |
+| `retired[1182].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Ends on the reader's stance, not on how the home turns out. Names no partner, so the line no longer tells a reader of 16 or 82 about one (P-1 reads the home and the people in it). Shared with Your Almanac's Year page. |
+| `retired[1182].date` | 2026-12-04 |
+| `retired[1183].key` | TEMPLATED tpl_almanac · land.year.bind.hour |
+| `retired[1183].text` | You draw the people after you closer this year, and give a younger relative or someone you train more of your time. |
+| `retired[1183].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS004) |
+| `retired[1183].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1183].date` | 2026-12-04 |
+| `retired[1184].key` | TEMPLATED tpl_almanac · land.year.clash.year |
+| `retired[1184].text` | You come up against a sudden shift in an old family arrangement this year, and work through it one conversation after another. |
+| `retired[1184].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS005) |
+| `retired[1184].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Names a pressure, not "a sudden shift" as a dated event. Shared with Your Almanac's Year page. |
+| `retired[1184].date` | 2026-12-04 |
+| `retired[1185].key` | TEMPLATED tpl_almanac · land.year.clash.hour |
+| `retired[1185].text` | You watch someone you look out for pull sharply in a new direction this year, and stay close by asking more and advising less. |
+| `retired[1185].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS006) |
+| `retired[1185].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1185].date` | 2026-12-04 |
+| `retired[1186].key` | TEMPLATED tpl_almanac · land.year.frame.year |
+| `retired[1186].text` | You are drawn into a shared family plan this year among your older relatives, and choose the part you are willing to play in it. |
+| `retired[1186].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS007) |
+| `retired[1186].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No "shared family plan" as an event. Shared with Your Almanac's Year page. |
+| `retired[1186].date` | 2026-12-04 |
+| `retired[1187].key` | TEMPLATED tpl_almanac · land.year.frame.month |
+| `retired[1187].text` | You find a gathering of people and effort around your work this year, then choose which part of it to lead. |
+| `retired[1187].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS008) |
+| `retired[1187].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). TWEAK R4-031 ("a gathering of effort" is not English). Shared with Your Almanac's Year page. |
+| `retired[1187].date` | 2026-12-04 |
+| `retired[1188].key` | TEMPLATED tpl_almanac · land.year.frame.day |
+| `retired[1188].text` | You meet more calls on your home this year from friends and family, and decide how wide to open the door. |
+| `retired[1188].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS009) |
+| `retired[1188].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1188].date` | 2026-12-04 |
+| `retired[1189].key` | TEMPLATED tpl_almanac · land.year.frame.hour |
+| `retired[1189].text` | You bring the people after you into one shared project this year, with their effort and yours pulling the same way. |
+| `retired[1189].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS010) |
+| `retired[1189].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). G4 part 5 (unreached): the live line had no stance clause. Shared with Your Almanac's Year page. |
+| `retired[1189].date` | 2026-12-04 |
+| `retired[1190].key` | TEMPLATED tpl_almanac · land.year.harm.year |
+| `retired[1190].text` | You sense a quiet coolness between you and an older relative this year, and keep each visit short and kind. |
+| `retired[1190].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS011) |
+| `retired[1190].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1190].date` | 2026-12-04 |
+| `retired[1191].key` | TEMPLATED tpl_almanac · land.year.harm.month |
+| `retired[1191].text` | You find something at work souring quietly this year, a colleague or an arrangement, and work around it in your own time. |
+| `retired[1191].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS012) |
+| `retired[1191].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). "Where you work or study" fits a reader of 16 or 17 as well as an adult; no colleague "sours". Shared with Your Almanac's Year page. |
+| `retired[1191].date` | 2026-12-04 |
+| `retired[1192].key` | TEMPLATED tpl_almanac · land.year.harm.day |
+| `retired[1192].text` | You notice a small resentment growing at home this year, unspoken, and give the place you rest more care. |
+| `retired[1192].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS013) |
+| `retired[1192].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1192].date` | 2026-12-04 |
+| `retired[1193].key` | TEMPLATED tpl_almanac · land.year.harm.hour |
+| `retired[1193].text` | You meet a silence this year from someone you have helped along, harder than an open quarrel, and give it time rather than chasing it. |
+| `retired[1193].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS014) |
+| `retired[1193].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1193].date` | 2026-12-04 |
+| `retired[1194].key` | TEMPLATED tpl_almanac · land.year.punish.year |
+| `retired[1194].text` | You come under a closer eye from the older generation this year, with family expectations pressing hard, and keep your patience through time apart. |
+| `retired[1194].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS015) |
+| `retired[1194].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). MINOR R1-021: "come under a closer eye from" is not idiom. Shared with Your Almanac's Year page. |
+| `retired[1194].date` | 2026-12-04 |
+| `retired[1195].key` | TEMPLATED tpl_almanac · land.year.punish.month |
+| `retired[1195].text` | You come under closer scrutiny at work this year, with every slip noticed and each rule applied strictly, and take it task by task. |
+| `retired[1195].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS016) |
+| `retired[1195].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1195].date` | 2026-12-04 |
+| `retired[1196].key` | TEMPLATED tpl_almanac · land.year.punish.day |
+| `retired[1196].text` | You face small irritations at home this year that grind on, and keep your patience by taking time that is yours. |
+| `retired[1196].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS017) |
+| `retired[1196].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1196].date` | 2026-12-04 |
+| `retired[1197].key` | TEMPLATED tpl_almanac · land.year.punish.hour |
+| `retired[1197].text` | You have your standards tested this year by someone you train or a younger relative, and hold them firm one calm talk at a time. |
+| `retired[1197].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS018) |
+| `retired[1197].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1197].date` | 2026-12-04 |
+| `retired[1198].key` | TEMPLATED tpl_almanac · land.year.repeat.year |
+| `retired[1198].text` | You go back over something from your first home this year, a grievance or a habit you thought was settled, one memory at a time. |
+| `retired[1198].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS019) |
+| `retired[1198].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1198].date` | 2026-12-04 |
+| `retired[1199].key` | TEMPLATED tpl_almanac · land.year.repeat.month |
+| `retired[1199].text` | You find an old project back on your desk this year, a question you thought was done, and give it the hours it wants. |
+| `retired[1199].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS020) |
+| `retired[1199].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1199].date` | 2026-12-04 |
+| `retired[1200].key` | TEMPLATED tpl_almanac · land.year.repeat.day |
+| `retired[1200].text` | You come back to an old question at home this year, a habit or a plan set aside, and give it an evening or two. |
+| `retired[1200].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS021) |
+| `retired[1200].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1200].date` | 2026-12-04 |
+| `retired[1201].key` | TEMPLATED tpl_almanac · land.year.repeat.hour |
+| `retired[1201].text` | You pick up something left unfinished with the people after you this year, and go over it a piece at a time. |
+| `retired[1201].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS022) |
+| `retired[1201].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1201].date` | 2026-12-04 |
+| `retired[1202].key` | TEMPLATED tpl_almanac · land.year.bind.year.late |
+| `retired[1202].text` | You find an old tie with the family you came from growing warm this year, and it takes little effort to keep. |
+| `retired[1202].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS023) |
+| `retired[1202].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Ends on the reader's stance, not "it takes little effort to keep". Shared with Your Almanac's Year page. |
+| `retired[1202].date` | 2026-12-04 |
+| `retired[1203].key` | TEMPLATED tpl_almanac · land.year.bind.month.late |
+| `retired[1203].text` | You commit more deeply this year to the work you choose, while the people beside you come to rely on what you give. |
+| `retired[1203].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS024) |
+| `retired[1203].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Not "the people beside you come to rely on what you give". Shared with Your Almanac's Year page. |
+| `retired[1203].date` | 2026-12-04 |
+| `retired[1204].key` | TEMPLATED tpl_almanac · land.year.clash.month.late |
+| `retired[1204].text` | You meet a sharp change in your work or the part you play in the world this year, and let a settled place go one step at a time. |
+| `retired[1204].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS025) |
+| `retired[1204].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A pressure and a stance; the reader is not told they let a place go. Shared with Your Almanac's Year page. |
+| `retired[1204].date` | 2026-12-04 |
+| `retired[1205].key` | TEMPLATED tpl_almanac · land.year.clash.year.late |
+| `retired[1205].text` | You meet a shift this year in an old tie to the family you grew up in, a new plan or a new place, and give ground slowly. |
+| `retired[1205].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS026) |
+| `retired[1205].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No "new plan or new place". Shared with Your Almanac's Year page. |
+| `retired[1205].date` | 2026-12-04 |
+| `retired[1206].key` | TEMPLATED tpl_almanac · land.year.frame.month.late |
+| `retired[1206].text` | You see friends and younger hands gather this year around work you care about, bringing their effort to what you have built. |
+| `retired[1206].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS027) |
+| `retired[1206].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Adds the reader's stance in place of what others do. Shared with Your Almanac's Year page. |
+| `retired[1206].date` | 2026-12-04 |
+| `retired[1207].key` | TEMPLATED tpl_almanac · land.year.frame.year.late |
+| `retired[1207].text` | You help shape a plan this year that draws your wider family together, with old ties gathering around it. |
+| `retired[1207].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS028) |
+| `retired[1207].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1207].date` | 2026-12-04 |
+| `retired[1208].key` | TEMPLATED tpl_almanac · land.year.harm.year.late |
+| `retired[1208].text` | You find a warmth cooling this year in the family you were born into, one you had counted on, and reach for it with small gestures. |
+| `retired[1208].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS029) |
+| `retired[1208].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1208].date` | 2026-12-04 |
+| `retired[1209].key` | TEMPLATED tpl_almanac · land.year.harm.month.late |
+| `retired[1209].text` | You notice a shared effort you value cooling quietly this year, with no one saying why, and keep doing your own part with care. |
+| `retired[1209].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS030) |
+| `retired[1209].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1209].date` | 2026-12-04 |
+| `retired[1210].key` | TEMPLATED tpl_almanac · land.year.punish.month.late |
+| `retired[1210].text` | You find your work under a closer eye this year from the people who share it, and protect your goodwill by taking your time. |
+| `retired[1210].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS031) |
+| `retired[1210].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). MINOR R1-022 (the split idiom). Shared with Your Almanac's Year page. |
+| `retired[1210].date` | 2026-12-04 |
+| `retired[1211].key` | TEMPLATED tpl_almanac · land.year.punish.year.late |
+| `retired[1211].text` | You come up against an old standard this year, set long ago in your first home, and give it a calm answer. |
+| `retired[1211].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS032) |
+| `retired[1211].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1211].date` | 2026-12-04 |
+| `retired[1212].key` | TEMPLATED tpl_almanac · land.year.repeat.month.late |
+| `retired[1212].text` | You see an old piece of unfinished business come round in your work this year, and finish it in short spells that leave your rest alone. |
+| `retired[1212].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS033) |
+| `retired[1212].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1212].date` | 2026-12-04 |
+| `retired[1213].key` | TEMPLATED tpl_almanac · land.year.repeat.year.late |
+| `retired[1213].text` | You return this year to a story from your family's past, an old promise or a family habit, and give it a second look. |
+| `retired[1213].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS034) |
+| `retired[1213].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1213].date` | 2026-12-04 |
+| `retired[1214].key` | TEMPLATED tpl_almanac · land.year.bind.year.early |
+| `retired[1214].text` | You spend more time beside a grown-up in your family this year, and listen to the stories they tell. |
+| `retired[1214].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS035) |
+| `retired[1214].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1214].date` | 2026-12-04 |
+| `retired[1215].key` | TEMPLATED tpl_almanac · land.year.bind.month.early |
+| `retired[1215].text` | You tie yourself more closely to a class, a team or a group of friends this year, and turn up for them each week. |
+| `retired[1215].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS036) |
+| `retired[1215].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1215].date` | 2026-12-04 |
+| `retired[1216].key` | TEMPLATED tpl_almanac · land.year.bind.day.early |
+| `retired[1216].text` | You grow closer to the people you live with this year, and take a bigger part in how the days at home go. |
+| `retired[1216].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS037) |
+| `retired[1216].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1216].date` | 2026-12-04 |
+| `retired[1217].key` | TEMPLATED tpl_almanac · land.year.clash.year.early |
+| `retired[1217].text` | You meet a sudden change in how the grown-ups in your family arrange things this year, and ask your questions out loud. |
+| `retired[1217].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 2 (LC-RS038) |
+| `retired[1217].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). The child twin of clash.year: a push, not "a sudden change" as an event. Shared with Your Almanac's Year page. |
+| `retired[1217].date` | 2026-12-04 |
+| `retired[1218].key` | TEMPLATED tpl_almanac · land.year.clash.day.early |
+| `retired[1218].text` | You meet a strong push this year to change something in your daily life at home, and give yourself time to get used to it. |
+| `retired[1218].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS039) |
+| `retired[1218].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1218].date` | 2026-12-04 |
+| `retired[1219].key` | TEMPLATED tpl_almanac · land.year.punish.year.early |
+| `retired[1219].text` | You come in for closer watching from older relatives this year, and keep your temper by asking what they want. |
+| `retired[1219].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS040) |
+| `retired[1219].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1219].date` | 2026-12-04 |
+| `retired[1220].key` | TEMPLATED tpl_almanac · land.year.punish.month.early |
+| `retired[1220].text` | You get your work at school checked more strictly this year, with small slips picked up, and take it one piece of homework after another. |
+| `retired[1220].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS041) |
+| `retired[1220].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1220].date` | 2026-12-04 |
+| `retired[1221].key` | TEMPLATED tpl_almanac · land.year.punish.day.early |
+| `retired[1221].text` | You run into small rubs with the people at home this year, the same ones again and again, and cool off before you answer. |
+| `retired[1221].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS042) |
+| `retired[1221].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1221].date` | 2026-12-04 |
+| `retired[1222].key` | TEMPLATED tpl_almanac · land.year.harm.month.early |
+| `retired[1222].text` | You notice a friendship or a class at school going sour quietly this year, and spend your breaks where you get a welcome. |
+| `retired[1222].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS043) |
+| `retired[1222].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1222].date` | 2026-12-04 |
+| `retired[1223].key` | TEMPLATED tpl_almanac · land.year.harm.day.early |
+| `retired[1223].text` | You sense a small hurt at home going unspoken this year, and name the trouble before it grows. |
+| `retired[1223].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS044) |
+| `retired[1223].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). MINOR R3-032: the repair of a household hurt is not put on a child. Shared with Your Almanac's Year page. |
+| `retired[1223].date` | 2026-12-04 |
+| `retired[1224].key` | TEMPLATED tpl_almanac · land.year.frame.year.early |
+| `retired[1224].text` | You get pulled into a plan your whole family shares this year, and choose a part in it that you want to do. |
+| `retired[1224].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS045) |
+| `retired[1224].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1224].date` | 2026-12-04 |
+| `retired[1225].key` | TEMPLATED tpl_almanac · land.year.frame.month.early |
+| `retired[1225].text` | You find classmates and friends gathering around a shared plan this year, and decide what to bring to it. |
+| `retired[1225].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS046) |
+| `retired[1225].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1225].date` | 2026-12-04 |
+| `retired[1226].key` | TEMPLATED tpl_almanac · land.year.repeat.year.early |
+| `retired[1226].text` | You go back to an old family habit or an old argument this year, and look at it again with older eyes. |
+| `retired[1226].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS047) |
+| `retired[1226].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1226].date` | 2026-12-04 |
+| `retired[1227].key` | TEMPLATED tpl_almanac · land.year.repeat.month.early |
+| `retired[1227].text` | You meet a lesson or a skill you thought you had finished with again this year, and try it more slowly than before. |
+| `retired[1227].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS048) |
+| `retired[1227].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1227].date` | 2026-12-04 |
+| `retired[1228].key` | TEMPLATED tpl_almanac · land.year.frame.month.b |
+| `retired[1228].text` | You watch support collect around something you are working on this year, and share the lead with those who offer help. |
+| `retired[1228].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS049) |
+| `retired[1228].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1228].date` | 2026-12-04 |
+| `retired[1229].key` | TEMPLATED tpl_almanac · land.year.punish.day.b |
+| `retired[1229].text` | You meet the same small rub at home again and again this year, and let one point go each week. |
+| `retired[1229].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS050) |
+| `retired[1229].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). "this year" at the close. Shared with Your Almanac's Year page. |
+| `retired[1229].date` | 2026-12-04 |
+| `retired[1230].key` | TEMPLATED tpl_almanac · land.year.punish.year.b |
+| `retired[1230].text` | You meet firm expectations this year from the older generation, and pick the ones you will answer. |
+| `retired[1230].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS051) |
+| `retired[1230].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). "this year" at the close. Shared with Your Almanac's Year page. |
+| `retired[1230].date` | 2026-12-04 |
+| `retired[1231].key` | ENERGY action · year.even |
+| `retired[1231].text` | You live this year with {el}, the energy of Action, as an even weight on the practical side of your chart. You earn and spend at your usual rate and notice how much of your week runs without a push. |
+| `retired[1231].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS052) |
+| `retired[1231].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1231].date` | 2026-12-04 |
+| `retired[1232].key` | ENERGY action · year.even.b |
+| `retired[1232].text` | Again this year you live with {el}, the energy of Action, and your practical life keeps level. You earn, fix and arrange at last year's rate and put the spare effort where you choose. |
+| `retired[1232].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS053) |
+| `retired[1232].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1232].date` | 2026-12-04 |
+| `retired[1233].key` | ENERGY action · year.grow |
+| `retired[1233].text` | You spend this year reaching with {el}, the energy of Action, and your chart makes good use of it. You move practical plans at the speed you set and follow each one up before the week is out. |
+| `retired[1233].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS054) |
+| `retired[1233].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Nobody "reaches with" an element; no "makes good use of" shared with Expression. Shared with Your Almanac's Year page. |
+| `retired[1233].date` | 2026-12-04 |
+| `retired[1234].key` | ENERGY action · year.grow.b |
+| `retired[1234].text` | You go into a second year of {el}, the energy of Action, with your reach still holding. You keep last year's plan going and widen it with care, one new piece each season. |
+| `retired[1234].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS055) |
+| `retired[1234].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1234].date` | 2026-12-04 |
+| `retired[1235].key` | ENERGY action · year.need.b |
+| `retired[1235].text` | You work with {el} for a second year, the energy of Action and a reach your chart wants. You go back to what you opened last year and give each piece the steady hours it asks for. |
+| `retired[1235].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS056) |
+| `retired[1235].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). The lack phrase stays on the first year only (R2-030). Shared with Your Almanac's Year page. |
+| `retired[1235].date` | 2026-12-04 |
+| `retired[1236].key` | ENERGY action · year.heavy |
+| `retired[1236].text` | Month after month this year {el} gives you more Action to chase than your chart wants. You face more tasks than days to give them and keep your week in hand with a short list and a plain no. |
+| `retired[1236].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS057) |
+| `retired[1236].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1236].date` | 2026-12-04 |
+| `retired[1237].key` | ENERGY action · year.heavy.b |
+| `retired[1237].text` | You live another year with {el}, the energy of Action, and your chart pulls against it. You bring last year's list into this one and cross off what does not matter. |
+| `retired[1237].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS058) |
+| `retired[1237].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1237].date` | 2026-12-04 |
+| `retired[1238].key` | ENERGY body · year.core_even |
+| `retired[1238].text` | Through the year you hold {el}, the energy of Body, at an even level for your chart. You meet equals as one of them and notice which arguments you no longer need to win. |
+| `retired[1238].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS059) |
+| `retired[1238].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). G2 weakest line: the first sentence no longer reports a reading of the chart. Shared with Your Almanac's Year page. |
+| `retired[1238].date` | 2026-12-04 |
+| `retired[1239].key` | ENERGY body · year.core_even.b |
+| `retired[1239].text` | You spend a second year running with {el}, the energy of Body, and your strength stays level. You keep last year's measure of nerve and use it where you choose, with no point to prove. |
+| `retired[1239].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS060) |
+| `retired[1239].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1239].date` | 2026-12-04 |
+| `retired[1240].key` | ENERGY body · year.core_over |
+| `retired[1240].text` | Through the year you live with {el}, your own energy, and it is more than your chart needs. You meet each exchange as a contest of wills, then keep it small by letting minor points go and giving others the floor. |
+| `retired[1240].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS061) |
+| `retired[1240].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Keeps the one plain Body amount phrase (LC-5). Shared with Your Almanac's Year page. |
+| `retired[1240].date` | 2026-12-04 |
+| `retired[1241].key` | ENERGY body · year.core_over.b |
+| `retired[1241].text` | For a second year running you get {el}, the energy of Body, as strength your chart has enough of. You watch rivalries you thought had cooled flare up, then calm them by giving ground first and slowing down beside someone close. |
+| `retired[1241].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS062) |
+| `retired[1241].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1241].date` | 2026-12-04 |
+| `retired[1242].key` | ENERGY body · year.core_under.b |
+| `retired[1242].text` | For a second year running {el} gives you more of the energy of Body, which your chart wants. You hold your place among equals and speak for yourself where you held back last year. |
+| `retired[1242].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 9 (LC-RS063) |
+| `retired[1242].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No longer says the reader held back last year, against the line for the year before (R3-007); no "For a second year running" beside Mind's. Shared with Your Almanac's Year page. |
+| `retired[1242].date` | 2026-12-04 |
+| `retired[1243].key` | ENERGY expression · year.even |
+| `retired[1243].text` | You spend this year with {el}, the energy of Expression, and your chart neither needs it nor minds it. You say what you mean at the length you mean it and make things when the mood takes you. |
+| `retired[1243].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS064) |
+| `retired[1243].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1243].date` | 2026-12-04 |
+| `retired[1244].key` | ENERGY expression · year.even.b |
+| `retired[1244].text` | Once more you meet {el} as the energy of Expression, which neither pushes your chart nor holds it back. You speak and spend much as you did last year and notice which pleasures you go back to. |
+| `retired[1244].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS065) |
+| `retired[1244].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1244].date` | 2026-12-04 |
+| `retired[1245].key` | ENERGY expression · year.grow |
+| `retired[1245].text` | {el} gives you a year of Expression, a voice your chart makes good use of. You say and make what you mean and enjoy the making as much as the result. |
+| `retired[1245].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS066) |
+| `retired[1245].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). The reader is the subject (was "{el} gives you"); no "makes good use of" shared with Action. Shared with Your Almanac's Year page. |
+| `retired[1245].date` | 2026-12-04 |
+| `retired[1246].key` | ENERGY expression · year.grow.b |
+| `retired[1246].text` | You keep making and saying what you like through a second year of {el}, the energy of Expression. You take a skill you kept for pleasure a step further and show the new work to more people than last year. |
+| `retired[1246].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS067) |
+| `retired[1246].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1246].date` | 2026-12-04 |
+| `retired[1247].key` | ENERGY expression · year.heavy |
+| `retired[1247].text` | Season by season this year you live with {el}, the energy of Expression, and your chart does better with less of it. You speak more sharply than you mean and keep your words kind by letting the other person finish first. |
+| `retired[1247].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS068) |
+| `retired[1247].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). The second sentence no longer states two facts that contradict each other. Shared with Your Almanac's Year page. |
+| `retired[1247].date` | 2026-12-04 |
+| `retired[1248].key` | ENERGY expression · year.heavy.b |
+| `retired[1248].text` | You live with {el} again this year, the energy of Expression and a voice your chart pulls against. You weigh your words against the goodwill they cost and listen more than you speak. |
+| `retired[1248].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS069) |
+| `retired[1248].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1248].date` | 2026-12-04 |
+| `retired[1249].key` | ENERGY expression · year.need |
+| `retired[1249].text` | From the start of this year you meet {el}, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out and show what you make beyond your own circle. |
+| `retired[1249].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS070) |
+| `retired[1249].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1249].date` | 2026-12-04 |
+| `retired[1250].key` | ENERGY expression · year.need.b |
+| `retired[1250].text` | {el} stays with you into a second year as the energy of Expression, an outlet your chart wants. You reach people who missed last year's work the first time, while your voice grows steadier with use. |
+| `retired[1250].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS071) |
+| `retired[1250].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Stops before the return (R1-013, R4-015). Shared with Your Almanac's Year page. |
+| `retired[1250].date` | 2026-12-04 |
+| `retired[1251].key` | ENERGY mind · year.even |
+| `retired[1251].text` | Across the year you meet {el} as the energy of Mind, neither a lift nor a load for your chart. You take advice and rest as they come and notice which questions you settle without asking anyone. |
+| `retired[1251].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS072) |
+| `retired[1251].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1251].date` | 2026-12-04 |
+| `retired[1252].key` | ENERGY mind · year.even.b |
+| `retired[1252].text` | You have {el} for a second year running as the energy of Mind, steady support your chart takes in its stride. You keep last year's reading, rest and advisers, and choose one of them to give more time. |
+| `retired[1252].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS073) |
+| `retired[1252].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1252].date` | 2026-12-04 |
+| `retired[1253].key` | ENERGY mind · year.grow.b |
+| `retired[1253].text` | For a second year running you lean on {el}, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves. |
+| `retired[1253].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6, rule 8 (LC-RS074) |
+| `retired[1253].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No element after "on" (was "lean on {el}"). Shared with Your Almanac's Year page. |
+| `retired[1253].date` | 2026-12-04 |
+| `retired[1254].key` | ENERGY mind · year.heavy.b |
+| `retired[1254].text` | You carry {el} through a second year as the energy of Mind, and its comfort pulls against your chart. You talk last year's lingering doubts through with a friend and then build or plant something to work them off. |
+| `retired[1254].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS075) |
+| `retired[1254].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1254].date` | 2026-12-04 |
+| `retired[1255].key` | ENERGY mind · year.need.b |
+| `retired[1255].text` | This is the second year running that you draw on {el}, the energy of Mind, which your chart still runs short of. You build on what you started to understand last year and check your thinking with people who know more. |
+| `retired[1255].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6, rule 8 (LC-RS076) |
+| `retired[1255].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No element after "on" (was "draw on {el}"); no second "runs short of" (R2-030, R3-027). Shared with Your Almanac's Year page. |
+| `retired[1255].date` | 2026-12-04 |
+| `retired[1256].key` | ENERGY order · year.even |
+| `retired[1256].text` | All year you live with {el}, the energy of Order, neither a prop nor a burden for your chart. You keep your duties at their usual size and notice which of them you would choose again. |
+| `retired[1256].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS077) |
+| `retired[1256].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1256].date` | 2026-12-04 |
+| `retired[1257].key` | ENERGY order · year.even.b |
+| `retired[1257].text` | You keep {el}, the energy of Order, for another year as a steady frame for your chart. You hold last year's roles at the same size, with no new title to chase and none to defend. |
+| `retired[1257].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS078) |
+| `retired[1257].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1257].date` | 2026-12-04 |
+| `retired[1258].key` | ENERGY order · year.grow |
+| `retired[1258].text` | All year you keep to {el}, the energy of Order, a firm frame your chart leans on. You take on a role with clear edges, where others know what to bring you. |
+| `retired[1258].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS079) |
+| `retired[1258].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No role taken as an event (R3-015). Shared with Your Almanac's Year page. |
+| `retired[1258].date` | 2026-12-04 |
+| `retired[1259].key` | ENERGY order · year.grow.b |
+| `retired[1259].text` | You have Order from {el} for one more year, and the frame holds. You let last year's duties settle into habit and give the newer parts of the role your full attention. |
+| `retired[1259].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS080) |
+| `retired[1259].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1259].date` | 2026-12-04 |
+| `retired[1260].key` | ENERGY order · year.need |
+| `retired[1260].text` | All year you meet {el}, the energy of Order and a frame your chart runs short of. You give your strength a shape inside clear tasks and fair rules and keep your word in the small things. |
+| `retired[1260].replaced_by` | Beta 1 content audit, re-score corrective, rule 1 (LC-RS081) |
+| `retired[1260].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Shared with Your Almanac's Year page. |
+| `retired[1260].date` | 2026-12-04 |
+| `retired[1261].key` | ENERGY order · year.need.b |
+| `retired[1261].text` | {el} stays with you for a second year, the energy of Order that your chart wants. You grow used to the role you took on last year and put your name to work done well. |
+| `retired[1261].replaced_by` | Beta 1 content audit, re-score corrective, rule 1, rule 6 (LC-RS082) |
+| `retired[1261].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No role "you took on last year", which the chart cannot know (and is wrong at 71 or 82). Shared with Your Almanac's Year page. |
+| `retired[1261].date` | 2026-12-04 |
+| `retired[1262].key` | ENERGY action · decade.grow.coming.a |
+| `retired[1262].text` | You meet {el} in that decade through practical work that asks for steady care, a trade, a household or savings you tend. You give it that care week by week and keep your own accounts. |
+| `retired[1262].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS083) |
+| `retired[1262].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1262].date` | 2026-12-04 |
+| `retired[1263].key` | ENERGY action · decade.grow.coming.b |
+| `retired[1263].text` | {el} reaches you in that decade through chances that open sideways, a neighbour's idea or a skill someone asks you for. You follow up the ones that suit you and look in places you had passed over. |
+| `retired[1263].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS084) |
+| `retired[1263].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1263].date` | 2026-12-04 |
+| `retired[1264].key` | ENERGY action · decade.grow.late.coming.a |
+| `retired[1264].text` | Over that decade you find {el} in the upkeep of what you have built, a house, a plot or a set of accounts. You spend with a clear head and choose where to be generous. |
+| `retired[1264].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS085) |
+| `retired[1264].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1264].date` | 2026-12-04 |
+| `retired[1265].key` | ENERGY action · decade.grow.late.coming.b |
+| `retired[1265].text` | You find {el} in that decade in practical chances, a plan with friends or a use for something you own. You say yes to the ones you have the time and strength to finish. |
+| `retired[1265].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS086) |
+| `retired[1265].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1265].date` | 2026-12-04 |
+| `retired[1266].key` | ENERGY action · decade.release.coming.a |
+| `retired[1266].text` | {el} pulls you in several directions at once in that decade, with demands from every side. You keep your footing by taking one task, finishing it and only then picking up the next. |
+| `retired[1266].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS087) |
+| `retired[1266].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1266].date` | 2026-12-04 |
+| `retired[1267].key` | ENERGY action · decade.release.coming.b |
+| `retired[1267].text` | Through that decade you live with {el} as more to earn and more to spend, and every gain costs you an afternoon. You take on less and turn down the offers that cost more than they give. |
+| `retired[1267].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS088) |
+| `retired[1267].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1267].date` | 2026-12-04 |
+| `retired[1268].key` | ENERGY action · decade.release.late.coming.a |
+| `retired[1268].text` | {el} comes at you in that decade as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want. |
+| `retired[1268].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS089) |
+| `retired[1268].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1268].date` | 2026-12-04 |
+| `retired[1269].key` | ENERGY action · decade.release.late.coming.b |
+| `retired[1269].text` | You keep a busy house with {el} in that decade, with things to fix and move and pay for at once. You do the one that matters most each day and leave the others for another week. |
+| `retired[1269].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS090) |
+| `retired[1269].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No longer reads as if the element were a housemate (R1-030). |
+| `retired[1269].date` | 2026-12-04 |
+| `retired[1270].key` | ENERGY body · decade.grow.coming.a |
+| `retired[1270].text` | Over that decade {el} lends you a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you. |
+| `retired[1270].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS091) |
+| `retired[1270].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No "at work": the decade can start at 14 (R3-018). |
+| `retired[1270].date` | 2026-12-04 |
+| `retired[1271].key` | ENERGY body · decade.grow.coming.b |
+| `retired[1271].text` | You meet {el} in that decade through friends and rivals who keep you sharp. You compete in the open and enjoy the contest whichever way it goes. |
+| `retired[1271].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS092) |
+| `retired[1271].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1271].date` | 2026-12-04 |
+| `retired[1272].key` | ENERGY body · decade.grow.late.coming.a |
+| `retired[1272].text` | {el} comes to you in that decade in the form of a firmer will and a say in your own affairs. You stand firm in an argument and choose company that treats you as an equal. |
+| `retired[1272].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS093) |
+| `retired[1272].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1272].date` | 2026-12-04 |
+| `retired[1273].key` | ENERGY body · decade.grow.late.coming.b |
+| `retired[1273].text` | Through that decade you find {el} in old friends and new ones who meet you level. You take your seat where the family decisions get made and say your piece. |
+| `retired[1273].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS094) |
+| `retired[1273].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1273].date` | 2026-12-04 |
+| `retired[1274].key` | ENERGY body · decade.release.coming.a |
+| `retired[1274].text` | You get more {el} in that decade than your chart needs, a grip that holds harder than the moment asks. You loosen it by letting the other person finish before you decide the matter. |
+| `retired[1274].replaced_by` | Beta 1 content audit, re-score corrective, rule 3, rule 7 (LC-RS095) |
+| `retired[1274].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Body carries by yielding, not by Expression's listening. |
+| `retired[1274].date` | 2026-12-04 |
+| `retired[1275].key` | ENERGY body · decade.release.coming.b |
+| `retired[1275].text` | When that decade comes you meet {el} as a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win. |
+| `retired[1275].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS096) |
+| `retired[1275].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1275].date` | 2026-12-04 |
+| `retired[1276].key` | ENERGY body · decade.release.late.coming.a |
+| `retired[1276].text` | {el} leaves you with the urge in that decade to carry every load and win every point. You hand the heavier jobs to whoever offers and save your strength for the tasks you choose. |
+| `retired[1276].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS097) |
+| `retired[1276].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1276].date` | 2026-12-04 |
+| `retired[1277].key` | ENERGY body · decade.release.late.coming.b |
+| `retired[1277].text` | {el} arrives in that decade as a stubborn streak you show friends and the people after you. You let more quarrels go once you start asking them how they would do it. |
+| `retired[1277].replaced_by` | Beta 1 content audit, re-score corrective, rule 3, rule 7 (LC-RS098) |
+| `retired[1277].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Body carries by yielding and time apart, not by asking how others would do it. |
+| `retired[1277].date` | 2026-12-04 |
+| `retired[1278].key` | ENERGY expression · decade.grow.coming.a |
+| `retired[1278].text` | You find an outlet in {el} in that decade, one your chart takes to. You say what you think the moment you think it, and the words come out whole. |
+| `retired[1278].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS099) |
+| `retired[1278].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1278].date` | 2026-12-04 |
+| `retired[1279].key` | ENERGY expression · decade.grow.coming.b |
+| `retired[1279].text` | That decade's {el} finds you with a skill ready to show and people keen to learn it from you. You teach, make or perform for them and get paid in attention as well as thanks. |
+| `retired[1279].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS100) |
+| `retired[1279].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Stops before the return ("paid in attention"). |
+| `retired[1279].date` | 2026-12-04 |
+| `retired[1280].key` | ENERGY expression · decade.grow.late.coming.a |
+| `retired[1280].text` | Later, in that decade, you meet {el} in the pleasure of showing someone younger how a thing is made. You teach by doing as much as by telling and take your time over each step. |
+| `retired[1280].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS101) |
+| `retired[1280].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1280].date` | 2026-12-04 |
+| `retired[1281].key` | ENERGY expression · decade.grow.late.coming.b |
+| `retired[1281].text` | {el} gives you an appetite in that decade for new tastes, new places and an evening out for no reason. You say yes to the invitation and come home with a story to tell. |
+| `retired[1281].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS102) |
+| `retired[1281].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1281].date` | 2026-12-04 |
+| `retired[1282].key` | ENERGY expression · decade.release.coming.a |
+| `retired[1282].text` | {el} gives you a voice in that decade that runs faster than your patience. You keep your standing by hearing the other person out and sending the shorter reply. |
+| `retired[1282].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS103) |
+| `retired[1282].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1282].date` | 2026-12-04 |
+| `retired[1283].key` | ENERGY expression · decade.release.coming.b |
+| `retired[1283].text` | Through that decade {el} shows itself to you as ideas you want to say aloud before they are ready. You try each one on a single listener first and wait for what comes back. |
+| `retired[1283].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS104) |
+| `retired[1283].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1283].date` | 2026-12-04 |
+| `retired[1284].key` | ENERGY expression · decade.release.late.coming.a |
+| `retired[1284].text` | You live with {el} in that decade as a restless wish to say what you have kept to yourself. You ask first how the other person is, then choose your moment and say it kindly. |
+| `retired[1284].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS105) |
+| `retired[1284].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1284].date` | 2026-12-04 |
+| `retired[1285].key` | ENERGY expression · decade.release.late.coming.b |
+| `retired[1285].text` | {el} comes to you in that decade through projects and plans that outrun your energy. You talk each one over with a friend before you start, then let half of them go and enjoy the rest for longer. |
+| `retired[1285].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS106) |
+| `retired[1285].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Expression's carry is listening; projects and plans were Action's ground. |
+| `retired[1285].date` | 2026-12-04 |
+| `retired[1286].key` | ENERGY mind · decade.grow.coming.a |
+| `retired[1286].text` | That decade's {el} gives you the chance to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you. |
+| `retired[1286].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS107) |
+| `retired[1286].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1286].date` | 2026-12-04 |
+| `retired[1287].key` | ENERGY mind · decade.grow.coming.b |
+| `retired[1287].text` | {el} arrives in that decade as help you are free to take, from people further along than you. You accept support without keeping score and rest when you are tired. |
+| `retired[1287].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS108) |
+| `retired[1287].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1287].date` | 2026-12-04 |
+| `retired[1288].key` | ENERGY mind · decade.grow.late.coming.a |
+| `retired[1288].text` | You find {el} in that decade in unhurried time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger. |
+| `retired[1288].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS109) |
+| `retired[1288].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1288].date` | 2026-12-04 |
+| `retired[1289].key` | ENERGY mind · decade.release.coming.a |
+| `retired[1289].text` | You hear {el} in that decade as advice you did not ask for, from people who mean well. You trust your own reading of things once you have built or repaired something that day. |
+| `retired[1289].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS110) |
+| `retired[1289].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1289].date` | 2026-12-04 |
+| `retired[1290].key` | ENERGY mind · decade.release.coming.b |
+| `retired[1290].text` | {el} fills your shelves with reading in that decade and leaves you with plans that stall before they start. You get unstuck by making or mending one small thing before you plan another. |
+| `retired[1290].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS111) |
+| `retired[1290].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1290].date` | 2026-12-04 |
+| `retired[1291].key` | ENERGY mind · decade.release.late.coming.a |
+| `retired[1291].text` | You spend long afternoons with {el} in that decade, turning the past over and over. You keep the thinking in its place with one job a day, a loaf baked or a border weeded. |
+| `retired[1291].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS112) |
+| `retired[1291].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1291].date` | 2026-12-04 |
+| `retired[1292].key` | ENERGY mind · decade.release.late.coming.b |
+| `retired[1292].text` | You watch plans for the house and the garden stay on paper in that decade, with {el} behind the delay. You get them moving by doing the first plain step yourself, a post set or a cupboard cleared. |
+| `retired[1292].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS113) |
+| `retired[1292].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1292].date` | 2026-12-04 |
+| `retired[1293].key` | ENERGY order · decade.grow.coming.a |
+| `retired[1293].text` | You meet {el} in that decade as pressure you put to use, a hard deadline or a role with stakes. You think more clearly with the clock running. |
+| `retired[1293].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS114) |
+| `retired[1293].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1293].date` | 2026-12-04 |
+| `retired[1294].key` | ENERGY order · decade.grow.coming.b |
+| `retired[1294].text` | When that decade comes {el} gives you a reputation that arrives before you do, with people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience. |
+| `retired[1294].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS115) |
+| `retired[1294].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1294].date` | 2026-12-04 |
+| `retired[1295].key` | ENERGY order · decade.grow.late.coming.a |
+| `retired[1295].text` | Over that decade you settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you. |
+| `retired[1295].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS116) |
+| `retired[1295].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1295].date` | 2026-12-04 |
+| `retired[1296].key` | ENERGY order · decade.grow.late.coming.b |
+| `retired[1296].text` | {el} comes to you in that decade through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel. |
+| `retired[1296].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS117) |
+| `retired[1296].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1296].date` | 2026-12-04 |
+| `retired[1297].key` | ENERGY order · decade.release.coming.b |
+| `retired[1297].text` | Your name goes on more things in that decade as {el} turns a brighter spotlight on you, with people watching how you handle them. You get through by saying no to the jobs that belong to other people. |
+| `retired[1297].replaced_by` | Beta 1 content audit, re-score corrective, rule 3, rule 7 (LC-RS118) |
+| `retired[1297].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Order carries by the reader's own pace and time, not Action's "saying no". |
+| `retired[1297].date` | 2026-12-04 |
+| `retired[1298].key` | ENERGY order · decade.release.late.coming.a |
+| `retired[1298].text` | You hold {el} in that decade in the form of a role, keeping everyone else's plans in order. You meet it in your own time and turn down whatever belongs to someone else. |
+| `retired[1298].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS119) |
+| `retired[1298].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1298].date` | 2026-12-04 |
+| `retired[1299].key` | ENERGY order · decade.release.late.coming.b |
+| `retired[1299].text` | {el} hands you a name to live up to in that decade, with eyes on how you carry it. You set it down each evening with someone close who wants you and not your name. |
+| `retired[1299].replaced_by` | Beta 1 content audit, re-score corrective, rule 3 (LC-RS120) |
+| `retired[1299].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1299].date` | 2026-12-04 |
+| `retired[1300].key` | ENERGY action · chapter.day.release.coming |
+| `retired[1300].text` | From your mid-thirties you meet {el} at home as the energy of Action, which your chart does better without. The household asks you for steady effort, with bills to meet and plans to fund beside your own. You take on fewer of the jobs, share the rest with someone close and get your weekends back. |
+| `retired[1300].replaced_by` | Beta 1 content audit, re-score corrective, rule 6 (LC-RS121) |
+| `retired[1300].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Drops "which your chart does better without", the third use of that frame on L104 (age 12); a reader under 16 reads the new child line in any case (rule 4c). |
+| `retired[1300].date` | 2026-12-04 |
+| `retired[1301].key` | ENERGY body · chapter.day.release.now |
+| `retired[1301].text` | Since your mid-thirties you have lived with {el}, your own energy, though your chart has more of it than it needs. At home you rarely give way first, and small matters grow into standoffs. You cool things down when you ask what the other person wants before you say what you want. |
+| `retired[1301].replaced_by` | Beta 1 content audit, re-score corrective, rule 7 (LC-RS122) |
+| `retired[1301].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Body carries by yielding and time apart, not Expression's listening. |
+| `retired[1301].date` | 2026-12-04 |
+| `retired[1302].key` | ENERGY body · chapter_domain.Mind.release |
+| `retired[1302].text` | In your thinking, you hear the other side out before defending your first answer, and thinking grows clearer once you allow yourself to be wrong out loud. |
+| `retired[1302].replaced_by` | Beta 1 content audit, re-score corrective, rule 7 (LC-RS123) |
+| `retired[1302].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Body's yielding in place of Expression's hearing the other side out. |
+| `retired[1302].date` | 2026-12-04 |
+| `retired[1303].key` | ENERGY order · chapter_domain.Love.release |
+| `retired[1303].text` | In Love, you stay close by saying no out loud and disagreeing in the open, instead of going along in silence. |
+| `retired[1303].replaced_by` | Beta 1 content audit, re-score corrective, rule 7 (LC-RS124) |
+| `retired[1303].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Order's own time in place of Action's "saying no". |
+| `retired[1303].date` | 2026-12-04 |
+| `retired[1304].key` | ENERGY order · decade.release.late.lived.a |
+| `retired[1304].text` | {el} came in these years as duties to the people after you and a calendar others filled. You learned to say no without guilt and kept one day a week for yourself. |
+| `retired[1304].replaced_by` | Beta 1 content audit, re-score corrective, rule 7 (LC-RS125) |
+| `retired[1304].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Order's own time in place of Action's "say no"; "those years" (R4-017). |
+| `retired[1304].date` | 2026-12-04 |
+| `retired[1305].key` | ENERGY body · chapter.day.grow.lived |
+| `retired[1305].text` | From your mid-thirties to your late forties you drew on {el}, your own energy, and your chart was the better for it. You stood as an equal at home and said your piece before a household decision was made. You learned to lean on yourself first and on others by choice. |
+| `retired[1305].replaced_by` | Beta 1 content audit, re-score corrective, rule 8 (LC-RS126) |
+| `retired[1305].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Owner sample (P-1): only "drew on {el}" changes, as rule 8 requires. |
+| `retired[1305].date` | 2026-12-04 |
+| `retired[1306].key` | ENERGY body · chapter.month.grow.lived |
+| `retired[1306].text` | From your late teens to your mid-thirties you leaned on {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself. |
+| `retired[1306].replaced_by` | Beta 1 content audit, re-score corrective, rule 8 (LC-RS127) |
+| `retired[1306].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1306].date` | 2026-12-04 |
+| `retired[1307].key` | ENERGY expression · chapter.month.grow.coming |
+| `retired[1307].text` | From your late teens you draw on {el}, the energy of Expression, for what you make and say. Your chart takes to it, and people want more of what you make. You find your own way of saying things, and people start to quote it back to you. |
+| `retired[1307].replaced_by` | Beta 1 content audit, re-score corrective, rule 8 (LC-RS128) |
+| `retired[1307].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Not filed; "draw on {el}" would fail the gate once the "draw on" exception is dropped. |
+| `retired[1307].date` | 2026-12-04 |
+| `retired[1308].key` | TEMPLATED tpl_chapters · ground.presses.release.lived.b |
+| `retired[1308].text` | You had an easier time of the strain then, as the {e} wore itself out on the {g} underneath it held down. |
+| `retired[1308].replaced_by` | Beta 1 content audit, re-score corrective, rule 8 (LC-RS129) |
+| `retired[1308].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Advisor-layer line. No element after "on"; the locked relation word stays whole. |
+| `retired[1308].date` | 2026-12-04 |
+| `retired[1309].key` | TEMPLATED tpl_chapters · ground.matches.release.b |
+| `retired[1309].text` | You meet the strain here with nothing to soften it, as the {e} sits on a matching {g} underneath. |
+| `retired[1309].replaced_by` | Beta 1 content audit, re-score corrective, rule 8 (LC-RS130) |
+| `retired[1309].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Advisor-layer line. Not filed: "sits on a matching {g}" puts an element after "on". |
+| `retired[1309].date` | 2026-12-04 |
+| `retired[1310].key` | ENERGY expression · chapter_manual.release |
+| `retired[1310].text` | You find your tongue and your appetite looser this chapter than your chart can use. You keep your standing when you use fewer words, since each one lands harder. |
+| `retired[1310].replaced_by` | Beta 1 content audit, re-score corrective, rule 9 (LC-RS131) |
+| `retired[1310].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). The Working with it line names its energy. |
+| `retired[1310].date` | 2026-12-04 |
+| `retired[1311].key` | ENERGY expression · chapter_manual.grow |
+| `retired[1311].text` | You find Expression easy to reach this chapter, the outlet your chart enjoys. You feed it by finishing what you start and letting other people see it. |
+| `retired[1311].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS132) |
+| `retired[1311].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). "Finishing what you start" is Action's act. |
+| `retired[1311].date` | 2026-12-04 |
+| `retired[1312].key` | ENERGY order · chapter_manual.grow |
+| `retired[1312].text` | You have Order to work inside this chapter, a frame your chart is glad of. You do your hardest and best work when you take a clear role and hold to firm dates. |
+| `retired[1312].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS133) |
+| `retired[1312].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1312].date` | 2026-12-04 |
+| `retired[1313].key` | ENERGY action · favours.decade.Social.release |
+| `retired[1313].text` | A walk with a friend\|a networking event |
+| `retired[1313].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS134) |
+| `retired[1313].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Fits a reader of 13 and of 70. |
+| `retired[1313].date` | 2026-12-04 |
+| `retired[1314].key` | ENERGY body · chapter.year.grow.now |
+| `retired[1314].text` | Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. Children your age pull you into their games, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend. |
+| `retired[1314].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS135) |
+| `retired[1314].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). Fits 14 and 15 as well as 10. |
+| `retired[1314].date` | 2026-12-04 |
+| `retired[1315].key` | ENERGY mind · decade.release.early.now |
+| `retired[1315].text` | This decade {el} wraps you in more Mind than your chart wants, with grown-ups who do things for you and worries that keep you thinking. You plan a thing for days before you try it. You grow braver each time you build, bake or fix something by yourself and show it to someone. |
+| `retired[1315].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS136) |
+| `retired[1315].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1315].date` | 2026-12-04 |
+| `retired[1316].key` | ENERGY action · chapter.hour.release.coming |
+| `retired[1316].text` | From your late forties you meet {el} as the energy of Action in all that still wants tending, and your chart works against it. Requests and ventures that the people after you set going land with you as well. You take it task by task, and the rest keeps until tomorrow. |
+| `retired[1316].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS137) |
+| `retired[1316].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1316].date` | 2026-12-04 |
+| `retired[1317].key` | ENERGY action · chapter_domain.Social.release |
+| `retired[1317].text` | With friends, you keep a few close people rather than a wide circle, and the ones you hold on to leave your money out of it. |
+| `retired[1317].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS138) |
+| `retired[1317].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1317].date` | 2026-12-04 |
+| `retired[1318].key` | ENERGY order · chapter_domain.Wealth.grow |
+| `retired[1318].text` | In Wealth, you build from sums you count on, money that arrives on a fixed day rather than by a gamble. |
+| `retired[1318].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS139) |
+| `retired[1318].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1318].date` | 2026-12-04 |
+| `retired[1319].key` | ENERGY expression · decade.grow.late.now |
+| `retired[1319].text` | This decade you have {el} as time to cook, sew and make, a voice your chart is glad of. You find people who want what you make, and your stories hold the table. You enjoy the work without needing it to be perfect. |
+| `retired[1319].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS140) |
+| `retired[1319].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1319].date` | 2026-12-04 |
+| `retired[1320].key` | ENERGY order · decade.grow.lived.a |
+| `retired[1320].text` | You lived with {el} in these years through a role with a title, a place in an organisation that gave your days a shape. You kept your word to the people above you, and they noticed. |
+| `retired[1320].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS141) |
+| `retired[1320].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No job title or employer. |
+| `retired[1320].date` | 2026-12-04 |
+| `retired[1321].key` | ENERGY body · chapter.hour.grow.coming |
+| `retired[1321].text` | From your late forties you welcome {el}, your own energy, and your chart takes to it gladly. The people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with each year that passes. |
+| `retired[1321].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS142) |
+| `retired[1321].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1321].date` | 2026-12-04 |
+| `retired[1322].key` | ENERGY body · decade.grow.late.lived.a |
+| `retired[1322].text` | In those years you found {el} in your say and your own way of doing things, a strength your chart welcomed. You took back what others used to decide for you. |
+| `retired[1322].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS143) |
+| `retired[1322].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1322].date` | 2026-12-04 |
+| `retired[1323].key` | ENERGY order · chapter.month.release.lived |
+| `retired[1323].text` | From your late teens to your mid-thirties you answered to {el} at work, the energy of Order, and your chart chafed against it. You met tight rules and managers who watched closely, and bending to fit cost you more than you showed. You stayed level with loyal friends beside you and came out able to stand firm under pressure. |
+| `retired[1323].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS144) |
+| `retired[1323].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1323].date` | 2026-12-04 |
+| `retired[1324].key` | ENERGY body · chapter.month.release.now |
+| `retired[1324].text` | Since your late teens you have worked with {el}, your own energy, which gives your chart more drive than it needs. Work asks you to prove yourself, and you push harder than any job needs. You learn where that strength is worth spending each time you let a colleague lead and back them properly. |
+| `retired[1324].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS145) |
+| `retired[1324].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1324].date` | 2026-12-04 |
+| `retired[1325].key` | ENERGY expression · chapter.day.release.coming |
+| `retired[1325].text` | From your mid-thirties you meet {el} at home as the energy of Expression, an energy your chart does better without. Your tongue runs quick, and a partner hears more of your opinions than they asked for. You bring the warmth back when you ask a question after dinner and listen to the whole answer. |
+| `retired[1325].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS146) |
+| `retired[1325].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A reader under 16 reads the new child line instead (rule 4c). |
+| `retired[1325].date` | 2026-12-04 |
+| `retired[1326].key` | ENERGY body · chapter_manual.grow |
+| `retired[1326].text` | You have more of your own energy to draw on this chapter, which suits your chart. You get the most from it among equals, with people who meet you level and say what they think. |
+| `retired[1326].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS147) |
+| `retired[1326].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1326].date` | 2026-12-04 |
+| `retired[1327].key` | ENERGY action · decade.grow.now |
+| `retired[1327].text` | This decade you live with {el}, the Action your chart thrives on, in work that pays and chances you take hold of. You earn at a steady pace and handle practical life with a surer hand. Each year you reach a little further and look after what you already hold. |
+| `retired[1327].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS148) |
+| `retired[1327].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No income stated as fact. |
+| `retired[1327].date` | 2026-12-04 |
+| `retired[1328].key` | ENERGY mind · chapter.month.release.lived |
+| `retired[1328].text` | From your late teens to your mid-thirties you carried {el}, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. Once a friend asked what you were waiting for, you put what you knew to work on something you could finish in a week. |
+| `retired[1328].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS149) |
+| `retired[1328].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No single remembered event. |
+| `retired[1328].date` | 2026-12-04 |
+| `retired[1329].key` | ENERGY order · chapter.year.release.lived |
+| `retired[1329].text` | In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict hours and an older relative who expected more than you could give. You had one person there who softened things, and their kindness became a quiet strength of your own. |
+| `retired[1329].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS150) |
+| `retired[1329].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No kind person promised to every reader. |
+| `retired[1329].date` | 2026-12-04 |
+| `retired[1330].key` | ENERGY order · decade.grow.teen.a |
+| `retired[1330].text` | You met {el} in those years in exams, a timetable and a teacher or coach who expected your best. You liked a clear target and worked steadily toward it. |
+| `retired[1330].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS151) |
+| `retired[1330].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1330].date` | 2026-12-04 |
+| `retired[1331].key` | ENERGY action · decade.release.teen.a |
+| `retired[1331].text` | You met {el} in those years as too many clubs, plans and favours pulling at the same week. You got through by dropping one of them and finishing your schoolwork first. |
+| `retired[1331].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS152) |
+| `retired[1331].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1331].date` | 2026-12-04 |
+| `retired[1332].key` | ENERGY expression · decade.grow.teen.a |
+| `retired[1332].text` | You met {el} in those years in a band, a sketchbook or a group of friends who liked your jokes. You worked out how you liked to say things and tried it out on anyone who would listen. |
+| `retired[1332].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS153) |
+| `retired[1332].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1332].date` | 2026-12-04 |
+| `retired[1333].key` | ENERGY expression · chapter.year.release.now |
+| `retired[1333].text` | Since your first years at home you have lived with {el}, the energy of Expression, and it puts the sharp answer in your mouth before you think. You want every treat at once, though your chart pulls the other way. You calm down when someone listens while you talk it all out, and then you listen back. |
+| `retired[1333].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS154) |
+| `retired[1333].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). "Every treat" was pitched at a six-year-old. |
+| `retired[1333].date` | 2026-12-04 |
+| `retired[1334].key` | ENERGY expression · decade.release.early.now |
+| `retired[1334].text` | This decade {el} hands you more Expression than your chart wants, a quick tongue and a taste for every treat at once. You answer back in class before you have thought it through. You get on better when you ask a friend what they think and wait for the whole answer. |
+| `retired[1334].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS155) |
+| `retired[1334].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1334].date` | 2026-12-04 |
+| `retired[1335].key` | ENERGY expression · favours.decade.Health.release |
+| `retired[1335].text` | Plain meals\|rich food |
+| `retired[1335].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS156) |
+| `retired[1335].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No food-restriction chip for a girl of 14; fits every age. |
+| `retired[1335].date` | 2026-12-04 |
+| `retired[1336].key` | ENERGY order · favours.decade.Health.grow |
+| `retired[1336].text` | A set training plan\|exercise when you like |
+| `retired[1336].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS157) |
+| `retired[1336].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No "training plan" for a girl of 10; fits every age. |
+| `retired[1336].date` | 2026-12-04 |
+| `retired[1337].key` | ENERGY mind · chapter.month.grow.coming |
+| `retired[1337].text` | From your late teens {el}, the energy of Mind, comes to meet you with a chart that opens its doors to it. People who know more than you take an interest, and what you study turns into something you use. You find the people worth learning from, and they find you too. |
+| `retired[1337].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS158) |
+| `retired[1337].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1337].date` | 2026-12-04 |
+| `retired[1338].key` | ENERGY action · chapter.month.grow.coming |
+| `retired[1338].text` | From your late teens you go out to meet {el}, the energy of Action, and your chart is ready to use it. You find work and earn your own money, and the first things you try pay their way. You learn early that a plan only counts once you start it. |
+| `retired[1338].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS159) |
+| `retired[1338].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No promised return. |
+| `retired[1338].date` | 2026-12-04 |
+| `retired[1339].key` | ENERGY expression · chapter_domain.Wealth.grow |
+| `retired[1339].text` | In Wealth, you start to be paid for what you enjoy doing, earning from a skill more than by the hour. |
+| `retired[1339].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS160) |
+| `retired[1339].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1339].date` | 2026-12-04 |
+| `retired[1340].key` | ENERGY mind · chapter.day.release.coming |
+| `retired[1340].text` | From your mid-thirties you meet {el} at home as the energy of Mind, one your chart does better without. A careful partner and a quiet household make it easy for you to think things over too long. You keep the days moving when you mend or build one thing in the house before you plan the next. |
+| `retired[1340].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS161) |
+| `retired[1340].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No kind of partner named as the cause. |
+| `retired[1340].date` | 2026-12-04 |
+| `retired[1341].key` | ENERGY order · decade.release.late.now |
+| `retired[1341].text` | Duties land on you this decade because others expect you to take them, and they come with {el}, an Order that works against your chart. You fill the family calendar while other people decide how fast it turns. You get by on mornings you keep unbooked and one friend who lets you be idle. |
+| `retired[1341].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS162) |
+| `retired[1341].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1341].date` | 2026-12-04 |
+| `retired[1342].key` | ENERGY order · decade.release.now |
+| `retired[1342].text` | This decade you live with {el}, an Order your chart does better without, in deadlines and people who judge your work. You answer to pressure from several sides at once. You get through by handing back the tasks that are not yours and keeping your weekends unbooked. |
+| `retired[1342].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS163) |
+| `retired[1342].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). One "answer to" fewer on an Order release page. |
+| `retired[1342].date` | 2026-12-04 |
+| `retired[1343].key` | ENERGY order · decade.release.lived.a |
+| `retired[1343].text` | You answered to {el} from above in these years, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself. |
+| `retired[1343].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS164) |
+| `retired[1343].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1343].date` | 2026-12-04 |
+| `retired[1344].key` | ENERGY order · chapter.hour.release.now |
+| `retired[1344].text` | Since your late forties you have answered to {el}, the energy of Order, and your chart leans the other way. You are the one held responsible for what you built and for how the people after you turn out. You turn down the smaller claims and find a freedom in no longer having the final word. |
+| `retired[1344].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS165) |
+| `retired[1344].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1344].date` | 2026-12-04 |
+| `retired[1345].key` | ENERGY mind · chapter.hour.release.now |
+| `retired[1345].text` | Since your late forties you have lived with {el}, the energy of Mind, and your chart wants less of it. People look after you and advise you from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs you finish, a hem sewn or a gate rehung. |
+| `retired[1345].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS166) |
+| `retired[1345].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1345].date` | 2026-12-04 |
+| `retired[1346].key` | ENERGY body · chapter.month.grow.now |
+| `retired[1346].text` | Since your late teens you have done well with {el}, your own energy, and so has your chart. Friends and peers stand beside you, and each rival makes you stronger rather than smaller. You stand your ground without first checking who agrees. |
+| `retired[1346].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS167) |
+| `retired[1346].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1346].date` | 2026-12-04 |
+| `retired[1347].key` | ENERGY body · decade.grow.early.a |
+| `retired[1347].text` | In these years you met {el}, a strength your chart was glad of, in games and teams at school. You found out early that you held your own among other children. |
+| `retired[1347].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS168) |
+| `retired[1347].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1347].date` | 2026-12-04 |
+| `retired[1348].key` | ENERGY action · chapter_domain.Family.release |
+| `retired[1348].text` | At home, you count for more by turning up and helping than by sending money. |
+| `retired[1348].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS169) |
+| `retired[1348].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1348].date` | 2026-12-04 |
+| `retired[1349].key` | ENERGY action · chapter.month.release.coming |
+| `retired[1349].text` | From your late teens you meet offers on every side, because {el} brings the energy of Action into a chart that works against it. Each offer wants your time and a share of what you earn. You do best when you say no more often than yes and finish one thing before the next. |
+| `retired[1349].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS170) |
+| `retired[1349].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1349].date` | 2026-12-04 |
+| `retired[1350].key` | ENERGY action · chapter.month.release.now |
+| `retired[1350].text` | Since your late teens you have had more to chase than you catch because {el}, the energy of Action, works against your chart. Offers and side plans come at you, along with people who want your time. You get through by finishing what you started before you take on the next thing. |
+| `retired[1350].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS171) |
+| `retired[1350].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No "because" reasoning from the chart. |
+| `retired[1350].date` | 2026-12-04 |
+| `retired[1351].key` | ENERGY action · chapter.day.grow.coming |
+| `retired[1351].text` | From your mid-thirties you make your home with {el}, the energy of Action, and your chart is glad of it. You and a partner widen your reach together, with more coming in and more to look after. You take on the house as a shared project, and the effort shows in every corner of it. |
+| `retired[1351].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS172) |
+| `retired[1351].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1351].date` | 2026-12-04 |
+| `retired[1352].key` | ENERGY action · chapter.hour.grow.coming |
+| `retired[1352].text` | From your late forties you live with {el}, the energy of Action, and your chart is still glad of it. You keep meeting new chances, and the people after you bring many of them. You pick the few that matter and make them pay off. |
+| `retired[1352].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS173) |
+| `retired[1352].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1352].date` | 2026-12-04 |
+| `retired[1353].key` | ENERGY mind · chapter.hour.release.coming |
+| `retired[1353].text` | From your late forties {el} comes into your life as the energy of Mind, and you meet it against the pull of your chart. The people after you fuss over you more than you need, and the slow days pile up. You stay sharp by baking, planting or repairing one thing before noon each day. |
+| `retired[1353].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS174) |
+| `retired[1353].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1353].date` | 2026-12-04 |
+| `retired[1354].key` | ENERGY expression · chapter.day.release.now |
+| `retired[1354].text` | Since your mid-thirties you have kept a house full of appetite and opinion with {el}, the energy of Expression, which your chart cannot use in full. Your restlessness sets the tone at home. You settle it by asking about someone else's day first and are learning to wait for the answer. |
+| `retired[1354].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS175) |
+| `retired[1354].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1354].date` | 2026-12-04 |
+| `retired[1355].key` | ENERGY order · chapter_domain.Family.grow |
+| `retired[1355].text` | At home, you favour set routines over loose ones, and what you decide becomes the way the household runs. |
+| `retired[1355].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS176) |
+| `retired[1355].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1355].date` | 2026-12-04 |
+| `retired[1356].key` | ENERGY order · chapter.day.release.lived |
+| `retired[1356].text` | Between your mid-thirties and your late forties you ran a home with {el}, the energy of Order, though it worked against your chart. You met duties at home, standards set by others and a household that expected you on time. You learned to work at your own speed and to put down duties that belonged to others. |
+| `retired[1356].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS177) |
+| `retired[1356].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1356].date` | 2026-12-04 |
+| `retired[1357].key` | ENERGY action · decade.grow.lived.a |
+| `retired[1357].text` | You met {el} in these years through a job that paid for effort. You learned to handle money, and it stayed handled. |
+| `retired[1357].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS178) |
+| `retired[1357].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No first wage on a decade from 29 or 39. |
+| `retired[1357].date` | 2026-12-04 |
+| `retired[1358].key` | ENERGY mind · chapter_manual.grow |
+| `retired[1358].text` | You have Mind in good supply this chapter, the learning, help and rest your chart thrives on. You get the most from it when you study slowly and stay close to the people who back you. |
+| `retired[1358].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS179) |
+| `retired[1358].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). No "in good supply" against a "need" year on the same page. |
+| `retired[1358].date` | 2026-12-04 |
+| `retired[1359].key` | ENERGY mind · decade.grow.early.now |
+| `retired[1359].text` | This decade {el} gives you Mind your chart soaks up, in books, patient teachers and grown-ups who explain things. You ask why until you understand and read past your bedtime. You take help when it is offered and thank the person who gave it. |
+| `retired[1359].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS180) |
+| `retired[1359].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1359].date` | 2026-12-04 |
+| `retired[1360].key` | ENERGY action · chapter_domain.Growth.release |
+| `retired[1360].text` | In Growth, you grow by staying with what you already have, doing one thing slowly and well instead of starting fresh each season. |
+| `retired[1360].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS181) |
+| `retired[1360].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1360].date` | 2026-12-04 |
+| `retired[1361].key` | ENERGY mind · chapter_domain.Wealth.grow |
+| `retired[1361].text` | In Wealth, you build up more by learning slowly than by chasing quick gains, and you learn where your money goes before you move it. |
+| `retired[1361].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS182) |
+| `retired[1361].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1361].date` | 2026-12-04 |
+| `retired[1362].key` | ENERGY mind · chapter_domain.Health.release |
+| `retired[1362].text` | In Health, you are brightest on days your body has been busy before noon, since getting up and out does more for you than lying low. |
+| `retired[1362].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS183) |
+| `retired[1362].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). |
+| `retired[1362].date` | 2026-12-04 |
+| `retired[1363].key` | ENERGY mind · decade.grow.late.lived.b |
+| `retired[1363].text` | In these years your days held {el} through people who looked out for you, a friend at the door and help before you asked. You took the care you were given and slept better for it. |
+| `retired[1363].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS184) |
+| `retired[1363].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). G4 part 5 (unreached): "your days held {el}" made the days the subject. |
+| `retired[1363].date` | 2026-12-04 |
+| `retired[1364].key` | ENERGY action · decade.grow.early.a |
+| `retired[1364].text` | In these years you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you. |
+| `retired[1364].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS185) |
+| `retired[1364].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1364].date` | 2026-12-04 |
+| `retired[1365].key` | ENERGY action · decade.grow.early.b |
+| `retired[1365].text` | {el} drew you out of the house in these years, with trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing. |
+| `retired[1365].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS186) |
+| `retired[1365].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1365].date` | 2026-12-04 |
+| `retired[1366].key` | ENERGY action · decade.grow.late.lived.a |
+| `retired[1366].text` | In these years you lived with {el} in practical plans you saw through, a house put in order and accounts kept straight. You took hold of what you had built and gave it your working days. |
+| `retired[1366].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS187) |
+| `retired[1366].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1366].date` | 2026-12-04 |
+| `retired[1367].key` | ENERGY action · decade.grow.late.lived.b |
+| `retired[1367].text` | In these years {el} came to you through projects you could finish yourself, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly. |
+| `retired[1367].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS188) |
+| `retired[1367].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1367].date` | 2026-12-04 |
+| `retired[1368].key` | ENERGY action · decade.grow.lived.b |
+| `retired[1368].text` | {el} gave you a stretch of ventures and practical wins in these years. You took hold of chances others passed over, and several of them paid. |
+| `retired[1368].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS189) |
+| `retired[1368].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1368].date` | 2026-12-04 |
+| `retired[1369].key` | ENERGY action · decade.release.early.a |
+| `retired[1369].text` | In these years {el} pulled you different ways at once, with clubs, plans and errands. With a close friend beside you, you learned to choose one thing and stay with it. |
+| `retired[1369].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS190) |
+| `retired[1369].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1369].date` | 2026-12-04 |
+| `retired[1370].key` | ENERGY action · decade.release.early.b |
+| `retired[1370].text` | You grew up with {el} in these years, in a busy home where the grown-ups worked and counted. You found ease with a cousin or a close friend and grew capable sooner than a child needs to. |
+| `retired[1370].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS191) |
+| `retired[1370].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1370].date` | 2026-12-04 |
+| `retired[1371].key` | ENERGY action · decade.release.late.lived.a |
+| `retired[1371].text` | Through these years you met {el} as repairs, errands and accounts that kept piling up. You got through it by doing one job each morning and leaving the rest for the next day. |
+| `retired[1371].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS192) |
+| `retired[1371].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1371].date` | 2026-12-04 |
+| `retired[1372].key` | ENERGY action · decade.release.late.lived.b |
+| `retired[1372].text` | {el} reached you in these years through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free. |
+| `retired[1372].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS193) |
+| `retired[1372].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1372].date` | 2026-12-04 |
+| `retired[1373].key` | ENERGY action · decade.release.lived.a |
+| `retired[1373].text` | {el} came at you in these years as bills, offers and chances that all wanted a piece of your time. You got through by saying no and by dropping whatever did not matter. |
+| `retired[1373].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS194) |
+| `retired[1373].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1373].date` | 2026-12-04 |
+| `retired[1374].key` | ENERGY action · decade.release.lived.b |
+| `retired[1374].text` | You shouldered {el} in these years as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked. |
+| `retired[1374].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS195) |
+| `retired[1374].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1374].date` | 2026-12-04 |
+| `retired[1375].key` | ENERGY body · decade.release.early.b |
+| `retired[1375].text` | {el} gave you a stubborn streak in these years, one that pushed against the grown-ups at home. You found that giving in on a small thing cooled you faster than winning any argument. |
+| `retired[1375].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS196) |
+| `retired[1375].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1375].date` | 2026-12-04 |
+| `retired[1376].key` | ENERGY expression · decade.grow.early.a |
+| `retired[1376].text` | In these years you met {el} in games you made up and things you built from scraps. You hit on something you were good at and showed it to anyone who would look. |
+| `retired[1376].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS197) |
+| `retired[1376].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1376].date` | 2026-12-04 |
+| `retired[1377].key` | ENERGY expression · decade.grow.late.lived.a |
+| `retired[1377].text` | In these years {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away. |
+| `retired[1377].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS198) |
+| `retired[1377].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1377].date` | 2026-12-04 |
+| `retired[1378].key` | ENERGY expression · decade.grow.late.lived.b |
+| `retired[1378].text` | You met {el} in these years at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name. |
+| `retired[1378].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS199) |
+| `retired[1378].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1378].date` | 2026-12-04 |
+| `retired[1379].key` | ENERGY expression · decade.grow.lived.a |
+| `retired[1379].text` | You lived with {el} in these years through work that let you make things your own way. You found your style, and people began to ask for it. |
+| `retired[1379].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS200) |
+| `retired[1379].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1379].date` | 2026-12-04 |
+| `retired[1380].key` | ENERGY expression · decade.grow.lived.b |
+| `retired[1380].text` | {el} made these years a lighter stretch for you, with good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first. |
+| `retired[1380].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS201) |
+| `retired[1380].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1380].date` | 2026-12-04 |
+| `retired[1381].key` | ENERGY expression · decade.release.early.b |
+| `retired[1381].text` | You were a restless child in these years, and {el} made you want to try it all at once. You slowed down beside an older relative who listened to the whole plan and asked which part came first. |
+| `retired[1381].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS202) |
+| `retired[1381].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1381].date` | 2026-12-04 |
+| `retired[1382].key` | ENERGY expression · decade.release.late.lived.a |
+| `retired[1382].text` | At the family table in these years you showed {el} as a sharp tongue with an opinion on each topic. You kept your welcome by letting the people after you finish their sentences. |
+| `retired[1382].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS203) |
+| `retired[1382].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1382].date` | 2026-12-04 |
+| `retired[1383].key` | ENERGY expression · decade.release.late.lived.b |
+| `retired[1383].text` | {el} reached you in these years through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure once you showed one to a friend and heard their view. |
+| `retired[1383].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS204) |
+| `retired[1383].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1383].date` | 2026-12-04 |
+| `retired[1384].key` | ENERGY expression · decade.release.lived.a |
+| `retired[1384].text` | At work in these years you lived with {el} as a fast answer, and it grated on the people above you. You won respect on the days you heard the whole brief before you answered it. |
+| `retired[1384].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS205) |
+| `retired[1384].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1384].date` | 2026-12-04 |
+| `retired[1385].key` | ENERGY expression · decade.release.lived.b |
+| `retired[1385].text` | You knew {el} in these years as a spell of appetite and easy spending. You listened to friends who kept you honest and held on to the fun without losing your footing. |
+| `retired[1385].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS206) |
+| `retired[1385].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1385].date` | 2026-12-04 |
+| `retired[1386].key` | ENERGY mind · decade.grow.early.a |
+| `retired[1386].text` | In these years you met {el} in grown-ups who had time for you and let you learn at your own speed. You took their help without fuss and kept what they taught you. |
+| `retired[1386].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS207) |
+| `retired[1386].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1386].date` | 2026-12-04 |
+| `retired[1387].key` | ENERGY mind · decade.grow.early.b |
+| `retired[1387].text` | In these years {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you. |
+| `retired[1387].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS208) |
+| `retired[1387].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1387].date` | 2026-12-04 |
+| `retired[1388].key` | ENERGY mind · decade.grow.late.lived.a |
+| `retired[1388].text` | In these years you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them. |
+| `retired[1388].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS209) |
+| `retired[1388].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1388].date` | 2026-12-04 |
+| `retired[1389].key` | ENERGY mind · decade.grow.lived.a |
+| `retired[1389].text` | {el} came to you in these years through study, a course or a training that fitted. You picked up a way of thinking that you still use. |
+| `retired[1389].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS210) |
+| `retired[1389].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1389].date` | 2026-12-04 |
+| `retired[1390].key` | ENERGY mind · decade.grow.lived.b |
+| `retired[1390].text` | In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and learned that the cost was small. |
+| `retired[1390].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS211) |
+| `retired[1390].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1390].date` | 2026-12-04 |
+| `retired[1391].key` | ENERGY mind · decade.release.early.a |
+| `retired[1391].text` | In these years {el} gave you more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try things before you felt sure. |
+| `retired[1391].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS212) |
+| `retired[1391].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1391].date` | 2026-12-04 |
+| `retired[1392].key` | ENERGY mind · decade.release.early.b |
+| `retired[1392].text` | In these years you lived with {el} as grown-ups who did the things you could already do yourself. Out of doors, you found out what you could build and climb without help. |
+| `retired[1392].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS213) |
+| `retired[1392].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1392].date` | 2026-12-04 |
+| `retired[1393].key` | ENERGY mind · decade.release.late.lived.a |
+| `retired[1393].text` | Through these years you worried more with {el} than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you. |
+| `retired[1393].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS214) |
+| `retired[1393].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1393].date` | 2026-12-04 |
+| `retired[1394].key` | ENERGY mind · decade.release.late.lived.b |
+| `retired[1394].text` | {el} showed up in these years as care you did not need, people doing for you what you could still do. You kept cooking and mending for yourself and kindly turned down the help you did not want. |
+| `retired[1394].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS215) |
+| `retired[1394].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1394].date` | 2026-12-04 |
+| `retired[1395].key` | ENERGY mind · decade.release.lived.a |
+| `retired[1395].text` | You lived with {el} in these years as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep. |
+| `retired[1395].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS216) |
+| `retired[1395].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1395].date` | 2026-12-04 |
+| `retired[1396].key` | ENERGY mind · decade.release.lived.b |
+| `retired[1396].text` | {el} gave you a comfortable shelter in these years that made it easy to stay put. You stepped out of it on the days you had something to build or deliver, and found yourself braver than you thought. |
+| `retired[1396].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS217) |
+| `retired[1396].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1396].date` | 2026-12-04 |
+| `retired[1397].key` | ENERGY order · decade.grow.early.b |
+| `retired[1397].text` | In these years {el} reached you through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it. |
+| `retired[1397].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS218) |
+| `retired[1397].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1397].date` | 2026-12-04 |
+| `retired[1398].key` | ENERGY order · decade.grow.late.lived.a |
+| `retired[1398].text` | In these years {el} gave you standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones. |
+| `retired[1398].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS219) |
+| `retired[1398].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1398].date` | 2026-12-04 |
+| `retired[1399].key` | ENERGY order · decade.grow.late.lived.b |
+| `retired[1399].text` | You knew {el} in these years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you. |
+| `retired[1399].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS220) |
+| `retired[1399].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1399].date` | 2026-12-04 |
+| `retired[1400].key` | ENERGY order · decade.grow.lived.b |
+| `retired[1400].text` | You met {el} in these years in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight. |
+| `retired[1400].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS221) |
+| `retired[1400].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1400].date` | 2026-12-04 |
+| `retired[1401].key` | ENERGY order · decade.release.early.b |
+| `retired[1401].text` | {el} weighed on you at school in these years, through tests and comparisons. You had help from someone at home who let you go slowly, and learned that slow was not the same as wrong. |
+| `retired[1401].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS222) |
+| `retired[1401].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1401].date` | 2026-12-04 |
+| `retired[1402].key` | ENERGY order · decade.release.late.lived.b |
+| `retired[1402].text` | Family and neighbours pressed {el} on you in these years, each of them sure of what you owed. You found rest with a friend who wanted only your company. |
+| `retired[1402].replaced_by` | Beta 1 content audit, re-score corrective, rule 10 (LC-RS223) |
+| `retired[1402].why` | Beta 1 content audit 2026-11-30, re-score of 2026-12-04: the Life Chapters corrective batch (owner option A on every Life Chapters ruling, 2026-12-01). A lived decade line in the past deixis ("these years" no longer); no other change. |
+| `retired[1402].date` | 2026-12-04 |

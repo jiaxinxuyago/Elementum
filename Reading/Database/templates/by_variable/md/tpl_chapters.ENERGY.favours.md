@@ -82,7 +82,7 @@ One row a member. The map holds the rule of this class (80 members: FAMILY × DO
 | `expression_Social_grow` | written | `decade` | `ENERGY expression · favours.decade.Social.grow` | Hosting a dinner\|waiting for an invite |
 | `expression_Social_release` | written | `decade` | `ENERGY expression · favours.decade.Social.release` | Listening first\|the last word |
 | `expression_Health_grow` | written | `decade` | `ENERGY expression · favours.decade.Health.grow` | A dance class\|a gym routine |
-| `expression_Health_release` | written | `decade` | `ENERGY expression · favours.decade.Health.release` | Plain meals\|rich food |
+| `expression_Health_release` | written | `decade` | `ENERGY expression · favours.decade.Health.release` | Meals at the table\|meals on the run |
 | `expression_Mind_grow` | written | `decade` | `ENERGY expression · favours.decade.Mind.grow` | Making something\|studying how it is made |
 | `expression_Mind_release` | written | `decade` | `ENERGY expression · favours.decade.Mind.release` | A thought tried on a friend\|ten kept to yourself |
 | `expression_Growth_grow` | written | `decade` | `ENERGY expression · favours.decade.Growth.grow` | A public showing\|private practice |
@@ -96,7 +96,7 @@ One row a member. The map holds the rule of this class (80 members: FAMILY × DO
 | `action_Family_grow` | written | `decade` | `ENERGY action · favours.decade.Family.grow` | Doing up the house together\|each keeping to their own corner |
 | `action_Family_release` | written | `decade` | `ENERGY action · favours.decade.Family.release` | Turning up to help\|paying someone to |
 | `action_Social_grow` | written | `decade` | `ENERGY action · favours.decade.Social.grow` | Friends who do business\|friends who just chat |
-| `action_Social_release` | written | `decade` | `ENERGY action · favours.decade.Social.release` | A walk with a friend\|a networking event |
+| `action_Social_release` | written | `decade` | `ENERGY action · favours.decade.Social.release` | A walk with a friend\|a full diary |
 | `action_Health_grow` | written | `decade` | `ENERGY action · favours.decade.Health.grow` | A day on your feet\|a morning in bed |
 | `action_Health_release` | written | `decade` | `ENERGY action · favours.decade.Health.release` | A slow afternoon\|a list that keeps growing |
 | `action_Mind_grow` | written | `decade` | `ENERGY action · favours.decade.Mind.grow` | A problem you fix by hand\|an idea on paper |
@@ -113,7 +113,7 @@ One row a member. The map holds the rule of this class (80 members: FAMILY × DO
 | `order_Family_release` | written | `decade` | `ENERGY order · favours.decade.Family.release` | Letting the dishes wait\|a rota for everything |
 | `order_Social_grow` | written | `decade` | `ENERGY order · favours.decade.Social.grow` | A club with a job to do\|friends for laughs |
 | `order_Social_release` | written | `decade` | `ENERGY order · favours.decade.Social.release` | Friends with no agenda\|people who want something |
-| `order_Health_grow` | written | `decade` | `ENERGY order · favours.decade.Health.grow` | A set training plan\|exercise when you like |
+| `order_Health_grow` | written | `decade` | `ENERGY order · favours.decade.Health.grow` | A set time for exercise\|exercise when you like |
 | `order_Health_release` | written | `decade` | `ENERGY order · favours.decade.Health.release` | A day with no alarm\|a packed schedule |
 | `order_Mind_grow` | written | `decade` | `ENERGY order · favours.decade.Mind.grow` | A proper course\|dabbling |
 | `order_Mind_release` | written | `decade` | `ENERGY order · favours.decade.Mind.release` | Thinking for yourself\|thinking what is expected |

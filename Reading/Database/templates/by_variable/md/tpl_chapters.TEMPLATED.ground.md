@@ -61,7 +61,7 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_chapters
 | `presses_release` | written |   | `TEMPLATED tpl_chapters · ground.presses.release` | You carry a lighter strain than you would otherwise, because the {e} uses up force holding down the {g} underneath. |
 | `presses_release` | written | `lived` | `TEMPLATED tpl_chapters · ground.presses.release.lived` | You met a lighter strain in those years, since the {e} spent force keeping the {g} underneath held down. |
 | `presses_release` | written | `b` | `TEMPLATED tpl_chapters · ground.presses.release.b` | You have less of the strain to answer here, with the {e} kept busy by the {g} underneath that it holds down. |
-| `presses_release` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.presses.release.lived.b` | You had an easier time of the strain then, as the {e} wore itself out on the {g} underneath it held down. |
+| `presses_release` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.presses.release.lived.b` | You had an easier time of the strain then, as the {e} wore itself out holding down the {g} underneath. |
 | `resists_grow` | written |   | `TEMPLATED tpl_chapters · ground.resists.grow` | You work for that help before it reaches you, because the {g} underneath pushes back against the {e}. |
 | `resists_grow` | written | `lived` | `TEMPLATED tpl_chapters · ground.resists.grow.lived` | In those years you earned that help piece by piece, because the {g} underneath pushed back against the {e}. |
 | `resists_grow` | written | `b` | `TEMPLATED tpl_chapters · ground.resists.grow.b` | You push a little for that help here too, since the {e} meets the {g} underneath pushing back. |
@@ -76,5 +76,5 @@ One row a member. The text is read from the station file `TEMPLATED/tpl_chapters
 | `matches_grow` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.matches.grow.lived.b` | You had that help in full then, with the {e} and the {g} underneath made of one energy. |
 | `matches_release` | written |   | `TEMPLATED tpl_chapters · ground.matches.release` | You get no let-up in the strain, because the {g} underneath matches the {e} over it and pulls the same way. |
 | `matches_release` | written | `lived` | `TEMPLATED tpl_chapters · ground.matches.release.lived` | You met the strain at full strength through that time, since the {g} underneath matched the {e} above it. |
-| `matches_release` | written | `b` | `TEMPLATED tpl_chapters · ground.matches.release.b` | You meet the strain here with nothing to soften it, as the {e} sits on a matching {g} underneath. |
+| `matches_release` | written | `b` | `TEMPLATED tpl_chapters · ground.matches.release.b` | You meet the strain here with nothing to soften it, since the {g} underneath pulls the same way as the {e}. |
 | `matches_release` | written | `lived.b` | `TEMPLATED tpl_chapters · ground.matches.release.lived.b` | You took the strain undivided then, since the {e} was matched all the way down by the {g} underneath. |

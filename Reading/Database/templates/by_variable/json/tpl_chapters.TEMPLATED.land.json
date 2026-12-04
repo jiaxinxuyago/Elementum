@@ -106,17 +106,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.year",
           "form": "year",
-          "text": "You come up against a sudden shift in an old family arrangement this year, and work through it one conversation after another."
+          "text": "All this year, you meet strong pressure to change an old family arrangement and talk it through one conversation after another."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.year.late",
           "form": "year.late",
-          "text": "You meet a shift this year in an old tie to the family you grew up in, a new plan or a new place, and give ground slowly."
+          "text": "You face a pull this year to loosen an old tie to the family you grew up in and give ground slowly."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.year.early",
           "form": "year.early",
-          "text": "You meet a sudden change in how the grown-ups in your family arrange things this year, and ask your questions out loud."
+          "text": "You ask your questions out loud this year when the grown-ups in your family push to change how things are arranged."
         }
       ]
     },
@@ -132,7 +132,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.month.late",
           "form": "year.late",
-          "text": "You meet a sharp change in your work or the part you play in the world this year, and let a settled place go one step at a time."
+          "text": "Pressed this year to change the part you play, you decide step by step which work to keep."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.month.early",
@@ -153,7 +153,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.day.early",
           "form": "year.early",
-          "text": "You meet a strong push this year to change something in your daily life at home, and give yourself time to get used to it."
+          "text": "You meet a push this year to change your daily life at home and give yourself time to get used to it."
         }
       ]
     },
@@ -164,7 +164,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.clash.hour",
           "form": "year",
-          "text": "You watch someone you look out for pull sharply in a new direction this year, and stay close by asking more and advising less."
+          "text": "As you watch someone you look out for pull sharply in a new direction this year, you stay close by asking more and advising less."
         }
       ]
     },
@@ -175,22 +175,22 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.year",
           "form": "year",
-          "text": "You come under a closer eye from the older generation this year, with family expectations pressing hard, and keep your patience through time apart."
+          "text": "You keep your patience this year by taking time apart, as the older generation watches you more closely and family expectations press hard."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.year.late",
           "form": "year.late",
-          "text": "You come up against an old standard this year, set long ago in your first home, and give it a calm answer."
+          "text": "You give a calm answer to an old standard this year, one that was set long ago in your first home."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.year.early",
           "form": "year.early",
-          "text": "You come in for closer watching from older relatives this year, and keep your temper by asking what they want."
+          "text": "You keep your temper this year by asking what older relatives want when they watch you more closely."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.year.b",
           "form": "year.b",
-          "text": "You meet firm expectations this year from the older generation, and pick the ones you will answer."
+          "text": "You weigh the firm expectations of the older generation and pick the ones you will answer this year."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.year.late.b",
@@ -206,17 +206,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.month",
           "form": "year",
-          "text": "You come under closer scrutiny at work this year, with every slip noticed and each rule applied strictly, and take it task by task."
+          "text": "At work this year, you meet closer scrutiny and answer it task by task, with every slip noticed."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.month.late",
           "form": "year.late",
-          "text": "You find your work under a closer eye this year from the people who share it, and protect your goodwill by taking your time."
+          "text": "You protect your goodwill this year by taking your time, as those you work beside look more closely at what you do."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.month.early",
           "form": "year.early",
-          "text": "You get your work at school checked more strictly this year, with small slips picked up, and take it one piece of homework after another."
+          "text": "At school this year, you have your work checked more strictly and take it one piece of homework after another."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.month.b",
@@ -237,17 +237,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.day",
           "form": "year",
-          "text": "You face small irritations at home this year that grind on, and keep your patience by taking time that is yours."
+          "text": "You hold steady this year whenever small irritations at home grind on, taking time that is yours."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.day.early",
           "form": "year.early",
-          "text": "You run into small rubs with the people at home this year, the same ones again and again, and cool off before you answer."
+          "text": "You run into the same small rubs with your family this year, then cool off before you answer."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.day.b",
           "form": "year.b",
-          "text": "You meet the same small rub at home again and again this year, and let one point go each week."
+          "text": "You let one point go each week as the same small rub at home comes round again and again this year."
         }
       ]
     },
@@ -258,7 +258,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.hour",
           "form": "year",
-          "text": "You have your standards tested this year by someone you train or a younger relative, and hold them firm one calm talk at a time."
+          "text": "You find your standards tested this year by someone you train or a younger relative, then hold them with one calm talk after another."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.punish.hour.b",
@@ -274,12 +274,12 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.year",
           "form": "year",
-          "text": "You sense a quiet coolness between you and an older relative this year, and keep each visit short and kind."
+          "text": "You sense a quiet coolness between you and an older relative this year, then keep each visit short and kind."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.year.late",
           "form": "year.late",
-          "text": "You find a warmth cooling this year in the family you were born into, one you had counted on, and reach for it with small gestures."
+          "text": "You reach with small gestures toward a warmth you had counted on in the family you were born into, as it cools this year."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.year.early",
@@ -295,17 +295,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.month",
           "form": "year",
-          "text": "You find something at work souring quietly this year, a colleague or an arrangement, and work around it in your own time."
+          "text": "You deal with something souring quietly where you work or study this year by giving it time and not forcing it."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.month.late",
           "form": "year.late",
-          "text": "You notice a shared effort you value cooling quietly this year, with no one saying why, and keep doing your own part with care."
+          "text": "All through this year, you keep doing your own part with care while a shared effort you value cools with no one saying why."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.month.early",
           "form": "year.early",
-          "text": "You notice a friendship or a class at school going sour quietly this year, and spend your breaks where you get a welcome."
+          "text": "You spend your breaks where you get a welcome this year, while a friendship or a class at school sours quietly."
         }
       ]
     },
@@ -316,12 +316,12 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.day",
           "form": "year",
-          "text": "You notice a small resentment growing at home this year, unspoken, and give the place you rest more care."
+          "text": "Inside your home this year, you notice a small resentment growing unspoken and give the place you rest more care."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.day.early",
           "form": "year.early",
-          "text": "You sense a small hurt at home going unspoken this year, and name the trouble before it grows."
+          "text": "Sensing a small hurt at home going unspoken this year, you tell someone you trust about it."
         }
       ]
     },
@@ -332,7 +332,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.harm.hour",
           "form": "year",
-          "text": "You meet a silence this year from someone you have helped along, harder than an open quarrel, and give it time rather than chasing it."
+          "text": "Facing a silence this year from someone you helped along, you give it time rather than chasing it."
         }
       ]
     },
@@ -343,17 +343,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.year",
           "form": "year",
-          "text": "You draw closer this year to an older relative, and give the time you spend together more of your attention."
+          "text": "Pulled closer to an older relative, you give the time you spend together more of your attention this year."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.year.late",
           "form": "year.late",
-          "text": "You find an old tie with the family you came from growing warm this year, and it takes little effort to keep."
+          "text": "You give a little regular time this year to an old tie with the family you came from, now that it grows warm."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.year.early",
           "form": "year.early",
-          "text": "You spend more time beside a grown-up in your family this year, and listen to the stories they tell."
+          "text": "You spend more time beside a grown-up in your family this year, listening to the stories they tell."
         }
       ]
     },
@@ -364,17 +364,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.month",
           "form": "year",
-          "text": "You are pulled more strongly toward a workplace or a team this year, and weigh how much of yourself to promise it."
+          "text": "You weigh how much of yourself to promise a workplace or a team this year, as the pull toward it grows."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.month.late",
           "form": "year.late",
-          "text": "You commit more deeply this year to the work you choose, while the people beside you come to rely on what you give."
+          "text": "Through this year you are pulled deeper into the work you choose and weigh how much to promise the people beside you."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.month.early",
           "form": "year.early",
-          "text": "You tie yourself more closely to a class, a team or a group of friends this year, and turn up for them each week."
+          "text": "You grow closer to a class, a team or a group of friends this year by turning up for them each week."
         }
       ]
     },
@@ -385,12 +385,12 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.day",
           "form": "year",
-          "text": "You draw a partner or the household closer this year, and the life you share at home takes a firmer shape."
+          "text": "At home this year, you are drawn closer to those you live with and decide what you want your days there to hold."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.day.early",
           "form": "year.early",
-          "text": "You grow closer to the people you live with this year, and take a bigger part in how the days at home go."
+          "text": "Through this year you take a bigger part in how the days at home go, as the people you live with draw closer."
         }
       ]
     },
@@ -401,7 +401,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.bind.hour",
           "form": "year",
-          "text": "You draw the people after you closer this year, and give a younger relative or someone you train more of your time."
+          "text": "You draw the people after you closer this year by giving a younger relative or someone you train more of your time."
         }
       ]
     },
@@ -412,17 +412,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.year",
           "form": "year",
-          "text": "You are drawn into a shared family plan this year among your older relatives, and choose the part you are willing to play in it."
+          "text": "Among your older relatives this year, you meet a pull to join in with what they are planning and choose the part you will play."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.year.late",
           "form": "year.late",
-          "text": "You help shape a plan this year that draws your wider family together, with old ties gathering around it."
+          "text": "Drawn into your wider family's plans this year, you choose how much of the shaping to take on."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.year.early",
           "form": "year.early",
-          "text": "You get pulled into a plan your whole family shares this year, and choose a part in it that you want to do."
+          "text": "You get pulled into a plan your whole family shares this year, then choose a part in it you want to do."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.year.b",
@@ -443,22 +443,22 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month",
           "form": "year",
-          "text": "You find a gathering of people and effort around your work this year, then choose which part of it to lead."
+          "text": "You find people and effort gathering around your work this year, then choose which part of it to lead."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month.late",
           "form": "year.late",
-          "text": "You see friends and younger hands gather this year around work you care about, bringing their effort to what you have built."
+          "text": "You see friends and younger hands gather this year around work you care about, then choose how much of it to hand on."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month.early",
           "form": "year.early",
-          "text": "You find classmates and friends gathering around a shared plan this year, and decide what to bring to it."
+          "text": "You decide what to bring this year as classmates and friends gather around a shared plan."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month.b",
           "form": "year.b",
-          "text": "You watch support collect around something you are working on this year, and share the lead with those who offer help."
+          "text": "You share the lead this year with those who offer help, as support collects around something you are working on."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.month.late.b",
@@ -474,7 +474,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.day",
           "form": "year",
-          "text": "You meet more calls on your home this year from friends and family, and decide how wide to open the door."
+          "text": "Through this year you meet more calls on your home from friends and family and decide how wide to open the door."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.day.early",
@@ -495,7 +495,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.hour",
           "form": "year",
-          "text": "You bring the people after you into one shared project this year, with their effort and yours pulling the same way."
+          "text": "With the people after you drawing together this year, you choose the part of the shared work you want to carry."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.frame.hour.b",
@@ -511,17 +511,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.year",
           "form": "year",
-          "text": "You go back over something from your first home this year, a grievance or a habit you thought was settled, one memory at a time."
+          "text": "Again this year, you meet an old grievance or habit from your first home and go over it one memory at a time."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.year.late",
           "form": "year.late",
-          "text": "You return this year to a story from your family's past, an old promise or a family habit, and give it a second look."
+          "text": "You return this year to a story from your family's past, an old promise or a habit, then give it a second look."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.year.early",
           "form": "year.early",
-          "text": "You go back to an old family habit or an old argument this year, and look at it again with older eyes."
+          "text": "You go back to an old family habit or argument this year, looking at it again with older eyes."
         }
       ]
     },
@@ -532,17 +532,17 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.month",
           "form": "year",
-          "text": "You find an old project back on your desk this year, a question you thought was done, and give it the hours it wants."
+          "text": "You give an old project the hours it wants this year, now that a question left half answered is back on your desk."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.month.late",
           "form": "year.late",
-          "text": "You see an old piece of unfinished business come round in your work this year, and finish it in short spells that leave your rest alone."
+          "text": "Once more this year, you take up a piece of unfinished business in your work and give it short spells that leave your rest alone."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.month.early",
           "form": "year.early",
-          "text": "You meet a lesson or a skill you thought you had finished with again this year, and try it more slowly than before."
+          "text": "Back at an old lesson or skill this year, you take it more slowly than before."
         }
       ]
     },
@@ -553,7 +553,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.day",
           "form": "year",
-          "text": "You come back to an old question at home this year, a habit or a plan set aside, and give it an evening or two."
+          "text": "Around the house this year, you return to a habit or a plan set aside and give it an evening or two."
         },
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.day.early",
@@ -569,7 +569,7 @@
         {
           "key": "TEMPLATED tpl_almanac · land.year.repeat.hour",
           "form": "year",
-          "text": "You pick up something left unfinished with the people after you this year, and go over it a piece at a time."
+          "text": "You pick up something you left unfinished alongside the people after you this year, then go over it piece by piece."
         }
       ]
     }

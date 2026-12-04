@@ -248,7 +248,7 @@
         {
           "key": "TEMPLATED tpl_chapters · ground.presses.release.lived.b",
           "form": "lived.b",
-          "text": "You had an easier time of the strain then, as the {e} wore itself out on the {g} underneath it held down."
+          "text": "You had an easier time of the strain then, as the {e} wore itself out holding down the {g} underneath."
         }
       ]
     },
@@ -343,7 +343,7 @@
         {
           "key": "TEMPLATED tpl_chapters · ground.matches.release.b",
           "form": "b",
-          "text": "You meet the strain here with nothing to soften it, as the {e} sits on a matching {g} underneath."
+          "text": "You meet the strain here with nothing to soften it, since the {g} underneath pulls the same way as the {e}."
         },
         {
           "key": "TEMPLATED tpl_chapters · ground.matches.release.lived.b",
