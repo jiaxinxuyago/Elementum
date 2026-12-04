@@ -918,7 +918,7 @@
   {
    "key": "ENERGY action · decade.grow.early.a",
    "kind": "decade_energy",
-   "text": "In those years you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you."
+   "text": "Back then you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you."
   },
   {
    "key": "ENERGY action · decade.grow.early.b",
@@ -968,7 +968,7 @@
   {
    "key": "ENERGY action · decade.release.lived.b",
    "kind": "decade_energy",
-   "text": "You shouldered {el} in those years as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked."
+   "text": "You shouldered {el} back then as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked."
   },
   {
    "key": "ENERGY body · decade.release.early.b",
@@ -983,12 +983,12 @@
   {
    "key": "ENERGY expression · decade.grow.late.lived.a",
    "kind": "decade_energy",
-   "text": "In those years {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away."
+   "text": "Back then {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away."
   },
   {
    "key": "ENERGY expression · decade.grow.late.lived.b",
    "kind": "decade_energy",
-   "text": "You met {el} in those years at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name."
+   "text": "You met {el} back then at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name."
   },
   {
    "key": "ENERGY expression · decade.grow.lived.a",
@@ -1033,7 +1033,7 @@
   {
    "key": "ENERGY mind · decade.grow.early.b",
    "kind": "decade_energy",
-   "text": "In those years {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you."
+   "text": "Back then {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you."
   },
   {
    "key": "ENERGY mind · decade.grow.late.lived.a",
@@ -1073,7 +1073,7 @@
   {
    "key": "ENERGY mind · decade.release.lived.a",
    "kind": "decade_energy",
-   "text": "You lived with {el} in those years as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep."
+   "text": "You lived with {el} back then as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep."
   },
   {
    "key": "ENERGY mind · decade.release.lived.b",
@@ -1093,12 +1093,12 @@
   {
    "key": "ENERGY order · decade.grow.late.lived.b",
    "kind": "decade_energy",
-   "text": "You knew {el} in those years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you."
+   "text": "You knew {el} back then as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you."
   },
   {
    "key": "ENERGY order · decade.grow.lived.b",
    "kind": "decade_energy",
-   "text": "You met {el} in those years in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight."
+   "text": "You met {el} back then in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight."
   },
   {
    "key": "ENERGY order · decade.release.early.b",

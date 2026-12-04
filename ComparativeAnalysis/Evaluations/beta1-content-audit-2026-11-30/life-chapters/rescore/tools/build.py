@@ -41,12 +41,38 @@ for k, f, t, n in LAND: add(L + k, f, t, n)
 for k, f, t, n in YEAR: add(k, f, t, n)
 for k, f, t, n in COMING: add(k, f, t, n)
 for k, f, t, n in OTHER: add(k, f, t, n)
-# R4-017 (rule 10): a lived decade line says "those years", not "these years". Owner samples are left as they are.
+# R4-017 (rule 10): a lived decade line no longer says "these years" for years long past. Owner samples are left as they
+# are. "those years" is tried first; where it would share a five-word run with another unit of the same energy (the gate's
+# rule; its fixed frames name "these years" only), the next plain past phrase is used.
+FRAME = re.compile(open(os.path.join(HERE, 'frame.re')).read())
+def runs(t):
+    t = re.sub(r'\{el\}|\{e\}', 'Metal', t).replace('{g}', 'Earth'); r = set()
+    for s in re.split(r'[.!?]', t):
+        w = re.findall(r"[a-z']+", s.lower())
+        for i in range(len(w) - 4):
+            x = ' '.join(w[i:i + 5])
+            if not FRAME.search(x): r.add(x)
+    return r
+grp = lambda k: (re.match(r'^ENERGY (\w+)', k) or [None, kind(k)])[1]
+VAR = [('those years', 'in those years', 'In those years', 'Through those years'), ('that time', 'back then', 'Back then', 'Through that time'),
+       ('that time', 'at that time', 'At that time', 'All through that time'), ('that stretch', 'in that stretch', 'In that stretch', 'Through that stretch'),
+       ('those days', 'in those days', 'In those days', 'Through those days')]
+def variant(v, i):
+    a, b, c, d = VAR[i]
+    return v.replace('Through these years', d).replace('In these years', c).replace('in these years', b).replace('these years', a)
 done = {r['key'] for r in rows}
+cur = dict(st); cur.update({r['key']: r['new'] for r in rows})
 for k, v in st.items():
     if re.search(r'· decade\.(grow|release)\.(lived|early|late\.lived)\.[ab]$', k) and 'these years' in v and k not in done:
         if k in samples: kept.append({'key': k, 'finding': 'rule 10; R4-017', 'note': 'Owner sample, kept: "these years" stays (rule 10 does not change samples).'}); continue
-        add(k, 'rule 10; R4-017', v.replace('these years', 'those years'), '"these years" becomes "those years"; no other change.')
+        others = set().union(*[runs(t) for kk, t in cur.items() if kk != k and grp(kk) == grp(k) and '· favours.' not in kk] + [set()])
+        pick = None
+        for i in range(len(VAR)):
+            cand = variant(v, i)
+            if not (runs(cand) & others): pick = cand; break
+        if pick is None: warn.append('R4-017: no variant clears the runs for ' + k); continue
+        cur[k] = pick
+        add(k, 'rule 10; R4-017', pick, 'A lived decade line in the past deixis ("these years" no longer); no other change.')
 
 for i, r in enumerate(rows): r['id'] = 'LC-RS%03d' % (i + 1)
 RESOLVER_YEAR = ('A reader under 16 in that year reads this child line in place of the year energy line ({base}); the resolver appends ".early" to the key it picks (the first or the second year of a pair) and falls back to it when the child key is missing. Your Almanac\'s Year page reads the same key for a reader under 16.')

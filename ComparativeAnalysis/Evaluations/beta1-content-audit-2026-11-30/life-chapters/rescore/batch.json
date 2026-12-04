@@ -1652,8 +1652,8 @@
   "key": "ENERGY action · decade.grow.early.a",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you.",
-  "new": "In those years you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "Back then you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS185",
@@ -1662,7 +1662,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} drew you out of the house in these years, with trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing.",
   "new": "{el} drew you out of the house in those years, with trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS186",
@@ -1671,7 +1671,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years you lived with {el} in practical plans you saw through, a house put in order and accounts kept straight. You took hold of what you had built and gave it your working days.",
   "new": "In those years you lived with {el} in practical plans you saw through, a house put in order and accounts kept straight. You took hold of what you had built and gave it your working days.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS187",
@@ -1680,7 +1680,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years {el} came to you through projects you could finish yourself, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly.",
   "new": "In those years {el} came to you through projects you could finish yourself, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS188",
@@ -1689,7 +1689,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} gave you a stretch of ventures and practical wins in these years. You took hold of chances others passed over, and several of them paid.",
   "new": "{el} gave you a stretch of ventures and practical wins in those years. You took hold of chances others passed over, and several of them paid.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS189",
@@ -1698,7 +1698,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years {el} pulled you different ways at once, with clubs, plans and errands. With a close friend beside you, you learned to choose one thing and stay with it.",
   "new": "In those years {el} pulled you different ways at once, with clubs, plans and errands. With a close friend beside you, you learned to choose one thing and stay with it.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS190",
@@ -1707,7 +1707,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You grew up with {el} in these years, in a busy home where the grown-ups worked and counted. You found ease with a cousin or a close friend and grew capable sooner than a child needs to.",
   "new": "You grew up with {el} in those years, in a busy home where the grown-ups worked and counted. You found ease with a cousin or a close friend and grew capable sooner than a child needs to.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS191",
@@ -1716,7 +1716,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "Through these years you met {el} as repairs, errands and accounts that kept piling up. You got through it by doing one job each morning and leaving the rest for the next day.",
   "new": "Through those years you met {el} as repairs, errands and accounts that kept piling up. You got through it by doing one job each morning and leaving the rest for the next day.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS192",
@@ -1725,7 +1725,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} reached you in these years through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free.",
   "new": "{el} reached you in those years through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS193",
@@ -1734,7 +1734,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} came at you in these years as bills, offers and chances that all wanted a piece of your time. You got through by saying no and by dropping whatever did not matter.",
   "new": "{el} came at you in those years as bills, offers and chances that all wanted a piece of your time. You got through by saying no and by dropping whatever did not matter.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS194",
@@ -1742,8 +1742,8 @@
   "key": "ENERGY action · decade.release.lived.b",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You shouldered {el} in these years as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked.",
-  "new": "You shouldered {el} in those years as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "You shouldered {el} back then as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS195",
@@ -1752,7 +1752,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} gave you a stubborn streak in these years, one that pushed against the grown-ups at home. You found that giving in on a small thing cooled you faster than winning any argument.",
   "new": "{el} gave you a stubborn streak in those years, one that pushed against the grown-ups at home. You found that giving in on a small thing cooled you faster than winning any argument.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS196",
@@ -1761,7 +1761,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years you met {el} in games you made up and things you built from scraps. You hit on something you were good at and showed it to anyone who would look.",
   "new": "In those years you met {el} in games you made up and things you built from scraps. You hit on something you were good at and showed it to anyone who would look.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS197",
@@ -1769,8 +1769,8 @@
   "key": "ENERGY expression · decade.grow.late.lived.a",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away.",
-  "new": "In those years {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "Back then {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS198",
@@ -1778,8 +1778,8 @@
   "key": "ENERGY expression · decade.grow.late.lived.b",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You met {el} in these years at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name.",
-  "new": "You met {el} in those years at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "You met {el} back then at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS199",
@@ -1788,7 +1788,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You lived with {el} in these years through work that let you make things your own way. You found your style, and people began to ask for it.",
   "new": "You lived with {el} in those years through work that let you make things your own way. You found your style, and people began to ask for it.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS200",
@@ -1797,7 +1797,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} made these years a lighter stretch for you, with good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first.",
   "new": "{el} made those years a lighter stretch for you, with good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS201",
@@ -1806,7 +1806,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You were a restless child in these years, and {el} made you want to try it all at once. You slowed down beside an older relative who listened to the whole plan and asked which part came first.",
   "new": "You were a restless child in those years, and {el} made you want to try it all at once. You slowed down beside an older relative who listened to the whole plan and asked which part came first.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS202",
@@ -1815,7 +1815,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "At the family table in these years you showed {el} as a sharp tongue with an opinion on each topic. You kept your welcome by letting the people after you finish their sentences.",
   "new": "At the family table in those years you showed {el} as a sharp tongue with an opinion on each topic. You kept your welcome by letting the people after you finish their sentences.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS203",
@@ -1824,7 +1824,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} reached you in these years through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure once you showed one to a friend and heard their view.",
   "new": "{el} reached you in those years through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure once you showed one to a friend and heard their view.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS204",
@@ -1833,7 +1833,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "At work in these years you lived with {el} as a fast answer, and it grated on the people above you. You won respect on the days you heard the whole brief before you answered it.",
   "new": "At work in those years you lived with {el} as a fast answer, and it grated on the people above you. You won respect on the days you heard the whole brief before you answered it.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS205",
@@ -1842,7 +1842,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You knew {el} in these years as a spell of appetite and easy spending. You listened to friends who kept you honest and held on to the fun without losing your footing.",
   "new": "You knew {el} in those years as a spell of appetite and easy spending. You listened to friends who kept you honest and held on to the fun without losing your footing.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS206",
@@ -1851,7 +1851,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years you met {el} in grown-ups who had time for you and let you learn at your own speed. You took their help without fuss and kept what they taught you.",
   "new": "In those years you met {el} in grown-ups who had time for you and let you learn at your own speed. You took their help without fuss and kept what they taught you.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS207",
@@ -1859,8 +1859,8 @@
   "key": "ENERGY mind · decade.grow.early.b",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you.",
-  "new": "In those years {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "Back then {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS208",
@@ -1869,7 +1869,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them.",
   "new": "In those years you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS209",
@@ -1878,7 +1878,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} came to you in these years through study, a course or a training that fitted. You picked up a way of thinking that you still use.",
   "new": "{el} came to you in those years through study, a course or a training that fitted. You picked up a way of thinking that you still use.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS210",
@@ -1887,7 +1887,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and learned that the cost was small.",
   "new": "In those years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and learned that the cost was small.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS211",
@@ -1896,7 +1896,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years {el} gave you more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try things before you felt sure.",
   "new": "In those years {el} gave you more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try things before you felt sure.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS212",
@@ -1905,7 +1905,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years you lived with {el} as grown-ups who did the things you could already do yourself. Out of doors, you found out what you could build and climb without help.",
   "new": "In those years you lived with {el} as grown-ups who did the things you could already do yourself. Out of doors, you found out what you could build and climb without help.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS213",
@@ -1914,7 +1914,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "Through these years you worried more with {el} than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you.",
   "new": "Through those years you worried more with {el} than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS214",
@@ -1923,7 +1923,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} showed up in these years as care you did not need, people doing for you what you could still do. You kept cooking and mending for yourself and kindly turned down the help you did not want.",
   "new": "{el} showed up in those years as care you did not need, people doing for you what you could still do. You kept cooking and mending for yourself and kindly turned down the help you did not want.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS215",
@@ -1931,8 +1931,8 @@
   "key": "ENERGY mind · decade.release.lived.a",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You lived with {el} in these years as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep.",
-  "new": "You lived with {el} in those years as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "You lived with {el} back then as more study than action, and what you knew sat unused. You got moving by making one small thing after another, until the knowing began to earn its keep.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS216",
@@ -1941,7 +1941,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} gave you a comfortable shelter in these years that made it easy to stay put. You stepped out of it on the days you had something to build or deliver, and found yourself braver than you thought.",
   "new": "{el} gave you a comfortable shelter in those years that made it easy to stay put. You stepped out of it on the days you had something to build or deliver, and found yourself braver than you thought.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS217",
@@ -1950,7 +1950,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years {el} reached you through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it.",
   "new": "In those years {el} reached you through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS218",
@@ -1959,7 +1959,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "In these years {el} gave you standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones.",
   "new": "In those years {el} gave you standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS219",
@@ -1967,8 +1967,8 @@
   "key": "ENERGY order · decade.grow.late.lived.b",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You knew {el} in these years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you.",
-  "new": "You knew {el} in those years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "You knew {el} back then as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS220",
@@ -1976,8 +1976,8 @@
   "key": "ENERGY order · decade.grow.lived.b",
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "You met {el} in these years in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight.",
-  "new": "You met {el} in those years in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "new": "You met {el} back then in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight.",
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS221",
@@ -1986,7 +1986,7 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "{el} weighed on you at school in these years, through tests and comparisons. You had help from someone at home who let you go slowly, and learned that slow was not the same as wrong.",
   "new": "{el} weighed on you at school in those years, through tests and comparisons. You had help from someone at home who let you go slowly, and learned that slow was not the same as wrong.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  },
  {
   "id": "LC-RS222",
@@ -1995,6 +1995,6 @@
   "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
   "old": "Family and neighbours pressed {el} on you in these years, each of them sure of what you owed. You found rest with a friend who wanted only your company.",
   "new": "Family and neighbours pressed {el} on you in those years, each of them sure of what you owed. You found rest with a friend who wanted only your company.",
-  "note": "\"these years\" becomes \"those years\"; no other change."
+  "note": "A lived decade line in the past deixis (\"these years\" no longer); no other change."
  }
 ]
