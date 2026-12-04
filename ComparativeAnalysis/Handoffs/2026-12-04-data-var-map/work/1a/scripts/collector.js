@@ -44,6 +44,7 @@
   const MARK = '.ink-level, .ink-thread, .ink-count, .ink-lift, .ink-ripples, .ink-ring, .ink-row, .al-meter, .al-loud, .al-mix, .al-prog, .al-btrack, .el-metric-track, .cb-mtrack, .dp-mtrack, .al-ring, .al-land, .al-five, .al-pills, .al-ribbon, .al-signs, .bpf, .mg-dbar, .ej-nbar, .yr-hex, .dp-life, .lifeline, .el-chardir-track, svg.mg-wheel, .wheel, [role="img"], [role="meter"], [role="progressbar"], [role="slider"], .lf-prog, .v5-cprog';
   const attrs = (e) => { const o = {}; for (const a of e.attributes) { if (/^data-/.test(a.name) && a.name !== 'data-lf-off') o[a.name] = ws(a.value).slice(0, 60); } const st = e.getAttribute('style'); if (st) { const cp = st.match(/--[a-z0-9-]+\s*:\s*[^;]+/gi); if (cp) o.vars = cp.join(';').slice(0, 120); const w = st.match(/(?:^|;)\s*(width|height|left|top|transform)\s*:\s*[^;]+/gi); if (w) o.style = w.join('').replace(/^;/, '').slice(0, 100); } return o; };
   const ariaOf = (e) => { const a = e.getAttribute('aria-label'); if (a) return ws(a); const t = e.querySelector && e.querySelector(':scope > title'); return t ? ws(t.textContent) : ''; };
+  const measureOf = (e) => { for (let p = e.parentElement, k = 0; p && k < 4; p = p.parentElement, k++) { const l = [...p.querySelectorAll(':scope .ink-lab, :scope .ej-mhead b, :scope [class$="lab"], :scope [class*="lab "], :scope > b, :scope > span > b')].find((x) => !x.contains(e) && !e.contains(x) && ws(x.textContent).length > 1 && ws(x.textContent).length <= 40); if (l) return ws(l.textContent); } return ''; };
   const collect = (scopeSel) => {
     const scope = (scopeSel && document.querySelector(scopeSel)) || document.body;
     const items = []; let ord = 0;
@@ -95,7 +96,8 @@
         const uses = [...e.querySelectorAll('use')].map((u) => ((u.getAttribute('href') || u.getAttribute('xlink:href') || '').split('#')[1] || '')).filter(Boolean);
         const it = { k: 'i', p: pathOf(e), b: box(e), o: ord++ }; const a = ariaOf(e) || ws((e.closest('[aria-label]') || {}).getAttribute?.('aria-label')); if (a) it.a = a.slice(0, 160);
         if (uses.length) it.use = [...new Set(uses)].slice(0, 12); else { it.fp = fp(e); it.vb = e.getAttribute('viewBox') || ''; it.sh = e.querySelectorAll('path,circle,rect,line,ellipse,polyline,polygon').length; }
-        if (e.matches(MARK) || e.closest(MARK)) it.mk = 1;
+        if ((e.matches(MARK) || e.closest(MARK)) && !e.matches('.cm-ico') && !e.closest('.ink-lab')) { it.mk = 1; it.c = ws(e.getAttribute('class')).slice(0, 80); const d = attrs(e); if (Object.keys(d).length) it.d = d; if (!ariaOf(e)) { const ml = measureOf(e); if (ml) it.ml = ml; } }
+        if (e.matches('.cm-ico')) { const row = e.closest('.ink-row, [aria-label]'); it.cm = ws((e.closest('.ink-lab') || {}).textContent || '').slice(0, 30); }
         items.push(it);
       }
       if (tag === 'img') { items.push({ k: 'g', via: 'img', p: pathOf(e), u: urlOf(`url(${e.currentSrc || e.src})`)[0], alt: ws(e.alt).slice(0, 80), b: box(e), o: ord++ }); }
@@ -109,7 +111,7 @@
         if (via !== 'bg') { const c = st.content; if (c && c !== 'none' && c !== 'normal') { const m = c.match(/^"(.*)"$/s); const t = m ? ws(m[1]) : (/url\(/.test(c) ? null : null); if (t) items.push({ k: 't', p: pathOf(e) + '::' + via, t: t.slice(0, 200), b: box(e), o: ord++, src: 'css' }); for (const u of urlOf(c)) items.push({ k: 'g', via: via + '-content', p: pathOf(e), u, b: box(e), o: ord++ }); } }
       }
       if (cs.listStyleImage && cs.listStyleImage !== 'none') for (const u of urlOf(cs.listStyleImage)) items.push({ k: 'g', via: 'list', p: pathOf(e), u, b: box(e), o: ord++ });
-      if (e.matches(MARK) && tag !== 'svg') { const it = { k: 'm', p: pathOf(e), c: ws(e.getAttribute('class')).slice(0, 120), b: box(e), o: ord++ }; const a = ws(e.getAttribute('aria-label')); if (a) it.a = a.slice(0, 200); const d = attrs(e); if (Object.keys(d).length) it.d = d; const kids = [...e.children].map((c) => ws(c.getAttribute('class'))).filter(Boolean); if (kids.length) it.kc = kids.slice(0, 14).join('|').slice(0, 200); items.push(it); }
+      if (e.matches(MARK) && tag !== 'svg') { const it = { k: 'm', p: pathOf(e), c: ws(e.getAttribute('class')).slice(0, 120), b: box(e), o: ord++ }; const a = ws(e.getAttribute('aria-label')); if (a) it.a = a.slice(0, 200); else { const ml = measureOf(e); if (ml) it.ml = ml; } const d = attrs(e); if (Object.keys(d).length) it.d = d; const kids = [...e.children].map((c) => ws(c.getAttribute('class'))).filter(Boolean); if (kids.length) it.kc = kids.slice(0, 14).join('|').slice(0, 200); items.push(it); }
       else if (tag === 'svg' && e.matches(MARK)) { const it = items[items.length - 1]; if (it && it.k === 'i') { it.c = ws(e.getAttribute('class')).slice(0, 120); const d = attrs(e); if (Object.keys(d).length) it.d = d; } }
     }
     return items;

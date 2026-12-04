@@ -7,3 +7,4 @@
 - 07:22 extras.mjs run for ref/seeker, ref/advisor, bal/free: self-check of 16 pages each found no visible text line missing from the collection
 - 07:47 pass 1 done: 57 jobs, 0 missed, 0 page errors. Coordinator asked for every disclosure opened at every tier: pass 2 (disclosures only, jobs2.txt, files p2-*) launched. build.py drops pass 1 door records when p2 files are present
 - 08:34 pass 2 and 3 (disclosures at every tier) done: 48 + 12 jobs, 0 missed, 0 page errors. Final build: 125 pages, 2983 fields. Outputs written: pages.json, fields_raw.json, walk_log.txt, SUMMARY.md, raw/. Server on 5190 stopped
+- 09:06 buddy check FAIL (4 blockers, 10 should fix). Rework started: walker and collector changes, new walks, new build rules

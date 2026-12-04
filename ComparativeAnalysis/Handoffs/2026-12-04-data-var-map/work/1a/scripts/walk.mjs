@@ -21,7 +21,7 @@ const cardSig = () => S.page.evaluate(() => {
   const g = first('.alp-guide'); const guide = g ? tx(g.querySelector('.on') || g.querySelector('b') || g) : '';
   const kids = [...u.children].filter((e) => !e.hasAttribute('data-lf-off')).map((c) => { const k = (c.getAttribute('class') || c.tagName.toLowerCase()).trim().split(/\s+/).slice(0, 2).join('.'); const gk = c.classList.contains('alp-sec') || c.classList.contains('dpp-body') || c.classList.contains('fit-b') ? '(' + [...c.children].map((x) => (x.getAttribute('class') || x.tagName.toLowerCase()).trim().split(/\s+/).slice(0, 2).join('.')).slice(0, 8).join(',') + ')' : ''; return k + gk; }).slice(0, 10).join(' ');
   const tab = [...document.querySelectorAll('.dpp-tab')].find((e) => V(e) && (e.classList.contains('on') || e.getAttribute('aria-selected') === 'true'));
-  return { leaf: (lf.getAttribute('data-leaf') || '').replace(/\d{4}-\d{2}-\d{2}/, 'DATE'), n: lf.querySelectorAll('.lf-prog i').length, at: lf.querySelectorAll('.lf-prog i.on').length, ucls: (u.getAttribute('class') || '').trim(), guide, ey: tx(first('.paper-ey, .dp-stepey, .al-l, .dmr-ey, .enp-ey, .fnp-ey')), h: tx(first('h1, h2, .paper-h, .paper-h2')), kids, tab: tab ? tx(tab) : '' };
+  const mainEl = [...document.querySelectorAll('main')].find(V); const secs = [...u.querySelectorAll('.alp-sec, .al-card')].filter((e) => !e.closest('[data-lf-off]') && V(e)).map((e) => tx([...e.querySelectorAll('h1, h2, .paper-h, .paper-h2, .paper-ey, .al-l')].find(V)).slice(0, 44)).filter(Boolean).slice(0, 8); const wkEl = u.matches('.alp-work, .adb-why') ? u : (u.querySelector('.alp-work, .adb-why') || u.closest('.alp-work')); return { main: mainEl ? (mainEl.getAttribute('class') || '').trim() : '', secs, wk: wkEl ? (wkEl.getAttribute('class') || '').trim() : '', leaf: (lf.getAttribute('data-leaf') || '').replace(/\d{4}-\d{2}-\d{2}/, 'DATE'), n: lf.querySelectorAll('.lf-prog i').length, at: lf.querySelectorAll('.lf-prog i.on').length, ucls: (u.getAttribute('class') || '').trim(), guide, ey: tx(first('.paper-ey, .dp-stepey, .al-l, .dmr-ey, .enp-ey, .fnp-ey')), h: tx(first('h1, h2, .paper-h, .paper-h2')), kids, tab: tab ? tx(tab) : '' };
 });
 const fingerprint = () => S.page.evaluate(() => { const V = window.__fc.vis; const lf = [...document.querySelectorAll('.lf')].find(V); const main = [...document.querySelectorAll('main, .cfb, .jscreen.active')].filter(V).map((e) => (e.getAttribute('class') || '') + (e.getAttribute('data-phase') || '') + (e.getAttribute('data-screen') || '')).join('|'); return [location.hash, window.__journeyScreen || '', window.__journeyElOpen || '', main, lf ? lf.getAttribute('data-leaf') + ':' + lf.querySelectorAll('.lf-prog i.on').length : '', document.querySelectorAll('.dpp-tab.on, [role="tab"][aria-selected="true"]').length ? [...document.querySelectorAll('.dpp-tab.on, [role="tab"][aria-selected="true"]')].map((e) => e.textContent.trim().slice(0, 12)).join(',') : ''].join(' # '); });
 const buttons = () => S.page.evaluate(() => { const V = window.__fc.vis; const out = []; const seen = {}; document.querySelectorAll('[data-fc-b]').forEach((e) => e.removeAttribute('data-fc-b')); for (const e of document.querySelectorAll('button, a, [role="button"], [role="tab"], summary')) { if (!V(e) || e.disabled) continue; if (e.closest('nav.tabbar')) continue; const p = window.__fc.pathOf(e); const t = ((e.getAttribute('aria-label') || '') + ' ' + (e.textContent || '')).replace(/\s+/g, ' ').trim().slice(0, 60); const k = p; const n = (seen[k] = (seen[k] || 0) + 1); e.setAttribute('data-fc-b', `${out.length}`); out.push({ p, t, n, i: out.length }); } return out; });
@@ -59,7 +59,9 @@ const probeDoors = async (label, sig, sub, reach) => {
     } else if (!d.eff) d.eff = 'none';
   }
 };
+const closeSheet = async () => { for (let k = 0; k < 3; k++) { const open = await S.page.evaluate(() => { const m = [...document.querySelectorAll('.mo-modal, .wordpop.open, .scov.open')].find((e) => window.__fc.vis(e)); if (!m) return false; const x = m.querySelector('[aria-label="Close"], .wp-x, .scclose') || [...m.querySelectorAll('button')].find((b) => /^(close|not now)$/i.test((b.getAttribute('aria-label') || b.textContent).trim())); if (x) x.click(); return true; }); if (!open) return; await S.esc(); await sleep(450); } };
 const snap = async (label, { scope = null, sub = '', sig = null, reach = null, doors = true } = {}) => {
+  if (!scope) await closeSheet();
   if (!PASS2) { const items = await S.collect(scope); const btn = (await buttons()).map((b) => [b.p, b.t.slice(0, 40)]); write({ id: label, run, sub, sig, scope, items, btn }); } else await S.scrollAll();
   if (DOORS && doors && reach) { try { await probeDoors(label, sig, sub, reach); } catch (e) { missed.push(`doors ${label}: ${String(e).slice(0, 120)}`); } }
 };
@@ -75,6 +77,14 @@ const cards = async (label, { sub = '', reach, max = 45, doors = true } = {}) =>
   return i + 1;
 };
 const STEP = process.env.STEP ? new RegExp(process.env.STEP) : null;
+const added = async (label, reach, sub = '') => {
+  if (tier !== 'advisor') return; await reach(); await S.rewind(); let base = 0; for (let k = 0; k < 45; k++) { base++; if (!(await S.next())) break; await sleep(300); }
+  const ok = await S.page.evaluate(() => { const d = [...document.querySelectorAll('.al-door')].find((e) => window.__fc.vis(e) && /read from|worked|解/.test(e.textContent)); if (!d) return false; d.click(); return true; }); await sleep(900); if (!ok) { say(`${label}: no workings door on the last page`); return; }
+  const n = (await cardSig())?.n || 0; let wi = 0;
+  if (n <= base) { say(`${label}: the door added no page (${base} to ${n})`); return; }
+  while (await S.next()) { await sleep(450); wi++; const sig = await cardSig(); const items = await S.collect(null); write({ id: label, run, sub, sig: { ...sig, wi, added: n - base }, items }, true); if (wi > 12) break; }
+  say(`${label.padEnd(26)} ${String(sub).padEnd(10)} door pages ${wi} (reader ${base} to ${n})`);
+};
 const step = async (name, fn) => { if (STEP && !STEP.test(name)) return; try { await fn(); } catch (e) { missed.push(`${name}: ${String(e).slice(0, 160)}`); } await S.esc(); };
 const jwait = async () => { await S.page.waitForFunction(() => typeof window.__journeyGo === 'function', null, { timeout: 8000 }).catch(() => {}); };
 const jr = async (...a) => { await S.go('app-reading', 700); await jwait(); await S.page.evaluate((x) => window.__journeyGo(...x), a); await sleep(950); };
@@ -122,13 +132,24 @@ if (want('upgrade')) await step('upgrade', async () => { await S.go('app-guidanc
 if (want('almanac')) {
   await step('almanac hub', async () => { const r = async () => { await S.go('app-reading', 500); await S.go('app-today', 1300); }; await r(); await snap('almanac.hub', { reach: r }); });
   await step('almanac day', async () => { const r = async () => { await alm('app-day'); }; await r(); await snap('almanac.day', { reach: r }); });
-  for (const [lab, tile] of [['almanac.day.sits', '.adb-tile-sits'], ['almanac.day.cond', '.adb-tile-cond']]) await step(lab, async () => { const r = async () => { await alm('app-day', tile); }; await r(); await cards(lab, { reach: r }); });
+  for (const [lab, tile] of [['almanac.day.sits', '.adb-tile-sits'], ['almanac.day.cond', '.adb-tile-cond']]) await step(lab, async () => { const r = async () => { await alm('app-day', tile); }; await r(); await cards(lab, { reach: r }); await added(lab + (lab.endsWith('cond') ? '.why' : '.work'), r); });
   await step('almanac month', async () => { const r = async () => { await alm('app-month'); }; await r(); await snap('almanac.month', { reach: r }); });
-  for (const [lab, tile] of [['almanac.month.sits', '.adb-tile-sits'], ['almanac.month.lands', '.amb-tile-lands']]) await step(lab, async () => { const r = async () => { await alm('app-month', tile); }; await r(); await cards(lab, { reach: r }); });
+  for (const [lab, tile] of [['almanac.month.sits', '.adb-tile-sits'], ['almanac.month.lands', '.amb-tile-lands']]) await step(lab, async () => { const r = async () => { await alm('app-month', tile); }; await r(); await cards(lab, { reach: r }); if (lab.endsWith('sits')) await added(lab + '.work', r); });
   for (const yr of [1, 0, 2]) {
     const ysub = ['before', 'now', 'after'][yr];
-    await step(`almanac year ${ysub}`, async () => { const r = async () => { await alm('app-year', null, yr); }; await r(); await snap('almanac.year', { sub: ysub, reach: r, doors: yr === 1 }); });
-    for (const [lab, tile] of [['almanac.year.energy', '.yc-tile-energy'], ['almanac.year.zodiac', '.yc-tile-zodiac'], ['almanac.year.measures', '.yc-tile-measures']]) await step(`${lab} ${ysub}`, async () => { const r = async () => { await alm('app-year', tile, yr); }; await r(); const fp = await fingerprint(); if (!/lf|almanac-year/.test(fp) && !(await S.count('.lf'))) { say(`${lab} ${ysub}: tile does not open a reader (${tier})`); await snap(lab + '.locked', { sub: ysub, doors: false }); return; } await cards(lab, { sub: ysub, reach: r, doors: yr === 1 }); });
+    const mainCls = () => S.page.evaluate(() => { const m = [...document.querySelectorAll('main')].find((e) => window.__fc.vis(e)); return m ? (m.getAttribute('class') || '').trim() : ''; });
+    let isNew = true;
+    await step(`almanac year ${ysub}`, async () => { const r = async () => { await alm('app-year', null, yr); await closeSheet(); }; await r(); const mc = await mainCls(); isNew = /\byc\b/.test(mc);
+      if (isNew) { await snap('almanac.year', { sub: ysub, sig: { main: mc }, reach: r, doors: yr === 1 }); return; }
+      say(`almanac.year ${ysub}: not the new year page (main "${mc}")`);
+      if (await S.count('.lf')) await cards('almanac.year.other', { sub: ysub, reach: r, doors: false }); else await snap('almanac.year.other', { sub: ysub, sig: { main: mc }, doors: false }); });
+    if (!isNew) continue;
+    for (const [lab, tile] of [['almanac.year.energy', '.yc-tile-energy'], ['almanac.year.zodiac', '.yc-tile-zodiac'], ['almanac.year.measures', '.yc-tile-measures']]) await step(`${lab} ${ysub}`, async () => {
+      const r = async () => { await alm('app-year', null, yr); await closeSheet(); await markOld(); await S.click(tile, 0, 900); }; await r();
+      const ov = await overlayNew();
+      if (ov.cls != null && /mo-modal/.test(ov.cls)) { const items = await S.page.evaluate(() => window.__fc.collect('[data-fc-scope]')); write({ id: 'almanac.year>pop', run, sub: ysub, sig: { pop: ov.cls, aria: ov.aria, h: ov.h, from: tile.slice(1) + ' (a tile that is locked)' }, items }, true); await closeSheet(); say(`${lab} ${ysub}: the tile opens the upgrade sheet (${tier})`); return; }
+      if (!(await S.count('.lf'))) { say(`${lab} ${ysub}: the tile opens nothing (${tier})`); return; }
+      await cards(lab, { sub: ysub, reach: r, doors: yr === 1 }); });
   }
 }
 // ---- H. compatibility ----------------------------------------------------
@@ -139,7 +160,7 @@ if (want('compat')) {
     const shot = async (sub) => { const p = await phase(); if (p) await snap('compat.add.' + p, { sub, doors: false }); return p; };
     await S.go('app-compat', 600); await S.go('compat-friends', 1100); await shot('empty');
     await S.page.fill('.cfb-field input', 'Mara').catch(() => {}); await sleep(300); await shot('named'); await S.click('.cfb-next', 0, 900);
-    await shot('named'); await S.click('.cfb-next', 0, 900);   // date -> hour
+    await shot('named'); for (const turn of [[4, 5, 3], [11, 8, 9]]) { await S.page.evaluate((t) => { const sc = [...document.querySelectorAll('.cfb-wheels *')].filter((e) => e.scrollHeight > e.clientHeight + 30 && /(auto|scroll)/.test(getComputedStyle(e).overflowY)); sc.forEach((e, i) => { const row = e.firstElementChild ? (e.querySelector('[role="option"], li, div') || e.firstElementChild).getBoundingClientRect().height || 36 : 36; e.scrollTop += row * (t[i] || 0); e.dispatchEvent(new Event('scroll', { bubbles: true })); }); }, turn); await sleep(900); await S.click('.cfb-next', 0, 900); await shot('date' + turn[0]); await S.click('.cfb-link.soft', 0, 800); await shot('date' + turn[0]); await S.click('.cfb-prev', 0, 600); await S.click('.cfb-prev', 0, 600); } await S.click('.cfb-next', 0, 900);   // date -> hour
     await shot('named'); await S.click('.cfb-link:not(.soft)', 0, 800); await shot('named');   // hourwindow
     await S.click('.cfb-opt', 2, 300); await S.click('.cfb-next', 0, 900); await shot('named');   // gender
     await S.click('.cfb-opt', 2, 300); await shot('named'); await S.click('.cfb-next', 0, 900); await shot('named');   // current

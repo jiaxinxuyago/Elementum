@@ -26,3 +26,4 @@
 - found: a door that adds pages to a reader (the Advisor's workings) was opened and only its first page read. deepwalk.mjs now walks every page a tap opens. Second deep pass started for reading, almanac, compat (ref advisor, ref seeker, bal advisor)
 - second deep pass done (3 runs, 0 failed). Dev server on 5191 stopped
 - AFTER THE BUDDY CHECK, DONE: all six JSON files and SUMMARY.md rebuilt (section 9 lists each QA finding and the change). Order to make them again: codemap.mjs > inv_station.py (uses keygram.py) > inv_code.mjs > map_content.mjs > assets.py > deepwalk.mjs runs (server on 5191) > probe_walk.py > build_outputs.py > inv_icons.mjs > build_outputs2.py > build_outputs3.py > build_summary.py
+- second check: narrow FAIL. Reading QA2.md and rulings section E

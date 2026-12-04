@@ -11,17 +11,19 @@ export const CHARTS = {
   b: { year: 1990, month: 9, day: 17, hour: 5 },
   bal: { year: 1995, month: 5, day: 13, hour: 16 },
   nohour: { year: 1995, month: 5, day: 5, hour: null, hourUnknown: true },
+  c5: { year: 1984, month: 7, day: 22, hour: 9 },
+  c6: { year: 1968, month: 12, day: 25, hour: null, hourUnknown: true },
   x1: { year: 1988, month: 2, day: 14, hour: 7 },
   x2: { year: 1979, month: 9, day: 3, hour: 22 },
   x3: { year: 2001, month: 11, day: 27, hour: 13 },
 };
-export async function open({ date = null, ls = {} } = {}) {
+export async function open({ date = null, ls = {}, motion = 'reduce' } = {}) {
   const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
   const errs = []; const S = { browser, errs, ctx: null, page: null, date, ls };
   S.fresh = async (d = S.date) => {
     if (S.ctx) await S.ctx.close();
     S.date = d;
-    S.ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+    S.ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: motion });
     if (d) await S.ctx.clock.setFixedTime(new Date(d));
     await S.ctx.addInitScript((kv) => { try { localStorage.setItem('elm.dev.device', 'off'); localStorage.removeItem('elm.dev.design'); for (const [k, v] of Object.entries(kv)) localStorage.setItem(k, v); } catch {} }, S.ls);
     await S.ctx.addInitScript({ path: path.join(HERE, 'collector.js') });
