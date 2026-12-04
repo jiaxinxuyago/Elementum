@@ -13,6 +13,6 @@ page('guidance.hub', signal={'route': 'app-guidance', 'journey_screen': 'gcat', 
     F('Blueprint scene: structure name in Chinese', ['code.chartDepth.STRUCTURE_NAME'], 'text.vocab', [5], singleton=True, note='depth.blueprint.zh, for example 食神格 (GuidanceHub.jsx:51). Free and Seeker see it too. The reading is Advisor.'),
     F('Scene headline', [V('code.JourneyStage.v5Next', when='Domains and Life Chapters'), V('code.positions.DOMAIN_TAXONOMY', when='Domains: the one or two domain names'), V('code.positions.GATES', when='Life Chapters: the chapter name'),
                          V('code.depthResolve.stars_claim', when='Stars'), V('code.chartDepth.STRUCTURE_NAME', when='Blueprint: "A {name} structure"')], 'text.teaser', [21], singleton=True,
-      note='One line under each scene, the same line that heads the section (lines = v5Next, JourneyStage.jsx:597 to 602). ×4 scenes.'),
+      note='One line under each scene, the same line that heads the section (lines = v5Next, JourneyStage.jsx:595 to 600). ×4 scenes.'),
 ], fixed=[2, 3, 8] + R(13, 20) + R(22, 35), chrome=True,
    notes='A catalogue: the handscroll with four scenes (Domains, Life Chapters, Stars, Blueprint), and the desk under it with the Mentor and the Codex. The Mentor row shows a lock and "Advisor" to Free and Seeker.')

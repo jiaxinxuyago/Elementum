@@ -27,3 +27,11 @@
 - done: guidance.stars.guests
 - done: guidance.stars.open
 - done: guidance.stars.years
+- done: guidance.hub
+- done: guidance.mentor
+- done: codex.entry
+- done: codex.hub
+- all 30 pages written. disputes_2.md written. check_2.py passes (822 raw fields traced, 274 fields)
+- every file and line cited in the notes and proofs was printed against the code and corrected
+- to rebuild: python3 p2_src/build.py, then python3 check_2.py
+- final: 30 pages, 280 fields, 822 raw fields traced (459 to a field, 363 to fixed), 37 variables needed, 7 disputes. check_2.py PASS

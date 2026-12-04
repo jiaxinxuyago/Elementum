@@ -119,7 +119,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Header: three keywords",
@@ -369,7 +369,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         }
       ],
       "fixed": {
@@ -436,7 +436,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Measure: name",
@@ -475,7 +475,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "DM_ICON[b.key] (dayMeasureIcons.js:33). NEW_AXIS: DAY_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
+          "note": "DM_ICON[b.key] (dayMeasureIcons.js:36). NEW_AXIS: DAY_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart."
         },
         {
           "field": "Measure: where it stands, in words",
@@ -548,7 +548,7 @@
               "var": "tpl_almanac · ENERGY · day",
               "axis": "FAMILY_ENERGY_STATE",
               "count": 17,
-              "when": "today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:192)"
+              "when": "today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:193)"
             },
             {
               "var": "MEASURES.day_line",
@@ -665,7 +665,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -825,7 +825,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Eyebrow: the sign of the day",
@@ -897,7 +897,7 @@
             "NOT_IN_STATION",
             "COUNT_UNPROVEN"
           ],
-          "note": "b.facts of each measure (engine/dayMetrics.js:112 to 147), two to five sentences a measure. The Advisor layer only (UX-R1). The condition word in one of them is the engine's own spelling of Overfueled, Balanced, Underfueled. NEW_AXIS: DAY_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. COUNT_UNPROVEN: The 142 sentences are the audit's count, not recounted."
+          "note": "b.facts of each measure (engine/dayMetrics.js:113 to 147), two to five sentences a measure. The Advisor layer only (UX-R1). The condition word in one of them is the engine's own spelling of Overfueled, Balanced, Underfueled. NEW_AXIS: DAY_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. COUNT_UNPROVEN: The 142 sentences are the audit's count, not recounted."
         }
       ],
       "fixed": {
@@ -962,7 +962,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Facts each measure was read from",
@@ -1011,7 +1011,7 @@
             "NOT_IN_STATION",
             "COUNT_UNPROVEN"
           ],
-          "note": "b.facts of each measure (engine/dayMetrics.js:112 to 147), two to five sentences a measure. The Advisor layer only (UX-R1). The condition word in one of them is the engine's own spelling of Overfueled, Balanced, Underfueled. NEW_AXIS: DAY_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. COUNT_UNPROVEN: The 142 sentences are the audit's count, not recounted."
+          "note": "b.facts of each measure (engine/dayMetrics.js:113 to 147), two to five sentences a measure. The Advisor layer only (UX-R1). The condition word in one of them is the engine's own spelling of Overfueled, Balanced, Underfueled. NEW_AXIS: DAY_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: DAY_MEASURE: A measure of a day against the chart, not a standing class of the chart. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. COUNT_UNPROVEN: The 142 sentences are the audit's count, not recounted."
         }
       ],
       "fixed": {
@@ -1068,7 +1068,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Codex door: the topic it names",
@@ -1154,7 +1154,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -1385,7 +1385,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -1466,7 +1466,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "stripArt(dayMaster.stem, energy.el) (AlmanacDayB1.jsx:226): the reader's Day Master with the element of the day. NEW_AXIS: STEM_ELEMENT: No folder in the station and no name in REA_01."
+          "note": "stripArt(dayMaster.stem, energy.el) (AlmanacDayB1.jsx:229): the reader's Day Master with the element of the day. NEW_AXIS: STEM_ELEMENT: No folder in the station and no name in REA_01."
         },
         {
           "field": "Echo line (the month presses the same gate)",
@@ -1484,7 +1484,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "L.echo: echo.{gate}, drawn when the day hits, hard, a gate the month already hits hard (almanacResolve.js:93). Every tier reads it. The walk met it at Advisor only. NEW_AXIS: GATE: No folder in the station and no name in REA_01."
+          "note": "L.echo: echo.{gate}, drawn when the day hits, hard, a gate the month already hits hard (almanacResolve.js:92). Every tier reads it. The walk met it at Advisor only. NEW_AXIS: GATE: No folder in the station and no name in REA_01."
         },
         {
           "field": "Day reading: what leads the day",
@@ -1638,7 +1638,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Eyebrow: the date and the element of the day",
@@ -1787,7 +1787,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "×up to 6 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "×up to 6 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         }
       ],
       "fixed": {
@@ -1854,7 +1854,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Loudness ripples",
@@ -2127,7 +2127,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Five energies: share of each element (dot size and percent)",
@@ -2270,7 +2270,7 @@
           "singleton": false,
           "sel": "main.al.adb.adb-page > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "How often this lead comes round",
@@ -2416,7 +2416,7 @@
           "singleton": false,
           "sel": "div.al-land > div.al-landrow > span.al-landgate.hit > em~9/400",
           "flags": [],
-          "note": "\"you · 31\" on the live gate (liveGateAt, engine/almanac/index.js:123)."
+          "note": "\"you · 31\" on the live gate (liveGateAt, engine/almanac/index.js:127)."
         },
         {
           "field": "Landing clause",
@@ -2513,7 +2513,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "periodArt(\"day\", el) in periodArt.js:31: the yin painting of the day's element (hero_{el}_yin). Five of the ten paintings can show here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
+          "note": "periodArt(\"day\", el) in periodArt.js:30: the yin painting of the day's element (hero_{el}_yin). Five of the ten paintings can show here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
         },
         {
           "field": "Day tile: element ink dot",
@@ -2558,7 +2558,7 @@
           "flags": [
             "NOT_IN_STATION"
           ],
-          "note": "\"Today · Fri 4 Dec · a Water day\", built in AlmanacHubB1.jsx:61. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"Today · Fri 4 Dec · a Water day\", built in AlmanacHubB1.jsx:59. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Day tile: headline",
@@ -2591,7 +2591,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Day tile: three keywords",
@@ -2678,7 +2678,7 @@
           "singleton": false,
           "sel": "div.ahb-tile.ahb-row.ahb-month > span.ahb-body > span.ahb-top > span.ahb-ey",
           "flags": [],
-          "note": "\"This month · 7 Nov to 6 Dec\": the first and last day of the solar month (AlmanacHubB1.jsx:66)."
+          "note": "\"This month · 7 Nov to 6 Dec\": the first and last day of the solar month (AlmanacHubB1.jsx:64)."
         },
         {
           "field": "Month tile: headline",
@@ -2711,7 +2711,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Month tile: three keywords",
@@ -2790,7 +2790,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "AlmanacHubB1.jsx:38: useArtSrc(sectionArt(\"yearsign\", ...), periodArt(\"year\", el)). The same rule as the Year page. NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
+          "note": "AlmanacHubB1.jsx:37: useArtSrc(sectionArt(\"yearsign\", ...), periodArt(\"year\", el)). The same rule as the Year page. NEW_AXIS: JIAZI: No folder in the station and no name in REA_01. SPECIAL_FAMILY: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未)."
         },
         {
           "field": "Year tile: eyebrow (the element of the year)",
@@ -2809,7 +2809,7 @@
           "flags": [
             "NOT_IN_STATION"
           ],
-          "note": "\"This year · a Fire year\" (AlmanacHubB1.jsx:67). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"This year · a Fire year\" (AlmanacHubB1.jsx:65). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Year tile: headline",
@@ -2842,7 +2842,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). The year's tile reads the same head units as a day and a month. NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). The year's tile reads the same head units as a day and a month. NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Year tile: three keywords",
@@ -2911,7 +2911,7 @@
           "singleton": false,
           "sel": "main.al.ahb > div.ahb-tile.ahb-decade > span.ahb-top > span.ahb-ey",
           "flags": [],
-          "note": "\"Life chapter · 2017 to 2026\": the first and last year of the decade the reader is in, from the chart's decades (AlmanacHubB1.jsx:70, almanacResolve.js:165)."
+          "note": "\"Life chapter · 2017 to 2026\": the first and last year of the decade the reader is in, from the chart's decades (AlmanacHubB1.jsx:68, almanacResolve.js:165)."
         },
         {
           "field": "Decade tile: year of the decade, in words and as beads",
@@ -2929,7 +2929,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "\"Year k of 10\" and BeadCount k of 10 (AlmanacHubB1.jsx:71). The census read the beads as a count of seats or stars, which is wrong (QA2 note 6). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+          "note": "\"Year k of 10\" and BeadCount k of 10 (AlmanacHubB1.jsx:69). The census read the beads as a count of seats or stars, which is wrong (QA2 note 6). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
         }
       ],
       "fixed": {
@@ -3067,7 +3067,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Header: three keywords",
@@ -3158,7 +3158,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. The tile shows its first sentence (firstSentence). Free sees no line on this tile (AlmanacMonthB1.jsx:153: tease only for Seeker). NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
+          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. The tile shows its first sentence (firstSentence). Free sees no line on this tile (AlmanacMonthB1.jsx:152: tease only for Seeker). NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
         },
         {
           "field": "Tile \"Where it lands\": headline",
@@ -3323,7 +3323,7 @@
           "singleton": false,
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Part of life: name",
@@ -3535,7 +3535,7 @@
           "singleton": false,
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Eyebrow: the date and the element of the month",
@@ -3724,7 +3724,7 @@
           "singleton": false,
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Eyebrow: the date and the element of the month",
@@ -3764,7 +3764,7 @@
           "singleton": false,
           "sel": "div.alp-sec > div.al-list > div.al-li > span.d",
           "flags": [],
-          "note": "×up to 5 rows: the loud days still ahead in the month (m.marked, almanacResolve.js:176, and AlmanacMonthB1.jsx:95). Not tappable here."
+          "note": "×up to 5 rows: the loud days still ahead in the month (m.marked, almanacResolve.js:176, and AlmanacMonthB1.jsx:93). Not tappable here."
         },
         {
           "field": "Days to plan around this month: element ink dot",
@@ -3818,7 +3818,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "×up to 5 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "×up to 5 rows. headline() in almanacResolve.js:47 joins two units of TEMPLATED/tpl_almanac.json with \", and\" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md). NEW_AXIS: PERIOD_LEAD: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PERIOD_LEAD: Computed from a day against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Codex door: the topic it names",
@@ -3838,7 +3838,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "Clashes and combinations when the month lands on a gate, The five elements otherwise (AlmanacMonthB1.jsx:117). The walk met one of the two on every month it saw, so the census calls it a label. It is data. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
+          "note": "Clashes and combinations when the month lands on a gate, The five elements otherwise (AlmanacMonthB1.jsx:113). The walk met one of the two on every month it saw, so the census calls it a label. It is data. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
         }
       ],
       "fixed": {
@@ -3906,7 +3906,7 @@
           "singleton": false,
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Painting of the month",
@@ -4017,7 +4017,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. Seeker and Advisor read it (AlmanacMonthB1.jsx:104). Free reads the thread and the advice, then a lock line. The planned portrait is what Free is to read in this place. NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
+          "note": "landing() in almanacResolve.js:82 picks one unit by what leads the period. Seeker and Advisor read it (AlmanacMonthB1.jsx:100). Free reads the thread and the advice, then a lock line. The planned portrait is what Free is to read in this place. NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
         },
         {
           "field": "Advice line",
@@ -4105,7 +4105,7 @@
           "singleton": false,
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Loudness ripples",
@@ -4378,7 +4378,7 @@
           "singleton": false,
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "Five energies: share of each element (dot size and percent)",
@@ -4580,7 +4580,7 @@
           "singleton": false,
           "sel": "main.al.adb.amb > div.alp-host > div.lf-bar > div.lf-prog",
           "flags": [],
-          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:62)."
+          "note": "The dots and the line \"k of n · m min\" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, AlmanacDayB1.jsx:63)."
         },
         {
           "field": "How often this lead comes round",
@@ -4726,7 +4726,7 @@
           "singleton": false,
           "sel": "div.al-land > div.al-landrow > span.al-landgate.hit > em~9/400",
           "flags": [],
-          "note": "\"you · 31\" on the live gate (liveGateAt, engine/almanac/index.js:123)."
+          "note": "\"you · 31\" on the live gate (liveGateAt, engine/almanac/index.js:127)."
         },
         {
           "field": "Landing clause",
@@ -4824,7 +4824,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:160): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
+          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:182): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
         },
         {
           "field": "Your seat: Day Master seal",
@@ -4856,7 +4856,7 @@
           "singleton": true,
           "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 108), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -4872,7 +4872,7 @@
           "singleton": true,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > small~10/400/uc",
           "flags": [],
-          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:151)."
+          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:165)."
         },
         {
           "field": "Their seat: name",
@@ -4888,7 +4888,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > span.cfb-lab",
           "flags": [],
-          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:105)."
+          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:106)."
         },
         {
           "field": "Their seat: Day Master seal",
@@ -4904,7 +4904,7 @@
           "singleton": false,
           "sel": "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > img.cfb-seal",
           "flags": [],
-          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:69). Their own chart data: one of STEM 10."
+          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:71). Their own chart data: one of STEM 10."
         },
         {
           "field": "Their seat: archetype name",
@@ -4936,7 +4936,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small~10/400/uc",
           "flags": [],
-          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:156)."
+          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:177)."
         },
         {
           "field": "Their seat: birth hour",
@@ -4952,7 +4952,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small.cfb-hr",
           "flags": [],
-          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:157)."
+          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:178)."
         },
         {
           "field": "Question and help line: their name set in",
@@ -4969,7 +4969,7 @@
           "singleton": false,
           "sel": "div.cfb > div.cfb-in > form.cfb-body.paper > h1.paper-h",
           "flags": [],
-          "note": "\"Which current moves through {name}?\" and \"Either choice only sets which way {name}’s life chapters run.\" (CompatFriendB1.jsx:251 and 252). An interface sentence with one slot."
+          "note": "\"Which current moves through {name}?\" and \"Either choice only sets which way {name}’s life chapters run.\" (CompatFriendB1.jsx:261 and 262). An interface sentence with one slot."
         }
       ],
       "fixed": {
@@ -5046,7 +5046,7 @@
           "singleton": true,
           "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 108), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5062,7 +5062,7 @@
           "singleton": true,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > small~10/400/uc",
           "flags": [],
-          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:151)."
+          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:165)."
         },
         {
           "field": "Their seat: name",
@@ -5078,7 +5078,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > span.cfb-lab",
           "flags": [],
-          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:105)."
+          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:106)."
         },
         {
           "field": "Question: their name set in",
@@ -5095,7 +5095,7 @@
           "singleton": false,
           "sel": "div.cfb > div.cfb-in > form.cfb-body.paper > h1.paper-h",
           "flags": [],
-          "note": "\"When was {name} born?\" or \"When were they born?\" (CompatFriendB1.jsx:187). An interface sentence with one slot."
+          "note": "\"When was {name} born?\" or \"When were they born?\" (CompatFriendB1.jsx:203). An interface sentence with one slot."
         },
         {
           "field": "Date wheels: the day, month and year picked",
@@ -5111,7 +5111,7 @@
           "singleton": false,
           "sel": "form.cfb-body.paper > div.cfb-input > div.cfb-wheels.three > div~30/500",
           "flags": [],
-          "note": "Three scroll pickers (CompatFriendB1.jsx:191 to 193). The values are every day, month and year from 1900. What is picked is the reader's input."
+          "note": "Three scroll pickers (CompatFriendB1.jsx:207 to 209). The values are every day, month and year from 1900. What is picked is the reader's input."
         }
       ],
       "fixed": {
@@ -5179,7 +5179,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:160): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
+          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:182): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
         },
         {
           "field": "Your seat: Day Master seal",
@@ -5211,7 +5211,7 @@
           "singleton": true,
           "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 108), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5227,7 +5227,7 @@
           "singleton": true,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > small~10/400/uc",
           "flags": [],
-          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:151)."
+          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:165)."
         },
         {
           "field": "Their seat: name",
@@ -5243,7 +5243,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > span.cfb-lab",
           "flags": [],
-          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:105)."
+          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:106)."
         },
         {
           "field": "Their seat: Day Master seal",
@@ -5259,7 +5259,7 @@
           "singleton": false,
           "sel": "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > img.cfb-seal",
           "flags": [],
-          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:69). Their own chart data: one of STEM 10."
+          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:71). Their own chart data: one of STEM 10."
         },
         {
           "field": "Their seat: archetype name",
@@ -5291,7 +5291,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small~10/400/uc",
           "flags": [],
-          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:156)."
+          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:177)."
         },
         {
           "field": "Their seat: birth hour",
@@ -5307,7 +5307,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small.cfb-hr",
           "flags": [],
-          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:157)."
+          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:178)."
         },
         {
           "field": "Question and help line: their name set in",
@@ -5324,7 +5324,7 @@
           "singleton": false,
           "sel": "div.cfb > div.cfb-in > form.cfb-body.paper > h1.paper-h",
           "flags": [],
-          "note": "\"What is {name}’s gender?\" and \"It sets which way {name}’s life chapters run.\" (CompatFriendB1.jsx:236 and 237). An interface sentence with one slot."
+          "note": "\"What is {name}’s gender?\" and \"It sets which way {name}’s life chapters run.\" (CompatFriendB1.jsx:246 and 247). An interface sentence with one slot."
         }
       ],
       "fixed": {
@@ -5386,7 +5386,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:160): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
+          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:182): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
         },
         {
           "field": "Your seat: Day Master seal",
@@ -5418,7 +5418,7 @@
           "singleton": true,
           "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 108), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5434,7 +5434,7 @@
           "singleton": true,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > small~10/400/uc",
           "flags": [],
-          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:151)."
+          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:165)."
         },
         {
           "field": "Their seat: name",
@@ -5450,7 +5450,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > span.cfb-lab",
           "flags": [],
-          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:105)."
+          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:106)."
         },
         {
           "field": "Their seat: Day Master seal",
@@ -5466,7 +5466,7 @@
           "singleton": false,
           "sel": "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > img.cfb-seal",
           "flags": [],
-          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:69). Their own chart data: one of STEM 10."
+          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:71). Their own chart data: one of STEM 10."
         },
         {
           "field": "Their seat: archetype name",
@@ -5498,7 +5498,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small~10/400/uc",
           "flags": [],
-          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:156)."
+          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:177)."
         },
         {
           "field": "Their seat: birth hour",
@@ -5514,7 +5514,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small.cfb-hr",
           "flags": [],
-          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:157)."
+          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:178)."
         },
         {
           "field": "Question: their name set in",
@@ -5531,7 +5531,7 @@
           "singleton": false,
           "sel": "div.cfb > div.cfb-in > form.cfb-body.paper > h1.paper-h",
           "flags": [],
-          "note": "\"Do you know {name}’s hour of birth?\" (CompatFriendB1.jsx:201). An interface sentence with one slot."
+          "note": "\"Do you know {name}’s hour of birth?\" (CompatFriendB1.jsx:217). An interface sentence with one slot."
         },
         {
           "field": "Hour wheel: the hour picked",
@@ -5547,7 +5547,7 @@
           "singleton": false,
           "sel": "form.cfb-body.paper > div.cfb-input > div.cfb-wheels.one > div~30/500",
           "flags": [],
-          "note": "One scroll picker, 00:00 to 23:00 (CompatFriendB1.jsx:204)."
+          "note": "One scroll picker, 00:00 to 23:00 (CompatFriendB1.jsx:220)."
         }
       ],
       "fixed": {
@@ -5610,7 +5610,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:160): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
+          "note": "energyHero(other.element, other.stem) (CompatFriendB1.jsx:182): the painting of their Day Master's element and polarity. Before the date is in, the door painting stands here. NEW_AXIS: ELEMENT_POLARITY: No folder in the station and no name in REA_01."
         },
         {
           "field": "Your seat: Day Master seal",
@@ -5642,7 +5642,7 @@
           "singleton": true,
           "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 108), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5658,7 +5658,7 @@
           "singleton": true,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > small~10/400/uc",
           "flags": [],
-          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:151)."
+          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:165)."
         },
         {
           "field": "Their seat: name",
@@ -5674,7 +5674,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > span.cfb-lab",
           "flags": [],
-          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:105)."
+          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:106)."
         },
         {
           "field": "Their seat: Day Master seal",
@@ -5690,7 +5690,7 @@
           "singleton": false,
           "sel": "div.cfb-pair > div.cfb-seat.them > span.cfb-ring > img.cfb-seal",
           "flags": [],
-          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:69). Their own chart data: one of STEM 10."
+          "note": "The seal of the added person's Day Master, worked from the date just entered (pairOf, CompatFriendB1.jsx:71). Their own chart data: one of STEM 10."
         },
         {
           "field": "Their seat: archetype name",
@@ -5722,7 +5722,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small~10/400/uc",
           "flags": [],
-          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:156)."
+          "note": "The date entered, \"1 Jan 1991\" (knownDate, CompatFriendB1.jsx:177)."
         },
         {
           "field": "Their seat: birth hour",
@@ -5738,7 +5738,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > small.cfb-hr",
           "flags": [],
-          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:157)."
+          "note": "The hour entered, the part of the day picked, or \"Hour not known\" (knownHour, CompatFriendB1.jsx:178)."
         }
       ],
       "fixed": {
@@ -5855,7 +5855,7 @@
           "singleton": true,
           "sel": "div.el-frame > div.cfb > div.cfb-in > div.cfb-pair",
           "flags": [],
-          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 107), which the census took as a mark."
+          "note": "archetypeOf(user.stem) (CompatFriendB1.jsx:66). The two seats also carry one spoken label for a screen reader, \"You, {archetype}. {name}, {archetype}.\" (line 108), which the census took as a mark."
         },
         {
           "field": "Your seat: sign in words",
@@ -5871,7 +5871,7 @@
           "singleton": true,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat > small~10/400/uc",
           "flags": [],
-          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:151)."
+          "note": "Polarity and element of the reader's Day Master (CompatFriendB1.jsx:165)."
         },
         {
           "field": "Their seat: name",
@@ -5887,7 +5887,7 @@
           "singleton": false,
           "sel": "div.cfb-in > div.cfb-pair > div.cfb-seat.them > span.cfb-lab",
           "flags": [],
-          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:105)."
+          "note": "The name typed on the first step, or \"Them\" (CompatFriendB1.jsx:106)."
         },
         {
           "field": "Name field: what the reader typed",
@@ -6225,7 +6225,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:250 and 286). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:252 and 290). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -6285,7 +6285,7 @@
           "flags": [
             "NOT_IN_STATION"
           ],
-          "note": "\"You and {name} · {El} meets {El}\" (CompatB1.jsx:244 and 257). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"You and {name} · {El} meets {El}\" (CompatB1.jsx:244 and 258). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Name of the bond",
@@ -6305,7 +6305,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "r.archetype (CompatB1.jsx:258): COMPAT_PAIR_TEXT of the unordered element pair, 15 in all (CBR-4 A). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "r.archetype (CompatB1.jsx:259): COMPAT_PAIR_TEXT of the unordered element pair, 15 in all (CBR-4 A). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Headline of the bond",
@@ -6325,7 +6325,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "r.headline (CompatB1.jsx:259). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "r.headline (CompatB1.jsx:260). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Tie mark: how the two Day Masters stand",
@@ -6344,7 +6344,7 @@
             "SPECIAL_FAMILY",
             "AXIS_CHANGED"
           ],
-          "note": "PairMark in CompatB1.jsx:102: the one who acts stands on the left. Feeding runs its colour into the other, shaping takes a crescent out of it, a match sets the two side by side. SPECIAL_FAMILY: Its home is two charts at once (ruling 8). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+          "note": "PairMark in CompatB1.jsx:101: the one who acts stands on the left. Feeding runs its colour into the other, shaping takes a crescent out of it, a match sets the two side by side. SPECIAL_FAMILY: Its home is two charts at once (ruling 8). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
         },
         {
           "field": "Tie mark: the two Day Master seals",
@@ -6360,7 +6360,7 @@
           "singleton": false,
           "sel": "span.rmB-pair > span.rm-breath > span.rm-sign.you > img~16/400",
           "flags": [],
-          "note": "×2: the reader's stem seal and the other person's (stemSealSrc, CompatB1.jsx:110)."
+          "note": "×2: the reader's stem seal and the other person's (stemSealSrc, CompatB1.jsx:109)."
         },
         {
           "field": "Tie mark: caption (the sign and the sentence)",
@@ -6439,7 +6439,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:250 and 286). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:252 and 290). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -6504,7 +6504,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "r.reading, its first sentence set as the lead line (CompatB1.jsx:267 and 268). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "r.reading, its first sentence set as the lead line (CompatB1.jsx:268 and 269). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Painting of the pair, at the foot",
@@ -6586,7 +6586,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:250 and 286). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:252 and 290). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -6678,7 +6678,7 @@
             "NOT_IN_STATION",
             "COUNT_UNPROVEN"
           ],
-          "note": "b.facts of each of the seven measures (engine/compatMetrics.js:104 to 163), one to three sentences a measure. The Advisor layer only (UX-R1). NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. COUNT_UNPROVEN: The 53 sentences are the audit's count, not recounted."
+          "note": "b.facts of each of the seven measures (engine/compatMetrics.js:112 to 163), one to three sentences a measure. The Advisor layer only (UX-R1). NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. COUNT_UNPROVEN: The 53 sentences are the audit's count, not recounted."
         }
       ],
       "fixed": {
@@ -6753,7 +6753,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:250 and 286). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:252 and 290). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -6789,7 +6789,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "Three pages of this shape: the five levels three and two to a page, then the two threads (CompatB1.jsx:284 and 300 to 328). The census matched \"Growth\" to the name of a part of life by chance. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once."
+          "note": "Three pages of this shape: the five levels three and two to a page, then the two threads (CompatB1.jsx:301 to 328). The census matched \"Growth\" to the name of a part of life by chance. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once."
         },
         {
           "field": "Measure: icon",
@@ -6968,7 +6968,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:250 and 286). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "\"{r.archetype} · How you fit\" or \"· The measures\" (CompatB1.jsx:252 and 290). The name is the archetype of the element pair. NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -7009,7 +7009,7 @@
           "flags": [
             "NOT_IN_STATION"
           ],
-          "note": "\"You and {name} · {El} meets {El}\" (CompatB1.jsx:244 and 257). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"You and {name} · {El} meets {El}\" (CompatB1.jsx:244 and 258). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Headline of the measures",
@@ -7055,7 +7055,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "×5 rows: Chemistry, Comfort, Trust, Growth, Lasting, each a brush stroke at level 1 to 5 (PairBars, CompatB1.jsx:145, from compatMetrics). NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once."
+          "note": "×5 rows: Chemistry, Comfort, Trust, Growth, Lasting, each a brush stroke at level 1 to 5 (PairBars, CompatB1.jsx:144, from compatMetrics). NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once."
         },
         {
           "field": "Panel: bead on each of the two threads",
@@ -7334,7 +7334,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "r.headline (CompatB1.jsx:376). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
+          "note": "r.headline (CompatB1.jsx:375). NEW_AXIS: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. SPECIAL_FAMILY: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
         },
         {
           "field": "Tile \"How you two fit\": tie mark: how the two Day Masters stand",
@@ -7353,7 +7353,7 @@
             "SPECIAL_FAMILY",
             "AXIS_CHANGED"
           ],
-          "note": "PairMark in CompatB1.jsx:102: the one who acts stands on the left. Feeding runs its colour into the other, shaping takes a crescent out of it, a match sets the two side by side. SPECIAL_FAMILY: Its home is two charts at once (ruling 8). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
+          "note": "PairMark in CompatB1.jsx:101: the one who acts stands on the left. Feeding runs its colour into the other, shaping takes a crescent out of it, a match sets the two side by side. SPECIAL_FAMILY: Its home is two charts at once (ruling 8). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41."
         },
         {
           "field": "Tile \"How you two fit\": tie mark: the two Day Master seals",
@@ -7369,7 +7369,7 @@
           "singleton": false,
           "sel": "span.rmB-pair > span.rm-breath > span.rm-sign.you > img~16/400",
           "flags": [],
-          "note": "×2: the reader's stem seal and the other person's (stemSealSrc, CompatB1.jsx:110)."
+          "note": "×2: the reader's stem seal and the other person's (stemSealSrc, CompatB1.jsx:109)."
         },
         {
           "field": "Tile \"How you two fit\": tie mark: caption (the sign and the sentence)",
@@ -7435,7 +7435,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "×5 rows: Chemistry, Comfort, Trust, Growth, Lasting, each a brush stroke at level 1 to 5 (PairBars, CompatB1.jsx:145, from compatMetrics). NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once."
+          "note": "×5 rows: Chemistry, Comfort, Trust, Growth, Lasting, each a brush stroke at level 1 to 5 (PairBars, CompatB1.jsx:144, from compatMetrics). NEW_AXIS: PAIR_MEASURE: No folder in the station and no name in REA_01. SPECIAL_FAMILY: PAIR_MEASURE: Its home is two charts at once."
         },
         {
           "field": "Tile \"How you two measure\": bead on each of the two threads",

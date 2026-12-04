@@ -9,18 +9,18 @@ def progress():
 HINT = FX(R('lf-hint', notcls=('LABEL',), opt=True), 'labels', ['Tap to go on', 'The end of this section'])
 def back():
     return F('Back row: the name of the bond', 'text.vocab', [{'var': PAIRS, 'part': 'the archetype form: the name of the bond'}], R('button.cmp-back$', cls=('STATION', 'CODE-BUILT', 'DERIVED', 'CODE-DRAWN')),
-             note='"{r.archetype} · How you fit" or "· The measures" (' + CB + ':250 and 286). The name is the archetype of the element pair.')
+             note='"{r.archetype} · How you fit" or "· The measures" (' + CB + ':252 and 290). The name is the archetype of the element pair.')
 def pair_mark(size):
     return [
         F('Tie mark: how the two Day Masters stand', 'metric', ['metric.pair_relation.tie'], R('span.rm.rmB.rm-' + size + '$'),
-          note='PairMark in ' + CB + ':102: the one who acts stands on the left. Feeding runs its colour into the other, shaping takes a crescent out of it, a match sets the two side by side.'),
-        F('Tie mark: the two Day Master seals', 'image', ['image.stem_seal'], R('rm-sign.you > img'), note='×2: the reader\'s stem seal and the other person\'s (stemSealSrc, ' + CB + ':110).'),
+          note='PairMark in ' + CB + ':101: the one who acts stands on the left. Feeding runs its colour into the other, shaping takes a crescent out of it, a match sets the two side by side.'),
+        F('Tie mark: the two Day Master seals', 'image', ['image.stem_seal'], R('rm-sign.you > img'), note='×2: the reader\'s stem seal and the other person\'s (stemSealSrc, ' + CB + ':109).'),
         F('Tie mark: caption (the sign and the sentence)', 'text.vocab', ['code.CompatB1.TIE'], [R('rm-cap > b'), R('rm-cap > em')], note='TIE[r.relation]: 生 You feed them, 生 They feed you, 克 You shape them, 克 They shape you, 比 You match (' + CB + ':94).'),
     ]
 def pair_bars(prefix):
     return [
         F(prefix + 'level stroke of each of the five measures', 'metric', ['metric.pair_measure.level'], [R('ink-rows > div.ink-row$'), R('ink-row > span.ink-level > svg')],
-          note='×5 rows: Chemistry, Comfort, Trust, Growth, Lasting, each a brush stroke at level 1 to 5 (PairBars, ' + CB + ':145, from compatMetrics).'),
+          note='×5 rows: Chemistry, Comfort, Trust, Growth, Lasting, each a brush stroke at level 1 to 5 (PairBars, ' + CB + ':144, from compatMetrics).'),
         F(prefix + 'bead on each of the two threads', 'metric', ['metric.pair_measure.level'], [R('ink-rows > div.ink-row.style'), R('ink-thread > svg.ink-bead')],
           note='×2 rows: Who gives and Who leads, each a bead between You and Them at step 1 to 5.'),
     ]
@@ -53,27 +53,27 @@ P('compat.door', {'route': 'app-compat', 'view': 'door', 'selector': 'main.cmp.c
 
 # ───────────────────────── adding a person ─────────────────────────
 FLOW = {'route': 'compat-friends'}
-QNOTE = {'date': '"When was {name} born?" or "When were they born?" (' + CF + ':187)', 'hour': '"Do you know {name}’s hour of birth?" (' + CF + ':201)',
-         'gender': '"What is {name}’s gender?" and "It sets which way {name}’s life chapters run." (' + CF + ':236 and 237)',
-         'current': '"Which current moves through {name}?" and "Either choice only sets which way {name}’s life chapters run." (' + CF + ':251 and 252)'}
+QNOTE = {'date': '"When was {name} born?" or "When were they born?" (' + CF + ':203)', 'hour': '"Do you know {name}’s hour of birth?" (' + CF + ':217)',
+         'gender': '"What is {name}’s gender?" and "It sets which way {name}’s life chapters run." (' + CF + ':246 and 247)',
+         'current': '"Which current moves through {name}?" and "Either choice only sets which way {name}’s life chapters run." (' + CF + ':261 and 262)'}
 def add_page(phase, name, dated, note, extra=(), labels_extra=()):
     fs = []
     if dated:
         fs.append(F('Painting: the element of their Day Master', 'image', ['image.energy_hero'], R('img.paper-art.cfb-art$'),
-                    note='energyHero(other.element, other.stem) (' + CF + ':160): the painting of their Day Master\'s element and polarity. Before the date is in, the door painting stands here.'))
+                    note='energyHero(other.element, other.stem) (' + CF + ':182): the painting of their Day Master\'s element and polarity. Before the date is in, the door painting stands here.'))
     fs += [
         F('Your seat: Day Master seal', 'image', ['image.stem_seal'], R('cfb-seat > span.cfb-ring > img'), singleton=True, note='StemSeal of the reader\'s Day Master (Seats, ' + CF + ':111).'),
         F('Your seat: archetype name', 'text.vocab', ['STEM.archetype_name'], [R('cfb-pair > div.cfb-seat > b'), R('div.cfb-pair$', 'mark')], singleton=True,
-          note='archetypeOf(user.stem) (' + CF + ':66). The two seats also carry one spoken label for a screen reader, "You, {archetype}. {name}, {archetype}." (line 107), which the census took as a mark.'),
-        F('Your seat: sign in words', 'derived', ['derived.dm_name'], R('cfb-pair > div.cfb-seat > small'), singleton=True, note='Polarity and element of the reader\'s Day Master (' + CF + ':151).'),
-        F('Their seat: name', 'derived', ['derived.reader_input'], R('cfb-seat.them > span.cfb-lab'), note='The name typed on the first step, or "Them" (' + CF + ':105).'),
+          note='archetypeOf(user.stem) (' + CF + ':66). The two seats also carry one spoken label for a screen reader, "You, {archetype}. {name}, {archetype}." (line 108), which the census took as a mark.'),
+        F('Your seat: sign in words', 'derived', ['derived.dm_name'], R('cfb-pair > div.cfb-seat > small'), singleton=True, note='Polarity and element of the reader\'s Day Master (' + CF + ':165).'),
+        F('Their seat: name', 'derived', ['derived.reader_input'], R('cfb-seat.them > span.cfb-lab'), note='The name typed on the first step, or "Them" (' + CF + ':106).'),
     ]
     if dated:
         fs += [
-            F('Their seat: Day Master seal', 'image', ['image.stem_seal'], R('cfb-seat.them > span.cfb-ring > img.cfb-seal'), note='The seal of the added person\'s Day Master, worked from the date just entered (pairOf, ' + CF + ':69). Their own chart data: one of STEM 10.'),
+            F('Their seat: Day Master seal', 'image', ['image.stem_seal'], R('cfb-seat.them > span.cfb-ring > img.cfb-seal'), note='The seal of the added person\'s Day Master, worked from the date just entered (pairOf, ' + CF + ':71). Their own chart data: one of STEM 10.'),
             F('Their seat: archetype name', 'text.vocab', ['STEM.archetype_name'], R('cfb-seat.them > b'), note='The archetype of their Day Master.'),
-            F('Their seat: birth date', 'derived', ['derived.reader_input'], R('cfb-seat.them > small~10'), note='The date entered, "1 Jan 1991" (knownDate, ' + CF + ':156).'),
-            F('Their seat: birth hour', 'derived', ['derived.reader_input'], R('small.cfb-hr', opt=True), note='The hour entered, the part of the day picked, or "Hour not known" (knownHour, ' + CF + ':157).'),
+            F('Their seat: birth date', 'derived', ['derived.reader_input'], R('cfb-seat.them > small~10'), note='The date entered, "1 Jan 1991" (knownDate, ' + CF + ':177).'),
+            F('Their seat: birth hour', 'derived', ['derived.reader_input'], R('small.cfb-hr', opt=True), note='The hour entered, the part of the day picked, or "Hour not known" (knownHour, ' + CF + ':178).'),
         ]
     if phase in QNOTE:
         fs.append(F('Question' + (' and help line' if phase in ('gender', 'current') else '') + ': their name set in', 'text.template', [{'var': 'derived.reader_input', 'part': 'slot: the name typed. Without a name the line says "they" or "their"'}],
@@ -85,10 +85,10 @@ def add_page(phase, name, dated, note, extra=(), labels_extra=()):
       note=note, labels_extra=labels_extra, name=name)
 add_page('current', None, True, 'Shown only when the gender step was answered "Prefer not to specify". The answer sets which way their life chapters run.', labels_extra=['See the two of you'])
 add_page('date', None, False, 'The second step. Their sign takes its seat when the date is confirmed.', extra=[
-    F('Date wheels: the day, month and year picked', 'derived', ['derived.reader_input'], R('cfb-wheels.three > div~30'), note='Three scroll pickers (' + CF + ':191 to 193). The values are every day, month and year from 1900. What is picked is the reader\'s input.')])
+    F('Date wheels: the day, month and year picked', 'derived', ['derived.reader_input'], R('cfb-wheels.three > div~30'), note='Three scroll pickers (' + CF + ':207 to 209). The values are every day, month and year from 1900. What is picked is the reader\'s input.')])
 add_page('gender', None, True, 'The fourth step.', labels_extra=['See the two of you'])
 add_page('hour', None, True, 'The third step.', extra=[
-    F('Hour wheel: the hour picked', 'derived', ['derived.reader_input'], R('cfb-wheels.one > div~30'), note='One scroll picker, 00:00 to 23:00 (' + CF + ':204).')])
+    F('Hour wheel: the hour picked', 'derived', ['derived.reader_input'], R('cfb-wheels.one > div~30'), note='One scroll picker, 00:00 to 23:00 (' + CF + ':220).')])
 add_page('hourwindow', None, True, 'Opened from the hour step by "I only know the general time": six parts of the day.')
 P('compat.add.leave', dict(FLOW, selector='div.cfb-ask[role="dialog"]'), [], note='The question asked when the reader leaves the flow part way. Nothing on it changes.')
 add_page('name', None, False, 'The first step. The other seat is empty: "Their sign", "comes with the date".', extra=[
@@ -99,20 +99,20 @@ FIT = {'route': 'app-compat', 'view': 'fit', 'reader': 'compat-fit', 'page_unit'
 MEAS = {'route': 'app-compat', 'view': 'meas', 'reader': 'compat-meas', 'page_unit': 'section.cmp-leaf'}
 def pair_eyebrow():
     return F('Eyebrow: the two of you and the two elements', 'text.template', [{'var': 'derived.reader_input', 'part': 'their name in lower case, or "them"'}, {'var': EL, 'part': 'the elements of the two Day Masters'}],
-             R('cmp-leaf.paper > span.paper-ey'), note='"You and {name} · {El} meets {El}" (' + CB + ':244 and 257).')
+             R('cmp-leaf.paper > span.paper-ey'), note='"You and {name} · {El} meets {El}" (' + CB + ':244 and 258).')
 def painting(sel, name='Painting of the pair'):
     return F(name, 'image', ['image.compat'], R(sel), note='compatArt(user.element, other.element) (inkArt.jsx:80): one painting for a match and one for each of the ten pairs of unlike elements, 11 in all.')
 P('compat.fit.open', dict(FIT, selector='section.cmp-leaf:not(.cmp-leaf-read)'), [
     back(), progress(), painting('cmp-leaf.paper > img.paper-art$'), pair_eyebrow(),
-    F('Name of the bond', 'text.vocab', [{'var': PAIRS, 'part': 'the archetype form'}], R('cmp-leaf.paper > h1.paper-h'), note='r.archetype (' + CB + ':258): COMPAT_PAIR_TEXT of the unordered element pair, 15 in all (CBR-4 A).'),
-    F('Headline of the bond', 'text.reading', [{'var': PAIRS, 'part': 'the headline form'}], R('cmp-leaf.paper > p.paper-lead'), note='r.headline (' + CB + ':259).'),
+    F('Name of the bond', 'text.vocab', [{'var': PAIRS, 'part': 'the archetype form'}], R('cmp-leaf.paper > h1.paper-h'), note='r.archetype (' + CB + ':259): COMPAT_PAIR_TEXT of the unordered element pair, 15 in all (CBR-4 A).'),
+    F('Headline of the bond', 'text.reading', [{'var': PAIRS, 'part': 'the headline form'}], R('cmp-leaf.paper > p.paper-lead'), note='r.headline (' + CB + ':260).'),
 ] + pair_mark('lg'), fx=[HINT], note='The first page of "How you two fit".')
 P('compat.fit.reading', dict(FIT, selector='section.cmp-leaf.cmp-leaf-read'), [
     back(), progress(),
     F('Teaser of the pair (Free)', 'text.teaser', ['tpl_compat · teaser', {'var': EL, 'part': 'slots {You} and {They}: the two elements'}], R('cmp-leaf-read > p.paper-lead', st='teaser'),
       note='r.teaser (' + CB + ':273): COMPAT_TEASER by the relation of the two Day Master elements, 5 in all. Free reads it with a lock line. Seeker and Advisor read the full reading in its place.'),
     F('The reading of the pair', 'text.reading', [{'var': PAIRS, 'part': 'the reading form'}], [R('cmp-leaf-read > p.paper-lead'), R('cmp-leaf-read > p.paper-p$')], frm='seeker', locked=['free'],
-      note='r.reading, its first sentence set as the lead line (' + CB + ':267 and 268).'),
+      note='r.reading, its first sentence set as the lead line (' + CB + ':268 and 269).'),
     painting('img.paper-art.cmp-footart', 'Painting of the pair, at the foot'),
 ], fx=[HINT], note='The second page of "How you two fit". The door at its foot leads to the measures.')
 
@@ -121,12 +121,12 @@ P('compat.meas.behind', dict(MEAS, selector='section.cmp-leaf div.cmp-behind'), 
     back(), progress(), painting('img.paper-art.cmp-footart', 'Painting of the pair, at the foot'),
     F('Eyebrow of the facts: the two Day Master stems', 'derived', ['derived.dm_name'], R('cmp-why > span.paper-ey'), frm='advisor', locked=['free', 'seeker'], note='"Read from {stem} and {stem}" (' + CB + ':350): the reader\'s stem and the other person\'s.'),
     F('Facts each measure was read from', 'text.template', ['code.compatMetrics.facts', {'var': 'code.compatMetrics.TIE_WORD', 'part': 'slot: the tie between two branches'}, {'var': 'derived.percent_of_chart', 'part': 'slot: the shares in the Who leads fact'}],
-      R('cmp-whyrow > li'), frm='advisor', locked=['free', 'seeker'], note='b.facts of each of the seven measures (engine/compatMetrics.js:104 to 163), one to three sentences a measure. The Advisor layer only (UX-R1).'),
+      R('cmp-whyrow > li'), frm='advisor', locked=['free', 'seeker'], note='b.facts of each of the seven measures (engine/compatMetrics.js:112 to 163), one to three sentences a measure. The Advisor layer only (UX-R1).'),
 ], fx=[HINT, FX(R('cmp-why > div.cmp-whyrow$', cls='DERIVED'), 'labels', 'Growth')],
    note='The closing page of the measures: the Advisor door "How each measure was read from your two charts" (a lock for Free and Seeker) and the Codex door, whose topic is fixed here. With the door open the page lists the facts under each measure name.')
 P('compat.meas.measure', dict(MEAS, selector='section.cmp-leaf div.cmp-measures'), [
     back(), progress(),
-    F('Measure: name', 'text.vocab', ['code.compatMetrics.labels'], R('cmp-mhead > h2.paper-h2$'), note='Three pages of this shape: the five levels three and two to a page, then the two threads (' + CB + ':284 and 300 to 328). The census matched "Growth" to the name of a part of life by chance.'),
+    F('Measure: name', 'text.vocab', ['code.compatMetrics.labels'], R('cmp-mhead > h2.paper-h2$'), note='Three pages of this shape: the five levels three and two to a page, then the two threads (' + CB + ':301 to 328). The census matched "Growth" to the name of a part of life by chance.'),
     F('Measure: icon', 'icon', ['icon.cm'], R('cmp-mhead > h2.paper-h2 > svg'), note='CmIcon by the measure key (compatMeasureIcons.jsx).'),
     F('Measure: where the two stand, in words', 'text.template', [{'var': 'code.MetricBars.stand_words', 'when': 'a level: "{level} of 5"'}, {'var': 'code.CompatB1.WHERE', 'when': 'a thread: You, clearly to Them, clearly'}], R('cmp-mhead > small'), note='stand() in ' + CB + ':72.'),
     F('Measure: level stroke', 'metric', ['metric.pair_measure.level'], R('cmp-mmark > span.ink-level > svg'), note='BrushLevel at 1 to 5 for the five levels.'),
@@ -153,7 +153,7 @@ P('compat.reveal', {'route': 'app-compat', 'view': 'reveal', 'selector': 'main.c
     F('Bond: the two elements', 'text.template', [{'var': EL, 'part': 'the elements of the two Day Masters'}], R('div.cmp-bond$'), note='"{El} meets {El}" (' + CB + ':244).'),
     F('Bond: name', 'text.vocab', [{'var': PAIRS, 'part': 'the archetype form'}], R('cmp-bond > h1'), note='r.archetype.'),
     painting('cmp-tile-fit > span.cmp-thumb', 'Tile "How you two fit": painting of the pair'),
-    F('Tile "How you two fit": headline of the bond', 'text.teaser', [{'var': PAIRS, 'part': 'the headline form'}], R('span.cmp-tbody > b.cmp-thead'), note='r.headline (' + CB + ':376).'),
+    F('Tile "How you two fit": headline of the bond', 'text.teaser', [{'var': PAIRS, 'part': 'the headline form'}], R('span.cmp-tbody > b.cmp-thead'), note='r.headline (' + CB + ':375).'),
 ] + [dict(f, name='Tile "How you two fit": ' + f['name'][0].lower() + f['name'][1:]) for f in pair_mark('sm')] + [
     F('Tile "How you two measure": headline', 'text.template', ['code.CompatB1.measuresHead', {'var': 'code.compatMetrics.labels', 'part': 'slots: the measure that runs highest and the one that runs lowest'}], R('cmp-tile-meas > b.cmp-thead'), note='measuresHead(bars) in ' + CB + ':78.'),
 ] + pair_bars('Tile "How you two measure": '), fx=[GROWTH], labels_extra=['You'],

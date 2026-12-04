@@ -83,7 +83,8 @@ for p in pages:
         if BAD.search(f.get('field', '')) or BAD.search(own): E(w + ': prose rule broken in the name or the note')
     for k in ('labels', 'icons', 'images', 'marks'):
         if k not in p['fixed']: E('%s: fixed has no %s' % (p['id'], k))
-    if BAD.search(p.get('notes', '') or ''): E('%s: prose rule broken in the page notes' % p['id'])
+    if BAD.search(p.get('note', '') or '') or BAD.search(p.get('signal', '') or ''): E('%s: prose rule broken in the page note or signal' % p['id'])
+    if not isinstance(p.get('signal'), str) or not p['signal']: E('%s: no signal' % p['id'])
 # 4. the needed variables
 for v in needed.values():
     w = 'vars_needed ' + v['id']

@@ -8,7 +8,7 @@ def head_vars():
     return [{'var': HEAD, 'axis': 'FAMILY_PERIOD_POLE', 'part': 'first half: head.energy.{function}.{grow, release or even}, with the element name set in'},
             {'var': HEAD, 'part': 'second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none'},
             {'var': EL, 'part': 'slot {el}: the element of the period'}]
-HEADNOTE = 'headline() in ' + AR + ':47 joins two units of TEMPLATED/tpl_almanac.json with ", and" (line 56). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md).'
+HEADNOTE = 'headline() in ' + AR + ':47 joins two units of TEMPLATED/tpl_almanac.json with ", and" (line 57). The census gave ELEMENT_PAIR.head on some rows of this slot, which is wrong (QA2 note 1). The base holds both halves as one variable keyed by the lead: the first half is keyed by FAMILY·POLE (see disputes_3.md).'
 def words_vars():
     return [{'var': 'FUNCTION_METRICS.bars', 'part': 'the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures)'},
             {'var': FN, 'part': 'the last word: the function the period stem belongs to'},
@@ -18,7 +18,7 @@ def dot(name, img, ico, note, frm='free', locked=None, singleton=False, extra=No
     return F(name, 'image', ['image.dot_sign', 'icon.el'] + (extra or []), [img, ico], frm=frm, locked=locked, singleton=singleton, note=note, first=first)
 def progress(frm='free'):
     return F('Reader progress (page k of n, minutes)', 'derived', ['derived.reader_progress'], [R('lf-prog'), R('lf-meta')], frm=frm,
-             note='The dots and the line "k of n · m min" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, ' + AD + ':62).')
+             note='The dots and the line "k of n · m min" of the card reader (V5Reader.jsx:141 and 142). The page count changes with the tier and with how the sections pack (PagedReading, ' + AD + ':63).')
 HINT = FX(R('lf-hint', notcls=('LABEL',), opt=True), 'labels', ['Tap to go on', 'The end of this section'])
 def eyebrow(kind, frm='free', sel='alp-sec > span.paper-ey', cls='DERIVED'):
     what = {'day': 'the weekday, the date and "a {Element} day"', 'month': 'the first and last day of the solar month and "a {Element} month"'}[kind]
@@ -27,26 +27,26 @@ def eyebrow(kind, frm='free', sel='alp-sec > span.paper-ey', cls='DERIVED'):
 
 # ───────────────────────── the hub ─────────────────────────
 P('almanac.hub', {'route': 'app-today', 'selector': 'main.al.ahb'}, [
-    F('Day tile: painting', 'image', ['image.energy_hero'], R('ahb-day > span.ahb-band'), note='periodArt("day", el) in periodArt.js:31: the yin painting of the day\'s element (hero_{el}_yin). Five of the ten paintings can show here.'),
+    F('Day tile: painting', 'image', ['image.energy_hero'], R('ahb-day > span.ahb-band'), note='periodArt("day", el) in periodArt.js:30: the yin painting of the day\'s element (hero_{el}_yin). Five of the ten paintings can show here.'),
     dot('Day tile: element ink dot', R('ahb-day.*span.al-dot.al-inkdot$', 'image'), R('ahb-top > span.al-dot.al-inkdot > svg'), 'The element of the day\'s stem.'),
-    F('Day tile: eyebrow (the date and the element of the day)', 'derived', ['derived.date', {'var': EL, 'part': 'the element of the day\'s stem'}], R('ahb-day.*span.ahb-ey'), note='"Today · Fri 4 Dec · a Water day", built in AlmanacHubB1.jsx:61.'),
+    F('Day tile: eyebrow (the date and the element of the day)', 'derived', ['derived.date', {'var': EL, 'part': 'the element of the day\'s stem'}], R('ahb-day.*span.ahb-ey'), note='"Today · Fri 4 Dec · a Water day", built in AlmanacHubB1.jsx:59.'),
     F('Day tile: headline', 'text.teaser', head_vars(), R('ahb-day > span.ahb-body > b.ahb-head'), note=HEADNOTE),
     F('Day tile: three keywords', 'text.vocab', words_vars(), R('ahb-day.*al-words'), note=WORDSNOTE),
     dot('Month tile: element ink dot', R('ahb-month.*span.al-dot.al-inkdot$', 'image'), R('ahb-month.*al-inkdot > svg'), 'The element of the month\'s stem (Dot, ' + AV + ':65).', first=True),
     F('Month tile: painting', 'image', ['image.energy_hero'], R('ahb-month > span.ahb-thumb$'), note='periodArt("month", el): the yang painting of the month\'s element (hero_{el}_yang).'),
-    F('Month tile: eyebrow (the dates of the month)', 'derived', ['derived.date'], R('ahb-month.*span.ahb-ey'), note='"This month · 7 Nov to 6 Dec": the first and last day of the solar month (AlmanacHubB1.jsx:66).'),
+    F('Month tile: eyebrow (the dates of the month)', 'derived', ['derived.date'], R('ahb-month.*span.ahb-ey'), note='"This month · 7 Nov to 6 Dec": the first and last day of the solar month (AlmanacHubB1.jsx:64).'),
     F('Month tile: headline', 'text.teaser', head_vars(), R('ahb-month > span.ahb-body > b.ahb-head'), note=HEADNOTE),
     F('Month tile: three keywords', 'text.vocab', words_vars(), R('ahb-month.*al-words'), note=WORDSNOTE),
     dot('Year tile: element ink dot', R('ahb-year.*span.al-dot.al-inkdot$', 'image'), R('ahb-year.*al-inkdot > svg'), 'The element of the year\'s stem.', first=True),
     F('Year tile: painting', 'image', [{'var': 'image.year_sign', 'when': 'the year\'s animal is painted (yearsign_{element}_{animal})'}, {'var': 'image.year_element', 'when': 'it is not painted yet: the element\'s season'}],
-      R('ahb-year > span.ahb-thumb$'), note='AlmanacHubB1.jsx:38: useArtSrc(sectionArt("yearsign", ...), periodArt("year", el)). The same rule as the Year page.'),
-    F('Year tile: eyebrow (the element of the year)', 'text.vocab', [{'var': EL, 'part': 'the element of the year\'s stem'}], R('ahb-year.*span.ahb-ey'), note='"This year · a Fire year" (AlmanacHubB1.jsx:67).'),
+      R('ahb-year > span.ahb-thumb$'), note='AlmanacHubB1.jsx:37: useArtSrc(sectionArt("yearsign", ...), periodArt("year", el)). The same rule as the Year page.'),
+    F('Year tile: eyebrow (the element of the year)', 'text.vocab', [{'var': EL, 'part': 'the element of the year\'s stem'}], R('ahb-year.*span.ahb-ey'), note='"This year · a Fire year" (AlmanacHubB1.jsx:65).'),
     F('Year tile: headline', 'text.teaser', head_vars(), R('ahb-year > span.ahb-body > b.ahb-head'), note=HEADNOTE + ' The year\'s tile reads the same head units as a day and a month.'),
     F('Year tile: three keywords', 'text.vocab', words_vars(), R('ahb-year.*al-words'), note=WORDSNOTE),
     dot('Decade tile: element ink dot', R('ahb-decade.*span.al-dot.al-inkdot$', 'image'), R('ahb-decade.*al-inkdot > svg'), 'The element of the stem of the decade the reader is in (' + AR + ':165).', first=True),
-    F('Decade tile: the years of the decade', 'derived', ['derived.date'], R('ahb-decade.*span.ahb-ey'), note='"Life chapter · 2017 to 2026": the first and last year of the decade the reader is in, from the chart\'s decades (AlmanacHubB1.jsx:70, ' + AR + ':165).'),
+    F('Decade tile: the years of the decade', 'derived', ['derived.date'], R('ahb-decade.*span.ahb-ey'), note='"Life chapter · 2017 to 2026": the first and last year of the decade the reader is in, from the chart\'s decades (AlmanacHubB1.jsx:68, ' + AR + ':165).'),
     F('Decade tile: year of the decade, in words and as beads', 'metric', ['metric.decade_strip.position'], [R('ahb-drow > b.ahb-head'), R('ahb-drow > span.ink-count')],
-      note='"Year k of 10" and BeadCount k of 10 (AlmanacHubB1.jsx:71). The census read the beads as a count of seats or stars, which is wrong (QA2 note 6).'),
+      note='"Year k of 10" and BeadCount k of 10 (AlmanacHubB1.jsx:69). The census read the beads as a count of seats or stars, which is wrong (QA2 note 6).'),
 ], note='Four tiles: the day, the month, the year and the decade. Under them the hub draws one more row when a reading is in progress (ContinueCard, V5Reader.jsx:172): "Continue reading", the title of that section, "Card k of n · d of t sections read" and a progress line. The census did not meet it, so it has no raw row. It is reading progress, not chart content.',
    labels_extra=['Continue reading'])
 
@@ -75,7 +75,7 @@ def catalogue(hor, pid, sel_main):
         F('Tile "How it sits with you": bead on the weighs to lifts thread', 'metric', ['metric.lift.step'], R('adb-tile-sits.*ink-bead'), note='ThreadEnds at step + 1 of 5 (liftOf, engine/almanac/index.js:138).'),
         F('Tile "How it sits with you": first sentence of the reading', 'text.teaser', lead_vars(hor, portrait=False), R('adb-tile-sits > span.adb-tline'),
           frm='free' if hor == 'day' else 'seeker',
-          note=LEADNOTE + 'The tile shows its first sentence (firstSentence).' + ('' if hor == 'day' else ' Free sees no line on this tile (' + AM + ':153: tease only for Seeker).')),
+          note=LEADNOTE + 'The tile shows its first sentence (firstSentence).' + ('' if hor == 'day' else ' Free sees no line on this tile (' + AM + ':152: tease only for Seeker).')),
     ]
     return fs
 P('almanac.day', {'route': 'app-day', 'view': 'cat', 'selector': 'main.al.adb.adb-cat:not(.amb)'}, catalogue('day', 'almanac.day', 'adb-cat') + [
@@ -98,8 +98,8 @@ def advice():
              note='ruleLine() in ' + AR + ':73: rule.{function}.{grow or release}, or rule.even. One action rule a period (ALM-AR1 A).')
 P('almanac.day.sits.open', sig(READER_DAY_SITS, section='read', selector='section.alp div.adb-flow'), [
     progress(), eyebrow('day')] + lift_fields() + [
-    F('Painting strip: the Day Master meets the day\'s energy', 'image', ['image.scroll_strip'], R('img.paper-strip'), note='stripArt(dayMaster.stem, energy.el) (' + AD + ':226): the reader\'s Day Master with the element of the day.'),
-    F('Echo line (the month presses the same gate)', 'text.reading', ['tpl_almanac · TEMPLATED · echo'], R('adb-flow > p.paper-p', st='echo'), note='L.echo: echo.{gate}, drawn when the day hits, hard, a gate the month already hits hard (' + AR + ':93). Every tier reads it. The walk met it at Advisor only.'),
+    F('Painting strip: the Day Master meets the day\'s energy', 'image', ['image.scroll_strip'], R('img.paper-strip'), note='stripArt(dayMaster.stem, energy.el) (' + AD + ':229): the reader\'s Day Master with the element of the day.'),
+    F('Echo line (the month presses the same gate)', 'text.reading', ['tpl_almanac · TEMPLATED · echo'], R('adb-flow > p.paper-p', st='echo'), note='L.echo: echo.{gate}, drawn when the day hits, hard, a gate the month already hits hard (' + AR + ':92). Every tier reads it. The walk met it at Advisor only.'),
     F('Day reading: what leads the day', 'text.reading', lead_vars('day'), [R('adb-flow > p.paper-lead'), R('adb-flow > p.paper-p$')],
       note=LEADNOTE + 'Its first sentence is set as the lead line and the rest as the paragraph (' + AD + ':264 and 265). Every tier reads it. The walk met landings and marks. The pillar and star day lines are read by the same code.'),
     F('Void day line', 'text.reading', ['code.AlmanacDayB1.void_line'], R('adb-flow > div.al-row > span.al-t'), note='Drawn only when the day falls in the reader\'s Void (m.isVoid), with the sign-void icon (' + AD + ':251).'),
@@ -174,7 +174,7 @@ def work_pages(hor):
         dot('Landing map: ink dot of the ' + per + '\'s branch element', R('al-landtop > span.al-dot.al-inkdot$', 'image'), R('al-landtop > span.al-dot.al-inkdot > svg'), 'The element of the ' + per + '\'s branch (gel).', frm='advisor', locked=L),
         dot('Landing map: ink dot of each gate', R('al-landgate.*span.al-dot.al-inkdot$', 'image'), R('al-landgate.*al-inkdot > svg'), '×4 (3 with no hour): the element of the branch of each of the reader\'s gates. A gate that is hit stays lit.', frm='advisor', locked=L, singleton=True,
             extra=[{'var': 'derived.birth_chart', 'part': 'the branch of each gate'}]),
-        F('Landing map: the reader\'s age on the gate they live in', 'derived', ['derived.age'], R('al-landgate.* > em'), frm='advisor', locked=L, note='"you · 31" on the live gate (liveGateAt, engine/almanac/index.js:123).'),
+        F('Landing map: the reader\'s age on the gate they live in', 'derived', ['derived.age'], R('al-landgate.* > em'), frm='advisor', locked=L, note='"you · 31" on the live gate (liveGateAt, engine/almanac/index.js:127).'),
         F('Landing clause', 'text.template', ['code.almanacResolve.landing_clause', {'var': EL, 'part': 'slots: the two elements'}, {'var': 'code.positions.GATES', 'part': 'slots: the gate name and what the gate stands for'}], R('al-work > p.al-t', notcls=('LABEL',)), frm='advisor', locked=L,
           note=AR + ':86, drawn when the lead is a landing on a gate.'),
     ], fx=[FX(R('al-landgate.* > small', cls='STATION'), 'labels', ['Year Gate', 'Month Gate', 'Day Gate', 'Hour Gate']), HINT],
@@ -189,13 +189,13 @@ P('almanac.day.cond.behind', sig(READER_DAY_COND, section='behind', selector='se
 P('almanac.day.cond.measures', sig(READER_DAY_COND, section='m-{measure}', selector='section.alp div.adb-m'), [
     progress(),
     F('Measure: name', 'text.vocab', ['code.dayMetrics.labels'], R('adb-mhead > h2.paper-h2$'), note='×5 sections, one a measure, in the engine\'s order: Drive, Mood, Stamina, Intimacy, Instinct vs Intellect (' + AD + ':316). The census matched "Drive" to a station name by chance.'),
-    F('Measure: icon', 'icon', ['icon.dm-measure'], R('adb-mhead > h2.paper-h2 > svg'), note='DM_ICON[b.key] (dayMeasureIcons.js:33).'),
+    F('Measure: icon', 'icon', ['icon.dm-measure'], R('adb-mhead > h2.paper-h2 > svg'), note='DM_ICON[b.key] (dayMeasureIcons.js:36).'),
     F('Measure: where it stands, in words', 'text.template', ['code.MetricBars.stand_words', {'var': 'code.dayMetrics.labels', 'part': 'slot: the end the thread leans to'}], R('adb-mhead > small'),
       note='stand() in ' + AD + ':194: "{level} of 5" for a level, "Leans {end}" or "Between the two" for the thread. The same pattern as the energy pages, written again in this file.'),
     F('Measure: level stroke', 'metric', ['metric.day_measure.level'], R('adb-m > span.ink-level > svg'), note='BrushLevel at 1 to 5 for Drive, Mood, Stamina and Intimacy.'),
     F('Measure: bead on the Instinct to Intellect thread', 'metric', ['metric.day_measure.level'], R('adb-m.*ink-bead'), note='ThreadEnds at step 1 to 5.'),
     F('Measure: its line (Drive)', 'text.reading', [
-        {'var': 'tpl_almanac · ENERGY · day', 'when': 'today: the day\'s energy line past its first sentence (pastFirst, ' + AD + ':192)'},
+        {'var': 'tpl_almanac · ENERGY · day', 'when': 'today: the day\'s energy line past its first sentence (pastFirst, ' + AD + ':193)'},
         {'var': 'MEASURES.day_line', 'when': 'planned (CBR-1 A): a line of its own for each band of each measure. Not written'}],
       R('adb-m > p.paper-p$'),
       note='text() in ' + AD + ':301: no line is written for a day measure yet, so a measure borrows the nearest line the day has. Drive borrows the energy line and every tier reads it. Mood has no line.'),
@@ -222,7 +222,7 @@ def why_page(n):
         {'var': 'code.compatMetrics.TIE_WORD', 'part': 'slot: the tie between the day\'s branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65)'},
         {'var': EL, 'part': 'slot: the Day Master\'s element'}],
         R('adb-whyrow > li'), frm='advisor', locked=['free', 'seeker'],
-        note='b.facts of each measure (engine/dayMetrics.js:112 to 147), two to five sentences a measure. The Advisor layer only (UX-R1). The condition word in one of them is the engine\'s own spelling of Overfueled, Balanced, Underfueled.'))
+        note='b.facts of each measure (engine/dayMetrics.js:113 to 147), two to five sentences a measure. The Advisor layer only (UX-R1). The condition word in one of them is the engine\'s own spelling of Overfueled, Balanced, Underfueled.'))
     return fs
 P('almanac.day.cond.why.1', sig(READER_DAY_COND, section='why-0 and the rows glued to it', selector='section.alp div.adb-why (the page that holds span.paper-ey)', door='the Advisor door "How each measure was read from your chart", open'), why_page(1), fx=[HINT],
   note='The page the Advisor door adds: for each of the five measures, its name and the facts it was read from. The measure names and icons are drawn in a fixed order, so they are labels here.')
@@ -262,11 +262,11 @@ P('almanac.month.lands.open', sig(READER_MONTH_LANDS, section='panel', selector=
 READER_MONTH_SITS = {'route': 'app-month', 'view': 'sits', 'reader': 'almanac-month-sits-{start}', 'page_unit': 'section.alp'}
 P('almanac.month.sits.behind', sig(READER_MONTH_SITS, section='ahead, then behind', selector='section.alp div.al-card.al-behind (with section.alp div.al-list for Seeker and Advisor)'), [
     progress(), eyebrow('month', 'seeker'),
-    F('Days to plan around this month: date', 'derived', ['derived.date'], R('al-li > span.d'), frm='seeker', note='×up to 5 rows: the loud days still ahead in the month (m.marked, ' + AR + ':176, and ' + AM + ':95). Not tappable here.'),
+    F('Days to plan around this month: date', 'derived', ['derived.date'], R('al-li > span.d'), frm='seeker', note='×up to 5 rows: the loud days still ahead in the month (m.marked, ' + AR + ':176, and ' + AM + ':93). Not tappable here.'),
     dot('Days to plan around this month: element ink dot', R('al-li > span.al-dot.al-inkdot$', 'image'), R('al-li > span.al-dot.al-inkdot > svg'), '×up to 5 rows: the element of that day\'s stem.', frm='seeker'),
     F('Days to plan around this month: headline of the day', 'text.reading', head_vars(), R('al-li > span~15'), frm='seeker', note='×up to 5 rows. ' + HEADNOTE),
     F('Codex door: the topic it names', 'text.vocab', ['code.AlmanacViews.CODEX_NOTE'], R('al-doortxt > small', smp='Clashes and combinations|The five elements'),
-      note='Clashes and combinations when the month lands on a gate, The five elements otherwise (' + AM + ':117). The walk met one of the two on every month it saw, so the census calls it a label. It is data.'),
+      note='Clashes and combinations when the month lands on a gate, The five elements otherwise (' + AM + ':113). The walk met one of the two on every month it saw, so the census calls it a label. It is data.'),
 ], fx=[HINT], labels_extra=['The gates it touches, the energy under it and what it adds to your five energies. With Advisor', 'The gates it touches, the energy under it and what it adds to your five energies'],
    note='Two sections on one page: "Days to plan around this month" (Seeker and Advisor, when a loud day is still ahead) and the closing "Behind this reading" with its two doors (every tier). At Free a lock line for Seeker stands above the doors.')
 P('almanac.month.sits.open', sig(READER_MONTH_SITS, section='read, with advice glued to it', selector='section.alp img.paper-art.amb-art'), [
@@ -274,7 +274,7 @@ P('almanac.month.sits.open', sig(READER_MONTH_SITS, section='read, with advice g
     F('Painting of the month', 'image', ['image.energy_hero'], R('img.paper-art.amb-art'), note='periodArt("month", el): the yang painting of the month\'s element (' + AM + ':87).'),
     eyebrow('month')] + lift_fields() + [
     F('Month reading: what leads the month', 'text.reading', lead_vars('month'), [R('alp-sec > p.paper-lead'), R('alp-sec > p.paper-p$')], frm='seeker', locked=['free'],
-      note=LEADNOTE + 'Seeker and Advisor read it (' + AM + ':104). Free reads the thread and the advice, then a lock line. The planned portrait is what Free is to read in this place.'),
+      note=LEADNOTE + 'Seeker and Advisor read it (' + AM + ':100). Free reads the thread and the advice, then a lock line. The planned portrait is what Free is to read in this place.'),
     advice(),
 ], fx=[HINT], note='The first section of the Month reading.')
 work_pages('month')

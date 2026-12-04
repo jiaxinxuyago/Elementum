@@ -21,7 +21,7 @@ N('code.almanac.RARITY', 'text.vocab', 'How often a lead comes round (every 12 d
   eng('engine/almanac/index.js', 'RARITY and RARITY_EXACT'), 'engine/almanac/index.js:47 RARITY holds a phrase for each lead of a day (11), a month (7) and a year (7). Line 54 RARITY_EXACT holds 2 more for an exact pillar repeat. Line 223 picks one. Workings prints it beside "Where it lands" (AlmanacViews.jsx:382).',
   forms=3, form_axis='PERIOD', units=27, flags=['NOT_IN_STATION'], flag_note=NIS, notes='Units as counted: 27 cells that hold a phrase, 7 distinct phrases. A quiet period has none.')
 N('code.AlmanacViews.CODEX_NOTE', 'text.vocab', 'Topic line of the Codex door behind a reading', 'CODEX_ENTRY',
-  code(A + 'AlmanacViews.jsx', 'CODEX_NOTE'), 'AlmanacViews.jsx:328 CODEX_NOTE holds four topics. Behind (line 364) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:117).',
+  code(A + 'AlmanacViews.jsx', 'CODEX_NOTE'), 'AlmanacViews.jsx:328 CODEX_NOTE holds four topics. Behind (line 366) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:113).',
   units=4, written=4, flags=['NOT_IN_STATION'], flag_note=NIS, notes='Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal.')
 N('code.CompatB1.TIE', 'text.vocab', 'The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比)', 'PAIR_RELATION',
   code('components/dashboard/tabs/CompatB1.jsx', 'TIE'), 'CompatB1.jsx:94 TIE holds, for each of the five relations, the sentence said under the mark and its Chinese sign. PairMark prints both in span.rm-cap (lines 121 and 137). The relation comes from computeCompatibility, engine/compatibility.js:42 to 47.',
@@ -53,11 +53,11 @@ N('code.AlmanacDayB1.void_line', 'text.reading', 'Void day line', 'TEMPLATED',
   flags=['NOT_IN_STATION'], flag_note=NIS, notes='One line, shown on a Void day only. The station holds the Void lead line as tpl_almanac · TEMPLATED · land (land.void). This second line is written in JSX.')
 # ── marks ──
 N('metric.period_landing.gates', 'metric', 'Where a period lands on the four gates (a line and a sign to each gate it touches)', 'GATE',
-  eng('engine/almanac/index.js', 'readPeriod · bonds'), 'readPeriod (engine/almanac/index.js:191 to 205) reads the bonds between the period\'s branch and the branch of each gate. LandMap (AlmanacViews.jsx:127) draws a line to each gate that is hit, with the sign of the kind, and lights the gate.',
+  eng('engine/almanac/index.js', 'readPeriod · bonds'), 'readPeriod (engine/almanac/index.js:185 to 205) reads the bonds between the period\'s branch and the branch of each gate. LandMap (AlmanacViews.jsx:127) draws a line to each gate that is hit, with the sign of the kind, and lights the gate.',
   written=0, outcomes={'axis': 'EVENT_KIND', 'count': 6, 'note': 'for each gate: not touched, or one of the six landing kinds'},
   flags=['SPECIAL_FAMILY'], flag_note={'SPECIAL_FAMILY': 'Computed from a period\'s sign against the chart.'}, notes='One mark a gate. A chart with no hour has three gates.')
 N('metric.period_mix.adds', 'metric', 'What a period adds to the five energies (a plus on each element its sign carries)', 'ELEMENT',
-  eng('engine/almanac/index.js', 'energyMix'), 'energyMix (engine/almanac/index.js:131) gives half to the stem\'s element and half to the hidden stems of the branch. almanacResolve.js:133 turns it into add, and ChartToday (AlmanacViews.jsx:105) draws a plus where add is above zero.',
+  eng('engine/almanac/index.js', 'energyMix'), 'energyMix (engine/almanac/index.js:131) gives half to the stem\'s element and half to the hidden stems of the branch. almanacResolve.js:132 turns it into add, and ChartToday (AlmanacViews.jsx:105) draws a plus where add is above zero.',
   written=0, outcomes={'range': 'a plus or none for each element', 'count': 2},
   flags=['SPECIAL_FAMILY'], flag_note={'SPECIAL_FAMILY': 'Keyed by the sign of a date (one of the sixty), not by the chart.'}, notes='One mark an element.')
 N('metric.season_month.state', 'metric', 'Whether a month brings what the birth season asks for (met, a trace, none)', 'TEMPLATED',
@@ -66,12 +66,12 @@ N('metric.season_month.state', 'metric', 'Whether a month brings what the birth 
   flags=['SPECIAL_FAMILY'], flag_note={'SPECIAL_FAMILY': 'Computed from a month\'s sign against the chart\'s season (調候).'}, notes='One to a few slots a chart. Advisor only, on the month.')
 # ── derived facts ──
 N('derived.pillar_sign', 'derived', 'The sign of a pillar, of the chart or of a date (its stem and branch)', 'JIAZI',
-  eng('engine/almanac/index.js', 'periodOf'), 'periodOf (engine/almanac/index.js:76) gives the stem and branch of a day, a month or a year. AlmanacDayB1.jsx:342 prints the day\'s two signs after "What each measure was read from".',
-  written=0, notes='One of the sixty stem and branch signs. Worked out, never written.')
+  eng('engine/almanac/index.js', 'periodOf'), 'periodOf (engine/almanac/index.js:80) gives the stem and branch of a day, a month or a year. AlmanacDayB1.jsx:342 prints the day\'s two signs after "What each measure was read from".',
+  units=0, written=0, notes='One of the sixty stem and branch signs. Worked out, never written.')
 N('derived.circle_seat', 'derived', 'The reader\'s circle: the stems that fuel, bond with and mirror the Day Master, and the seat another person takes in it', 'NONE',
   code('components/journey/journeyData.js', 'buildMergedModel · type.circle'), 'journeyData.js:1035 builds type.circle (fuel, bond, mirror). useCircle and seatOf (CompatCircle.jsx:27 and 40) read it: the door draws the seats, and the person tile ends "your Fuel", "your Bond" or "your Mirror" when their stem sits in one (CompatB1.jsx:211).',
   written=0, notes='Fuel is the stems of the element the chart needs (none for a Balanced chart), Bond the classical stem pair (天干五合), Mirror the reader\'s own stem. Each stem is one of STEM 10.')
 N('metric.pair_relation.tie', 'metric', 'The tie between two Day Masters, drawn as a mark (one sign bleeds into the other, cuts a crescent from it, or the two stand side by side)', 'TEMPLATED',
-  eng('engine/compatibility.js', 'computeCompatibility · relation'), 'computeCompatibility (engine/compatibility.js:42 to 47) reads the relation of the two Day Master elements. PairMark (CompatB1.jsx:102) draws it with the two stem seals: feeds (the bleed), shapes (the cut) or matches, with the one who acts on the left.',
+  eng('engine/compatibility.js', 'computeCompatibility · relation'), 'computeCompatibility (engine/compatibility.js:42 to 47) reads the relation of the two Day Master elements. PairMark (CompatB1.jsx:101) draws it with the two stem seals: feeds (the bleed), shapes (the cut) or matches, with the one who acts on the left.',
   written=0, outcomes={'axis': 'PAIR_RELATION', 'count': 5},
   flags=['SPECIAL_FAMILY'], flag_note={'SPECIAL_FAMILY': 'Its home is two charts at once (ruling 8). One outcome a pair, out of the five relations.'}, notes='One mark a pair. Its caption is code.CompatB1.TIE.')

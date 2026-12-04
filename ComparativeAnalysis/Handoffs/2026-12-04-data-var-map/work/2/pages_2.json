@@ -13,13 +13,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "blueprint",
-        "reader": "blueprint",
-        "page_unit": "div.dpp-blueprint > .dpp-page",
-        "selector": "div.dpp-page.dpp-bpopen"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"blueprint\"]. reader div.lf[data-leaf=\"blueprint\"]. the page in view is one div.dpp-blueprint > .dpp-page. told by div.dpp-page.dpp-bpopen. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Opening painting",
@@ -73,7 +67,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "The headline \"A {name} structure\" and the Chinese name under it: B.title and B.zh from STRUCTURE_NAME (chartDepth.js:35), depthResolve.js:331 to 333. Free and Seeker read the name. The reading under it is Advisor. NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The headline \"A {name} structure\" and the Chinese name under it: B.title and B.zh from STRUCTURE_NAME (chartDepth.js:35), depthResolve.js:325 to 327. Free and Seeker read the name. The reading under it is Advisor. NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Structure reading",
@@ -95,7 +89,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "B.structure.reading, the unit \"STRUCTURE {id} · reading\" (depthResolve.js:236). DepthViews.jsx:481 draws it for Advisor only. NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "B.structure.reading, the unit \"STRUCTURE {id} · reading\" (depthResolve.js:232). DepthViews.jsx:481 draws it for Advisor only. NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         }
       ],
       "fixed": {
@@ -131,6 +125,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "selector": "div.dpp-page.dpp-bpopen"
       }
     },
     {
@@ -144,13 +146,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "blueprint",
-        "reader": "blueprint",
-        "page_unit": "div.dpp-blueprint > .dpp-page",
-        "eyebrow": "4 · Pairings and clashes"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"blueprint\"]. reader div.lf[data-leaf=\"blueprint\"]. the page in view is one div.dpp-blueprint > .dpp-page. whose eyebrow (span.paper-ey) reads \"4 · Pairings and clashes\". the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -189,7 +185,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "GatesFigure mode \"ties\" (BlueprintFigures.jsx:76, Arcs at line 51): the branches only, with an unbroken line for a join and a broken line for a clash, a punishment or a harm. From pairs.bonds. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "GatesFigure mode \"ties\" (BlueprintFigures.jsx:75, Arcs at line 53): the branches only, with an unbroken line for a join and a broken line for a clash, a punishment or a harm. From pairs.bonds. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
         },
         {
           "field": "Ties figure: sign of each tie",
@@ -318,7 +314,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "One label a bond: the two gates, the verb and the classical spelling of the pair (depthResolve.js:324 to 325). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of BOND_GATE_SET. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "One label a bond: the two gates, the verb and the classical spelling of the pair (depthResolve.js:318 to 319). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of BOND_GATE_SET. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Pairing: line",
@@ -363,7 +359,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The unit \"bond.{kind}.{gates}\", in its lived, coming or past form by the reader's age (depthResolve.js:319 to 327). One line a pair of gates, the strongest bond first. NEW_AXIS: BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: BOND_GATE_SET: One of its parts is computed (GATE_SET)."
+          "note": "The unit \"bond.{kind}.{gates}\", in its lived, coming or past form by the reader's age (depthResolve.js:313 to 321). One line a pair of gates, the strongest bond first. NEW_AXIS: BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: BOND_GATE_SET: One of its parts is computed (GATE_SET)."
         },
         {
           "field": "No hard bond line",
@@ -386,7 +382,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The unit bond.none_hard, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:330). NEW_AXIS: BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: BOND_GATE_SET: One of its parts is computed (GATE_SET)."
+          "note": "The unit bond.none_hard, drawn when no clash, punishment or harm sits between the gates (depthResolve.js:324). NEW_AXIS: BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: BOND_GATE_SET: One of its parts is computed (GATE_SET)."
         }
       ],
       "fixed": {
@@ -413,6 +409,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "4 · Pairings and clashes"
       }
     },
     {
@@ -426,13 +430,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "blueprint",
-        "reader": "blueprint",
-        "page_unit": "div.dpp-blueprint > .dpp-page",
-        "eyebrow": "2 · What your chart runs on and lacks"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"blueprint\"]. reader div.lf[data-leaf=\"blueprint\"]. the page in view is one div.dpp-blueprint > .dpp-page. whose eyebrow (span.paper-ey) reads \"2 · What your chart runs on and lacks\". the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -486,7 +484,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "ShareFigure (BlueprintFigures.jsx:118): the five element dots, each sized by its percent of the chart. The one or two leading elements are lit (B.fig.top). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "ShareFigure (BlueprintFigures.jsx:119): the five element dots, each sized by its percent of the chart. The one or two leading elements are lit (B.fig.top). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
         },
         {
           "field": "Share figure: percent of each element",
@@ -574,7 +572,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "The lead \"Strongest.\" is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:274 to 276), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:61). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The lead \"Strongest.\" is a label. The line is the unit strongest.one or strongest.two (depthResolve.js:267 to 269), filled with the element names, a share in words (nearly half to three quarters) and what each element is to the reader (FAMILY_NOUN, depthResolve.js:60). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Missing god: label",
@@ -603,7 +601,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "One label for each god the chart holds no seat of (depthResolve.js:279 to 281). ×0 to several. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "One label for each god the chart holds no seat of (depthResolve.js:276 to 277). ×0 to several. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Missing god: line",
@@ -623,7 +621,7 @@
           "singleton": false,
           "sel": "div.paper.dpp-page > div.fit-b > div.dpp-item > p.paper-p",
           "flags": [],
-          "note": "The unit \"GOD {god} · missing\" (depthResolve.js:284), under its label."
+          "note": "The unit \"GOD {god} · missing\" (depthResolve.js:280), under its label."
         }
       ],
       "fixed": {
@@ -643,6 +641,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "2 · What your chart runs on and lacks"
       }
     },
     {
@@ -656,13 +662,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "blueprint",
-        "reader": "blueprint",
-        "page_unit": "div.dpp-blueprint > .dpp-page",
-        "eyebrow": "2 · What your season asks"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"blueprint\"]. reader div.lf[data-leaf=\"blueprint\"]. the page in view is one div.dpp-blueprint > .dpp-page. whose eyebrow (span.paper-ey) reads \"2 · What your season asks\". the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -701,7 +701,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "SeasonFigure (BlueprintFigures.jsx:135): the birth month and one seal for each stem its season asks for (1 to 5), dimmed when the chart does not hold it. From B.fig.asks. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "SeasonFigure (BlueprintFigures.jsx:137): the birth month and one seal for each stem its season asks for (1 to 5), dimmed when the chart does not hold it. From B.fig.asks. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
         },
         {
           "field": "Season figure: birth month ink dot",
@@ -766,7 +766,7 @@
           "singleton": false,
           "sel": "div.bpf.bpf-season > span.bpf-asks > span.bpf-ask > img~16/400",
           "flags": [],
-          "note": "StemSeal for each stem the season asks for (BlueprintFigures.jsx:146). Any of the ten stem seals, not only the Day Master's. ×1 to 5."
+          "note": "StemSeal for each stem the season asks for (BlueprintFigures.jsx:147). Any of the ten stem seals, not only the Day Master's. ×1 to 5."
         },
         {
           "field": "Season cell name",
@@ -848,7 +848,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "Two short words under each seal: the rank (first need, second need, third need, need, support) and where the stem shows (on show, inside, hidden deep, not in your chart, not in your known gates). BlueprintFigures.jsx:134 to 149. NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_SHOWN. SPECIAL_FAMILY: A computed state. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "Two short words under each seal: the rank (first need, second need, third need, need, support) and where the stem shows (on show, inside, hidden deep, not in your chart, not in your known gates). BlueprintFigures.jsx:136 to 149. NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of GOD_SHOWN. SPECIAL_FAMILY: A computed state. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Season reading",
@@ -870,7 +870,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "The unit \"SEASON {stem}.{month branch} · reading\" (depthResolve.js:285). All 120 cells are written and reached. NEW_AXIS: STEM_MONTH: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "The unit \"SEASON {stem}.{month branch} · reading\" (depthResolve.js:282). All 120 cells are written and reached. NEW_AXIS: STEM_MONTH: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Season and structure bridge line",
@@ -899,7 +899,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "Drawn only when the season warns against the god the structure is built on (depthResolve.js:288 to 289). One unit, bridge.season_structure, with the slot {element}. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "Drawn only when the season warns against the god the structure is built on (depthResolve.js:285 to 286). One unit, bridge.season_structure, with the slot {element}. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Season need: line",
@@ -978,7 +978,15 @@
         ],
         "marks": []
       },
-      "notes": "When the chart has no season cell this page does not exist and the Seek and Ease marks close the page before it."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "2 · What your season asks"
+      },
+      "note": "When the chart has no season cell this page does not exist and the Seek and Ease marks close the page before it."
     },
     {
       "id": "guidance.blueprint.seen",
@@ -991,13 +999,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "blueprint",
-        "reader": "blueprint",
-        "page_unit": "div.dpp-blueprint > .dpp-page",
-        "eyebrow": "3 · Seen"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"blueprint\"]. reader div.lf[data-leaf=\"blueprint\"]. the page in view is one div.dpp-blueprint > .dpp-page. whose eyebrow (span.paper-ey) reads \"3 · Seen\". the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -1036,7 +1038,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "GatesFigure mode \"plain\" (BlueprintFigures.jsx:76): the stems lit and the branches dimmed. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "GatesFigure mode \"plain\" (BlueprintFigures.jsx:75): the stems lit and the branches dimmed. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
         },
         {
           "field": "Gates figure: element ink dots",
@@ -1150,6 +1152,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "3 · Seen"
       }
     },
     {
@@ -1163,13 +1173,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "blueprint",
-        "reader": "blueprint",
-        "page_unit": "div.dpp-blueprint > .dpp-page",
-        "eyebrow": "1 · Your structure"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"blueprint\"]. reader div.lf[data-leaf=\"blueprint\"]. the page in view is one div.dpp-blueprint > .dpp-page. whose eyebrow (span.paper-ey) reads \"1 · Your structure\". the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -1208,7 +1212,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "GatesFigure mode \"structure\" (BlueprintFigures.jsx:76): the month branch marked as the strongest seat, your own stem marked \"you\", and \"shows here\" on the stems the hidden stem shows on. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "GatesFigure mode \"structure\" (BlueprintFigures.jsx:75): the month branch marked as the strongest seat, your own stem marked \"you\", and \"shows here\" on the stems the hidden stem shows on. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
         },
         {
           "field": "Gates figure: element ink dots",
@@ -1319,7 +1323,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "s.rule: the unit \"structure_rule.{how}\" filled with {element}, {count}, {god} and {holder} (depthResolve.js:334). how is one of nine rules that can name a structure. NEW_AXIS: STRUCTURE_RULE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: STRUCTURE_RULE: A computed outcome of the structure rule. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "s.rule: the unit \"structure_rule.{how}\" filled with {element}, {count}, {god} and {holder} (depthResolve.js:328). how is one of nine rules that can name a structure. NEW_AXIS: STRUCTURE_RULE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: STRUCTURE_RULE: A computed outcome of the structure rule. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Structure state",
@@ -1354,7 +1358,7 @@
             "NOT_IN_STATION",
             "SPECIAL_FAMILY"
           ],
-          "note": "One paragraph: the status word in bold, then the state note keyed by structure, status, breaker and the path that formed it (depthResolve.js:247 to 262, DepthViews.jsx:504). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). SPECIAL_FAMILY: STRUCTURE_STATE: Keyed by a computed outcome of the structure rules."
+          "note": "One paragraph: the status word in bold, then the state note keyed by structure, status, breaker and the path that formed it (depthResolve.js:239 to 254, DepthViews.jsx:504). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of STRUCTURE_STATE. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). SPECIAL_FAMILY: STRUCTURE_STATE: Keyed by a computed outcome of the structure rules."
         },
         {
           "field": "What protects it",
@@ -1394,7 +1398,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "Drawn only for a strained or broken structure that something protects (s.rescue, depthResolve.js:268 to 271, DepthViews.jsx:505). No walked chart had one. The engine run drew all 12 units (work/2/base/counts.md, section 4). The label names each decade that brings the protection. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "Drawn only for a strained or broken structure that something protects (s.rescue, depthResolve.js:260 to 263, DepthViews.jsx:505). No walked chart had one. The engine run drew all 12 units (work/2/base/counts.md, section 4). The label names each decade that brings the protection. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         }
       ],
       "fixed": {
@@ -1424,6 +1428,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "1 · Your structure"
       }
     },
     {
@@ -1437,13 +1449,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "blueprint",
-        "reader": "blueprint",
-        "page_unit": "div.dpp-blueprint > .dpp-page",
-        "eyebrow": "3 · Unseen"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"blueprint\"]. reader div.lf[data-leaf=\"blueprint\"]. the page in view is one div.dpp-blueprint > .dpp-page. whose eyebrow (span.paper-ey) reads \"3 · Unseen\". the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -1482,7 +1488,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "GatesFigure mode \"inside\" (BlueprintFigures.jsx:76): the branches lit and the stems dimmed. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
+          "note": "GatesFigure mode \"inside\" (BlueprintFigures.jsx:75): the branches lit and the stems dimmed. Read from the chart, never written. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
         },
         {
           "field": "Gates figure: element ink dots",
@@ -1618,6 +1624,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "blueprint",
+        "reader": "blueprint",
+        "page_unit": "div.dpp-blueprint > .dpp-page",
+        "eyebrow": "3 · Unseen"
       }
     },
     {
@@ -1633,13 +1647,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": ".fit-b > .lc-board (the board \"Where it lands\")"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by .fit-b > .lc-board (the board \"Where it lands\"). the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -1708,7 +1716,7 @@
             "NOT_IN_STATION",
             "AXIS_CHANGED"
           ],
-          "note": "\"Underneath · {element}, {function}\": the ground of the chapter's energy (ChaptersViews.jsx:242). The word \"Underneath\" is a label. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+          "note": "\"Underneath · {element}, {function}\": the ground of the chapter's energy (ChaptersViews.jsx:246). The word \"Underneath\" is a label. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
         {
           "field": "Chapter energy reading",
@@ -1736,7 +1744,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:150). A coming chapter shows it only after \"Show every chapter in full\". NEW_AXIS: FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\". NEW_AXIS: FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Chapter ground line",
@@ -1765,7 +1773,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:43, 151, 166 to 168). The Almanac's ground line is the fallback and is not reached, since every chapter key is written. NEW_AXIS: GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: GROUND_DIRECTION: One of its parts is computed (GROUND). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:46, 149, 163 to 165). The Almanac's ground line is the fallback and is not reached, since every chapter key is written. NEW_AXIS: GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: GROUND_DIRECTION: One of its parts is computed (GROUND). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Where it lands board: part-of-life marks",
@@ -1900,7 +1908,7 @@
             "NEW_AXIS",
             "AXIS_CHANGED"
           ],
-          "note": "The mark of the line's part of life (ChaptersViews.jsx:246). NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+          "note": "The mark of the line's part of life (ChaptersViews.jsx:249). NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
         },
         {
           "field": "Years of this decade: year",
@@ -1917,7 +1925,7 @@
           "singleton": false,
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:196)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -2044,7 +2052,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:255). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
+          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:262). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
         },
         {
           "field": "Decade line",
@@ -2072,7 +2080,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:117 to 130). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Lock line of the years",
@@ -2134,7 +2142,15 @@
         ],
         "marks": []
       },
-      "notes": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's second page: where it lands, the lines for each part of life, and the decades that fit under them."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": ".fit-b > .lc-board (the board \"Where it lands\")"
+      },
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's second page: where it lands, the lines for each part of life, and the decades that fit under them."
     },
     {
       "id": "guidance.chapters.chapter",
@@ -2149,13 +2165,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": ".fit-top > .sec-art.band + .lc-ehead"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by .fit-top > .sec-art.band + .lc-ehead. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -2211,7 +2221,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 104). One of four. NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 105). One of four. NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Chapter age span and status",
@@ -2237,7 +2247,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "\"{age span} · lived\", \"· now\" or \"· from {year}\" (ChaptersViews.jsx:222). NEW_AXIS: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"{age span} · lived\", \"· now\" or \"· from {year}\" (ChaptersViews.jsx:225). NEW_AXIS: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Chapter energy: element name over its ground",
@@ -2262,7 +2272,7 @@
           "flags": [
             "NOT_IN_STATION"
           ],
-          "note": "\"{element}\" or \"{element} over {element}\": the element of the gate's stem, over the element of its branch (readEnergy, chaptersResolve.js:53 to 67, ChaptersViews.jsx:231). The Home Chapter has no stem of its own and shows one name. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"{element}\" or \"{element} over {element}\": the element of the gate's stem, over the element of its branch (readEnergy, chaptersResolve.js:52 to 67, ChaptersViews.jsx:233). The Home Chapter has no stem of its own and shows one name. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Chapter energy: ink dot",
@@ -2284,7 +2294,7 @@
           "singleton": true,
           "sel": "div.fit-b > div.lc-ehead > span.lc-ink.lc-ink-l > span.v5-dot",
           "flags": [],
-          "note": "The ink dot of the chapter's element, 44 px (El, ChaptersViews.jsx:35)."
+          "note": "The ink dot of the chapter's element, 44 px (El, ChaptersViews.jsx:36)."
         },
         {
           "field": "Chapter energy: function line",
@@ -2315,7 +2325,7 @@
             "NOT_IN_STATION",
             "AXIS_CHANGED"
           ],
-          "note": "\"{function} · {the function in plain words} · you {grow|release} it\" (ChaptersViews.jsx:232). NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+          "note": "\"{function} · {the function in plain words} · you {grow|release} it\" (ChaptersViews.jsx:234). NOT_IN_STATION: The words live in a code table and the station has no file for them (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
         {
           "field": "Chapter energy: function mark",
@@ -2334,7 +2344,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "The mark of the function this element is to the reader (FNI, ChaptersViews.jsx:26 and 232). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+          "note": "The mark of the function this element is to the reader (FNI, ChaptersViews.jsx:26 and 234). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
         {
           "field": "Chapter energy: grow or release arrow",
@@ -2358,7 +2368,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "ar-up when the chart grows this element, ar-down when it releases it (ChaptersViews.jsx:40). A rare even energy reads with grow (chaptersResolve.js:56). NEW_AXIS: POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "ar-up when the chart grows this element, ar-down when it releases it (ChaptersViews.jsx:40). A rare even energy reads with grow (chaptersResolve.js:55). NEW_AXIS: POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Chapter lift: arrows and word",
@@ -2384,7 +2394,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "One or two arrows up or down, or none when even, and the word beside them (Lift, ChaptersViews.jsx:51, LIFT_WORD at chaptersResolve.js:30 holds the same five words as the Almanac). The lift of the gate's pillar for this chart (liftOf). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "One or two arrows up or down, or none when even, and the word beside them (Lift, ChaptersViews.jsx:53, LIFT_WORD at chaptersResolve.js:30 holds the same five words as the Almanac). The lift of the gate's pillar for this chart (liftOf). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Underneath heading of the chapter",
@@ -2411,7 +2421,7 @@
             "NOT_IN_STATION",
             "AXIS_CHANGED"
           ],
-          "note": "\"Underneath · {element}, {function}\": the ground of the chapter's energy (ChaptersViews.jsx:242). The word \"Underneath\" is a label. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+          "note": "\"Underneath · {element}, {function}\": the ground of the chapter's energy (ChaptersViews.jsx:246). The word \"Underneath\" is a label. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
         {
           "field": "Chapter energy reading",
@@ -2439,7 +2449,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:150). A coming chapter shows it only after \"Show every chapter in full\". NEW_AXIS: FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\". NEW_AXIS: FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Chapter ground line",
@@ -2468,7 +2478,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:43, 151, 166 to 168). The Almanac's ground line is the fallback and is not reached, since every chapter key is written. NEW_AXIS: GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: GROUND_DIRECTION: One of its parts is computed (GROUND). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "c.groundU: the unit \"ground.{relation}.{grow|release}\", with its lived form for a lived chapter and its b line on a second use (chaptersResolve.js:46, 149, 163 to 165). The Almanac's ground line is the fallback and is not reached, since every chapter key is written. NEW_AXIS: GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: GROUND_DIRECTION: One of its parts is computed (GROUND). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Decade line",
@@ -2496,7 +2506,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:117 to 130). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Decade label",
@@ -2581,7 +2591,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:255). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
+          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:262). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
         },
         {
           "field": "Decade grow or release arrow",
@@ -2625,7 +2635,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:600, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:598, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -2660,7 +2670,15 @@
         ],
         "marks": []
       },
-      "notes": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's first page: its painting, name, energy and lift, then its reading and the first decades."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": ".fit-top > .sec-art.band + .lc-ehead"
+      },
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A chapter's first page: its painting, name, energy and lift, then its reading and the first decades."
     },
     {
       "id": "guidance.chapters.close",
@@ -2675,13 +2693,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": ".dpp-lock or .dpp-codex alone, no chapter block"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by .dpp-lock or .dpp-codex alone, no chapter block. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -2718,7 +2730,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:600, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:598, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -2743,7 +2755,15 @@
         ],
         "marks": []
       },
-      "notes": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The last page when the closing lock and the door to the Codex do not fit under the last chapter."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": ".dpp-lock or .dpp-codex alone, no chapter block"
+      },
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The last page when the closing lock and the door to the Codex do not fit under the last chapter."
     },
     {
       "id": "guidance.chapters.decade",
@@ -2758,13 +2778,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": ".fit-b > .lc-dec"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by .fit-b > .lc-dec. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -2995,7 +3009,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:150). A coming chapter shows it only after \"Show every chapter in full\". NEW_AXIS: FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "c.energyU: the unit \"ENERGY {function} · chapter.{gate}.{grow|release}.{lived|now|coming}\" with {el} filled (chaptersResolve.js:148). A coming chapter shows it only after \"Show every chapter in full\". NEW_AXIS: FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Working with it line",
@@ -3023,7 +3037,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:158). NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:155). NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Part-of-life line of the chapter",
@@ -3073,7 +3087,7 @@
             "NEW_AXIS",
             "AXIS_CHANGED"
           ],
-          "note": "The mark of the line's part of life (ChaptersViews.jsx:246). NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+          "note": "The mark of the line's part of life (ChaptersViews.jsx:249). NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
         },
         {
           "field": "Years of this decade: year",
@@ -3090,7 +3104,7 @@
           "singleton": false,
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:196)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -3194,7 +3208,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:176 and 189). NEW_AXIS: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). SPECIAL_FAMILY: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:175 and 188). NEW_AXIS: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). SPECIAL_FAMILY: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Year card: landing line",
@@ -3217,7 +3231,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:182 to 185). The strongest bond of the year only. NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
+          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:178 to 184). The strongest bond of the year only. NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
         },
         {
           "field": "Year card: landing label",
@@ -3247,7 +3261,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:190). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of EVENT_KIND_GATE. SPECIAL_FAMILY: Computed from a period's branch against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:189). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of EVENT_KIND_GATE. SPECIAL_FAMILY: Computed from a period's branch against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Seek: element and function",
@@ -3280,7 +3294,7 @@
             "NOT_IN_STATION",
             "AXIS_CHANGED"
           ],
-          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:159). NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:156). NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
         {
           "field": "Seek: element sign",
@@ -3299,7 +3313,7 @@
           "singleton": true,
           "sel": "div.lc-seek > span.lc-seekel > span.lc-el.lc-s > svg",
           "flags": [],
-          "note": "The line sign of each energy to seek. Here the sign, not the ink dot (ink={false}, ChaptersViews.jsx:250)."
+          "note": "The line sign of each energy to seek. Here the sign, not the ink dot (ink={false}, ChaptersViews.jsx:253)."
         },
         {
           "field": "Seek: which decade brings it",
@@ -3333,7 +3347,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "One sentence after the Seek row (chaptersResolve.js:160). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "One sentence after the Seek row (chaptersResolve.js:157). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Decade label",
@@ -3442,7 +3456,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:255). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
+          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:262). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
         },
         {
           "field": "Decade line",
@@ -3470,7 +3484,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:117 to 130). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Decade ground line",
@@ -3499,7 +3513,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "The ground line of the decade the reader is in (chaptersResolve.js:133). NEW_AXIS: GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: GROUND_DIRECTION: One of its parts is computed (GROUND). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The ground line of the decade the reader is in (chaptersResolve.js:139). NEW_AXIS: GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: GROUND_DIRECTION: One of its parts is computed (GROUND). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Underneath heading of the decade",
@@ -3520,7 +3534,7 @@
           "flags": [
             "NOT_IN_STATION"
           ],
-          "note": "\"Underneath · {element}\" for the decade the reader is in (ChaptersViews.jsx:257). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"Underneath · {element}\" for the decade the reader is in (ChaptersViews.jsx:264). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Year card: arriving stars",
@@ -3543,7 +3557,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:191). A tap opens Your stars. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:190). A tap opens Your stars. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "This decade favours: lean into and over",
@@ -3564,7 +3578,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:45 and 136). The word \"over\" between the halves is a label. NEW_AXIS: FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:48 and 142). The word \"over\" between the halves is a label. NEW_AXIS: FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "This decade favours: part-of-life mark",
@@ -3606,7 +3620,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:600, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:598, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -3644,7 +3658,15 @@
         ],
         "marks": []
       },
-      "notes": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of decades, with the favours of the current decade, its years and, for Advisor, the first year cards."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": ".fit-b > .lc-dec"
+      },
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of decades, with the favours of the current decade, its years and, for Advisor, the first year cards."
     },
     {
       "id": "guidance.chapters.gap",
@@ -3659,13 +3681,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": ".fit-b > .dp-gaprow (the Hour Gate is closed)"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by .fit-b > .dp-gaprow (the Hour Gate is closed). the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -3721,7 +3737,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 104). One of four. NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "\"The Early Chapter\" and the like: c.name from CHAPTER (chaptersResolve.js:26 and 105). One of four. NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Chapter age span and status",
@@ -3747,7 +3763,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "\"{age span} · lived\", \"· now\" or \"· from {year}\" (ChaptersViews.jsx:222). NEW_AXIS: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"{age span} · lived\", \"· now\" or \"· from {year}\" (ChaptersViews.jsx:225). NEW_AXIS: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Decade lift arrows",
@@ -3767,7 +3783,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:255). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
+          "note": "The lift of the decade's pillar for this chart, as arrows with no word (Lift label={false}, ChaptersViews.jsx:262). NEW_AXIS: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
         },
         {
           "field": "Decade grow or release arrow",
@@ -3884,7 +3900,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:117 to 130). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The unit \"ENERGY {function} · decade.{grow|release}.{form}\": lived, now, coming, early, late or teen, in a or b (chaptersResolve.js:118 to 136). Shown for the decade the reader is in and the next one, and for every decade after \"Show every chapter in full\". NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Next card: headline of Your stars",
@@ -3904,7 +3920,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:600, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The card that hands Life Chapters on to Your stars carries that section's claim line (v5Next.stars, JourneyStage.jsx:598, V5Reader.jsx:159). AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -3930,7 +3946,15 @@
         ],
         "marks": []
       },
-      "notes": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The Late Chapter of a reader with no birth hour: the chapter is closed and only its decades show."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": ".fit-b > .dp-gaprow (the Hour Gate is closed)"
+      },
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. The Late Chapter of a reader with no birth hour: the chapter is closed and only its decades show."
     },
     {
       "id": "guidance.chapters.open",
@@ -3945,13 +3969,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": "div.dpp-page.lc-open"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by div.dpp-page.lc-open. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -4001,7 +4019,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"You are in your {chapter}, carrying {element}, in a {element} decade.\" Built at chaptersResolve.js:199 and labelled with a key no station file holds. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"You are in your {chapter}, carrying {element}, in a {element} decade.\" Built at chaptersResolve.js:196 to 199 and labelled with a key no station file holds. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file. NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Life line: your age on the four chapters",
@@ -4174,6 +4192,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": "div.dpp-page.lc-open"
       }
     },
     {
@@ -4188,13 +4214,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": ".fit-b > .lc-sec with .lc-line or .lc-favs, no board and no decade head"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by .fit-b > .lc-sec with .lc-line or .lc-favs, no board and no decade head. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -4257,7 +4277,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:45 and 136). The word \"over\" between the halves is a label. NEW_AXIS: FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:48 and 142). The word \"over\" between the halves is a label. NEW_AXIS: FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "This decade favours: part-of-life mark",
@@ -4329,7 +4349,7 @@
             "NEW_AXIS",
             "AXIS_CHANGED"
           ],
-          "note": "The mark of the line's part of life (ChaptersViews.jsx:246). NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+          "note": "The mark of the line's part of life (ChaptersViews.jsx:249). NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
         },
         {
           "field": "Years of this decade: year",
@@ -4346,7 +4366,7 @@
           "singleton": false,
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:196)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -4448,7 +4468,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:158). NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "c.manual, for the chapter the reader is in: the unit \"ENERGY {function} · chapter_manual.{grow|release}\" (chaptersResolve.js:155). NEW_AXIS: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Seek: element and function",
@@ -4481,7 +4501,7 @@
             "NOT_IN_STATION",
             "AXIS_CHANGED"
           ],
-          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:159). NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
+          "note": "\"{element}, {function}\" for the one or two scarcest energies the chart grows (manual.seek, chaptersResolve.js:156). NOT_IN_STATION: The text lives in code and has no station file (ruling 12). AXIS_CHANGED: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions."
         },
         {
           "field": "Seek: element sign",
@@ -4500,7 +4520,7 @@
           "singleton": true,
           "sel": "div.lc-seek > span.lc-seekel > span.lc-el.lc-s > svg",
           "flags": [],
-          "note": "The line sign of each energy to seek. Here the sign, not the ink dot (ink={false}, ChaptersViews.jsx:250)."
+          "note": "The line sign of each energy to seek. Here the sign, not the ink dot (ink={false}, ChaptersViews.jsx:253)."
         },
         {
           "field": "Seek: which decade brings it",
@@ -4534,7 +4554,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "One sentence after the Seek row (chaptersResolve.js:160). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "One sentence after the Seek row (chaptersResolve.js:157). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         }
       ],
       "fixed": {
@@ -4564,7 +4584,15 @@
         ],
         "marks": []
       },
-      "notes": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of a chapter that runs on: part-of-life lines, working with it, what the decade favours, the lived years."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": ".fit-b > .lc-sec with .lc-line or .lc-favs, no board and no decade head"
+      },
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. A page of a chapter that runs on: part-of-life lines, working with it, what the decade favours, the lived years."
     },
     {
       "id": "guidance.chapters.years",
@@ -4577,13 +4605,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "chapters",
-        "reader": "chapters",
-        "page_unit": "div.dpp-chapters > .dpp-page",
-        "selector": ".fit-b > .lc-years"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"chapters\"]. reader div.lf[data-leaf=\"chapters\"]. the page in view is one div.dpp-chapters > .dpp-page. told by .fit-b > .lc-years. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -4807,7 +4829,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:45 and 136). The word \"over\" between the halves is a label. NEW_AXIS: FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Up to three pairs for the decade the reader is in: the unit \"ENERGY {function} · favours.decade.{domain}.{grow|release}\" is written \"lean|over\" and split at the bar (pair, chaptersResolve.js:48 and 142). The word \"over\" between the halves is a label. NEW_AXIS: FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "This decade favours: part-of-life mark",
@@ -4846,7 +4868,7 @@
           "singleton": false,
           "sel": "div.paper.dpp-page.lc-pg > div.fit-b > div.lc-lived > span.lc-yc.s#",
           "flags": [],
-          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:196)."
+          "note": "The years of the current decade already lived, as chips (L.lived, chaptersResolve.js:193)."
         },
         {
           "field": "Years of this decade: ink dot",
@@ -4918,7 +4940,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:190). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of EVENT_KIND_GATE. SPECIAL_FAMILY: Computed from a period's branch against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"{verb} your {gate}\", for a year whose branch meets one of the reader's gates (chaptersResolve.js:189). NEW_AXIS: No folder in the station and no name in REA_01. Part only: no variable is keyed by it alone. It is a part of EVENT_KIND_GATE. SPECIAL_FAMILY: Computed from a period's branch against the chart. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Year card: energy line",
@@ -4948,7 +4970,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:176 and 189). NEW_AXIS: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). SPECIAL_FAMILY: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "The unit \"ENERGY {function} · year.{state}\", the b line for the second year of a pair of one element (chaptersResolve.js:175 and 188). NEW_AXIS: FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). SPECIAL_FAMILY: FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Year card: landing line",
@@ -4971,7 +4993,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:182 to 185). The strongest bond of the year only. NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
+          "note": "The unit \"land.year.{kind}.{gate}\", with early, late and b forms (chaptersResolve.js:178 to 184). The strongest bond of the year only. NEW_AXIS: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: EVENT_KIND_GATE: Computed from a period against the chart."
         },
         {
           "field": "Year card: arriving stars",
@@ -4994,7 +5016,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:191). A tap opens Your stars. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "A chip for each star the year brings that the chart does not hold (arrivingStars, chaptersResolve.js:190). A tap opens Your stars. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -5022,7 +5044,15 @@
         ],
         "marks": []
       },
-      "notes": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. Advisor: the year cards of the decade the reader is in."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "chapters",
+        "reader": "chapters",
+        "page_unit": "div.dpp-chapters > .dpp-page",
+        "selector": ".fit-b > .lc-years"
+      },
+      "note": "FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, so one kind of block can fall on more than one of the page templates of Life Chapters. This record lists the blocks the walk met on this template. Advisor: the year cards of the decade the reader is in."
     },
     {
       "id": "guidance.domain.decade",
@@ -5035,14 +5065,35 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "domain",
-        "reader": "domain-{Domain}",
-        "page_unit": "div.dpp-domain > .dpp-page",
-        "tab": "By decade"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"domain\"]. reader div.lf[data-leaf=\"domain-{Domain}\"]. the page in view is one div.dpp-domain > .dpp-page. with the tab \"By decade\" on. the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo.",
       "fields": [
+        {
+          "field": "Back row: the domain name",
+          "vars": [
+            {
+              "var": "code.DepthViews.domain_frames",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8,
+              "when": "fills the slot {domain}"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+        },
         {
           "field": "Reader progress (page k of n, minutes)",
           "vars": [
@@ -5123,7 +5174,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "\"An Artisan decade · 2007 to 2016\", with \" · now\" for the decade the reader is in (depthResolve.js:93 and 382). One a decade that rules this domain. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"An Artisan decade · 2007 to 2016\", with \" · now\" for the decade the reader is in (depthResolve.js:93 and 384). One a decade that rules this domain. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Decade line",
@@ -5145,14 +5196,11 @@
           "flags": [
             "SPECIAL_FAMILY"
           ],
-          "note": "D[god][domain][helping|heavy][lived|ahead] (depthResolve.js:382): the god of the decade, the domain, the side the decade takes for this chart, and whether it is lived. Decades from age 10 to 75. SPECIAL_FAMILY: GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE)."
+          "note": "D[god][domain][helping|heavy][lived|ahead] (depthResolve.js:384): the god of the decade, the domain, the side the decade takes for this chart, and whether it is lived. Decades from age 10 to 75. SPECIAL_FAMILY: GOD_DOMAIN_PERIOD_SIDE: One of its parts is computed for the period (PERIOD_SIDE)."
         }
       ],
       "fixed": {
         "labels": [
-          "YOUR DOMAINS · CAREER",
-          "YOUR DOMAINS · FAMILY",
-          "YOUR DOMAINS · SOCIAL",
           "The end of this section",
           "Tap to go on"
         ],
@@ -5165,7 +5213,15 @@
         ],
         "marks": []
       },
-      "notes": "Advisor. Free and Seeker see the lock page (guidance.domain.locked)."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo",
+        "journey_screen": "domain",
+        "reader": "domain-{Domain}",
+        "page_unit": "div.dpp-domain > .dpp-page",
+        "tab": "By decade"
+      },
+      "note": "Advisor. Free and Seeker see the lock page (guidance.domain.locked)."
     },
     {
       "id": "guidance.domain.how",
@@ -5180,15 +5236,35 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "domain",
-        "reader": "domain-{Domain}",
-        "page_unit": "div.dpp-domain > .dpp-page",
-        "eyebrow": "How you are",
-        "tab": "By position"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"domain\"]. reader div.lf[data-leaf=\"domain-{Domain}\"]. the page in view is one div.dpp-domain > .dpp-page. with the tab \"By position\" on. whose eyebrow (span.paper-ey) reads \"How you are\". the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo.",
       "fields": [
+        {
+          "field": "Back row: the domain name",
+          "vars": [
+            {
+              "var": "code.DepthViews.domain_frames",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8,
+              "when": "fills the slot {domain}"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+        },
         {
           "field": "Reader progress (page k of n, minutes)",
           "vars": [
@@ -5237,7 +5313,7 @@
             "NEW_AXIS",
             "AXIS_CHANGED"
           ],
-          "note": "v.how (domainsResolve.js:122): the lead seat's recognition for this domain. The lead is the highest ranked seat whose gate has opened. Free reads it. NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+          "note": "v.how (domainsResolve.js:124): the lead seat's recognition for this domain. The lead is the highest ranked seat whose gate has opened. Free reads it. NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
         },
         {
           "field": "How you are: pairing line",
@@ -5262,7 +5338,7 @@
           "flags": [
             "AXIS_CHANGED"
           ],
-          "note": "v.pattern (domainsResolve.js:108 to 121): the line of the first classical pairing that holds in the chart and targets this domain. AXIS_CHANGED: TG_PAIRING: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D)."
+          "note": "v.pattern (domainsResolve.js:112 to 123): the line of the first classical pairing that holds in the chart and targets this domain. AXIS_CHANGED: TG_PAIRING: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D)."
         },
         {
           "field": "Seats heading",
@@ -5289,7 +5365,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"The two seats that rule your Family\", or \"Your Growth\" when no seat rules it (DepthViews.jsx:235). It also heads each page the seats run on to. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"The two seats that rule your Family\", or \"Your Growth\" when no seat rules it (DepthViews.jsx:236). It also heads each page the seats run on to. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Life line: your age on the four chapters",
@@ -5356,7 +5432,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"See your {domain} across your Life Chapters\" (DepthViews.jsx:239). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"See your {domain} across your Life Chapters\" (DepthViews.jsx:240). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Seat: name",
@@ -5390,7 +5466,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:356 to 365). AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:356 to 365). The term is built in code, \"{persona} at|inside the {gate}\" (positionTerm, content/positions.js:47). The station holds the same 70 names under POSITION.term and no code reads them (see disputes_2.md). AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Seat: chapter, ages and tense",
@@ -5449,7 +5525,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:176 to 181). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Seat: reading",
@@ -5481,9 +5557,6 @@
       ],
       "fixed": {
         "labels": [
-          "YOUR DOMAINS · CAREER",
-          "YOUR DOMAINS · WEALTH",
-          "YOUR DOMAINS · LOVE",
           "How you are",
           "Early",
           "Rising",
@@ -5507,7 +5580,16 @@
         ],
         "marks": []
       },
-      "notes": "The first page of the By position tab: how the reader is in this domain, the life line, and the first seats when they fit."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo",
+        "journey_screen": "domain",
+        "reader": "domain-{Domain}",
+        "page_unit": "div.dpp-domain > .dpp-page",
+        "eyebrow": "How you are",
+        "tab": "By position"
+      },
+      "note": "The first page of the By position tab: how the reader is in this domain, the life line, and the first seats when they fit."
     },
     {
       "id": "guidance.domain.locked",
@@ -5521,14 +5603,35 @@
         "free",
         "seeker"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "domain",
-        "reader": "domain-{Domain}",
-        "page_unit": "div.dpp-domain > .dpp-page",
-        "selector": ".dpp-page with .dpp-lock"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"domain\"]. reader div.lf[data-leaf=\"domain-{Domain}\"]. the page in view is one div.dpp-domain > .dpp-page. told by .dpp-page with .dpp-lock. the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo.",
       "fields": [
+        {
+          "field": "Back row: the domain name",
+          "vars": [
+            {
+              "var": "code.DepthViews.domain_frames",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8,
+              "when": "fills the slot {domain}"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+        },
         {
           "field": "Reader progress (page k of n, minutes)",
           "vars": [
@@ -5598,7 +5701,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"The two seats that rule your Family\", or \"Your Growth\" when no seat rules it (DepthViews.jsx:235). It also heads each page the seats run on to. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"The two seats that rule your Family\", or \"Your Growth\" when no seat rules it (DepthViews.jsx:236). It also heads each page the seats run on to. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Life line: your age on the four chapters",
@@ -5678,7 +5781,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "Free reads the names of the seats and not their readings (DepthViews.jsx:252 to 256). A gap row shows its label alone. AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "Free reads the names of the seats and not their readings (DepthViews.jsx:252 to 256). A gap row shows its label alone. The term is built in code (positionTerm, content/positions.js:47). AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Seat list: chapter, ages and tense",
@@ -5737,7 +5840,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:176 to 181). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Door to Life Chapters",
@@ -5764,14 +5867,11 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"See your {domain} across your Life Chapters\" (DepthViews.jsx:239). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"See your {domain} across your Life Chapters\" (DepthViews.jsx:240). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         }
       ],
       "fixed": {
         "labels": [
-          "YOUR DOMAINS · CAREER",
-          "YOUR DOMAINS · WEALTH",
-          "YOUR DOMAINS · LOVE",
           "Open with Advisor",
           "Early",
           "Rising",
@@ -5795,7 +5895,15 @@
         ],
         "marks": []
       },
-      "notes": "Free: the seats as a list of names under the life line, then the Seeker lock. Free and Seeker: the By decade and By year tabs as one lock page each."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo",
+        "journey_screen": "domain",
+        "reader": "domain-{Domain}",
+        "page_unit": "div.dpp-domain > .dpp-page",
+        "selector": ".dpp-page with .dpp-lock"
+      },
+      "note": "Free: the seats as a list of names under the life line, then the Seeker lock. Free and Seeker: the By decade and By year tabs as one lock page each."
     },
     {
       "id": "guidance.domain.open",
@@ -5810,14 +5918,35 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "domain",
-        "reader": "domain-{Domain}",
-        "page_unit": "div.dpp-domain > .dpp-page",
-        "selector": "div.dpp-page.dpp-open"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"domain\"]. reader div.lf[data-leaf=\"domain-{Domain}\"]. the page in view is one div.dpp-domain > .dpp-page. told by div.dpp-page.dpp-open. the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo.",
       "fields": [
+        {
+          "field": "Back row: the domain name",
+          "vars": [
+            {
+              "var": "code.DepthViews.domain_frames",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8,
+              "when": "fills the slot {domain}"
+            }
+          ],
+          "type": "text.template",
+          "from": "free",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+        },
         {
           "field": "Reader progress (page k of n, minutes)",
           "vars": [
@@ -5933,7 +6062,7 @@
             "NEW_AXIS",
             "AXIS_CHANGED"
           ],
-          "note": "v.headline (domainsResolve.js:186): the headline of the lead seat's reading for this domain, or the domain's own headline when no seat rules it or its seats still wait. Free reads it. NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+          "note": "v.headline (domainsResolve.js:187): the headline of the lead seat's reading for this domain, or the domain's own headline when no seat rules it or its seats still wait. Free reads it. NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
         },
         {
           "field": "Intro: how many seats rule it and where",
@@ -5966,7 +6095,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "v.intro, built at depthResolve.js:373 to 378. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "v.intro, built at depthResolve.js:375 to 380. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Measures: Weight and This year level marks",
@@ -5986,7 +6115,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "DomainMeasure (DepthViews.jsx:219): two brush levels. Weight is 1 to 5, one more than the count of seats that rule the domain. This year is 0 to 3 with a tone, read from the Almanac's year for this domain (domMeasure, JourneyStage.jsx:605 to 613). NEW_AXIS: DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A). SPECIAL_FAMILY: DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
+          "note": "DomainMeasure (DepthViews.jsx:219): two brush levels. Weight is 1 to 5, one more than the count of seats that rule the domain. This year is 0 to 3 with a tone, read from the Almanac's year for this domain (domMeasure, JourneyStage.jsx:605 to 612). NEW_AXIS: DOMAIN_MEASURE: No folder in the station and no name in REA_01. To write: 1 of its 2 variables wait for content a ruling asks for (CBR-1 A). SPECIAL_FAMILY: DOMAIN_MEASURE: Read from a function body, and one member is a reading of the year in progress."
         },
         {
           "field": "Measures: Weight cue",
@@ -6099,9 +6228,6 @@
       ],
       "fixed": {
         "labels": [
-          "YOUR DOMAINS · CAREER",
-          "YOUR DOMAINS · WEALTH",
-          "YOUR DOMAINS · LOVE",
           "Weight",
           "This year",
           "How it comes",
@@ -6121,6 +6247,14 @@
           "ground plate (inline jpeg)"
         ],
         "marks": []
+      },
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo",
+        "journey_screen": "domain",
+        "reader": "domain-{Domain}",
+        "page_unit": "div.dpp-domain > .dpp-page",
+        "selector": "div.dpp-page.dpp-open"
       }
     },
     {
@@ -6135,15 +6269,35 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "domain",
-        "reader": "domain-{Domain}",
-        "page_unit": "div.dpp-domain > .dpp-page",
-        "eyebrow": "The seats that rule your {Domain}",
-        "tab": "By position"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"domain\"]. reader div.lf[data-leaf=\"domain-{Domain}\"]. the page in view is one div.dpp-domain > .dpp-page. with the tab \"By position\" on. whose eyebrow (span.paper-ey) reads \"The seats that rule your {Domain}\". the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo.",
       "fields": [
+        {
+          "field": "Back row: the domain name",
+          "vars": [
+            {
+              "var": "code.DepthViews.domain_frames",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8,
+              "when": "fills the slot {domain}"
+            }
+          ],
+          "type": "text.template",
+          "from": "seeker",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+        },
         {
           "field": "Reader progress (page k of n, minutes)",
           "vars": [
@@ -6186,7 +6340,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"The two seats that rule your Family\", or \"Your Growth\" when no seat rules it (DepthViews.jsx:235). It also heads each page the seats run on to. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"The two seats that rule your Family\", or \"Your Growth\" when no seat rules it (DepthViews.jsx:236). It also heads each page the seats run on to. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Seat: name",
@@ -6220,7 +6374,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:356 to 365). AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "b.name: the seat's term, or \"{persona} and the {persona} in your {gate}\" when two seats of one gate rule the domain (depthResolve.js:356 to 365). The term is built in code, \"{persona} at|inside the {gate}\" (positionTerm, content/positions.js:47). The station holds the same 70 names under POSITION.term and no code reads them (see disputes_2.md). AXIS_CHANGED: GOD_POSITION: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Life line: your age on the four chapters",
@@ -6354,7 +6508,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "When the chapter the reader is in holds no seat for this domain: the label in bold, then the unit \"domain_gaps.{domain}.{gate}\" (depthResolve.js:368 to 371). Hidden from Advisor when a decade in that chapter rules the domain. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: DOMAIN_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "When the chapter the reader is in holds no seat for this domain: the label in bold, then the unit \"domain_gaps.{domain}.{gate}\" (depthResolve.js:369 to 373). Hidden from Advisor when a decade in that chapter rules the domain. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: DOMAIN_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Closing note",
@@ -6380,7 +6534,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:176 to 181). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Zero to two notes after the last seat (v.notes, domainsResolve.js:177 to 182). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Door to Life Chapters",
@@ -6407,14 +6561,11 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"See your {domain} across your Life Chapters\" (DepthViews.jsx:239). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"See your {domain} across your Life Chapters\" (DepthViews.jsx:240). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         }
       ],
       "fixed": {
         "labels": [
-          "YOUR DOMAINS · FAMILY",
-          "YOUR DOMAINS · HEALTH",
-          "YOUR DOMAINS · WEALTH",
           "Early",
           "Rising",
           "Home",
@@ -6437,7 +6588,16 @@
         ],
         "marks": []
       },
-      "notes": "Seeker and Advisor: a page the seats run on to, two seats to a page."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo",
+        "journey_screen": "domain",
+        "reader": "domain-{Domain}",
+        "page_unit": "div.dpp-domain > .dpp-page",
+        "eyebrow": "The seats that rule your {Domain}",
+        "tab": "By position"
+      },
+      "note": "Seeker and Advisor: a page the seats run on to, two seats to a page."
     },
     {
       "id": "guidance.domain.year",
@@ -6450,14 +6610,35 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "domain",
-        "reader": "domain-{Domain}",
-        "page_unit": "div.dpp-domain > .dpp-page",
-        "tab": "By year"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"domain\"]. reader div.lf[data-leaf=\"domain-{Domain}\"]. the page in view is one div.dpp-domain > .dpp-page. with the tab \"By year\" on. the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo.",
       "fields": [
+        {
+          "field": "Back row: the domain name",
+          "vars": [
+            {
+              "var": "code.DepthViews.domain_frames",
+              "axis": "TEMPLATED",
+              "count": 1
+            },
+            {
+              "var": "code.positions.DOMAIN_TAXONOMY",
+              "axis": "DOMAIN",
+              "count": 8,
+              "when": "fills the slot {domain}"
+            }
+          ],
+          "type": "text.template",
+          "from": "advisor",
+          "locked_for": [],
+          "singleton": false,
+          "sel": "div.scr2 > div.jstage > button.backrow > span.bl.el-back",
+          "flags": [
+            "AXIS_CHANGED",
+            "NOT_IN_STATION",
+            "NEW_AXIS"
+          ],
+          "note": "\"YOUR DOMAINS · {DOMAIN}\" in capitals (JourneyStage.jsx:1612). Opened from an energy page, the row starts with that energy's name. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+        },
         {
           "field": "Reader progress (page k of n, minutes)",
           "vars": [
@@ -6538,7 +6719,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "\"2026 · a Virtuoso year\" (depthResolve.js:385). One a year left in the current decade whose god rules this domain. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"2026 · a Virtuoso year\" (depthResolve.js:387). One a year left in the current decade whose god rules this domain. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Year line",
@@ -6560,14 +6741,11 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "The unit \"GOD {god} · year_domain.{domain}\" (depthResolve.js:385). NEW_AXIS: GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "The unit \"GOD {god} · year_domain.{domain}\" (depthResolve.js:387). NEW_AXIS: GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         }
       ],
       "fixed": {
         "labels": [
-          "YOUR DOMAINS · CAREER",
-          "YOUR DOMAINS · FAMILY",
-          "YOUR DOMAINS · SOCIAL",
           "The end of this section",
           "Tap to go on"
         ],
@@ -6580,7 +6758,15 @@
         ],
         "marks": []
       },
-      "notes": "Advisor. Free and Seeker see the lock page (guidance.domain.locked)."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo",
+        "journey_screen": "domain",
+        "reader": "domain-{Domain}",
+        "page_unit": "div.dpp-domain > .dpp-page",
+        "tab": "By year"
+      },
+      "note": "Advisor. Free and Seeker see the lock page (guidance.domain.locked)."
     },
     {
       "id": "guidance.domains",
@@ -6595,12 +6781,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "domains",
-        "reader": "domains",
-        "selector": "div.dp-scrolls"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"domains\"]. reader div.lf[data-leaf=\"domains\"]. told by div.dp-scrolls. the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo.",
       "fields": [
         {
           "field": "Scroll: domain painting",
@@ -6694,7 +6875,7 @@
             "NEW_AXIS",
             "AXIS_CHANGED"
           ],
-          "note": "p.headline, the same line that heads the domain's page (domainsResolve.js:186). Here it is the teaser of the scroll. The code falls back to a count line (\"2 seats · Year, Month\", domainsResolve.js:187) if a headline is missing, and none is. NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
+          "note": "p.headline, the same line that heads the domain's page (domainsResolve.js:187). Here it is the teaser of the scroll. The code falls back to a count line (\"2 seats · Year, Month\", domainsResolve.js:188) if a headline is missing, and none is. NEW_AXIS: DOMAIN: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. AXIS_CHANGED: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
         },
         {
           "field": "Scroll: read button",
@@ -6768,7 +6949,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "\"You are in your {chapter}\" (v5Next.chapters, JourneyStage.jsx:599). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "\"You are in your {chapter}\" (v5Next.chapters, JourneyStage.jsx:597). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Scroll: seat pips",
@@ -6822,7 +7003,14 @@
         ],
         "marks": []
       },
-      "notes": "A catalogue: eight painted scrolls side by side, one in view at a time. The order follows the count of seats."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Domains catalogue of the Guidance hub opens it, one reader a domain. The same journey screen also opens under app-reading by __journeyGo",
+        "journey_screen": "domains",
+        "reader": "domains",
+        "selector": "div.dp-scrolls"
+      },
+      "note": "A catalogue: eight painted scrolls side by side, one in view at a time. The order follows the count of seats."
     },
     {
       "id": "guidance.hub",
@@ -6837,11 +7025,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "gcat",
-        "selector": "div.gh"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"gcat\"]. told by div.gh.",
       "fields": [
         {
           "field": "Scene painting",
@@ -7048,7 +7232,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "One line under each scene, the same line that heads the section (lines = v5Next, JourneyStage.jsx:597 to 602). ×4 scenes. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "One line under each scene, the same line that heads the section (lines = v5Next, JourneyStage.jsx:595 to 600). ×4 scenes. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         }
       ],
       "fixed": {
@@ -7091,7 +7275,12 @@
         ],
         "marks": []
       },
-      "notes": "A catalogue: the handscroll with four scenes (Domains, Life Chapters, Stars, Blueprint), and the desk under it with the Mentor and the Codex. The Mentor row shows a lock and \"Advisor\" to Free and Seeker."
+      "signal_parts": {
+        "route": "app-guidance",
+        "journey_screen": "gcat",
+        "selector": "div.gh"
+      },
+      "note": "A catalogue: the handscroll with four scenes (Domains, Life Chapters, Stars, Blueprint), and the desk under it with the Mentor and the Codex. The Mentor row shows a lock and \"Advisor\" to Free and Seeker."
     },
     {
       "id": "guidance.mentor",
@@ -7106,10 +7295,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-consultant",
-        "selector": "h1 \"Your Mentor\""
-      },
+      "signal": "route app-consultant. told by h1 \"Your Mentor\".",
       "fields": [
         {
           "field": "Conversation: your messages",
@@ -7126,7 +7312,7 @@
           "singleton": false,
           "sel": "div.el-frame div[style*=\"justify-content: flex-end\"] > div",
           "flags": [],
-          "note": "Each message the reader sends, as a bubble on the right (Bubble, AIConsultantScreen.jsx:272). The walk did not send a message. Read from the code."
+          "note": "Each message the reader sends, as a bubble on the right (Bubble, AIConsultantScreen.jsx:313). The walk did not send a message. Read from the code."
         },
         {
           "field": "Conversation: the Mentor's answers",
@@ -7143,7 +7329,7 @@
           "singleton": false,
           "sel": "div.el-frame div[style*=\"justify-content: flex-start\"] > div",
           "flags": [],
-          "note": "Each answer streams in from the model and stays as a bubble on the left (AIConsultantScreen.jsx:157 to 199 and 244). The first bubble is a fixed greeting, listed under labels. Free and Seeker get the line \"Your Mentor opens with Advisor access.\" in its place."
+          "note": "Each answer streams in from the model and stays as a bubble on the left (AIConsultantScreen.jsx:174 to 219 and 264). The first bubble is a fixed greeting, listed under labels. Free and Seeker get the line \"Your Mentor opens with Advisor access.\" in its place."
         },
         {
           "field": "Mentor context (sent to the model, never drawn)",
@@ -7236,7 +7422,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "Ruling 16. buildConsultantPayload (consultantPayload.js:45) serialises the chart and the written lines below into the context the model reads. Nothing of it is drawn. Also sent: the legacy label of the Day Master (its polarity, element and archetype name in one string, STEM_CARD_DATA identity.archetypeLabel, line 72), and, for a reader who owns a Self-Report, the composed report (line 162, parked by ruling GD14, ruling 22). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "Ruling 16. buildConsultantPayload (consultantPayload.js:44) serialises the chart and the written lines below into the context the model reads. Nothing of it is drawn. Also sent: the legacy label of the Day Master (its polarity, element and archetype name in one string, STEM_CARD_DATA identity.archetypeLabel, line 76), and, for a reader who owns a Self-Report, the composed report (line 162, parked by ruling GD14, ruling 22). AXIS_CHANGED: FAMILY: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -7270,7 +7456,11 @@
         ],
         "marks": []
       },
-      "notes": "A utility page. Every string on it is fixed. What varies is the conversation, which is typed by the reader and written by the model, and the context sent with each message. The consent card and the context row still name the Energy Manual, which has no door in the new design."
+      "signal_parts": {
+        "route": "app-consultant",
+        "selector": "h1 \"Your Mentor\""
+      },
+      "note": "A utility page. Every string on it is fixed. What varies is the conversation, which is typed by the reader and written by the model, and the context sent with each message. The consent card and the context row still name the Energy Manual, which has no door in the new design."
     },
     {
       "id": "guidance.stars.close",
@@ -7284,13 +7474,7 @@
         "free",
         "seeker"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "stars",
-        "reader": "stars",
-        "page_unit": "div.dpp-stars > .dpp-page",
-        "selector": "last .dpp-page with .dpp-lock and no star block"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"stars\"]. reader div.lf[data-leaf=\"stars\"]. the page in view is one div.dpp-stars > .dpp-page. told by last .dpp-page with .dpp-lock and no star block. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -7333,7 +7517,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "\"The guests your years bring, from 2026 to 2030, open with Advisor.\" (DepthViews.jsx:402). A lock line with year slots, so a field. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "\"The guests your years bring, from 2026 to 2030, open with Advisor.\" (DepthViews.jsx:403). A lock line with year slots, so a field. AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         },
         {
           "field": "Next card: headline of Your energy blueprint",
@@ -7353,7 +7537,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "\"A {name} structure\": the card that hands Your stars on to the Blueprint carries the structure's name (v5Next.blueprint, JourneyStage.jsx:601). NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "\"A {name} structure\": the card that hands Your stars on to the Blueprint carries the structure's name (v5Next.blueprint, JourneyStage.jsx:599). NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -7379,7 +7563,15 @@
         ],
         "marks": []
       },
-      "notes": "Free and Seeker: the last page when the locks do not fit under the last guest."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "stars",
+        "reader": "stars",
+        "page_unit": "div.dpp-stars > .dpp-page",
+        "selector": "last .dpp-page with .dpp-lock and no star block"
+      },
+      "note": "Free and Seeker: the last page when the locks do not fit under the last guest."
     },
     {
       "id": "guidance.stars.guests",
@@ -7394,13 +7586,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "stars",
-        "reader": "stars",
-        "page_unit": "div.dpp-stars > .dpp-page",
-        "selector": "div.dpp-page.dpp-starpage.help, .test, .come"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"stars\"]. reader div.lf[data-leaf=\"stars\"]. the page in view is one div.dpp-stars > .dpp-page. told by div.dpp-page.dpp-starpage.help, .test, .come. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -7437,7 +7623,7 @@
             "NEW_AXIS",
             "SPECIAL_FAMILY"
           ],
-          "note": "The painting of the star's family, over the first guest of each family (sectionArt(\"star\", STAR_FAMILY[id]), DepthViews.jsx:424). Eight families for nineteen stars. NEW_AXIS: STAR_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
+          "note": "The painting of the star's family, over the first guest of each family (sectionArt(\"star\", STAR_FAMILY[id]), DepthViews.jsx:425). Eight families for nineteen stars. NEW_AXIS: STAR_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
         },
         {
           "field": "Guest: name and Chinese name",
@@ -7457,7 +7643,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "The chip with the star's name, then \"a star · {Chinese name}\" (DepthViews.jsx:377). The Empty Seat is named in depthResolve.js:54. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The chip with the star's name, then \"a star · {Chinese name}\" (DepthViews.jsx:378). The Empty Seat is named in depthResolve.js:53. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Guest: where it sits or when it comes",
@@ -7496,7 +7682,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "s.where: \"Year Gate · Early Chapter\", \"Month Gate · Rising Chapter · now\", or \"With your Horizon decade, 2017 to 2026\" (depthResolve.js:104, 114, 143). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "s.where: \"Year Gate · Early Chapter\", \"Month Gate · Rising Chapter · now\", or \"With your Horizon decade, 2017 to 2026\" (depthResolve.js:106, 125, 152). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Guest reading: gate label",
@@ -7525,7 +7711,7 @@
             "NOT_IN_STATION",
             "NEW_AXIS"
           ],
-          "note": "Over each reading when a star sits at more than one gate (r.label, depthResolve.js:119). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Over each reading when a star sits at more than one gate (r.label, depthResolve.js:130). AXIS_CHANGED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: The text lives in code and has no station file (ruling 12). NEW_AXIS: GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Guest: one line",
@@ -7544,7 +7730,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "The unit \"STAR {id} · line\", or \"line.arriving\" for a guest on its way (depthResolve.js:115 and 143). Free reads it for the stars in the chart. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "The unit \"STAR {id} · line\", or \"line.arriving\" for a guest on its way (depthResolve.js:126 and 152). Free reads it for the stars in the chart. NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Guest reading: at a gate",
@@ -7565,7 +7751,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "The unit \"STAR {id} · reading.{gate}.{lived|now|coming}\" (depthResolve.js:120). One a gate the star sits at. NEW_AXIS: STAR_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "The unit \"STAR {id} · reading.{gate}.{lived|now|coming}\" (depthResolve.js:131). One a gate the star sits at. NEW_AXIS: STAR_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Guest reading: arriving with a decade",
@@ -7586,7 +7772,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "The unit \"STAR {id} · arriving.decade.{now|coming}\" for a star the current or the next decade brings (depthResolve.js:144). NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "The unit \"STAR {id} · arriving.decade.{now|coming}\" for a star the current or the next decade brings (depthResolve.js:153). NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Empty Seat note",
@@ -7607,7 +7793,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "Under a star whose branch sits on the Empty Seat: the unit \"star_void.{help|test}\", in its lived form under a lived reading (depthResolve.js:108 and 121 to 129). Once a card. NEW_AXIS: STAR_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "Under a star whose branch sits on the Empty Seat: the unit \"star_void.{help|test}\", in its lived form under a lived reading (depthResolve.js:109 and 132 to 141). Once a card. NEW_AXIS: STAR_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         }
       ],
       "fixed": {
@@ -7629,7 +7815,15 @@
         ],
         "marks": []
       },
-      "notes": "One template for the three groups: guests who help, guests who test, guests on their way. Free reads each star's name, place and one line. A guest on its way shows Free its name and decade only."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "stars",
+        "reader": "stars",
+        "page_unit": "div.dpp-stars > .dpp-page",
+        "selector": "div.dpp-page.dpp-starpage.help, .test, .come"
+      },
+      "note": "One template for the three groups: guests who help, guests who test, guests on their way. Free reads each star's name, place and one line. A guest on its way shows Free its name and decade only."
     },
     {
       "id": "guidance.stars.open",
@@ -7644,13 +7838,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "stars",
-        "reader": "stars",
-        "page_unit": "div.dpp-stars > .dpp-page",
-        "selector": "div.dpp-stars > div.dpp-page.dpp-open"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"stars\"]. reader div.lf[data-leaf=\"stars\"]. the page in view is one div.dpp-stars > .dpp-page. told by div.dpp-stars > div.dpp-page.dpp-open. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -7693,7 +7881,7 @@
             "AXIS_CHANGED",
             "NOT_IN_STATION"
           ],
-          "note": "\"{N} guests sit in your chart, and a helper is on the way.\" Built at depthResolve.js:178 and labelled with a key no station file holds. The second half shows when a helping star arrives with this decade or the next. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "\"{N} guests sit in your chart, and a helper is on the way.\" Built at depthResolve.js:182 and labelled with a key no station file holds. The second half shows when a helping star arrives with this decade or the next. AXIS_CHANGED: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Who is here: star names",
@@ -7719,7 +7907,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "One chip a star under \"Guests who help\", \"Guests who test\" and \"Guests on their way\" (DepthViews.jsx:414 to 419). A guest on its way adds \" · {start} to {end}\". NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "One chip a star under \"Guests who help\", \"Guests who test\" and \"Guests on their way\" (DepthViews.jsx:415 to 420). A guest on its way adds \" · {start} to {end}\". NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -7742,7 +7930,15 @@
         ],
         "marks": []
       },
-      "notes": "When the chart holds no star and none is on its way, this page also carries the locks and the door to the Codex."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "stars",
+        "reader": "stars",
+        "page_unit": "div.dpp-stars > .dpp-page",
+        "selector": "div.dpp-stars > div.dpp-page.dpp-open"
+      },
+      "note": "When the chart holds no star and none is on its way, this page also carries the locks and the door to the Codex."
     },
     {
       "id": "guidance.stars.years",
@@ -7755,13 +7951,7 @@
       "tiers": [
         "advisor"
       ],
-      "signal": {
-        "route": "app-guidance",
-        "journey_screen": "stars",
-        "reader": "stars",
-        "page_unit": "div.dpp-stars > .dpp-page",
-        "selector": "div.dpp-page.dpp-starpage.years"
-      },
+      "signal": "route app-guidance. journey screen div.jscreen.active[data-screen=\"stars\"]. reader div.lf[data-leaf=\"stars\"]. the page in view is one div.dpp-stars > .dpp-page. told by div.dpp-page.dpp-starpage.years. the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING.",
       "fields": [
         {
           "field": "Reader progress (page k of n, minutes)",
@@ -7798,7 +7988,7 @@
           "singleton": false,
           "sel": "div.paper.dpp-page.dpp-starpage > div.fit-b > div.dpp-star > h3.paper-h2",
           "flags": [],
-          "note": "x.when: \"2030\", or \"2026 and 2029\" (depthResolve.js:175). One row a guest, with every year of the next five it visits."
+          "note": "x.when: \"2030\", or \"2026 and 2029\" (depthResolve.js:179). One row a guest, with every year of the next five it visits."
         },
         {
           "field": "Year guest: name and Chinese name",
@@ -7821,7 +8011,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "\"{name} · {Chinese name}\" (DepthViews.jsx:399). NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "\"{name} · {Chinese name}\" (DepthViews.jsx:400). NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Year guest: reading",
@@ -7843,7 +8033,7 @@
           "flags": [
             "NEW_AXIS"
           ],
-          "note": "The unit \"STAR {id} · arriving.year\" (depthResolve.js:168). NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
+          "note": "The unit \"STAR {id} · arriving.year\" (depthResolve.js:173). NEW_AXIS: STAR: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
         },
         {
           "field": "Next card: headline of Your energy blueprint",
@@ -7863,7 +8053,7 @@
             "NEW_AXIS",
             "NOT_IN_STATION"
           ],
-          "note": "\"A {name} structure\": the card that hands Your stars on to the Blueprint carries the structure's name (v5Next.blueprint, JourneyStage.jsx:601). NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "\"A {name} structure\": the card that hands Your stars on to the Blueprint carries the structure's name (v5Next.blueprint, JourneyStage.jsx:599). NEW_AXIS: STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         }
       ],
       "fixed": {
@@ -7888,7 +8078,15 @@
         ],
         "marks": []
       },
-      "notes": "Advisor: the guests this year and the next four bring."
+      "signal_parts": {
+        "route": "app-guidance",
+        "route_note": "the Guidance hub opens it. The same journey screen also opens under app-reading by __journeyGo, where the back row reads YOUR READING",
+        "journey_screen": "stars",
+        "reader": "stars",
+        "page_unit": "div.dpp-stars > .dpp-page",
+        "selector": "div.dpp-page.dpp-starpage.years"
+      },
+      "note": "Advisor: the guests this year and the next four bring."
     },
     {
       "id": "codex.entry",
@@ -7903,10 +8101,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-codex",
-        "selector": "[data-codex] with an entry opened by a tap"
-      },
+      "signal": "route app-codex. told by [data-codex] with an entry opened by a tap.",
       "fields": [
         {
           "field": "Entry title and sign",
@@ -7927,7 +8122,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "The eight rows of the list: the Chinese sign and the title of each entry (CodexScreen.jsx:176 to 182). All eight show at once. Five carry \"◆ Seeker\". NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The eight rows of the list: the Chinese sign and the title of each entry (CodexScreen.jsx:176 to 181). All eight show at once. Five carry \"◆ Seeker\". NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Entry definition",
@@ -7948,7 +8143,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "e.def: one or two sentences, shown to every tier when the entry is open (CodexScreen.jsx:201). NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "e.def: one or two sentences, shown to every tier when the entry is open (CodexScreen.jsx:203). NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Entry explanation",
@@ -7971,7 +8166,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "e.body: two paragraphs (CodexScreen.jsx:205 to 233). For the five Seeker entries Free sees them blurred, with the button \"Unlock with Seeker\". The three basic entries are open to Free. NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "e.body: two paragraphs (CodexScreen.jsx:206 to 231). For the five Seeker entries Free sees them blurred, with the button \"Unlock with Seeker\". The three basic entries are open to Free. NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "In your chart line",
@@ -8016,7 +8211,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "e.ref(chart): one sentence an entry, built from the reader's chart (CodexScreen.jsx:38 to 125). The Void entry has none. NEW_AXIS: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "e.ref(chart): one sentence an entry, built from the reader's chart (CodexScreen.jsx:37 to 126). The Void entry has none. NEW_AXIS: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         }
       ],
       "fixed": {
@@ -8039,7 +8234,11 @@
         ],
         "marks": []
       },
-      "notes": "Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line \"In your chart\" does."
+      "signal_parts": {
+        "route": "app-codex",
+        "selector": "[data-codex] with an entry opened by a tap"
+      },
+      "note": "Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line \"In your chart\" does."
     },
     {
       "id": "codex.hub",
@@ -8054,10 +8253,7 @@
         "seeker",
         "advisor"
       ],
-      "signal": {
-        "route": "app-codex",
-        "selector": "[data-codex], the list as it opens"
-      },
+      "signal": "route app-codex. told by [data-codex], the list as it opens.",
       "fields": [
         {
           "field": "Entry title and sign",
@@ -8078,7 +8274,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "The eight rows of the list: the Chinese sign and the title of each entry (CodexScreen.jsx:176 to 182). All eight show at once. Five carry \"◆ Seeker\". NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "The eight rows of the list: the Chinese sign and the title of each entry (CodexScreen.jsx:176 to 181). All eight show at once. Five carry \"◆ Seeker\". NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Entry definition",
@@ -8099,7 +8295,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "e.def: one or two sentences, shown to every tier when the entry is open (CodexScreen.jsx:201). NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "e.def: one or two sentences, shown to every tier when the entry is open (CodexScreen.jsx:203). NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "Entry explanation",
@@ -8122,7 +8318,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "e.body: two paragraphs (CodexScreen.jsx:205 to 233). For the five Seeker entries Free sees them blurred, with the button \"Unlock with Seeker\". The three basic entries are open to Free. NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
+          "note": "e.body: two paragraphs (CodexScreen.jsx:206 to 231). For the five Seeker entries Free sees them blurred, with the button \"Unlock with Seeker\". The three basic entries are open to Free. NEW_AXIS: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: A reader sees this text and it lives in code, with no station file."
         },
         {
           "field": "In your chart line",
@@ -8167,7 +8363,7 @@
             "SPECIAL_FAMILY",
             "NOT_IN_STATION"
           ],
-          "note": "e.ref(chart): one sentence an entry, built from the reader's chart (CodexScreen.jsx:38 to 125). The Void entry has none. The list opens with the first entry, What is BaZi?, unfolded, so this page shows the four pillars line. NEW_AXIS: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
+          "note": "e.ref(chart): one sentence an entry, built from the reader's chart (CodexScreen.jsx:37 to 126). The Void entry has none. The list opens with the first entry, What is BaZi?, unfolded, so this page shows the four pillars line. NEW_AXIS: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home. SPECIAL_FAMILY: A fixed list of entries that can grow, not a class of archetypes. NOT_IN_STATION: The text lives in code and has no station file (ruling 12)."
         }
       ],
       "fixed": {
@@ -8188,7 +8384,11 @@
         ],
         "marks": []
       },
-      "notes": "Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line \"In your chart\" does."
+      "signal_parts": {
+        "route": "app-codex",
+        "selector": "[data-codex], the list as it opens"
+      },
+      "note": "Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line \"In your chart\" does."
     }
   ]
 }

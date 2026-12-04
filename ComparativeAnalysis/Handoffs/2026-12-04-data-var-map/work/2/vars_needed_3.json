@@ -122,7 +122,7 @@
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes."
       },
       "notes": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal.",
-      "proof": "AlmanacViews.jsx:328 CODEX_NOTE holds four topics. Behind (line 364) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:117)."
+      "proof": "AlmanacViews.jsx:328 CODEX_NOTE holds four topics. Behind (line 366) prints the one for the key the page hands it: a Void day gives voidbranch, a period with a landing gives clashescombos, any other gives fiveelements (AlmanacDayB1.jsx:250, AlmanacMonthB1.jsx:113)."
     },
     {
       "id": "code.CompatB1.TIE",
@@ -421,7 +421,7 @@
         "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it, written and drawn. The content lives in a TEMPLATED file or in code and needs only a name and a home."
       },
       "notes": "One mark a gate. A chart with no hour has three gates.",
-      "proof": "readPeriod (engine/almanac/index.js:191 to 205) reads the bonds between the period's branch and the branch of each gate. LandMap (AlmanacViews.jsx:127) draws a line to each gate that is hit, with the sign of the kind, and lights the gate."
+      "proof": "readPeriod (engine/almanac/index.js:185 to 205) reads the bonds between the period's branch and the branch of each gate. LandMap (AlmanacViews.jsx:127) draws a line to each gate that is hit, with the sign of the kind, and lights the gate."
     },
     {
       "id": "metric.period_mix.adds",
@@ -452,7 +452,7 @@
         "SPECIAL_FAMILY": "Keyed by the sign of a date (one of the sixty), not by the chart."
       },
       "notes": "One mark an element.",
-      "proof": "energyMix (engine/almanac/index.js:131) gives half to the stem's element and half to the hidden stems of the branch. almanacResolve.js:133 turns it into add, and ChartToday (AlmanacViews.jsx:105) draws a plus where add is above zero."
+      "proof": "energyMix (engine/almanac/index.js:131) gives half to the stem's element and half to the hidden stems of the branch. almanacResolve.js:132 turns it into add, and ChartToday (AlmanacViews.jsx:105) draws a plus where add is above zero."
     },
     {
       "id": "metric.season_month.state",
@@ -496,7 +496,7 @@
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
-      "units": 60,
+      "units": 0,
       "written": 0,
       "status": "live",
       "source": {
@@ -514,7 +514,7 @@
         "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 24): by 4 February 2027 the Fire Horse year 丙午 in its lived form, and by 1 July 2027 the year after, 戊申. Until then a Seeker or Advisor who picks either meets the older year layout."
       },
       "notes": "One of the sixty stem and branch signs. Worked out, never written.",
-      "proof": "periodOf (engine/almanac/index.js:76) gives the stem and branch of a day, a month or a year. AlmanacDayB1.jsx:342 prints the day's two signs after \"What each measure was read from\"."
+      "proof": "periodOf (engine/almanac/index.js:80) gives the stem and branch of a day, a month or a year. AlmanacDayB1.jsx:342 prints the day's two signs after \"What each measure was read from\"."
     },
     {
       "id": "derived.circle_seat",
@@ -570,7 +570,7 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34."
       },
       "notes": "One mark a pair. Its caption is code.CompatB1.TIE.",
-      "proof": "computeCompatibility (engine/compatibility.js:42 to 47) reads the relation of the two Day Master elements. PairMark (CompatB1.jsx:102) draws it with the two stem seals: feeds (the bleed), shapes (the cut) or matches, with the one who acts on the left."
+      "proof": "computeCompatibility (engine/compatibility.js:42 to 47) reads the relation of the two Day Master elements. PairMark (CompatB1.jsx:101) draws it with the two stem seals: feeds (the bleed), shapes (the cut) or matches, with the one who acts on the left."
     }
   ],
   "axes_needed": [

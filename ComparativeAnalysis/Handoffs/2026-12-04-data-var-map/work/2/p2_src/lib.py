@@ -95,6 +95,20 @@ def chrome_rules(r):
     if 'span.readcirc' in t: return ('fixed', 'icons')
     return None
 
+def signal_text(sg):
+    """One sentence for the page finder, from the parts."""
+    if not isinstance(sg, dict): return sg
+    out = ['route %s' % sg['route']]
+    if sg.get('journey_screen'): out.append('journey screen div.jscreen.active[data-screen="%s"]' % sg['journey_screen'])
+    if sg.get('reader'): out.append('reader div.lf[data-leaf="%s"]' % sg['reader'])
+    if sg.get('page_unit'): out.append('the page in view is one %s' % sg['page_unit'])
+    if sg.get('tab'): out.append('with the tab "%s" on' % sg['tab'])
+    if sg.get('eyebrow'): out.append('whose eyebrow (span.paper-ey) reads "%s"' % sg['eyebrow'])
+    if sg.get('selector'): out.append('told by %s' % sg['selector'])
+    t = '. '.join(out) + '.'
+    if sg.get('route_note'): t += ' ' + sg['route_note'].rstrip('.') + '.'
+    return t
+
 def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=None, chrome=True, notes=None, fixed_note=None, rules=None, keep=(), declared=False):
     p1 = PAGES1[id]; raw = RAW.get(id, {})
     import copy
@@ -160,7 +174,7 @@ def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=No
                 if isinstance(x, str) and x.startswith('YOUR READING · ') and 'button.backrow' in r['sel']: add(a[1], 'GUIDANCE · ' + x[len('YOUR READING · '):])
             TRACE.append({'page': id, 'ord': o, 'to': 'fixed', 'list': a[1]})
         else:
-            TRACE.append({'page': id, 'ord': o, 'to': 'field', 'field': a[1]})
+            TRACE.append({'page': id, 'ord': o, 'to': 'field', 'field': a[1], 'folded': sum(1 for x in assigned.values() if x == a) > 1})
     for lst, vals in (extra_fixed or {}).items():
         for x in vals: add(lst, x)
     out_fields = []
@@ -186,7 +200,8 @@ def page(id, fields, fixed=(), signal=None, name=None, kind=None, extra_fixed=No
                'note': (note + (' ' if note and fw else '') + fw).strip()}
         out_fields.append(rec)
     rec = {'id': id, 'name': name or p1['name'], 'area': id.split('.')[0], 'kind': kind or p1['kind'], 'component': p1.get('component'), 'file': p1.get('file'),
-           'reach': p1.get('reach'), 'tiers': p1.get('tiers'), 'signal': signal, 'fields': out_fields, 'fixed': fx}
-    if notes: rec['notes'] = notes
+           'reach': p1.get('reach'), 'tiers': p1.get('tiers'), 'signal': signal_text(signal), 'fields': out_fields, 'fixed': fx}
+    if isinstance(signal, dict): rec['signal_parts'] = signal
+    if notes: rec['note'] = notes
     OUT[id] = rec
     return rec
