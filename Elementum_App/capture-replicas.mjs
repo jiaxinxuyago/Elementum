@@ -157,17 +157,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   // ─── READING TAB + DETAILS (Seeker) ───────────────────────────
   const G2 = 'Reading (center tab) + detail pages';
   await setTier('seeker');
+  // The retired routes (app-energymap, read-*, chart-reveal) were captured here until 2026-12-04. They now alias to
+  // Your reading (ROUTE_ALIAS in App.jsx), so each saved a mislabelled copy of the same page.
   await cap('14-reading-catalogue-seeker', 'app-reading', 'Reading catalogue · Seeker', 'Day-master hero + 6 reading tiles (Daily Reading unlocked).', G2);
-  await cap('15-energy-map', 'app-energymap', 'Energy Map', 'Full energy summary — identity + blueprint.', G2);
-  await cap('16-read-elemental', 'read-elemental', 'Detail · Elemental Nature', 'Reading-detail template (hero + section cards + prev/next).', G2);
-  await cap('17-read-daymaster', 'read-daymaster', 'Detail · Day Master', 'Day-master identity long-form.', G2);
-  await cap('18-read-tengods', 'read-tengods', 'Detail · Ten Gods', 'Adds weighted role-ring + pillar grid.', G2);
-  await cap('19-read-forces', 'read-forces', 'Detail · Forces in Motion', 'Adds ↑Catalyst / ↓Resistance pair.', G2);
-  await cap('20-read-chapters', 'read-chapters', 'Detail · Life Chapters', 'Adds horizontal decade timeline.', G2);
-  await cap('21-read-patterns', 'read-patterns', 'Detail · Pillar Patterns', 'Adds 合冲刑害 pattern badges.', G2);
-  await cap('22-read-seasonal', 'read-seasonal', 'Detail · Seasonal Calibration', 'Conditional missing-element prescription.', G2);
-  await cap('23-read-locked', 'read-locked', 'Detail · Locked', 'Generic locked-section state.', G2);
-  await cap('24-chart-reveal-rawchart', 'chart-reveal', 'Raw Chart (Four Pillars)', 'Literal 4-pillar grid, day pillar highlighted.', G2);
   await setTier('free');
   await cap('25-reading-catalogue-free', 'app-reading', 'Reading catalogue · Free', 'Daily Reading tile locked (Seeker chip).', G2);
 
