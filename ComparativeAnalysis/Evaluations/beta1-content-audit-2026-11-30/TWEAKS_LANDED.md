@@ -408,6 +408,63 @@ Not verified: no re-score yet and no independent reading of the landed pages; no
 
 Reverse by: restore a unit from `__ore.retired` (search "the Life Chapters rewrite batch"), remove the 70 new keys (listed in `batch-new-keys.json`), then rerun the generator and the twins. With the new keys gone the resolver reads the lines it read before, and the two P-3 golden cases for 2012-04-12 go back to "no landing".
 
+## Life Chapters corrective batch
+
+Landed 2026-12-04 by a landing session, under the owner's rulings of 2026-12-01 (option A on every Life Chapters audit ruling; `RULINGS.md`). This is the corrective batch written after the Life Chapters re-score (`life-chapters/rescore/REPORT.md`, four sealed auditors, 120 pages), not a TWEAK set. The rows are not listed here: `life-chapters/rescore/batch.json` holds the 223 rows on existing keys (id, finding, key, file, old, new, note), `rescore/batch-new-keys.json` the 48 new keys with the resolver change each needs, and `rescore/batch-landed.json` the set exactly as it stands in the station (271 rows). Every row is in `TEMPLATED/tpl_chapters.json`; the year landings named `TEMPLATED tpl_almanac · land.year.*` are stored there too and are shared with Your Almanac's Year page.
+
+| | Rows |
+|---|---|
+| `rescore/batch.json`, landed | 223 of 223 |
+| `rescore/batch.json`, dropped | 0 |
+| `rescore/batch-new-keys.json`, landed | 48 of 48 |
+| Units replaced in the station | 223 of 554 |
+| New keys | 48; the station holds 602 units |
+
+Rows per rule (a row can carry two rules, so the counts overlap):
+
+| Rule | What it holds | Rows on existing keys | New keys |
+|---|---|---|---|
+| 1 | the year block: 51 of 66 landings and 31 of 38 year lines rebuilt in other sentence builds | 82 | |
+| 2 | landings that forecast | 11 | |
+| 3 | coming decades: "in that decade" no longer mid-clause | 38 | |
+| 4a | child year lines, `year.<state>.early` and `year.<state>.b.early` | | 38 |
+| 4b | domain and manual lines under 16 | 0 (the resolver hides them, P-3 A) | |
+| 4c | child coming Home Chapter lines, `chapter.day.<dir>.coming.early` | | 10 |
+| 5 | late-life Career | 0 (the resolver, below) | |
+| 6 | the formula ("the energy of", "your chart") | 25 | |
+| 7 | carry crossing | 7 | |
+| 8 | no element name after "on" | 7 | |
+| 9 | `body · year.core_under.b` (R1-031, R2-005, R3-007) and `expression · chapter_manual.release` (R1-015, R2-009, R4-008) | 2 | |
+| 10 | lived decade lines out of "these years" (R4-017, 40 rows) and the other filed MINORs and TWEAKs | 92 | |
+
+Measures, before and after (from `rescore/REPORT.md` and `rescore/tools/last-run.txt`):
+- Year landings: 5 sentence builds to 10; the largest ("You … and …", two verbs) 85% to 24%; landings opening on "You" 100% to 68%.
+- The whole year block in the station: the largest build 60% to 24% (now "time phrase first"); "You" openers 85% to 68%. On the 120 re-score pages: the largest build 52% to 26%, "You" openers 80% to 61%.
+- Per page, lines every reader reads: "the energy of" 8.2 to 6.2 on average; "your chart" 10.6 to 8.1.
+- The per-page check on the 120 re-score pages: 109 clean before, 110 after (the ten left all repeat "pace" from owner sample lines).
+
+How: `life-chapters/rescore/batch_land.py --write` (the pattern of `life-chapters/batch_land.py`) asserted that every row's old text was the live text at its key (all 223 matched), replaced each unit in place (the file's indent and key order kept; a re-dump reproduced the station byte for byte before the change), appended the 48 new keys, moved the 223 old texts to `candidates.__ore.retired` with `replaced_by` "Beta 1 content audit, re-score corrective, rule <n> (<row id>)", and added one `$provenance` row. Then `build-chapters-content.mjs` (602 units) and `build-template-twins.mjs`.
+
+Code (`Elementum_App/src/components/reading/chaptersResolve.js`, one line in `src/components/dashboard/almanac/almanacResolve.js`; no `.jsx` edited). Each new read falls back to the line read before when its key is missing. Regression cases in `tools/qa-depth-golden.mjs` ("LC corrective", with missing-key and adult or age-64 controls) and `tools/qa-almanac-golden.mjs` ("child year line"). Before and after as text in `life-chapters/rescore/resolver/` (script `dump.mjs`; the before is the code at c21f1ace with the landed station):
+1. **Child year lines (4a).** A reader under 16 today reads `year.<state>.early` / `.b.early` for every year shown; Your Almanac's Year page reads the same child line. Born 2012-04-12, aged 14 (`child-2012-04-12.*.txt`), 2026: before "Month after month this year you meet Fire, the energy of Action, in more to chase than suits you. …", after "Week by week this year you find Fire, the energy of Action, filling your days with more to do than you want. …".
+2. **Child coming Home line (4c).** Same chart: before `expression · chapter.day.release.coming` ("… and a partner hears more of your opinions than they asked for. …"), after `chapter.day.release.coming.early` ("… and the people you live with hear plenty of your opinions. …").
+3. **No WHERE IT LANDS or WORKING WITH IT on an under-16 reader's current chapter (4b, P-3 A).** Same chart, the Early Chapter: before two domain lines (Family, Social) and the manual line; after none. The current decade's chips no longer skip the hidden domains, so they read Social, Mind where they read Mind. The "Where it lands" heading and the domain board are drawn by `ChaptersViews.jsx`, which was not edited, so they still show with no lines under them.
+4. **No Career from 65 (5).** A current Late Chapter from 65 does not pick Career and a decade starting at 65 or later shows no Career chip; the next domain by the ranking fills in where one is ranked. Born 1953-01-04, aged 73 (`late-1953-01-04.*.txt`): Late Chapter lines Family, Career, Health to Family, Health, Growth (the decade chips lose Growth, which the chapter now reads). Born 1953-05-18 (`late-1953-05-18.*.txt`), the decade from 66: chips Career, Wealth to Wealth (no other domain is ranked). At 64 (1962-01-04) Career stays.
+
+The section gate (`Evaluations/humanized-2026-11-29/life-chapters/batch/gate.mjs`) changed in two places and nothing was loosened:
+- **LC-4:** "on {el}" becomes `\bon (the |a |an )?(\w+ )?\{(el|e|g)\}`: no element name after "on", with an article and one word between, ground lines (`{g}`) included; the draw/lean exception is gone. The other LC-4 phrases stand. The live station before the batch fails it on 7 units (the 7 rule 8 rows).
+- **The `.early` exemption** now also covers the child year lines (`year.<state>.early`, `.b.early`: not read as lived lines) and the child coming Home lines (`chapter.day.<dir>.coming.early`: read as coming lines, so "From your" is required and "since your" refused).
+
+Gates, all run with the landed set and the code in place: section gate PASS and `--all` PASS, 602 units (`rescore/batch-landed-units.json` is the station in the gate's shape). Almanac gate over the 66 year landings PASS (`rescore/batch-landed-land.json`). `export-reading-templates.mjs --check` in sync. `voice-audit.mjs` clean. `npm run check` exit 0. `qa-reading-coverage.mjs --n 1200` PASS and `--n 600 --from 2010 --to 2026` PASS (0 failing lines each). `npm run build` exit 0. No golden expectation changed; the new cases were added.
+
+Second re-score pages: `life-chapters/rescore2/` (`pages.json`, `pages/`, `groups/`, `mechanical.json`, from `pages.mjs --surface chapters` and `rescore2/build.mjs`, a copy of `rescore/build.mjs`; `RESCORE_NOTE.md` copied with the 2026-12-04 rules appended; `audit/` empty). 120 pages, 19 of them readers under 16, each reading six child year lines and no domain or manual line in the current chapter. The per-page check on them: 107 of 119 clean; 8 "pace", and 4 child pages (aged 10 to 15) open three year lines "this year you" or "all year you" (the child year lines are new on the pages). A unit shown twice on 7 pages (the 6 ground pages known before, and `land.year.frame.year.early` once).
+
+Open (REPORT, "Needs a ruling or the engine"): (a), (c), (d), (e), (f), (g) not touched; (b) was done by c21f1ace before this batch. The two exact tweaks on owner sample lines and "pace" on 10 pages stay for the owner.
+
+Not verified: no second re-score yet and no independent reading of the landed pages; no screen was opened in a browser.
+
+Reverse by: restore a unit from `__ore.retired` (search "re-score corrective"), remove the 48 new keys (listed in `rescore/batch-new-keys.json`), rerun the generator and the twins; revert the resolver and gate commit.
+
 ## Domains batch
 
 Landed 2026-12-03 by the coordinator's landing session, under the owner's rulings of 2026-12-01 (AD-ALL A: DOM-1 to DOM-6, R4-16; CS-ALL A: P-1, P-4; AU-5 as already ruled; `RULINGS.md`) after the audit closed on 2026-12-03. This is the rewrite batch for the MAJOR and MINOR findings of Domains, the Energy Blueprint and the seat readings, not a TWEAK set. The rows are not listed here: `domains/batch.json` holds the writer's 545 rows on existing keys, `domains/batch-new-keys.json` the 39 new lines, `domains/batch-coordinator-rows.json` the 7 rows written at landing, and `domains/batch-landed.json` the set exactly as it stands in the station (551 replaced units and 39 new keys, each with old, new and note). `domains/BATCH_REPORT.md` is the writer's report.
