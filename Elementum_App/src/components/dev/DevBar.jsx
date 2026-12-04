@@ -5,23 +5,20 @@
 // Two views (tab-switched):
 //   Chart  — tier switcher, chart + birthData summary, seed presets,
 //            jump-to (the CURRENT journey's screens only), reset
-//   Schema — the REA_03 reading data variables, grouped by journey
-//            surface, resolved LIVE against the active chart (axis +
-//            status + value). Mirrors devVariables.js ← REA_03.
+//   Schema   the data variable map (Reading/Database/datamap), page by
+//            page: each UI field, its variable, its axis family and count.
+//            Built in SchemaTab.jsx on schemaPage.js. The older view that
+//            read devVariables.js is retired (dev/obsolete/, 2026-12-04).
 //
 // Only renders when IS_DEV_TOOLS is on (`vite dev`, or the VITE_DEVTOOLS=1
 // build that serves the elementum-dev Worker) and only on viewports wide
 // enough to have space beside the 390px phone frame. Never in elementum.life.
 // ===================================================================
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useChart } from '../../store/chartContext.jsx';
 import { TIERS, TIER_LABELS, TIER_PRICES } from '../../infra/index.js';
-import { STEM_CARD_DATA } from '../../content/index.js';
-import { buildEnergyChart } from '../../engine/index.js';
-import { buildIdentity } from '../reading/identity.js';
-import { buildJourneyModel } from '../journey/journeyData.js';
-import { buildVariableGroups, VARIABLE_REGISTRY_NOTE } from './devVariables.js';
+import SchemaTab from './SchemaTab.jsx';
 import { DESIGN_BEFORE, DESIGN_KEY, DRAW_ON } from '../../designPass.js';
 
 // Tier → pigment. Matches the pricing card gradients in DES_04 §19.
@@ -29,14 +26,6 @@ const TIER_ACCENT = {
   free:    '#8D9C7A', // wood — free is natural, ambient
   seeker:  '#B59A6B', // earth — seeker is grounded, established
   advisor: '#B4755E', // fire — advisor is premium, animated
-};
-
-// Variable-status → pigment.
-const STATUS_ACCENT = {
-  LIVE:    '#8D9C7A',  // wood — shipping
-  INTERIM: '#c79b4a',  // amber — placeholder/gated copy
-  PLANNED: '#9a7a8a',  // dusty rose — awaiting the K2 pass
-  default: '#7d766b',
 };
 
 // The CURRENT user journey's screens, grouped for scannability (re-mapped
@@ -228,8 +217,11 @@ export default function DevBar() {
 
   return (
     <div
+      data-devbar="panel"
       style={{
-        width: 340,
+        // The Schema tab reads long rows: it takes up to 390px where the window has the room.
+        width: view === 'schema' ? 'clamp(340px, calc(100vw - 494px), 390px)' : 340,
+        boxSizing: view === 'schema' ? 'border-box' : undefined,
         flexShrink: 0,
         background: '#22201c',
         color: '#d8d2c2',
@@ -270,7 +262,7 @@ export default function DevBar() {
           regenerate={regenerate}
         />
       ) : (
-        <SchemaView chart={chart} birthData={birthData} currentScreen={currentScreen} />
+        <SchemaTab />
       )}
     </div>
   );
@@ -522,197 +514,6 @@ function ChartView({ birthData, chart, tier, setTier, currentScreen, goto, seed,
       </DevSection>
     </>
   );
-}
-
-// ═══════════════════════════════════════════════════════════════════
-// SCHEMA VIEW — the reading data variables (REA_03), by surface,
-// resolved live for the active chart. Slot IDs are not shown: the slots
-// are already visible on the screens; variables are what authoring,
-// budgets, and rulings target.
-// ═══════════════════════════════════════════════════════════════════
-
-// Which variable surfaces are ON SCREEN per app screen. Journey sub-screens
-// (catalogue / element inside JourneyStage; the daymaster sub-screen retired
-// 2026-08-13) arrive via the dev-only 'journey-screen' event since they are
-// not hash routes.
-const SURFACE = {
-  identity: 'Identity · Reveal plate + Share card',
-  catalogue: 'Catalogue · Folio + Panels + Pills',
-  daymaster: 'Day-Master screen',
-  element: 'Element screens (the depth home: faces + corpus ×50)',
-  deep: 'Deep pages (the element-god depth corpus)',
-};
-function surfacesFor(screen, journeyScreen) {
-  if (screen === 'reveal') return [SURFACE.identity];
-  if (screen === 'app-reading') {
-    if (journeyScreen === 'element' || journeyScreen === 'elsec') return [SURFACE.element, SURFACE.deep];
-    return [SURFACE.identity, SURFACE.catalogue];
-  }
-  if (screen === 'app-daymaster') return [SURFACE.daymaster];
-  if (screen === 'app-pillars') return [SURFACE.deep];
-  return []; // screen carries no reading variables
-}
-
-function SchemaView({ chart, birthData, currentScreen }) {
-  const model = useMemo(() => {
-    if (!chart) return null;
-    try {
-      const card = STEM_CARD_DATA[chart.dayMaster.stem];
-      const ec = buildEnergyChart(chart);
-      const identity = buildIdentity(chart, card, birthData);
-      return buildJourneyModel({ chart, ec, identity, card });
-    } catch {
-      return null;
-    }
-  }, [chart, birthData]);
-
-  // Track JourneyStage's internal sub-screen (catalogue/daymaster/element).
-  const [journeyScreen, setJourneyScreen] = useState(
-    typeof window !== 'undefined' ? window.__journeyScreen : undefined
-  );
-  const [journeyEl, setJourneyEl] = useState(
-    typeof window !== 'undefined' ? window.__journeyElOpen : null
-  );
-  useEffect(() => {
-    if (typeof window === 'undefined') return undefined;
-    const onJourney = (e) => { setJourneyScreen(e.detail); setJourneyEl(window.__journeyElOpen ?? null); };
-    window.addEventListener('journey-screen', onJourney);
-    return () => window.removeEventListener('journey-screen', onJourney);
-  }, []);
-
-  // The element in focus: the journey element sub-screen or its section detail.
-  const activeEl = (journeyScreen === 'element' || journeyScreen === 'elsec') ? journeyEl : null;
-  const allGroups = useMemo(() => buildVariableGroups(model, activeEl, chart), [model, activeEl, chart]);
-  const [showAll, setShowAll] = useState(false);
-  const onScreen = surfacesFor(currentScreen, journeyScreen);
-  const groups = showAll ? allGroups : allGroups.filter((g) => onScreen.includes(g.surface));
-  const [collapsed, setCollapsed] = useState({});
-  const toggle = (k) => setCollapsed((s) => ({ ...s, [k]: !s[k] }));
-
-  return (
-    <>
-      <div style={{ fontSize: 11, color: '#8a8378', marginBottom: 10, lineHeight: 1.5 }}>
-        Reading data variables (REA_03) resolved for{' '}
-        <span style={{ color: '#e0d6c3' }}>{model ? `${model.stem} ${model.archetype}` : 'no chart'}</span>.
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 4 }}>
-          <span style={{ fontSize: 10, color: '#6c655a' }}>
-            on{' '}
-            <span style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', color: '#9d968a' }}>
-              {currentScreen}{journeyScreen && currentScreen === 'app-reading' ? ` · ${journeyScreen}` : ''}{activeEl ? ` · ${activeEl}` : ''}
-            </span>
-          </span>
-          <TabBtn active={showAll} onClick={() => setShowAll((v) => !v)}>all</TabBtn>
-        </div>
-        <div style={{ fontSize: 10, color: '#6c655a', marginTop: 2 }}>{VARIABLE_REGISTRY_NOTE}</div>
-      </div>
-
-      {!showAll && groups.length === 0 && (
-        <div style={{ fontSize: 11, color: '#7d766b', padding: '8px 2px', lineHeight: 1.5 }}>
-          No reading data variables on this screen. Toggle <em>all</em> to see the full registry.
-        </div>
-      )}
-
-      {groups.map((g) => {
-        const isCollapsed = collapsed[g.surface] ?? false;
-        return (
-          <div key={g.surface} style={{ marginBottom: 10 }}>
-            <button
-              onClick={() => toggle(g.surface)}
-              style={{
-                width: '100%',
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                padding: '6px 8px',
-                borderRadius: 6,
-                border: '1px solid #3a342d',
-                background: '#2a2621',
-                color: '#d8d2c2',
-                cursor: 'pointer',
-                fontFamily: 'inherit',
-                fontSize: 12,
-                textAlign: 'left',
-              }}
-            >
-              <span>
-                <span style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: 11 }}>
-                  {isCollapsed ? '▸' : '▾'}
-                </span>{' '}
-                <strong>{g.surface}</strong>
-              </span>
-              <span style={{ fontSize: 10, color: '#7d766b' }}>{g.vars.length}</span>
-            </button>
-            {!isCollapsed && (
-              <div style={{ paddingLeft: 4, paddingTop: 6 }}>
-                {g.vars.map((v) => <VariableRow key={v.name} v={v} />)}
-              </div>
-            )}
-          </div>
-        );
-      })}
-    </>
-  );
-}
-
-function VariableRow({ v }) {
-  const statusKey = v.status?.startsWith('LIVE') ? 'LIVE' : v.status?.startsWith('INTERIM') ? 'INTERIM' : v.status?.startsWith('PLANNED') ? 'PLANNED' : 'default';
-  const color = STATUS_ACCENT[statusKey];
-  const flagged = v.status?.includes('⚠');
-  return (
-    <div style={{ display: 'grid', gridTemplateColumns: '10px 1fr', gap: 6, padding: '3px 0', alignItems: 'start', fontSize: 11 }}>
-      <div style={{ width: 6, height: 6, borderRadius: 6, background: color, marginTop: 5 }} />
-      <div style={{ minWidth: 0 }}>
-        <div style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', color: '#c7bfb0' }}>
-          {v.name}
-          <AxisChip axis={v.axis} />
-          <ArchChip arch={v.arch} />
-          <span style={{ marginLeft: 5, fontSize: 9, letterSpacing: 0.6, color: flagged ? '#c79b4a' : color, textTransform: 'uppercase' }}>
-            {v.status}
-          </span>
-        </div>
-        <div style={{ color: v.value ? '#8a8378' : '#5d574e', fontSize: 10, lineHeight: 1.4, marginTop: 1, wordBreak: 'break-word' }}>
-          {preview(v.value)}
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function AxisChip({ axis }) {
-  if (!axis) return null;
-  const color =
-    axis.startsWith('STEM') ? '#7a8a9a' :
-    axis.startsWith('GOD') ? '#9a7a8a' :
-    axis.startsWith('ELEMENT') ? '#8fa88f' :
-    axis.startsWith('CONDITION') || axis.startsWith('FAMILY') ? '#8a7a9a' :
-    axis.startsWith('DERIVED') ? '#7d766b' :
-    axis.startsWith('T') ? '#a8908a' : '#7d766b';
-  return (
-    <span style={{
-      marginLeft: 5, fontSize: 9, letterSpacing: 0.3, padding: '1px 5px', borderRadius: 3,
-      border: `1px solid ${color}55`, color, background: `${color}15`,
-      fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
-    }}>{axis}</span>
-  );
-}
-
-// The resolved archetype of the row's axis — names the station file
-// (Reading/Database/templates/by_axis/json/<AXIS>/<arch>.json) this chart selects.
-function ArchChip({ arch }) {
-  if (!arch) return null;
-  return (
-    <span style={{
-      marginLeft: 5, fontSize: 9, letterSpacing: 0.3, padding: '1px 5px', borderRadius: 3,
-      border: '1px dashed #b09b5e66', color: '#b09b5e', background: '#b09b5e10',
-      fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
-    }}>{arch}</span>
-  );
-}
-
-function preview(v) {
-  if (v === undefined || v === null || v === '') return '(unauthored)';
-  const s = String(v);
-  return s.length > 160 ? s.slice(0, 157) + '…' : s;
 }
 
 // ── helpers ───────────────────────────────────────────────────

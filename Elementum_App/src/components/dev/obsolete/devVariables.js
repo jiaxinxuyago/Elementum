@@ -1,3 +1,5 @@
+// RETIRED 2026-12-04. The dev bar's Schema tab now reads the data variable map (SchemaTab.jsx, schemaPage.js).
+// This file listed 35 variables on 5 older surfaces. Its one importer was DevBar.jsx. Nothing imports it now. Kept for reference.
 // ===================================================================
 // ELEMENTUM · DevBar variable registry (development only)
 // ===================================================================
@@ -8,8 +10,8 @@
 // registry changes, update this mirror.
 // ===================================================================
 
-import { STEM_CARD_DATA, TG_PERSONA, resolveArchetype } from '../../content/index.js';
-import { FACE_CARD } from '../../content/reading/index.js';
+import { STEM_CARD_DATA, TG_PERSONA, resolveArchetype } from '../../../content/index.js';
+import { FACE_CARD } from '../../../content/reading/index.js';
 
 const join = (xs) => xs.filter(Boolean).join(' · ');
 

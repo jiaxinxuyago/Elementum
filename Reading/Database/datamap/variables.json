@@ -367,8 +367,7 @@
         "journey/FunctionReading.jsx",
         "journey/MergedViews.jsx (sheet)",
         "journey/RunSequence.jsx",
-        "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx",
-        "share/ShareIdentityCard.jsx"
+        "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx"
       ]
     },
     {
@@ -400,8 +399,7 @@
       "reader": [
         "journey/EnergyJourney.jsx + LadderViews.jsx",
         "journey/FunctionReading.jsx",
-        "journey/RunSequence.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/RunSequence.jsx"
       ]
     },
     {
@@ -435,8 +433,7 @@
         "journey/EnergyJourney.jsx",
         "journey/FunctionReading.jsx",
         "journey/MergedViews.jsx (sheet)",
-        "journey/RunSequence.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/RunSequence.jsx"
       ]
     },
     {
@@ -505,8 +502,7 @@
         "journey/FunctionReading.jsx",
         "journey/MergedViews.jsx (sheet)",
         "journey/RunSequence.jsx",
-        "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx",
-        "share/ShareIdentityCard.jsx"
+        "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx"
       ]
     },
     {
@@ -1200,8 +1196,7 @@
         "boot (first walk)",
         "journey/JourneyStage.jsx + MergedViews.jsx",
         "journey/RunSequence.jsx",
-        "journey/V5Views.jsx + MergedViews.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/V5Views.jsx + MergedViews.jsx"
       ]
     },
     {
@@ -1266,8 +1261,7 @@
         "journey/EnergyJourney.jsx",
         "journey/JourneyStage.jsx (reveal) + LadderViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
-        "journey/V5Views.jsx + MergedViews.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/V5Views.jsx + MergedViews.jsx"
       ]
     },
     {
@@ -1366,8 +1360,7 @@
         "journey/DepthViews.jsx (StarsPage)",
         "journey/DomainsViews.jsx",
         "journey/GuidanceHub.jsx",
-        "journey/RunSequence.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/RunSequence.jsx"
       ]
     },
     {
@@ -1477,8 +1470,7 @@
         "journey/EnergyJourney.jsx",
         "journey/JourneyStage.jsx (reveal) + LadderViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
-        "journey/V5Views.jsx + MergedViews.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/V5Views.jsx + MergedViews.jsx"
       ]
     },
     {
@@ -3143,8 +3135,7 @@
       "reader": [
         "journey/JourneyStage.jsx (reveal) + LadderViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
-        "journey/MergedViews.jsx (sheet)",
-        "share/ShareIdentityCard.jsx"
+        "journey/MergedViews.jsx (sheet)"
       ],
       "station_units": 5
     },
@@ -4191,8 +4182,7 @@
         "journey/EnergyJourney.jsx",
         "journey/JourneyStage.jsx (reveal) + LadderViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
-        "journey/V5Views.jsx + MergedViews.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/V5Views.jsx + MergedViews.jsx"
       ],
       "station_units": 5
     },
@@ -4903,8 +4893,7 @@
         "journey/JourneyStage.jsx + MergedViews.jsx",
         "journey/RunSequence.jsx",
         "journey/V5Views.jsx + MergedViews.jsx",
-        "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx",
-        "share/ShareIdentityCard.jsx"
+        "reading/ReadingPillarChartScreen.jsx + ReadingPillarChartCard.jsx"
       ],
       "station_units": 1
     },
@@ -5199,8 +5188,7 @@
         "journey/JourneyStage.jsx (reveal) + LadderViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
         "journey/MergedViews.jsx (sheet)",
-        "journey/V5Views.jsx + MergedViews.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/V5Views.jsx + MergedViews.jsx"
       ],
       "station_units": 1
     },
@@ -5239,8 +5227,7 @@
         "journey/JourneyStage.jsx + MergedViews.jsx",
         "journey/MergedViews.jsx (sheet)",
         "journey/RunSequence.jsx",
-        "journey/V5Views.jsx + MergedViews.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/V5Views.jsx + MergedViews.jsx"
       ],
       "station_units": 5
     },
@@ -5280,8 +5267,7 @@
         "boot (first walk)",
         "journey/JourneyStage.jsx (reveal) + LadderViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
-        "journey/MergedViews.jsx (sheet)",
-        "share/ShareIdentityCard.jsx"
+        "journey/MergedViews.jsx (sheet)"
       ],
       "station_units": 7
     },
@@ -5325,8 +5311,7 @@
         "journey/JourneyStage.jsx (reveal) + LadderViews.jsx",
         "journey/JourneyStage.jsx + MergedViews.jsx",
         "journey/MergedViews.jsx (sheet)",
-        "journey/V5Views.jsx + MergedViews.jsx",
-        "share/ShareIdentityCard.jsx"
+        "journey/V5Views.jsx + MergedViews.jsx"
       ],
       "station_units": 3
     },

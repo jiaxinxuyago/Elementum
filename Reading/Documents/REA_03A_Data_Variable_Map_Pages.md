@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash acde7dd0acbe). -->
+<!-- Made from Reading/Database/datamap/ (source hash 01523eed669f). -->
 
 135 pages and 1,045 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -3330,7 +3330,7 @@ Note: The heading is what the reader tapped to get here, a fixed string that eac
 | Feature ticks: colour of the Day Master element - derived.element_colour - ELEMENT × 5 | derived | Free | singleton |
 | Resume card: the account email - derived.account_email - no axis | derived | Free |   |
 
-Fixed, the same for every reader: 40 interface labels, 1 icon, 0 pictures, 0 marks.
+Fixed, the same for every reader: 41 interface labels, 1 icon, 0 pictures, 0 marks.
 
 <a id="upgrade-welcome"></a>
 

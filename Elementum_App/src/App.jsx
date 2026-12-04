@@ -512,6 +512,8 @@ export default function App() {
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  // Dev-only: the screen on show, for the dev bar's Schema tab (it names the page of the map from it).
+  useEffect(() => { if (IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);
 
   const goto = (name) => () => setScreen(name);
 
