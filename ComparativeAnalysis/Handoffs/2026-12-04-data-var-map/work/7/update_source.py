@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # Work 7 (B1) · bring the source of the data variable map up to date with the station as the recount finds it
-# on 2026-12-04, about 22:30 UTC. Run from the repo root:  python3 ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/7/update_source.py
-# It edits Reading/Database/datamap/variables.json and nothing else. It can be run again: every value is set, none is added to.
+# on 2026-12-04, about 22:00 UTC. Run from the repo root:  python3 ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/work/7/update_source.py
+# It edits Reading/Database/datamap/variables.json (part 1, B1) and pages.json (part 2, B6) and nothing else.
+# It can be run again: every value is set, none is added to.
 #
 # What the recount found (node Elementum_App/tools/qa-data-var-map.mjs): five variables behind the station.
 # What each new key is read by, and whether a chart reaches it, is proven by work/7/reach_new_keys.mjs
@@ -126,3 +127,45 @@ print(f'{len(changed)} variables changed' + (': ' + ', '.join(changed) if change
 for vid in EDITS:
     v = by_id[vid]
     print(f"  {vid}: forms {v['forms']}, alternates {v['alternates']}, units {v['units']}, written {v['written']}, out of reach {v.get('written_unreachable', 0)}")
+
+# ---------------------------------------------------------------------------------------------------------------
+# Part 2 (B6) · two small corrections to pages.json, from the final check, finding 8.
+#   a. The eight pages guidance.chapters.* named DepthViews.jsx as their file. That file holds the host,
+#      ChaptersPage. The cards are drawn by ChaptersPaper in ChaptersViews.jsx: the page now names that file and
+#      component, and its note names the host.
+#   b. The welcome screen gained three interface labels on 2026-12-04 for a reader with a chart and no account
+#      (APP-ANON): "Open Your Reading", "Have an account?", "Start a new chart". They join the fixed labels of
+#      firstrun.welcome, each beside the label it stands in for.
+PP = os.path.join(ROOT, 'Reading/Database/datamap/pages.json')
+SRC = os.path.join(ROOT, 'Elementum_App/src/components/')
+views = open(SRC + 'journey/ChaptersViews.jsx', encoding='utf-8').read()
+welcome = open(SRC + 'onboarding/WelcomeScreen.jsx', encoding='utf-8').read()
+assert 'export function ChaptersPaper(' in views, 'ChaptersViews.jsx no longer exports ChaptersPaper'
+LABELS = [('Open Your Reading', 'Discover Yours'), ('Have an account?', 'Already mapped?'), ('Start a new chart', 'Continue as {email}')]
+for new_label, _ in LABELS: assert new_label in welcome, f'WelcomeScreen.jsx no longer holds "{new_label}"'
+HOST = 'The host is ChaptersPage in DepthViews.jsx. The cards are drawn by ChaptersPaper in ChaptersViews.jsx, the file named here.'
+rawp = open(PP, encoding='utf-8').read()
+P = json.loads(rawp)
+done = []
+for i, p in enumerate(P['pages']):
+    before = json.dumps(p, ensure_ascii=False)
+    if p['id'].startswith('guidance.chapters.'):
+        p['component'] = 'ChaptersPaper'
+        p['file'] = 'src/components/journey/ChaptersViews.jsx'
+        note = p.get('note', '')
+        if HOST not in note:
+            note = (note + ' ' + HOST).strip()
+            out = {}
+            for k, v in p.items():   # the note sits after the tiers, as on the other pages
+                if k == 'note': continue
+                out[k] = v
+                if k == 'tiers': out['note'] = note
+            p.clear(); p.update(out)
+    if p['id'] == 'firstrun.welcome':
+        labels = p['fixed']['labels']
+        for new_label, after in LABELS:
+            if new_label not in labels: labels.insert(labels.index(after) + 1, new_label)
+    if json.dumps(p, ensure_ascii=False) != before: done.append(p['id'])
+newp = json.dumps(P, ensure_ascii=False, indent=2) + ('\n' if rawp.endswith('\n') else '')
+if newp != rawp: open(PP, 'w', encoding='utf-8').write(newp)
+print(f'{len(done)} pages changed' + (': ' + ', '.join(done) if done else ' (the source already holds these values)'))

@@ -95,3 +95,11 @@ Recorded as each set came back, in the owner's own choice of option.
 | F12 | One Day Master reading: the name and the seal both open the six-page reading | todo |
 | F14 | "Seek" and "Ease" become "Grow" and "Release" | todo |
 - Q19 The 45 other judgement calls: "A". They stand as taken. Each stays in `Reading/Database/datamap/JUDGEMENT_CALLS.md` with the choice not taken, and any one can be reopened by its number.
+
+## Added by the owner on 2026-12-04, about 22:05 UTC
+
+The owner, verbatim: "Now, please check and confirm all the database folders and template files follows this new AXES map structure. No content inside the files have to be updated and written, that is massive generation work, but we need to make sure each folder and template exists, at least as placeholder files so that the engine and reading code has a place to pull data from".
+
+| # | Item | Status |
+|---|---|---|
+| B16 | The audit is done (`B16_STRUCTURE_SKELETON.md`): 96 of the 122 live axes have a card and no template file, 8 have no folder, 23 have no list of members, and the 11 planned variables have no place waiting. Build: every axis folder, every member list, one template file a variable with a slot for every member, generated from the map and checked. Done together with B10 (the rename to `00_`) | todo, starts when B1 is in (the same tool files) |
