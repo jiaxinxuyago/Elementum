@@ -212,3 +212,5 @@ Batch 3 of the dev-link fixes built (04:41 UTC, 5 December), frozen as a local c
 ## B10, B16 and B22 landed (04:57 UTC, 5 December)
 
 Pushed in `968d794` on top of main. Applied cleanly. On main: the ordered tool sequence wrote 0, the twin tool twice changed nothing, `--check` agrees on 914 files, `export-reading-templates.mjs --check` passes, eslint 0 errors, `npm run check` exit 0 with no recount warning, both builds exit 0, the production build holds no template and no map file. No station JSON changed. Under `src` only the dev bar's map copy. Next: B11 (the 76 rows into REA_01), then the three batches of dev-link fixes on top.
+
+04:59 UTC, 5 December: two builders on Opus started, each in a worktree of its own made from main with B16 in it. One brings the three batches of dev-link fixes onto main and proves the live site unchanged against today's main (`work/12/`). One puts the 76 rows into REA_01 and takes `NEW_AXIS` off the 76 (B11, `work/13/`). Each gets a checker before it is pushed.
