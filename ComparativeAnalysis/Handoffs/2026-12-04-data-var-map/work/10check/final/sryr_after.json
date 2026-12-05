@@ -1,0 +1,136 @@
+{
+ "sr_free": {
+  "hash": "#/app-selfreport",
+  "head": "A QUIET RECKONING Self-Report Tell your readings who you really are Self-Report is not offered right now. Your readings are complete without it. Back to Guidance",
+  "mentor": [],
+  "errors": 0
+ },
+ "sr_seeker": {
+  "hash": "#/app-selfreport",
+  "head": "A QUIET RECKONING Self-Report Tell your readings who you really are Self-Report is not offered right now. Your readings are complete without it. Back to Guidance",
+  "mentor": [],
+  "errors": 0
+ },
+ "sr_owner": {
+  "hash": "#/app-selfreport",
+  "head": "A QUIET RECKONING Self-Report Tell your readings who you really are Tell your report where you actually are. It is drawn from your chart and your answers, and redrawn every time you update them. View your report → WHERE ARE YOU IN LIFE RIGHT NOW? Transition Building Thriving Challenging Exploring WHICH DOMAINS ARE MOST ALIVE FOR YOU? Career Relationships Wealth Health Purpose ANYTHING ELSE WORTH K",
+  "mentor": [],
+  "buttons": [
+   "View your report →",
+   "Transition",
+   "Building",
+   "Thriving",
+   "Challenging",
+   "Exploring",
+   "Career",
+   "Relationships",
+   "Wealth",
+   "Health",
+   "Purpose",
+   "Redraw my report"
+  ],
+  "after": {
+   "View your report →": {
+    "mentor": [],
+    "head": "A QUIET RECKONING Self-Report Tell your readings who you really are YOUR SELF-REPORT Yang Metal — The Blade Honest, exact, decisive — You are the Metal that cut"
+   },
+   "Transition": {
+    "mentor": [],
+    "head": "A QUIET RECKONING Self-Report Tell your readings who you really are YOUR SELF-REPORT Yang Metal — The Blade Honest, exact, decisive — You are the Metal that cut"
+   },
+   "Building": {
+    "mentor": [],
+    "head": "A QUIET RECKONING Self-Report Tell your readings who you really are YOUR SELF-REPORT Yang Metal — The Blade Honest, exact, decisive — You are the Metal that cut"
+   },
+   "Thriving": {
+    "mentor": [],
+    "head": "A QUIET RECKONING Self-Report Tell your readings who you really are YOUR SELF-REPORT Yang Metal — The Blade Honest, exact, decisive — You are the Metal that cut"
+   },
+   "Challenging": {
+    "mentor": [],
+    "head": "A QUIET RECKONING Self-Report Tell your readings who you really are YOUR SELF-REPORT Yang Metal — The Blade Honest, exact, decisive — You are the Metal that cut"
+   },
+   "Exploring": {
+    "mentor": [],
+    "head": "A QUIET RECKONING Self-Report Tell your readings who you really are YOUR SELF-REPORT Yang Metal — The Blade Honest, exact, decisive — You are the Metal that cut"
+   }
+  },
+  "errors": 0
+ },
+ "sr_intent": {
+  "hash": "#/app-selfreport",
+  "head": "A QUIET RECKONING Self-Report Tell your readings who you really are Self-Report is not offered right now. Your readings are complete without it. Back to Guidance",
+  "mentor": [],
+  "errors": 0
+ },
+ "sr_return": {
+  "hash": "#/app-today",
+  "head": "YOUR ALMANAC Across time TODAY · SAT 5 DEC · A WATER DAY Water loosens your tongue, and plans for later gain strength Creativity Stability Expression THIS MONTH · 7 NOV TO 6 DEC Earth keeps you in your head, and home draws you closer Stability Warmth Mind THIS YEAR · A FIRE YEAR Fire sharpens you, and a home matter gathers force Leadership Responsibility Order LIFE CHAPTER · 2023 TO 2032 Year 4 of",
+  "mentor": [],
+  "errors": 0
+ },
+ "yr_written": {
+  "injected": false,
+  "main": "al yc",
+  "unwritten": false,
+  "switch": true,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Wood Snake THIS YEAR Fire Horse THE YEAR AFTER Fire Goat THE YEAR’S ENERGY The Fire Horse year Fire is your Order Leadership Responsibility Order WEIGHS Leans with you LIFTS THE ZODIAC · THE HORSE What the Hor",
+  "errors": []
+ },
+ "yr_written_read_fails": {
+  "injected": false,
+  "main": "al",
+  "unwritten": false,
+  "switch": false,
+  "text": "ALMANAC · YEAR",
+  "errors": []
+ },
+ "yr_written_model_null": {
+  "injected": false,
+  "main": "al yc",
+  "unwritten": false,
+  "switch": true,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Wood Snake THIS YEAR Fire Horse THE YEAR AFTER Fire Goat THE YEAR’S ENERGY The Fire Horse year Fire is your Order Leadership Responsibility Order WEIGHS Leans with you LIFTS THE ZODIAC · THE HORSE What the Hor",
+  "errors": []
+ },
+ "yr_written_both": {
+  "injected": false,
+  "main": "al",
+  "unwritten": false,
+  "switch": false,
+  "text": "ALMANAC · YEAR",
+  "errors": []
+ },
+ "yr_none_seeker": {
+  "injected": false,
+  "main": "al yc",
+  "unwritten": true,
+  "switch": true,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Fire Horse THIS YEAR Fire Goat THE YEAR AFTER Earth Monkey FROM 1 JULY 3 FEB 2026 TO 3 FEB 2027 The Fire Horse year Fire is your Order The reading for the Fire Horse year is being written.",
+  "errors": []
+ },
+ "yr_none_free_2028": {
+  "injected": false,
+  "main": "al yc",
+  "unwritten": true,
+  "switch": true,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Fire Goat SEEKER THIS YEAR Earth Monkey THE YEAR AFTER Earth Rooster SEEKER 4 FEB 2028 TO 2 FEB 2029 The Earth Monkey year Earth is your Mind The reading for the Earth Monkey year is being written.",
+  "errors": []
+ },
+ "yr_none_model_null": {
+  "injected": false,
+  "main": "al yc",
+  "unwritten": true,
+  "switch": true,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Fire Horse THIS YEAR Fire Goat THE YEAR AFTER Earth Monkey FROM 1 JULY 3 FEB 2026 TO 3 FEB 2027 The Fire Horse year Fire is your Order The reading for the Fire Horse year is being written.",
+  "errors": []
+ },
+ "yr_none_read_fails": {
+  "injected": false,
+  "main": "al",
+  "unwritten": false,
+  "switch": false,
+  "text": "ALMANAC · YEAR",
+  "errors": []
+ }
+}

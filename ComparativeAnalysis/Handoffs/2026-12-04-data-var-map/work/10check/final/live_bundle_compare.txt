@@ -1,0 +1,26 @@
+same 309
+content assets/AIConsultantScreen.js 12577 12745
+content assets/AlmanacViews.js 58468 58466
+content assets/BackBar.js 507 507
+content assets/ChartResonanceScreen.js 7139 7248
+content assets/CodexScreen.js 9384 9384
+content assets/CompatFriendFlow.js 23274 23272
+content assets/DayPage.js 5634 5634
+only-A assets/DevBar.js
+content assets/ElementalDrawScreen.js 7672 7672
+content assets/EnergyManualScreen.js 7502 7502
+content assets/HorizonHeader.js 3899 3899
+content assets/MonthPage.js 6286 6286
+content assets/ReadingDayMasterScreen.js 12023 12023
+content assets/ReadingPillarChartScreen.js 5702 5969
+content assets/SelfReportScreen.js 12961 13165
+content assets/YearPage.js 4511 4511
+content assets/appCore.js 313966 313980
+content assets/index.js 704384 704598
+content assets/journeyDefs.js 18839 18839
+content assets/paperPage.js 16260 16260
+only-A assets/pricing.js
+content assets/readingResolve.js 40403 40403
+content assets/useReading.js 1943 1943
+content index.html 2918 2844
+content sw.js 3786 3741

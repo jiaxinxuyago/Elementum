@@ -1,0 +1,231 @@
+{
+ "panel_present": true,
+ "load_requests": [
+  "/assets/DevBar-H.js",
+  "/assets/schemaPage-H.js"
+ ],
+ "buttons": [
+  "Chart",
+  "Schema",
+  "Free$0",
+  "Seeker$9.99/mo",
+  "Advisor$19.99/mo",
+  "New designthe design pass, as built",
+  "Before the passlayout and art as on 29 Nov",
+  "Desktop frame",
+  "iPhone 15 · island59 · 34",
+  "iPhone SE · no notch20 · 0",
+  "Android · gesture bar24 · 16",
+  "庚 The Blade · 1995-04-29 · 18:00 CSTBeijing · replay loading → reveal",
+  "甲Oak",
+  "乙Vine",
+  "丙Sun",
+  "丁Candle",
+  "戊Mountain",
+  "己Field",
+  "庚Blade",
+  "辛Jewel",
+  "壬Ocean",
+  "癸Rain",
+  "← prev",
+  "next →",
+  "welcome",
+  "step1",
+  "step2",
+  "step3",
+  "step4",
+  "step4a",
+  "step5",
+  "step6",
+  "step6a",
+  "step7",
+  "step7a",
+  "loading",
+  "app-today",
+  "app-guidance",
+  "app-reading",
+  "app-compat",
+  "app-profile",
+  "app-day",
+  "app-month",
+  "app-year",
+  "app-codex",
+  "app-manual",
+  "app-selfreport",
+  "app-consultant",
+  "app-pillars",
+  "chart-resonance",
+  "compat-friends",
+  "the Naming",
+  "card 1",
+  "card 2",
+  "card 3",
+  "card 4",
+  "card 5",
+  "card 6",
+  "card 7",
+  "card 8",
+  "card 9",
+  "dissolve → Your reading",
+  "album",
+  "how am I running?",
+  "domains",
+  "life chapters",
+  "stars",
+  "blueprint",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "·",
+  "Wealth",
+  "Family",
+  "Career",
+  "Social",
+  "Health",
+  "Love",
+  "Mind",
+  "Growth",
+  "↻ Reset & regenerate"
+ ],
+ "seed": true,
+ "tier": true,
+ "jump": {
+  "step1": "step1 | step1",
+  "step2": "step2 | step2",
+  "step3": "step3 | step3",
+  "step4": "step4 | step4",
+  "step4a": "step4a | step4a",
+  "step5": "step5 | step5",
+  "step6": "step6 | step6",
+  "step6a": "step6a | step6a",
+  "step7": "step7 | step7",
+  "step7a": "step7a | step7a",
+  "app-today": "app-today | app-today",
+  "app-day": "app-day | app-day",
+  "app-month": "app-month | app-month",
+  "app-year": "app-year | app-year",
+  "app-guidance": "app-guidance | app-guidance",
+  "app-reading": "app-reading | app-reading",
+  "app-daymaster": "no button",
+  "app-pillars": "app-pillars | app-pillars",
+  "app-codex": "app-codex | app-codex",
+  "app-manual": "app-manual | app-manual",
+  "app-selfreport": "app-selfreport | app-selfreport",
+  "app-consultant": "app-consultant | app-consultant",
+  "app-compat": "app-compat | app-compat",
+  "compat-friends": "compat-friends | compat-friends",
+  "app-profile": "app-profile | app-profile",
+  "chart-resonance": "chart-resonance | chart-resonance"
+ },
+ "jump_ok": "25 of 26",
+ "doors": {
+  "album": "catalogue",
+  "life chapters": "chapters",
+  "blueprint": "blueprint",
+  "stars": "stars",
+  "domains": "domains",
+  "how am I running?": "run"
+ },
+ "devices": {
+  "iPhone 15 · island": "el-device",
+  "iPhone SE · no notch": "el-device",
+  "Android · gesture bar": "el-device",
+  "Desktop frame": ""
+ },
+ "map_before_schema": false,
+ "schema_click": true,
+ "map_on_schema": [
+  "/assets/dataVarMap.generated-H.json"
+ ],
+ "schema_names": {
+  "app-today": {
+   "ids": [
+    "almanac.hub"
+   ],
+   "tab_names_them": true,
+   "rows": 36,
+   "on": 36
+  },
+  "app-year": {
+   "ids": [
+    "almanac.year"
+   ],
+   "tab_names_them": true,
+   "rows": 22,
+   "on": 22
+  },
+  "app-pillars": {
+   "ids": [
+    "profile.chart"
+   ],
+   "tab_names_them": true,
+   "rows": 14,
+   "on": 13
+  },
+  "app-consultant": {
+   "ids": [
+    "guidance.mentor"
+   ],
+   "tab_names_them": true,
+   "rows": 15,
+   "on": 1
+  },
+  "app-profile": {
+   "ids": [
+    "profile"
+   ],
+   "tab_names_them": true,
+   "rows": 6,
+   "on": 5
+  },
+  "chart-resonance": {
+   "ids": [
+    "profile.hour.intro"
+   ],
+   "tab_names_them": true,
+   "rows": 0,
+   "on": 0
+  },
+  "app-codex": {
+   "ids": [
+    "codex.entry",
+    "codex.hub"
+   ],
+   "tab_names_them": true,
+   "rows": 13,
+   "on": 13
+  }
+ },
+ "axes": "133",
+ "flags": [
+  "▾ New axes: content to write 11",
+  "▸ New axes: written, in need of a name and a home 0",
+  "▸ New axes: a part of a compound only 14",
+  "▸ Special families and their fields 68 axes · 256 fields",
+  "▸ Count not proven 4",
+  "▸ Axis changed since the old map 10 axes · 120 variables",
+  "▸ Text a reader sees that is not in the station 86 variables"
+ ],
+ "notice_new": "reads your chart. When you send a message, your chart and life context are sent to our AI provider (Anthropic) to compose the reply.",
+ "before_class": "dp-before",
+ "before_panel": true,
+ "notice_before": "reads your chart. When you send a message, your chart and life context are sent to our AI provider (Anthropic) to compose the reply.",
+ "new_class": "dp1 dp2",
+ "errors": []
+}

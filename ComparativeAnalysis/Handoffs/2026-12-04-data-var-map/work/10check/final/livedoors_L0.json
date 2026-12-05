@@ -1,0 +1,32 @@
+{
+ "app-day": {
+  "tapped": null,
+  "codex": "#/app-day"
+ },
+ "app-month": {
+  "tapped": null,
+  "codex": "#/app-month"
+ },
+ "app-year": {
+  "tapped": null,
+  "codex": "#/app-year"
+ },
+ "app-compat": {
+  "tapped": null,
+  "codex": "#/app-compat"
+ },
+ "app-reading": {
+  "tapped": null,
+  "codex": "#/app-reading"
+ },
+ "app-guidance": {
+  "tapped": "典LearnBaZi CodexThe concepts, in plain w",
+  "codex": "#/app-codex",
+  "back": "Back",
+  "after": "#/app-guidance"
+ },
+ "app-today": {
+  "tapped": null,
+  "codex": "#/app-today"
+ }
+}

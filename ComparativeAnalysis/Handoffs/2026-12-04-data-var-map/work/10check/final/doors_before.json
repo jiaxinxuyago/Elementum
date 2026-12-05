@@ -1,0 +1,207 @@
+{
+ "pillars": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-pillars",
+   "journey": null,
+   "head": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS YEAR 乙 亥 "
+  },
+  "errors": 0
+ },
+ "day": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "month": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "year": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "compat": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "guidance_card": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "guidance_any": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "chapters": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "stars": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "blueprint": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "reading_chapters": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "word_sheet": {
+  "tapped": true,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "errors": 0
+ },
+ "address": {
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  }
+ },
+ "stale": {
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "head": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+  },
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "head": "Guidance You know your five energies. Four readings look at the same c"
+  }
+ },
+ "hop1": {
+  "hash": "#/app-guidance",
+  "journey": "gcat",
+  "head": "Guidance You know your five energies. Four readings look at the same c"
+ },
+ "hop2": {
+  "hash": "#/app-guidance",
+  "journey": "gcat",
+  "head": "Guidance You know your five energies. Four readings look at the same c"
+ }
+}
