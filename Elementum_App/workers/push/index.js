@@ -83,18 +83,31 @@ function dailyMessage() {
 const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const enc = new TextEncoder();
 
+// One signed header per push service, reused while it has more than an hour
+// left (HK-5, 2026-12-05). An hourly run sends to many subscriptions on the
+// same service, and each used to import the key and sign anew. Keyed by the
+// private key too, so a rotated key is never served an old header.
+const VAPID_CACHE = new Map();
+const VAPID_REUSE_MARGIN_S = 3600;
 async function vapidHeader(audience, env) {
+  const cacheKey = `${audience} ${env.VAPID_SUBJECT} ${env.VAPID_PUBLIC} ${env.VAPID_PRIVATE_JWK}`;
+  const hit = VAPID_CACHE.get(cacheKey);
+  if (hit && hit.exp - Math.floor(Date.now() / 1000) > VAPID_REUSE_MARGIN_S) return hit.header;
+  const signed = await signVapid(audience, env);
+  if (VAPID_CACHE.size > 32) VAPID_CACHE.clear();
+  VAPID_CACHE.set(cacheKey, signed);
+  return signed.header;
+}
+
+async function signVapid(audience, env) {
   const key = await crypto.subtle.importKey(
     'jwk', JSON.parse(env.VAPID_PRIVATE_JWK), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']
   );
   const header = b64u(enc.encode(JSON.stringify({ typ: 'JWT', alg: 'ES256' })));
-  const claims = b64u(enc.encode(JSON.stringify({
-    aud: audience,
-    exp: Math.floor(Date.now() / 1000) + 12 * 3600,
-    sub: env.VAPID_SUBJECT,
-  })));
+  const exp = Math.floor(Date.now() / 1000) + 12 * 3600;
+  const claims = b64u(enc.encode(JSON.stringify({ aud: audience, exp, sub: env.VAPID_SUBJECT })));
   const sig = await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key, enc.encode(`${header}.${claims}`));
-  return `vapid t=${header}.${claims}.${b64u(sig)}, k=${env.VAPID_PUBLIC}`;
+  return { exp, header: `vapid t=${header}.${claims}.${b64u(sig)}, k=${env.VAPID_PUBLIC}` };
 }
 
 // ── RFC 8291 payload encryption (aes128gcm) ─────────────────────────────────

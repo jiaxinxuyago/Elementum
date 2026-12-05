@@ -50,7 +50,7 @@ globalThis.fetch = async (input, init = {}) => {
   if (!mod.pushHostAllowed(host)) { offListFetches.push(url); return new Response('relay', { status: 200 }); }
   const st = pushBehaviour(url);
   if (st === 'network') throw new TypeError('fetch failed (simulated network error)');
-  pushLog.push({ url, bytes: init.body.length, auth: init.headers.Authorization.slice(0, 8), enc: init.headers['Content-Encoding'] });
+  pushLog.push({ url, bytes: init.body.length, auth: init.headers.Authorization.slice(0, 8), authFull: init.headers.Authorization, enc: init.headers['Content-Encoding'] });
   return new Response(null, { status: st });
 };
 
@@ -245,6 +245,25 @@ console.log('── 7. unchanged routes');
   table = []; const g = good(); await post('/subscribe', { subscription: g, utcHour: 5 });
   r = await post('/unsubscribe', { endpoint: g.endpoint });
   check('/unsubscribe deletes a real row', r.status === 200 && table.length === 0);
+}
+// HK-5: one signed VAPID header per push service, reused across a run, and a
+// header that verifies against the public key with the service as audience.
+{
+  const verify = async (auth, aud) => {
+    const t = auth.match(/^vapid t=([^,]+), k=/)[1]; const [h, c, s] = t.split('.');
+    const claims = JSON.parse(Buffer.from(c, 'base64url').toString());
+    const ok = await wc.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, vk.publicKey, Buffer.from(s, 'base64url'), new TextEncoder().encode(`${h}.${c}`));
+    return ok && claims.aud === aud && claims.exp > Date.now() / 1000 + 11 * 3600;
+  };
+  pushLog.length = 0;
+  for (const ep of [ENDPOINTS.Chrome, ENDPOINTS.Chrome + 'x', ENDPOINTS.Firefox]) {
+    await post('/subscribe', { subscription: { endpoint: ep, keys: realKeys() }, utcHour: 7 });
+    await post('/send-now', { endpoint: ep });
+  }
+  const [a, b, c] = pushLog.map((p) => p.authFull);
+  check('VAPID header reused for two sends to one service', !!a && a === b);
+  check('VAPID header differs for another service', !!c && c !== a);
+  check('VAPID headers verify, audience and 12 hour expiry right', await verify(a, new URL(ENDPOINTS.Chrome).origin) && await verify(c, new URL(ENDPOINTS.Firefox).origin));
 }
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

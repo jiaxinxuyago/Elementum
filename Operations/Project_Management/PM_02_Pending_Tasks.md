@@ -244,7 +244,7 @@ Therapist/psychic register: analytical personality truth + ONE tendency-framed p
 | HK-2 | Account hygiene: add company email to Supabase org + Google Cloud IAM (per the ownership map's dual-identity pattern) |
 | HK-3 | Anthropic console: workspace spend limit for the elementum-llm key (console-enforced cap independent of the worker kill-switch) |
 | HK-4 | One-time check: elementum.life auto-renew enabled in Cloudflare Registrar |
-| HK-5 | Deferred code items: App.jsx size split (889 ln) · ~20 unused engine exports · push-worker per-sub JWT reuse · ~~batchGenerate .js→.mjs~~ (the file was removed 2026-12-04, CR-1 i) |
+| HK-5 | Deferred code items: App.jsx size split (889 ln) · ~20 unused engine exports (with CR-1 h) · ~~push-worker per-sub JWT reuse~~ (done 2026-12-05: one signed header per push service, reused while it has an hour left, tested in `qa-push-worker.mjs`; live at the owner's next push deploy) · ~~batchGenerate .js→.mjs~~ (the file was removed 2026-12-04, CR-1 i) |
 | HK-6 | `DEV_05` Tier-D deferred backlog: reuse extraction (BackBar/SectionCard/PigmentBadge + hooks) + 3 strict-lint react-hooks items |
 | HK-7 | Design-system owner rulings parked for the design-library rebuild: radius scale · InkTile alpha · UpgradeModal palette · un-tokenized grays (`DES_13`) |
 | HK-8 | Optional: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (stops Windows fighting dev .ps1 tooling) |
