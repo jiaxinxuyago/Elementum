@@ -2,7 +2,8 @@
 # Work 10 · the source of the data variable map, brought in step with the eight small fixes of 4 December
 # (F1, F2, F6, F7, F8, F9, F14, the owner's rulings Q2, Q9, Q10, Q11, Q12, Q16 in BACKLOG.md).
 #
-#   python3 update_source.py [repo root]        default root: the worktree this batch was built in
+#   python3 update_source.py <worktree>         the worktree is required (no default since b3: the old default was
+#                                               another builder's tree)
 #
 # It edits Reading/Database/datamap/{pages,variables,obsolete,axes}.json and nothing else. Every target is found by
 # its id. Every value is set, none is added to, so a second run changes nothing (it prints "0 changes").
@@ -21,9 +22,14 @@
 #   F8  upgrade.sheet, upgrade.welcome, guidance.mentor    the labels without the Energy Manual and the Elemental Draw
 #   F9  guidance.mentor          the Self-Report labels go, the context field's note, the four parked rows' reason
 #   F14 guidance.blueprint.season and five Life Chapters pages    Seek becomes Grow, Ease becomes Release
+# Batch 3 (5 December), in the same run:
+#   F1  codex.hub, codex.entry, profile.chart   the notes say where the Codex's Back goes (no label or field changes)
+#   F6  almanac.year.unwritten   its signal says the page shows only for a year with no reading, and what a failed model shows
+#   F9  legacy.selfreport        its reason says the screen's two lines no longer name the Mentor (they are not fields of the map)
 import json, os, sys, copy
 
-ROOT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else '/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtH'
+if len(sys.argv) != 2: sys.exit('usage: python3 update_source.py <worktree>   (no default)')
+ROOT = os.path.abspath(sys.argv[1])
 D = os.path.join(ROOT, 'Reading/Database/datamap')
 def load(n): return json.load(open(os.path.join(D, n + '.json'), encoding='utf-8'))
 RAW = {n: open(os.path.join(D, n + '.json'), encoding='utf-8').read() for n in ('pages', 'variables', 'obsolete', 'axes')}
@@ -38,10 +44,10 @@ def need(d, k, what):
     return d[k]
 
 # set a text: `old` becomes `new`. Already `new` is fine. Anything else is a problem.
-def swap(holder, key, old, new, where):
+def swap(holder, key, old, new, where):   # `old` is one text or a tuple of texts it may replace
     cur = holder.get(key)
     if cur == new: return
-    if cur != old: problems.append(f'{where}: holds a text this script does not know: {str(cur)[:90]!r}'); return
+    if cur not in (old if isinstance(old, tuple) else (old,)): problems.append(f'{where}: holds a text this script does not know: {str(cur)[:90]!r}'); return
     holder[key] = new
 # replace a part of a text. The part already replaced is fine.
 def part(holder, key, old, new, where):
@@ -74,10 +80,16 @@ for pid in ('profile', 'profile.chart', 'profile.hour.result', 'upgrade.sheet', 
 if problems: print('Nothing written.'); [print('  ' + p) for p in problems]; sys.exit(1)
 
 # ── F1 ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+CHART_B1 = "The seven seats: GOD_POSITION 70. The page is the index of the seats. Their full readings are not opened from here. The foot line What's a pillar? opens the Codex at its entry What is BaZi? (ReadingPillarChartCard.jsx:118, App.jsx openCodexAt)."
 swap(PAGE['profile.chart'], 'note',
-     'The seven seats: GOD_POSITION 70. The page is the index of the seats. Their full readings are not opened from here.',
-     "The seven seats: GOD_POSITION 70. The page is the index of the seats. Their full readings are not opened from here. The foot line What's a pillar? opens the Codex at its entry What is BaZi? (ReadingPillarChartCard.jsx:118, App.jsx openCodexAt).",
+     ('The seven seats: GOD_POSITION 70. The page is the index of the seats. Their full readings are not opened from here.', CHART_B1),
+     CHART_B1 + " The Codex's Back returns to this page.",   # batch 3
      'profile.chart note')
+# batch 3: where the Codex's own Back goes
+CODEX_OLD = 'Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line "In your chart" does.'
+for pid in ('codex.hub', 'codex.entry'):
+    if pid not in PAGE: problems.append(f'pages.json: no page {pid}'); continue
+    swap(PAGE[pid], 'note', CODEX_OLD, CODEX_OLD + ' Its Back returns to the screen that opened it, and to the reading that opened it (Life Chapters, Stars, the Blueprint). A Codex opened by its address goes back to Guidance (App.jsx codexBack).', f'{pid} note')
 
 # ── F2 ──────────────────────────────────────────────────────────────────────────────────────────────────────────
 swap(field('profile', 'Birth data: location'), 'note',
@@ -145,6 +157,9 @@ for oid in ('tpl_self_report · chapter_element', 'tpl_self_report · domain_ele
 o = OBS.get('legacy.selfreport') or problems.append('obsolete.json: no legacy.selfreport') or {}
 part(o, 'why', 'A reader who owns one still has it sent to the Mentor (consultantPayload.js:162).',
      'The new design no longer sends it to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162).', 'legacy.selfreport why')
+SRW_B1 = 'Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). The new design no longer sends it to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162).'
+if o.get('why') == SRW_B1 or o.get('why', '').startswith(SRW_B1 + ' '):   # batch 3
+    swap(o, 'why', SRW_B1, SRW_B1 + ' Its screen no longer says it does: the two lines of the purchase step that named the Mentor leave it out (PurchaseGate, SelfReportScreen.jsx).', 'legacy.selfreport why (batch 3)')
 
 # ── F14 ─────────────────────────────────────────────────────────────────────────────────────────────────────────
 f = field('guidance.blueprint.season', 'Seek and Ease: ink dots', 'Grow and Release: ink dots')
@@ -220,7 +235,7 @@ if not problems:
         'from_code': True,
         'signal': {'route': 'app-year', 'screen': None, 'reader': None, 'selector': 'main.al.yc .yc-unwritten', 'text': 'The reading for the {Element} {Animal} year is being written.',
                    'test': {'visible': 'main.al.yc .yc-unwritten'},
-                   'how': 'route app-year. `main.al.yc` holds `section.alp.paper.yc-unwritten` (YearUnwritten, at the foot of AlmanacYearB2.jsx), drawn when resolveYear gives no reading for the picked year.'},
+                   'how': 'route app-year. `main.al.yc` holds `section.alp.paper.yc-unwritten` (YearUnwritten, at the foot of AlmanacYearB2.jsx), drawn only when resolveYear gives no reading for the picked year. When reading the year or its model fails, the page holds the Back row alone, as the other Almanac pages do (AlmanacYearB2.jsx:101).'},
         'fields': fields,
         'fixed': {'labels': ['Almanac · Year', 'The year after', 'The year before', 'This year', 'Seeker', 'from 1 July', 'The reading for the {Element} {Animal} year is being written.'],
                   'icons': ['jny-ico-chev-l', 'jny-ico-lock'], 'images': ['/backgrounds/bg-energymap-02-corner-quartet.png'], 'marks': []},
