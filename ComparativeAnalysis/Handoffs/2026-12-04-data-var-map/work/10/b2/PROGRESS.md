@@ -14,5 +14,6 @@ Servers: dev 5219, previews 5220 and 5221. Proof files: this folder (b2). Builds
 - [x] (c) map one character: live_map_one_character.txt (after: 0 of 334 files change, before: 25 of 335). Map put back in wtH and wtH0
 - [x] (a) live screens one build at a time: live/live_screens_A_vs_B2.txt, 54 of 54 identical, notice words the same. First F17 try (three text pieces) moved 522 pixels: rewritten as one string, after builds made again, (b) and (c) redone on them
 - [x] dev build walk (devbar/devbar_walk_results.txt: 17 of 17 keys the same, 25 of 25 jumps, 7 pages named), precache (precache_before_after.txt), F17 on dev and in the before view (f17/F17_results.txt)
-- [ ] gates
-- [ ] SUMMARY.md, servers stopped, wtH0 removed
+- [x] gates: eslint exit 0 (90 warnings, as ab3f148), npm run check exit 0, journey 17 of 17, schema short form 22 pass 0 fail, builds exit 0
+- [x] servers stopped, wtH0 removed. Nothing committed.
+- [ ] SUMMARY.md: the tool refused to write it (subagents return the summary as text). The full summary went to the caller in the final report.

@@ -38,3 +38,6 @@ Screens (1280 x 900):
   before vs after2 5 screens compared, 1 differences
 The two screens that differ also differ between two runs of the same build (after vs after2): a few scattered pixels on the
 edges of the dev bar and the phone frame. Run noise, not a change.
+
+The same walk on the dev server (vite, 5219, wtH): Jump to Screen 25 of 25 | map on the Schema tab ['/src/components/dev/dataVarMap.generated.json'] | before dp-before | new dp1 dp2 | errors 0
+  Against the dev build, only requests_at_load and the map's url differ (the server serves source files, the build serves chunks).

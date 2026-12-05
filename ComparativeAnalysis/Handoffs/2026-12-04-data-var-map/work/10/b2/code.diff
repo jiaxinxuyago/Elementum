@@ -1,0 +1,49 @@
+diff --git a/Elementum_App/src/App.jsx b/Elementum_App/src/App.jsx
+index 3ff3825..62fe3b8 100644
+--- a/Elementum_App/src/App.jsx
++++ b/Elementum_App/src/App.jsx
+@@ -67,7 +67,10 @@ const AIConsultantScreen = lazy(() => import('./components/dashboard/AIConsultan
+ const DayPage = lazy(() => import('./components/dashboard/DayPage.jsx'));
+ const MonthPage = lazy(() => import('./components/dashboard/MonthPage.jsx'));
+ const YearPage = lazy(() => import('./components/dashboard/YearPage.jsx'));
+-const DevBar = lazy(() => import('./components/dev/DevBar.jsx'));
++// B23 (owner 2026-12-05): a build without the dev tools (elementum.life) holds no dev bar code.
++// DEVTOOLS_BUILD is the build-time half of IS_DEV_TOOLS (devtools.js), written here so the bundler drops the import.
++const DEVTOOLS_BUILD = import.meta.env.DEV || import.meta.env.VITE_DEVTOOLS === '1';
++const DevBar = DEVTOOLS_BUILD ? lazy(() => import('./components/dev/DevBar.jsx')) : null;
+ import { IS_DEV_TOOLS } from './devtools.js';
+ import { MERGE_V1 } from './components/journey/mergeFlag.js';
+ import { DEPTH_LIVE, V5_LIVE } from './liveFlags.js';
+@@ -279,7 +282,7 @@ function Shell({ children }) {
+         padding: 20,
+       }}
+     >
+-      {IS_DEV && showDev && <Suspense fallback={null}><DevBar /></Suspense>}
++      {DEVTOOLS_BUILD && IS_DEV && showDev && <Suspense fallback={null}><DevBar /></Suspense>}
+       {children}
+     </div>
+   );
+@@ -539,7 +542,7 @@ export default function App() {
+     // eslint-disable-next-line react-hooks/exhaustive-deps
+   }, []);
+   // Dev-only: the screen on show, for the dev bar's Schema tab (it names the page of the map from it).
+-  useEffect(() => { if (IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);
++  useEffect(() => { if (DEVTOOLS_BUILD && IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);
+ 
+   const goto = (name) => () => setScreen(name);
+ 
+diff --git a/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx b/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx
+index 0123ddf..1858a7e 100644
+--- a/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx
++++ b/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx
+@@ -270,8 +270,8 @@ export default function AIConsultantScreen({ onBack }) {
+       {!consented ? (
+         <div style={{ flexShrink: 0, padding: '14px 20px 18px', borderTop: `1px solid ${paperHair}`, background: cream }}>
+           <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, lineHeight: 1.55, color: inkSoft, margin: '0 0 10px' }}>
+-            {GUIDE.subject} reads your chart. When you send a message, <strong>your chart and
+-            life context are sent to our AI provider (Anthropic)</strong> to compose the reply.
++            {/* F17 (owner 2026-12-05): the dev link sends no Self-Report (F9), so its notice names the messages. One string, so elementum.life draws as before */}
++            {GUIDE.subject} reads your chart. When you send a message, <strong>{`your chart and ${DP2 ? 'your messages' : 'life context'} are sent to our AI provider (Anthropic)`}</strong> to compose the reply.
+             They are not used for training, and your conversation is never stored on our
+             servers. Details in <a href="/legal#privacy" target="_blank" rel="noopener" style={{ color: bronzeDark }}>the privacy policy</a>.
+           </p>
