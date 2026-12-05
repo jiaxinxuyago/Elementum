@@ -24,12 +24,8 @@
       "path": "TEMPLATED/tpl_year.json",
       "key": "candidates.units[\"lived.title.star.hongluan\"] and its family"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "A sparse override: 9 titles have a lived form of their own, 魁罡 among them, which never arrives. To write: 8 of 19. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress.",
     "pages": [
       "almanac.year.zodiac.open",
@@ -45,9 +41,7 @@
       "type": "text.vocab",
       "from": "free",
       "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.zodiac.stars",
@@ -59,9 +53,7 @@
         "free"
       ],
       "when": "for the year before, read in the past tense (Seeker and Advisor), where a past form is written",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

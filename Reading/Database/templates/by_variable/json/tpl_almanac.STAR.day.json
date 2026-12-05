@@ -24,11 +24,9 @@
       "key": "candidates.units[\"STAR taohua · day\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "STAR_DAY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "STAR_DAY: Computed from a day against the chart."
     },
     "notes": "Units 5, not 8: five stars can lead a day. 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line. To write: 5 of 8. Left out: 空亡 (it reads the Void line, tpl_almanac · TEMPLATED · land.void), and 文昌 and 红鸾, which score under the lead line and never lead a day.",
@@ -47,7 +45,6 @@
       "from": "free",
       "when": "a star day leads",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -59,7 +56,6 @@
       "from": "free",
       "when": "a star day leads",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

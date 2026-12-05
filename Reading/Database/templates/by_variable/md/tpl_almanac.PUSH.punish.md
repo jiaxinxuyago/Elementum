@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Surface | push (met outside a page) |
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["PUSH · punish.day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it. |
 
 ## Fields that draw it

@@ -22,15 +22,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/components/dashboard/almanac/AlmanacViews.jsx`, CODEX_NOTE |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
+| Flags | `SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
 | Notes | Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month. The condition page and the pair page print a fixed topic in a literal. To write: 4 of 8. Left out: four entries no Almanac page names. Four are named here. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
-- `almanac.month.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.day.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.month.sits.behind`: Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
 
 ## Members of CODEX_ENTRY × 8
 

@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["TEMPLATED tpl_almanac · pillar.return"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: PILLAR_ECHO: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: PILLAR_ECHO: Computed from a day against the chart. |
+| Flags | `SPECIAL_FAMILY`: PILLAR_ECHO: Computed from a day against the chart. |
 | Notes | The two pillar days: return (伏吟) and turned (反吟). The other ten leads of a day read other variables (land, mark, STAR · day). |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: the reader's own day returns or turns over
-- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: the reader's own day returns or turns over
+- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 (text.reading, from free, SPECIAL_FAMILY). When: the reader's own day returns or turns over
+- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 (text.reading, from free, SPECIAL_FAMILY). When: the reader's own day returns or turns over
 
 ## Members of PILLAR_ECHO × 2
 

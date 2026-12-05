@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `TG_PATTERN.domain_lines` | `TG_PATTERN.domain_lines` | text.reading | TG_PAIRING·DOMAIN × 18 | 1 | 1 | 18 | 18 | 0 | live | NEW_AXIS |
+| `TG_PATTERN.domain_lines` | `TG_PATTERN.domain_lines` | text.reading | TG_PAIRING·DOMAIN × 18 | 1 | 1 | 18 | 18 | 0 | live | none |
 
 Fields that draw `TG_PATTERN.domain_lines`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

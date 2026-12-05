@@ -26,12 +26,8 @@
           "path": "POSITION/*.json",
           "key": "candidates.domain_climb"
         },
-        "flags": [
-          "NEW_AXIS"
-        ],
-        "flag_note": {
-          "NEW_AXIS": "GOD_POSITION_DOMAIN: No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-        },
+        "flags": [],
+        "flag_note": {},
         "notes": "Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (headline, recognition, lived), a Month Gate seat adds the past form, a Day Gate seat holds all five, an Hour Gate seat adds the ahead form.",
         "pages": [
           "guidance.domain.how",
@@ -48,9 +44,7 @@
             "type": "text.reading",
             "from": "free",
             "when": "a seat leads the domain: its recognition",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.domain.how",
@@ -61,9 +55,7 @@
             "locked_for": [
               "free"
             ],
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.domain.open",
@@ -72,9 +64,7 @@
             "type": "text.reading",
             "from": "free",
             "when": "a seat leads the domain: its headline",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.domain.seats",
@@ -82,9 +72,7 @@
             "shown": "Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160",
             "type": "text.reading",
             "from": "seeker",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "guidance.domains",
@@ -94,9 +82,7 @@
             "from": "free",
             "singleton": true,
             "when": "a seat leads the domain: its headline",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           }
         ]
       }

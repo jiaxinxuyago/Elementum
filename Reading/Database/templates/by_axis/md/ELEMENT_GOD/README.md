@@ -68,11 +68,11 @@ The files of this folder also hold the content of one other class. Each is an ax
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
-| `ELEMENT_GOD_DIRECTION` | God by Day Master element, to grow or to release | 100 | NEW, to home, held in ELEMENT_GOD | 2 |
+| `ELEMENT_GOD_DIRECTION` | God by Day Master element, to grow or to release | 100 | NAMED in REA_01, held in ELEMENT_GOD | 2 |
 
-### NEW AXIS, WRITTEN, NEEDS A HOME · ELEMENT·GOD·DIRECTION × 100: God by Day Master element, to grow or to release
+### AXIS NAMED IN REA_01 · ELEMENT·GOD·DIRECTION × 100: God by Day Master element, to grow or to release
 
-**New axis, held inside the folder `ELEMENT_GOD`.** The class had no name of its own. Its 2 variables all sit in the files of this folder. It gets no second folder: one class keeps one home.
+**Named in REA_01, held inside the folder `ELEMENT_GOD`.** The owner named the class in REA_01 on 2026-12-05, in the table under the taxonomy, and its content stays where it is. Its 2 variables all sit in the files of this folder. It gets no second folder: one class keeps one home.
 
 |   |   |
 |---|---|
@@ -85,10 +85,10 @@ The files of this folder also hold the content of one other class. Each is an ax
 | Basis | 十神 by 日主五行, read as 喜 or 忌: the same god is a gift where the chart grows its element and a cost where the chart must release it. |
 | Proof of the count | src/content/k2.js · K2_CELLS:77. Engine: dense run: 100 of 100 cells met (catalyst and friction) |
 | Station folder | `by_axis/json/ELEMENT_GOD/` |
+| Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/ELEMENT_GOD/` |
 | Status | live |
-| New axis tier | to_home: NEW, to home |
-| Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Note | Held inside the ELEMENT_GOD files as the two keys catalyst and friction. Named ELEMENT_GOD_POLE before ruling 28. |
 
 #### Variables homed here (2)

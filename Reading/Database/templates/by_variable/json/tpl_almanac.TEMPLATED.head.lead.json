@@ -25,11 +25,9 @@
       "key": "candidates.units[\"TEMPLATED tpl_almanac · head.land.{kind}.{gate}\"], head.mark.{mark}, head.star.{star}, head.return, head.turned, head.void"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "PERIOD_LEAD: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "PERIOD_LEAD: Computed from a day against the chart."
     },
     "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half.",
@@ -51,7 +49,6 @@
       "from": "free",
       "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -66,7 +63,6 @@
       ],
       "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -78,7 +74,6 @@
       "from": "free",
       "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -90,7 +85,6 @@
       "from": "free",
       "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -102,7 +96,6 @@
       "from": "free",
       "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -114,7 +107,6 @@
       "from": "free",
       "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -126,7 +118,6 @@
       "from": "seeker",
       "when": "second half, after \", and\": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

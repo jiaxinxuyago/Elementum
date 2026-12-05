@@ -24,12 +24,8 @@
       "path": "engine/calculator.js",
       "key": "computeDMStrength"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Three tests (得令 4, 得地 2, 得势 1). Engine, main run: scores 0, 1, 2, 3, 4, 5, 6, 7 met.",
     "pages": [
       "revelation.story.cond",
@@ -45,9 +41,7 @@
       "type": "metric",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.dm.run",
@@ -56,9 +50,7 @@
       "type": "metric",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.dm.run",
@@ -67,9 +59,7 @@
       "type": "metric",
       "from": "free",
       "when": "fills {score}",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

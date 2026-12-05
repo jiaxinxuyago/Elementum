@@ -25,11 +25,9 @@
       ]
     },
     "flags": [
-      "NEW_AXIS",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
     },
     "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole. The three words are typed in three files.",
@@ -52,7 +50,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -64,7 +61,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -76,7 +72,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -88,7 +83,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -100,7 +94,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -112,7 +105,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     }

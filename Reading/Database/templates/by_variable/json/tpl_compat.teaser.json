@@ -21,11 +21,9 @@
       "key": "candidates.teaser"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
     },
     "notes": "Slots: They, You.",
@@ -42,7 +40,6 @@
       "type": "text.teaser",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

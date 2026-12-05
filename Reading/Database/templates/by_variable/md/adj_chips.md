@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `ELEMENT_GOD.adj_chips` | `ELEMENT_GOD.adj_chips` | text.vocab | ELEMENT·GOD·DIRECTION × 100 | 3 | 1 | 300 | 300 | 0 | dormant | NEW_AXIS |
+| `ELEMENT_GOD.adj_chips` | `ELEMENT_GOD.adj_chips` | text.vocab | ELEMENT·GOD·DIRECTION × 100 | 3 | 1 | 300 | 300 | 0 | dormant | none |
 
 Fields that draw `ELEMENT_GOD.adj_chips`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

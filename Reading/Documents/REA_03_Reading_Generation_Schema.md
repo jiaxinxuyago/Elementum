@@ -1,12 +1,12 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 135 pages and 1,045 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
 - **Units to write:** 328 on chart classes, on 11 planned variables. 7,845 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
-- **New axes:** 101 in three tiers. 11 have content still to write, 76 are written and need only a name and a home, 14 are parts or sets of outcomes.
+- **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
 - **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 218 fields. Text not in the station: 88 variables, 311 fields. 78 obsolete rows have no door.
 
 <!-- GENERATED:datamap:headline END -->
@@ -88,15 +88,15 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
 
-The map holds 133 axes, 359 variables, 135 pages and 1,045 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 218 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
+The map holds 133 axes, 359 variables, 135 pages and 1,045 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 218 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
 Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.
 
 | Flag | Sits on | What it means |
 |---|---|---|
-| `NEW_AXIS` | axis, variable, field | New as of the map of 2026-12-04: on that day the axis family had no folder of its own in the station and no name in the taxonomy of REA_01. It must be created. Three tiers: to write, to home, part only. |
+| `NEW_AXIS` | axis, variable, field | New as of the map of 2026-12-04: on that day the axis family had no folder of its own in the station and no name in the taxonomy of REA_01. It must be created. The flag comes off when the class gets a station folder, or when the owner names it in REA_01 (it then carries `named_in`). Three tiers: to write, to home, part only. |
 | `SPECIAL_FAMILY` | axis, variable, field | The home is not a plain archetype family: a class of the calendar, of two charts at once, of a computed outcome, or a set that grows. |
 | `COUNT_UNPROVEN` | axis, variable, field | A count that could not be proven from the code. |
 | `AXIS_CHANGED` | axis, variable | The older map gives this axis another count or name than the code does. |
@@ -242,88 +242,7 @@ Units to write on chart classes: 328, all on planned variables. The 7 partial va
 
 ### 2. New axes that are written and need only a name and a home
 
-Each class below has variables keyed by it and nothing waits to be written. The content lives inside a `TEMPLATED` file, inside the folder of a coarser class, or in code, or it is a mark the engine works out. (S) marks a special family. A line written again for each year sign is counted apart: the lines of the year sign due next are not counted here. They are in the totals, under Written again each year sign.
-
-Five compounds are new by ruling 55: their content is written and drawn, and it sits today inside the folder of a coarser class, so none has a home of its own. `ELEMENT·GOD·DIRECTION × 100` is held in the folder `ELEMENT_GOD`. `ELEMENT·PAIR·CARRY_STATE × 115` is held in the folder `ELEMENT_PAIR`. `GOD·DOMAIN·PERIOD_SIDE × 60` is held in the folder `GOD` (it is in part 1, since a planned line is keyed by it). `GOD·POSITION·DOMAIN × 160` is held in the folder `POSITION`. `TG_PAIRING·DOMAIN × 18` is held in the folder `TG_PATTERN`.
-
-| Axis | Count | Kind | Variables | Folder that holds it today | Where the content lives | Pages |
-|---|---|---|---|---|---|---|
-| `POLARITY` | 2 | primitive | 2 | none | icon drawn inside a component, code components/dashboard/tabs/ProfileScreen.jsx | 6: revelation.naming, reading.daymaster.edge and 4 more |
-| `BRANCH` | 12 | primitive | 1 | none | code components/dashboard/ChartResonanceScreen.jsx | 1: profile.hour.result |
-| `POLE` | 3 | primitive | 4 | none | station TEMPLATED/tpl_year.json, code components/journey/MergedViews.jsx and 1 more | 9: almanac.year.energy.close, reading.catalogue and 7 more |
-| `DIRECTION` | 2 | primitive | 1 | none | icon icons/readingIcons.js | 18: reading.catalogue, reading.daymaster.five and 16 more |
-| `VOLUME` | 5 | primitive | 1 | none | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
-| `GATE` | 4 | primitive | 7 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json and 3 more | 21: almanac.day.sits.open, almanac.year.measures.domain and 19 more |
-| `DOMAIN` | 8 | primitive | 12 | none | station TEMPLATED/tpl_domains.json, station TEMPLATED/tpl_year.json and 6 more | 21: guidance.domain.how, guidance.domain.open and 19 more |
-| `STAR` | 19 | primitive | 8 | none | station TEMPLATED/tpl_stars.json, station TEMPLATED/tpl_year.json and 2 more | 8: guidance.stars.guests, guidance.stars.years and 6 more |
-| `STAR_KIND` | 2 | primitive | 1 | none | station TEMPLATED/tpl_stars.json | 1: guidance.stars.guests |
-| `STAR_FAMILY` (S) | 8 | primitive | 1 | none | asset /concept-arts/sections/star_{family}.png | 2: guidance.hub, guidance.stars.guests |
-| `STRUCTURE` | 11 | primitive | 2 | none | station TEMPLATED/tpl_depth.json, code engine/depth/chartDepth.js | 4: guidance.blueprint.open, guidance.hub and 2 more |
-| `STRUCTURE_STATUS` | 3 | primitive | 1 | none | code components/reading/depthResolve.js | 1: guidance.blueprint.structure |
-| `BOND` | 6 | primitive | 2 | none | code components/reading/depthResolve.js, code components/journey/BlueprintFigures.jsx | 1: guidance.blueprint.pairings |
-| `LIFE_STAGE` | 12 | primitive | 1 | none | code engine/dayMetrics.js | 2: almanac.day.cond.why.1, almanac.day.cond.why.2 |
-| `HEXAGRAM` (S) | 64 | computed | 4 | none | station TEMPLATED/tpl_year.json, engine engine/almanac/heluo.js and 1 more | 2: almanac.year.energy.signs, almanac.year.energy.open |
-| `ELEMENT_PAIR_OTHER` | 20 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 3: reading.daymaster.five, reading.energy and 1 more |
-| `ELEMENT·GOD·DIRECTION` | 100 | compound | 2 | `ELEMENT_GOD` | station ELEMENT_GOD/\*.json | 4: revelation.story.energy, reading.energy and 2 more |
-| `ELEMENT·PAIR·CARRY_STATE` (S) | 115 | compound | 2 | `ELEMENT_PAIR` | station ELEMENT_PAIR/\*.json | 1: reading.energy.fn.remedy |
-| `STEM·ELEMENT` | 50 | compound | 1 | none | asset /concept-arts/pairs/strip_{py}_{el}.png | 11: revelation.story.energy, reading.daymaster.five and 9 more |
-| `ELEMENT·POLARITY` | 10 | compound | 1 | none | asset /concept-arts/energy/hero_{el}_{yang\|yin}.png | 6: almanac.hub, almanac.month.sits.open and 4 more |
-| `STEM·MONTH` | 120 | compound | 2 | none | station TEMPLATED/tpl_depth.json, engine engine/depth/season.js | 1: guidance.blueprint.season |
-| `GOD·DOMAIN` | 30 | compound | 3 | none | station TEMPLATED/tpl_depth.json, station TEMPLATED/tpl_year.json | 2: guidance.domain.year, almanac.year.measures.domain |
-| `GOD·POSITION·DOMAIN` | 160 | compound | 1 | `POSITION` | station POSITION/\*.json | 4: guidance.domain.how, guidance.domain.open and 2 more |
-| `TG_PAIRING·DOMAIN` | 18 | compound | 1 | `TG_PATTERN` | station TG_PATTERN/\*.json | 1: guidance.domain.how |
-| `STAR·GATE` | 68 | compound | 1 | none | station TEMPLATED/tpl_stars.json | 1: guidance.stars.guests |
-| `GOD·SHOWN` (S) | 30 | compound | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.season |
-| `GOD·SEEN_KIND` | 20 | compound | 1 | none | station TEMPLATED/tpl_depth.json | 2: guidance.blueprint.seen, guidance.blueprint.unseen |
-| `DOMAIN·GATE` | 21 | compound | 1 | none | station TEMPLATED/tpl_domains.json | 1: guidance.domain.seats |
-| `FAMILY·VOLUME` | 25 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 2: reading.daymaster.five, reading.energy.own.hold |
-| `FAMILY·LEVEL_BAND` (S) | 15 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 2: reading.daymaster.five, reading.energy.own.hold |
-| `FAMILY·POLE` | 15 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and 4 more |
-| `FAMILY·BRIDGE` (S) | 10 | compound | 1 | none | station TEMPLATED/tpl_ladder.json | 6: revelation.story.rx, reading.daymaster.five and 4 more |
-| `FAMILY·DIRECTION` | 10 | compound | 3 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_chapters.json | 7: almanac.day.sits.open, almanac.month.sits.open and 5 more |
-| `FAMILY·GATE·DIRECTION` | 40 | compound | 1 | none | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.chapter and 2 more |
-| `FAMILY·DOMAIN·DIRECTION` | 80 | compound | 2 | none | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.decade and 2 more |
-| `CONDITION·FAMILY` | 12 | compound | 1 | none | station TEMPLATED/tpl_now_line.json | 1: reading.dm.energies |
-| `LEVEL` (S) | 5 | computed | 1 | none | code components/journey/MetricBars.jsx | 3: reading.energy.fn.measures, almanac.day.cond.measures and 1 more |
-| `THREAD_STAND` (S) | 5 | computed | 1 | none | code components/dashboard/tabs/CompatB1.jsx | 1: compat.meas.measure |
-| `LIFT` (S) | 5 | computed | 1 | none | code components/dashboard/almanac/almanacResolve.js | 7: guidance.chapters.chapter, almanac.day and 5 more |
-| `FAMILY·PERIOD·POLE` (S) | 13 | computed | 3 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_year.json | 6: almanac.day, almanac.day.sits.week and 4 more |
-| `GROUND` (S) | 5 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day.sits.work.energy, almanac.month.sits.work.energy |
-| `GROUND·DIRECTION` (S) | 10 | computed | 1 | none | station TEMPLATED/tpl_chapters.json | 4: guidance.chapters.board, guidance.chapters.chapter and 2 more |
-| `NEED_STATE` (S) | 7 | computed | 1 | none | station TEMPLATED/tpl_type.json | 2: reading.catalogue, reading.daymaster.type |
-| `BRIDGE` (S) | 2 | computed | 1 | none | station TEMPLATED/tpl_ladder.json | 5: revelation.story.rx, reading.daymaster.five and 3 more |
-| `STRENGTH_TEST_OUTCOME` (S) | 4 | computed | 1 | none | station TEMPLATED/tpl_codex_tests.json | 1: reading.dm.run |
-| `TEST_RESULT` (S) | 3 | computed | 3 | none | station TEMPLATED/tpl_codex_tests.json | 1: reading.dm.run |
-| `STRUCTURE_RULE` (S) | 9 | computed | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.structure |
-| `STRUCTURE_STATE` (S) | 87 | computed | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.structure |
-| `SHOWN` (S) | 3 | computed | 1 | none | code components/reading/depthResolve.js | 1: guidance.blueprint.season |
-| `BOND·GATE_SET` (S) | 41 | computed | 1 | none | station TEMPLATED/tpl_depth.json | 1: guidance.blueprint.pairings |
-| `YEAR_REACTION` (S) | 14 | computed | 1 | none | code engine/almanac/yearReactions.js | 1: almanac.year.energy.reactions |
-| `YEAR_REACTION·FAMILY` (S) | 22 | computed | 2 | none | station TEMPLATED/tpl_year.json | 2: almanac.year.energy.open, almanac.year.energy.reactions |
-| `YEAR_REACTION·FAMILY·STRENGTH` (S) | 42 | computed | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.energy.reactions |
-| `MEET_KIND` (S) | 4 | computed | 4 | none | station TEMPLATED/tpl_year.json | 2: almanac.year.zodiac.meetings, almanac.year.zodiac.open |
-| `TURN_KIND·POLE` (S) | 9 | computed | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.turns |
-| `DOMAIN_STATE` (S) | 4 | computed | 1 | none | code components/dashboard/almanac/AlmanacViews.jsx | 8: guidance.domain.open, almanac.day.sits.lands and 6 more |
-| `EVENT_KIND` (S) | 6 | computed | 2 | none | code components/reading/chaptersResolve.js, code engine/almanac/index.js | 5: guidance.chapters.decade, guidance.chapters.years and 3 more |
-| `EVENT_KIND·GATE` (S) | 24 | computed | 6 | none | station TEMPLATED/tpl_almanac.json, station TEMPLATED/tpl_chapters.json and 2 more | 10: almanac.day.cond.measures, almanac.day.sits.lands and 8 more |
-| `LANDING` (S) | 25 | computed | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.animal |
-| `LEAD_KIND` (S) | 12 | computed | 1 | none | engine engine/almanac/index.js | 2: almanac.day.sits.work.land, almanac.month.sits.work.land |
-| `PILLAR_ECHO` (S) | 2 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
-| `PERIOD_LEAD` (S) | 37 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 5: almanac.day, almanac.day.sits.week and 3 more |
-| `MARK` (S) | 5 | computed | 2 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
-| `STAR_DAY` (S) | 8 | computed | 1 | none | station TEMPLATED/tpl_almanac.json | 2: almanac.day, almanac.day.sits.open |
-| `DAY_SIGN` (S) | 8 | computed | 1 | none | icon icons/readingIcons.js | 4: almanac.day.sits.week, almanac.day.sits.work.land and 2 more |
-| `TIE` (S) | 7 | pair | 1 | none | code engine/compatMetrics.js | 3: almanac.day.cond.why.1, almanac.day.cond.why.2 and 1 more |
-| `ANIMAL` (S) | 12 | calendar | 1 | none | code engine/almanac/yearSign.js | 1: almanac.year |
-| `PERIOD` (S) | 3 | calendar | 2 | none | engine engine/almanac/index.js, engine engine/functionMetrics.js | 7: almanac.day.sits.work.energy, almanac.month.sits.work.energy and 5 more |
-| `TIME_SPAN` (S) | 5 | calendar | 1 | none | engine engine/almanac/index.js | 13: guidance.chapters.board, guidance.chapters.chapter and 11 more |
-| `LUNAR_SIDE` (S) | 2 | calendar | 2 | none | station TEMPLATED/tpl_year.json | 1: almanac.year.zodiac.open |
-| `ELEMENT_PAIR_UNORDERED` (S) | 15 | pair | 1 | none | station TEMPLATED/tpl_compat.json | 7: compat.door, compat.fit.open and 5 more |
-| `PAIR_RELATION` (S) | 5 | pair | 2 | none | station TEMPLATED/tpl_compat.json, code components/dashboard/tabs/CompatB1.jsx | 3: compat.fit.reading, compat.fit.open and 1 more |
-| `COMPAT_ART` (S) | 11 | pair | 1 | none | asset /concept-arts/sections/compat_{a}_{b}.png | 4: compat.fit.open, compat.fit.reading and 2 more |
-| `CHART` | 1 | primitive | 7 | none | engine engine/energyRoles.js, engine engine/calculator.js and 5 more | 14: revelation.story.cond, reading.dm.run and 12 more |
-| `PAIR` (S) | 1 | pair | 2 | none | engine engine/compatMetrics.js, engine engine/compatibility.js | 3: compat.door, compat.reveal and 1 more |
-| `CODEX_ENTRY` (S) | 8 | primitive | 3 | none | code components/dashboard/CodexScreen.jsx, code components/dashboard/almanac/AlmanacViews.jsx | 4: codex.entry, codex.hub and 2 more |
+Every written axis now has a name and a home in REA_01. On 2026-12-05 the owner named the 76 classes that stood here, in the table "The axes of the map, named on 2026-12-05" under the taxonomy, and their content stays where it lives (owner answers Q8 and Q26, recorded in `ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md`). Their cards are under `templates/by_axis/json/00_NAMED/`, or in the README of the station folder that holds them.
 
 ### 3. Parts and sets
 
@@ -645,11 +564,11 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
-| Axes | 133 | By kind: primitive 37, computed 46, compound 29, pair 7, calendar 8, form 5, alternate 1. By status: live 122, obsolete 11. New: 101 (to write 11, to home 76, part only 14) |
+| Axes | 133 | By kind: primitive 37, computed 46, compound 29, pair 7, calendar 8, form 5, alternate 1. By status: live 122, obsolete 11. New: 25 (to write 11, part only 14) |
 | Variables | 359 | By status: live 332, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
 | Pages | 135 | By area: firstrun 12, revelation 6, reading 25, guidance 28, codex 2, almanac 36, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 90, catalogue 11, utility 8. Read from code and not walked: 7 |
 | Fields | 1,045 | 1,609 bindings to variables. By type: text.reading 159, text.vocab 213, text.template 122, text.teaser 19, icon 95, image 144, metric 85, derived 208. Singleton 239, shown whole 9 |
@@ -702,7 +621,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 
 | Flag | Total | Bindings of those fields |
 |---|---|---|
-| `NEW_AXIS` | 101 axes, 188 variables, 445 fields (axes: 11 to write, 76 to home, 14 part only) | 552 |
+| `NEW_AXIS` | 25 axes, 41 variables, 81 fields (axes: 11 to write, 14 part only) | 91 |
 | `SPECIAL_FAMILY` | 67 axes, 116 variables, 218 fields | 278 |
 | `COUNT_UNPROVEN` | 0 axes, 2 variables, 4 fields | 4 |
 | `AXIS_CHANGED` | 10 axes, 120 variables |   |
@@ -731,7 +650,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -744,37 +663,37 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
 | `ELEMENT` | The five elements | 5 |   | `ELEMENT` | 14 | 312 |   |
-| `POLARITY` | Yang and yin | 2 |   |   | 2 | 6 | NEW_AXIS (to home) |
+| `POLARITY` | Yang and yin | 2 |   |   | 2 | 6 |   |
 | `STEM` | The ten Day Masters | 10 |   | `STEM` | 17 | 156 |   |
-| `BRANCH` | The twelve branches | 12 |   |   | 1 | 4 | NEW_AXIS (to home) |
+| `BRANCH` | The twelve branches | 12 |   |   | 1 | 4 |   |
 | `GOD` | The ten gods | 10 |   | `GOD` | 6 | 19 |   |
 | `FAMILY` | Function (the five families of the ten gods) | 5 |   | `FAMILY` | 14 | 84 | AXIS_CHANGED |
 | `CONDITION` | The condition of the Day Master | 3 |   | `CONDITION` | 10 | 33 | AXIS_CHANGED |
 | `REMEDY` | The remedy | 2 |   | `CONDITION` | 2 | 2 | AXIS_CHANGED |
 | `STRENGTH` | Strong or weak | 2 |   |   | 0 | 0 | NEW_AXIS (part only) |
-| `POLE` | Grow, release, keep | 3 |   |   | 4 | 12 | NEW_AXIS (to home) |
-| `DIRECTION` | Grow or release | 2 |   |   | 1 | 21 | NEW_AXIS (to home) |
+| `POLE` | Grow, release, keep | 3 |   |   | 4 | 12 |   |
+| `DIRECTION` | Grow or release | 2 |   |   | 1 | 21 |   |
 | `ROLE` | The role of an energy | 5 |   |   | 0 | 0 | NEW_AXIS (part only) |
-| `VOLUME` | How much of an energy | 5 |   |   | 1 | 1 | NEW_AXIS (to home) |
+| `VOLUME` | How much of an energy | 5 |   |   | 1 | 1 |   |
 | `POSITION` | The seven seats | 7 |   |   | 1 | 1 |   |
-| `GATE` | The four gates (life chapters) | 4 |   |   | 7 | 35 | NEW_AXIS (to home) |
-| `DOMAIN` | The eight parts of life | 8 |   |   | 12 | 80 | NEW_AXIS (to home), AXIS_CHANGED |
-| `STAR` | The nineteen stars | 19 |   |   | 8 | 16 | NEW_AXIS (to home) |
-| `STAR_KIND` | Helping and testing stars | 2 |   |   | 1 | 1 | NEW_AXIS (to home) |
-| `STAR_FAMILY` | The painting families of the stars | 8 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `STRUCTURE` | The eleven structures | 11 |   |   | 2 | 6 | NEW_AXIS (to home) |
-| `STRUCTURE_STATUS` | Formed, strained, broken | 3 |   |   | 1 | 1 | NEW_AXIS (to home) |
-| `BOND` | The bonds between branches | 6 |   |   | 2 | 2 | NEW_AXIS (to home) |
+| `GATE` | The four gates (life chapters) | 4 |   |   | 7 | 35 |   |
+| `DOMAIN` | The eight parts of life | 8 |   |   | 12 | 80 | AXIS_CHANGED |
+| `STAR` | The nineteen stars | 19 |   |   | 8 | 16 |   |
+| `STAR_KIND` | Helping and testing stars | 2 |   |   | 1 | 1 |   |
+| `STAR_FAMILY` | The painting families of the stars | 8 |   |   | 1 | 2 | SPECIAL_FAMILY |
+| `STRUCTURE` | The eleven structures | 11 |   |   | 2 | 6 |   |
+| `STRUCTURE_STATUS` | Formed, strained, broken | 3 |   |   | 1 | 1 |   |
+| `BOND` | The bonds between branches | 6 |   |   | 2 | 2 |   |
 | `TG_PAIRING` | The nine pairings of gods | 9 |   | `TG_PATTERN` | 4 | 4 | AXIS_CHANGED |
-| `LIFE_STAGE` | The twelve life stages | 12 |   |   | 1 | 2 | NEW_AXIS (to home) |
+| `LIFE_STAGE` | The twelve life stages | 12 |   |   | 1 | 2 |   |
 | `TRIGRAM` | The eight trigrams | 8 |   |   | 0 | 0 | NEW_AXIS (part only) |
 | `FUNCTION_MEASURE` | The fifteen function measures | 15 | FAMILY | `FUNCTION_METRICS` | 2 | 22 |   |
 | `DAY_MEASURE` | The five day measures | 5 |   |   | 5 | 13 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `DOMAIN_MEASURE` | The three measures of a part of life | 3 | DOMAIN |   | 2 | 4 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `TEMPLATED` | Written once | 1 |   | `TEMPLATED` | 75 | 156 | AXIS_CHANGED |
-| `CHART` | The whole chart | 1 |   |   | 7 | 19 | NEW_AXIS (to home) |
+| `CHART` | The whole chart | 1 |   |   | 7 | 19 |   |
 | `NONE` | No class | 0 |   |   | 12 | 235 |   |
-| `CODEX_ENTRY` | The entries of the Codex | 8 |   |   | 3 | 10 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `CODEX_ENTRY` | The entries of the Codex | 8 |   |   | 3 | 10 | SPECIAL_FAMILY |
 
 **Compound (26).** Two or more classes multiplied. The count is the product, less the cells the engine cannot reach.
 
@@ -784,73 +703,73 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `ELEMENT·GOD` | God by the Day Master's element | 50 | ELEMENT × GOD | `ELEMENT_GOD` | 2 | 3 |   |
 | `ELEMENT·PAIR` | Day Master element by energy element | 25 | ELEMENT × ELEMENT | `ELEMENT_PAIR` | 8 | 23 |   |
 | `GOD·POSITION` | God by seat | 70 | GOD × POSITION | `POSITION` | 3 | 6 | AXIS_CHANGED |
-| `ELEMENT_PAIR_OTHER` | Two different elements, in order | 20 | ELEMENT × ELEMENT |   | 1 | 3 | NEW_AXIS (to home) |
-| `ELEMENT·GOD·DIRECTION` | God by Day Master element, to grow or to release | 100 | ELEMENT × GOD × DIRECTION | `ELEMENT_GOD` | 2 | 7 | NEW_AXIS (to home) |
-| `ELEMENT·PAIR·CARRY_STATE` | Element pair by carry state | 115 | ELEMENT·PAIR × CARRY_STATE | `ELEMENT_PAIR` | 2 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `STEM·ELEMENT` | Day Master by energy element | 50 | STEM × ELEMENT |   | 1 | 11 | NEW_AXIS (to home) |
-| `ELEMENT·POLARITY` | Element by polarity | 10 | ELEMENT × POLARITY |   | 1 | 7 | NEW_AXIS (to home) |
-| `STEM·MONTH` | Day Master by birth month | 120 | STEM × BRANCH |   | 2 | 2 | NEW_AXIS (to home) |
-| `GOD·DOMAIN` | God by the part of life it rules | 30 | GOD × DOMAIN |   | 3 | 3 | NEW_AXIS (to home) |
+| `ELEMENT_PAIR_OTHER` | Two different elements, in order | 20 | ELEMENT × ELEMENT |   | 1 | 3 |   |
+| `ELEMENT·GOD·DIRECTION` | God by Day Master element, to grow or to release | 100 | ELEMENT × GOD × DIRECTION | `ELEMENT_GOD` | 2 | 7 |   |
+| `ELEMENT·PAIR·CARRY_STATE` | Element pair by carry state | 115 | ELEMENT·PAIR × CARRY_STATE | `ELEMENT_PAIR` | 2 | 2 | SPECIAL_FAMILY |
+| `STEM·ELEMENT` | Day Master by energy element | 50 | STEM × ELEMENT |   | 1 | 11 |   |
+| `ELEMENT·POLARITY` | Element by polarity | 10 | ELEMENT × POLARITY |   | 1 | 7 |   |
+| `STEM·MONTH` | Day Master by birth month | 120 | STEM × BRANCH |   | 2 | 2 |   |
+| `GOD·DOMAIN` | God by the part of life it rules | 30 | GOD × DOMAIN |   | 3 | 3 |   |
 | `GOD·DOMAIN·PERIOD_SIDE` | God by part of life, helping or heavy | 60 | GOD·DOMAIN × PERIOD_SIDE | `GOD` | 3 | 5 | NEW_AXIS (to write), SPECIAL_FAMILY |
-| `GOD·POSITION·DOMAIN` | Seat by the part of life it rules | 160 | GOD·POSITION × DOMAIN | `POSITION` | 1 | 5 | NEW_AXIS (to home) |
-| `TG_PAIRING·DOMAIN` | Pairing by the part of life it touches | 18 | TG_PAIRING × DOMAIN | `TG_PATTERN` | 1 | 1 | NEW_AXIS (to home) |
-| `STAR·GATE` | Star by the gate it sits in | 68 | STAR × GATE |   | 1 | 1 | NEW_AXIS (to home) |
-| `GOD·SHOWN` | God by how it shows | 30 | GOD × SHOWN |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `GOD·SEEN_KIND` | God seen plainly or carried inside | 20 | GOD × SEEN_KIND |   | 1 | 2 | NEW_AXIS (to home) |
-| `DOMAIN·GATE` | Part of life by a gate with no seat for it | 21 | DOMAIN × GATE |   | 1 | 1 | NEW_AXIS (to home) |
-| `FAMILY·VOLUME` | Function by amount | 25 | FAMILY × VOLUME |   | 1 | 2 | NEW_AXIS (to home) |
-| `FAMILY·LEVEL_BAND` | Function by low, middle, high | 15 | FAMILY × LEVEL_BAND |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `FAMILY·POLE` | Function by grow, release, keep | 15 | FAMILY × POLE |   | 1 | 6 | NEW_AXIS (to home) |
-| `FAMILY·BRIDGE` | Function by a bridging case | 10 | FAMILY × BRIDGE |   | 1 | 6 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `FAMILY·DIRECTION` | Function by grow or release | 10 | FAMILY × DIRECTION |   | 3 | 8 | NEW_AXIS (to home) |
-| `FAMILY·GATE·DIRECTION` | Function by gate, to grow or to release | 40 | FAMILY × GATE × DIRECTION |   | 1 | 4 | NEW_AXIS (to home) |
-| `FAMILY·DOMAIN·DIRECTION` | Function by part of life, to grow or to release | 80 | FAMILY × DOMAIN × DIRECTION |   | 2 | 6 | NEW_AXIS (to home) |
-| `CONDITION·FAMILY` | Condition by function (not the core) | 12 | CONDITION × FAMILY |   | 1 | 1 | NEW_AXIS (to home) |
+| `GOD·POSITION·DOMAIN` | Seat by the part of life it rules | 160 | GOD·POSITION × DOMAIN | `POSITION` | 1 | 5 |   |
+| `TG_PAIRING·DOMAIN` | Pairing by the part of life it touches | 18 | TG_PAIRING × DOMAIN | `TG_PATTERN` | 1 | 1 |   |
+| `STAR·GATE` | Star by the gate it sits in | 68 | STAR × GATE |   | 1 | 1 |   |
+| `GOD·SHOWN` | God by how it shows | 30 | GOD × SHOWN |   | 1 | 1 | SPECIAL_FAMILY |
+| `GOD·SEEN_KIND` | God seen plainly or carried inside | 20 | GOD × SEEN_KIND |   | 1 | 2 |   |
+| `DOMAIN·GATE` | Part of life by a gate with no seat for it | 21 | DOMAIN × GATE |   | 1 | 1 |   |
+| `FAMILY·VOLUME` | Function by amount | 25 | FAMILY × VOLUME |   | 1 | 2 |   |
+| `FAMILY·LEVEL_BAND` | Function by low, middle, high | 15 | FAMILY × LEVEL_BAND |   | 1 | 2 | SPECIAL_FAMILY |
+| `FAMILY·POLE` | Function by grow, release, keep | 15 | FAMILY × POLE |   | 1 | 6 |   |
+| `FAMILY·BRIDGE` | Function by a bridging case | 10 | FAMILY × BRIDGE |   | 1 | 6 | SPECIAL_FAMILY |
+| `FAMILY·DIRECTION` | Function by grow or release | 10 | FAMILY × DIRECTION |   | 3 | 8 |   |
+| `FAMILY·GATE·DIRECTION` | Function by gate, to grow or to release | 40 | FAMILY × GATE × DIRECTION |   | 1 | 4 |   |
+| `FAMILY·DOMAIN·DIRECTION` | Function by part of life, to grow or to release | 80 | FAMILY × DOMAIN × DIRECTION |   | 2 | 6 |   |
+| `CONDITION·FAMILY` | Condition by function (not the core) | 12 | CONDITION × FAMILY |   | 1 | 1 |   |
 
 **Computed (43).** An outcome the engine works out. Content keyed by it is keyed by a result, not by a standing class of the chart.
 
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
-| `HEXAGRAM` | The sixty-four hexagrams | 64 |   |   | 4 | 5 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `LEVEL` | The five levels of a measure | 5 |   |   | 1 | 3 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `HEXAGRAM` | The sixty-four hexagrams | 64 |   |   | 4 | 5 | SPECIAL_FAMILY |
+| `LEVEL` | The five levels of a measure | 5 |   |   | 1 | 3 | SPECIAL_FAMILY |
 | `LEVEL_BAND` | Low, middle, high | 3 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `THREAD_STAND` | The five stands on a thread | 5 |   |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `LIFT` | The lift of a period | 5 |   |   | 1 | 7 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `THREAD_STAND` | The five stands on a thread | 5 |   |   | 1 | 1 | SPECIAL_FAMILY |
+| `LIFT` | The lift of a period | 5 |   |   | 1 | 7 | SPECIAL_FAMILY |
 | `ENERGY_STATE` | The state of a period's energy | 7 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
 | `FAMILY·ENERGY_STATE` | Function by the state of its energy | 17 | FAMILY × ENERGY_STATE |   | 12 | 13 | NEW_AXIS (to write), SPECIAL_FAMILY |
-| `FAMILY·PERIOD·POLE` | Function of a period's energy by grow, release, even | 13 | FAMILY × POLE |   | 3 | 9 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `FAMILY·PERIOD·POLE` | Function of a period's energy by grow, release, even | 13 | FAMILY × POLE |   | 3 | 9 | SPECIAL_FAMILY |
 | `PERIOD_SIDE` | A period that helps or weighs | 2 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `GROUND` | The ground under a period's energy | 5 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `GROUND·DIRECTION` | Ground by grow or release | 10 | GROUND × DIRECTION |   | 1 | 4 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `GROUND` | The ground under a period's energy | 5 |   |   | 1 | 2 | SPECIAL_FAMILY |
+| `GROUND·DIRECTION` | Ground by grow or release | 10 | GROUND × DIRECTION |   | 1 | 4 | SPECIAL_FAMILY |
 | `CARRY_STATE` | The carry states of an energy | 8 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `NEED_STATE` | What the chart needs | 7 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `BRIDGE` | The two bridging cases | 2 |   |   | 1 | 5 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `STRENGTH_TEST_OUTCOME` | The outcomes of the strength score | 4 |   |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `TEST_RESULT` | The result of one strength test | 3 |   |   | 3 | 3 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `STRUCTURE_RULE` | The rule that named the structure | 9 |   |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `NEED_STATE` | What the chart needs | 7 |   |   | 1 | 2 | SPECIAL_FAMILY |
+| `BRIDGE` | The two bridging cases | 2 |   |   | 1 | 5 | SPECIAL_FAMILY |
+| `STRENGTH_TEST_OUTCOME` | The outcomes of the strength score | 4 |   |   | 1 | 1 | SPECIAL_FAMILY |
+| `TEST_RESULT` | The result of one strength test | 3 |   |   | 3 | 3 | SPECIAL_FAMILY |
+| `STRUCTURE_RULE` | The rule that named the structure | 9 |   |   | 1 | 1 | SPECIAL_FAMILY |
 | `BREAKER` | What breaks or strains a structure | 16 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
 | `BREAKER_DETAIL` | The path that formed a structure | 12 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `STRUCTURE_STATE` | The state of a structure | 87 | STRUCTURE × STRUCTURE_STATUS × BREAKER × BREAKER_DETAIL |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `SHOWN` | Shown, rooted, hidden | 3 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `STRUCTURE_STATE` | The state of a structure | 87 | STRUCTURE × STRUCTURE_STATUS × BREAKER × BREAKER_DETAIL |   | 1 | 1 | SPECIAL_FAMILY |
+| `SHOWN` | Shown, rooted, hidden | 3 |   |   | 1 | 2 | SPECIAL_FAMILY |
 | `SEEN_KIND` | Seen plainly or carried inside | 2 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
 | `GATE_SET` | The gates a bond joins | 11 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `BOND·GATE_SET` | Bond by the gates it joins | 41 | BOND × GATE_SET |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `YEAR_REACTION` | The reactions of a year | 14 |   |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `YEAR_REACTION·FAMILY` | Reaction by the function of the year's god | 22 | YEAR_REACTION × FAMILY |   | 2 | 4 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `YEAR_REACTION·FAMILY·STRENGTH` | Reaction by function and strength | 42 | YEAR_REACTION·FAMILY × STRENGTH |   | 2 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `MEET_KIND` | Rare meetings of a year sign | 4 |   |   | 4 | 6 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `BOND·GATE_SET` | Bond by the gates it joins | 41 | BOND × GATE_SET |   | 1 | 1 | SPECIAL_FAMILY |
+| `YEAR_REACTION` | The reactions of a year | 14 |   |   | 1 | 1 | SPECIAL_FAMILY |
+| `YEAR_REACTION·FAMILY` | Reaction by the function of the year's god | 22 | YEAR_REACTION × FAMILY |   | 2 | 4 | SPECIAL_FAMILY |
+| `YEAR_REACTION·FAMILY·STRENGTH` | Reaction by function and strength | 42 | YEAR_REACTION·FAMILY × STRENGTH |   | 2 | 2 | SPECIAL_FAMILY |
+| `MEET_KIND` | Rare meetings of a year sign | 4 |   |   | 4 | 6 | SPECIAL_FAMILY |
 | `TURN_KIND` | The three turning months of a year | 3 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `TURN_KIND·POLE` | Turning month by grow, release, even | 9 | TURN_KIND × POLE |   | 2 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `DOMAIN_STATE` | How a period touches a part of life | 4 |   |   | 1 | 8 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `EVENT_KIND` | The six landings | 6 |   |   | 2 | 5 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `EVENT_KIND·GATE` | Landing by the gate it lands on | 24 | EVENT_KIND × GATE |   | 6 | 11 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `LANDING` | The lead landing of a period, or none | 25 | EVENT_KIND·GATE |   | 2 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `LEAD_KIND` | What leads a period | 12 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `PILLAR_ECHO` | The reader's own day comes back | 2 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `PERIOD_LEAD` | The lead of a period, in full | 37 | LEAD_KIND × GATE × MARK × STAR_DAY |   | 1 | 7 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `MARK` | The marks of a reader's calendar | 5 |   |   | 2 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `STAR_DAY` | The stars of a passing day | 8 |   |   | 1 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `DAY_SIGN` | The signs of a day's lead | 8 |   |   | 1 | 4 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `TURN_KIND·POLE` | Turning month by grow, release, even | 9 | TURN_KIND × POLE |   | 2 | 2 | SPECIAL_FAMILY |
+| `DOMAIN_STATE` | How a period touches a part of life | 4 |   |   | 1 | 8 | SPECIAL_FAMILY |
+| `EVENT_KIND` | The six landings | 6 |   |   | 2 | 5 | SPECIAL_FAMILY |
+| `EVENT_KIND·GATE` | Landing by the gate it lands on | 24 | EVENT_KIND × GATE |   | 6 | 11 | SPECIAL_FAMILY |
+| `LANDING` | The lead landing of a period, or none | 25 | EVENT_KIND·GATE |   | 2 | 2 | SPECIAL_FAMILY |
+| `LEAD_KIND` | What leads a period | 12 |   |   | 1 | 2 | SPECIAL_FAMILY |
+| `PILLAR_ECHO` | The reader's own day comes back | 2 |   |   | 1 | 2 | SPECIAL_FAMILY |
+| `PERIOD_LEAD` | The lead of a period, in full | 37 | LEAD_KIND × GATE × MARK × STAR_DAY |   | 1 | 7 | SPECIAL_FAMILY |
+| `MARK` | The marks of a reader's calendar | 5 |   |   | 2 | 2 | SPECIAL_FAMILY |
+| `STAR_DAY` | The stars of a passing day | 8 |   |   | 1 | 2 | SPECIAL_FAMILY |
+| `DAY_SIGN` | The signs of a day's lead | 8 |   |   | 1 | 4 | SPECIAL_FAMILY |
 | `FUNCTION_MEASURE·BAND` | Function measure by band (and side, for a trait) | 75 | FUNCTION_MEASURE × LEVEL_BAND × DIRECTION |   | 1 | 1 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `DAY_MEASURE·BAND` | Day measure by band | 15 | DAY_MEASURE × LEVEL_BAND |   | 1 | 2 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `DOMAIN_MEASURE·BAND` | Domain measure by band | 9 | DOMAIN_MEASURE × LEVEL_BAND |   | 1 | 1 | NEW_AXIS (to write), SPECIAL_FAMILY |
@@ -860,25 +779,25 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
 | `JIAZI` | The sixty signs | 60 | STEM × BRANCH |   | 17 | 32 | NEW_AXIS (to write), SPECIAL_FAMILY |
-| `ANIMAL` | The twelve animals | 12 |   |   | 1 | 1 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `ANIMAL` | The twelve animals | 12 |   |   | 1 | 1 | SPECIAL_FAMILY |
 | `WORLD_YEAR` | The years with a world hexagram | 9 |   |   | 5 | 7 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `SOLAR_TERM` | The twelve month-opening terms | 12 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `PERIOD` | Day, month, year | 3 |   |   | 2 | 9 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `TIME_SPAN` | Chapter, decade, year, month, day | 5 |   |   | 1 | 18 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `PERIOD` | Day, month, year | 3 |   |   | 2 | 9 | SPECIAL_FAMILY |
+| `TIME_SPAN` | Chapter, decade, year, month, day | 5 |   |   | 1 | 18 | SPECIAL_FAMILY |
 | `STAR_ARRIVAL_PERIOD` | A star that arrives with a decade or a year | 2 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
-| `LUNAR_SIDE` | Lunar New Year before or after 立春 | 2 |   |   | 2 | 2 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `LUNAR_SIDE` | Lunar New Year before or after 立春 | 2 |   |   | 2 | 2 | SPECIAL_FAMILY |
 
 **Pair (7).** A class of two charts at once.
 
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
-| `TIE` | How two branches stand | 7 |   |   | 1 | 3 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `TIE` | How two branches stand | 7 |   |   | 1 | 3 | SPECIAL_FAMILY |
 | `PAIR_MEASURE` | The seven pair measures | 7 |   |   | 5 | 12 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `PAIR_MEASURE·BAND` | Pair measure by band | 21 | PAIR_MEASURE × LEVEL_BAND |   | 1 | 1 | NEW_AXIS (to write), SPECIAL_FAMILY |
-| `ELEMENT_PAIR_UNORDERED` | Two Day Master elements, in either order | 15 | ELEMENT × ELEMENT |   | 1 | 11 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `PAIR_RELATION` | How one element stands to the other | 5 |   |   | 2 | 3 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `COMPAT_ART` | The picture class of a pair | 11 | ELEMENT × ELEMENT |   | 1 | 4 | NEW_AXIS (to home), SPECIAL_FAMILY |
-| `PAIR` | The pair of charts | 1 |   |   | 2 | 4 | NEW_AXIS (to home), SPECIAL_FAMILY |
+| `ELEMENT_PAIR_UNORDERED` | Two Day Master elements, in either order | 15 | ELEMENT × ELEMENT |   | 1 | 11 | SPECIAL_FAMILY |
+| `PAIR_RELATION` | How one element stands to the other | 5 |   |   | 2 | 3 | SPECIAL_FAMILY |
+| `COMPAT_ART` | The picture class of a pair | 11 | ELEMENT × ELEMENT |   | 1 | 4 | SPECIAL_FAMILY |
+| `PAIR` | The pair of charts | 1 |   |   | 2 | 4 | SPECIAL_FAMILY |
 
 **Form (5).** The lines one variant holds for different moments or parts. A form is not an archetype and no variable is keyed by one.
 
@@ -1211,7 +1130,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1242,24 +1161,24 @@ Written text of a reading page.
 | `tpl_ladder · condition` | Condition block of the ladder (heading, body, step) | `CONDITION × 3` | 9 of 9 (3 forms) | live | station · TEMPLATED/tpl_ladder.json · candidates.condition | AXIS_CHANGED |
 | `tpl_now_line · core` | Now line of the core | `CONDITION × 3` | 3 of 3 | live | station · TEMPLATED/tpl_now_line.json · candidates.core | AXIS_CHANGED |
 | `CONDITION.appr_tail` | Remedy tail line | `REMEDY × 2` | 2 of 2 | live | station · CONDITION/\*.json · candidates.appr_tail | AXIS_CHANGED |
-| `tpl_year · closing` | Year closing line | `POLE × 3, each year sign` | 3 a sign. 6 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["closing.丁未.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.closing` | Year closing line, lived form | `POLE × 3, each year sign` | 3 a sign. 3 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.closing.乙巳.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_now_line · volume_clause` | Now line clause (the amount) | `VOLUME × 5` | 5 of 5 | live | station · TEMPLATED/tpl_now_line.json · candidates.volume_clause | NEW_AXIS |
-| `tpl_almanac · TEMPLATED · echo` | Echo line (the month presses the same gate) | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · echo.day"] and its family | NEW_AXIS |
-| `tpl_domains · domain_unruled` | Unruled part of life | `DOMAIN × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_unruled | NEW_AXIS, AXIS_CHANGED |
-| `tpl_domains · domain_unruled_headline` | Unruled part of life, headline | `DOMAIN × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_unruled_headline | NEW_AXIS, AXIS_CHANGED |
-| `tpl_domains · domain_waiting` | Part of life still waiting | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting | NEW_AXIS, AXIS_CHANGED |
-| `tpl_domains · domain_waiting_headline` | Part of life still waiting, headline | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting_headline | NEW_AXIS, AXIS_CHANGED |
-| `tpl_domains · domain_note` | Closing note of a part of life | `DOMAIN × 8` | 9 of 9 (3 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.domain_note | NEW_AXIS, AXIS_CHANGED |
-| `tpl_stars · STAR · arriving` | Arriving star reading (with a decade, with a year) | `STAR × 19 (18 to write)` | 54 of 54 (3 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · arriving.decade.coming"] and its family | NEW_AXIS |
-| `tpl_stars · STAR · line` | Star line (in the chart, and arriving) | `STAR × 19` | 37 of 37 (2 forms) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · line"] and its family | NEW_AXIS |
-| `tpl_year · lived.star` | Arriving star reading, lived form | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.star.guasu"] and its family | NEW_AXIS |
-| `tpl_year · star` | Arriving star reading for the year | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["star.guasu"] and its family | NEW_AXIS |
-| `tpl_stars · TEMPLATED · star_void` | Empty Seat note beside a star | `STAR_KIND × 2` | 4 of 4 (2 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["TEMPLATED tpl_stars · star_void.help"] and its family | NEW_AXIS |
-| `tpl_depth · STRUCTURE · reading` | Structure reading (格局) | `STRUCTURE × 11` | 11 of 11 | live | station · TEMPLATED/tpl_depth.json · candidates.units["STRUCTURE jianlu_ge · reading"] and its family | NEW_AXIS |
+| `tpl_year · closing` | Year closing line | `POLE × 3, each year sign` | 3 a sign. 6 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["closing.丁未.even"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lived.closing` | Year closing line, lived form | `POLE × 3, each year sign` | 3 a sign. 3 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.closing.乙巳.even"] and its family | SPECIAL_FAMILY |
+| `tpl_now_line · volume_clause` | Now line clause (the amount) | `VOLUME × 5` | 5 of 5 | live | station · TEMPLATED/tpl_now_line.json · candidates.volume_clause |   |
+| `tpl_almanac · TEMPLATED · echo` | Echo line (the month presses the same gate) | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · echo.day"] and its family |   |
+| `tpl_domains · domain_unruled` | Unruled part of life | `DOMAIN × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_unruled | AXIS_CHANGED |
+| `tpl_domains · domain_unruled_headline` | Unruled part of life, headline | `DOMAIN × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_unruled_headline | AXIS_CHANGED |
+| `tpl_domains · domain_waiting` | Part of life still waiting | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting | AXIS_CHANGED |
+| `tpl_domains · domain_waiting_headline` | Part of life still waiting, headline | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_waiting_headline | AXIS_CHANGED |
+| `tpl_domains · domain_note` | Closing note of a part of life | `DOMAIN × 8` | 9 of 9 (3 forms) | live | station · TEMPLATED/tpl_domains.json · candidates.domain_note | AXIS_CHANGED |
+| `tpl_stars · STAR · arriving` | Arriving star reading (with a decade, with a year) | `STAR × 19 (18 to write)` | 54 of 54 (3 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · arriving.decade.coming"] and its family |   |
+| `tpl_stars · STAR · line` | Star line (in the chart, and arriving) | `STAR × 19` | 37 of 37 (2 forms) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · line"] and its family |   |
+| `tpl_year · lived.star` | Arriving star reading, lived form | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.star.guasu"] and its family |   |
+| `tpl_year · star` | Arriving star reading for the year | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["star.guasu"] and its family |   |
+| `tpl_stars · TEMPLATED · star_void` | Empty Seat note beside a star | `STAR_KIND × 2` | 4 of 4 (2 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["TEMPLATED tpl_stars · star_void.help"] and its family |   |
+| `tpl_depth · STRUCTURE · reading` | Structure reading (格局) | `STRUCTURE × 11` | 11 of 11 | live | station · TEMPLATED/tpl_depth.json · candidates.units["STRUCTURE jianlu_ge · reading"] and its family |   |
 | `TG_PATTERN.fused_line` | Pairing line, fused with a seat reading | `TG_PAIRING × 9` | 9 of 9 | live | station · TG_PATTERN/\*.json · candidates.fused_line | AXIS_CHANGED |
 | `tpl_depth · TG_PATTERN · blueprint_line` | Pairing line of the Blueprint | `TG_PAIRING × 9` | 9 of 9 | live | station · TEMPLATED/tpl_depth.json · candidates.units["TG_PATTERN bi_jie_duo_cai · blueprint_line"] and its family | AXIS_CHANGED |
-| `tpl_year · hex` | Your own sign for the year (hexagram and line) | `HEXAGRAM × 64` | 448 of 448 (7 forms by HEXAGRAM_LINE) | live | station · TEMPLATED/tpl_year.json · candidates.units["hex.1"] and its family | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_year · hex` | Your own sign for the year (hexagram and line) | `HEXAGRAM × 64` | 448 of 448 (7 forms by HEXAGRAM_LINE) | live | station · TEMPLATED/tpl_year.json · candidates.units["hex.1"] and its family | SPECIAL_FAMILY |
 | `STEM_BAND.yourNature_desc` | Your nature, by condition | `STEM·BAND × 30` | 30 of 30 | live | station · STEM_BAND/\*.json · candidates.yourNature_desc |   |
 | `ELEMENT_GOD.edge` | The edge of a god (lead, three parts of life, measure) | `ELEMENT·GOD × 50` | 250 of 250 (5 forms) | live | station · ELEMENT_GOD/\*.json · candidates.edge |   |
 | `ELEMENT_GOD.edge_latent` | Edge lead for an energy to grow that the chart holds thin or absent | `ELEMENT·GOD × 50` | 0 of 50 | planned | station · ELEMENT_GOD/\*.json · candidates.edge (a new key, to be written) |   |
@@ -1270,34 +1189,34 @@ Written text of a reading page.
 | `ELEMENT_PAIR.head_yin` | Energy headline, yin Day Master | `ELEMENT·PAIR × 25` | 25 of 25 | live | station · ELEMENT_PAIR/\*.json · candidates.head_yin |   |
 | `ELEMENT_PAIR.story` | Energy story | `ELEMENT·PAIR × 25` | 25 of 25 | live | station · ELEMENT_PAIR/\*.json · candidates.story |   |
 | `ELEMENT_PAIR.story_yin` | Energy story, yin Day Master | `ELEMENT·PAIR × 25` | 25 of 25 | live | station · ELEMENT_PAIR/\*.json · candidates.story_yin |   |
-| `tpl_ladder · nature_pair` | Nature of a pair of elements | `ELEMENT_PAIR_OTHER × 20` | 20 of 20 | live | station · TEMPLATED/tpl_ladder.json · candidates.nature_pair | NEW_AXIS |
-| `ELEMENT_GOD.fn_reading` | Function reading of a god (define line and the three-angle ledger) | `ELEMENT·GOD·DIRECTION × 100` | 1,300 of 1,300 (13 forms) | live | station · ELEMENT_GOD/\*.json · candidates.fn_reading | NEW_AXIS |
-| `ELEMENT_PAIR.carry` | Carry line (the state of an energy and its step) | `ELEMENT·PAIR·CARRY_STATE × 115` | 230 of 230 (2 forms) | live | station · ELEMENT_PAIR/\*.json · candidates.carry | NEW_AXIS, SPECIAL_FAMILY |
-| `ELEMENT_PAIR.carry_yin` | Carry line, the yin Day Master's own wording | `ELEMENT·PAIR·CARRY_STATE × 115 (8 to write)` | 16 of 16 (2 forms) | live | station · ELEMENT_PAIR/\*.json · candidates.carry_yin | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_depth · SEASON · reading` | Season reading (調候) | `STEM·MONTH × 120` | 120 of 120 | live | station · TEMPLATED/tpl_depth.json · candidates.units["SEASON bing.chen · reading"] and its family | NEW_AXIS |
-| `tpl_depth · GOD · year_domain` | Year line of a god for a part of life | `GOD·DOMAIN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_depth.json · candidates.units["GOD bijian · year_domain.Family"] and its family | NEW_AXIS |
-| `tpl_year · domain` | Year line of a god for a part of life | `GOD·DOMAIN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_year.json · candidates.units["domain.bijian.Family"] and its family | NEW_AXIS |
-| `tpl_year · lived.domain` | Year line of a god for a part of life, lived form | `GOD·DOMAIN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.domain.bijian.Family"] and its family | NEW_AXIS |
+| `tpl_ladder · nature_pair` | Nature of a pair of elements | `ELEMENT_PAIR_OTHER × 20` | 20 of 20 | live | station · TEMPLATED/tpl_ladder.json · candidates.nature_pair |   |
+| `ELEMENT_GOD.fn_reading` | Function reading of a god (define line and the three-angle ledger) | `ELEMENT·GOD·DIRECTION × 100` | 1,300 of 1,300 (13 forms) | live | station · ELEMENT_GOD/\*.json · candidates.fn_reading |   |
+| `ELEMENT_PAIR.carry` | Carry line (the state of an energy and its step) | `ELEMENT·PAIR·CARRY_STATE × 115` | 230 of 230 (2 forms) | live | station · ELEMENT_PAIR/\*.json · candidates.carry | SPECIAL_FAMILY |
+| `ELEMENT_PAIR.carry_yin` | Carry line, the yin Day Master's own wording | `ELEMENT·PAIR·CARRY_STATE × 115 (8 to write)` | 16 of 16 (2 forms) | live | station · ELEMENT_PAIR/\*.json · candidates.carry_yin | SPECIAL_FAMILY |
+| `tpl_depth · SEASON · reading` | Season reading (調候) | `STEM·MONTH × 120` | 120 of 120 | live | station · TEMPLATED/tpl_depth.json · candidates.units["SEASON bing.chen · reading"] and its family |   |
+| `tpl_depth · GOD · year_domain` | Year line of a god for a part of life | `GOD·DOMAIN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_depth.json · candidates.units["GOD bijian · year_domain.Family"] and its family |   |
+| `tpl_year · domain` | Year line of a god for a part of life | `GOD·DOMAIN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_year.json · candidates.units["domain.bijian.Family"] and its family |   |
+| `tpl_year · lived.domain` | Year line of a god for a part of life, lived form | `GOD·DOMAIN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.domain.bijian.Family"] and its family |   |
 | `GOD.decade_lines` | Decade line of a god for a part of life | `GOD·DOMAIN·PERIOD_SIDE × 60` | 120 of 120 (2 forms by TENSE) | live | station · GOD/\*.json · candidates.decade_lines | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · GOD · favours` | Part-of-life pair for a day and a month (lean into, ease over) | `GOD·DOMAIN·PERIOD_SIDE × 60` | 120 of 120 (2 forms by PERIOD) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["GOD bijian · favours.day.Family.heavy"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · GOD · month_line` | Month line for a part of life (the fuller line) | `GOD·DOMAIN·PERIOD_SIDE × 60` | 0 of 60 | planned | station · TEMPLATED/tpl_almanac.json · to be written (60 new units) | NEW_AXIS, SPECIAL_FAMILY |
-| `POSITION.domain_climb` | Seat reading for a part of life (headline, recognition, lived, ahead, past) | `GOD·POSITION·DOMAIN × 160` | 620 of 620 (5 forms by TENSE) | live | station · POSITION/\*.json · candidates.domain_climb | NEW_AXIS |
-| `TG_PATTERN.domain_lines` | Pairing line for a part of life | `TG_PAIRING·DOMAIN × 18` | 18 of 18 | live | station · TG_PATTERN/\*.json · candidates.domain_lines | NEW_AXIS |
-| `tpl_stars · STAR · reading` | Star reading at a gate | `STAR·GATE × 68` | 172 of 172 (3 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · reading.day.coming"] and its family | NEW_AXIS |
-| `tpl_depth · GOD · season_need` | Season need line (the god your season asks for) | `GOD·SHOWN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_depth.json · candidates.units["GOD bijian · season_need.hidden"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_depth · GOD · seen` | Seen and unseen line of a god | `GOD·SEEN_KIND × 20` | 20 of 20 | live | station · TEMPLATED/tpl_depth.json · candidates.units["GOD bijian · seen.inside"] and its family | NEW_AXIS |
-| `tpl_domains · domain_gaps` | Gap line (a gate with no seat for a part of life) | `DOMAIN·GATE × 21` | 21 of 21 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_gaps | NEW_AXIS |
-| `tpl_ladder · in_you` | In you (a function at an amount) | `FAMILY·VOLUME × 25` | 25 of 25 | live | station · TEMPLATED/tpl_ladder.json · candidates.in_you | NEW_AXIS |
-| `tpl_ladder · notice` | You might notice | `FAMILY·LEVEL_BAND × 15` | 15 of 15 | live | station · TEMPLATED/tpl_ladder.json · candidates.notice | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_ladder · try` | Try (the step for an energy) | `FAMILY·POLE × 15` | 15 of 15 | live | station · TEMPLATED/tpl_ladder.json · candidates.try | NEW_AXIS |
-| `tpl_ladder · try_bridged` | Try, bridged (amount and step pull apart) | `FAMILY·BRIDGE × 10` | 10 of 10 | live | station · TEMPLATED/tpl_ladder.json · candidates.try_bridged | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · rule` | Rule line of a period (how to use the energy) | `FAMILY·DIRECTION × 10` | 10 of 10 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · rule.action.grow"] and its family | NEW_AXIS |
-| `tpl_chapters · ENERGY · chapter_manual` | Life chapter manual line (the chapter you are in) | `FAMILY·DIRECTION × 10` | 10 of 10 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter_manual.grow"] and its family | NEW_AXIS |
-| `tpl_chapters · ENERGY · decade` | Decade line | `FAMILY·DIRECTION × 10` | 130 of 130 (9 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · decade.grow.coming.a"] and its family | NEW_AXIS |
-| `tpl_chapters · ENERGY · chapter` | Life chapter energy line | `FAMILY·GATE·DIRECTION × 40` | 110 of 110 (4 forms by TENSE) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter.day.grow.coming"] and its family | NEW_AXIS |
-| `tpl_chapters · ENERGY · chapter_domain` | Life chapter line for a part of life | `FAMILY·DOMAIN·DIRECTION × 80` | 80 of 80 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter_domain.Career.grow"] and its family | NEW_AXIS |
-| `tpl_chapters · ENERGY · favours` | Part-of-life pair for a decade | `FAMILY·DOMAIN·DIRECTION × 80 (70 to write)` | 70 of 70 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · favours.decade.Career.grow"] and its family | NEW_AXIS |
-| `tpl_now_line · fn_clause` | Now line clause (what a function does for this condition) | `CONDITION·FAMILY × 12` | 12 of 12 | live | station · TEMPLATED/tpl_now_line.json · candidates.fn_clause | NEW_AXIS |
+| `POSITION.domain_climb` | Seat reading for a part of life (headline, recognition, lived, ahead, past) | `GOD·POSITION·DOMAIN × 160` | 620 of 620 (5 forms by TENSE) | live | station · POSITION/\*.json · candidates.domain_climb |   |
+| `TG_PATTERN.domain_lines` | Pairing line for a part of life | `TG_PAIRING·DOMAIN × 18` | 18 of 18 | live | station · TG_PATTERN/\*.json · candidates.domain_lines |   |
+| `tpl_stars · STAR · reading` | Star reading at a gate | `STAR·GATE × 68` | 172 of 172 (3 forms by TENSE) | live | station · TEMPLATED/tpl_stars.json · candidates.units["STAR guasu · reading.day.coming"] and its family |   |
+| `tpl_depth · GOD · season_need` | Season need line (the god your season asks for) | `GOD·SHOWN × 30` | 30 of 30 | live | station · TEMPLATED/tpl_depth.json · candidates.units["GOD bijian · season_need.hidden"] and its family | SPECIAL_FAMILY |
+| `tpl_depth · GOD · seen` | Seen and unseen line of a god | `GOD·SEEN_KIND × 20` | 20 of 20 | live | station · TEMPLATED/tpl_depth.json · candidates.units["GOD bijian · seen.inside"] and its family |   |
+| `tpl_domains · domain_gaps` | Gap line (a gate with no seat for a part of life) | `DOMAIN·GATE × 21` | 21 of 21 | live | station · TEMPLATED/tpl_domains.json · candidates.domain_gaps |   |
+| `tpl_ladder · in_you` | In you (a function at an amount) | `FAMILY·VOLUME × 25` | 25 of 25 | live | station · TEMPLATED/tpl_ladder.json · candidates.in_you |   |
+| `tpl_ladder · notice` | You might notice | `FAMILY·LEVEL_BAND × 15` | 15 of 15 | live | station · TEMPLATED/tpl_ladder.json · candidates.notice | SPECIAL_FAMILY |
+| `tpl_ladder · try` | Try (the step for an energy) | `FAMILY·POLE × 15` | 15 of 15 | live | station · TEMPLATED/tpl_ladder.json · candidates.try |   |
+| `tpl_ladder · try_bridged` | Try, bridged (amount and step pull apart) | `FAMILY·BRIDGE × 10` | 10 of 10 | live | station · TEMPLATED/tpl_ladder.json · candidates.try_bridged | SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · rule` | Rule line of a period (how to use the energy) | `FAMILY·DIRECTION × 10` | 10 of 10 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · rule.action.grow"] and its family |   |
+| `tpl_chapters · ENERGY · chapter_manual` | Life chapter manual line (the chapter you are in) | `FAMILY·DIRECTION × 10` | 10 of 10 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter_manual.grow"] and its family |   |
+| `tpl_chapters · ENERGY · decade` | Decade line | `FAMILY·DIRECTION × 10` | 130 of 130 (9 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · decade.grow.coming.a"] and its family |   |
+| `tpl_chapters · ENERGY · chapter` | Life chapter energy line | `FAMILY·GATE·DIRECTION × 40` | 110 of 110 (4 forms by TENSE) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter.day.grow.coming"] and its family |   |
+| `tpl_chapters · ENERGY · chapter_domain` | Life chapter line for a part of life | `FAMILY·DOMAIN·DIRECTION × 80` | 80 of 80 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · chapter_domain.Career.grow"] and its family |   |
+| `tpl_chapters · ENERGY · favours` | Part-of-life pair for a decade | `FAMILY·DOMAIN·DIRECTION × 80 (70 to write)` | 70 of 70 | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · favours.decade.Career.grow"] and its family |   |
+| `tpl_now_line · fn_clause` | Now line clause (what a function does for this condition) | `CONDITION·FAMILY × 12` | 12 of 12 | live | station · TEMPLATED/tpl_now_line.json · candidates.fn_clause |   |
 | `tpl_almanac · ENERGY · day` | Day energy line | `FAMILY·ENERGY_STATE × 17` | 34 of 34 (2 alternates) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["ENERGY action · day.even.a"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · ENERGY · month` | Month energy line | `FAMILY·ENERGY_STATE × 17` | 34 of 34 (2 alternates) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["ENERGY action · month.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_chapters · ENERGY · year` | Year energy line | `FAMILY·ENERGY_STATE × 17` | 68 of 68 (2 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["ENERGY action · year.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
@@ -1307,31 +1226,31 @@ Written text of a reading page.
 | `tpl_year · mantra` | Year mantra | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 34 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["mantra.丁未.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · ENERGY · day_portrait` | Free portrait of a day (two paragraphs) | `FAMILY·ENERGY_STATE × 17` | 0 of 34 (2 forms) | planned | station · TEMPLATED/tpl_almanac.json · to be written | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_almanac · ENERGY · month_portrait` | Free portrait of a month (two paragraphs) | `FAMILY·ENERGY_STATE × 17` | 0 of 34 (2 forms) | planned | station · TEMPLATED/tpl_almanac.json · to be written | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · head.energy` | Period headline, first half: the energy | `FAMILY·PERIOD·POLE × 13` | 13 of 13 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · head.energy.{function}.{grow\|release\|even}"] | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.seasons` | The seasons of the year, lived form | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 13 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.seasons.乙巳.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · seasons` | The seasons of the year | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 26 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["seasons.丁未.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · ground` | Ground line of a period | `GROUND × 5` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · ground.drains"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_chapters · TEMPLATED · ground` | Ground line of a chapter or a decade | `GROUND·DIRECTION × 10` | 43 of 43 (2 forms by TENSE, 3 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_chapters · ground.drains.grow"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_ladder · bridge` | Bridging line | `BRIDGE × 2` | 2 of 2 | live | station · TEMPLATED/tpl_ladder.json · candidates.bridge | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_depth · STRUCTURE · status` | Structure state note (formed, strained, broken, and why) | `STRUCTURE_STATE × 87` | 86 of 86 | live | station · TEMPLATED/tpl_depth.json · candidates.units["STRUCTURE jianlu_ge · status.formed.none"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_depth · TEMPLATED · bond` | Bond line between gates | `BOND·GATE_SET × 41` | 97 of 97 (3 forms by TENSE) | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · bond.bind.day_hour"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.react` | Year reaction reading, lived form | `YEAR_REACTION·FAMILY·STRENGTH × 42` | 42 of 42 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.react.bijie_bang.self.strong"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · react` | Year reaction reading | `YEAR_REACTION·FAMILY·STRENGTH × 42` | 42 of 42 | live | station · TEMPLATED/tpl_year.json · candidates.units["react.bijie_bang.self.strong"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.meet` | Rare meeting reading, lived form | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.meet.birth_same"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · meet` | Rare meeting reading | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["meet.birth_same"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.turn` | Turning month line, lived form | `TURN_KIND·POLE × 9` | 9 of 9 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.turn.clash.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · turn` | Turning month line | `TURN_KIND·POLE × 9` | 9 of 9 | live | station · TEMPLATED/tpl_year.json · candidates.units["turn.clash.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · favours_land` | Part-of-life pair turned by a landing | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · favours_land.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · land` | Landing line for a day and a month | `EVENT_KIND·GATE × 24` | 44 of 44 (2 forms by PERIOD) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · land.day.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_chapters · TEMPLATED · land` | Year landing line (Life Chapters and the Almanac year) | `EVENT_KIND·GATE × 24` | 61 of 61 (3 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_almanac · land.year.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · land` | Year landing reading | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_year.json · candidates.units["land.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.land` | Year landing reading, lived form | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.land.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · animal` | Year animal reading | `LANDING × 25 (21 to write), each year sign` | 25 a sign. 42 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["animal.丁未.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.animal` | Year animal reading, lived form | `LANDING × 25 (13 to write), each year sign` | 25 a sign. 13 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.animal.乙巳.bind.day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · pillar` | Pillar day line (your day returns, your day turns over) | `PILLAR_ECHO × 2` | 2 of 2 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · pillar.return"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · head.lead` | Period headline, second half: what leads | `PERIOD_LEAD × 37 (36 to write)` | 36 of 36 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · head.land.{kind}.{gate}"], head.mark.{mark}, head.star.{star}, head.return, head.turned, head.void | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · TEMPLATED · mark` | Mark line (a new month, year, birthday, gate) | `MARK × 5 (4 to write)` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · mark.birthday"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_almanac · STAR · day` | Star day line | `STAR_DAY × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["STAR taohua · day"] and its family | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · head.energy` | Period headline, first half: the energy | `FAMILY·PERIOD·POLE × 13` | 13 of 13 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · head.energy.{function}.{grow\|release\|even}"] | SPECIAL_FAMILY |
+| `tpl_year · lived.seasons` | The seasons of the year, lived form | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 13 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.seasons.乙巳.action.even"] and its family | SPECIAL_FAMILY |
+| `tpl_year · seasons` | The seasons of the year | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 a sign. 26 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["seasons.丁未.action.even"] and its family | SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · ground` | Ground line of a period | `GROUND × 5` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · ground.drains"] and its family | SPECIAL_FAMILY |
+| `tpl_chapters · TEMPLATED · ground` | Ground line of a chapter or a decade | `GROUND·DIRECTION × 10` | 43 of 43 (2 forms by TENSE, 3 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_chapters · ground.drains.grow"] and its family | SPECIAL_FAMILY |
+| `tpl_ladder · bridge` | Bridging line | `BRIDGE × 2` | 2 of 2 | live | station · TEMPLATED/tpl_ladder.json · candidates.bridge | SPECIAL_FAMILY |
+| `tpl_depth · STRUCTURE · status` | Structure state note (formed, strained, broken, and why) | `STRUCTURE_STATE × 87` | 86 of 86 | live | station · TEMPLATED/tpl_depth.json · candidates.units["STRUCTURE jianlu_ge · status.formed.none"] and its family | SPECIAL_FAMILY |
+| `tpl_depth · TEMPLATED · bond` | Bond line between gates | `BOND·GATE_SET × 41` | 97 of 97 (3 forms by TENSE) | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · bond.bind.day_hour"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lived.react` | Year reaction reading, lived form | `YEAR_REACTION·FAMILY·STRENGTH × 42` | 42 of 42 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.react.bijie_bang.self.strong"] and its family | SPECIAL_FAMILY |
+| `tpl_year · react` | Year reaction reading | `YEAR_REACTION·FAMILY·STRENGTH × 42` | 42 of 42 | live | station · TEMPLATED/tpl_year.json · candidates.units["react.bijie_bang.self.strong"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lived.meet` | Rare meeting reading, lived form | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.meet.birth_same"] and its family | SPECIAL_FAMILY |
+| `tpl_year · meet` | Rare meeting reading | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["meet.birth_same"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lived.turn` | Turning month line, lived form | `TURN_KIND·POLE × 9` | 9 of 9 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.turn.clash.even"] and its family | SPECIAL_FAMILY |
+| `tpl_year · turn` | Turning month line | `TURN_KIND·POLE × 9` | 9 of 9 | live | station · TEMPLATED/tpl_year.json · candidates.units["turn.clash.even"] and its family | SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · favours_land` | Part-of-life pair turned by a landing | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · favours_land.bind.day"] and its family | SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · land` | Landing line for a day and a month | `EVENT_KIND·GATE × 24` | 44 of 44 (2 forms by PERIOD) | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · land.day.bind.day"] and its family | SPECIAL_FAMILY |
+| `tpl_chapters · TEMPLATED · land` | Year landing line (Life Chapters and the Almanac year) | `EVENT_KIND·GATE × 24` | 61 of 61 (3 forms by TENSE, 2 alternates) | live | station · TEMPLATED/tpl_chapters.json · candidates.units["TEMPLATED tpl_almanac · land.year.bind.day"] and its family | SPECIAL_FAMILY |
+| `tpl_year · land` | Year landing reading | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_year.json · candidates.units["land.bind.day"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lived.land` | Year landing reading, lived form | `EVENT_KIND·GATE × 24` | 24 of 24 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.land.bind.day"] and its family | SPECIAL_FAMILY |
+| `tpl_year · animal` | Year animal reading | `LANDING × 25 (21 to write), each year sign` | 25 a sign. 42 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["animal.丁未.bind.day"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lived.animal` | Year animal reading, lived form | `LANDING × 25 (13 to write), each year sign` | 25 a sign. 13 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.animal.乙巳.bind.day"] and its family | SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · pillar` | Pillar day line (your day returns, your day turns over) | `PILLAR_ECHO × 2` | 2 of 2 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · pillar.return"] and its family | SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · head.lead` | Period headline, second half: what leads | `PERIOD_LEAD × 37 (36 to write)` | 36 of 36 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · head.land.{kind}.{gate}"], head.mark.{mark}, head.star.{star}, head.return, head.turned, head.void | SPECIAL_FAMILY |
+| `tpl_almanac · TEMPLATED · mark` | Mark line (a new month, year, birthday, gate) | `MARK × 5 (4 to write)` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · mark.birthday"] and its family | SPECIAL_FAMILY |
+| `tpl_almanac · STAR · day` | Star day line | `STAR_DAY × 8 (5 to write)` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["STAR taohua · day"] and its family | SPECIAL_FAMILY |
 | `MEASURES.day_ask` | Day measure ask line (what the measure measures) | `DAY_MEASURE × 5` | 0 of 5 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
 | `MEASURES.pair_ask` | Pair measure ask line (what the measure measures) | `PAIR_MEASURE × 7` | 0 of 7 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
 | `MEASURES.domain_ask` | Domain measure ask line (what the measure measures) | `DOMAIN_MEASURE × 3` | 0 of 3 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
@@ -1341,7 +1260,7 @@ Written text of a reading page.
 | `MEASURES.domain_line` | Domain measure line (a line for each band) | `DOMAIN_MEASURE·BAND × 9` | 0 of 9 | planned | station · (not in the station) · to be written | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · lived.world` | The world's sign for the year, lived form | `WORLD_YEAR × 9` | 10 of 90 (10 forms by WORLD_PART) | partial | station · TEMPLATED/tpl_year.json · candidates.units["lived.world.乙巳.asks"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · world` | The world's sign for the year, in ten parts | `WORLD_YEAR × 9` | 20 of 90 (10 forms by WORLD_PART) | partial | station · TEMPLATED/tpl_year.json · candidates.units["world.丁未.asks"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_compat · pairs` | Pair reading (archetype, headline, reading) | `ELEMENT_PAIR_UNORDERED × 15` | 45 of 45 (3 forms) | live | station · TEMPLATED/tpl_compat.json · candidates.pairs | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_compat · pairs` | Pair reading (archetype, headline, reading) | `ELEMENT_PAIR_UNORDERED × 15` | 45 of 45 (3 forms) | live | station · TEMPLATED/tpl_compat.json · candidates.pairs | SPECIAL_FAMILY |
 | `tpl_almanac · TEMPLATED · land.void` | Reading of a Void day | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · land.void"] | AXIS_CHANGED |
 | `tpl_almanac · TEMPLATED · land.quiet` | Reading of a quiet period | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · land.quiet"] | AXIS_CHANGED |
 | `tpl_almanac · TEMPLATED · rule.even` | Advice line of a period whose energy is held even | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["TEMPLATED tpl_almanac · rule.even"] | AXIS_CHANGED |
@@ -1358,7 +1277,7 @@ Written text of a reading page.
 | `code.journeyData.words_sheet` | The words on this page (the words sheet of the Reading tab) | `TEMPLATED × 1` | 8 of 8 (8 forms) | live | code · components/journey/journeyData.js · buildGlossary (lines 260 to 283) | AXIS_CHANGED, NOT_IN_STATION |
 | `code.AlmanacDayB1.void_line` | Void day line | `TEMPLATED × 1` | 1 of 1 | live | code · components/dashboard/almanac/AlmanacDayB1.jsx · voidRow | AXIS_CHANGED, NOT_IN_STATION |
 | `code.ChartResonanceScreen.confNote` | How sure the hour finder is (three lines) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · line 136 to 140: confNote | AXIS_CHANGED, NOT_IN_STATION |
-| `code.CodexScreen.ENTRIES` | Codex entry (title, sign, body) | `CODEX_ENTRY × 8` | 40 of 40 (5 forms) | live | code · components/dashboard/CodexScreen.jsx · ENTRIES | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.CodexScreen.ENTRIES` | Codex entry (title, sign, body) | `CODEX_ENTRY × 8` | 40 of 40 (5 forms) | live | code · components/dashboard/CodexScreen.jsx · ENTRIES | SPECIAL_FAMILY, NOT_IN_STATION |
 
 ### Vocabulary · `text.vocab` · 79 variables
 
@@ -1370,10 +1289,10 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `code.journeyData.EL_HZ` | Element character (木, 火, 土, 金, 水) | `ELEMENT × 5` | 5 of 5 | live | code · components/journey/journeyData.js · EL_HZ (and 2 more homes, listed below) | NOT_IN_STATION |
 | `code.archetypeSchema.ELEMENTS` | Name of an element (Wood, Fire, Earth, Metal, Water) | `ELEMENT × 5` | 5 of 5 | live | code · contract/archetypeSchema.js · ELEMENTS (and 2 more homes, listed below) | NOT_IN_STATION |
 | `code.dailyGuidance.ELEMENT_HOURS` | Best hours of a day by its element, sent to the Mentor | `ELEMENT × 5` | 30 of 30 (6 forms) | live | code · content/dailyGuidance.js · ELEMENT_HOURS | NOT_IN_STATION |
-| `code.ProfileScreen.energy_current` | Energy current of the Day Master (Inward / Yin, Forward / Yang) | `POLARITY × 2` | 2 of 2 | live | code · components/dashboard/tabs/ProfileScreen.jsx · line 64: energyCurrent | NEW_AXIS, NOT_IN_STATION |
+| `code.ProfileScreen.energy_current` | Energy current of the Day Master (Inward / Yin, Forward / Yang) | `POLARITY × 2` | 2 of 2 | live | code · components/dashboard/tabs/ProfileScreen.jsx · line 64: energyCurrent | NOT_IN_STATION |
 | `STEM.archetype_name` | Day Master archetype name | `STEM × 10` | 10 of 10 | live | station · STEM/\*.json · candidates.archetype_name (and 2 more homes, listed below) |   |
 | `STEM.stem_keywords` | Three keywords of the Day Master | `STEM × 10` | 30 of 30 (3 forms) | live | station · STEM/\*.json · candidates.stem_keywords |   |
-| `code.ChartResonanceScreen.HOURS` | The twelve branch hours of the hour finder (sign, animal, clock window) | `BRANCH × 12` | 36 of 36 (3 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · HOURS | NEW_AXIS, NOT_IN_STATION |
+| `code.ChartResonanceScreen.HOURS` | The twelve branch hours of the hour finder (sign, animal, clock window) | `BRANCH × 12` | 36 of 36 (3 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · HOURS | NOT_IN_STATION |
 | `GOD.persona_name` | Persona name of a god | `GOD × 10` | 10 of 10 | live | station · GOD/\*.json · candidates.persona_name |   |
 | `tpl_cycle_line · relation_labels` | Relation label (what an element is to you) | `FAMILY × 5` | 5 of 5 | live | station · TEMPLATED/tpl_cycle_line.json · candidates.relation_labels | AXIS_CHANGED |
 | `tpl_ladder · function_plain` | Function in plain words | `FAMILY × 5` | 5 of 5 | live | station · TEMPLATED/tpl_ladder.json · candidates.function_plain | AXIS_CHANGED |
@@ -1387,47 +1306,47 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `CONDITION.term` | Condition name | `CONDITION × 3` | 3 of 3 | live | station · CONDITION/\*.json · candidates.term | AXIS_CHANGED |
 | `CONDITION.fold_verdict` | Condition fold label | `CONDITION × 3` | 3 of 3 | live | station · CONDITION/\*.json · candidates.fold_verdict | AXIS_CHANGED |
 | `REMEDY.term` | Remedy name (Channel, Refill) | `REMEDY × 2` | 2 of 2 | live | station · CONDITION/{channel,refill}.json · candidates.term | AXIS_CHANGED |
-| `code.MergedViews.pillOf` | Role word of an energy (Grow, Release, Keep) | `POLE × 3` | 3 of 3 | live | code · components/journey/MergedViews.jsx · pillOf (and 2 more homes, listed below) | NEW_AXIS, NOT_IN_STATION |
+| `code.MergedViews.pillOf` | Role word of an energy (Grow, Release, Keep) | `POLE × 3` | 3 of 3 | live | code · components/journey/MergedViews.jsx · pillOf (and 2 more homes, listed below) | NOT_IN_STATION |
 | `POSITION.slot_zh` | Seat in Chinese (年干 and the like) | `POSITION × 7` | 7 of 7 | live | code · content/positions.js · SLOTS (line 37) Station twin: station · POSITION/\*.json · candidates.slot_zh | NOT_IN_STATION |
-| `tpl_year · title.land` | Title of a landing section | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.land.day"] and its family | NEW_AXIS |
-| `code.positions.GATES` | Name of a gate, of its chapter, and its part of life | `GATE × 4` | 16 of 16 (4 forms) | live | code · content/positions.js · GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js (and 7 more homes, listed below) | NEW_AXIS, NOT_IN_STATION |
-| `tpl_year · title.domain` | Title of a part-of-life section | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.domain.Career"] and its family | NEW_AXIS, AXIS_CHANGED |
-| `code.positions.DOMAIN_TAXONOMY` | Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth) | `DOMAIN × 8` | 8 of 8 | live | code · content/positions.js · DOMAIN_TAXONOMY (and 1 more home, listed below) | NEW_AXIS, AXIS_CHANGED, NOT_IN_STATION |
-| `code.domainsResolve.OWN` | A part of life in the reader's words (your money, your work, your body, ...) | `DOMAIN × 8` | 8 of 8 | live | code · components/reading/domainsResolve.js · OWN | NEW_AXIS, AXIS_CHANGED, NOT_IN_STATION |
-| `tpl_year · lived.title.star` | Title of a star section, lived form | `STAR × 19 (8 to write)` | 8 of 8 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.star.hongluan"] and its family | NEW_AXIS |
-| `tpl_year · title.star` | Title of a star section | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.star.guasu"] and its family | NEW_AXIS |
-| `code.stars.STARS` | Name of a star (Chinese and English) | `STAR × 19` | 38 of 38 (2 forms) | live | code · engine/depth/stars.js · STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js | NEW_AXIS, NOT_IN_STATION |
-| `code.chartDepth.STRUCTURE_NAME` | Name of a structure (Chinese and English) | `STRUCTURE × 11` | 22 of 22 (2 forms) | live | code · engine/depth/chartDepth.js · STRUCTURE_NAME | NEW_AXIS, NOT_IN_STATION |
-| `code.depthResolve.statusLabel` | Status word of a structure (Formed. Formed, under strain. Broken.) | `STRUCTURE_STATUS × 3` | 3 of 3 | live | code · components/reading/depthResolve.js · resolveBlueprint · statusLabel | NEW_AXIS, NOT_IN_STATION |
-| `code.BlueprintFigures.TIE_ZH` | Sign of a tie on the gates figure (合, 冲, 刑, 害) | `BOND × 6` | 4 of 4 | live | code · components/journey/BlueprintFigures.jsx · TIE_ZH | NEW_AXIS, NOT_IN_STATION |
+| `tpl_year · title.land` | Title of a landing section | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.land.day"] and its family |   |
+| `code.positions.GATES` | Name of a gate, of its chapter, and its part of life | `GATE × 4` | 16 of 16 (4 forms) | live | code · content/positions.js · GATES, CHAPTERS, and GATE_LIFE in engine/almanac/index.js (and 7 more homes, listed below) | NOT_IN_STATION |
+| `tpl_year · title.domain` | Title of a part-of-life section | `DOMAIN × 8 (7 to write)` | 7 of 7 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.domain.Career"] and its family | AXIS_CHANGED |
+| `code.positions.DOMAIN_TAXONOMY` | Name of a part of life (Wealth, Health, Career, Love, Family, Social, Mind, Growth) | `DOMAIN × 8` | 8 of 8 | live | code · content/positions.js · DOMAIN_TAXONOMY (and 1 more home, listed below) | AXIS_CHANGED, NOT_IN_STATION |
+| `code.domainsResolve.OWN` | A part of life in the reader's words (your money, your work, your body, ...) | `DOMAIN × 8` | 8 of 8 | live | code · components/reading/domainsResolve.js · OWN | AXIS_CHANGED, NOT_IN_STATION |
+| `tpl_year · lived.title.star` | Title of a star section, lived form | `STAR × 19 (8 to write)` | 8 of 8 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.star.hongluan"] and its family |   |
+| `tpl_year · title.star` | Title of a star section | `STAR × 19 (18 to write)` | 18 of 18 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.star.guasu"] and its family |   |
+| `code.stars.STARS` | Name of a star (Chinese and English) | `STAR × 19` | 38 of 38 (2 forms) | live | code · engine/depth/stars.js · STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js | NOT_IN_STATION |
+| `code.chartDepth.STRUCTURE_NAME` | Name of a structure (Chinese and English) | `STRUCTURE × 11` | 22 of 22 (2 forms) | live | code · engine/depth/chartDepth.js · STRUCTURE_NAME | NOT_IN_STATION |
+| `code.depthResolve.statusLabel` | Status word of a structure (Formed. Formed, under strain. Broken.) | `STRUCTURE_STATUS × 3` | 3 of 3 | live | code · components/reading/depthResolve.js · resolveBlueprint · statusLabel | NOT_IN_STATION |
+| `code.BlueprintFigures.TIE_ZH` | Sign of a tie on the gates figure (合, 冲, 刑, 害) | `BOND × 6` | 4 of 4 | live | code · components/journey/BlueprintFigures.jsx · TIE_ZH | NOT_IN_STATION |
 | `TG_PATTERN.name_zh` | Pairing name in Chinese | `TG_PAIRING × 9` | 9 of 9 | live | station · TG_PATTERN/\*.json · candidates.name_zh | AXIS_CHANGED |
 | `TG_PATTERN.name_en` | Pairing name | `TG_PAIRING × 9` | 9 of 9 | live | station · TG_PATTERN/\*.json · candidates.name_en | AXIS_CHANGED |
-| `code.dayMetrics.STAGE_EN` | English word of a life stage, printed in the facts of a day measure | `LIFE_STAGE × 12` | 12 of 12 | live | code · engine/dayMetrics.js · STAGE_EN | NEW_AXIS, NOT_IN_STATION |
-| `tpl_year · hexname` | Name of your own sign | `HEXAGRAM × 64` | 64 of 64 | live | station · TEMPLATED/tpl_year.json · candidates.units["hexname.1"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `code.heluo.GRID` | Chinese name of a hexagram (同人, 大过) | `HEXAGRAM × 64` | 64 of 64 | live | code · engine/almanac/heluo.js · GRID | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.dayMetrics.STAGE_EN` | English word of a life stage, printed in the facts of a day measure | `LIFE_STAGE × 12` | 12 of 12 | live | code · engine/dayMetrics.js · STAGE_EN | NOT_IN_STATION |
+| `tpl_year · hexname` | Name of your own sign | `HEXAGRAM × 64` | 64 of 64 | live | station · TEMPLATED/tpl_year.json · candidates.units["hexname.1"] and its family | SPECIAL_FAMILY |
+| `code.heluo.GRID` | Chinese name of a hexagram (同人, 大过) | `HEXAGRAM × 64` | 64 of 64 | live | code · engine/almanac/heluo.js · GRID | SPECIAL_FAMILY, NOT_IN_STATION |
 | `POSITION.term` | Seat name (the god at the gate) | `GOD·POSITION × 70` | 70 of 70 | live | code · content/positions.js · positionTerm (line 47), called at components/reading/positionsResolve.js:59 Station twin: station · POSITION/\*.json · candidates.term | AXIS_CHANGED, NOT_IN_STATION |
 | `POSITION.term_zh` | Seat name in Chinese | `GOD·POSITION × 70` | 70 of 70 | live | code · content/positions.js · positionZh (line 49), called at components/reading/positionsResolve.js:60 Station twin: station · POSITION/\*.json · candidates.term_zh | AXIS_CHANGED, NOT_IN_STATION |
 | `POSITION.domains` | The parts of life a seat rules | `GOD·POSITION × 70` | 160 of 160 (3 forms) | live | station · POSITION/\*.json · candidates.domains | AXIS_CHANGED |
-| `code.CompatB1.WHERE` | The word of a thread stand (You, clearly to Them, clearly) | `THREAD_STAND × 5` | 5 of 5 | live | code · components/dashboard/tabs/CompatB1.jsx · WHERE | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `code.almanacResolve.LIFT_WORD` | The word of a lift step (Weighs on you to Lifts you) | `LIFT × 5` | 5 of 5 | live | code · components/dashboard/almanac/almanacResolve.js · LIFT_WORD (and 1 more home, listed below) | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `code.yearReactions.REACTION_ID` | Classical name of a year reaction, printed small beside its heading (食神制杀) | `YEAR_REACTION × 14 (13 to write)` | 13 of 13 | live | code · engine/almanac/yearReactions.js · REACTION_ID keys, TABLE names | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `tpl_year · lived.title.react` | Title of a reaction section, lived form | `YEAR_REACTION·FAMILY × 22 (11 to write)` | 11 of 11 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.react.bijie_bang.self"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · title.react` | Title of a reaction section | `YEAR_REACTION·FAMILY × 22` | 22 of 22 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.react.bijie_bang.self"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lived.title.meet` | Title of a meeting section, lived form | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.meet.birth_same"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · title.meet` | Title of a meeting section | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.meet.birth_same"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `code.AlmanacViews.CUE` | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | `DOMAIN_STATE × 4` | 4 of 4 | live | code · components/dashboard/almanac/AlmanacViews.jsx · CUE (and 1 more home, listed below) | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `code.chaptersResolve.LAND_VERB` | Verb of a year's landing on a gate (Strikes, Grinds against, Wears at, Ties into, Joins, Repeats) | `EVENT_KIND × 6` | 6 of 6 | live | code · components/reading/chaptersResolve.js · LAND_VERB (and 1 more home, listed below) | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `code.almanac.BOND_KIND` | Classical name of a landing, printed small beside its heading (六冲, 半合) | `EVENT_KIND × 6` | 8 of 8 (2 forms) | live | code · engine/almanac/index.js · BOND_KIND keys, and 伏吟 at line 196 | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `code.almanac.RARITY` | How often a lead comes round (every 12 days, once a year, once in 12 years) | `LEAD_KIND × 12 (11 to write)` | 27 of 27 (3 forms by PERIOD) | live | engine · engine/almanac/index.js · RARITY and RARITY_EXACT | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `code.compatMetrics.TIE_WORD` | The word of a tie between two branches | `TIE × 7` | 7 of 7 | live | code · engine/compatMetrics.js · TIE_WORD (and 1 more home, listed below) | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.CompatB1.WHERE` | The word of a thread stand (You, clearly to Them, clearly) | `THREAD_STAND × 5` | 5 of 5 | live | code · components/dashboard/tabs/CompatB1.jsx · WHERE | SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.almanacResolve.LIFT_WORD` | The word of a lift step (Weighs on you to Lifts you) | `LIFT × 5` | 5 of 5 | live | code · components/dashboard/almanac/almanacResolve.js · LIFT_WORD (and 1 more home, listed below) | SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.yearReactions.REACTION_ID` | Classical name of a year reaction, printed small beside its heading (食神制杀) | `YEAR_REACTION × 14 (13 to write)` | 13 of 13 | live | code · engine/almanac/yearReactions.js · REACTION_ID keys, TABLE names | SPECIAL_FAMILY, NOT_IN_STATION |
+| `tpl_year · lived.title.react` | Title of a reaction section, lived form | `YEAR_REACTION·FAMILY × 22 (11 to write)` | 11 of 11 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.react.bijie_bang.self"] and its family | SPECIAL_FAMILY |
+| `tpl_year · title.react` | Title of a reaction section | `YEAR_REACTION·FAMILY × 22` | 22 of 22 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.react.bijie_bang.self"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lived.title.meet` | Title of a meeting section, lived form | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.meet.birth_same"] and its family | SPECIAL_FAMILY |
+| `tpl_year · title.meet` | Title of a meeting section | `MEET_KIND × 4` | 4 of 4 | live | station · TEMPLATED/tpl_year.json · candidates.units["title.meet.birth_same"] and its family | SPECIAL_FAMILY |
+| `code.AlmanacViews.CUE` | Word of a part of life in a period (Quiet, Open, Tested, Mixed) | `DOMAIN_STATE × 4` | 4 of 4 | live | code · components/dashboard/almanac/AlmanacViews.jsx · CUE (and 1 more home, listed below) | SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.chaptersResolve.LAND_VERB` | Verb of a year's landing on a gate (Strikes, Grinds against, Wears at, Ties into, Joins, Repeats) | `EVENT_KIND × 6` | 6 of 6 | live | code · components/reading/chaptersResolve.js · LAND_VERB (and 1 more home, listed below) | SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.almanac.BOND_KIND` | Classical name of a landing, printed small beside its heading (六冲, 半合) | `EVENT_KIND × 6` | 8 of 8 (2 forms) | live | code · engine/almanac/index.js · BOND_KIND keys, and 伏吟 at line 196 | SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.almanac.RARITY` | How often a lead comes round (every 12 days, once a year, once in 12 years) | `LEAD_KIND × 12 (11 to write)` | 27 of 27 (3 forms by PERIOD) | live | engine · engine/almanac/index.js · RARITY and RARITY_EXACT | SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.compatMetrics.TIE_WORD` | The word of a tie between two branches | `TIE × 7` | 7 of 7 | live | code · engine/compatMetrics.js · TIE_WORD (and 1 more home, listed below) | SPECIAL_FAMILY, NOT_IN_STATION |
 | `FUNCTION_METRICS.bars` | The measures of a function (name, ask line, persona, ends) | `FUNCTION_MEASURE × 15` | 50 of 50 (4 forms) | live | station · FUNCTION_METRICS/\*.json · candidates.bars |   |
 | `code.dayMetrics.labels` | Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread | `DAY_MEASURE × 5` | 7 of 7 (2 forms) | live | engine · engine/dayMetrics.js · dayMetrics · bars[].label and ends | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
 | `code.compatMetrics.labels` | Name of a pair measure (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) and the two ends of a thread | `PAIR_MEASURE × 7` | 9 of 9 (2 forms) | live | engine · engine/compatMetrics.js · compatMetrics · bars[].label and ends | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
 | `tpl_year · title.animal` | Title of the animal section | `JIAZI × 60` | 3 of 60 | partial | station · TEMPLATED/tpl_year.json · candidates.units["title.animal.丁未"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `code.yearSign.YEAR_ANIMAL` | Name of the year animal (Rat to Pig) | `ANIMAL × 12` | 12 of 12 | live | code · engine/almanac/yearSign.js · YEAR_ANIMAL (and 1 more home, listed below) | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.yearSign.YEAR_ANIMAL` | Name of the year animal (Rat to Pig) | `ANIMAL × 12` | 12 of 12 | live | code · engine/almanac/yearSign.js · YEAR_ANIMAL (and 1 more home, listed below) | SPECIAL_FAMILY, NOT_IN_STATION |
 | `tpl_year · lived.worldname` | Name of the world's sign, lived form | `WORLD_YEAR × 9` | 1 of 9 | partial | station · TEMPLATED/tpl_year.json · candidates.units["lived.worldname.乙巳"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · worldname` | Name of the world's sign | `WORLD_YEAR × 9` | 2 of 9 | partial | station · TEMPLATED/tpl_year.json · candidates.units["worldname.丁未"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `code.CompatB1.TIE` | The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比) | `PAIR_RELATION × 5` | 10 of 10 (2 forms) | live | code · components/dashboard/tabs/CompatB1.jsx · TIE | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.CompatB1.TIE` | The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比) | `PAIR_RELATION × 5` | 10 of 10 (2 forms) | live | code · components/dashboard/tabs/CompatB1.jsx · TIE | SPECIAL_FAMILY, NOT_IN_STATION |
 | `tpl_year · lived.title.feel` | Title: feel, lived form | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.feel"] and its family | AXIS_CHANGED |
 | `tpl_year · lived.title.mantra` | Title: mantra, lived form | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.mantra"] and its family | AXIS_CHANGED |
 | `tpl_year · lived.title.seasons` | Title: seasons, lived form | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.title.seasons"] and its family | AXIS_CHANGED |
@@ -1444,7 +1363,7 @@ A short written label that changes with an axis: a name, a keyword, a term.
 | `code.depthResolve.shareWords` | A share of the chart in words (nearly half, more than half, two thirds, three quarters) | `TEMPLATED × 1` | 4 of 4 (4 forms) | live | code · components/reading/depthResolve.js · shareWords | AXIS_CHANGED, NOT_IN_STATION |
 | `code.depthResolve.WHEN` | When the decades bring what protects a structure (this decade, your next decade, a later decade, ...) | `TEMPLATED × 1` | 7 of 7 (7 forms) | live | code · components/reading/depthResolve.js · WHEN | AXIS_CHANGED, NOT_IN_STATION |
 | `code.ChartResonanceScreen.ROUNDS` | The three questions of the hour finder and their four answers each | `TEMPLATED × 1` | 15 of 15 (15 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · ROUNDS | AXIS_CHANGED, NOT_IN_STATION |
-| `code.AlmanacViews.CODEX_NOTE` | Topic line of the Codex door behind a reading | `CODEX_ENTRY × 8 (4 to write)` | 4 of 4 | live | code · components/dashboard/almanac/AlmanacViews.jsx · CODEX_NOTE | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.AlmanacViews.CODEX_NOTE` | Topic line of the Codex door behind a reading | `CODEX_ENTRY × 8 (4 to write)` | 4 of 4 | live | code · components/dashboard/almanac/AlmanacViews.jsx · CODEX_NOTE | SPECIAL_FAMILY, NOT_IN_STATION |
 
 ### Sentence patterns · `text.template` · 66 variables
 
@@ -1455,25 +1374,25 @@ A sentence written once, whose slots fill from other variables.
 | `tpl_depth · TEMPLATED · rescue` | What protects the structure | `FAMILY × 5 (4 to write)` | 12 of 12 (3 forms by TENSE) | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · rescue.officer"] and its family | AXIS_CHANGED |
 | `code.EnergyJourney.RelationMark` | Caption of the relation mark (You feed Fire, Water feeds you, You shape Earth, Metal shapes you) | `FAMILY × 5` | 5 of 5 | live | code · components/journey/EnergyJourney.jsx · RelationMark · said (line 193), and the core form at lines 186 to 190 | AXIS_CHANGED, NOT_IN_STATION |
 | `CONDITION.run_headline` | Run headline | `CONDITION × 3` | 3 of 3 | live | station · CONDITION/\*.json · candidates.run_headline | AXIS_CHANGED |
-| `code.AlmanacViews.energy_row` | Energy row of a period (the element, the element under it, the function, and what the reader does with it) | `POLE × 3` | 3 of 3 | live | code · components/dashboard/almanac/AlmanacViews.jsx · Workings · the two rows | NEW_AXIS, NOT_IN_STATION |
-| `tpl_almanac · PUSH · clash` | Push line, a clash day | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · clash.day"] and its family | NEW_AXIS, surface: push |
-| `tpl_almanac · PUSH · punish` | Push line, a punish day | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · punish.day"] and its family | NEW_AXIS, surface: push |
-| `code.depthResolve.bond_label` | Label of a bond between gates | `BOND × 6` | 6 of 6 | live | code · components/reading/depthResolve.js · resolveBlueprint · bonds[].label, BOND_LABEL | NEW_AXIS, NOT_IN_STATION |
-| `code.MetricBars.stand_words` | The stand of a measure in words (N of 5, Leans X, Between the two) | `LEVEL × 5` | 5 of 5 | live | code · components/journey/MetricBars.jsx · the stand line (and 2 more homes, listed below) | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.AlmanacViews.energy_row` | Energy row of a period (the element, the element under it, the function, and what the reader does with it) | `POLE × 3` | 3 of 3 | live | code · components/dashboard/almanac/AlmanacViews.jsx · Workings · the two rows | NOT_IN_STATION |
+| `tpl_almanac · PUSH · clash` | Push line, a clash day | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · clash.day"] and its family | surface: push |
+| `tpl_almanac · PUSH · punish` | Push line, a punish day | `GATE × 4` | 4 of 4 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · punish.day"] and its family | surface: push |
+| `code.depthResolve.bond_label` | Label of a bond between gates | `BOND × 6` | 6 of 6 | live | code · components/reading/depthResolve.js · resolveBlueprint · bonds[].label, BOND_LABEL | NOT_IN_STATION |
+| `code.MetricBars.stand_words` | The stand of a measure in words (N of 5, Leans X, Between the two) | `LEVEL × 5` | 5 of 5 | live | code · components/journey/MetricBars.jsx · the stand line (and 2 more homes, listed below) | SPECIAL_FAMILY, NOT_IN_STATION |
 | `tpl_year · lived.makeup` | The year against your makeup, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 17 written over 1 sign | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.makeup.乙巳.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
 | `tpl_year · makeup` | The year against your makeup | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 a sign. 34 written over 2 signs | live | station · TEMPLATED/tpl_year.json · candidates.units["makeup.丁未.action.even"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_type · needs` | Needs clause of the type line | `NEED_STATE × 7` | 7 of 7 | live | station · TEMPLATED/tpl_type.json · candidates.needs | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_codex_tests · reason` | Strength score reason | `STRENGTH_TEST_OUTCOME × 4` | 4 of 4 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.reason | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_codex_tests · season` | Season test line (得令) | `TEST_RESULT × 3` | 3 of 3 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.season | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_codex_tests · root` | Root test line (得地) | `TEST_RESULT × 3 (2 to write)` | 2 of 2 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.root | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_codex_tests · allies` | Allies test line (得势) | `TEST_RESULT × 3 (2 to write)` | 2 of 2 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.allies | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_depth · TEMPLATED · structure_rule` | Why this structure (the rule that named it) | `STRUCTURE_RULE × 9` | 9 of 9 | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · structure_rule.jie"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `code.depthResolve.need_label` | Label of a season need (rank, stem, persona, where it shows) | `SHOWN × 3` | 10 of 10 (4 forms) | live | code · components/reading/depthResolve.js · resolveBlueprint · needs[].label, STATE_WORD | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| `tpl_almanac · PUSH · mark` | Push line, a mark day | `MARK × 5` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · mark.birthday"] and its family | NEW_AXIS, SPECIAL_FAMILY, surface: push |
+| `tpl_type · needs` | Needs clause of the type line | `NEED_STATE × 7` | 7 of 7 | live | station · TEMPLATED/tpl_type.json · candidates.needs | SPECIAL_FAMILY |
+| `tpl_codex_tests · reason` | Strength score reason | `STRENGTH_TEST_OUTCOME × 4` | 4 of 4 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.reason | SPECIAL_FAMILY |
+| `tpl_codex_tests · season` | Season test line (得令) | `TEST_RESULT × 3` | 3 of 3 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.season | SPECIAL_FAMILY |
+| `tpl_codex_tests · root` | Root test line (得地) | `TEST_RESULT × 3 (2 to write)` | 2 of 2 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.root | SPECIAL_FAMILY |
+| `tpl_codex_tests · allies` | Allies test line (得势) | `TEST_RESULT × 3 (2 to write)` | 2 of 2 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.allies | SPECIAL_FAMILY |
+| `tpl_depth · TEMPLATED · structure_rule` | Why this structure (the rule that named it) | `STRUCTURE_RULE × 9` | 9 of 9 | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · structure_rule.jie"] and its family | SPECIAL_FAMILY |
+| `code.depthResolve.need_label` | Label of a season need (rank, stem, persona, where it shows) | `SHOWN × 3` | 10 of 10 (4 forms) | live | code · components/reading/depthResolve.js · resolveBlueprint · needs[].label, STATE_WORD | SPECIAL_FAMILY, NOT_IN_STATION |
+| `tpl_almanac · PUSH · mark` | Push line, a mark day | `MARK × 5` | 5 of 5 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · mark.birthday"] and its family | SPECIAL_FAMILY, surface: push |
 | `code.dayMetrics.facts` | The facts behind a day measure (Advisor) | `DAY_MEASURE × 5` | 142 of 142 | live | code · engine/dayMetrics.js · dayMetrics · bars[].facts | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION |
 | `code.compatMetrics.facts` | The facts behind a pair measure | `PAIR_MEASURE × 7` | 53 of 53 | live | code · engine/compatMetrics.js · compatMetrics · bars[].facts | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION |
-| `tpl_year · lived.lunar` | Lunar year line, lived form | `LUNAR_SIDE × 2` | 2 of 2 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.lunar.after"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_year · lunar` | Lunar year line (立春 and the Lunar New Year) | `LUNAR_SIDE × 2` | 2 of 2 | live | station · TEMPLATED/tpl_year.json · candidates.units["lunar.after"] and its family | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_year · lived.lunar` | Lunar year line, lived form | `LUNAR_SIDE × 2` | 2 of 2 | live | station · TEMPLATED/tpl_year.json · candidates.units["lived.lunar.after"] and its family | SPECIAL_FAMILY |
+| `tpl_year · lunar` | Lunar year line (立春 and the Lunar New Year) | `LUNAR_SIDE × 2` | 2 of 2 | live | station · TEMPLATED/tpl_year.json · candidates.units["lunar.after"] and its family | SPECIAL_FAMILY |
 | `tpl_almanac · PUSH · return` | Push line, your day returns | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · return"] and its family | AXIS_CHANGED, surface: push |
 | `tpl_almanac · PUSH · turned` | Push line, your day turns over | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · turned"] and its family | AXIS_CHANGED, surface: push |
 | `tpl_codex_tests · score` | codex tests: score | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.score | AXIS_CHANGED |
@@ -1517,7 +1436,7 @@ A sentence written once, whose slots fill from other variables.
 | `code.almanacResolve.ahead` | What lies ahead in the decade box (a new year, a gate that opens, a new decade) | `TEMPLATED × 1` | 3 of 3 (3 forms) | live | code · components/dashboard/almanac/almanacResolve.js · resolveAlmanac: ahead | AXIS_CHANGED, NOT_IN_STATION |
 | `code.AlmanacYearB2.lock_whole_year` | Lock line with the year name (the whole year opens with Advisor) | `TEMPLATED × 1` | 1 of 1 | live | code · components/dashboard/almanac/AlmanacYearB2.jsx · line 140 | AXIS_CHANGED, NOT_IN_STATION |
 | `code.ChartResonanceScreen.result_templates` | Result page patterns of the hour finder (the runner chip, the add button) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | code · components/dashboard/ChartResonanceScreen.jsx · line 161 and 165 | AXIS_CHANGED, NOT_IN_STATION |
-| `code.CodexScreen.ref` | Codex entry: the line "In your chart" | `CODEX_ENTRY × 8 (7 to write)` | 7 of 7 | live | code · components/dashboard/CodexScreen.jsx · ENTRIES[].ref | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| `code.CodexScreen.ref` | Codex entry: the line "In your chart" | `CODEX_ENTRY × 8 (7 to write)` | 7 of 7 | live | code · components/dashboard/CodexScreen.jsx · ENTRIES[].ref | SPECIAL_FAMILY, NOT_IN_STATION |
 
 ### Teaser text · `text.teaser` · 3 variables
 
@@ -1527,7 +1446,7 @@ Written text on a tile, a sheet or a catalogue that draws the reader in.
 |---|---|---|---|---|---|---|
 | `ELEMENT_PAIR.cta_verdict` | Energy tile teaser | `ELEMENT·PAIR × 25` | 25 of 25 | live | station · ELEMENT_PAIR/\*.json · candidates.cta_verdict |   |
 | `tpl_year · tease` | Year teaser for the next tier | `JIAZI × 60` | 4 of 120 (2 forms by TIER) | partial | station · TEMPLATED/tpl_year.json · candidates.units["tease.advisor.丁未"] and its family | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_compat · teaser` | Pair teaser | `PAIR_RELATION × 5` | 5 of 5 | live | station · TEMPLATED/tpl_compat.json · candidates.teaser | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_compat · teaser` | Pair teaser | `PAIR_RELATION × 5` | 5 of 5 | live | station · TEMPLATED/tpl_compat.json · candidates.teaser | SPECIAL_FAMILY |
 
 ### Icons · `icon` · 10 variables
 
@@ -1537,12 +1456,12 @@ A line or brush icon picked by an axis.
 |---|---|---|---|---|---|---|
 | `icon.el` | Element mark | `ELEMENT × 5` | 5 of 5 | live | icon · components/journey/journeyDefs.js · el-earth, el-fire, el-metal, el-water, el-wood |   |
 | `icon.inline-el` | First run element sign (drawn inline) | `ELEMENT × 5` | 5 of 5 | live | icon · drawn inside a component · inline:1c030e, inline:3795b0, inline:6aee29, inline:939fb3, inline:b06062 |   |
-| `icon.inline-yy` | Taichi mark (drawn inline) | `POLARITY × 2` | 2 of 2 | live | icon · drawn inside a component · inline:86dd09, inline:cb04f9 | NEW_AXIS |
+| `icon.inline-yy` | Taichi mark (drawn inline) | `POLARITY × 2` | 2 of 2 | live | icon · drawn inside a component · inline:86dd09, inline:cb04f9 |   |
 | `icon.fn` | Function mark | `FAMILY × 5` | 5 of 5 | live | icon · icons/readingIcons.js · fn-action, fn-body, fn-expression, fn-mind, fn-order | AXIS_CHANGED |
 | `icon.ic-condition` | Condition mark | `CONDITION × 3` | 3 of 3 | live | icon · icons/readingIcons.js · ic-balanced, ic-charged, ic-receptive | AXIS_CHANGED |
-| `icon.ar` | Grow and release arrow | `DIRECTION × 2` | 2 of 2 | live | icon · icons/readingIcons.js · ar-down, ar-up | NEW_AXIS |
-| `icon.dom` | Part-of-life mark | `DOMAIN × 8` | 8 of 8 | live | icon · icons/readingIcons.js · dom-career, dom-family, dom-growth, dom-health, dom-love, dom-mind, dom-social, dom-wealth | NEW_AXIS, AXIS_CHANGED |
-| `icon.sign` | Day sign | `DAY_SIGN × 8` | 8 of 8 | live | icon · icons/readingIcons.js · sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void | NEW_AXIS, SPECIAL_FAMILY |
+| `icon.ar` | Grow and release arrow | `DIRECTION × 2` | 2 of 2 | live | icon · icons/readingIcons.js · ar-down, ar-up |   |
+| `icon.dom` | Part-of-life mark | `DOMAIN × 8` | 8 of 8 | live | icon · icons/readingIcons.js · dom-career, dom-family, dom-growth, dom-health, dom-love, dom-mind, dom-social, dom-wealth | AXIS_CHANGED |
+| `icon.sign` | Day sign | `DAY_SIGN × 8` | 8 of 8 | live | icon · icons/readingIcons.js · sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void | SPECIAL_FAMILY |
 | `icon.dm-measure` | Day measure mark | `DAY_MEASURE × 5` | 5 of 5 | live | icon · icons/readingIcons.js · dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina | NEW_AXIS, SPECIAL_FAMILY |
 | `icon.cm` | Pair measure mark | `PAIR_MEASURE × 7` | 7 of 7 | live | icon · icons/readingIcons.js · cm-chemistry, cm-comfort, cm-gives, cm-growth, cm-lasting, cm-leads, cm-trust | NEW_AXIS, SPECIAL_FAMILY |
 
@@ -1558,13 +1477,13 @@ A painting or painted sign picked by an axis.
 | `image.dm_stage` | Day Master stage | `STEM × 10` | 10 of 10 | live | asset · /concept-arts/stems/dm/{py}-stage.png · dmStage(stem) · journey/inkArt.jsx |   |
 | `image.stem_seal` | Stem seal | `STEM × 10` | 10 of 10 | live | asset · /concept-arts/stems/{py}.png · stemSealSrc(stem) · shared/StemSeal.jsx |   |
 | `image.stem_medallion` | Day Master medallion | `STEM × 10` | 10 of 10 | live | asset · /concept-arts/stems/proc/{py}-{el}.png · plate of the stem · styles/backgrounds.js |   |
-| `image.life_chapter` | Life chapter painting | `GATE × 4` | 4 of 4 | live | asset · /concept-arts/sections/chapter_{gate}.png · sectionArt('chapter') | NEW_AXIS |
-| `image.domain` | Part-of-life painting | `DOMAIN × 8` | 8 of 8 | live | asset · /concept-arts/sections/dom_{domain}.png · sectionArt('dom') | NEW_AXIS, AXIS_CHANGED |
-| `image.star_family` | Star family painting | `STAR_FAMILY × 8` | 8 of 8 | live | asset · /concept-arts/sections/star_{family}.png · sectionArt('star', STAR_FAMILY[id]) | NEW_AXIS, SPECIAL_FAMILY |
-| `image.scroll_strip` | Scroll strip (a Day Master with an energy) | `STEM·ELEMENT × 50` | 50 of 50 | live | asset · /concept-arts/pairs/strip_{py}_{el}.png · stripArt(stem, el) · journey/inkArt.jsx | NEW_AXIS |
-| `image.energy_hero` | Energy hero painting | `ELEMENT·POLARITY × 10` | 10 of 10 | live | asset · /concept-arts/energy/hero_{el}_{yang\|yin}.png · energyHero(el, stem) · journey/inkArt.jsx, periodArt.js | NEW_AXIS |
+| `image.life_chapter` | Life chapter painting | `GATE × 4` | 4 of 4 | live | asset · /concept-arts/sections/chapter_{gate}.png · sectionArt('chapter') |   |
+| `image.domain` | Part-of-life painting | `DOMAIN × 8` | 8 of 8 | live | asset · /concept-arts/sections/dom_{domain}.png · sectionArt('dom') | AXIS_CHANGED |
+| `image.star_family` | Star family painting | `STAR_FAMILY × 8` | 8 of 8 | live | asset · /concept-arts/sections/star_{family}.png · sectionArt('star', STAR_FAMILY[id]) | SPECIAL_FAMILY |
+| `image.scroll_strip` | Scroll strip (a Day Master with an energy) | `STEM·ELEMENT × 50` | 50 of 50 | live | asset · /concept-arts/pairs/strip_{py}_{el}.png · stripArt(stem, el) · journey/inkArt.jsx |   |
+| `image.energy_hero` | Energy hero painting | `ELEMENT·POLARITY × 10` | 10 of 10 | live | asset · /concept-arts/energy/hero_{el}_{yang\|yin}.png · energyHero(el, stem) · journey/inkArt.jsx, periodArt.js |   |
 | `image.year_sign` | Year sign painting | `JIAZI × 60` | 1 of 60 | partial | asset · /concept-arts/sections/yearsign_{el}_{animal}.png · sectionArt('yearsign') | NEW_AXIS, SPECIAL_FAMILY |
-| `image.compat` | Pair painting of the compatibility reading | `COMPAT_ART × 11` | 11 of 11 | live | asset · /concept-arts/sections/compat_{a}_{b}.png · compatArt(a, b) · journey/inkArt.jsx | NEW_AXIS, SPECIAL_FAMILY |
+| `image.compat` | Pair painting of the compatibility reading | `COMPAT_ART × 11` | 11 of 11 | live | asset · /concept-arts/sections/compat_{a}_{b}.png · compatArt(a, b) · journey/inkArt.jsx | SPECIAL_FAMILY |
 
 ### Metrics · `metric` · 26 variables
 
@@ -1577,27 +1496,27 @@ A value the engine works out at reading time and draws as a mark. The rule stays
 | `metric.role.pole` | Role of an energy (grow, release, keep) | `ELEMENT × 5` | POLE × 3 | live | engine · engine/energyRoles.js · classifyEnergyRoles |   |
 | `metric.relation.family` | Relation mark: how an energy stands to the Day Master (own, feeds you, shapes you, you feed, you shape) | `ELEMENT × 5` | FAMILY × 5 | live | code · components/journey/journeyData.js · buildElementScreen · edge (lines 603 to 607) |   |
 | `metric.period_mix.adds` | What a period adds to the five energies (a plus on each element its sign carries) | `ELEMENT × 5` | a plus or none for each element (2 values) | live | engine · engine/almanac/index.js · energyMix |   |
-| `metric.period_landing.gates` | Where a period lands on the four gates (a line and a sign to each gate it touches) | `GATE × 4` | EVENT_KIND × 6 | live | engine · engine/almanac/index.js · readPeriod · bonds | NEW_AXIS |
-| `metric.parts_of_life.level` | The eight parts of life of a period | `DOMAIN × 8` | level 0 to 3 with a direction: open, tested, mixed, quiet (10 values) | live | engine · engine/almanac/index.js · readPeriod | NEW_AXIS, AXIS_CHANGED |
-| `metric.chapter_board.weight` | Where a chapter lands: the weight of each part of life | `DOMAIN × 8` | 0 to 4 beads (5 values) | live | code · components/reading/chaptersResolve.js · readEnergy · weights | NEW_AXIS, AXIS_CHANGED |
-| `metric.year_hexagram.reader` | The reader's own sign of the year: a hexagram with one line marked | `HEXAGRAM × 64` | HEXAGRAM_LINE × 6 | live | engine · engine/almanac/heluo.js · yearHexagram | NEW_AXIS, SPECIAL_FAMILY |
+| `metric.period_landing.gates` | Where a period lands on the four gates (a line and a sign to each gate it touches) | `GATE × 4` | EVENT_KIND × 6 | live | engine · engine/almanac/index.js · readPeriod · bonds |   |
+| `metric.parts_of_life.level` | The eight parts of life of a period | `DOMAIN × 8` | level 0 to 3 with a direction: open, tested, mixed, quiet (10 values) | live | engine · engine/almanac/index.js · readPeriod | AXIS_CHANGED |
+| `metric.chapter_board.weight` | Where a chapter lands: the weight of each part of life | `DOMAIN × 8` | 0 to 4 beads (5 values) | live | code · components/reading/chaptersResolve.js · readEnergy · weights | AXIS_CHANGED |
+| `metric.year_hexagram.reader` | The reader's own sign of the year: a hexagram with one line marked | `HEXAGRAM × 64` | HEXAGRAM_LINE × 6 | live | engine · engine/almanac/heluo.js · yearHexagram | SPECIAL_FAMILY |
 | `metric.function_measure.level` | Function measure: the level mark of a trait and the thread mark of a style | `FUNCTION_MEASURE × 15` | LEVEL × 5 (the ten trait measures). THREAD_STAND × 5 (the five style threads) | live | engine · engine/functionMetrics.js · functionMetrics |   |
 | `metric.day_measure.level` | Day measure: the level mark and the thread mark | `DAY_MEASURE × 5` | LEVEL × 5 (Drive, Mood, Stamina, Intimacy). THREAD_STAND × 5 (Instinct against Intellect) | live | engine · engine/dayMetrics.js · dayMetrics | NEW_AXIS, SPECIAL_FAMILY |
 | `metric.pair_measure.level` | Pair measure: the level mark and the thread mark | `PAIR_MEASURE × 7` | LEVEL × 5 (Chemistry, Comfort, Trust, Growth, Lasting). THREAD_STAND × 5 (Who gives, Who leads) | live | engine · engine/compatMetrics.js · compatMetrics | NEW_AXIS, SPECIAL_FAMILY |
 | `metric.domain_measure.level` | Domain measure: weight, this year, how it comes | `DOMAIN_MEASURE × 3` | LEVEL × 5 (Weight). LEVEL × 4 (This year: level 0 to 3, with a direction (open, tested, mixed, quiet)). THREAD_STAND × 5 (How it comes, or not shown) | live | code · components/journey/JourneyStage.jsx · domMeasure | NEW_AXIS, SPECIAL_FAMILY |
 | `metric.year_hexagram.world` | The world's sign of the year: a hexagram | `WORLD_YEAR × 9` | HEXAGRAM × 64 | live | code · engine/almanac/yearReactions.js · WORLD (line 94) | NEW_AXIS, SPECIAL_FAMILY |
-| `metric.loudness.level` | Loudness of a period | `PERIOD × 3` | 1 to 5 for a day, 1 to 4 for a month or a year (5 values) | live | engine · engine/almanac/index.js · readPeriod | NEW_AXIS, SPECIAL_FAMILY |
-| `metric.period_keywords.words` | The keywords of a day, a month, a year | `PERIOD × 3` | two or three words from the ten trait names and five function names | live | engine · engine/functionMetrics.js · periodKeywords | NEW_AXIS, SPECIAL_FAMILY |
-| `metric.lift.step` | The lift of a span of time | `TIME_SPAN × 5` | LIFT × 5 | live | engine · engine/almanac/index.js · liftOf | NEW_AXIS, SPECIAL_FAMILY |
-| `metric.condition.band` | The condition of the chart | `CHART × 1` | CONDITION × 3 | live | engine · engine/energyRoles.js · resolveBand | NEW_AXIS |
-| `metric.dm_strength.score` | The Day Master's strength score | `CHART × 1` | 0 to 7 (8 values) | live | engine · engine/calculator.js · computeDMStrength | NEW_AXIS |
-| `metric.star_count.number` | The count of stars in the chart | `CHART × 1` | 0 to 14 of 19 | live | engine · engine/depth/stars.js · starsOf | NEW_AXIS |
-| `metric.decade_strip.position` | The decade strip (the decades, and the year of the decade) | `CHART × 1` | 7 to 9 decades, year 1 to 10 of the decade | live | code · components/reading/chaptersResolve.js · resolveEnergyChapters | NEW_AXIS |
-| `metric.blueprint_figures.marks` | The Blueprint's figures (gates and bonds, share, season asks, seek and ease) | `CHART × 1` | 1 or 2 top elements, 1 to 5 season asks, the bonds between gates | live | code · components/reading/depthResolve.js · resolveBlueprint | NEW_AXIS |
-| `metric.intake_spend.percent` | What adds to you and what spends you: two percents of the chart | `CHART × 1` | two whole percents that sum to 100 | live | code · components/journey/RunSequence.jsx · RunSequence · takes, spends | NEW_AXIS |
-| `metric.season_month.state` | Whether a month brings what the birth season asks for (met, a trace, none) | `CHART × 1` | met, trace or none for each stem the season asks for first (3 values) | live | code · components/dashboard/almanac/almanacResolve.js · seasonSlots | NEW_AXIS |
-| `metric.pair_ring.number` | The pair's number in the ring | `PAIR × 1` | 50 to 90 in steps of 2 (21 values) | live | engine · engine/compatMetrics.js · ringNumber | NEW_AXIS, SPECIAL_FAMILY |
-| `metric.pair_relation.tie` | The tie between two Day Masters, drawn as a mark (one sign bleeds into the other, cuts a crescent from it, or the two stand side by side) | `PAIR × 1` | PAIR_RELATION × 5 | live | engine · engine/compatibility.js · computeCompatibility · relation | NEW_AXIS, SPECIAL_FAMILY |
+| `metric.loudness.level` | Loudness of a period | `PERIOD × 3` | 1 to 5 for a day, 1 to 4 for a month or a year (5 values) | live | engine · engine/almanac/index.js · readPeriod | SPECIAL_FAMILY |
+| `metric.period_keywords.words` | The keywords of a day, a month, a year | `PERIOD × 3` | two or three words from the ten trait names and five function names | live | engine · engine/functionMetrics.js · periodKeywords | SPECIAL_FAMILY |
+| `metric.lift.step` | The lift of a span of time | `TIME_SPAN × 5` | LIFT × 5 | live | engine · engine/almanac/index.js · liftOf | SPECIAL_FAMILY |
+| `metric.condition.band` | The condition of the chart | `CHART × 1` | CONDITION × 3 | live | engine · engine/energyRoles.js · resolveBand |   |
+| `metric.dm_strength.score` | The Day Master's strength score | `CHART × 1` | 0 to 7 (8 values) | live | engine · engine/calculator.js · computeDMStrength |   |
+| `metric.star_count.number` | The count of stars in the chart | `CHART × 1` | 0 to 14 of 19 | live | engine · engine/depth/stars.js · starsOf |   |
+| `metric.decade_strip.position` | The decade strip (the decades, and the year of the decade) | `CHART × 1` | 7 to 9 decades, year 1 to 10 of the decade | live | code · components/reading/chaptersResolve.js · resolveEnergyChapters |   |
+| `metric.blueprint_figures.marks` | The Blueprint's figures (gates and bonds, share, season asks, seek and ease) | `CHART × 1` | 1 or 2 top elements, 1 to 5 season asks, the bonds between gates | live | code · components/reading/depthResolve.js · resolveBlueprint |   |
+| `metric.intake_spend.percent` | What adds to you and what spends you: two percents of the chart | `CHART × 1` | two whole percents that sum to 100 | live | code · components/journey/RunSequence.jsx · RunSequence · takes, spends |   |
+| `metric.season_month.state` | Whether a month brings what the birth season asks for (met, a trace, none) | `CHART × 1` | met, trace or none for each stem the season asks for first (3 values) | live | code · components/dashboard/almanac/almanacResolve.js · seasonSlots |   |
+| `metric.pair_ring.number` | The pair's number in the ring | `PAIR × 1` | 50 to 90 in steps of 2 (21 values) | live | engine · engine/compatMetrics.js · ringNumber | SPECIAL_FAMILY |
+| `metric.pair_relation.tie` | The tie between two Day Masters, drawn as a mark (one sign bleeds into the other, cuts a crescent from it, or the two stand side by side) | `PAIR × 1` | PAIR_RELATION × 5 | live | engine · engine/compatibility.js · computeCompatibility · relation | SPECIAL_FAMILY |
 
 ### Derived facts · `derived` · 17 variables
 
@@ -1607,7 +1526,7 @@ A fact worked out from the chart and never written: a date, a name of a pillar, 
 |---|---|---|---|---|---|
 | `derived.element_colour` | The colour of an element, used as a wash or a tick colour | `ELEMENT × 5` | live | code · components/dashboard/UpgradeModal.jsx · FLOOD_COLOR, and pigments in styles/tokens |   |
 | `derived.dm_name` | The Day Master's stem, as its character or as polarity and element (庚, Yang Metal) | `STEM × 10` | live | code · components/journey/journeyData.js · buildJourneyModel · stem, stemLit |   |
-| `derived.season_cell` | Name of the season cell (the lunar month and the Day Master stem, as the classic names it) | `STEM·MONTH × 120` | live | engine · engine/depth/season.js · seasonOf · monthName | NEW_AXIS |
+| `derived.season_cell` | Name of the season cell (the lunar month and the Day Master stem, as the classic names it) | `STEM·MONTH × 120` | live | engine · engine/depth/season.js · seasonOf · monthName |   |
 | `derived.pillar_sign` | The sign of a pillar, of the chart or of a date (its stem and branch) | `JIAZI × 60` | live | engine · engine/almanac/index.js · periodOf | NEW_AXIS, SPECIAL_FAMILY |
 | `derived.year_name` | Name of a year by its sign (The Fire Horse year, Fire Horse) | `JIAZI × 60` | live | engine · engine/almanac/yearSign.js · yearSign().element and .animal | NEW_AXIS, SPECIAL_FAMILY |
 | `derived.birth_chart` | The birth chart (four pillars, their gods and hidden stems) | `no axis` | live | engine · engine/calculator.js · calculateBaziChart |   |
@@ -1634,10 +1553,10 @@ Written, and unable to show today: the only reader of each is a fallback that ca
 | `code.depthResolve.GLOSS` | `text.vocab` | Short gloss of a god, printed inside reading lines | `GOD × 10` | 10 of 10 | the units of tpl_depth and tpl_domains: each use sits in the draft line of a unit that is written (depthResolve.js:232, 280, 298, 299, 387) | NOT_IN_STATION |
 | `code.journeyData.REL_HEAD_FALLBACK` | `text.template` | Headline pattern of an energy, used where a pair has no headline | `FAMILY × 5` | 5 of 5 | ELEMENT_PAIR.head and ELEMENT_PAIR.head_yin: all 25 pairs have both | AXIS_CHANGED, NOT_IN_STATION |
 | `CONDITION.run_line` | `text.template` | Run line (how you are running) | `CONDITION × 3` | 3 of 3 | the ladder reading: its only reader is FirstReading (components/journey/MergedViews.jsx:510), which JourneyStage.jsx:776 to 788 draws only when the type is not built, and journeyData.js:1030 builds the type for every chart | AXIS_CHANGED |
-| `code.depthResolve.STAR_GLOSS` | `text.vocab` | Short gloss of a star, used in draft lines | `STAR × 19` | 19 of 19 | tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows | NEW_AXIS, NOT_IN_STATION |
-| `ELEMENT_GOD.adj_chips` | `text.vocab` | Three trait chips of a god | `ELEMENT·GOD·DIRECTION × 100` | 300 of 300 (3 forms) | ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step | NEW_AXIS |
+| `code.depthResolve.STAR_GLOSS` | `text.vocab` | Short gloss of a star, used in draft lines | `STAR × 19` | 19 of 19 | tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows | NOT_IN_STATION |
+| `ELEMENT_GOD.adj_chips` | `text.vocab` | Three trait chips of a god | `ELEMENT·GOD·DIRECTION × 100` | 300 of 300 (3 forms) | ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step |   |
 | `tpl_almanac · ENERGY · year` | `text.reading` | Year energy line (Almanac copy) | `FAMILY·ENERGY_STATE × 17` | 17 of 17 | tpl_chapters · ENERGY · year: almanacResolve.js energyLine reads the Life Chapters unit of the same key first, and it is always written | NEW_AXIS, SPECIAL_FAMILY |
-| `tpl_depth · TEMPLATED · year_bond` | `text.reading` | Year landing line (Blueprint copy) | `EVENT_KIND·GATE × 24` | 6 of 6 | tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24 | NEW_AXIS, SPECIAL_FAMILY |
+| `tpl_depth · TEMPLATED · year_bond` | `text.reading` | Year landing line (Blueprint copy) | `EVENT_KIND·GATE × 24` | 6 of 6 | tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24 | SPECIAL_FAMILY |
 
 ### Met outside a page · 10 variables
 
@@ -1729,7 +1648,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
 
 135 pages and 1,045 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1878,7 +1797,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
 
 272 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 

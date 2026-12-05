@@ -22,17 +22,17 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Picked by | the polarity of the Day Master: the whole taichi, or the reader’s side marked |
 | Lives today | icons: drawn inside a component, inline:86dd09, inline:cb04f9 |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: POLARITY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `revelation.naming`: Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 (icon, from free, singleton, NEW_AXIS)
-- `reading.daymaster.edge`: Taichi mark inside the line - icon.inline-yy - POLARITY × 2 (icon, from free, NEW_AXIS)
-- `reading.daymaster.head`: Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 (icon, from free, singleton, NEW_AXIS)
-- `reading.daymaster.sign`: Taichi mark inside the overview - icon.inline-yy - POLARITY × 2 (icon, from free, NEW_AXIS)
-- `reading.share`: Card: taichi mark - icon.inline-yy - POLARITY × 2 (icon, from free, singleton, NEW_AXIS)
+- `revelation.naming`: Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 (icon, from free, singleton)
+- `reading.daymaster.edge`: Taichi mark inside the line - icon.inline-yy - POLARITY × 2 (icon, from free)
+- `reading.daymaster.head`: Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 (icon, from free, singleton)
+- `reading.daymaster.sign`: Taichi mark inside the overview - icon.inline-yy - POLARITY × 2 (icon, from free)
+- `reading.share`: Card: taichi mark - icon.inline-yy - POLARITY × 2 (icon, from free, singleton)
 
 ## Members of POLARITY × 2
 

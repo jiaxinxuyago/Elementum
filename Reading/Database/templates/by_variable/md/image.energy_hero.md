@@ -22,19 +22,19 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Fallback | library tile |
 | Lives today | picture files: `public/concept-arts/energy/hero_{el}_{yang\|yin}.png` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: ELEMENT_POLARITY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.hub`: Day tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free, NEW_AXIS)
-- `almanac.hub`: Month tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free, NEW_AXIS)
-- `almanac.month.sits.open`: Painting of the month - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free, NEW_AXIS)
-- `compat.add.current`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free, NEW_AXIS)
-- `compat.add.gender`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free, NEW_AXIS)
-- `compat.add.hour`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free, NEW_AXIS)
-- `compat.add.hourwindow`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free, NEW_AXIS)
+- `almanac.hub`: Day tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free)
+- `almanac.hub`: Month tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free)
+- `almanac.month.sits.open`: Painting of the month - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free)
+- `compat.add.current`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free)
+- `compat.add.gender`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free)
+- `compat.add.hour`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free)
+- `compat.add.hourwindow`: Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 (image, from free)
 
 ## Members of ELEMENT·POLARITY × 10
 

@@ -60,7 +60,7 @@ The files of this folder also hold the content of 2 other classes. Each is an ax
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
 | `POSITION` | The seven seats | 7 | EXISTS, held in POSITION | 1 |
-| `GOD_POSITION_DOMAIN` | Seat by the part of life it rules | 160 | NEW, to home, held in POSITION | 1 |
+| `GOD_POSITION_DOMAIN` | Seat by the part of life it rules | 160 | NAMED in REA_01, held in POSITION | 1 |
 
 ### AXIS · POSITION × 7: The seven seats
 
@@ -117,9 +117,9 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `ore.POSITION.retired_2026-12-04_beta1_rescore.in_candidates` | variable | retired_ore | 222 | POSITION/*.json · __ore.retired_2026-12-04_beta1_rescore | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 222 of them in POSITION. The set holds each line as it read before the batch (commit 1832055). | the live field POSITION.reading. the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.turn_friction. the live field POSITION.health_line. the live field POSITION.teaser. the live field POSITION.relations. the live field POSITION.turn_catalyst. the live field POSITION.shadow_line |
 | `ore.POSITION.retired_2026-12-04_beta1_final.in_candidates` | variable | retired_ore | 206 | POSITION/*.json · __ore.retired_2026-12-04_beta1_final | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 206 of them in POSITION. The set holds each line as it read before the pass (commit c961787). | the live field POSITION.teaser. the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.reading. the live field POSITION.relations. the live field POSITION.health_line. the live field POSITION.turn_catalyst. the live field POSITION.turn_friction. the live field POSITION.shadow_line |
 
-### NEW AXIS, WRITTEN, NEEDS A HOME · GOD·POSITION·DOMAIN × 160: Seat by the part of life it rules
+### AXIS NAMED IN REA_01 · GOD·POSITION·DOMAIN × 160: Seat by the part of life it rules
 
-**New axis, held inside the folder `POSITION`.** The class had no name of its own. Its one variable sits in the files of this folder. It gets no second folder: one class keeps one home.
+**Named in REA_01, held inside the folder `POSITION`.** The owner named the class in REA_01 on 2026-12-05, in the table under the taxonomy, and its content stays where it is. Its one variable sits in the files of this folder. It gets no second folder: one class keeps one home.
 
 |   |   |
 |---|---|
@@ -133,10 +133,10 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | Basis | A god in a seat speaks to two or three parts of life: those the god rules that the seat can carry. |
 | Proof of the count | src/content/positions.js · POSITION_READINGS:57 |
 | Station folder | `by_axis/json/POSITION/` |
+| Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/POSITION/` |
 | Status | live |
-| New axis tier | to_home: NEW, to home |
-| Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 #### Variables homed here (1)
 

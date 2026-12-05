@@ -21,17 +21,17 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["TEMPLATED tpl_almanac · land.day.bind.day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: EVENT_KIND_GATE: Computed from a period against the chart. |
+| Flags | `SPECIAL_FAMILY`: EVENT_KIND_GATE: Computed from a period against the chart. |
 | Notes | Units 44, not 48: a repeat never leads a month, so 4 of the 48 landing lines do not exist. The lines for a Void day and a quiet period are variables of their own (ruling 44). |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.teaser, from free, NEW_AXIS, SPECIAL_FAMILY). When: a landing leads the period
-- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: a landing leads the period
-- `almanac.month`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.teaser, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: a landing leads the period
-- `almanac.month.sits.open`: Month reading: what leads the month - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: a landing leads the period
+- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.teaser, from free, SPECIAL_FAMILY). When: a landing leads the period
+- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from free, SPECIAL_FAMILY). When: a landing leads the period
+- `almanac.month`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.teaser, from seeker, SPECIAL_FAMILY). When: a landing leads the period
+- `almanac.month.sits.open`: Month reading: what leads the month - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from seeker, SPECIAL_FAMILY). When: a landing leads the period
 
 ## Members of EVENT_KIND·GATE × 24
 

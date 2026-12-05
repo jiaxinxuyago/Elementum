@@ -21,13 +21,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["title.land.day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.measures.domain`: Section heading - tpl_year · title.land - GATE × 4 (text.vocab, from seeker, NEW_AXIS). When: a landing on a gate
+- `almanac.year.measures.domain`: Section heading - tpl_year · title.land - GATE × 4 (text.vocab, from seeker). When: a landing on a gate
 
 ## Members of GATE × 4
 

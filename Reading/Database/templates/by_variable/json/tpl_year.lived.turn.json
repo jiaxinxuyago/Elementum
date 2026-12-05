@@ -21,11 +21,9 @@
       "key": "candidates.units[\"lived.turn.clash.even\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "TURN_KIND_POLE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "TURN_KIND_POLE: Computed for a year."
     },
     "notes": "",
@@ -43,7 +41,6 @@
       "from": "seeker",
       "when": "for the year before, read in the past tense (Seeker and Advisor)",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

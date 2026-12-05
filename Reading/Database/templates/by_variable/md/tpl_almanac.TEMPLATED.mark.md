@@ -22,15 +22,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["TEMPLATED tpl_almanac · mark.birthday"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: MARK: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: MARK: A calendar event of one reader. |
+| Flags | `SPECIAL_FAMILY`: MARK: A calendar event of one reader. |
 | Notes | Units 4, not 5: a new decade falls on the birthday and the birthday mark leads, so mark.decade is written and never met. To write: 4 of 5. Left out: decade. A new decade falls on the birthday and the birthday mark leads. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: a calendar mark leads: a new month, a new year, the birthday, a new gate
-- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: a calendar mark leads: a new month, a new year, the birthday, a new gate
+- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) (text.reading, from free, SPECIAL_FAMILY). When: a calendar mark leads: a new month, a new year, the birthday, a new gate
+- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) (text.reading, from free, SPECIAL_FAMILY). When: a calendar mark leads: a new month, a new year, the birthday, a new gate
 
 ## Members of MARK × 5
 

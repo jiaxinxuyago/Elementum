@@ -1,16 +1,16 @@
 {
   "note": "Written by Elementum_App/tools/build-data-var-map.mjs. Never hand-edit. The hash is of the four source files of this folder. The workbook carries its own hash in the hidden sheet _meta.",
   "notes": {
-    "NEW_AXIS": "NEW_AXIS means new as of the map of 2026-12-04: on that day the axis had no folder of its own in the station and no name in the taxonomy of REA_01. The flag is set by hand in axes.json and no tool takes it off or tests it against the disk. The axis cards the tool writes into the station and the list at the end of REA_01 name every new axis, and neither is its home. An axis stops being new when its home is created and the flag and new_axis_tier are taken off in axes.json by hand, with the flag on its variables and fields.",
+    "NEW_AXIS": "NEW_AXIS means new as of the map of 2026-12-04: on that day the axis had no folder of its own in the station and no name in the taxonomy of REA_01. The flag is set by hand in axes.json and no tool takes it off or tests it against the disk. The axis cards the tool writes into the station and the list at the end of REA_01 name every new axis, and neither is its home. An axis stops being new when its home is created, or when the owner names it in REA_01 (it then carries named_in), and the flag and new_axis_tier are taken off in axes.json by hand, with the flag on its variables and fields.",
     "markdown_limit": "No generated Markdown file may pass 450 KB, so that github.com renders it. The tool fails when one does. The pages of the map are in the companion REA_03A for that reason.",
     "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
     "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
   },
-  "hash": "f33d932902e38c39623025e8a3582dbdf1330803e75fafa95564874dd206ba0a",
+  "hash": "1fcbc1e0fe14376a68226717def22ab8a4e3422bc601a54784a281e8665ffeea",
   "source": {
-    "axes.json": "abe24dcc934d161aaa5da67bf1362e03b4418711168fab5217c6548d3407b6b7",
-    "variables.json": "bf8c15d31cd289171d2718201ef320214e5f2c6ec3850bbfd41eabe380bb656b",
-    "pages.json": "acb2798fef3af7ec594f839bbf20027f0ffeb8f29fcac27d5ec3509038bb0e3f",
+    "axes.json": "d032f7b4895c93fb01573ede9bbb3a3bb1aff4661901f7ab80e33fb6c5ba28f5",
+    "variables.json": "928270ebba2980bd004d2e75b1a3050a03daef1cab89ee9c60aa7b78424edf81",
+    "pages.json": "7cab167f5a5ff2b639bfaad72f92afbe5b087ae7e6ee9d04e499f8debba51c2d",
     "obsolete.json": "1e27712bac98e53057a7cb96cbc9ec436a723f64da2b38b0338b07fcc4ec84e6"
   },
   "totals": {
@@ -23,7 +23,7 @@
     "obsolete": 272
   },
   "binary": {
-    "Reading/Database/REA_03_generation_schema.xlsx": "f9382b2bf70543c3781b8967d652a5587f9e086b241b83372982646b467e3482"
+    "Reading/Database/REA_03_generation_schema.xlsx": "fcc9c3e7f73d9ff553b7243a06538ed520a422d4d9e0c2f1fbba67c6869a2a6e"
   },
   "writers": {
     "docs": [
@@ -38,10 +38,10 @@
       "Elementum_App/src/components/dev/dataVarMap.generated.json"
     ],
     "station": {
-      "files": 908,
+      "files": 910,
       "folders": {
-        "Reading/Database/templates/by_axis/json": 471,
-        "Reading/Database/templates/by_axis/md": 112,
+        "Reading/Database/templates/by_axis/json": 472,
+        "Reading/Database/templates/by_axis/md": 113,
         "Reading/Database/templates/by_variable": 1,
         "Reading/Database/templates/by_variable/json": 162,
         "Reading/Database/templates/by_variable/md": 162

@@ -22,24 +22,24 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Fallback | the energy hero, plus ArtTodo on dev |
 | Lives today | picture files: `public/concept-arts/pairs/strip_{py}_{el}.png` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STEM_ELEMENT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | ASR-1 A: the scroll strip stands for all fifty, and the pair painting slot retires. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `revelation.story.energy`: Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `reading.daymaster.five`: Energy row: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `reading.dm.core`: Core energy: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `reading.energy`: Energy tile: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `reading.energy.fn.keywords`: Closing painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `reading.energy.fn.open`: Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `reading.energy.own.nature`: Nature card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `reading.sheet`: Card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `almanac.day.sits.open`: Painting strip: the Day Master meets the day's energy - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `almanac.year`: Energy tile: scroll strip - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
-- `almanac.year.energy.open`: Scroll strip - image.scroll_strip - STEM·ELEMENT × 50 (image, from free, NEW_AXIS)
+- `revelation.story.energy`: Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `reading.daymaster.five`: Energy row: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `reading.dm.core`: Core energy: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `reading.energy`: Energy tile: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `reading.energy.fn.keywords`: Closing painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `reading.energy.fn.open`: Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `reading.energy.own.nature`: Nature card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `reading.sheet`: Card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `almanac.day.sits.open`: Painting strip: the Day Master meets the day's energy - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `almanac.year`: Energy tile: scroll strip - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
+- `almanac.year.energy.open`: Scroll strip - image.scroll_strip - STEM·ELEMENT × 50 (image, from free)
 
 ## Members of STEM·ELEMENT × 50
 

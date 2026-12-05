@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_ladder.json`, key `nature_pair` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: ELEMENT_PAIR_OTHER: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.daymaster.five`: Energy row: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 (text.reading, from free, NEW_AXIS). When: an energy that is not the core, by the core element and this element
-- `reading.energy`: Energy tile: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 (text.teaser, from free, NEW_AXIS). When: an energy that is not the core, by the core element and this element
-- `reading.energy.own.nature`: Nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 (text.reading, from free, NEW_AXIS). When: an energy that is not the core, by the core element and this element
+- `reading.daymaster.five`: Energy row: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 (text.reading, from free). When: an energy that is not the core, by the core element and this element
+- `reading.energy`: Energy tile: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 (text.teaser, from free). When: an energy that is not the core, by the core element and this element
+- `reading.energy.own.nature`: Nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 (text.reading, from free). When: an energy that is not the core, by the core element and this element
 
 ## Members of ELEMENT_PAIR_OTHER × 20
 

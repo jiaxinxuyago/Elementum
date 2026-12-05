@@ -21,11 +21,9 @@
       "key": "candidates.notice"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "FAMILY_LEVEL_BAND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "FAMILY_LEVEL_BAND: One of its parts is a computed outcome (LEVEL_BAND)."
     },
     "notes": "",
@@ -43,7 +41,6 @@
       "type": "text.reading",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -54,7 +51,6 @@
       "type": "text.reading",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

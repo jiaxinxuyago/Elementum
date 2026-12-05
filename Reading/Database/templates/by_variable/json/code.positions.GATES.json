@@ -30,11 +30,9 @@
       ]
     },
     "flags": [
-      "NEW_AXIS",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
     },
     "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files.",
@@ -69,7 +67,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -81,7 +78,6 @@
       "from": "free",
       "when": "the age span of the chapter",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -92,7 +88,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -104,7 +99,6 @@
       "from": "free",
       "when": "the age span of the chapter",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -116,7 +110,6 @@
       "from": "free",
       "when": "the age span of the chapter",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -132,7 +125,6 @@
       ],
       "when": "the gate name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -143,7 +135,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -155,7 +146,6 @@
       "from": "free",
       "when": "the age span of the chapter",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -168,7 +158,6 @@
       "singleton": true,
       "when": "the chapter name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -180,7 +169,6 @@
       "from": "seeker",
       "when": "the age span of the chapter",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -192,7 +180,6 @@
       "from": "advisor",
       "when": "the age span of the chapter",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -204,7 +191,6 @@
       "from": "advisor",
       "when": "the gate name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -216,7 +202,6 @@
       "from": "seeker",
       "when": "two seats in one gate: the gate name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -228,7 +213,6 @@
       "from": "seeker",
       "when": "the chapter name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -240,7 +224,6 @@
       "from": "free",
       "when": "two seats in one gate: the gate name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -252,7 +235,6 @@
       "from": "free",
       "when": "the chapter name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -264,7 +246,6 @@
       "from": "free",
       "when": "the chapter names",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -276,7 +257,6 @@
       "from": "seeker",
       "when": "two seats in one gate: the gate name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -288,7 +268,6 @@
       "from": "seeker",
       "when": "the chapter name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -300,7 +279,6 @@
       "from": "free",
       "when": "the chapter name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -312,7 +290,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -325,7 +302,6 @@
       "singleton": true,
       "when": "Life Chapters: the chapter name",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -338,7 +314,6 @@
       "singleton": true,
       "when": "the gate and chapter names",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -353,7 +328,6 @@
       ],
       "when": "the gate and chapter names",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -365,7 +339,6 @@
       "from": "advisor",
       "when": "slots: the gate name and what the gate stands for",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -377,7 +350,6 @@
       "from": "advisor",
       "when": "slots: the gate name and what the gate stands for",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -388,7 +360,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -401,7 +372,6 @@
       "singleton": true,
       "when": "the gate name the code joins in",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     }

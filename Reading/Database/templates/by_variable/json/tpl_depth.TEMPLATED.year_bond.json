@@ -23,11 +23,9 @@
       "key": "candidates.units[\"TEMPLATED tpl_depth · year_bond.bind.day\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
     },
     "notes": "reader_exists_not_drawn: almanacResolve.js landing reads it only where Life Chapters has no line for the landing, and Life Chapters has all 24. main and young runs: 0 of 51,000 year pages drew it. Units 6: three kinds on two gates are written. Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24.",

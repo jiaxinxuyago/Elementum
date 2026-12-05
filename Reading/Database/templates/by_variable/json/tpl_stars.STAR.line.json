@@ -21,12 +21,8 @@
       "path": "TEMPLATED/tpl_stars.json",
       "key": "candidates.units[\"STAR guasu · line\"] and its family"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Units 37, not 38: 魁罡 has no arriving line. Key shapes: STAR×19 19, STAR×18.PART 18.",
     "pages": [
       "guidance.stars.guests"
@@ -40,9 +36,7 @@
       "shown": "Guest: one line - tpl_stars · STAR · line - STAR × 19",
       "type": "text.reading",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

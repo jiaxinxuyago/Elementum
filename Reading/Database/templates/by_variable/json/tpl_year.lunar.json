@@ -21,11 +21,9 @@
       "key": "candidates.units[\"lunar.after\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "LUNAR_SIDE: A calendar fact of the year."
     },
     "notes": "Both sides are met over 2024 to 2035. 2026 and 2027 read one side each.",
@@ -43,7 +41,6 @@
       "from": "free",
       "when": "for this year and the year after",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

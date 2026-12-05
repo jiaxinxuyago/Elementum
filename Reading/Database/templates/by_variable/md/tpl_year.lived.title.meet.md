@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["lived.title.meet.birth_same"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: MEET_KIND: Computed from the year's sign against the chart. |
+| Flags | `SPECIAL_FAMILY`: MEET_KIND: Computed from the year's sign against the chart. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.zodiac.open`: Contents: section titles under each part - tpl_year · lived.title.meet - MEET_KIND × 4 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: for the year before, read in the past tense (Seeker and Advisor)
-- `almanac.year.zodiac.meetings`: Meeting heading - tpl_year · lived.title.meet - MEET_KIND × 4 (text.vocab, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: for the year before, read in the past tense (Seeker and Advisor)
+- `almanac.year.zodiac.open`: Contents: section titles under each part - tpl_year · lived.title.meet - MEET_KIND × 4 (text.vocab, from free, SPECIAL_FAMILY). When: for the year before, read in the past tense (Seeker and Advisor)
+- `almanac.year.zodiac.meetings`: Meeting heading - tpl_year · lived.title.meet - MEET_KIND × 4 (text.vocab, from seeker, SPECIAL_FAMILY). When: for the year before, read in the past tense (Seeker and Advisor)
 
 ## Members of MEET_KIND × 4
 

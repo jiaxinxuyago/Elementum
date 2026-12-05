@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_type.json`, key `needs` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: NEED_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: NEED_STATE: A computed state (ruling 23). |
+| Flags | `SPECIAL_FAMILY`: NEED_STATE: A computed state (ruling 23). |
 | Notes | Slots: El. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.catalogue`: Type line - tpl_type · needs - NEED_STATE × 7 (text.template, from free, singleton, NEW_AXIS, SPECIAL_FAMILY). When: fills {needs}, by the amount of the energy to grow, or same, or balanced
-- `reading.daymaster.type`: Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7 (text.template, from free, NEW_AXIS, SPECIAL_FAMILY). When: fills {needs}, the form balanced
+- `reading.catalogue`: Type line - tpl_type · needs - NEED_STATE × 7 (text.template, from free, singleton, SPECIAL_FAMILY). When: fills {needs}, by the amount of the energy to grow, or same, or balanced
+- `reading.daymaster.type`: Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7 (text.template, from free, SPECIAL_FAMILY). When: fills {needs}, the form balanced
 
 ## Members of NEED_STATE × 7
 

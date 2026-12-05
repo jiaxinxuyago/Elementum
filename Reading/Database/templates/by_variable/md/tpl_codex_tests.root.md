@@ -22,14 +22,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_codex_tests.json`, key `root` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: TEST_RESULT: A computed outcome (ruling 23). |
+| Flags | `SPECIAL_FAMILY`: TEST_RESULT: A computed outcome (ruling 23). |
 | Notes | Units 2, not 3: the root test is passed or failed. Slots: Core. To write: 2 of 3. Left out: pass_same. The root test is passed or failed. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.run`: Codex: test row, the line - tpl_codex_tests · root - TEST_RESULT × 3 (2 to write) (text.template, from free, NEW_AXIS, SPECIAL_FAMILY). When: the Root row
+- `reading.dm.run`: Codex: test row, the line - tpl_codex_tests · root - TEST_RESULT × 3 (2 to write) (text.template, from free, SPECIAL_FAMILY). When: the Root row
 
 ## Members of TEST_RESULT × 3
 

@@ -25,12 +25,8 @@
           "path": "ELEMENT_GOD/*.json",
           "key": "candidates.fn_reading"
         },
-        "flags": [
-          "NEW_AXIS"
-        ],
-        "flag_note": {
-          "NEW_AXIS": "ELEMENT_GOD_DIRECTION: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-        },
+        "flags": [],
+        "flag_note": {},
         "notes": "Thirteen lines a cell: one define line, and three ledger rows of a word and three angles (drive, cost to self, cost to others).",
         "pages": [
           "revelation.story.energy",
@@ -47,9 +43,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the three ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy",
@@ -58,9 +52,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.keywords",
@@ -69,9 +61,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.keywords",
@@ -80,9 +70,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.keywords",
@@ -90,9 +78,7 @@
             "shown": "Keyword: reading - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100",
             "type": "text.reading",
             "from": "free",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.open",
@@ -101,9 +87,7 @@
             "type": "text.reading",
             "from": "free",
             "when": "the lead god's own tail, the part define at the energy's pole",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           },
           {
             "page": "reading.energy.fn.open",
@@ -112,9 +96,7 @@
             "type": "text.vocab",
             "from": "free",
             "when": "the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           }
         ]
       }

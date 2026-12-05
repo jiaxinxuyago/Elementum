@@ -21,11 +21,9 @@
       "key": "candidates.units[\"lived.title.meet.birth_same\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
     },
     "notes": "",
@@ -44,7 +42,6 @@
       "from": "free",
       "when": "for the year before, read in the past tense (Seeker and Advisor)",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -56,7 +53,6 @@
       "from": "seeker",
       "when": "for the year before, read in the past tense (Seeker and Advisor)",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

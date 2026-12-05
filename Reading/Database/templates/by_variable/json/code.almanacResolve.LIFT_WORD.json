@@ -24,12 +24,10 @@
       ]
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "LIFT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart.",
       "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
     },
@@ -54,7 +52,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -66,7 +63,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -78,7 +74,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -90,7 +85,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -102,7 +96,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -114,7 +107,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -126,7 +118,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]

@@ -25,12 +25,8 @@
           "path": "TG_PATTERN/*.json",
           "key": "candidates.domain_lines"
         },
-        "flags": [
-          "NEW_AXIS"
-        ],
-        "flag_note": {
-          "NEW_AXIS": "TG_PAIRING_DOMAIN: No folder of its own in the station and no name in REA_01: its content is held today inside the folder TG_PATTERN (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-        },
+        "flags": [],
+        "flag_note": {},
         "notes": "",
         "pages": [
           "guidance.domain.how"
@@ -43,9 +39,7 @@
             "shown": "How you are: pairing line - TG_PATTERN.domain_lines - TG_PAIRING·DOMAIN × 18",
             "type": "text.reading",
             "from": "free",
-            "flags": [
-              "NEW_AXIS"
-            ]
+            "flags": []
           }
         ]
       }

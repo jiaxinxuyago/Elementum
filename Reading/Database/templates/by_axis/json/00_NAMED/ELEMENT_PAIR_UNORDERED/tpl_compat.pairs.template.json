@@ -1,0 +1,115 @@
+{
+  "$template": "tpl_compat · pairs",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_compat · pairs, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:acfc0eabf4ffc0160f15421f679a71a11f28334070fa0d9a122e24b94360dd8b",
+  "seal_parts": "1959abcbdc78feed2d99d45ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc68bf3d36fd883be323042d06e8248ad109c41ba5c46f0299c73cc40f0d6d9ef8ad236bb0f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f317732b629c08d116a38328b67f9d43ee0c7aa2276d7497a66dd654712ec5c5a54f4e5dc9e12d921c48518bad3f7a022811b2445b7f79a9aebbf71b128993eb0b6f70c7be5487abddeb6ceb6164b5d5db5a66db50c097cefd0fdb05ded55ec2d46a88b0a6db3b618e41cea3152d37fd7452bd83cb259fd82410d3df3d8d3ffb44614b62cf61cc102a02acbfc244937578e23d0959d9dd2af34818f9037fb2ce2fffbd1a1e9e5ed3c756521fcb0a3f4f2bf816a087a170c48ce7df4326d51a4ad51fbf411ddea749a5dcaedf0162b9d56b767f6d9b678fccc07b905e28e78653e1a0731373549f5fe8c3c1393d83622228bfde21ef2594aef",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_compat · pairs",
+    "name": "Pair reading (archetype, headline, reading)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "ELEMENT_PAIR_UNORDERED",
+    "display": "ELEMENT_PAIR_UNORDERED",
+    "name": "Two Day Master elements, in either order",
+    "count": 15,
+    "folder": "Reading/Database/templates/by_axis/json/00_NAMED/ELEMENT_PAIR_UNORDERED/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 45,
+    "units": 45,
+    "written": 45,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json, key candidates.pairs.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_compat.json",
+      "key": "candidates.pairs"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 45,
+    "pointer": 45,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"pairs[\"Metal×Metal\"].archetype","member":"Metal×Metal","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Metal\"].archetype"}},
+    {"slot":"pairs[\"Metal×Metal\"].headline","member":"Metal×Metal","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Metal\"].headline"}},
+    {"slot":"pairs[\"Metal×Metal\"].reading","member":"Metal×Metal","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Metal\"].reading"}},
+    {"slot":"pairs[\"Wood×Wood\"].archetype","member":"Wood×Wood","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Wood×Wood\"].archetype"}},
+    {"slot":"pairs[\"Wood×Wood\"].headline","member":"Wood×Wood","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Wood×Wood\"].headline"}},
+    {"slot":"pairs[\"Wood×Wood\"].reading","member":"Wood×Wood","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Wood×Wood\"].reading"}},
+    {"slot":"pairs[\"Fire×Fire\"].archetype","member":"Fire×Fire","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Fire\"].archetype"}},
+    {"slot":"pairs[\"Fire×Fire\"].headline","member":"Fire×Fire","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Fire\"].headline"}},
+    {"slot":"pairs[\"Fire×Fire\"].reading","member":"Fire×Fire","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Fire\"].reading"}},
+    {"slot":"pairs[\"Earth×Earth\"].archetype","member":"Earth×Earth","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Earth\"].archetype"}},
+    {"slot":"pairs[\"Earth×Earth\"].headline","member":"Earth×Earth","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Earth\"].headline"}},
+    {"slot":"pairs[\"Earth×Earth\"].reading","member":"Earth×Earth","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Earth\"].reading"}},
+    {"slot":"pairs[\"Water×Water\"].archetype","member":"Water×Water","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Water×Water\"].archetype"}},
+    {"slot":"pairs[\"Water×Water\"].headline","member":"Water×Water","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Water×Water\"].headline"}},
+    {"slot":"pairs[\"Water×Water\"].reading","member":"Water×Water","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Water×Water\"].reading"}},
+    {"slot":"pairs[\"Metal×Fire\"].archetype","member":"Metal×Fire","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Fire\"].archetype"}},
+    {"slot":"pairs[\"Metal×Fire\"].headline","member":"Metal×Fire","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Fire\"].headline"}},
+    {"slot":"pairs[\"Metal×Fire\"].reading","member":"Metal×Fire","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Fire\"].reading"}},
+    {"slot":"pairs[\"Metal×Wood\"].archetype","member":"Metal×Wood","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Wood\"].archetype"}},
+    {"slot":"pairs[\"Metal×Wood\"].headline","member":"Metal×Wood","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Wood\"].headline"}},
+    {"slot":"pairs[\"Metal×Wood\"].reading","member":"Metal×Wood","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Wood\"].reading"}},
+    {"slot":"pairs[\"Metal×Water\"].archetype","member":"Metal×Water","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Water\"].archetype"}},
+    {"slot":"pairs[\"Metal×Water\"].headline","member":"Metal×Water","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Water\"].headline"}},
+    {"slot":"pairs[\"Metal×Water\"].reading","member":"Metal×Water","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Metal×Water\"].reading"}},
+    {"slot":"pairs[\"Earth×Metal\"].archetype","member":"Earth×Metal","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Metal\"].archetype"}},
+    {"slot":"pairs[\"Earth×Metal\"].headline","member":"Earth×Metal","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Metal\"].headline"}},
+    {"slot":"pairs[\"Earth×Metal\"].reading","member":"Earth×Metal","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Metal\"].reading"}},
+    {"slot":"pairs[\"Fire×Wood\"].archetype","member":"Fire×Wood","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Wood\"].archetype"}},
+    {"slot":"pairs[\"Fire×Wood\"].headline","member":"Fire×Wood","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Wood\"].headline"}},
+    {"slot":"pairs[\"Fire×Wood\"].reading","member":"Fire×Wood","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Wood\"].reading"}},
+    {"slot":"pairs[\"Earth×Wood\"].archetype","member":"Earth×Wood","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Wood\"].archetype"}},
+    {"slot":"pairs[\"Earth×Wood\"].headline","member":"Earth×Wood","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Wood\"].headline"}},
+    {"slot":"pairs[\"Earth×Wood\"].reading","member":"Earth×Wood","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Wood\"].reading"}},
+    {"slot":"pairs[\"Water×Wood\"].archetype","member":"Water×Wood","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Water×Wood\"].archetype"}},
+    {"slot":"pairs[\"Water×Wood\"].headline","member":"Water×Wood","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Water×Wood\"].headline"}},
+    {"slot":"pairs[\"Water×Wood\"].reading","member":"Water×Wood","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Water×Wood\"].reading"}},
+    {"slot":"pairs[\"Earth×Fire\"].archetype","member":"Earth×Fire","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Fire\"].archetype"}},
+    {"slot":"pairs[\"Earth×Fire\"].headline","member":"Earth×Fire","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Fire\"].headline"}},
+    {"slot":"pairs[\"Earth×Fire\"].reading","member":"Earth×Fire","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Fire\"].reading"}},
+    {"slot":"pairs[\"Fire×Water\"].archetype","member":"Fire×Water","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Water\"].archetype"}},
+    {"slot":"pairs[\"Fire×Water\"].headline","member":"Fire×Water","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Water\"].headline"}},
+    {"slot":"pairs[\"Fire×Water\"].reading","member":"Fire×Water","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Fire×Water\"].reading"}},
+    {"slot":"pairs[\"Earth×Water\"].archetype","member":"Earth×Water","form":"archetype","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Water\"].archetype"}},
+    {"slot":"pairs[\"Earth×Water\"].headline","member":"Earth×Water","form":"headline","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Water\"].headline"}},
+    {"slot":"pairs[\"Earth×Water\"].reading","member":"Earth×Water","form":"reading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_compat.json","key":"candidates.pairs[\"Earth×Water\"].reading"}}
+  ]
+}

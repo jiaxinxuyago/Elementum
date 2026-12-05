@@ -21,7 +21,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | dormant. Waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows |
 | Lives today | code: `src/components/reading/depthResolve.js`, STAR_GLOSS (line 44) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12). |
+| Flags | `NOT_IN_STATION`: The text lives in code and has no station file (ruling 12). |
 | Notes | Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows. |
 
 ## Fields that draw it

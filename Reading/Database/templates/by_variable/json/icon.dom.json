@@ -22,11 +22,9 @@
       "key": "dom-career, dom-family, dom-growth, dom-health, dom-love, dom-mind, dom-social, dom-wealth"
     },
     "flags": [
-      "NEW_AXIS",
       "AXIS_CHANGED"
     ],
     "flag_note": {
-      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
     },
     "notes": "The family also holds dom-rel, which no page draws.",
@@ -55,9 +53,7 @@
       "shown": "Where it runs: three doors, the mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.board",
@@ -66,9 +62,7 @@
       "type": "icon",
       "from": "free",
       "all_shown": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.board",
@@ -79,9 +73,7 @@
       "locked_for": [
         "free"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -92,9 +84,7 @@
       "locked_for": [
         "free"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -105,9 +95,7 @@
       "locked_for": [
         "free"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.sections",
@@ -115,9 +103,7 @@
       "shown": "This decade favours: part-of-life mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "seeker",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.sections",
@@ -125,9 +111,7 @@
       "shown": "Part-of-life line: mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "seeker",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -135,9 +119,7 @@
       "shown": "This decade favours: part-of-life mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domain.open",
@@ -145,9 +127,7 @@
       "shown": "Domain mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domains",
@@ -155,9 +135,7 @@
       "shown": "Scroll: domain mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domains",
@@ -165,9 +143,7 @@
       "shown": "Index of the eight domains - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.hub",
@@ -176,9 +152,7 @@
       "type": "icon",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day.sits.lands",
@@ -186,9 +160,7 @@
       "shown": "Top two parts of life: icon - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "seeker",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month",
@@ -196,9 +168,7 @@
       "shown": "Tile \"Where it lands\": icon of each part of life - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.domains",
@@ -206,9 +176,7 @@
       "shown": "Part of life: icon - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "seeker",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.lands.open",
@@ -216,9 +184,7 @@
       "shown": "Six parts of life: icon of each part of life - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year",
@@ -226,9 +192,7 @@
       "shown": "Measures tile: part of life mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.measures.open",
@@ -236,9 +200,7 @@
       "shown": "Six strokes: part of life mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.measures.open",
@@ -246,9 +208,7 @@
       "shown": "Other parts list: part of life mark - icon.dom - DOMAIN × 8",
       "type": "icon",
       "from": "seeker",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

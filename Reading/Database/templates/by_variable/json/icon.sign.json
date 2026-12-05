@@ -22,11 +22,9 @@
       "key": "sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "DAY_SIGN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "DAY_SIGN: Keyed by a day's computed lead."
     },
     "notes": "",
@@ -46,7 +44,6 @@
       "type": "icon",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -57,7 +54,6 @@
       "type": "icon",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -68,7 +64,6 @@
       "type": "icon",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -79,7 +74,6 @@
       "type": "icon",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

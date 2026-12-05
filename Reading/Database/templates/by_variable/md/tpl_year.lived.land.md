@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["lived.land.bind.day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: EVENT_KIND_GATE: Computed from a period against the chart. |
+| Flags | `SPECIAL_FAMILY`: EVENT_KIND_GATE: Computed from a period against the chart. |
 | Notes | The lived form of tpl_year · land. In 2025 the Snake year met 12 of the 24. The others are met in other years. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.measures.domain`: Landing: paragraph - tpl_year · lived.land - EVENT_KIND·GATE × 24 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: for the year before, read in the past tense (Seeker and Advisor)
+- `almanac.year.measures.domain`: Landing: paragraph - tpl_year · lived.land - EVENT_KIND·GATE × 24 (text.reading, from seeker, SPECIAL_FAMILY). When: for the year before, read in the past tense (Seeker and Advisor)
 
 ## Members of EVENT_KIND·GATE × 24
 

@@ -23,11 +23,9 @@
       "key": "compatArt(a, b) · journey/inkArt.jsx"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "COMPAT_ART: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "COMPAT_ART: Its home is two charts at once (ruling 8)."
     },
     "notes": "Engine: compatArt over all 25 ordered pairs gives 11 pictures, and 11 are on disk.",
@@ -47,7 +45,6 @@
       "type": "image",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -58,7 +55,6 @@
       "type": "image",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -69,7 +65,6 @@
       "type": "image",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -80,7 +75,6 @@
       "type": "image",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

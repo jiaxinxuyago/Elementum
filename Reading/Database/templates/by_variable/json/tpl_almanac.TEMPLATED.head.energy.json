@@ -22,11 +22,9 @@
       "key": "candidates.units[\"TEMPLATED tpl_almanac · head.energy.{function}.{grow|release|even}\"]"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart."
     },
     "notes": "The first half of a period's headline (almanacResolve.js:49), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached.",
@@ -48,7 +46,6 @@
       "from": "free",
       "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -63,7 +60,6 @@
       ],
       "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -75,7 +71,6 @@
       "from": "free",
       "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -87,7 +82,6 @@
       "from": "free",
       "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -99,7 +93,6 @@
       "from": "free",
       "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -111,7 +104,6 @@
       "from": "free",
       "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -123,7 +115,6 @@
       "from": "seeker",
       "when": "first half: head.energy.{function}.{grow, release or even}, with the element name set in",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

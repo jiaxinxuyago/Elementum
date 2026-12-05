@@ -20,12 +20,8 @@
       "path": "TEMPLATED/tpl_ladder.json",
       "key": "candidates.nature_pair"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "ELEMENT_PAIR_OTHER: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "",
     "pages": [
       "reading.daymaster.five",
@@ -42,9 +38,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "an energy that is not the core, by the core element and this element",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy",
@@ -53,9 +47,7 @@
       "type": "text.teaser",
       "from": "free",
       "when": "an energy that is not the core, by the core element and this element",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.own.nature",
@@ -64,9 +56,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "an energy that is not the core, by the core element and this element",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

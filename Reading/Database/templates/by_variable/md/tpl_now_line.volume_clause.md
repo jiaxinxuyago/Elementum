@@ -21,13 +21,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_now_line.json`, key `volume_clause` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: VOLUME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.energies`: Energy row: why line - tpl_now_line · volume_clause - VOLUME × 5 (text.reading, from free, NEW_AXIS). When: joined with ", and": by amount
+- `reading.dm.energies`: Energy row: why line - tpl_now_line · volume_clause - VOLUME × 5 (text.reading, from free). When: joined with ", and": by amount
 
 ## Members of VOLUME × 5
 

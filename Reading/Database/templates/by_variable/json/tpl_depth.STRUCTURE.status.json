@@ -23,11 +23,9 @@
       "key": "candidates.units[\"STRUCTURE jianlu_ge · status.formed.none\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "STRUCTURE_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "STRUCTURE_STATE: Keyed by a computed outcome of the structure rules."
     },
     "notes": "Units 86: the notes the engine asked for over 337,129 charts (87 states, two of which read one note). The station writes 116. 19 are notes by function for the older rules, which the live rules never read, and 11 are structure notes that a path note always replaces. Key shapes: STRUCTURE×11.STRUCTURE_STATUS×3.BREAKER×16 55, STRUCTURE×11.STRUCTURE_STATUS.BREAKER×2.BREAKER_DETAIL×12 42, FAMILY_KEY×5.STRUCTURE_STATUS×3.BREAKER×11 19.",
@@ -44,7 +42,6 @@
       "type": "text.reading",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

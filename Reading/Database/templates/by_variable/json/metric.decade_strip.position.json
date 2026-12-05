@@ -24,12 +24,8 @@
       "path": "components/reading/chaptersResolve.js",
       "key": "resolveEnergyChapters"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Drawn as beads (k of 10).",
     "pages": [
       "guidance.chapters.open",
@@ -46,9 +42,7 @@
       "type": "metric",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.hub",
@@ -56,9 +50,7 @@
       "shown": "Decade tile: year of the decade, in words and as beads - metric.decade_strip.position - CHART × 1",
       "type": "metric",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.zodiac.months",
@@ -66,9 +58,7 @@
       "shown": "Decade heading: year of the decade - metric.decade_strip.position - CHART × 1",
       "type": "metric",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.zodiac.months",
@@ -76,9 +66,7 @@
       "shown": "Decade beads - metric.decade_strip.position - CHART × 1",
       "type": "metric",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

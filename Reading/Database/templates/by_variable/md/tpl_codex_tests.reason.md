@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_codex_tests.json`, key `reason` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STRENGTH_TEST_OUTCOME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: STRENGTH_TEST_OUTCOME: A computed outcome (ruling 23). |
+| Flags | `SPECIAL_FAMILY`: STRENGTH_TEST_OUTCOME: A computed outcome (ruling 23). |
 | Notes | Slots: Core. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.run`: Codex: score line - tpl_codex_tests · reason - STRENGTH_TEST_OUTCOME × 4 (text.template, from free, NEW_AXIS, SPECIAL_FAMILY). When: fills {reason}, by which of season and root hold
+- `reading.dm.run`: Codex: score line - tpl_codex_tests · reason - STRENGTH_TEST_OUTCOME × 4 (text.template, from free, SPECIAL_FAMILY). When: fills {reason}, by which of season and root hold
 
 ## Members of STRENGTH_TEST_OUTCOME × 4
 

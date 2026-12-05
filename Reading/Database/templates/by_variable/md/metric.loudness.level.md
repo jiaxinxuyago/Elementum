@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Outcomes | 1 to 5 for a day, 1 to 4 for a month or a year |
 | Lives today | engine: `src/engine/almanac/index.js`, `readPeriod` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form. |
+| Flags | `SPECIAL_FAMILY`: PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form. |
 | Notes | Engine, calendar run: a day met 1, 2, 3, 4, 5. A month met 1, 2, 3, 4. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.work.energy`: Loudness ripples - metric.loudness.level - PERIOD × 3 (metric, from advisor, NEW_AXIS, SPECIAL_FAMILY)
-- `almanac.month.sits.work.energy`: Loudness ripples - metric.loudness.level - PERIOD × 3 (metric, from advisor, NEW_AXIS, SPECIAL_FAMILY)
+- `almanac.day.sits.work.energy`: Loudness ripples - metric.loudness.level - PERIOD × 3 (metric, from advisor, SPECIAL_FAMILY)
+- `almanac.month.sits.work.energy`: Loudness ripples - metric.loudness.level - PERIOD × 3 (metric, from advisor, SPECIAL_FAMILY)
 
 ## Members of PERIOD × 3
 

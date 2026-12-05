@@ -63,11 +63,11 @@ The files of this folder also hold the content of one other class. Each is an ax
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
-| `TG_PAIRING_DOMAIN` | Pairing by the part of life it touches | 18 | NEW, to home, held in TG_PATTERN | 1 |
+| `TG_PAIRING_DOMAIN` | Pairing by the part of life it touches | 18 | NAMED in REA_01, held in TG_PATTERN | 1 |
 
-### NEW AXIS, WRITTEN, NEEDS A HOME · TG_PAIRING·DOMAIN × 18: Pairing by the part of life it touches
+### AXIS NAMED IN REA_01 · TG_PAIRING·DOMAIN × 18: Pairing by the part of life it touches
 
-**New axis, held inside the folder `TG_PATTERN`.** The class had no name of its own. Its one variable sits in the files of this folder. It gets no second folder: one class keeps one home.
+**Named in REA_01, held inside the folder `TG_PATTERN`.** The owner named the class in REA_01 on 2026-12-05, in the table under the taxonomy, and its content stays where it is. Its one variable sits in the files of this folder. It gets no second folder: one class keeps one home.
 
 |   |   |
 |---|---|
@@ -81,10 +81,10 @@ The files of this folder also hold the content of one other class. Each is an ax
 | Basis | Each classical pairing is filed under the one to three parts of life it bears on (食伤生财 under Wealth). |
 | Proof of the count | src/content/tgPatterns.js · TG_PATTERNS:20 |
 | Station folder | `by_axis/json/TG_PATTERN/` |
+| Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/TG_PATTERN/` |
 | Status | live |
-| New axis tier | to_home: NEW, to home |
-| Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder TG_PATTERN (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 #### Variables homed here (1)
 

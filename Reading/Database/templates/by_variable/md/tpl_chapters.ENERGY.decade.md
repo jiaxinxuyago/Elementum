@@ -21,17 +21,17 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["ENERGY action · decade.grow.coming.a"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | Units as counted: 130. Nine moments a cell (coming, early, early.now, late.coming, late.lived, late.now, lived, now, teen). Five of them are written in an a and a b version, and teen has a only. The ten early.b lines were not met in 51,000 charts: they need two decades that both begin by age 10 and share a function and a side. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.board`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS)
-- `guidance.chapters.chapter`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS)
-- `guidance.chapters.decade`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS)
-- `guidance.chapters.gap`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS)
+- `guidance.chapters.board`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker)
+- `guidance.chapters.chapter`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker)
+- `guidance.chapters.decade`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker)
+- `guidance.chapters.gap`: Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 (text.reading, from seeker)
 
 ## Members of FAMILY·DIRECTION × 10
 

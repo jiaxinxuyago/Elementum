@@ -21,11 +21,9 @@
       "key": "candidates.units[\"title.react.bijie_bang.self\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart."
     },
     "notes": "Key shapes: YEAR_REACTION×13.FAMILY_KEY×5 21, YEAR_REACTION.LITERAL 1.",
@@ -44,7 +42,6 @@
       "from": "free",
       "when": "Seeker and up",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -59,7 +56,6 @@
       ],
       "when": "for this year and the year after",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

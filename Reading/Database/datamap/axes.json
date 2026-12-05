@@ -62,13 +62,9 @@
       "count_source": "src/engine/calculator.js · STEM_YIN:32. two values, 0 yang and 1 yin. VARY_CARDINALITY.polarity = 2",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -149,13 +145,9 @@
       "count_source": "src/engine/calculator.js · EB:29. YEAR_ANIMAL (engine/almanac/yearSign.js) names the 12 animals",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -453,13 +445,9 @@
       "count_source": "src/content/ladder.js · LADDER_TRY_POLE:318. LADDER_TRY_POLE maps catalyst to grow, friction to release, balanced to keep. Aliases (ruling 20): catalyst = grow, friction = release, balanced = even = keep",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -490,13 +478,9 @@
       "count_source": "src/components/reading/chaptersResolve.js · readEnergy:52",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -571,13 +555,9 @@
       "count_source": "src/engine/energyRoles.js · volumeOf:23. 4 thresholds in VOLUME ({\"absent\":0.5,\"thin\":10,\"abundant\":20,\"dominant\":40}) make 5 bands. content/ladder.js LADDER_NOTICE_BAND has the same 5 keys: absent, thin, present, abundant, dominant",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -650,13 +630,9 @@
       "count_source": "src/content/positions.js · GATES:12. CHAPTERS: The Early Chapter | The Rising Chapter | The Home Chapter | The Late Chapter. engine/almanac/index.js GATE_KEYS",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -696,14 +672,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -754,13 +728,9 @@
       "count_source": "src/engine/depth/stars.js · STARS:27. STARS (line 27) holds 17. DAY_PILLAR_STARS (line 66) adds 1. The Void, kongwang, comes from voidOf (line 72) and adds 1",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -789,13 +759,9 @@
       "count_source": "src/engine/depth/stars.js · STARS:27",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -829,14 +795,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -885,13 +849,9 @@
       "count_source": "src/engine/depth/chartDepth.js · STRUCTURE_NAME:35. 8 god structures + 建禄 + 月刃 + 月劫. Two share the English name Rival structure",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -921,13 +881,9 @@
       "count_source": "src/engine/depth/chartDepth.js · structureOf:54",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -960,13 +916,9 @@
       "count_source": "src/components/reading/depthResolve.js · BOND_KEY:55. 7 classical bonds map onto 6 keys",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -1076,13 +1028,9 @@
       "count_source": "src/engine/dayMetrics.js · STAGES:55",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -1218,14 +1166,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -1590,13 +1536,9 @@
       "count_source": "src/content/ladder.js · LADDER:19",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -1732,13 +1674,9 @@
       "count_source": "src/content/k2.js · K2_CELLS:77. Engine: dense run: 100 of 100 cells met (catalyst and friction)",
       "station_folder": "ELEMENT_GOD",
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": "ELEMENT_GOD",
         "rea01_line": null
@@ -1884,14 +1822,12 @@
       "station_folder": "ELEMENT_PAIR",
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "One of its parts is a computed state (CARRY_STATE).",
-        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
+        "SPECIAL_FAMILY": "One of its parts is a computed state (CARRY_STATE)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": "ELEMENT_PAIR",
         "rea01_line": null
@@ -1976,13 +1912,9 @@
       "count_source": "src/components/journey/inkArt.jsx · stripArt:31. 10 stems x 5 elements. 50 files on disk. Engine: dense run: 50 of 50 cells met",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2020,13 +1952,9 @@
       "count_source": "src/components/journey/inkArt.jsx · energyHero:32. 10 files on disk",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2181,13 +2109,9 @@
       "count_source": "src/engine/depth/seasonTable.js · SEASON_TABLE:3. 10 stems x 12 month branches. Engine: main run: 120 of 120 cells met. dense run: 120 of 120, the rarest cell 2,698 charts",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2246,13 +2170,9 @@
       "count_source": "src/engine/almanac/index.js · RULING:35. Engine: calendar run: 30 of 30 cells met",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2541,13 +2461,9 @@
       "count_source": "src/content/positions.js · POSITION_READINGS:57",
       "station_folder": "POSITION",
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": "POSITION",
         "rea01_line": null
@@ -2594,13 +2510,9 @@
       "count_source": "src/content/tgPatterns.js · TG_PATTERNS:20",
       "station_folder": "TG_PATTERN",
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder of its own in the station and no name in REA_01: its content is held today inside the folder TG_PATTERN (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": "TG_PATTERN",
         "rea01_line": null
@@ -2697,13 +2609,9 @@
       "count_source": "src/content/depthStars.js · STAR_UNITS:3. Engine: main and young runs: 68 of 68 cells met",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2762,14 +2670,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is a computed state (SHOWN)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2817,13 +2723,9 @@
       "count_source": "src/content/depth.js · DEPTH_UNITS:3",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2873,13 +2775,9 @@
       "count_source": "src/content/domains.js · DOMAINS_CONTENT:3",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2932,13 +2830,9 @@
       "count_source": "src/content/ladder.js · LADDER:19. Engine: dense run: 25 of 25 cells met",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -2982,14 +2876,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is a computed outcome (LEVEL_BAND)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3032,13 +2924,9 @@
       "count_source": "src/content/ladder.js · LADDER_TRY_POLE:318. Engine: dense run: 15 of 15 cells met (keep in a Balanced chart only)",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3077,14 +2965,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is a computed case (BRIDGE)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3122,13 +3008,9 @@
       "count_source": "src/components/reading/chaptersResolve.js · readEnergy:52",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3204,13 +3086,9 @@
       "count_source": "src/components/reading/chaptersResolve.js · resolveEnergyChapters:80. Engine: main and young runs: all 100 written units met",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3326,13 +3204,9 @@
       "count_source": "src/components/reading/chaptersResolve.js · resolveEnergyChapters:80. Engine: main run: 80 of 80 chapter lines met",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3373,13 +3247,9 @@
       "count_source": "src/content/mergedReading.js · NOW_LINE:135. Engine: dense run: 12 of 12 cells met",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3410,14 +3280,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome: the level a measure takes for this chart, this day or this pair."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3490,14 +3358,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome: where a thread measure stands."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3528,14 +3394,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome of a period read against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3675,14 +3539,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed for a period, not a standing class of the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3750,14 +3612,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period's own stem and branch."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3798,14 +3658,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is computed (GROUND)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3881,14 +3739,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed state (ruling 23)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3916,14 +3772,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed case (ruling 23)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3955,14 +3809,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome (ruling 23)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -3991,14 +3843,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome (ruling 23)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4033,14 +3883,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed outcome of the structure rule."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4257,14 +4105,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Keyed by a computed outcome of the structure rules."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4294,14 +4140,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A computed state."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4457,14 +4301,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "One of its parts is computed (GATE_SET)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4504,14 +4346,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from the year's stem against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4565,14 +4405,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from the year against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4646,14 +4484,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from the year against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4683,14 +4519,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from the year's sign against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4766,14 +4600,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed for a year."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4803,14 +4635,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4842,14 +4672,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period's branch against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4904,14 +4732,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -4967,14 +4793,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5012,14 +4836,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a period against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5053,14 +4875,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a day against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5129,14 +4949,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a day against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5167,14 +4985,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A calendar event of one reader."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5210,14 +5026,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Computed from a day against the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5253,14 +5067,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Keyed by a day's computed lead."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5293,14 +5105,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -5893,14 +5703,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A calendar sign of the year, not of the chart."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6045,14 +5853,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6084,14 +5890,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6154,14 +5958,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A calendar fact of the year."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6205,14 +6007,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6243,14 +6043,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6290,14 +6088,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once (ruling 8)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6541,13 +6337,9 @@
       "count_source": "ruling 41. No constant: one chart a reader (store/chartContext.jsx). The outcomes are counted on each metric (CONDITION 3, the strength score 0 to 7)",
       "station_folder": null,
       "status": "live",
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
-      "new_axis_tier": "to_home",
+      "flags": [],
+      "flag_note": {},
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6575,14 +6367,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "Its home is two charts at once (rulings 8 and 46)."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null
@@ -6642,14 +6432,12 @@
       "station_folder": null,
       "status": "live",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "A fixed list of entries that can grow, not a class of archetypes."
       },
-      "new_axis_tier": "to_home",
+      "named_in": "REA_01",
       "new_axis_check": {
         "station_folder": null,
         "rea01_line": null

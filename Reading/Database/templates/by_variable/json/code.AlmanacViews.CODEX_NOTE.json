@@ -24,12 +24,10 @@
       "key": "CODEX_NOTE"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
       "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
     },
@@ -48,7 +46,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -60,7 +57,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]

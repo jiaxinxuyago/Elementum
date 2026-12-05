@@ -24,12 +24,8 @@
       "path": "engine/energyRoles.js",
       "key": "resolveBand"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "One outcome a chart. Engine, dense run: all 30 Day Master by condition cells met, the rarest 797 charts.",
     "pages": [
       "revelation.story.cond",
@@ -45,9 +41,7 @@
       "type": "metric",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.dm.run",
@@ -56,9 +50,7 @@
       "type": "metric",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -22,15 +22,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_stars.json`, key `units["STAR guasu · arriving.decade.coming"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | Units 54, not 57: 魁罡 is read from the day pillar and never arrives. Three forms: with the decade now, with a decade coming, with a year. Key shapes: STAR×18.STAR_ARRIVAL_PERIOD.TENSE×2 36, STAR×18.STAR_ARRIVAL_PERIOD 18. To write: 18 of 19. Left out: 魁罡, which is read from the day pillar and never arrives. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.stars.guests`: Guest reading: arriving with a decade - tpl_stars · STAR · arriving - STAR × 19 (18 to write) (text.reading, from seeker, NEW_AXIS)
-- `guidance.stars.years`: Year guest: reading - tpl_stars · STAR · arriving - STAR × 19 (18 to write) (text.reading, from advisor, NEW_AXIS)
+- `guidance.stars.guests`: Guest reading: arriving with a decade - tpl_stars · STAR · arriving - STAR × 19 (18 to write) (text.reading, from seeker)
+- `guidance.stars.years`: Year guest: reading - tpl_stars · STAR · arriving - STAR × 19 (18 to write) (text.reading, from advisor)
 
 ## Members of STAR × 19
 

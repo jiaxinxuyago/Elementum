@@ -21,13 +21,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_depth.json`, key `units["GOD bijian · year_domain.Family"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.year`: Year line - tpl_depth · GOD · year_domain - GOD·DOMAIN × 30 (text.reading, from advisor, NEW_AXIS)
+- `guidance.domain.year`: Year line - tpl_depth · GOD · year_domain - GOD·DOMAIN × 30 (text.reading, from advisor)
 
 ## Members of GOD·DOMAIN × 30
 

@@ -21,17 +21,17 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/components/dashboard/ChartResonanceScreen.jsx`, HOURS |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: BRANCH: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
+| Flags | `NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
 | Notes | Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `profile.hour.result`: Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NEW_AXIS, NOT_IN_STATION)
-- `profile.hour.result`: Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NEW_AXIS, NOT_IN_STATION)
-- `profile.hour.result`: Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NEW_AXIS, NOT_IN_STATION)
-- `profile.hour.result`: Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NEW_AXIS, NOT_IN_STATION)
+- `profile.hour.result`: Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
+- `profile.hour.result`: Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
+- `profile.hour.result`: Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
+- `profile.hour.result`: Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
 
 ## Members of BRANCH × 12
 

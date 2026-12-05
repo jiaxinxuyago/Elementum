@@ -24,11 +24,9 @@
       "key": "candidates.allies"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
     },
     "notes": "Units 2, not 3: the allies test is passed or failed. Slots: Core, N. To write: 2 of 3. Left out: pass_same. The allies test is passed or failed.",
@@ -46,7 +44,6 @@
       "from": "free",
       "when": "the Allies row",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

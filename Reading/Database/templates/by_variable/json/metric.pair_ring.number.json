@@ -25,11 +25,9 @@
       "key": "ringNumber"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "PAIR: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "PAIR: Its home is two charts at once (rulings 8 and 46)."
     },
     "notes": "One number a pair, worked from the five level measures (MMR-3 A, engine/compatMetrics.js ringNumber:172). Engine, main run: 17 of 21 values met, 54 to 86. The older table of 15 pairs stays as the fallback.",
@@ -47,7 +45,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -58,7 +55,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

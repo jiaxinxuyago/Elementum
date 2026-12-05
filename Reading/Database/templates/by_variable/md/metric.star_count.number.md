@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Outcomes | 0 to 14 of 19 |
 | Lives today | engine: `src/engine/depth/stars.js`, `starsOf` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | Engine, main run: 0 to 14 met. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.hub`: Stars scene: first guests and how many more - metric.star_count.number - CHART × 1 (metric, from free, singleton, NEW_AXIS). When: "and {n} more"
-- `guidance.stars.open`: Claim headline - metric.star_count.number - CHART × 1 (metric, from free, singleton, NEW_AXIS). When: the count in words
+- `guidance.hub`: Stars scene: first guests and how many more - metric.star_count.number - CHART × 1 (metric, from free, singleton). When: "and {n} more"
+- `guidance.stars.open`: Claim headline - metric.star_count.number - CHART × 1 (metric, from free, singleton). When: the count in words
 
 ## Members of CHART × 1
 

@@ -25,11 +25,9 @@
       "key": "readPeriod"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
     },
     "notes": "Engine, calendar run: a day met 1, 2, 3, 4, 5. A month met 1, 2, 3, 4.",
@@ -47,7 +45,6 @@
       "type": "metric",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -58,7 +55,6 @@
       "type": "metric",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

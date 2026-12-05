@@ -21,13 +21,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_now_line.json`, key `fn_clause` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: CONDITION_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.dm.energies`: Energy row: why line - tpl_now_line · fn_clause - CONDITION·FAMILY × 12 (text.reading, from free, NEW_AXIS). When: another row: by condition and function
+- `reading.dm.energies`: Energy row: why line - tpl_now_line · fn_clause - CONDITION·FAMILY × 12 (text.reading, from free). When: another row: by condition and function
 
 ## Members of CONDITION·FAMILY × 12
 

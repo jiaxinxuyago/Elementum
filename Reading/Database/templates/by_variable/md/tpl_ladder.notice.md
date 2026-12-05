@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_ladder.json`, key `notice` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: FAMILY_LEVEL_BAND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: FAMILY_LEVEL_BAND: One of its parts is a computed outcome (LEVEL_BAND). |
+| Flags | `SPECIAL_FAMILY`: FAMILY_LEVEL_BAND: One of its parts is a computed outcome (LEVEL_BAND). |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.daymaster.five`: Energy row: You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY)
-- `reading.energy.own.hold`: You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY)
+- `reading.daymaster.five`: Energy row: You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 (text.reading, from free, SPECIAL_FAMILY)
+- `reading.energy.own.hold`: You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 (text.reading, from free, SPECIAL_FAMILY)
 
 ## Members of FAMILY·LEVEL_BAND × 15
 

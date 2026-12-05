@@ -22,12 +22,10 @@
       "key": "resolveBlueprint · needs[].label, STATE_WORD"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "SHOWN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "SHOWN: A computed state.",
       "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
     },
@@ -45,7 +43,6 @@
       "type": "text.template",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -57,7 +54,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]

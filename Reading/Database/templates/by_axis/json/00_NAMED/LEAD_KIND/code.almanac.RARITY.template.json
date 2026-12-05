@@ -1,0 +1,107 @@
+{
+  "$template": "code.almanac.RARITY",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.almanac.RARITY, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:221b6f23625c4fb53dc13531712949a8463355cc747e741a7a177ae32882745d",
+  "seal_parts": "543d6394dc78feed617bc520baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd10de6bbf91cef210957973fe8248ad1fc6ad3ebba43ae5d8f5a38ce5ebd9930db707158f9d4ce1844ee78081dffc05ff685b30e687ad6db7a3c203d6991490f396da81143c53a411f02027e67f9d43ee0c7aa22b336c9ada814547c78e25607c8715e796189606ec48518ba0d831b7bd61658d14b78b26bb7f79a9aebbf71b175b04712b6f70c7bac00fe0dff86f6ed988dfa6a6bc924ee511a12bbaa36d477bb64d77379922c350d88b303e6d681af060c48a5d98c7858def7f969356a8710d06de1d44dcafef35ca03500cd0889cb880ebe5c54a1f179af9d4d5a3b73f32cd44961ee3c3281608b53072fcba1f4586d67055fff428c887fd99201835d0e0629319e1b7b1c698eef30440a20b184c5c65d4b77f9972007",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.almanac.RARITY",
+    "name": "How often a lead comes round (every 12 days, once a year, once in 12 years)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "LEAD_KIND",
+    "display": "LEAD_KIND",
+    "name": "What leads a period",
+    "count": 12,
+    "folder": "Reading/Database/templates/by_axis/json/00_NAMED/LEAD_KIND/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PERIOD",
+    "names": [
+      "day",
+      "month",
+      "year"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 36,
+    "units": 27,
+    "written": 27,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none. Written for 11 of 12 members. Left out: quiet. A quiet period has no phrase. 11 cells hold no line by design. The map names them."
+  },
+  "content_lives_today": {
+    "words": "The engine: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT.",
+    "source": {
+      "kind": "engine",
+      "path": "engine/almanac/index.js",
+      "key": "RARITY and RARITY_EXACT"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 36,
+    "pointer": 25,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 11
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"clash · day","member":"clash","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"clash"}},
+    {"slot":"clash · month","member":"clash","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"clash"}},
+    {"slot":"clash · year","member":"clash","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"clash"}},
+    {"slot":"punish · day","member":"punish","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"punish"}},
+    {"slot":"punish · month","member":"punish","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"punish"}},
+    {"slot":"punish · year","member":"punish","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"punish"}},
+    {"slot":"harm · day","member":"harm","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"harm"}},
+    {"slot":"harm · month","member":"harm","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"harm"}},
+    {"slot":"harm · year","member":"harm","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"harm"}},
+    {"slot":"bind · day","member":"bind","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"bind"}},
+    {"slot":"bind · month","member":"bind","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"bind"}},
+    {"slot":"bind · year","member":"bind","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"bind"}},
+    {"slot":"frame · day","member":"frame","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"frame"}},
+    {"slot":"frame · month","member":"frame","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"frame"}},
+    {"slot":"frame · year","member":"frame","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"frame"}},
+    {"slot":"repeat · day","member":"repeat","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"repeat"}},
+    {"slot":"repeat · month","member":"repeat","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"repeat"}},
+    {"slot":"repeat · year","member":"repeat","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"repeat"}},
+    {"slot":"star · day","member":"star","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"star"}},
+    {"slot":"star · month","member":"star","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"star · year","member":"star","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"void · day","member":"void","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"void"}},
+    {"slot":"void · month","member":"void","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"void"}},
+    {"slot":"void · year","member":"void","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"void"}},
+    {"slot":"return · day","member":"return","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"return"}},
+    {"slot":"return · month","member":"return","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"return · year","member":"return","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"turned · day","member":"turned","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"turned"}},
+    {"slot":"turned · month","member":"turned","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"turned · year","member":"turned","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"mark · day","member":"mark","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/index.js","key":"RARITY and RARITY_EXACT","entry":"mark"}},
+    {"slot":"mark · month","member":"mark","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"mark · year","member":"mark","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell."},
+    {"slot":"quiet · day","member":"quiet","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell. Left out: quiet. A quiet period has no phrase."},
+    {"slot":"quiet · month","member":"quiet","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell. Left out: quiet. A quiet period has no phrase."},
+    {"slot":"quiet · year","member":"quiet","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/index.js, RARITY and RARITY_EXACT holds no line for this cell. Left out: quiet. A quiet period has no phrase."}
+  ]
+}

@@ -22,16 +22,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["ENERGY action · favours.decade.Career.grow"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | Units 70, not 80: no god rules Love and a decade has no gate, so the ten Love lines are written and never met. To write: 70 of 80. Left out: the ten Love cells. No god rules Love and a decade has no gate. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.decade`: This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) (text.reading, from seeker, NEW_AXIS)
-- `guidance.chapters.sections`: This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) (text.reading, from seeker, NEW_AXIS)
-- `guidance.chapters.years`: This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) (text.reading, from advisor, NEW_AXIS)
+- `guidance.chapters.decade`: This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) (text.reading, from seeker)
+- `guidance.chapters.sections`: This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) (text.reading, from seeker)
+- `guidance.chapters.years`: This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) (text.reading, from advisor)
 
 ## Members of FAMILY·DOMAIN·DIRECTION × 80
 

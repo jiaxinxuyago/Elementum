@@ -21,12 +21,8 @@
       "path": "icons/readingIcons.js",
       "key": "ar-down, ar-up"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Two arrows: grow draws ar-up, release ar-down. An energy held even draws no arrow, so the axis is DIRECTION and not POLE (rulings 28 and 45).",
     "pages": [
       "reading.catalogue",
@@ -58,9 +54,7 @@
       "type": "icon",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.daymaster.five",
@@ -70,9 +64,7 @@
       "from": "free",
       "singleton": true,
       "when": "the arrow up or down",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy",
@@ -82,9 +74,7 @@
       "from": "free",
       "singleton": true,
       "when": "the arrow up or down",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.remedy",
@@ -94,9 +84,7 @@
       "from": "free",
       "singleton": true,
       "when": "the arrow up or down",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.where",
@@ -106,9 +94,7 @@
       "from": "free",
       "singleton": true,
       "when": "the arrow up or down",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.sheet",
@@ -117,9 +103,7 @@
       "type": "icon",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.sheet",
@@ -129,9 +113,7 @@
       "from": "free",
       "singleton": true,
       "when": "the arrow up or down",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.wordsheet",
@@ -140,9 +122,7 @@
       "type": "icon",
       "from": "free",
       "when": "the words Grow and Release",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.board",
@@ -150,9 +130,7 @@
       "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.chapter",
@@ -161,9 +139,7 @@
       "type": "icon",
       "from": "free",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.chapter",
@@ -171,9 +147,7 @@
       "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -185,9 +159,7 @@
         "free",
         "seeker"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -195,9 +167,7 @@
       "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.gap",
@@ -205,9 +175,7 @@
       "shown": "Decade grow or release arrow - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -215,9 +183,7 @@
       "shown": "Year card: grow or release arrow - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day",
@@ -225,9 +191,7 @@
       "shown": "Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day.sits.work.energy",
@@ -235,9 +199,7 @@
       "shown": "Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day.sits.work.five",
@@ -246,9 +208,7 @@
       "type": "icon",
       "from": "advisor",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month",
@@ -256,9 +216,7 @@
       "shown": "Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.sits.work.energy",
@@ -266,9 +224,7 @@
       "shown": "Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2",
       "type": "icon",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.sits.work.five",
@@ -277,9 +233,7 @@
       "type": "icon",
       "from": "advisor",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -1,0 +1,126 @@
+{
+  "$template": "tpl_stars · STAR · arriving",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_stars · STAR · arriving, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:98049ed2b036cddc3e83599adc822e88e63cd7813b653c8d2dd91e3affd84f43",
+  "seal_parts": "aa44ecdedc78feedad6a5c75baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaa9646a8ee369a7023042d06e8248ad1adaab5b7267e510b49c813e66d25a022e242bb58f9d4ce18aad5d64a440fd66b68fdadfc82f6e9c07a3c203d6991490f17b7071bafa14729cf78854267f9d43ee0c7aa22996ac734416a37db12ec5c5a2ce9e08f64c6086fc48518ba0d831b7b9549c05ad676f42fb7f79a9aebbf71b1ed7937beb6f70c7b6dd4cdb26b4a19d73183fd74ebec7c6e31b6fc0fa2a88dec8af225d46043f9145f01ef709f89deef3a095ecfb106b40dc1c1af0429389435aadd8f3f0e9941b349317bcfc3c2b7960f88ea4684cd342ddc9250113651edfaf051e147df26c4cc63fe53246fda235a8faf37aa9002190c1c8dc396f28212361afeb3ed0f3c963748b415d14a031100af48f81dc0f3f2f16f3893c30f7b4d7ec501f9b9351dc415340b3052274ac06179aeea55421d0bcce5e1d219d25986c678d0236e52ed67010b2199cabe13d65cea895d1d73f53569bec09eadaeb5e3132e6b3583",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_stars · STAR · arriving",
+    "name": "Arriving star reading (with a decade, with a year)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "count": 19,
+    "folder": "Reading/Database/templates/by_axis/json/00_NAMED/STAR/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "TENSE",
+    "names": [
+      "coming",
+      "now",
+      "lived"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 57,
+    "units": 54,
+    "written": 54,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 54, not 57: 魁罡 is read from the day pillar and never arrives. Three forms: with the decade now, with a decade coming, with a year. Written for 18 of 19 members. Left out: 魁罡, which is read from the day pillar and never arrives."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json, key candidates.units[\"STAR guasu · arriving.decade.coming\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_stars.json",
+      "key": "candidates.units[\"STAR guasu · arriving.decade.coming\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 57,
+    "pointer": 54,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 3
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"STAR tianyi · arriving.decade.coming","member":"tianyi","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tianyi · arriving.decade.coming\"]"}},
+    {"slot":"STAR tianyi · arriving.decade.now","member":"tianyi","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tianyi · arriving.decade.now\"]"}},
+    {"slot":"STAR tianyi · arriving.year","member":"tianyi","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tianyi · arriving.year\"]"}},
+    {"slot":"STAR wenchang · arriving.decade.coming","member":"wenchang","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR wenchang · arriving.decade.coming\"]"}},
+    {"slot":"STAR wenchang · arriving.decade.now","member":"wenchang","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR wenchang · arriving.decade.now\"]"}},
+    {"slot":"STAR wenchang · arriving.year","member":"wenchang","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR wenchang · arriving.year\"]"}},
+    {"slot":"STAR tiande · arriving.decade.coming","member":"tiande","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tiande · arriving.decade.coming\"]"}},
+    {"slot":"STAR tiande · arriving.decade.now","member":"tiande","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tiande · arriving.decade.now\"]"}},
+    {"slot":"STAR tiande · arriving.year","member":"tiande","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tiande · arriving.year\"]"}},
+    {"slot":"STAR yuede · arriving.decade.coming","member":"yuede","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yuede · arriving.decade.coming\"]"}},
+    {"slot":"STAR yuede · arriving.decade.now","member":"yuede","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yuede · arriving.decade.now\"]"}},
+    {"slot":"STAR yuede · arriving.year","member":"yuede","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yuede · arriving.year\"]"}},
+    {"slot":"STAR lu · arriving.decade.coming","member":"lu","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR lu · arriving.decade.coming\"]"}},
+    {"slot":"STAR lu · arriving.decade.now","member":"lu","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR lu · arriving.decade.now\"]"}},
+    {"slot":"STAR lu · arriving.year","member":"lu","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR lu · arriving.year\"]"}},
+    {"slot":"STAR jinyu · arriving.decade.coming","member":"jinyu","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jinyu · arriving.decade.coming\"]"}},
+    {"slot":"STAR jinyu · arriving.decade.now","member":"jinyu","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jinyu · arriving.decade.now\"]"}},
+    {"slot":"STAR jinyu · arriving.year","member":"jinyu","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jinyu · arriving.year\"]"}},
+    {"slot":"STAR jiangxing · arriving.decade.coming","member":"jiangxing","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jiangxing · arriving.decade.coming\"]"}},
+    {"slot":"STAR jiangxing · arriving.decade.now","member":"jiangxing","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jiangxing · arriving.decade.now\"]"}},
+    {"slot":"STAR jiangxing · arriving.year","member":"jiangxing","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jiangxing · arriving.year\"]"}},
+    {"slot":"STAR hongluan · arriving.decade.coming","member":"hongluan","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR hongluan · arriving.decade.coming\"]"}},
+    {"slot":"STAR hongluan · arriving.decade.now","member":"hongluan","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR hongluan · arriving.decade.now\"]"}},
+    {"slot":"STAR hongluan · arriving.year","member":"hongluan","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR hongluan · arriving.year\"]"}},
+    {"slot":"STAR tianxi · arriving.decade.coming","member":"tianxi","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tianxi · arriving.decade.coming\"]"}},
+    {"slot":"STAR tianxi · arriving.decade.now","member":"tianxi","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tianxi · arriving.decade.now\"]"}},
+    {"slot":"STAR tianxi · arriving.year","member":"tianxi","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR tianxi · arriving.year\"]"}},
+    {"slot":"STAR huagai · arriving.decade.coming","member":"huagai","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR huagai · arriving.decade.coming\"]"}},
+    {"slot":"STAR huagai · arriving.decade.now","member":"huagai","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR huagai · arriving.decade.now\"]"}},
+    {"slot":"STAR huagai · arriving.year","member":"huagai","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR huagai · arriving.year\"]"}},
+    {"slot":"STAR yima · arriving.decade.coming","member":"yima","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yima · arriving.decade.coming\"]"}},
+    {"slot":"STAR yima · arriving.decade.now","member":"yima","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yima · arriving.decade.now\"]"}},
+    {"slot":"STAR yima · arriving.year","member":"yima","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yima · arriving.year\"]"}},
+    {"slot":"STAR taohua · arriving.decade.coming","member":"taohua","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR taohua · arriving.decade.coming\"]"}},
+    {"slot":"STAR taohua · arriving.decade.now","member":"taohua","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR taohua · arriving.decade.now\"]"}},
+    {"slot":"STAR taohua · arriving.year","member":"taohua","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR taohua · arriving.year\"]"}},
+    {"slot":"STAR yangren · arriving.decade.coming","member":"yangren","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yangren · arriving.decade.coming\"]"}},
+    {"slot":"STAR yangren · arriving.decade.now","member":"yangren","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yangren · arriving.decade.now\"]"}},
+    {"slot":"STAR yangren · arriving.year","member":"yangren","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR yangren · arriving.year\"]"}},
+    {"slot":"STAR jiesha · arriving.decade.coming","member":"jiesha","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jiesha · arriving.decade.coming\"]"}},
+    {"slot":"STAR jiesha · arriving.decade.now","member":"jiesha","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jiesha · arriving.decade.now\"]"}},
+    {"slot":"STAR jiesha · arriving.year","member":"jiesha","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR jiesha · arriving.year\"]"}},
+    {"slot":"STAR wangshen · arriving.decade.coming","member":"wangshen","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR wangshen · arriving.decade.coming\"]"}},
+    {"slot":"STAR wangshen · arriving.decade.now","member":"wangshen","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR wangshen · arriving.decade.now\"]"}},
+    {"slot":"STAR wangshen · arriving.year","member":"wangshen","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR wangshen · arriving.year\"]"}},
+    {"slot":"STAR guchen · arriving.decade.coming","member":"guchen","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR guchen · arriving.decade.coming\"]"}},
+    {"slot":"STAR guchen · arriving.decade.now","member":"guchen","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR guchen · arriving.decade.now\"]"}},
+    {"slot":"STAR guchen · arriving.year","member":"guchen","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR guchen · arriving.year\"]"}},
+    {"slot":"STAR guasu · arriving.decade.coming","member":"guasu","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR guasu · arriving.decade.coming\"]"}},
+    {"slot":"STAR guasu · arriving.decade.now","member":"guasu","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR guasu · arriving.decade.now\"]"}},
+    {"slot":"STAR guasu · arriving.year","member":"guasu","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR guasu · arriving.year\"]"}},
+    {"slot":"kuigang · no line","member":"kuigang","state":"unreachable","cells":3,"why":"Not written for this member. Left out: 魁罡, which is read from the day pillar and never arrives."},
+    {"slot":"STAR kongwang · arriving.decade.coming","member":"kongwang","form":"decade.coming","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR kongwang · arriving.decade.coming\"]"}},
+    {"slot":"STAR kongwang · arriving.decade.now","member":"kongwang","form":"decade.now","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR kongwang · arriving.decade.now\"]"}},
+    {"slot":"STAR kongwang · arriving.year","member":"kongwang","form":"year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"STAR kongwang · arriving.year\"]"}}
+  ]
+}

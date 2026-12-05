@@ -23,11 +23,9 @@
       "key": "sectionArt('star', STAR_FAMILY[id])"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "STAR_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
     },
     "notes": "",
@@ -47,7 +45,6 @@
       "singleton": true,
       "when": "Stars: the painting of the first guest's family",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -58,7 +55,6 @@
       "type": "image",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

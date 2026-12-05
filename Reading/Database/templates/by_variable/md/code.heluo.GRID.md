@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/engine/almanac/heluo.js`, GRID |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
+| Flags | `SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
 | Notes | Shown beside the English name (tpl_year · hexname, tpl_year · worldname). The figure itself is two trigrams (TRIGRAM 8) stacked. No trigram is named on the page. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.energy.signs`: Sign box: Chinese name - code.heluo.GRID - HEXAGRAM × 64 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.year.energy.signs`: Sign box: Chinese name - code.heluo.GRID - HEXAGRAM × 64 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
 
 ## Members of HEXAGRAM × 64
 

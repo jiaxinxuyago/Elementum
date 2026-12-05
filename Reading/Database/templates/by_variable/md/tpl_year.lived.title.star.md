@@ -22,15 +22,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["lived.title.star.hongluan"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | A sparse override: 9 titles have a lived form of their own, 魁罡 among them, which never arrives. To write: 8 of 19. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.zodiac.open`: Contents: section titles under each part - tpl_year · lived.title.star - STAR × 19 (8 to write) (text.vocab, from free, NEW_AXIS). When: for the year before, read in the past tense (Seeker and Advisor), where a past form is written
-- `almanac.year.zodiac.stars`: Star heading - tpl_year · lived.title.star - STAR × 19 (8 to write) (text.vocab, from seeker, NEW_AXIS). When: for the year before, read in the past tense (Seeker and Advisor), where a past form is written
+- `almanac.year.zodiac.open`: Contents: section titles under each part - tpl_year · lived.title.star - STAR × 19 (8 to write) (text.vocab, from free). When: for the year before, read in the past tense (Seeker and Advisor), where a past form is written
+- `almanac.year.zodiac.stars`: Star heading - tpl_year · lived.title.star - STAR × 19 (8 to write) (text.vocab, from seeker). When: for the year before, read in the past tense (Seeker and Advisor), where a past form is written
 
 ## Members of STAR × 19
 

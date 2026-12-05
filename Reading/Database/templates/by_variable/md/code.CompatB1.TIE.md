@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/components/dashboard/tabs/CompatB1.jsx`, TIE |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: PAIR_RELATION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: PAIR_RELATION: Its home is two charts at once (ruling 8).<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
+| Flags | `SPECIAL_FAMILY`: PAIR_RELATION: Its home is two charts at once (ruling 8).<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
 | Notes | Two forms a relation: the sentence and the sign. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.fit.open`: Tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
-- `compat.reveal`: Tile "How you two fit": tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
+- `compat.fit.open`: Tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
+- `compat.reveal`: Tile "How you two fit": tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
 
 ## Members of PAIR_RELATION × 5
 

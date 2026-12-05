@@ -22,12 +22,8 @@
       "path": "/concept-arts/pairs/strip_{py}_{el}.png",
       "key": "stripArt(stem, el) · journey/inkArt.jsx"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "STEM_ELEMENT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "ASR-1 A: the scroll strip stands for all fifty, and the pair painting slot retires.",
     "pages": [
       "revelation.story.energy",
@@ -51,9 +47,7 @@
       "shown": "Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.daymaster.five",
@@ -61,9 +55,7 @@
       "shown": "Energy row: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.dm.core",
@@ -71,9 +63,7 @@
       "shown": "Core energy: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy",
@@ -81,9 +71,7 @@
       "shown": "Energy tile: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.keywords",
@@ -91,9 +79,7 @@
       "shown": "Closing painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.open",
@@ -101,9 +87,7 @@
       "shown": "Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.own.nature",
@@ -111,9 +95,7 @@
       "shown": "Nature card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.sheet",
@@ -121,9 +103,7 @@
       "shown": "Card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.day.sits.open",
@@ -131,9 +111,7 @@
       "shown": "Painting strip: the Day Master meets the day's energy - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year",
@@ -141,9 +119,7 @@
       "shown": "Energy tile: scroll strip - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.year.energy.open",
@@ -151,9 +127,7 @@
       "shown": "Scroll strip - image.scroll_strip - STEM·ELEMENT × 50",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

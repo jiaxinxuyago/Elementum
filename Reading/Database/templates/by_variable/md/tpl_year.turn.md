@@ -21,13 +21,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["turn.clash.even"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: TURN_KIND_POLE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: TURN_KIND_POLE: Computed for a year. |
+| Flags | `SPECIAL_FAMILY`: TURN_KIND_POLE: Computed for a year. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.zodiac.turns`: Turning point: line - tpl_year · turn - TURN_KIND·POLE × 9 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: for this year and the year after
+- `almanac.year.zodiac.turns`: Turning point: line - tpl_year · turn - TURN_KIND·POLE × 9 (text.reading, from seeker, SPECIAL_FAMILY). When: for this year and the year after
 
 ## Members of TURN_KIND·POLE × 9
 

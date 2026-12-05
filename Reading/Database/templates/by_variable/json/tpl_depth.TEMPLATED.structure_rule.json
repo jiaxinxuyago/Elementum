@@ -21,11 +21,9 @@
       "key": "candidates.units[\"TEMPLATED tpl_depth · structure_rule.jie\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "STRUCTURE_RULE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "STRUCTURE_RULE: A computed outcome of the structure rule."
     },
     "notes": "",
@@ -42,7 +40,6 @@
       "type": "text.template",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

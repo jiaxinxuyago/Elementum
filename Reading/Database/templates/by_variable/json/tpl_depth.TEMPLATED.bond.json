@@ -23,11 +23,9 @@
       "key": "candidates.units[\"TEMPLATED tpl_depth · bond.bind.day_hour\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "BOND_GATE_SET: One of its parts is computed (GATE_SET)."
     },
     "notes": "Units as counted: 97 met of 134 written. A bond that dates a change reads lived, coming or past by the reader's age. 37 base lines are never read because both their tense lines are written.",
@@ -44,7 +42,6 @@
       "type": "text.reading",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

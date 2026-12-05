@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Outcomes | `HEXAGRAM_LINE` × 6 (one of six lines marked on one of 64 figures) |
 | Lives today | engine: `src/engine/almanac/heluo.js`, `yearHexagram` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart. |
+| Flags | `SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart. |
 | Notes | Worked from the chart and the year. It needs the birth hour: a reader with none sees no figure. Engine: 384 of 384 figure and line cells met. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.energy.signs`: Sign box: hexagram figure - metric.year_hexagram.reader - HEXAGRAM × 64 (metric, from free, NEW_AXIS, SPECIAL_FAMILY). When: the reader's own sign (needs the birth hour)
+- `almanac.year.energy.signs`: Sign box: hexagram figure - metric.year_hexagram.reader - HEXAGRAM × 64 (metric, from free, SPECIAL_FAMILY). When: the reader's own sign (needs the birth hour)
 
 ## Members of HEXAGRAM × 64
 

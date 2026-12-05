@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `ELEMENT_PAIR.carry` | `ELEMENT_PAIR.carry` | text.reading | ELEMENT·PAIR·CARRY_STATE × 115 | 2 | 1 | 230 | 230 | 0 | live | NEW_AXIS, SPECIAL_FAMILY |
+| `ELEMENT_PAIR.carry` | `ELEMENT_PAIR.carry` | text.reading | ELEMENT·PAIR·CARRY_STATE × 115 | 2 | 1 | 230 | 230 | 0 | live | SPECIAL_FAMILY |
 
 Fields that draw `ELEMENT_PAIR.carry`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

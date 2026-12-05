@@ -289,12 +289,8 @@
         "key": "candidates.adj_chips"
       },
       "pages": [],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "ELEMENT_GOD_DIRECTION: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Three chips for the energy to grow and three for the energy to release, in each of the 50 files. Dormant: it cannot show today and nobody needs to write for it. It waits behind ELEMENT_GOD.fn_reading: journeyData.js:505 takes the first three ledger words whenever the cell holds a ledger, and all 100 cells do. The three chips equal those words in all 100 cells, a second copy that must stay in step.",
       "read": "yes",
       "reader": []
@@ -323,12 +319,8 @@
         "reading.energy.fn.keywords",
         "reading.energy.fn.open"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "ELEMENT_GOD_DIRECTION: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Thirteen lines a cell: one define line, and three ledger rows of a word and three angles (drive, cost to self, cost to others).",
       "read": "yes",
       "reader": [
@@ -489,11 +481,9 @@
         "reading.energy.fn.remedy"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "ELEMENT_PAIR_CARRY_STATE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "ELEMENT_PAIR_CARRY_STATE: One of its parts is a computed state (CARRY_STATE)."
       },
       "notes": "Two lines a cell: the clause and the remedy. The station also holds 50 catalyst and friction cells (100 lines) that no code reads: journeyData.js stateTurn reads six states.",
@@ -531,11 +521,9 @@
         "reading.energy.fn.remedy"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "ELEMENT_PAIR_CARRY_STATE: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "ELEMENT_PAIR_CARRY_STATE: One of its parts is a computed state (CARRY_STATE)."
       },
       "notes": "A sparse override, written only where the yin Day Master reads differently (ruling 4): 8 cells and 16 lines can be read. 25 more cells (37 lines) sit under catalyst and friction, which no code reads. To write: 8 of 115. A sparse override (ruling 4): 8 cells can be read, written only where the yin Day Master reads differently.",
@@ -1056,12 +1044,8 @@
         "guidance.domain.seats",
         "guidance.domains"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GOD_POSITION_DOMAIN: No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units as counted: 620, not 160 × 5. A Year Gate seat holds three lines (headline, recognition, lived), a Month Gate seat adds the past form, a Day Gate seat holds all five, an Hour Gate seat adds the ahead form.",
       "read": "yes",
       "reader": [
@@ -1622,12 +1606,8 @@
       "pages": [
         "guidance.domain.how"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "TG_PAIRING_DOMAIN: No folder of its own in the station and no name in REA_01: its content is held today inside the folder TG_PATTERN (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -1838,12 +1818,8 @@
         "key": "candidates.units[\"PUSH · clash.day\"] and its family"
       },
       "pages": [],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
       "read": "no",
       "reader": [],
@@ -1871,11 +1847,9 @@
       },
       "pages": [],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "MARK: A calendar event of one reader."
       },
       "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
@@ -1904,12 +1878,8 @@
         "key": "candidates.units[\"PUSH · punish.day\"] and its family"
       },
       "pages": [],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
       "read": "no",
       "reader": [],
@@ -2006,11 +1976,9 @@
         "almanac.day.sits.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR_DAY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "STAR_DAY: Computed from a day against the chart."
       },
       "notes": "Units 5, not 8: five stars can lead a day. 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line. To write: 5 of 8. Left out: 空亡 (it reads the Void line, tpl_almanac · TEMPLATED · land.void), and 文昌 and 红鸾, which score under the lead line and never lead a day.",
@@ -2043,12 +2011,8 @@
       "pages": [
         "almanac.day.sits.open"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -2082,11 +2046,9 @@
         "almanac.month.lands.domains"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "",
@@ -2121,11 +2083,9 @@
         "almanac.month.sits.work.energy"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "GROUND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "GROUND: Computed from a period's own stem and branch."
       },
       "notes": "",
@@ -2164,11 +2124,9 @@
         "almanac.month.sits.behind"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart."
       },
       "notes": "The first half of a period's headline (almanacResolve.js:49), with the element name set in. 13 cells met and 15 written: mind.even and order.even are never reached.",
@@ -2211,11 +2169,9 @@
         "almanac.month.sits.behind"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PERIOD_LEAD: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PERIOD_LEAD: Computed from a day against the chart."
       },
       "notes": "Units 36, not 37: a quiet period has no second half. 24 landings, 4 marks, 5 star days, return, turned and Void (almanacResolve.js:52 to 56). head.mark.decade is written and never met: a new decade falls on the birthday and the birthday mark leads. To write: 36 of 37. Left out: quiet. A quiet period has no second half.",
@@ -2254,11 +2210,9 @@
         "almanac.month.sits.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "Units 44, not 48: a repeat never leads a month, so 4 of the 48 landing lines do not exist. The lines for a Void day and a quiet period are variables of their own (ruling 44).",
@@ -2374,11 +2328,9 @@
         "almanac.day.sits.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MARK: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "MARK: A calendar event of one reader."
       },
       "notes": "Units 4, not 5: a new decade falls on the birthday and the birthday mark leads, so mark.decade is written and never met. To write: 4 of 5. Left out: decade. A new decade falls on the birthday and the birthday mark leads.",
@@ -2412,11 +2364,9 @@
         "almanac.day.sits.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PILLAR_ECHO: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PILLAR_ECHO: Computed from a day against the chart."
       },
       "notes": "The two pillar days: return (伏吟) and turned (反吟). The other ten leads of a day read other variables (land, mark, STAR · day).",
@@ -2449,12 +2399,8 @@
         "almanac.day.sits.open",
         "almanac.month.sits.open"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Ten lines: one a function for an energy to grow and one for an energy to release (almanacResolve.js ruleLine:73). The line for an energy held even is a variable of its own.",
       "read": "yes",
       "reader": [
@@ -2525,12 +2471,8 @@
         "guidance.chapters.decade",
         "guidance.chapters.sections"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_GATE_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units 110, not 160: the Year Gate is never coming and the Hour Gate is never lived (100 lines in the three tenses). The fourth form is the child line chapter.day.{side}.coming.early, written on 2026-12-04 for the ten cells of the Home Chapter: a reader under sixteen reads it for the Home Chapter ahead (components/reading/chaptersResolve.js:154). Recount of 2026-12-04: 110 of 110 lines met.",
       "read": "yes",
       "reader": [
@@ -2565,12 +2507,8 @@
         "guidance.chapters.decade",
         "guidance.chapters.sections"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -2602,12 +2540,8 @@
         "guidance.chapters.decade",
         "guidance.chapters.sections"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -2643,12 +2577,8 @@
         "guidance.chapters.decade",
         "guidance.chapters.gap"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units as counted: 130. Nine moments a cell (coming, early, early.now, late.coming, late.lived, late.now, lived, now, teen). Five of them are written in an a and a b version, and teen has a only. The ten early.b lines were not met in 51,000 charts: they need two decades that both begin by age 10 and share a function and a side.",
       "read": "yes",
       "reader": [
@@ -2688,12 +2618,8 @@
         "guidance.chapters.sections",
         "guidance.chapters.years"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units 70, not 80: no god rules Love and a decade has no gate, so the ten Love lines are written and never met. To write: 70 of 80. Left out: the ten Love cells. No god rules Love and a decade has no gate.",
       "read": "yes",
       "reader": [
@@ -2770,11 +2696,9 @@
         "guidance.chapters.years"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:197). Six punish alternates (b and late.b) were not met in 51,000 charts.",
@@ -2813,11 +2737,9 @@
         "guidance.chapters.sections"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
       },
       "notes": "Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:170). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts.",
@@ -2889,11 +2811,9 @@
         "reading.dm.run"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRENGTH_TEST_OUTCOME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "STRENGTH_TEST_OUTCOME: A computed outcome (ruling 23)."
       },
       "notes": "Slots: Core.",
@@ -2926,11 +2846,9 @@
         "reading.dm.run"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
       },
       "notes": "Slots: Core, MonthEl, a.",
@@ -2967,11 +2885,9 @@
         "reading.dm.run"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
       },
       "notes": "Units 2, not 3: the root test is passed or failed. Slots: Core. To write: 2 of 3. Left out: pass_same. The root test is passed or failed.",
@@ -3007,11 +2923,9 @@
         "reading.dm.run"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TEST_RESULT: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "TEST_RESULT: A computed outcome (ruling 23)."
       },
       "notes": "Units 2, not 3: the allies test is passed or failed. Slots: Core, N. To write: 2 of 3. Left out: pass_same. The allies test is passed or failed.",
@@ -3050,11 +2964,9 @@
         "compat.reveal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
       },
       "notes": "",
@@ -3088,11 +3000,9 @@
         "compat.fit.reading"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8)."
       },
       "notes": "Slots: They, You.",
@@ -3224,11 +3134,9 @@
         "guidance.blueprint.season"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "GOD_SHOWN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "GOD_SHOWN: One of its parts is a computed state (SHOWN)."
       },
       "notes": "main run: 30 of 30 met.",
@@ -3262,12 +3170,8 @@
         "guidance.blueprint.seen",
         "guidance.blueprint.unseen"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GOD_SEEN_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -3298,12 +3202,8 @@
       "pages": [
         "guidance.domain.year"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -3333,12 +3233,8 @@
       "pages": [
         "guidance.blueprint.season"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STEM_MONTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "main run: 120 of 120 met.",
       "read": "yes",
       "reader": [
@@ -3369,12 +3265,8 @@
       "pages": [
         "guidance.blueprint.open"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -3412,11 +3304,9 @@
         "guidance.blueprint.structure"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "STRUCTURE_STATE: Keyed by a computed outcome of the structure rules."
       },
       "notes": "Units 86: the notes the engine asked for over 337,129 charts (87 states, two of which read one note). The station writes 116. 19 are notes by function for the older rules, which the live rules never read, and 11 are structure notes that a path note always replaces. Key shapes: STRUCTURE×11.STRUCTURE_STATUS×3.BREAKER×16 55, STRUCTURE×11.STRUCTURE_STATUS.BREAKER×2.BREAKER_DETAIL×12 42, FAMILY_KEY×5.STRUCTURE_STATUS×3.BREAKER×11 19.",
@@ -3453,11 +3343,9 @@
         "guidance.blueprint.pairings"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "BOND_GATE_SET: One of its parts is computed (GATE_SET)."
       },
       "notes": "Units as counted: 97 met of 134 written. A bond that dates a change reads lived, coming or past by the reader's age. 37 base lines are never read because both their tense lines are written.",
@@ -3716,11 +3604,9 @@
         "guidance.blueprint.structure"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE_RULE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "STRUCTURE_RULE: A computed outcome of the structure rule."
       },
       "notes": "",
@@ -3754,11 +3640,9 @@
       },
       "pages": [],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "reader_exists_not_drawn: almanacResolve.js landing reads it only where Life Chapters has no line for the landing, and Life Chapters has all 24. main and young runs: 0 of 51,000 year pages drew it. Units 6: three kinds on two gates are written. Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24.",
@@ -3827,12 +3711,8 @@
       "pages": [
         "guidance.domain.seats"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "DOMAIN_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -3865,11 +3745,9 @@
         "guidance.domain.how"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 5, not 8: Career, Family and Love always have a seat. main run: Growth, Health, Mind, Social and Wealth were met with none. To write: 5 of 8. Left out: Career, Family and Love, which always have a seat.",
@@ -3905,11 +3783,9 @@
         "guidance.domains"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 5, not 8, as tpl_domains · domain_unruled. To write: 5 of 8. Left out: Career, Family and Love, which always have a seat.",
@@ -3949,11 +3825,9 @@
         "guidance.domain.how"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 7, not 8: seven parts of life are written. To write: 7 of 8. Left out: Love. Seven are written.",
@@ -3989,11 +3863,9 @@
         "guidance.domains"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 7, not 8. To write: 7 of 8. Left out: Love. Seven are written.",
@@ -4034,11 +3906,9 @@
         "guidance.domain.seats"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 9 of 10 written: one line for what lies ahead for seven parts of life, and two lines for Love by the age of the reader (before 35, from 35). The ahead line of Love is written and no chart reaches it as the resolver stands (0 of 51,000 charts). Written on 2026-12-04, after the map was counted (the final check, finding 1). The code reads these lines first and falls back to the sentences of code.domainsResolve.notes (components/reading/domainsResolve.js:182 to 189).",
@@ -4327,12 +4197,8 @@
         "reading.energy",
         "reading.energy.own.nature"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "ELEMENT_PAIR_OTHER: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -4367,12 +4233,8 @@
         "reading.daymaster.five",
         "reading.energy.own.hold"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_VOLUME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "dense run: 25 of 25 met.",
       "read": "yes",
       "reader": [
@@ -4405,11 +4267,9 @@
         "reading.energy.own.hold"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_LEVEL_BAND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "FAMILY_LEVEL_BAND: One of its parts is a computed outcome (LEVEL_BAND)."
       },
       "notes": "",
@@ -4449,12 +4309,8 @@
         "reading.energy.fn.remedy",
         "reading.energy.fn.where"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "FAMILY_POLE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -4679,11 +4535,9 @@
         "reading.energy.fn.where"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "BRIDGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "BRIDGE: A computed case (ruling 23)."
       },
       "notes": "",
@@ -4722,11 +4576,9 @@
         "reading.energy.fn.where"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_BRIDGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE)."
       },
       "notes": "",
@@ -4760,12 +4612,8 @@
       "pages": [
         "reading.dm.energies"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CONDITION_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -4832,12 +4680,8 @@
       "pages": [
         "reading.dm.energies"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "VOLUME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -5001,12 +4845,8 @@
         "guidance.stars.guests",
         "guidance.stars.years"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units 54, not 57: 魁罡 is read from the day pillar and never arrives. Three forms: with the decade now, with a decade coming, with a year. Key shapes: STAR×18.STAR_ARRIVAL_PERIOD.TENSE×2 36, STAR×18.STAR_ARRIVAL_PERIOD 18. To write: 18 of 19. Left out: 魁罡, which is read from the day pillar and never arrives.",
       "read": "yes",
       "reader": [
@@ -5039,12 +4879,8 @@
       "pages": [
         "guidance.stars.guests"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units 37, not 38: 魁罡 has no arriving line. Key shapes: STAR×19 19, STAR×18.PART 18.",
       "read": "yes",
       "reader": [
@@ -5076,12 +4912,8 @@
       "pages": [
         "guidance.stars.guests"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units 172 met of 190 written. The 18 hour.lived lines are never read: the Hour Gate has no end. A Year Gate line is never coming.",
       "read": "yes",
       "reader": [
@@ -5113,12 +4945,8 @@
       "pages": [
         "guidance.stars.guests"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "A note under a helping and under a testing star whose branch sits on the Empty Seat, each now and lived (depthResolve.js:109).",
       "read": "yes",
       "reader": [
@@ -5298,11 +5126,9 @@
         "reading.daymaster.type"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "NEED_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "NEED_STATE: A computed state (ruling 23)."
       },
       "notes": "Slots: El.",
@@ -5393,11 +5219,9 @@
         "almanac.year.zodiac.animal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "LANDING: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
         "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
       },
       "notes": "Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year). The reach differs by sign: 13 to 21 of the 25, and 21 for each of these two. Key shapes: JIAZI×2.EVENT_KIND×6.GATE×4 48, JIAZI×2.LITERAL 2. To write: 21 of 25. The reach of one sign: 21 of the 25 landings for 丙午 and for 丁未. A repeat never leads a year. The reach differs by sign, 13 to 21.",
@@ -5440,11 +5264,9 @@
         "almanac.year.energy.close"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
         "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
       },
       "notes": "Written for 丙午 and 丁未.",
@@ -5476,12 +5298,8 @@
       "pages": [
         "almanac.year.measures.domain"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -5561,11 +5379,9 @@
         "almanac.year.energy.signs"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
       "notes": "A reading and six line readings for each of 64 hexagrams. main run: 384 of 384 hexagram lines met. The line for a reader with no birth hour is a variable of its own.",
@@ -5639,11 +5455,9 @@
         "almanac.year.energy.signs"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
       "notes": "",
@@ -5676,11 +5490,9 @@
         "almanac.year.measures.domain"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "calendar run: all 24 landings met over the sixty years (a repeat lands, though it never leads).",
@@ -5726,11 +5538,9 @@
         "almanac.year.zodiac.animal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "LANDING: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
         "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
       },
       "notes": "The lived form of tpl_year · animal. Written for 乙巳: 13 lines the engine can reach and 12 it cannot (in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads). Key shapes: JIAZI.EVENT_KIND×6.GATE×4 24, JIAZI.LITERAL 1. 13 of 25 is not a gap: the other 12 cannot be reached in a Snake year. To write: 13 of 25. The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads.",
@@ -5771,11 +5581,9 @@
         "almanac.year.energy.close"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
         "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
       },
       "notes": "The lived form of tpl_year · closing. Written for 乙巳.",
@@ -5808,12 +5616,8 @@
       "pages": [
         "almanac.year.measures.domain"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GOD_DOMAIN: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "The lived form of tpl_year · domain.",
       "read": "yes",
       "reader": [
@@ -5891,11 +5695,9 @@
         "almanac.year.measures.domain"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
       },
       "notes": "The lived form of tpl_year · land. In 2025 the Snake year met 12 of the 24. The others are met in other years.",
@@ -5928,11 +5730,9 @@
         "almanac.year.zodiac.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "LUNAR_SIDE: A calendar fact of the year."
       },
       "notes": "",
@@ -6057,11 +5857,9 @@
         "almanac.year.zodiac.meetings"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "",
@@ -6095,11 +5893,9 @@
         "almanac.year.energy.reactions"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart."
       },
       "notes": "The lived form of tpl_year · react. The same two lines cannot occur. Key shapes: YEAR_REACTION×13.FAMILY_KEY×5.STRENGTH×2 42, YEAR_REACTION.LITERAL.STRENGTH×2 2.",
@@ -6141,11 +5937,9 @@
         "almanac.year.zodiac.animal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
         "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
       },
       "notes": "The lived form of tpl_year · seasons. Written for 乙巳.",
@@ -6181,12 +5975,8 @@
       "pages": [
         "almanac.year.zodiac.stars"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "The lived form of tpl_year · star. 魁罡 never arrives. To write: 18 of 19. Left out: 魁罡, which never arrives with a year.",
       "read": "yes",
       "reader": [
@@ -6290,11 +6080,9 @@
         "almanac.year.zodiac.meetings"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "",
@@ -6331,11 +6119,9 @@
         "almanac.year.energy.reactions"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart."
       },
       "notes": "A sparse override: 11 titles have a lived form of their own, and the others share the title of the year in progress (yearResolve.js:32). To write: 11 of 22. A sparse override: 11 titles have a lived form of their own. The other 11 share the title of the year in progress.",
@@ -6408,12 +6194,8 @@
         "almanac.year.zodiac.open",
         "almanac.year.zodiac.stars"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "A sparse override: 9 titles have a lived form of their own, 魁罡 among them, which never arrives. To write: 8 of 19. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress.",
       "read": "yes",
       "reader": [
@@ -6514,11 +6296,9 @@
         "almanac.year.zodiac.turns"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TURN_KIND_POLE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "TURN_KIND_POLE: Computed for a year."
       },
       "notes": "",
@@ -6626,11 +6406,9 @@
         "almanac.year.zodiac.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "LUNAR_SIDE: A calendar fact of the year."
       },
       "notes": "Both sides are met over 2024 to 2035. 2026 and 2027 read one side each.",
@@ -6759,11 +6537,9 @@
         "almanac.year.zodiac.meetings"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "main run: 4 of 4 met.",
@@ -6797,11 +6573,9 @@
         "almanac.year.energy.reactions"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart."
       },
       "notes": "The station writes 44. 羊刃驾杀 for a weak Day Master and 比劫帮身 for a strong one cannot occur. Key shapes: YEAR_REACTION×13.FAMILY_KEY×5.STRENGTH×2 42, YEAR_REACTION.LITERAL.STRENGTH×2 2.",
@@ -6844,11 +6618,9 @@
         "almanac.year.zodiac.animal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "FAMILY_PERIOD_POLE: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
         "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
       },
       "notes": "Written for 丙午 and 丁未: 13 lines a sign the engine can reach, and 2 a sign that are written and never met.",
@@ -6884,12 +6656,8 @@
       "pages": [
         "almanac.year.zodiac.stars"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Units 18, not 19: 魁罡 is read from the day pillar and never arrives with a year (calendar run: 18 stars met over sixty years). To write: 18 of 19. Left out: 魁罡, which never arrives with a year.",
       "read": "yes",
       "reader": [
@@ -7006,11 +6774,9 @@
         "almanac.year.measures.domain"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "Units 7, not 8: no god rules Love, so its title is written and never met. To write: 7 of 8. Left out: Love. No god rules it.",
@@ -7149,12 +6915,8 @@
       "pages": [
         "almanac.year.measures.domain"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "read": "yes",
       "reader": [
@@ -7258,11 +7020,9 @@
         "almanac.year.zodiac.meetings"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "MEET_KIND: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "MEET_KIND: Computed from the year's sign against the chart."
       },
       "notes": "Settled by the engine: yearResolve.js:57 reads it for each meeting, and the main run drew all 4 over 2026 and 2027.",
@@ -7294,11 +7054,9 @@
         "almanac.year.energy.reactions"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION_FAMILY: Computed from the year against the chart."
       },
       "notes": "Key shapes: YEAR_REACTION×13.FAMILY_KEY×5 21, YEAR_REACTION.LITERAL 1.",
@@ -7371,12 +7129,8 @@
         "almanac.year.zodiac.open",
         "almanac.year.zodiac.stars"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "魁罡 never arrives. To write: 18 of 19. Left out: 魁罡, which never arrives with a year.",
       "read": "yes",
       "reader": [
@@ -7478,11 +7232,9 @@
         "almanac.year.zodiac.turns"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TURN_KIND_POLE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "TURN_KIND_POLE: Computed for a year."
       },
       "notes": "",
@@ -7823,11 +7575,9 @@
         "compat.reveal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PAIR: Its home is two charts at once (rulings 8 and 46)."
       },
       "notes": "One number a pair, worked from the five level measures (MMR-3 A, engine/compatMetrics.js ringNumber:172). Engine, main run: 17 of 21 values met, 54 to 86. The older table of 15 pairs stays as the fallback.",
@@ -7986,12 +7736,8 @@
         "revelation.story.cond",
         "reading.dm.run"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "One outcome a chart. Engine, dense run: all 30 Day Master by condition cells met, the rarest 797 charts.",
       "written_note": "a metric is computed, never written"
     },
@@ -8024,12 +7770,8 @@
         "revelation.story.cond",
         "reading.dm.run"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Three tests (得令 4, 得地 2, 得势 1). Engine, main run: scores 0, 1, 2, 3, 4, 5, 6, 7 met.",
       "written_note": "a metric is computed, never written"
     },
@@ -8075,11 +7817,9 @@
         "almanac.year.energy.portrait"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "TIME_SPAN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "TIME_SPAN: A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
       },
       "notes": "One step a span: a chapter, a decade, a year, a month, a day. The lift of a pillar set against the chart (liftOf). Engine, calendar run: 5 of 5 steps met.",
@@ -8116,11 +7856,9 @@
         "almanac.month.sits.work.energy"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
       },
       "notes": "Engine, calendar run: a day met 1, 2, 3, 4, 5. A month met 1, 2, 3, 4.",
@@ -8162,11 +7900,9 @@
         "almanac.year.measures.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "One mark a part of life. Engine, main run: 10 level and direction pairs met for a day. The direction of a part of life is DOMAIN_STATE (quiet, open, tested, mixed). Its word is code.AlmanacViews.CUE.",
@@ -8205,11 +7941,9 @@
         "almanac.year.energy.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PERIOD: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PERIOD: A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form."
       },
       "notes": "MET4 A: the reader's own bar names, never written by hand. The words come from FUNCTION_METRICS.bars and the function names. One set of two or three words a period (a day, a month, a year).",
@@ -8244,12 +7978,8 @@
         "guidance.hub",
         "guidance.stars.open"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Engine, main run: 0 to 14 met.",
       "written_note": "a metric is computed, never written"
     },
@@ -8284,12 +8014,8 @@
         "almanac.hub",
         "almanac.year.zodiac.months"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Drawn as beads (k of 10).",
       "written_note": "a metric is computed, never written"
     },
@@ -8327,12 +8053,8 @@
         "guidance.blueprint.structure",
         "guidance.blueprint.unseen"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Engine, main run: a season asks for 1, 2, 3, 4, 5 stems.",
       "written_note": "a metric is computed, never written"
     },
@@ -8367,11 +8089,9 @@
         "almanac.year.energy.signs"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart."
       },
       "notes": "Worked from the chart and the year. It needs the birth hour: a reader with none sees no figure. Engine: 384 of 384 figure and line cells met.",
@@ -8946,11 +8666,9 @@
         "almanac.year.measures.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "The family also holds dom-rel, which no page draws.",
@@ -9096,12 +8814,8 @@
         "almanac.month.sits.work.energy",
         "almanac.month.sits.work.five"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Two arrows: grow draws ar-up, release ar-down. An energy held even draws no arrow, so the axis is DIRECTION and not POLE (rulings 28 and 45).",
       "picked_by": "grow (ar-up) or release (ar-down). POLE is 3 and 2 are drawn: keep has no arrow"
     },
@@ -9130,11 +8844,9 @@
         "almanac.year.zodiac.months"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "DAY_SIGN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "DAY_SIGN: Keyed by a day's computed lead."
       },
       "notes": "",
@@ -9191,12 +8903,8 @@
         "reading.daymaster.sign",
         "reading.share"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "POLARITY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "picked_by": "the polarity of the Day Master: the whole taichi, or the reader’s side marked"
     },
@@ -9380,12 +9088,8 @@
         "almanac.year",
         "almanac.year.energy.open"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STEM_ELEMENT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "ASR-1 A: the scroll strip stands for all fifty, and the pair painting slot retires.",
       "files_on_disk": 50,
       "fallback": "the energy hero, plus ArtTodo on dev"
@@ -9416,12 +9120,8 @@
         "compat.add.hour",
         "compat.add.hourwindow"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "ELEMENT_POLARITY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "files_on_disk": 10,
       "fallback": "library tile"
@@ -9450,11 +9150,9 @@
         "guidance.hub"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "",
@@ -9484,11 +9182,9 @@
         "guidance.stars.guests"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text."
       },
       "notes": "",
@@ -9518,12 +9214,8 @@
         "guidance.chapters.gap",
         "guidance.hub"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "",
       "files_on_disk": 4,
       "fallback": "nothing"
@@ -9553,11 +9245,9 @@
         "compat.reveal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "COMPAT_ART: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "COMPAT_ART: Its home is two charts at once (ruling 8)."
       },
       "notes": "Engine: compatArt over all 25 ordered pairs gives 11 pictures, and 11 are on disk.",
@@ -9725,12 +9415,10 @@
         "codex.hub"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -9816,11 +9504,9 @@
       },
       "pages": [],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)."
       },
       "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows.",
@@ -9849,11 +9535,9 @@
         "almanac.day.cond.why.2"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "LIFE_STAGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": ""
@@ -9954,12 +9638,10 @@
         "compat.meas.measure"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "THREAD_STAND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "THREAD_STAND: A computed outcome: where a thread measure stands.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -9996,12 +9678,10 @@
         "almanac.year.energy.portrait"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "LIFT: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "LIFT: A computed outcome of a period read against the chart.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -10034,12 +9714,10 @@
         "compat.meas.behind"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "TIE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "TIE: Its home is two charts at once.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -10073,12 +9751,10 @@
         "compat.meas.measure"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "LEVEL: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "LEVEL: A computed outcome: the level a measure takes for this chart, this day or this pair.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -10109,11 +9785,9 @@
         "guidance.stars.years"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": "Two of the eleven share the English name Rival structure."
@@ -10146,11 +9820,9 @@
         "almanac.year.zodiac.stars"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": ""
@@ -10207,11 +9879,9 @@
         "profile.chart"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": "Four forms a gate: gate name, chapter name, part of life, age span. The age span is typed in four spellings and the chapter name in three files."
@@ -10646,11 +10316,9 @@
         "reading.sheet"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "The words live in a code table and the station has no file for them (ruling 12)."
       },
       "notes": "One id for the role word wherever a page prints it. The mark beside it is icon.ar and the outcome is metric.role.pole. The three words are typed in three files.",
@@ -10718,12 +10386,8 @@
       "pages": [
         "reading.dm.run"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "A measure family the inventory missed. Worked from the five element shares and the function of each element. Two marks, takes in and spends.",
       "proof": "RunSequence.jsx:101 to 104: adds = the energies whose function is Body or Mind, takes = the sum of their shares, spends = the sum of the other three. Line 165 and 166 draw each as a brush stroke out of 100 (BrushLevel level={takes} max={100}).",
       "proposed_by": "2P1"
@@ -11179,12 +10843,10 @@
         "almanac.year.measures.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
@@ -11214,11 +10876,9 @@
         "guidance.blueprint.structure"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "STRUCTURE_STATUS: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
       "notes": "",
@@ -11314,12 +10974,10 @@
         "guidance.blueprint.season"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "SHOWN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "SHOWN: A computed state.",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
@@ -11348,12 +11006,8 @@
       "pages": [
         "guidance.blueprint.season"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "STEM_MONTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "Joined from the table, never written apart from it.",
       "proof": "depthResolve.js:293: name = `${season.monthName}${dm}`, for example 八月乙. monthName is the cell.month of SEASON_TABLE (engine/depth/seasonTable.js), one of twelve, and dm one of ten stems. Drawn at DepthViews.jsx:496 before \"· 穷通宝鉴\".",
       "proposed_by": "2P2"
@@ -11380,11 +11034,9 @@
         "guidance.blueprint.pairings"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "BOND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
       "notes": "Slots: the gate names (code.positions.GATES) and the branch signs of the chart.",
@@ -11414,11 +11066,9 @@
         "guidance.blueprint.pairings"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "BOND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
       "notes": "Six kinds, four signs.",
@@ -11690,12 +11340,10 @@
         "almanac.month.sits.work.land"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
@@ -11763,11 +11411,9 @@
         "guidance.chapters.board"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
       },
       "notes": "The rule stays in code. A reader under sixteen has no Career, Wealth or Love cell.",
@@ -12004,12 +11650,10 @@
         "guidance.domain.seats"
       ],
       "flags": [
-        "NEW_AXIS",
         "AXIS_CHANGED",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
@@ -12243,12 +11887,10 @@
         "codex.hub"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
         "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
       },
@@ -12483,12 +12125,10 @@
         "almanac.month.sits.work.land"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "LEAD_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "LEAD_KIND: Computed from a period against the chart.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -12528,12 +12168,10 @@
         "almanac.month.sits.behind"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -12564,12 +12202,10 @@
         "compat.reveal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR_RELATION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PAIR_RELATION: Its home is two charts at once (ruling 8).",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
@@ -12702,11 +12338,9 @@
         "almanac.month.sits.work.energy"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
       },
       "notes": "Slots: element names and function names. Three phrases, one a pole: grow, release, keep.",
@@ -12879,12 +12513,8 @@
         "almanac.day.sits.work.land",
         "almanac.month.sits.work.land"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "One mark a gate. A chart with no hour has three gates.",
       "proof": "readPeriod (engine/almanac/index.js:185 to 205) reads the bonds between the period's branch and the branch of each gate. LandMap (AlmanacViews.jsx:127) draws a line to each gate that is hit, with the sign of the kind, and lights the gate.",
       "proposed_by": "2P3"
@@ -12946,12 +12576,8 @@
       "pages": [
         "almanac.month.sits.work.five"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ],
-      "flag_note": {
-        "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-      },
+      "flags": [],
+      "flag_note": {},
       "notes": "One to a few slots a chart. Advisor only, on the month.",
       "proof": "seasonSlots (almanacResolve.js:126) takes the primary asks of the season (seasonOf, engine/depth) and marks each met when the month's stem is that stem, trace when a hidden stem of its branch is, none otherwise. Workings draws one washed slot a stem (AlmanacViews.jsx:387).",
       "proposed_by": "2P3"
@@ -13047,11 +12673,9 @@
         "compat.reveal"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "NEW_AXIS": "PAIR: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "PAIR: Its home is two charts at once (rulings 8 and 46)."
       },
       "notes": "One mark a pair. Its caption is code.CompatB1.TIE.",
@@ -13129,12 +12753,10 @@
         "almanac.year"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "ANIMAL: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "ANIMAL: A calendar sign of the year, not of the chart.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
@@ -13174,12 +12796,10 @@
         "almanac.year.measures.open"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "DOMAIN_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "DOMAIN_STATE: Computed from a period against the chart.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
@@ -13215,12 +12835,10 @@
         "almanac.year.energy.reactions"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "YEAR_REACTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "YEAR_REACTION: Computed from the year's stem against the chart.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
@@ -13257,12 +12875,10 @@
         "almanac.year.measures.domain"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "EVENT_KIND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
@@ -13292,12 +12908,10 @@
         "almanac.year.energy.signs"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
@@ -13395,11 +13009,9 @@
         "profile"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "POLARITY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
       "notes": "Two labels, by the polarity of the Day Master stem.",
@@ -13484,11 +13096,9 @@
         "profile.hour.result"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ],
       "flag_note": {
-        "NEW_AXIS": "BRANCH: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
       "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours.",

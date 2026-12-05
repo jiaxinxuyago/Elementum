@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `ELEMENT_GOD.fn_reading` | `ELEMENT_GOD.fn_reading` | text.reading | ELEMENT·GOD·DIRECTION × 100 | 13 | 1 | 1,300 | 1,300 | 0 | live | NEW_AXIS |
+| `ELEMENT_GOD.fn_reading` | `ELEMENT_GOD.fn_reading` | text.reading | ELEMENT·GOD·DIRECTION × 100 | 13 | 1 | 1,300 | 1,300 | 0 | live | none |
 
 Fields that draw `ELEMENT_GOD.fn_reading`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

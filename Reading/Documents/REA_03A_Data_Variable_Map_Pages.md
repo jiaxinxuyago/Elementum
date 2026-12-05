@@ -2,7 +2,7 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash f33d932902e3). -->
+<!-- Made from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). -->
 
 135 pages and 1,045 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -182,7 +182,7 @@ Art page · Free, Seeker, Advisor · 10 fields · component `JourneyStage (the r
 | Stage painting behind the name - image.dm_stage - STEM × 10 | image | Free |   |
 | Day Master plate - image.stem_medallion - STEM × 10 | image | Free |   |
 | Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |
-| Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 | icon | Free | NEW_AXIS |
+| Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 | icon | Free |   |
 | Five energies: ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |
 | Five energies: element mark on the dot - icon.el - ELEMENT × 5 | icon | Free |   |
 
@@ -205,8 +205,8 @@ Reading page · Free, Seeker, Advisor · 5 fields · component `LadderReading`.
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
-| Run dial - metric.dm_strength.score - CHART × 1 | metric | Free | NEW_AXIS, singleton |
-| Run dial - metric.condition.band - CHART × 1 | metric | Free | NEW_AXIS, singleton |
+| Run dial - metric.dm_strength.score - CHART × 1 | metric | Free | singleton |
+| Run dial - metric.condition.band - CHART × 1 | metric | Free | singleton |
 | Headline: how you run - tpl_ladder · condition - CONDITION × 3 | text.reading | Free |   |
 | Body - tpl_ladder · condition - CONDITION × 3 | text.reading | Free |   |
 | Try line - tpl_ladder · condition - CONDITION × 3 | text.reading | Free |   |
@@ -222,7 +222,7 @@ Reading page · Free, Seeker, Advisor · 13 fields · component `LadderReading`.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Energy: ink dot - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Energy: element mark on the dot - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Energy kicker: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
@@ -230,7 +230,7 @@ Reading page · Free, Seeker, Advisor · 13 fields · component `LadderReading`.
 | Function line - tpl_relation_row · pattern - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the slot for the element |
 | Function line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | fills the slot for the function |
-| Three words - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free | NEW_AXIS | the three ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
+| Three words - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free |   | the three ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
 | In you: share of the chart - derived.percent_of_chart - no axis | derived | Free |   |   |
 | In you: dominance bar, this energy lit - metric.element_share.percent - ELEMENT × 5 | metric | Free | singleton |   |
 | Measure row: name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   |   |
@@ -281,9 +281,9 @@ Reading page · Free, Seeker, Advisor · 7 fields · component `LadderReading`.
 | Need line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {El}, the energy to grow first |
 | Need line - tpl_ladder · need_phrase - FAMILY × 5 | text.vocab | Free |   | fills {phrase}, by the function of that energy |
 | Need line - STEM.ladder - STEM × 10 | text.reading | Free |   | fills {phrase} where the stem has its own row (overrides need_phrase.\<function>) |
-| Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free | NEW_AXIS | the step to grow the function of the needed energy |
-| Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | when the needed energy is already abundant or dominant |
-| Start here: the step - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the bridging line that comes before a bridged step |
+| Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | the step to grow the function of the needed energy |
+| Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | when the needed energy is already abundant or dominant |
+| Start here: the step - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | SPECIAL_FAMILY | the bridging line that comes before a bridged step |
 | Circle: plates of the Day Masters who carry the needed energy - image.stem_medallion - STEM × 10 | image | Free |   |   |
 | Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis | derived | Free |   | which stems stand in the circle: Fuel, Bond, Mirror |
 | Circle line - tpl_type · circle - TEMPLATED × 1 | text.template | Free |   |   |
@@ -333,7 +333,7 @@ Catalogue page · Free, Seeker, Advisor · 23 fields · component `AlbumHub (in 
 | Type line - tpl_type · pattern - TEMPLATED × 1 | text.template | Free |   |   |
 | Type line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | fills {Fn}, the function the chart holds most of |
 | Type line - tpl_type · mode - FAMILY × 5 | text.vocab | Free |   | fills {mode}, by that function |
-| Type line - tpl_type · needs - NEED_STATE × 7 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | fills {needs}, by the amount of the energy to grow, or same, or balanced |
+| Type line - tpl_type · needs - NEED_STATE × 7 | text.template | Free | SPECIAL_FAMILY | fills {needs}, by the amount of the energy to grow, or same, or balanced |
 | Type line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {El} inside the needs clause |
 | Dominance wheel - metric.element_share.percent - ELEMENT × 5 | metric | Free |   |   |
 | Wheel: release and grow zones - metric.role.pole - ELEMENT × 5 | metric | Free |   |   |
@@ -342,9 +342,9 @@ Catalogue page · Free, Seeker, Advisor · 23 fields · component `AlbumHub (in 
 | Wheel node: painted dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Wheel node: element mark - icon.el - ELEMENT × 5 | icon | Free |   |   |
 | Wheel node: share of the chart - derived.percent_of_chart - no axis | derived | Free |   |   |
-| Wheel node: role pip - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS |   |
+| Wheel node: role pip - icon.ar - DIRECTION × 2 | icon | Free |   |   |
 | Wheel node: role pip - metric.role.pole - ELEMENT × 5 | metric | Free |   |   |
-| Wheel node: role word - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
+| Wheel node: role word - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NOT_IN_STATION |   |
 | Wheel node: function name - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Wheel node: relation label - tpl_cycle_line · relation_labels - FAMILY × 5 | text.vocab | Free |   |   |
 | Chart asks: energy ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
@@ -403,7 +403,7 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |
 | Page ground: stage painting - image.dm_stage - STEM × 10 | image | Free | singleton |
 | How your edge is built - STEM.dm_mechanism - STEM × 10 | text.reading | Free |   |
-| Taichi mark inside the line - icon.inline-yy - POLARITY × 2 | icon | Free | NEW_AXIS |
+| Taichi mark inside the line - icon.inline-yy - POLARITY × 2 | icon | Free |   |
 | Edge painting - image.dm_painting - STEM × 10 | image | Free | singleton |
 
 Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 marks.
@@ -426,20 +426,20 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Energy row: element and its function - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Energy row: element and its function - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Energy row: share of the chart - derived.percent_of_chart - no axis | derived | Free |   |   |
-| Energy row: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
-| Energy row: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.reading | Free | NEW_AXIS | an energy that is not the core, by the core element and this element |
+| Energy row: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
+| Energy row: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.reading | Free |   | an energy that is not the core, by the core element and this element |
 | Energy row: nature line - STEM.ladder - STEM × 10 | text.reading | Free |   | the core's own row, self_nature |
 | Energy row: the function in plain words - tpl_ladder · function_plain - FAMILY × 5 | text.vocab | Free |   |   |
-| Energy row: In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 | text.reading | Free | NEW_AXIS |   |
+| Energy row: In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 | text.reading | Free |   |   |
 | Energy row: In you - STEM.ladder - STEM × 10 | text.reading | Free |   | where the stem has its own row (overrides in_you.\<function>.\<amount>) |
-| Energy row: You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Energy row: You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 | text.reading | Free | SPECIAL_FAMILY |   |
 | Energy row: You might notice - STEM.ladder - STEM × 10 | text.reading | Free |   | where the stem has its own row (overrides notice.\<function>.\<band>) |
-| Energy row: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |   |
-| Energy row: role pill - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS, singleton | the arrow up or down |
+| Energy row: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NOT_IN_STATION, singleton |   |
+| Energy row: role pill - icon.ar - DIRECTION × 2 | icon | Free | singleton | the arrow up or down |
 | Energy row: role pill - icon.ic-condition - CONDITION × 3 | icon | Free | singleton | the Keep pill of a Balanced chart draws ic-balanced |
-| Energy row: try line - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free | NEW_AXIS | by the function and the role |
-| Energy row: try line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | when the amount and the role pull apart |
-| Energy row: try line - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the bridging line before a bridged step |
+| Energy row: try line - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | by the function and the role |
+| Energy row: try line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | when the amount and the role pull apart |
+| Energy row: try line - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | SPECIAL_FAMILY | the bridging line before a bridged step |
 
 Fixed, the same for every reader: 6 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -457,7 +457,7 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Page ground: stage painting - image.dm_stage - STEM × 10 | image | Free | singleton |   |
 | Day Master plate - image.stem_medallion - STEM × 10 | image | Free | singleton |   |
 | Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free | singleton |   |
-| Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 | icon | Free | NEW_AXIS, singleton |   |
+| Taichi mark: the yin or yang side - icon.inline-yy - POLARITY × 2 | icon | Free | singleton |   |
 | Element line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
 | Element line - derived.dm_name - STEM × 10 | derived | Free |   | when the stem has no element line: the stem, its polarity and element in capitals |
 | Recognition line - STEM.ladder - STEM × 10 | text.reading | Free |   |   |
@@ -502,7 +502,7 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Core energy kicker - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |
 | Headline: what the core element is - tpl_ladder · element_heading - ELEMENT × 5 | text.reading | Free |   |
 | The sign: overview - STEM.dm_overview - STEM × 10 | text.reading | Free |   |
-| Taichi mark inside the overview - icon.inline-yy - POLARITY × 2 | icon | Free | NEW_AXIS |
+| Taichi mark inside the overview - icon.inline-yy - POLARITY × 2 | icon | Free |   |
 
 Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -531,10 +531,10 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Type line (a Balanced chart) - tpl_type · pattern - TEMPLATED × 1 | text.template | Free |   |   |
 | Type line (a Balanced chart) - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | fills {Fn} |
 | Type line (a Balanced chart) - tpl_type · mode - FAMILY × 5 | text.vocab | Free |   | fills {mode} |
-| Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | fills {needs}, the form balanced |
-| Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free | NEW_AXIS | the step to grow the function of the needed energy |
-| Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | when the needed energy is already abundant or dominant |
-| Start here: the step - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the bridging line before a bridged step |
+| Type line (a Balanced chart) - tpl_type · needs - NEED_STATE × 7 | text.template | Free | SPECIAL_FAMILY | fills {needs}, the form balanced |
+| Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | the step to grow the function of the needed energy |
+| Start here: the step - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | when the needed energy is already abundant or dominant |
+| Start here: the step - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | SPECIAL_FAMILY | the bridging line before a bridged step |
 | Circle: plates of the Day Masters who carry the needed energy - image.stem_medallion - STEM × 10 | image | Free |   |   |
 | Circle: plates of the Day Masters who carry the needed energy - derived.circle_seat - no axis | derived | Free |   | which stems stand in the circle: Fuel, Bond, Mirror |
 | Circle line - tpl_type · circle - TEMPLATED × 1 | text.template | Free |   |   |
@@ -580,7 +580,7 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Back row: Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
 | Eyebrow: Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
-| Core energy: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Core energy: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Core energy: ink dot - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Core energy: element mark on the dot - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Core energy: element name and character - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION, singleton |   |
@@ -631,13 +631,13 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Energy row: face chip - STEM.shadows - STEM × 10 | text.reading | Free |   | the phrase of a shadow, through an energy to release |
 | Energy row: share of the chart - derived.percent_of_chart - no axis | derived | Free |   |   |
 | Energy row: why line - tpl_now_line · core - CONDITION × 3 | text.reading | Free |   | the core's row, by condition |
-| Energy row: why line - tpl_now_line · fn_clause - CONDITION·FAMILY × 12 | text.reading | Free | NEW_AXIS | another row: by condition and function |
-| Energy row: why line - tpl_now_line · volume_clause - VOLUME × 5 | text.reading | Free | NEW_AXIS | joined with ", and": by amount |
+| Energy row: why line - tpl_now_line · fn_clause - CONDITION·FAMILY × 12 | text.reading | Free |   | another row: by condition and function |
+| Energy row: why line - tpl_now_line · volume_clause - VOLUME × 5 | text.reading | Free |   | joined with ", and": by amount |
 | Energy row: face text - STEM.gifts - STEM × 10 | text.reading | Free |   | the text of the gift |
 | Energy row: face text - STEM.shadows - STEM × 10 | text.reading | Free |   | the text of the shadow |
 | Energy row: face text - ELEMENT_PAIR.cta_verdict - ELEMENT·PAIR × 25 | text.teaser | Free |   | when the pool has no face at that door |
 | Next card: claim of the Domains reading - code.DomainsViews.claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the one or two parts of life |
+| Next card: claim of the Domains reading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the one or two parts of life |
 
 Fixed, the same for every reader: 9 interface labels, 5 icons, 2 pictures, 0 marks.
 
@@ -656,9 +656,9 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Condition pill: name - CONDITION.term - CONDITION × 3 | text.vocab | Free | singleton |   |
 | Condition pill: mark - icon.ic-condition - CONDITION × 3 | icon | Free | singleton |   |
 | Gauge: Day Master seal over the dial - image.stem_seal - STEM × 10 | image | Free | singleton |   |
-| Gauge: run dial - metric.dm_strength.score - CHART × 1 | metric | Free | NEW_AXIS, singleton |   |
-| Gauge: run dial - metric.condition.band - CHART × 1 | metric | Free | NEW_AXIS, singleton |   |
-| Gauge: takes in and spends, two brush marks - metric.intake_spend.percent - CHART × 1 | metric | Free | NEW_AXIS, singleton |   |
+| Gauge: run dial - metric.dm_strength.score - CHART × 1 | metric | Free | singleton |   |
+| Gauge: run dial - metric.condition.band - CHART × 1 | metric | Free | singleton |   |
+| Gauge: takes in and spends, two brush marks - metric.intake_spend.percent - CHART × 1 | metric | Free | singleton |   |
 | Gauge: takes in and spends, the two percents - derived.percent_of_chart - no axis | derived | Free | singleton |   |
 | Gauge: function marks of each side - icon.fn - FAMILY × 5 | icon | Free |   |   |
 | Gauge: function names of each side - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |   |
@@ -669,15 +669,15 @@ Note: Two Day Master readings are live at once. This page belongs to the one beh
 | Codex: which element is Body and which is Mind - code.RunSequence.body_mind_line - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Codex: which element is Body and which is Mind - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills both slots |
 | Codex: score line - tpl_codex_tests · score - TEMPLATED × 1 | text.template | Free |   |   |
-| Codex: score line - metric.dm_strength.score - CHART × 1 | metric | Free | NEW_AXIS | fills {score} |
-| Codex: score line - tpl_codex_tests · reason - STRENGTH_TEST_OUTCOME × 4 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | fills {reason}, by which of season and root hold |
+| Codex: score line - metric.dm_strength.score - CHART × 1 | metric | Free |   | fills {score} |
+| Codex: score line - tpl_codex_tests · reason - STRENGTH_TEST_OUTCOME × 4 | text.template | Free | SPECIAL_FAMILY | fills {reason}, by which of season and root hold |
 | Codex: score line - CONDITION.term - CONDITION × 3 | text.vocab | Free |   | fills {Condition} |
 | Codex: score line - CONDITION.run_short - CONDITION × 3 | text.reading | Free |   | fills {run}, in small letters |
 | Codex: score line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {Core} inside the reason |
 | Codex: test row, passed or not and its points - derived.dm_strength_tests - no axis | derived | Free |   |   |
-| Codex: test row, the line - tpl_codex_tests · season - TEST_RESULT × 3 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | the Season row |
-| Codex: test row, the line - tpl_codex_tests · root - TEST_RESULT × 3 (2 to write) | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | the Root row |
-| Codex: test row, the line - tpl_codex_tests · allies - TEST_RESULT × 3 (2 to write) | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | the Allies row |
+| Codex: test row, the line - tpl_codex_tests · season - TEST_RESULT × 3 | text.template | Free | SPECIAL_FAMILY | the Season row |
+| Codex: test row, the line - tpl_codex_tests · root - TEST_RESULT × 3 (2 to write) | text.template | Free | SPECIAL_FAMILY | the Root row |
+| Codex: test row, the line - tpl_codex_tests · allies - TEST_RESULT × 3 (2 to write) | text.template | Free | SPECIAL_FAMILY | the Allies row |
 | Codex: test row, the line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {MonthEl} and {Core} |
 
 Fixed, the same for every reader: 14 interface labels, 5 icons, 1 picture, 1 mark.
@@ -726,8 +726,8 @@ Catalogue page · Free, Seeker, Advisor · 24 fields · component `EnergyTile, F
 | Function tile: function line - tpl_relation_row · pattern - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Function tile: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the element |
 | Function tile: function line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | fills the function |
-| Function tile: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Function tile: role pill - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS | the arrow up or down |
+| Function tile: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NOT_IN_STATION |   |
+| Function tile: role pill - icon.ar - DIRECTION × 2 | icon | Free |   | the arrow up or down |
 | Function tile: role pill - icon.ic-condition - CONDITION × 3 | icon | Free |   | the Keep pill of a Balanced chart draws ic-balanced |
 
 **Every other field (13 fields, 20 rows).**
@@ -736,23 +736,23 @@ Catalogue page · Free, Seeker, Advisor · 24 fields · component `EnergyTile, F
 |---|---|---|---|---|
 | Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Pager: the energy before and the energy after - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
-| Energy tile: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Energy tile: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Energy tile: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25 | text.teaser | Free |   | a yang Day Master |
 | Energy tile: headline - ELEMENT_PAIR.head_yin - ELEMENT·PAIR × 25 | text.reading | Free |   | a yin Day Master |
 | Energy tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills {El} |
 | Energy tile: headline - STEM.archetype_name - STEM × 10 | text.vocab | Free |   | fills {the archetype} |
-| Energy tile: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.teaser | Free | NEW_AXIS | an energy that is not the core, by the core element and this element |
+| Energy tile: nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.teaser | Free |   | an energy that is not the core, by the core element and this element |
 | Energy tile: nature line - STEM.ladder - STEM × 10 | text.reading | Free |   | the core's own row, self_nature |
 | Energy tile: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5 | text.template | Free | NOT_IN_STATION |   |
 | Energy tile: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the element |
-| Function tile: three words - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free | NEW_AXIS | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
+| Function tile: three words - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free |   | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
 | Function tile: measure name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   |   |
 | Function tile: level mark - metric.function_measure.level - FUNCTION_MEASURE × 15 | metric | Free |   |   |
 | Function tile: thread and bead - metric.function_measure.level - FUNCTION_MEASURE × 15 | metric | Free |   |   |
 | Function tile: the two ends of the thread - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   |   |
 | Function tile: teaser line - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 | text.teaser | Free |   | an energy to release that the chart holds enough of: the opening beat of its advice, "Seek {Element}, the {Function} energy." |
-| Function tile: teaser line - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free | NEW_AXIS | else the last sentence of the step, by function and role |
-| Function tile: teaser line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | else the last sentence of the bridged step |
+| Function tile: teaser line - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | else the last sentence of the step, by function and role |
+| Function tile: teaser line - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | else the last sentence of the bridged step |
 | Function tile: function mark inside the teaser - icon.fn - FAMILY × 5 | icon | Free |   |   |
 
 Fixed, the same for every reader: 7 interface labels, 3 icons, 1 picture, 2 marks.
@@ -768,10 +768,10 @@ Reading page · Free, Seeker, Advisor · 7 fields · component `FunctionPages`.
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Eyebrow: function mark - icon.fn - FAMILY × 5 | icon | Free |   |   |
-| Keyword strip - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free | NEW_AXIS | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
-| Keyword: heading - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free | NEW_AXIS | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
-| Keyword: reading - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.reading | Free | NEW_AXIS |   |
-| Closing painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Keyword strip - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free |   | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
+| Keyword: heading - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free |   | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
+| Keyword: reading - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.reading | Free |   |   |
+| Closing painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 
 Fixed, the same for every reader: 6 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -788,7 +788,7 @@ Reading page · Free, Seeker, Advisor · 11 fields · component `FunctionPages`.
 | Heading: the function name - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |
 | Heading: function mark - icon.fn - FAMILY × 5 | icon | Free |   |
 | Measure: name - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   |
-| Measure: where you stand, in words - code.MetricBars.stand_words - LEVEL × 5 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| Measure: where you stand, in words - code.MetricBars.stand_words - LEVEL × 5 | text.template | Free | SPECIAL_FAMILY, NOT_IN_STATION |
 | Measure: ask line - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.reading | Free |   |
 | Measure: level mark - metric.function_measure.level - FUNCTION_MEASURE × 15 | metric | Free |   |
 | Measure: thread and bead - metric.function_measure.level - FUNCTION_MEASURE × 15 | metric | Free |   |
@@ -812,10 +812,10 @@ Reading page · Free, Seeker, Advisor · 8 fields · component `FunctionPages`.
 | Title - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION, singleton | fills the element |
 | Title - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION, singleton | fills the function |
 | Definition: lead sentence - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 | text.reading | Free |   | definition_catalyst, definition_friction or definition_balanced, by the role of the energy and the condition of the chart |
-| Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Definition: the rest - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 | text.reading | Free |   | the second sentence of the pair's definition, and the whole text on a Balanced chart or when two gods share the energy |
-| Definition: the rest - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.reading | Free | NEW_AXIS | the lead god's own tail, the part define at the energy's pole |
-| In you it shows as: keywords - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free | NEW_AXIS | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
+| Definition: the rest - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.reading | Free |   | the lead god's own tail, the part define at the energy's pole |
+| In you it shows as: keywords - ELEMENT_GOD.fn_reading - ELEMENT·GOD·DIRECTION × 100 | text.vocab | Free |   | the ledger words of the lead god's cell at the energy's pole. Two gods under 60% each blend their ledgers |
 
 Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -830,11 +830,11 @@ Reading page · Free, Seeker, Advisor · 11 fields · component `FunctionPages`.
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Head: function mark - icon.fn - FAMILY × 5 | icon | Free |   |   |
-| Head: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |   |
-| Head: role pill - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS, singleton | the arrow up or down |
+| Head: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NOT_IN_STATION, singleton |   |
+| Head: role pill - icon.ar - DIRECTION × 2 | icon | Free | singleton | the arrow up or down |
 | Head: role pill - icon.ic-condition - CONDITION × 3 | icon | Free | singleton | the Keep pill of a Balanced chart draws ic-balanced |
-| State line - ELEMENT_PAIR.carry - ELEMENT·PAIR·CARRY_STATE × 115 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | when the amount speaks: missing, wide, spared, thin, excess or unrooted. Its clause and its remedy joined |
-| State line - ELEMENT_PAIR.carry_yin - ELEMENT·PAIR·CARRY_STATE × 115 (8 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | a yin Day Master, where the pair holds its own wording |
+| State line - ELEMENT_PAIR.carry - ELEMENT·PAIR·CARRY_STATE × 115 | text.reading | Free | SPECIAL_FAMILY | when the amount speaks: missing, wide, spared, thin, excess or unrooted. Its clause and its remedy joined |
+| State line - ELEMENT_PAIR.carry_yin - ELEMENT·PAIR·CARRY_STATE × 115 (8 to write) | text.reading | Free | SPECIAL_FAMILY | a yin Day Master, where the pair holds its own wording |
 | State line - ELEMENT_PAIR.mechanism - ELEMENT·PAIR × 25 | text.reading | Free |   | else the turn of the mechanism: friction_turn for an energy to release, catalyst_turn for one to grow |
 | State line - ELEMENT_PAIR.mechanism_yin - ELEMENT·PAIR × 25 (19 to write) | text.reading | Free |   | a yin Day Master, where the pair holds its own turn |
 | Remedy door: the energy to seek - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 | text.reading | Free |   |   |
@@ -842,9 +842,9 @@ Reading page · Free, Seeker, Advisor · 11 fields · component `FunctionPages`.
 | Remedy door: element mark on the dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
 | Remedy door: function badge - icon.fn - FAMILY × 5 | icon | Free |   |   |
 | Advice - ELEMENT_PAIR.function - ELEMENT·PAIR × 25 | text.reading | Free |   |   |
-| To try - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free | NEW_AXIS | by the function and the role |
-| To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | when the amount and the role pull apart |
-| To try - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the bridging line before a bridged step |
+| To try - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | by the function and the role |
+| To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | when the amount and the role pull apart |
+| To try - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | SPECIAL_FAMILY | the bridging line before a bridged step |
 
 Fixed, the same for every reader: 7 interface labels, 3 icons, 1 picture, 0 marks.
 
@@ -859,16 +859,16 @@ Reading page · Free, Seeker, Advisor · 8 fields · component `FunctionPages`.
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Head: function mark - icon.fn - FAMILY × 5 | icon | Free |   |   |
-| Head: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |   |
-| Head: role pill - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS, singleton | the arrow up or down |
+| Head: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NOT_IN_STATION, singleton |   |
+| Head: role pill - icon.ar - DIRECTION × 2 | icon | Free | singleton | the arrow up or down |
 | Head: role pill - icon.ic-condition - CONDITION × 3 | icon | Free | singleton | the Keep pill of a Balanced chart draws ic-balanced |
 | Where it runs: lead line - ELEMENT_GOD.edge - ELEMENT·GOD × 50 | text.reading | Free |   |   |
 | Where it runs: lead line - ELEMENT_GOD.edge_latent - ELEMENT·GOD × 50 | text.reading | Free |   | planned: an energy to grow that the chart holds thin or absent. Today a thin energy shows the written lead and an absent one shows nothing |
 | Where it runs: three doors, the part of life - ELEMENT_GOD.edge - ELEMENT·GOD × 50 | text.vocab | Free |   |   |
-| Where it runs: three doors, the mark - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
-| To try - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free | NEW_AXIS | by the function and the role |
-| To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | when the amount and the role pull apart |
-| To try - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the bridging line before a bridged step |
+| Where it runs: three doors, the mark - icon.dom - DOMAIN × 8 | icon | Free |   |   |
+| To try - tpl_ladder · try - FAMILY·POLE × 15 | text.reading | Free |   | by the function and the role |
+| To try - tpl_ladder · try_bridged - FAMILY·BRIDGE × 10 | text.reading | Free | SPECIAL_FAMILY | when the amount and the role pull apart |
+| To try - tpl_ladder · bridge - BRIDGE × 2 | text.reading | Free | SPECIAL_FAMILY | the bridging line before a bridged step |
 
 Fixed, the same for every reader: 4 interface labels, 3 icons, 1 picture, 0 marks.
 
@@ -886,9 +886,9 @@ Reading page · Free, Seeker, Advisor · 8 fields · component `EnergyPages`.
 | Share box: element mark on the dot - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Share box: share of the chart - derived.percent_of_chart - no axis | derived | Free | singleton |   |
 | Share box: amount mark - metric.volume.band - ELEMENT × 5 | metric | Free | singleton |   |
-| In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 | text.reading | Free | NEW_AXIS |   |
+| In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 | text.reading | Free |   |   |
 | In you - STEM.ladder - STEM × 10 | text.reading | Free |   | where the stem has its own row (overrides in_you.\<function>.\<amount>) |
-| You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| You might notice - tpl_ladder · notice - FAMILY·LEVEL_BAND × 15 | text.reading | Free | SPECIAL_FAMILY |   |
 | You might notice - STEM.ladder - STEM × 10 | text.reading | Free |   | where the stem has its own row (overrides notice.\<function>.\<band>) |
 
 Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 1 mark.
@@ -903,7 +903,7 @@ Reading page · Free, Seeker, Advisor · 11 fields · component `EnergyPages`.
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Back row: element name - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
-| Nature card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Nature card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Nature card: eyebrow - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Nature card: headline - ELEMENT_PAIR.head - ELEMENT·PAIR × 25 | text.reading | Free |   | a yang Day Master |
 | Nature card: headline - ELEMENT_PAIR.head_yin - ELEMENT·PAIR × 25 | text.reading | Free |   | a yin Day Master |
@@ -915,7 +915,7 @@ Reading page · Free, Seeker, Advisor · 11 fields · component `EnergyPages`.
 | Nature card: element mark on that dot - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Nature card: caption of the mark - code.EnergyJourney.RelationMark - FAMILY × 5 | text.template | Free | NOT_IN_STATION |   |
 | Nature card: caption of the mark - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the element |
-| Nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.reading | Free | NEW_AXIS | an energy that is not the core, by the core element and this element |
+| Nature line - tpl_ladder · nature_pair - ELEMENT_PAIR_OTHER × 20 | text.reading | Free |   | an energy that is not the core, by the core element and this element |
 | Nature line - STEM.ladder - STEM × 10 | text.reading | Free |   | the core's own row, self_nature |
 
 Fixed, the same for every reader: 5 interface labels, 2 icons, 1 picture, 0 marks.
@@ -959,7 +959,7 @@ Art page · Free, Seeker, Advisor · 13 fields · component `JourneyStage (the s
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
 | Card: stem line - derived.dm_name - STEM × 10 | derived | Free |   |
-| Card: taichi mark - icon.inline-yy - POLARITY × 2 | icon | Free | NEW_AXIS |
+| Card: taichi mark - icon.inline-yy - POLARITY × 2 | icon | Free |   |
 | Card: Day Master plate - image.stem_medallion - STEM × 10 | image | Free |   |
 | Card: Day Master name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |
 | Card: condition pill, name - CONDITION.term - CONDITION × 3 | text.vocab | Free |   |
@@ -996,7 +996,7 @@ Reading page · Free, Seeker, Advisor · 24 fields · component `EnergySheet`.
 | Raised wheel: painted dot of each node - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Raised wheel: element mark of each node - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
 | Raised wheel: share of each node - derived.percent_of_chart - no axis | derived | Free | singleton |   |
-| Raised wheel: role pip of each node - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS, singleton |   |
+| Raised wheel: role pip of each node - icon.ar - DIRECTION × 2 | icon | Free | singleton |   |
 | Raised wheel: role pip of each node - metric.role.pole - ELEMENT × 5 | metric | Free | singleton |   |
 | Raised wheel: function name of each node - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Raised wheel: relation label of each node - tpl_cycle_line · relation_labels - FAMILY × 5 | text.vocab | Free | singleton |   |
@@ -1009,11 +1009,11 @@ Reading page · Free, Seeker, Advisor · 24 fields · component `EnergySheet`.
 | Sheet head: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the element |
 | Sheet head: function line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | fills the function |
 | Sheet head: function mark in the line - icon.fn - FAMILY × 5 | icon | Free |   |   |
-| Sheet head: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |   |
-| Sheet head: role pill - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS, singleton | the arrow up or down |
+| Sheet head: role pill - code.MergedViews.pillOf - POLE × 3 | text.vocab | Free | NOT_IN_STATION, singleton |   |
+| Sheet head: role pill - icon.ar - DIRECTION × 2 | icon | Free | singleton | the arrow up or down |
 | Sheet head: role pill - icon.ic-condition - CONDITION × 3 | icon | Free | singleton | the Keep pill of a Balanced chart draws ic-balanced |
 | Sheet head: share of the chart - derived.percent_of_chart - no axis | derived | Free | singleton |   |
-| Card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Card: scroll strip painting - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Card: relation mark - metric.relation.family - ELEMENT × 5 | metric | Free | singleton |   |
 | Card: Day Master seal in the mark - image.stem_seal - STEM × 10 | image | Free | singleton |   |
 | Card: the energy's ink dot in the mark - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
@@ -1036,7 +1036,7 @@ Utility page · Free, Seeker, Advisor · 5 fields · component `JourneyStage (th
 |---|---|---|---|---|
 | Watermark sign - icon.el - ELEMENT × 5 | icon | Free |   | the word Core and the four words Seat, Gate, Decade, Star: the mark of the core element |
 | Watermark sign - icon.ic-condition - CONDITION × 3 | icon | Free |   | the condition word |
-| Watermark sign - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS | the words Grow and Release |
+| Watermark sign - icon.ar - DIRECTION × 2 | icon | Free |   | the words Grow and Release |
 | Chip: the condition word - CONDITION.term - CONDITION × 3 | text.vocab | Free | singleton |   |
 | Chip: condition mark - icon.ic-condition - CONDITION × 3 | icon | Free | singleton |   |
 | Body: the fixed words - code.journeyData.words_sheet - TEMPLATED × 1 | text.reading | Free | NOT_IN_STATION |   |
@@ -1059,8 +1059,8 @@ Reading page · Free, Seeker, Advisor · 4 fields · component `BlueprintPage`.
 |---|---|---|---|
 | Opening painting - image.dm_painting - STEM × 10 | image | Free | singleton |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
-| Structure name - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |
-| Structure reading - tpl_depth · STRUCTURE · reading - STRUCTURE × 11 | text.reading | Advisor, locked for Free and Seeker | NEW_AXIS |
+| Structure name - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NOT_IN_STATION, singleton |
+| Structure reading - tpl_depth · STRUCTURE · reading - STRUCTURE × 11 | text.reading | Advisor, locked for Free and Seeker |   |
 
 Fixed, the same for every reader: 20 interface labels, 4 icons, 1 picture, 0 marks.
 
@@ -1073,18 +1073,18 @@ Reading page · Advisor · 10 fields · component `BlueprintPage`.
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| Ties figure: a line for each bond between gates - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor | NEW_AXIS |   |
-| Ties figure: sign of each tie - code.BlueprintFigures.TIE_ZH - BOND × 6 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| Ties figure: a line for each bond between gates - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |   |
+| Ties figure: sign of each tie - code.BlueprintFigures.TIE_ZH - BOND × 6 | text.vocab | Advisor | NOT_IN_STATION |   |
 | Ties figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Ties figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
 | Ties figure: branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |   |
 | Pairing: name - TG_PATTERN.name_en - TG_PAIRING × 9 | text.vocab | Advisor |   |   |
 | Pairing: name - TG_PATTERN.name_zh - TG_PAIRING × 9 | text.vocab | Advisor |   |   |
-| Bond: label - code.depthResolve.bond_label - BOND × 6 | text.template | Advisor | NEW_AXIS, NOT_IN_STATION |   |
-| Bond: label - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| Bond: label - code.depthResolve.bond_label - BOND × 6 | text.template | Advisor | NOT_IN_STATION |   |
+| Bond: label - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NOT_IN_STATION |   |
 | Bond: label - derived.birth_chart - no axis | derived | Advisor |   | the branch signs |
 | Pairing: line - tpl_depth · TG_PATTERN · blueprint_line - TG_PAIRING × 9 | text.reading | Advisor |   |   |
-| Bond: line - tpl_depth · TEMPLATED · bond - BOND·GATE_SET × 41 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Bond: line - tpl_depth · TEMPLATED · bond - BOND·GATE_SET × 41 | text.reading | Advisor | SPECIAL_FAMILY |   |
 | No hard bond line - tpl_depth · TEMPLATED · bond.none_hard - TEMPLATED × 1 | text.reading | Advisor |   |   |
 
 Fixed, the same for every reader: 12 interface labels, 3 icons, 1 picture, 0 marks.
@@ -1101,7 +1101,7 @@ Reading page · Advisor · 7 fields · component `BlueprintPage`.
 | Share figure: five ink dots sized by share - metric.element_share.percent - ELEMENT × 5 | metric | Advisor | singleton |   |
 | Share figure: five ink dots sized by share - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Share figure: five ink dots sized by share - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
-| Share figure: five ink dots sized by share - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor | NEW_AXIS, singleton |   |
+| Share figure: five ink dots sized by share - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor | singleton |   |
 | Share figure: percent of each element - derived.percent_of_chart - no axis | derived | Advisor | singleton |   |
 | Share figure: percent of each element - metric.element_share.percent - ELEMENT × 5 | metric | Advisor | singleton |   |
 | Share figure: element names - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION, all shown |   |
@@ -1126,20 +1126,20 @@ Note: When the chart has no season cell this page does not exist and the Seek an
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| Season figure: what the birth month asks for - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor | NEW_AXIS |   |
+| Season figure: what the birth month asks for - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |   |
 | Season figure: birth month ink dot - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Season figure: birth month ink dot - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
 | Season figure: birth month branch - derived.birth_chart - no axis | derived | Advisor | singleton |   |
 | Season figure: seals of the stems asked for - image.stem_seal - STEM × 10 | image | Advisor |   |   |
-| Season cell name - derived.season_cell - STEM·MONTH × 120 | derived | Advisor | NEW_AXIS, singleton |   |
-| Season need: label - code.depthResolve.need_label - SHOWN × 3 | text.template | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Season cell name - derived.season_cell - STEM·MONTH × 120 | derived | Advisor | singleton |   |
+| Season need: label - code.depthResolve.need_label - SHOWN × 3 | text.template | Advisor | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | Season need: label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   | fills the slot for a persona |
 | Season need: label - derived.birth_chart - no axis | derived | Advisor |   | the stem the season asks for |
-| Season figure: rank and state under each seal - code.depthResolve.need_label - SHOWN × 3 | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Season reading - tpl_depth · SEASON · reading - STEM·MONTH × 120 | text.reading | Advisor | NEW_AXIS |   |
+| Season figure: rank and state under each seal - code.depthResolve.need_label - SHOWN × 3 | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Season reading - tpl_depth · SEASON · reading - STEM·MONTH × 120 | text.reading | Advisor |   |   |
 | Season and structure bridge line - tpl_depth · TEMPLATED · bridge - TEMPLATED × 1 | text.template | Advisor |   |   |
 | Season and structure bridge line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | fills the slot {element} |
-| Season need: line - tpl_depth · GOD · season_need - GOD·SHOWN × 30 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Season need: line - tpl_depth · GOD · season_need - GOD·SHOWN × 30 | text.reading | Advisor | SPECIAL_FAMILY |   |
 | Seek and Ease: ink dots - metric.role.pole - ELEMENT × 5 | metric | Advisor | singleton |   |
 | Seek and Ease: ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Seek and Ease: ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
@@ -1155,12 +1155,12 @@ Reading page · Advisor · 6 fields · component `BlueprintPage`.
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
-| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor | NEW_AXIS |
+| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |
 | Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |
 | Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |
 | Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |
 | Seen: persona label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   |
-| Seen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor | NEW_AXIS |
+| Seen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |
 
 Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -1173,18 +1173,18 @@ Reading page · Advisor · 8 fields · component `BlueprintPage`.
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor | NEW_AXIS |   |
+| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |   |
 | Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
 | Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |   |
 | Hidden stems of the strongest seat - derived.birth_chart - no axis | derived | Advisor | singleton |   |
 | Hidden stems of the strongest seat - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
 | Hidden stems of the strongest seat - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
-| Why this structure - tpl_depth · TEMPLATED · structure_rule - STRUCTURE_RULE × 9 | text.template | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Why this structure - tpl_depth · TEMPLATED · structure_rule - STRUCTURE_RULE × 9 | text.template | Advisor | SPECIAL_FAMILY |   |
 | Why this structure - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   | fills the slot for a persona |
 | Why this structure - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | fills the slot {element} |
-| Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3 | text.reading | Advisor | NEW_AXIS, NOT_IN_STATION |   |
-| Structure state - tpl_depth · STRUCTURE · status - STRUCTURE_STATE × 87 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3 | text.reading | Advisor | NOT_IN_STATION |   |
+| Structure state - tpl_depth · STRUCTURE · status - STRUCTURE_STATE × 87 | text.reading | Advisor | SPECIAL_FAMILY |   |
 | Structure state - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   | fills the slots {breakers} and {gods} where a note has them |
 | What protects it - code.depthResolve.rescue_label - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
 | What protects it - tpl_depth · TEMPLATED · rescue - FAMILY × 5 (4 to write) | text.template | Advisor |   |   |
@@ -1202,12 +1202,12 @@ Reading page · Advisor · 7 fields · component `BlueprintPage`.
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
-| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor | NEW_AXIS |
+| Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1 | metric | Advisor |   |
 | Gates figure: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |
 | Gates figure: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |
 | Gates figure: stem and branch signs - derived.birth_chart - no axis | derived | Advisor | singleton |
 | Unseen: persona label - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   |
-| Unseen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor | NEW_AXIS |
+| Unseen: line - tpl_depth · GOD · seen - GOD·SEEN_KIND × 20 | text.reading | Advisor |   |
 | Seen and unseen closing line - tpl_depth · TEMPLATED · seen - TEMPLATED × 1 | text.reading | Advisor |   |
 
 Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 marks.
@@ -1223,21 +1223,21 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | the age span of the chapter |
+| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | the age span of the chapter |
 | Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION |   |
 | Underneath heading of the chapter - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION |   |
-| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker, locked for Free |   |   |
 | Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
-| Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY |   |
 | Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} and {g} |
-| Where it lands board: part-of-life marks - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS, all shown |   |
-| Where it lands board: part-of-life names - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, all shown |   |
-| Where it lands board: beads - metric.chapter_board.weight - DOMAIN × 8 | metric | Free | NEW_AXIS, singleton |   |
-| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS |   |
+| Where it lands board: part-of-life marks - icon.dom - DOMAIN × 8 | icon | Free | all shown |   |
+| Where it lands board: part-of-life names - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION, all shown |   |
+| Where it lands board: beads - metric.chapter_board.weight - DOMAIN × 8 | metric | Free | singleton |   |
+| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free |   |   |
 | Decade grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Free |   |   |
-| Part-of-life line of the chapter - tpl_chapters · ENERGY · chapter_domain - FAMILY·DOMAIN·DIRECTION × 80 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Part-of-life line of the chapter - tpl_chapters · ENERGY · chapter_domain - FAMILY·DOMAIN·DIRECTION × 80 | text.reading | Seeker, locked for Free |   |   |
 | Part-of-life line of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
-| Part-of-life line: mark - icon.dom - DOMAIN × 8 | icon | Seeker, locked for Free | NEW_AXIS |   |
+| Part-of-life line: mark - icon.dom - DOMAIN × 8 | icon | Seeker, locked for Free |   |   |
 | Years of this decade: year - derived.date - no axis | derived | Free |   |   |
 | Years of this decade: ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Years of this decade: ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
@@ -1248,9 +1248,9 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Decade label - derived.date - no axis | derived | Free |   | its first year |
 | Decade ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Decade ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free |   |   |
 | Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
 | Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Lock line of the years - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the slot for the year's element |
@@ -1269,9 +1269,9 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Chapter painting - image.life_chapter - GATE × 4 | image | Free | NEW_AXIS |   |
-| Chapter name - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Chapter age span and status - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | the age span of the chapter |
+| Chapter painting - image.life_chapter - GATE × 4 | image | Free |   |   |
+| Chapter name - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION |   |
+| Chapter age span and status - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | the age span of the chapter |
 | Chapter age span and status - derived.date - no axis | derived | Free |   | the year a coming chapter starts |
 | Chapter energy: element name over its ground - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Chapter energy: element name over its ground - derived.birth_chart - no axis | derived | Free | singleton | which stem and branch the gate holds |
@@ -1281,17 +1281,17 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Chapter energy: function line - code.chaptersResolve.FN_WORD - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Chapter energy: function line - metric.role.pole - ELEMENT × 5 | metric | Free | singleton | the word grow or release |
 | Chapter energy: function mark - icon.fn - FAMILY × 5 | icon | Free | singleton |   |
-| Chapter energy: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS, singleton |   |
+| Chapter energy: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free | singleton |   |
 | Chapter energy: grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Free | singleton |   |
-| Chapter lift: arrows and word - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY, singleton |   |
-| Chapter lift: arrows and word - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION, singleton |   |
+| Chapter lift: arrows and word - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY, singleton |   |
+| Chapter lift: arrows and word - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION, singleton |   |
 | Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION |   |
 | Underneath heading of the chapter - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION |   |
-| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker, locked for Free |   |   |
 | Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
-| Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY |   |
 | Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} and {g} |
-| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free |   |   |
 | Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
 | Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Decade label - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the slot for the element |
@@ -1300,8 +1300,8 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Decade label - derived.date - no axis | derived | Free |   | its first year |
 | Decade ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Decade ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS |   |
+| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free |   |   |
 | Decade grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Free |   |   |
 | Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
 
@@ -1333,7 +1333,7 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | the age span of the chapter |
+| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | the age span of the chapter |
 | Year card: head - code.ChaptersViews.year_head - TEMPLATED × 1 | text.template | Advisor, locked for Free and Seeker | NOT_IN_STATION |   |
 | Year card: head - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor, locked for Free and Seeker | NOT_IN_STATION | fills the slot for the year's element |
 | Year card: head - derived.date - no axis | derived | Advisor, locked for Free and Seeker |   |   |
@@ -1342,28 +1342,28 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Year card: new decade line - code.ChaptersViews.year_head - TEMPLATED × 1 | text.template | Advisor, locked for Free and Seeker | NOT_IN_STATION |   |
 | Year card: new decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor, locked for Free and Seeker | NOT_IN_STATION | fills the slot for the new decade's element |
 | Year card: function - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Advisor, locked for Free and Seeker | NOT_IN_STATION |   |
-| Year card: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Advisor, locked for Free and Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
-| Year card: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor, locked for Free and Seeker | NEW_AXIS |   |
+| Year card: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Advisor, locked for Free and Seeker | SPECIAL_FAMILY |   |
+| Year card: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor, locked for Free and Seeker |   |   |
 | Year card: grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Advisor, locked for Free and Seeker |   |   |
-| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker, locked for Free |   |   |
 | Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
-| Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free |   |   |
 | Working with it line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
-| Part-of-life line of the chapter - tpl_chapters · ENERGY · chapter_domain - FAMILY·DOMAIN·DIRECTION × 80 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Part-of-life line of the chapter - tpl_chapters · ENERGY · chapter_domain - FAMILY·DOMAIN·DIRECTION × 80 | text.reading | Seeker, locked for Free |   |   |
 | Part-of-life line of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
-| Part-of-life line: mark - icon.dom - DOMAIN × 8 | icon | Seeker, locked for Free | NEW_AXIS |   |
+| Part-of-life line: mark - icon.dom - DOMAIN × 8 | icon | Seeker, locked for Free |   |   |
 | Years of this decade: year - derived.date - no axis | derived | Free |   |   |
 | Years of this decade: ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Years of this decade: ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
 | Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Lock line of the years - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the slot for the year's element |
 | Lock line of the years - derived.date - no axis | derived | Free |   | this year and the last year shown |
 | Year card: energy line - tpl_chapters · ENERGY · year - FAMILY·ENERGY_STATE × 17 | text.reading | Advisor, locked for Free and Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
 | Year card: energy line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor, locked for Free and Seeker | NOT_IN_STATION | fills the slot for {el} |
-| Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Advisor, locked for Free and Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
-| Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor, locked for Free and Seeker | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Year card: landing label - code.positions.GATES - GATE × 4 | text.vocab | Advisor, locked for Free and Seeker | NEW_AXIS, NOT_IN_STATION | the gate name |
+| Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Advisor, locked for Free and Seeker | SPECIAL_FAMILY |   |
+| Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor, locked for Free and Seeker | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Year card: landing label - code.positions.GATES - GATE × 4 | text.vocab | Advisor, locked for Free and Seeker | NOT_IN_STATION | the gate name |
 | Seek: element and function - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION, singleton |   |
 | Seek: element and function - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION, singleton |   |
 | Seek: element and function - metric.role.pole - ELEMENT × 5 | metric | Seeker, locked for Free | singleton | which energies the chart grows |
@@ -1376,19 +1376,19 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Decade label - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Decade label - derived.age - no axis | derived | Free |   | the ages of the decade |
 | Decade label - derived.date - no axis | derived | Free |   | its first year |
-| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS |   |
+| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free |   |   |
 | Decade grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Free |   |   |
 | Decade ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Decade ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free |   |   |
 | Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
-| Decade ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Decade ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY |   |
 | Decade ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} and {g} |
 | Underneath heading of the decade - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION |   |
-| Year card: arriving stars - code.stars.STARS - STAR × 19 | text.vocab | Advisor, locked for Free and Seeker | NEW_AXIS, NOT_IN_STATION |   |
-| This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | text.reading | Seeker, locked for Free | NEW_AXIS |   |
-| This decade favours: part-of-life mark - icon.dom - DOMAIN × 8 | icon | Seeker, locked for Free | NEW_AXIS |   |
+| Year card: arriving stars - code.stars.STARS - STAR × 19 | text.vocab | Advisor, locked for Free and Seeker | NOT_IN_STATION |   |
+| This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | text.reading | Seeker, locked for Free |   |   |
+| This decade favours: part-of-life mark - icon.dom - DOMAIN × 8 | icon | Seeker, locked for Free |   |   |
 | Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 
 Fixed, the same for every reader: 20 interface labels, 4 icons, 2 pictures, 0 marks.
@@ -1404,12 +1404,12 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Chapter painting - image.life_chapter - GATE × 4 | image | Free | NEW_AXIS |   |
-| Chapter name - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Chapter age span and status - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | the age span of the chapter |
+| Chapter painting - image.life_chapter - GATE × 4 | image | Free |   |   |
+| Chapter name - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION |   |
+| Chapter age span and status - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | the age span of the chapter |
 | Chapter age span and status - derived.date - no axis | derived | Free |   | the year a coming chapter starts |
-| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS |   |
+| Decade lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Decade grow or release arrow - icon.ar - DIRECTION × 2 | icon | Free |   |   |
 | Decade grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Free |   |   |
 | Decade label - code.chaptersResolve.decade_label - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Decade label - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | fills the slot for the element |
@@ -1418,7 +1418,7 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Decade label - derived.date - no axis | derived | Free |   | its first year |
 | Decade ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Decade ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Decade line - tpl_chapters · ENERGY · decade - FAMILY·DIRECTION × 10 | text.reading | Seeker, locked for Free |   |   |
 | Decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | fills the slot for {el} |
 | Next card: headline of Your stars - code.depthResolve.stars_claim - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
 
@@ -1436,15 +1436,15 @@ Note: The host is ChaptersPage in DepthViews.jsx. The cards are drawn by Chapter
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Claim headline - code.chaptersResolve.claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION, singleton |   |
-| Claim headline - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton | the chapter name |
+| Claim headline - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION, singleton | the chapter name |
 | Claim headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION, singleton | fills the slot for the chapter's and the decade's element |
 | Life line: your age on the four chapters - derived.age - no axis | derived | Free | singleton |   |
 | Life line: seat dots of each gate - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Life line: seat dots of each gate - derived.birth_chart - no axis | derived | Free | singleton | which seats each gate holds |
 | Age line: ink dot of each decade - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Age line: ink dot of each decade - icon.el - ELEMENT × 5 | icon | Free | singleton |   |
-| Age line: lift arrows of each decade - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY, singleton |   |
-| Age line: lift arrows of each decade - metric.decade_strip.position - CHART × 1 | metric | Free | NEW_AXIS, singleton |   |
+| Age line: lift arrows of each decade - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY, singleton |   |
+| Age line: lift arrows of each decade - metric.decade_strip.position - CHART × 1 | metric | Free | singleton |   |
 | Age line: ages of each decade - derived.age - no axis | derived | Free | singleton |   |
 | Age line: element name of each decade - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Age line: now mark - derived.age - no axis | derived | Free | singleton |   |
@@ -1462,20 +1462,20 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Seeker |   |   |
-| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | the age span of the chapter |
-| This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | text.reading | Seeker | NEW_AXIS |   |
-| This decade favours: part-of-life mark - icon.dom - DOMAIN × 8 | icon | Seeker | NEW_AXIS |   |
-| Part-of-life line of the chapter - tpl_chapters · ENERGY · chapter_domain - FAMILY·DOMAIN·DIRECTION × 80 | text.reading | Seeker | NEW_AXIS |   |
+| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NOT_IN_STATION | the age span of the chapter |
+| This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | text.reading | Seeker |   |   |
+| This decade favours: part-of-life mark - icon.dom - DOMAIN × 8 | icon | Seeker |   |   |
+| Part-of-life line of the chapter - tpl_chapters · ENERGY · chapter_domain - FAMILY·DOMAIN·DIRECTION × 80 | text.reading | Seeker |   |   |
 | Part-of-life line of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for {el} |
-| Part-of-life line: mark - icon.dom - DOMAIN × 8 | icon | Seeker | NEW_AXIS |   |
+| Part-of-life line: mark - icon.dom - DOMAIN × 8 | icon | Seeker |   |   |
 | Years of this decade: year - derived.date - no axis | derived | Seeker |   |   |
 | Years of this decade: ink dot - image.dot_sign - ELEMENT × 5 | image | Seeker |   |   |
 | Years of this decade: ink dot - icon.el - ELEMENT × 5 | icon | Seeker |   |   |
-| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
+| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Seeker | SPECIAL_FAMILY |   |
 | Lock line of the years - code.ChaptersViews.years_lock - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
 | Lock line of the years - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for the year's element |
 | Lock line of the years - derived.date - no axis | derived | Seeker |   | this year and the last year shown |
-| Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 | text.reading | Seeker | NEW_AXIS |   |
+| Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 | text.reading | Seeker |   |   |
 | Working with it line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for {el} |
 | Seek: element and function - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION, singleton |   |
 | Seek: element and function - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Seeker | NOT_IN_STATION, singleton |   |
@@ -1486,9 +1486,9 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Seek: which decade brings it - derived.date - no axis | derived | Seeker |   | the first year of that decade |
 | Underneath heading of the chapter - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION |   |
 | Underneath heading of the chapter - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Seeker | NOT_IN_STATION |   |
-| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker | NEW_AXIS |   |
+| Chapter energy reading - tpl_chapters · ENERGY · chapter - FAMILY·GATE·DIRECTION × 40 | text.reading | Seeker |   |   |
 | Chapter energy reading - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for {el} |
-| Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
+| Chapter ground line - tpl_chapters · TEMPLATED · ground - GROUND·DIRECTION × 10 | text.reading | Seeker | SPECIAL_FAMILY |   |
 | Chapter ground line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | fills the slot for {el} and {g} |
 
 Fixed, the same for every reader: 14 interface labels, 3 icons, 1 picture, 0 marks.
@@ -1504,7 +1504,7 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | the age span of the chapter |
+| Chapter name and age span (running head) - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NOT_IN_STATION | the age span of the chapter |
 | Year card: head - code.ChaptersViews.year_head - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
 | Year card: head - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | fills the slot for the year's element |
 | Year card: head - derived.date - no axis | derived | Advisor |   |   |
@@ -1513,21 +1513,21 @@ Note: FitPages (paperFit.jsx) lays the chapters into pages that fit the screen, 
 | Year card: new decade line - code.ChaptersViews.year_head - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
 | Year card: new decade line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | fills the slot for the new decade's element |
 | Year card: function - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Advisor | NOT_IN_STATION |   |
-| Year card: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
-| Year card: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor | NEW_AXIS |   |
+| Year card: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Advisor | SPECIAL_FAMILY |   |
+| Year card: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor |   |   |
 | Year card: grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Advisor |   |   |
-| This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | text.reading | Advisor | NEW_AXIS |   |
-| This decade favours: part-of-life mark - icon.dom - DOMAIN × 8 | icon | Advisor | NEW_AXIS |   |
+| This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write) | text.reading | Advisor |   |   |
+| This decade favours: part-of-life mark - icon.dom - DOMAIN × 8 | icon | Advisor |   |   |
 | Years of this decade: year - derived.date - no axis | derived | Advisor |   |   |
 | Years of this decade: ink dot - image.dot_sign - ELEMENT × 5 | image | Advisor |   |   |
 | Years of this decade: ink dot - icon.el - ELEMENT × 5 | icon | Advisor |   |   |
-| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
-| Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Year card: landing label - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | the gate name |
+| Years of this decade: lift arrows - metric.lift.step - TIME_SPAN × 5 | metric | Advisor | SPECIAL_FAMILY |   |
+| Year card: landing label - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Year card: landing label - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NOT_IN_STATION | the gate name |
 | Year card: energy line - tpl_chapters · ENERGY · year - FAMILY·ENERGY_STATE × 17 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
 | Year card: energy line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | fills the slot for {el} |
-| Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
-| Year card: arriving stars - code.stars.STARS - STAR × 19 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Advisor | SPECIAL_FAMILY |   |
+| Year card: arriving stars - code.stars.STARS - STAR × 19 | text.vocab | Advisor | NOT_IN_STATION |   |
 
 Fixed, the same for every reader: 13 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -1542,10 +1542,10 @@ Note: Advisor. Free and Seeker see the lock page (guidance.domain.locked).
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
-| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NOT_IN_STATION | fills the slot {domain} |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
-| Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NOT_IN_STATION | fills the slot {domain} |
 | Decade heading - code.depthResolve.period_label - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
 | Decade heading - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   | fills the slot for the decade's persona |
 | Decade heading - derived.date - no axis | derived | Advisor |   | the years of the decade |
@@ -1564,30 +1564,30 @@ Note: The first page of the By position tab: how the reader is in this domain, t
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| How you are: recognition - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Free | NEW_AXIS | a seat leads the domain: its recognition |
-| How you are: recognition - tpl_domains · domain_unruled - DOMAIN × 8 (5 to write) | text.reading | Free | NEW_AXIS | no seat rules the domain |
-| How you are: recognition - tpl_domains · domain_waiting - DOMAIN × 8 (7 to write) | text.reading | Free | NEW_AXIS | its seats all lie in chapters still ahead |
-| How you are: pairing line - TG_PATTERN.domain_lines - TG_PAIRING·DOMAIN × 18 | text.reading | Free | NEW_AXIS |   |
+| How you are: recognition - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Free |   | a seat leads the domain: its recognition |
+| How you are: recognition - tpl_domains · domain_unruled - DOMAIN × 8 (5 to write) | text.reading | Free |   | no seat rules the domain |
+| How you are: recognition - tpl_domains · domain_waiting - DOMAIN × 8 (7 to write) | text.reading | Free |   | its seats all lie in chapters still ahead |
+| How you are: pairing line - TG_PATTERN.domain_lines - TG_PAIRING·DOMAIN × 18 | text.reading | Free |   |   |
 | How you are: pairing line - TG_PATTERN.fused_line - TG_PAIRING × 9 | text.reading | Free |   | both gods of the pairing sit in one gate: added after the line |
 | Seats heading - code.DepthViews.seatHead - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 | Life line: your age on the four chapters - derived.age - no axis | derived | Free | singleton |   |
 | Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Life line: seat dots, lit for this domain - derived.birth_chart - no axis | derived | Free | singleton | which seats each gate holds |
 | Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 | Seat: name - POSITION.term - GOD·POSITION × 70 | text.vocab | Seeker | NOT_IN_STATION | one seat in the gate |
 | Seat: name - GOD.persona_name - GOD × 10 | text.vocab | Seeker |   | two seats in one gate: both personas named |
-| Seat: name - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | two seats in one gate: the gate name |
+| Seat: name - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NOT_IN_STATION | two seats in one gate: the gate name |
 | Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
-| Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | the chapter name |
+| Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NOT_IN_STATION | the chapter name |
 | Seat: chapter, ages and tense - derived.date - no axis | derived | Seeker |   | the year a coming chapter starts |
-| Closing note - tpl_domains · domain_note - DOMAIN × 8 | text.reading | Free | NEW_AXIS | the station line of the part of life, where one is written |
+| Closing note - tpl_domains · domain_note - DOMAIN × 8 | text.reading | Free |   | the station line of the part of life, where one is written |
 | Closing note - code.domainsResolve.notes - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION | the notes still built in code (the birth hour not known, and the fallbacks) |
-| Closing note - code.domainsResolve.OWN - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
+| Closing note - code.domainsResolve.OWN - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION |   |
+| Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Seeker, locked for Free |   |   |
 | Seat: reading - tpl_depth · TEMPLATED · seat - TEMPLATED × 1 | text.reading | Seeker, locked for Free |   | a heavy decade of the same god runs in those years: added after a forward line |
 
 Fixed, the same for every reader: 12 interface labels, 3 icons, 1 picture, 0 marks.
@@ -1603,27 +1603,27 @@ Note: Free: the seats as a list of names under the life line, then the Seeker lo
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Lock line - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Lock line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Lock line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 | Seats heading - code.DepthViews.seatHead - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 | Life line: your age on the four chapters - derived.age - no axis | derived | Free | singleton |   |
 | Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5 | image | Free | singleton |   |
 | Life line: seat dots, lit for this domain - derived.birth_chart - no axis | derived | Free | singleton | which seats each gate holds |
 | Seat list: name - POSITION.term - GOD·POSITION × 70 | text.vocab | Free | NOT_IN_STATION | one seat in the gate |
 | Seat list: name - GOD.persona_name - GOD × 10 | text.vocab | Free |   | two seats in one gate |
-| Seat list: name - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | two seats in one gate: the gate name |
+| Seat list: name - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | two seats in one gate: the gate name |
 | Seat list: name - code.depthResolve.gap_label - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION | a gap row: its label only |
 | Seat list: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Seat list: chapter, ages and tense - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | the chapter name |
+| Seat list: chapter, ages and tense - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | the chapter name |
 | Seat list: chapter, ages and tense - derived.date - no axis | derived | Free |   | the year a coming chapter starts |
-| Closing note - tpl_domains · domain_note - DOMAIN × 8 | text.reading | Free | NEW_AXIS | the station line of the part of life, where one is written |
+| Closing note - tpl_domains · domain_note - DOMAIN × 8 | text.reading | Free |   | the station line of the part of life, where one is written |
 | Closing note - code.domainsResolve.notes - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION | the notes still built in code (the birth hour not known, and the fallbacks) |
-| Closing note - code.domainsResolve.OWN - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
+| Closing note - code.domainsResolve.OWN - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION |   |
 | Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 
 Fixed, the same for every reader: 12 interface labels, 3 icons, 1 picture, 0 marks.
 
@@ -1636,22 +1636,22 @@ Reading page · Free, Seeker, Advisor · 13 fields · component `DomainReadingPa
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Domain painting - image.domain - DOMAIN × 8 | image | Free | NEW_AXIS |   |
-| Domain mark - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
+| Domain painting - image.domain - DOMAIN × 8 | image | Free |   |   |
+| Domain mark - icon.dom - DOMAIN × 8 | icon | Free |   |   |
 | Eyebrow: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Eyebrow: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
-| Headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Free | NEW_AXIS | a seat leads the domain: its headline |
-| Headline - tpl_domains · domain_unruled_headline - DOMAIN × 8 (5 to write) | text.reading | Free | NEW_AXIS | no seat rules the domain |
-| Headline - tpl_domains · domain_waiting_headline - DOMAIN × 8 (7 to write) | text.reading | Free | NEW_AXIS | its seats all lie in chapters still ahead |
+| Eyebrow: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
+| Headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Free |   | a seat leads the domain: its headline |
+| Headline - tpl_domains · domain_unruled_headline - DOMAIN × 8 (5 to write) | text.reading | Free |   | no seat rules the domain |
+| Headline - tpl_domains · domain_waiting_headline - DOMAIN × 8 (7 to write) | text.reading | Free |   | its seats all lie in chapters still ahead |
 | Intro: how many seats rule it and where - code.depthResolve.domain_intro - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Intro: how many seats rule it and where - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
-| Intro: how many seats rule it and where - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | the chapter names |
+| Intro: how many seats rule it and where - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
+| Intro: how many seats rule it and where - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | the chapter names |
 | Measures: Weight and This year level marks - metric.domain_measure.level - DOMAIN_MEASURE × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measures: Weight cue - metric.domain_measure.level - DOMAIN_MEASURE × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Measures: This year cue - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Measures: This year cue - metric.parts_of_life.level - DOMAIN × 8 | metric | Free | NEW_AXIS | the outcome the word names |
+| Measures: This year cue - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Measures: This year cue - metric.parts_of_life.level - DOMAIN × 8 | metric | Free |   | the outcome the word names |
 | Measures: How it comes thread - metric.domain_measure.level - DOMAIN_MEASURE × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measure line (planned) - MEASURES.domain_line - DOMAIN_MEASURE·BAND × 9 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measure ask line (planned) - MEASURES.domain_ask - DOMAIN_MEASURE × 3 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY |   |
@@ -1669,29 +1669,29 @@ Note: Seeker and Advisor: a page the seats run on to, two seats to a page.
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
-| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION | fills the slot {domain} |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Seeker |   |   |
 | Seats heading - code.DepthViews.seatHead - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
-| Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Seats heading - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION | fills the slot {domain} |
 | Seat: name - POSITION.term - GOD·POSITION × 70 | text.vocab | Seeker | NOT_IN_STATION | one seat in the gate |
 | Seat: name - GOD.persona_name - GOD × 10 | text.vocab | Seeker |   | two seats in one gate: both personas named |
-| Seat: name - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | two seats in one gate: the gate name |
+| Seat: name - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NOT_IN_STATION | two seats in one gate: the gate name |
 | Life line: your age on the four chapters - derived.age - no axis | derived | Seeker | singleton |   |
 | Life line: seat dots, lit for this domain - image.dot_sign - ELEMENT × 5 | image | Seeker | singleton |   |
 | Life line: seat dots, lit for this domain - derived.birth_chart - no axis | derived | Seeker | singleton | which seats each gate holds |
 | Seat: chapter, ages and tense - code.depthResolve.seat_meta - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
-| Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | the chapter name |
+| Seat: chapter, ages and tense - code.positions.GATES - GATE × 4 | text.vocab | Seeker | NOT_IN_STATION | the chapter name |
 | Seat: chapter, ages and tense - derived.date - no axis | derived | Seeker |   | the year a coming chapter starts |
-| Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Seeker | NEW_AXIS |   |
+| Seat: reading - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.reading | Seeker |   |   |
 | Seat: reading - tpl_depth · TEMPLATED · seat - TEMPLATED × 1 | text.reading | Seeker |   | a heavy decade of the same god runs in those years: added after a forward line |
 | Gap row - code.depthResolve.gap_label - TEMPLATED × 1 | text.reading | Seeker | NOT_IN_STATION |   |
-| Gap row - tpl_domains · domain_gaps - DOMAIN·GATE × 21 | text.reading | Seeker | NEW_AXIS |   |
-| Gap row - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
-| Closing note - tpl_domains · domain_note - DOMAIN × 8 | text.reading | Seeker | NEW_AXIS | the station line of the part of life, where one is written |
+| Gap row - tpl_domains · domain_gaps - DOMAIN·GATE × 21 | text.reading | Seeker |   |   |
+| Gap row - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION | fills the slot {domain} |
+| Closing note - tpl_domains · domain_note - DOMAIN × 8 | text.reading | Seeker |   | the station line of the part of life, where one is written |
 | Closing note - code.domainsResolve.notes - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION | the notes still built in code (the birth hour not known, and the fallbacks) |
-| Closing note - code.domainsResolve.OWN - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION |   |
+| Closing note - code.domainsResolve.OWN - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION |   |
 | Door to Life Chapters - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
-| Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Door to Life Chapters - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION | fills the slot {domain} |
 
 Fixed, the same for every reader: 11 interface labels, 3 icons, 1 picture, 0 marks.
 
@@ -1706,14 +1706,14 @@ Note: Advisor. Free and Seeker see the lock page (guidance.domain.locked).
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Back row: the domain name - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
-| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Back row: the domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NOT_IN_STATION | fills the slot {domain} |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Empty tab line - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
-| Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
+| Empty tab line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Advisor | NOT_IN_STATION | fills the slot {domain} |
 | Year heading - code.depthResolve.period_label - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
 | Year heading - GOD.persona_name - GOD × 10 | text.vocab | Advisor |   | fills the slot for the year's persona |
 | Year heading - derived.date - no axis | derived | Advisor |   | the year |
-| Year line - tpl_depth · GOD · year_domain - GOD·DOMAIN × 30 | text.reading | Advisor | NEW_AXIS |   |
+| Year line - tpl_depth · GOD · year_domain - GOD·DOMAIN × 30 | text.reading | Advisor |   |   |
 
 Fixed, the same for every reader: 2 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -1729,9 +1729,9 @@ Note: A catalogue: eight painted scrolls side by side, one in view at a time. Th
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Scroll: headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.teaser | Free | NEW_AXIS | a seat leads the domain: its headline |
-| Scroll: headline - tpl_domains · domain_unruled_headline - DOMAIN × 8 (5 to write) | text.reading | Free | NEW_AXIS | no seat rules the domain |
-| Scroll: headline - tpl_domains · domain_waiting_headline - DOMAIN × 8 (7 to write) | text.reading | Free | NEW_AXIS | its seats all lie in chapters still ahead |
+| Scroll: headline - POSITION.domain_climb - GOD·POSITION·DOMAIN × 160 | text.teaser | Free |   | a seat leads the domain: its headline |
+| Scroll: headline - tpl_domains · domain_unruled_headline - DOMAIN × 8 (5 to write) | text.reading | Free |   | no seat rules the domain |
+| Scroll: headline - tpl_domains · domain_waiting_headline - DOMAIN × 8 (7 to write) | text.reading | Free |   | its seats all lie in chapters still ahead |
 | Scroll: seat pips - derived.birth_chart - no axis | derived | Free |   | the seats that rule this domain |
 | Scroll: seat pips - derived.element_colour - ELEMENT × 5 | derived | Free |   | each pip in its seat's element colour |
 
@@ -1739,14 +1739,14 @@ Note: A catalogue: eight painted scrolls side by side, one in view at a time. Th
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Scroll: domain painting - image.domain - DOMAIN × 8 | image | Free | NEW_AXIS |   |
-| Scroll: domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Scroll: domain mark - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
+| Scroll: domain painting - image.domain - DOMAIN × 8 | image | Free |   |   |
+| Scroll: domain name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION |   |
+| Scroll: domain mark - icon.dom - DOMAIN × 8 | icon | Free |   |   |
 | Scroll: read button - code.DepthViews.domain_frames - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Scroll: read button - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | fills the slot {domain} |
-| Index of the eight domains - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
+| Scroll: read button - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | fills the slot {domain} |
+| Index of the eight domains - icon.dom - DOMAIN × 8 | icon | Free |   |   |
 | Next card: headline of Your life chapters - code.JourneyStage.v5Next - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Next card: headline of Your life chapters - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | the chapter name |
+| Next card: headline of Your life chapters - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | the chapter name |
 
 Fixed, the same for every reader: 14 interface labels, 2 icons, 2 pictures, 0 marks.
 
@@ -1762,23 +1762,23 @@ Note: A catalogue: the handscroll with four scenes (Domains, Life Chapters, Star
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Scene painting - image.domain - DOMAIN × 8 | image | Free | NEW_AXIS | Domains: the painting of the heaviest domain |
-| Scene painting - image.life_chapter - GATE × 4 | image | Free | NEW_AXIS | Life Chapters: the painting of the chapter the reader is in |
-| Scene painting - image.star_family - STAR_FAMILY × 8 | image | Free | NEW_AXIS, SPECIAL_FAMILY | Stars: the painting of the first guest's family |
+| Scene painting - image.domain - DOMAIN × 8 | image | Free |   | Domains: the painting of the heaviest domain |
+| Scene painting - image.life_chapter - GATE × 4 | image | Free |   | Life Chapters: the painting of the chapter the reader is in |
+| Scene painting - image.star_family - STAR_FAMILY × 8 | image | Free | SPECIAL_FAMILY | Stars: the painting of the first guest's family |
 | Scene painting - image.dm_painting - STEM × 10 | image | Free |   | Blueprint: the Day Master's first painting |
-| Blueprint scene: structure name in Chinese - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
+| Blueprint scene: structure name in Chinese - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NOT_IN_STATION |   |
 | Day Master seal - image.stem_seal - STEM × 10 | image | Free |   |   |
-| Stars scene: first guests and how many more - code.stars.STARS - STAR × 19 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Stars scene: first guests and how many more - metric.star_count.number - CHART × 1 | metric | Free | NEW_AXIS | "and {n} more" |
+| Stars scene: first guests and how many more - code.stars.STARS - STAR × 19 | text.vocab | Free | NOT_IN_STATION |   |
+| Stars scene: first guests and how many more - metric.star_count.number - CHART × 1 | metric | Free |   | "and {n} more" |
 | Day Master archetype name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
-| Domains scene: marks of the heaviest domains - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
-| Life Chapters scene: the chapter you are in - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
+| Domains scene: marks of the heaviest domains - icon.dom - DOMAIN × 8 | icon | Free |   |   |
+| Life Chapters scene: the chapter you are in - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION |   |
 | Scene headline - code.JourneyStage.v5Next - TEMPLATED × 1 | text.teaser | Free | NOT_IN_STATION | Life Chapters: You are in your {chapter} |
 | Scene headline - code.DomainsViews.claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION | Domains: which parts of life carry the most weight |
-| Scene headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | Domains: the one or two domain names |
-| Scene headline - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | Life Chapters: the chapter name |
+| Scene headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | Domains: the one or two domain names |
+| Scene headline - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION | Life Chapters: the chapter name |
 | Scene headline - code.depthResolve.stars_claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION | Stars |
-| Scene headline - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | Blueprint: "A {name} structure" |
+| Scene headline - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NOT_IN_STATION | Blueprint: "A {name} structure" |
 
 Fixed, the same for every reader: 24 interface labels, 4 icons, 3 pictures, 0 marks.
 
@@ -1823,7 +1823,7 @@ Note: Free and Seeker: the last page when the locks do not fit under the last gu
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Lock line of the guests your years bring - code.DepthViews.stars_years_lock - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Lock line of the guests your years bring - derived.date - no axis | derived | Free |   | the first and the last year |
-| Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
+| Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Free | NOT_IN_STATION |   |
 
 Fixed, the same for every reader: 9 interface labels, 3 icons, 2 pictures, 0 marks.
 
@@ -1838,18 +1838,18 @@ Note: One template for the three groups: guests who help, guests who test, guest
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Star family painting - image.star_family - STAR_FAMILY × 8 | image | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Guest: name and Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |   |
+| Star family painting - image.star_family - STAR_FAMILY × 8 | image | Free | SPECIAL_FAMILY |   |
+| Guest: name and Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Guest: where it sits or when it comes - code.depthResolve.star_where - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION, singleton |   |
-| Guest: where it sits or when it comes - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton | the gate and chapter names |
+| Guest: where it sits or when it comes - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION, singleton | the gate and chapter names |
 | Guest: where it sits or when it comes - GOD.persona_name - GOD × 10 | text.vocab | Free | singleton | the persona of the decade it comes with |
 | Guest: where it sits or when it comes - derived.date - no axis | derived | Free | singleton | a year |
 | Guest reading: gate label - code.depthResolve.star_where - TEMPLATED × 1 | text.template | Seeker, locked for Free | NOT_IN_STATION |   |
-| Guest reading: gate label - code.positions.GATES - GATE × 4 | text.vocab | Seeker, locked for Free | NEW_AXIS, NOT_IN_STATION | the gate and chapter names |
-| Guest: one line - tpl_stars · STAR · line - STAR × 19 | text.reading | Free | NEW_AXIS |   |
-| Guest reading: at a gate - tpl_stars · STAR · reading - STAR·GATE × 68 | text.reading | Seeker, locked for Free | NEW_AXIS |   |
-| Guest reading: arriving with a decade - tpl_stars · STAR · arriving - STAR × 19 (18 to write) | text.reading | Seeker, locked for Free | NEW_AXIS |   |
-| Empty Seat note - tpl_stars · TEMPLATED · star_void - STAR_KIND × 2 | text.reading | Seeker, locked for Free | NEW_AXIS | under a helping or a testing star that shares a place with the Empty Seat |
+| Guest reading: gate label - code.positions.GATES - GATE × 4 | text.vocab | Seeker, locked for Free | NOT_IN_STATION | the gate and chapter names |
+| Guest: one line - tpl_stars · STAR · line - STAR × 19 | text.reading | Free |   |   |
+| Guest reading: at a gate - tpl_stars · STAR · reading - STAR·GATE × 68 | text.reading | Seeker, locked for Free |   |   |
+| Guest reading: arriving with a decade - tpl_stars · STAR · arriving - STAR × 19 (18 to write) | text.reading | Seeker, locked for Free |   |   |
+| Empty Seat note - tpl_stars · TEMPLATED · star_void - STAR_KIND × 2 | text.reading | Seeker, locked for Free |   | under a helping or a testing star that shares a place with the Empty Seat |
 | Empty Seat note - tpl_stars · TEMPLATED · star_void.own - TEMPLATED × 1 | text.reading | Seeker, locked for Free |   | on the Empty Seat's own card |
 
 Fixed, the same for every reader: 7 interface labels, 2 icons, 1 picture, 0 marks.
@@ -1866,8 +1866,8 @@ Note: When the chart holds no star and none is on its way, this page also carrie
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Claim headline - code.depthResolve.stars_claim - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION, singleton |   |
-| Claim headline - metric.star_count.number - CHART × 1 | metric | Free | NEW_AXIS, singleton | the count in words |
-| Who is here: star names - code.stars.STARS - STAR × 19 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |   |
+| Claim headline - metric.star_count.number - CHART × 1 | metric | Free | singleton | the count in words |
+| Who is here: star names - code.stars.STARS - STAR × 19 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Who is here: star names - derived.date - no axis | derived | Free | singleton | a guest on its way: the years of its decade |
 
 Fixed, the same for every reader: 7 interface labels, 3 icons, 1 picture, 0 marks.
@@ -1884,9 +1884,9 @@ Note: Advisor: the guests this year and the next four bring.
 |---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |
 | Year guest: the years it visits - derived.date - no axis | derived | Advisor |   |
-| Year guest: name and Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION |
-| Year guest: reading - tpl_stars · STAR · arriving - STAR × 19 (18 to write) | text.reading | Advisor | NEW_AXIS |
-| Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION |
+| Year guest: name and Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Advisor | NOT_IN_STATION |
+| Year guest: reading - tpl_stars · STAR · arriving - STAR × 19 (18 to write) | text.reading | Advisor |   |
+| Next card: headline of Your energy blueprint - code.chartDepth.STRUCTURE_NAME - STRUCTURE × 11 | text.vocab | Advisor | NOT_IN_STATION |
 
 Fixed, the same for every reader: 8 interface labels, 3 icons, 2 pictures, 0 marks.
 
@@ -1902,10 +1902,10 @@ Note: Every string of the Codex is code text in CodexScreen.jsx, with no station
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION, all shown |   |
-| Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free, locked for Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) | text.template | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION, singleton |   |
+| Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | SPECIAL_FAMILY, NOT_IN_STATION, all shown |   |
+| Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free, locked for Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) | text.template | Free | SPECIAL_FAMILY, NOT_IN_STATION, singleton |   |
 | In your chart line - derived.birth_chart - no axis | derived | Free | singleton | the pillars, the Day Master, the count of each element |
 | In your chart line - GOD.persona_name - GOD × 10 | text.vocab | Free | singleton | The Council: the personas on the three stems |
 | In your chart line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION, singleton | the element names |
@@ -1927,7 +1927,7 @@ Note: Every string of the Codex is code text in CodexScreen.jsx, with no station
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) | text.template | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) | text.template | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | In your chart line - derived.birth_chart - no axis | derived | Free |   | the pillars, the Day Master, the count of each element |
 | In your chart line - GOD.persona_name - GOD × 10 | text.vocab | Free |   | The Council: the personas on the three stems |
 | In your chart line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element names |
@@ -1937,9 +1937,9 @@ Note: Every string of the Codex is code text in CodexScreen.jsx, with no station
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
-| Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION, all shown |
-| Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
-| Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free, locked for Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| Entry title and sign - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | SPECIAL_FAMILY, NOT_IN_STATION, all shown |
+| Entry definition - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free | SPECIAL_FAMILY, NOT_IN_STATION |
+| Entry explanation - code.CodexScreen.ENTRIES - CODEX_ENTRY × 8 | text.reading | Free, locked for Free | SPECIAL_FAMILY, NOT_IN_STATION |
 
 Free and locked for Free, the field "Entry explanation": e.body: two paragraphs (CodexScreen.jsx:206 to 231). For the five Seeker entries Free sees them blurred, with the button "Unlock with Seeker". The three basic entries are open to Free. from and locked_for both hold free on purpose: three of the eight entries are Free's and five are Seeker's (CodexScreen.jsx:31 to 116), so Free reads some and meets a lock on the others (ruling 54).
 
@@ -1959,24 +1959,24 @@ Note: The day's header and two tiles. A tap on a day of the week or on a day to 
 |---|---|---|---|---|
 | Header: element ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Header: element ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS |   |
+| Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2 | icon | Free |   |   |
 | Header: grow or release arrow on the dot - metric.role.pole - ELEMENT × 5 | metric | Free |   | which arrow: the role of that element in the reader's chart |
 | Header: eyebrow (the date and the element of the day) - derived.date - no axis | derived | Free |   |   |
 | Header: eyebrow (the date and the element of the day) - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element of the day's stem |
-| Header: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
-| Header: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
+| Header: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
+| Header: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Header: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | slot {el}: the element of the period |
 | Header: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   | the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures) |
 | Header: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | the last word: the function the period stem belongs to |
-| Header: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the rule that picks the two or three words |
-| Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Tile "How it sits with you": bead on the weighs to lifts thread - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY | a landing leads the period |
+| Header: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | SPECIAL_FAMILY | the rule that picks the two or three words |
+| Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Tile "How it sits with you": bead on the weighs to lifts thread - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.teaser | Free | SPECIAL_FAMILY | a landing leads the period |
 | Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land.void - TEMPLATED × 1 | text.reading | Free |   | a Void day |
 | Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1 | text.reading | Free |   | nothing leads the period |
-| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | a calendar mark leads: a new month, a new year, the birthday, a new gate |
-| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the reader's own day returns or turns over |
-| Tile "How it sits with you": first sentence of the reading - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | a star day leads |
+| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) | text.reading | Free | SPECIAL_FAMILY | a calendar mark leads: a new month, a new year, the birthday, a new gate |
+| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 | text.reading | Free | SPECIAL_FAMILY | the reader's own day returns or turns over |
+| Tile "How it sits with you": first sentence of the reading - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) | text.reading | Free | SPECIAL_FAMILY | a star day leads |
 | Tile "Your condition": headline - code.AlmanacDayB1.condition_head - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Tile "Your condition": headline - code.dayMetrics.labels - DAY_MEASURE × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | slots: the measure that runs highest and the one that runs lowest |
 | Tile "Your condition": level stroke of each measure - metric.day_measure.level - DAY_MEASURE × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
@@ -2011,14 +2011,14 @@ Note: One section a measure, laid one to three to a page. Free reads "A line for
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Measure: name - code.dayMetrics.labels - DAY_MEASURE × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
 | Measure: icon - icon.dm-measure - DAY_MEASURE × 5 | icon | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Measure: where it stands, in words - code.MetricBars.stand_words - LEVEL × 5 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Measure: where it stands, in words - code.MetricBars.stand_words - LEVEL × 5 | text.template | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | Measure: where it stands, in words - code.dayMetrics.labels - DAY_MEASURE × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | slot: the end the thread leans to |
 | Measure: level stroke - metric.day_measure.level - DAY_MEASURE × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measure: bead on the Instinct to Intellect thread - metric.day_measure.level - DAY_MEASURE × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measure: its line (Drive) - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | today: the day's energy line past its first sentence (pastFirst, AlmanacDayB1.jsx:193) |
 | Measure: its line (Drive) - MEASURES.day_line - DAY_MEASURE·BAND × 15 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | planned (CBR-1 A): a line of its own for each band of each measure. Not written |
 | Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - tpl_almanac · GOD · favours - GOD·DOMAIN·PERIOD_SIDE × 60 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | today: the pair of the part of life the measure borrows (Health, Love, Mind) when the day's energy marks that part |
-| Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | today: the same, when a landing turned that part of life |
+| Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY | today: the same, when a landing turned that part of life |
 | Measure: its line (Stamina, Intimacy, Instinct vs Intellect) - MEASURES.day_line - DAY_MEASURE·BAND × 15 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | planned (CBR-1 A): a line of its own for each band of each measure. Not written |
 
 Fixed, the same for every reader: 6 interface labels, 3 icons, 1 picture, 2 marks.
@@ -2056,9 +2056,9 @@ Note: The page the Advisor door adds: for each of the five measures, its name an
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Eyebrow: the sign of the day - derived.pillar_sign - JIAZI × 60 | derived | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
 | Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 | text.template | Advisor | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION |   |
-| Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | slot: the stage of the Day Master on the day's branch |
+| Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 | text.vocab | Advisor | NOT_IN_STATION | slot: the stage of the Day Master on the day's branch |
 | Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Advisor |   | slot: the persona of the day's god (bars[].persona, through GOD_EN) |
-| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65) |
+| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65) |
 | Facts each measure was read from - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slot: the Day Master's element |
 
 Fixed, the same for every reader: 8 interface labels, 7 icons, 1 picture, 0 marks.
@@ -2075,9 +2075,9 @@ Note: The second page of the same list, drawn when five measures do not fit one 
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Facts each measure was read from - code.dayMetrics.facts - DAY_MEASURE × 5 | text.template | Advisor | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION |   |
-| Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | slot: the stage of the Day Master on the day's branch |
+| Facts each measure was read from - code.dayMetrics.STAGE_EN - LIFE_STAGE × 12 | text.vocab | Advisor | NOT_IN_STATION | slot: the stage of the Day Master on the day's branch |
 | Facts each measure was read from - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Advisor |   | slot: the persona of the day's god (bars[].persona, through GOD_EN) |
-| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65) |
+| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION | slot: the tie between the day's branch and a branch of the chart (dayMetrics.js keeps its own copy of the seven words, line 65) |
 | Facts each measure was read from - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slot: the Day Master's element |
 
 Fixed, the same for every reader: 3 interface labels, 3 icons, 1 picture, 0 marks.
@@ -2093,7 +2093,7 @@ Note: The closing section of the Day reading at every tier: the Advisor door "Ho
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |
-| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |
+| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |
 
 Fixed, the same for every reader: 12 interface labels, 4 icons, 1 picture, 0 marks.
 
@@ -2110,14 +2110,14 @@ Note: Free reads a lock line in its place: "The two parts of your life today tou
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Seeker |   |   |
 | Eyebrow: the date and the element of the day - derived.date - no axis | derived | Seeker |   |   |
 | Eyebrow: the date and the element of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | the element of the day's stem |
-| Top two parts of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION |   |
-| Top two parts of life: icon - icon.dom - DOMAIN × 8 | icon | Seeker | NEW_AXIS |   |
-| Top two parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Seeker | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Top two parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Seeker | NEW_AXIS |   |
+| Top two parts of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION |   |
+| Top two parts of life: icon - icon.dom - DOMAIN × 8 | icon | Seeker |   |   |
+| Top two parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Seeker | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Top two parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Seeker |   |   |
 | Top two parts of life: what the day favours - tpl_almanac · GOD · favours - GOD·DOMAIN·PERIOD_SIDE × 60 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | the part reads as the day's energy alone marks it (favours.day.{part}.{helping or heavy} of the day's god) |
-| Top two parts of life: what the day favours - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | a landing turned the part (favours_land.{kind}.{gate}) |
+| Top two parts of life: what the day favours - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24 | text.reading | Seeker | SPECIAL_FAMILY | a landing turned the part (favours_land.{kind}.{gate}) |
 | The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
-| The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | slots: the names of the parts of life |
+| The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION | slots: the names of the parts of life |
 
 Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 1 mark.
 
@@ -2134,19 +2134,19 @@ Note: The first section of the Day reading. At Free a lock line for the next two
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Eyebrow: the date and the element of the day - derived.date - no axis | derived | Free |   |   |
 | Eyebrow: the date and the element of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element of the day's stem |
-| Weighs to lifts thread: where the bead sits - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Painting strip: the Day Master meets the day's energy - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
-| Echo line (the month presses the same gate) - tpl_almanac · TEMPLATED · echo - GATE × 4 | text.reading | Free | NEW_AXIS |   |
-| Day reading: what leads the day - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | a landing leads the period |
+| Weighs to lifts thread: where the bead sits - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Painting strip: the Day Master meets the day's energy - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
+| Echo line (the month presses the same gate) - tpl_almanac · TEMPLATED · echo - GATE × 4 | text.reading | Free |   |   |
+| Day reading: what leads the day - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Free | SPECIAL_FAMILY | a landing leads the period |
 | Day reading: what leads the day - tpl_almanac · TEMPLATED · land.void - TEMPLATED × 1 | text.reading | Free |   | a Void day |
 | Day reading: what leads the day - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1 | text.reading | Free |   | nothing leads the period |
-| Day reading: what leads the day - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | a calendar mark leads: a new month, a new year, the birthday, a new gate |
-| Day reading: what leads the day - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the reader's own day returns or turns over |
-| Day reading: what leads the day - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | a star day leads |
+| Day reading: what leads the day - tpl_almanac · TEMPLATED · mark - MARK × 5 (4 to write) | text.reading | Free | SPECIAL_FAMILY | a calendar mark leads: a new month, a new year, the birthday, a new gate |
+| Day reading: what leads the day - tpl_almanac · TEMPLATED · pillar - PILLAR_ECHO × 2 | text.reading | Free | SPECIAL_FAMILY | the reader's own day returns or turns over |
+| Day reading: what leads the day - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) | text.reading | Free | SPECIAL_FAMILY | a star day leads |
 | Day reading: what leads the day - tpl_almanac · ENERGY · day_portrait - FAMILY·ENERGY_STATE × 17 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | planned (UX7 A): the two personal paragraphs Free is to read here. Not written |
 | Void day line - code.AlmanacDayB1.void_line - TEMPLATED × 1 | text.reading | Free | NOT_IN_STATION |   |
-| Advice line - tpl_almanac · TEMPLATED · rule - FAMILY·DIRECTION × 10 | text.reading | Free | NEW_AXIS | the period's energy is one to grow or to release |
+| Advice line - tpl_almanac · TEMPLATED · rule - FAMILY·DIRECTION × 10 | text.reading | Free |   | the period's energy is one to grow or to release |
 | Advice line - tpl_almanac · TEMPLATED · rule.even - TEMPLATED × 1 | text.reading | Free |   | the period's energy is held even |
 | Advice line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | slot {fn}: the function of the period's energy |
 
@@ -2167,12 +2167,12 @@ Note: Two sections: "Your week" (Seeker and Advisor) and "Days to plan around ·
 | Eyebrow: the date and the element of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | the element of the day's stem |
 | Week: element ink dot of each day - image.dot_sign - ELEMENT × 5 | image | Seeker |   |   |
 | Week: element ink dot of each day - icon.el - ELEMENT × 5 | icon | Seeker |   |   |
-| Week: sign of each day's lead - icon.sign - DAY_SIGN × 8 | icon | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
+| Week: sign of each day's lead - icon.sign - DAY_SIGN × 8 | icon | Seeker | SPECIAL_FAMILY |   |
 | Days to plan around: date - derived.date - no axis | derived | Advisor, locked for Seeker |   |   |
 | Days to plan around: element ink dot - image.dot_sign - ELEMENT × 5 | image | Advisor, locked for Seeker |   |   |
 | Days to plan around: element ink dot - icon.el - ELEMENT × 5 | icon | Advisor, locked for Seeker |   |   |
-| Days to plan around: headline of the day - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.reading | Advisor, locked for Seeker | NEW_AXIS, SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
-| Days to plan around: headline of the day - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Advisor, locked for Seeker | NEW_AXIS, SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
+| Days to plan around: headline of the day - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.reading | Advisor, locked for Seeker | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
+| Days to plan around: headline of the day - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Advisor, locked for Seeker | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Days to plan around: headline of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor, locked for Seeker | NOT_IN_STATION | slot {el}: the element of the period |
 
 Fixed, the same for every reader: 15 interface labels, 2 icons, 1 picture, 0 marks.
@@ -2188,19 +2188,19 @@ Note: The first of three pages the Advisor door adds: the first box of Workings 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| Loudness ripples - metric.loudness.level - PERIOD × 3 | metric | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Loudness ripples - metric.loudness.level - PERIOD × 3 | metric | Advisor | SPECIAL_FAMILY |   |
 | Energy rows: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor |   |   |
 | Energy rows: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor |   |   |
-| Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2 | icon | Advisor | NEW_AXIS |   |
+| Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2 | icon | Advisor |   |   |
 | Energy rows: grow or release arrow on each dot - metric.role.pole - ELEMENT × 5 | metric | Advisor |   | which arrow: the role of that element in the reader's chart |
-| Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NOT_IN_STATION |   |
 | Energy rows: element names - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slots: the element of the stem and of the branch |
-| Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NOT_IN_STATION |   |
 | Energy rows: function and what the reader does with it - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Advisor | NOT_IN_STATION | slot: the function the element is to the Day Master |
 | Energy rows: function icon - icon.fn - FAMILY × 5 | icon | Advisor |   |   |
 | Energy line of the day - tpl_almanac · ENERGY · day - FAMILY·ENERGY_STATE × 17 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
 | Energy line of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slot {el} |
-| Ground line (the energy under it) - tpl_almanac · TEMPLATED · ground - GROUND × 5 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Ground line (the energy under it) - tpl_almanac · TEMPLATED · ground - GROUND × 5 | text.reading | Advisor | SPECIAL_FAMILY |   |
 | Ground line (the energy under it) - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slots {g} and {e} |
 
 Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 0 marks.
@@ -2218,7 +2218,7 @@ Note: The third page the Advisor door adds: the reader's five energies with what
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Five energies: share of each element (dot size and percent) - metric.element_share.percent - ELEMENT × 5 | metric | Advisor | singleton |   |
 | Five energies: share of each element (dot size and percent) - derived.percent_of_chart - no axis | derived | Advisor | singleton | the percent under each dot |
-| Five energies: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor | NEW_AXIS, singleton |   |
+| Five energies: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor | singleton |   |
 | Five energies: grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Advisor | singleton | which arrow |
 | Five energies: plus on what the day adds - metric.period_mix.adds - ELEMENT × 5 | metric | Advisor |   |   |
 
@@ -2235,9 +2235,9 @@ Note: The second page the Advisor door adds: where the day lands on the four gat
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Landing map: the lines to the gates the day touches - metric.period_landing.gates - GATE × 4 | metric | Advisor | NEW_AXIS |   |
-| Landing map: sign on each line - icon.sign - DAY_SIGN × 8 | icon | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Landing map: the lines to the gates the day touches - metric.period_landing.gates - GATE × 4 | metric | Advisor |   |   |
+| Landing map: sign on each line - icon.sign - DAY_SIGN × 8 | icon | Advisor | SPECIAL_FAMILY |   |
 | Landing map: ink dot of the day's branch element - image.dot_sign - ELEMENT × 5 | image | Advisor |   |   |
 | Landing map: ink dot of the day's branch element - icon.el - ELEMENT × 5 | icon | Advisor |   |   |
 | Landing map: ink dot of each gate - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
@@ -2245,9 +2245,9 @@ Note: The second page the Advisor door adds: where the day lands on the four gat
 | Landing map: ink dot of each gate - derived.birth_chart - no axis | derived | Advisor | singleton | the branch of each gate |
 | Landing map: the reader's age on the gate they live in - derived.age - no axis | derived | Advisor |   |   |
 | Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
-| Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | the verb of the landing kind |
+| Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION | the verb of the landing kind |
 | Landing clause - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slots: the two elements |
-| Landing clause - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | slots: the gate name and what the gate stands for |
+| Landing clause - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NOT_IN_STATION | slots: the gate name and what the gate stands for |
 
 Fixed, the same for every reader: 10 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -2261,42 +2261,42 @@ Note: Four tiles: the day, the month, the year and the decade. Under them the hu
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Day tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free | NEW_AXIS |   |
+| Day tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free |   |   |
 | Day tile: element ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Day tile: element ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
 | Day tile: eyebrow (the date and the element of the day) - derived.date - no axis | derived | Free |   |   |
 | Day tile: eyebrow (the date and the element of the day) - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element of the day's stem |
-| Day tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
-| Day tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
+| Day tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
+| Day tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Day tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | slot {el}: the element of the period |
 | Day tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   | the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures) |
 | Day tile: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | the last word: the function the period stem belongs to |
-| Day tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the rule that picks the two or three words |
+| Day tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | SPECIAL_FAMILY | the rule that picks the two or three words |
 | Month tile: element ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Month tile: element ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Month tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free | NEW_AXIS |   |
+| Month tile: painting - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free |   |   |
 | Month tile: eyebrow (the dates of the month) - derived.date - no axis | derived | Free |   |   |
-| Month tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
-| Month tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
+| Month tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
+| Month tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Month tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | slot {el}: the element of the period |
 | Month tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   | the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures) |
 | Month tile: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | the last word: the function the period stem belongs to |
-| Month tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the rule that picks the two or three words |
+| Month tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | SPECIAL_FAMILY | the rule that picks the two or three words |
 | Year tile: element ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Year tile: element ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
 | Year tile: painting - image.year_sign - JIAZI × 60 | image | Free | NEW_AXIS, SPECIAL_FAMILY | the year's animal is painted (yearsign_{element}_{animal}) |
 | Year tile: painting - image.year_element - ELEMENT × 5 | image | Free |   | it is not painted yet: the element's season |
 | Year tile: eyebrow (the element of the year) - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element of the year's stem |
-| Year tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
-| Year tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
+| Year tile: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
+| Year tile: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Year tile: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | slot {el}: the element of the period |
 | Year tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   | the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures) |
 | Year tile: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | the last word: the function the period stem belongs to |
-| Year tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the rule that picks the two or three words |
+| Year tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | SPECIAL_FAMILY | the rule that picks the two or three words |
 | Decade tile: element ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Decade tile: element ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
 | Decade tile: the years of the decade - derived.date - no axis | derived | Free |   |   |
-| Decade tile: year of the decade, in words and as beads - metric.decade_strip.position - CHART × 1 | metric | Free | NEW_AXIS |   |
+| Decade tile: year of the decade, in words and as beads - metric.decade_strip.position - CHART × 1 | metric | Free |   |   |
 
 Fixed, the same for every reader: 3 interface labels, 1 icon, 1 picture, 0 marks.
 
@@ -2312,26 +2312,26 @@ Note: The month's header and two tiles. No singleton on this page: the dev bar s
 |---|---|---|---|---|
 | Header: element ink dot - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Header: element ink dot - icon.el - ELEMENT × 5 | icon | Free |   |   |
-| Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2 | icon | Free | NEW_AXIS |   |
+| Header: grow or release arrow on the dot - icon.ar - DIRECTION × 2 | icon | Free |   |   |
 | Header: grow or release arrow on the dot - metric.role.pole - ELEMENT × 5 | metric | Free |   | which arrow: the role of that element in the reader's chart |
 | Header: eyebrow (the date and the element of the month) - derived.date - no axis | derived | Free |   |   |
 | Header: eyebrow (the date and the element of the month) - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element of the month's stem |
-| Header: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
-| Header: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
+| Header: headline - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.teaser | Free | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
+| Header: headline - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Free | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Header: headline - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | slot {el}: the element of the period |
 | Header: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   | the first two words: the trait name of the god of the period stem and of the main hidden stem of its branch (bars[].label of the ten trait measures) |
 | Header: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | the last word: the function the period stem belongs to |
-| Header: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the rule that picks the two or three words |
-| Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Tile "How it sits with you": bead on the weighs to lifts thread - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.teaser | Seeker | NEW_AXIS, SPECIAL_FAMILY | a landing leads the period |
+| Header: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | SPECIAL_FAMILY | the rule that picks the two or three words |
+| Tile "How it sits with you": the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Tile "How it sits with you": bead on the weighs to lifts thread - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.teaser | Seeker | SPECIAL_FAMILY | a landing leads the period |
 | Tile "How it sits with you": first sentence of the reading - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1 | text.reading | Seeker |   | nothing leads the period |
 | Tile "Where it lands": headline - code.AlmanacMonthB1.landHead - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Tile "Where it lands": headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | slots: the one or two parts of life that carry the most weight |
-| Tile "Where it lands": name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Tile "Where it lands": icon of each part of life - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
-| Tile "Where it lands": cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Tile "Where it lands": weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free | NEW_AXIS |   |
+| Tile "Where it lands": headline - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | slots: the one or two parts of life that carry the most weight |
+| Tile "Where it lands": name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION |   |
+| Tile "Where it lands": icon of each part of life - icon.dom - DOMAIN × 8 | icon | Free |   |   |
+| Tile "Where it lands": cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Tile "Where it lands": weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free |   |   |
 
 Fixed, the same for every reader: 6 interface labels, 2 icons, 1 picture, 2 marks.
 
@@ -2346,15 +2346,15 @@ Note: One section a part of life, laid on pages as they fit. Free reads a lock l
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Seeker |   |   |
-| Part of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION |   |
-| Part of life: icon - icon.dom - DOMAIN × 8 | icon | Seeker | NEW_AXIS |   |
-| Part of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Seeker | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Part of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Seeker | NEW_AXIS |   |
+| Part of life: name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION |   |
+| Part of life: icon - icon.dom - DOMAIN × 8 | icon | Seeker |   |   |
+| Part of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Seeker | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Part of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Seeker |   |   |
 | Part of life: what the month favours - tpl_almanac · GOD · favours - GOD·DOMAIN·PERIOD_SIDE × 60 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | the part reads as the month's energy alone marks it (favours.month.{part}.{helping or heavy} of the month's god) |
-| Part of life: what the month favours - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | a landing turned the part (favours_land.{kind}.{gate}) |
+| Part of life: what the month favours - tpl_almanac · TEMPLATED · favours_land - EVENT_KIND·GATE × 24 | text.reading | Seeker | SPECIAL_FAMILY | a landing turned the part (favours_land.{kind}.{gate}) |
 | Part of life: what the month favours - tpl_almanac · GOD · month_line - GOD·DOMAIN·PERIOD_SIDE × 60 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | planned (CBR-2 A): the fuller line for a part of life in a month, 60 units. Not written. The slot r.line is built (AlmanacMonthB1.jsx:138) and shows the short pair until then |
 | The other parts of life, named in a line - code.AlmanacViews.also_touched - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
-| The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION | slots: the names of the parts of life |
+| The other parts of life, named in a line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION | slots: the names of the parts of life |
 
 Fixed, the same for every reader: 2 interface labels, 2 icons, 1 picture, 1 mark.
 
@@ -2372,11 +2372,11 @@ Note: The opening of "Where this month lands": the six strokes together.
 | Eyebrow: the date and the element of the month - derived.date - no axis | derived | Free |   |   |
 | Eyebrow: the date and the element of the month - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element of the month's stem |
 | Headline of where the month lands - code.AlmanacMonthB1.landHead - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
-| Headline of where the month lands - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION | slots: the one or two parts of life that carry the most weight |
-| Six parts of life: name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Six parts of life: icon of each part of life - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
-| Six parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Six parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free | NEW_AXIS |   |
+| Headline of where the month lands - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION | slots: the one or two parts of life that carry the most weight |
+| Six parts of life: name of each part of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION |   |
+| Six parts of life: icon of each part of life - icon.dom - DOMAIN × 8 | icon | Free |   |   |
+| Six parts of life: cue word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Six parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free |   |   |
 
 Fixed, the same for every reader: 6 interface labels, 2 icons, 1 picture, 1 mark.
 
@@ -2396,10 +2396,10 @@ Note: Two sections on one page: "Days to plan around this month" (Seeker and Adv
 | Days to plan around this month: date - derived.date - no axis | derived | Seeker |   |   |
 | Days to plan around this month: element ink dot - image.dot_sign - ELEMENT × 5 | image | Seeker |   |   |
 | Days to plan around this month: element ink dot - icon.el - ELEMENT × 5 | icon | Seeker |   |   |
-| Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
-| Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
+| Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.energy - FAMILY·PERIOD·POLE × 13 | text.reading | Seeker | SPECIAL_FAMILY | first half: head.energy.{function}.{grow, release or even}, with the element name set in |
+| Days to plan around this month: headline of the day - tpl_almanac · TEMPLATED · head.lead - PERIOD_LEAD × 37 (36 to write) | text.reading | Seeker | SPECIAL_FAMILY | second half, after ", and": head.land.{kind}.{gate}, head.mark.{mark}, head.star.{star}, head.return, head.turned or head.void. A quiet period has none |
 | Days to plan around this month: headline of the day - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Seeker | NOT_IN_STATION | slot {el}: the element of the period |
-| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Codex door: the topic it names - code.AlmanacViews.CODEX_NOTE - CODEX_ENTRY × 8 (4 to write) | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 
 Fixed, the same for every reader: 13 interface labels, 4 icons, 1 picture, 0 marks.
 
@@ -2414,15 +2414,15 @@ Note: The first section of the Month reading.
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Painting of the month - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free | NEW_AXIS |   |
+| Painting of the month - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free |   |   |
 | Eyebrow: the date and the element of the month - derived.date - no axis | derived | Free |   |   |
 | Eyebrow: the date and the element of the month - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | the element of the month's stem |
-| Weighs to lifts thread: where the bead sits - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Month reading: what leads the month - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | a landing leads the period |
+| Weighs to lifts thread: where the bead sits - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Weighs to lifts thread: the lift in words - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Month reading: what leads the month - tpl_almanac · TEMPLATED · land - EVENT_KIND·GATE × 24 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY | a landing leads the period |
 | Month reading: what leads the month - tpl_almanac · TEMPLATED · land.quiet - TEMPLATED × 1 | text.reading | Seeker, locked for Free |   | nothing leads the period |
 | Month reading: what leads the month - tpl_almanac · ENERGY · month_portrait - FAMILY·ENERGY_STATE × 17 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | planned (UX7 A): the two personal paragraphs Free is to read here. Not written |
-| Advice line - tpl_almanac · TEMPLATED · rule - FAMILY·DIRECTION × 10 | text.reading | Free | NEW_AXIS | the period's energy is one to grow or to release |
+| Advice line - tpl_almanac · TEMPLATED · rule - FAMILY·DIRECTION × 10 | text.reading | Free |   | the period's energy is one to grow or to release |
 | Advice line - tpl_almanac · TEMPLATED · rule.even - TEMPLATED × 1 | text.reading | Free |   | the period's energy is held even |
 | Advice line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | slot {fn}: the function of the period's energy |
 
@@ -2439,19 +2439,19 @@ Note: The first of three pages the Advisor door adds: the first box of Workings 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| Loudness ripples - metric.loudness.level - PERIOD × 3 | metric | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Loudness ripples - metric.loudness.level - PERIOD × 3 | metric | Advisor | SPECIAL_FAMILY |   |
 | Energy rows: element ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor |   |   |
 | Energy rows: element ink dots - icon.el - ELEMENT × 5 | icon | Advisor |   |   |
-| Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2 | icon | Advisor | NEW_AXIS |   |
+| Energy rows: grow or release arrow on each dot - icon.ar - DIRECTION × 2 | icon | Advisor |   |   |
 | Energy rows: grow or release arrow on each dot - metric.role.pole - ELEMENT × 5 | metric | Advisor |   | which arrow: the role of that element in the reader's chart |
-| Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NOT_IN_STATION |   |
 | Energy rows: element names - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slots: the element of the stem and of the branch |
-| Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 | text.template | Advisor | NOT_IN_STATION |   |
 | Energy rows: function and what the reader does with it - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Advisor | NOT_IN_STATION | slot: the function the element is to the Day Master |
 | Energy rows: function icon - icon.fn - FAMILY × 5 | icon | Advisor |   |   |
 | Energy line of the month - tpl_almanac · ENERGY · month - FAMILY·ENERGY_STATE × 17 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
 | Energy line of the month - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slot {el} |
-| Ground line (the energy under it) - tpl_almanac · TEMPLATED · ground - GROUND × 5 | text.reading | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| Ground line (the energy under it) - tpl_almanac · TEMPLATED · ground - GROUND × 5 | text.reading | Advisor | SPECIAL_FAMILY |   |
 | Ground line (the energy under it) - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slots {g} and {e} |
 
 Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 0 marks.
@@ -2469,11 +2469,11 @@ Note: The third page the Advisor door adds: the reader's five energies with what
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
 | Five energies: share of each element (dot size and percent) - metric.element_share.percent - ELEMENT × 5 | metric | Advisor | singleton |   |
 | Five energies: share of each element (dot size and percent) - derived.percent_of_chart - no axis | derived | Advisor | singleton | the percent under each dot |
-| Five energies: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor | NEW_AXIS, singleton |   |
+| Five energies: grow or release arrow - icon.ar - DIRECTION × 2 | icon | Advisor | singleton |   |
 | Five energies: grow or release arrow - metric.role.pole - ELEMENT × 5 | metric | Advisor | singleton | which arrow |
 | Five energies: plus on what the month adds - metric.period_mix.adds - ELEMENT × 5 | metric | Advisor |   |   |
 | Birth season slots: the elements the season asks for - icon.el - ELEMENT × 5 | icon | Advisor |   |   |
-| Birth season slots: the elements the season asks for - metric.season_month.state - CHART × 1 | metric | Advisor | NEW_AXIS | the wash of each slot: full when the month brings it, a quarter for a trace, empty for none |
+| Birth season slots: the elements the season asks for - metric.season_month.state - CHART × 1 | metric | Advisor |   | the wash of each slot: full when the month brings it, a quarter for a trace, empty for none |
 | Birth season line - code.AlmanacViews.season_month_line - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
 | Birth season line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slots: the elements asked for |
 
@@ -2490,9 +2490,9 @@ Note: The second page the Advisor door adds: where the month lands on the four g
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Advisor |   |   |
-| How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Landing map: the lines to the gates the month touches - metric.period_landing.gates - GATE × 4 | metric | Advisor | NEW_AXIS |   |
-| Landing map: sign on each line - icon.sign - DAY_SIGN × 8 | icon | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
+| How often this lead comes round - code.almanac.RARITY - LEAD_KIND × 12 (11 to write) | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Landing map: the lines to the gates the month touches - metric.period_landing.gates - GATE × 4 | metric | Advisor |   |   |
+| Landing map: sign on each line - icon.sign - DAY_SIGN × 8 | icon | Advisor | SPECIAL_FAMILY |   |
 | Landing map: ink dot of the month's branch element - image.dot_sign - ELEMENT × 5 | image | Advisor |   |   |
 | Landing map: ink dot of the month's branch element - icon.el - ELEMENT × 5 | icon | Advisor |   |   |
 | Landing map: ink dot of each gate - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
@@ -2500,9 +2500,9 @@ Note: The second page the Advisor door adds: where the month lands on the four g
 | Landing map: ink dot of each gate - derived.birth_chart - no axis | derived | Advisor | singleton | the branch of each gate |
 | Landing map: the reader's age on the gate they live in - derived.age - no axis | derived | Advisor |   |   |
 | Landing clause - code.almanacResolve.landing_clause - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
-| Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | the verb of the landing kind |
+| Landing clause - code.chaptersResolve.LAND_VERB - EVENT_KIND × 6 | text.vocab | Advisor | SPECIAL_FAMILY, NOT_IN_STATION | the verb of the landing kind |
 | Landing clause - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | slots: the two elements |
-| Landing clause - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION | slots: the gate name and what the gate stands for |
+| Landing clause - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NOT_IN_STATION | slots: the gate name and what the gate stands for |
 
 Fixed, the same for every reader: 10 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -2517,7 +2517,7 @@ Note: A catalogue with no persistent chart data of the reader: every field is re
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
 | Year switch: year names - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Energy tile: scroll strip - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Energy tile: scroll strip - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Energy tile: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Energy tile: ink dot of the year element - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
 | Energy tile: ink dot of the year element - icon.el - ELEMENT × 5 | icon | Free |   | the element mark drawn over the dot |
@@ -2526,18 +2526,18 @@ Note: A catalogue with no persistent chart data of the reader: every field is re
 | Energy tile: function line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Energy tile: three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   | the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch |
 | Energy tile: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | the third word: the function of the year stem |
-| Energy tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the rule that picks the words |
-| Energy tile: lift bead - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Energy tile: lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Energy tile: three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | SPECIAL_FAMILY | the rule that picks the words |
+| Energy tile: lift bead - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Energy tile: lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | Zodiac tile: painting of the year - image.year_sign - JIAZI × 60 | image | Free | NEW_AXIS, SPECIAL_FAMILY | when the year sign is painted |
 | Zodiac tile: painting of the year - image.year_element - ELEMENT × 5 | image | Free |   | until then: the painting of the element of the year |
-| Zodiac tile: the animal of the year - code.yearSign.YEAR_ANIMAL - ANIMAL × 12 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Zodiac tile: the animal of the year - code.yearSign.YEAR_ANIMAL - ANIMAL × 12 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | Zodiac tile: headline - tpl_year · title.animal - JIAZI × 60 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Zodiac tile: dates of the year - derived.date - no axis | derived | Free |   |   |
-| Measures tile: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Measures tile: part of life mark - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
-| Measures tile: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free | NEW_AXIS |   |
-| Measures tile: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Measures tile: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION |   |
+| Measures tile: part of life mark - icon.dom - DOMAIN × 8 | icon | Free |   |   |
+| Measures tile: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free |   |   |
+| Measures tile: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 
 Fixed, the same for every reader: 15 interface labels, 3 icons, 1 picture, 2 marks.
 
@@ -2551,8 +2551,8 @@ Reading page · Free, Seeker, Advisor · 4 fields · component `AlmanacYearB2`.
 |---|---|---|---|---|
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Free |   |   |
-| Closing line - tpl_year · closing - POLE × 3, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Closing line - tpl_year · lived.closing - POLE × 3, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Closing line - tpl_year · closing - POLE × 3, each year sign | text.reading | Free | SPECIAL_FAMILY | for this year and the year after |
+| Closing line - tpl_year · lived.closing - POLE × 3, each year sign | text.reading | Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 | Next row: headline of the zodiac reading - tpl_year · title.animal - JIAZI × 60 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 
 Fixed, the same for every reader: 12 interface labels, 2 icons, 1 picture, 1 mark.
@@ -2569,7 +2569,7 @@ Note: The contents page of the reading. Seeker and Advisor on the year before re
 |---|---|---|---|---|
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Free |   |   |
-| Scroll strip - image.scroll_strip - STEM·ELEMENT × 50 | image | Free | NEW_AXIS |   |
+| Scroll strip - image.scroll_strip - STEM·ELEMENT × 50 | image | Free |   |   |
 | Dates of the year - derived.date - no axis | derived | Free |   |   |
 | Headline: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Ink dot of the year element - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
@@ -2579,17 +2579,17 @@ Note: The contents page of the reading. Seeker and Advisor on the year before re
 | Function line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |   |
 | Three keywords - FUNCTION_METRICS.bars - FUNCTION_MEASURE × 15 | text.vocab | Free |   | the first two words: the trait names of the gods of the year stem and of the main hidden stem of the year branch |
 | Three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION | the third word: the function of the year stem |
-| Three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the rule that picks the words |
+| Three keywords - metric.period_keywords.words - PERIOD × 3 | metric | Free | SPECIAL_FAMILY | the rule that picks the words |
 | Contents: section titles under each part - tpl_year · title.mantra - TEMPLATED × 1 | text.vocab | Free |   |   |
 | Contents: section titles under each part - tpl_year · title.feel - TEMPLATED × 1 | text.vocab | Free |   |   |
 | Contents: section titles under each part - tpl_year · title.makeup - TEMPLATED × 1 | text.vocab | Free |   |   |
 | Contents: section titles under each part - tpl_year · lived.title.mantra - TEMPLATED × 1 | text.vocab | Free |   | for the year before, read in the past tense (Seeker and Advisor) |
 | Contents: section titles under each part - tpl_year · lived.title.feel - TEMPLATED × 1 | text.vocab | Free |   | for the year before, read in the past tense (Seeker and Advisor) |
-| Contents: section titles under each part - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | Seeker and up |
-| Contents: section titles under each part - tpl_year · lived.title.react - YEAR_REACTION·FAMILY × 22 (11 to write) | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Contents: section titles under each part - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 | text.vocab | Free | SPECIAL_FAMILY | Seeker and up |
+| Contents: section titles under each part - tpl_year · lived.title.react - YEAR_REACTION·FAMILY × 22 (11 to write) | text.vocab | Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 | Contents: section titles under each part - tpl_year · worldname - WORLD_YEAR × 9 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | Advisor |
 | Contents: section titles under each part - tpl_year · lived.worldname - WORLD_YEAR × 9 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | Advisor, the year before |
-| Contents: section titles under each part - tpl_year · hexname - HEXAGRAM × 64 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | a reader with a birth hour |
+| Contents: section titles under each part - tpl_year · hexname - HEXAGRAM × 64 | text.vocab | Free | SPECIAL_FAMILY | a reader with a birth hour |
 | Contents: section titles under each part - tpl_year · title.hex - TEMPLATED × 1 | text.vocab | Free |   | Advisor with no birth hour |
 
 Fixed, the same for every reader: 11 interface labels, 4 icons, 1 picture, 1 mark.
@@ -2613,8 +2613,8 @@ Note: Free reads all three sections.
 | Section heading - tpl_year · lived.title.feel - TEMPLATED × 1 | text.vocab | Free |   | for the year before, read in the past tense (Seeker and Advisor) |
 | Line to keep - tpl_year · mantra - FAMILY·ENERGY_STATE × 17, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
 | Line to keep - tpl_year · lived.mantra - FAMILY·ENERGY_STATE × 17, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
-| Lift bead - metric.lift.step - TIME_SPAN × 5 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Lift bead - metric.lift.step - TIME_SPAN × 5 | metric | Free | SPECIAL_FAMILY |   |
+| Lift word - code.almanacResolve.LIFT_WORD - LIFT × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | How the year feels: paragraph - tpl_year · feel - FAMILY·ENERGY_STATE × 17, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
 | How the year feels: paragraph - tpl_year · lived.feel - FAMILY·ENERGY_STATE × 17, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 | What you are made of: paragraph - tpl_year · makeup - FAMILY·ENERGY_STATE × 17, each year sign | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
@@ -2635,11 +2635,11 @@ Note: Free sees a lock heading, one line and one button here.
 |---|---|---|---|---|
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Free |   |   |
-| Reaction heading - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 | text.vocab | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Reaction heading - tpl_year · lived.title.react - YEAR_REACTION·FAMILY × 22 (11 to write) | text.vocab | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor), where a past form is written |
-| Reaction heading: classical name - code.yearReactions.REACTION_ID - YEAR_REACTION × 14 (13 to write) | text.vocab | Seeker | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Reaction paragraph - tpl_year · react - YEAR_REACTION·FAMILY·STRENGTH × 42 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Reaction paragraph - tpl_year · lived.react - YEAR_REACTION·FAMILY·STRENGTH × 42 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Reaction heading - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 | text.vocab | Seeker, locked for Free | SPECIAL_FAMILY | for this year and the year after |
+| Reaction heading - tpl_year · lived.title.react - YEAR_REACTION·FAMILY × 22 (11 to write) | text.vocab | Seeker, locked for Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor), where a past form is written |
+| Reaction heading: classical name - code.yearReactions.REACTION_ID - YEAR_REACTION × 14 (13 to write) | text.vocab | Seeker | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Reaction paragraph - tpl_year · react - YEAR_REACTION·FAMILY·STRENGTH × 42 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY | for this year and the year after |
+| Reaction paragraph - tpl_year · lived.react - YEAR_REACTION·FAMILY·STRENGTH × 42 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 | Lock line: the whole year opens with Advisor - code.AlmanacYearB2.lock_whole_year - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
 | Lock line: the whole year opens with Advisor - derived.year_name - JIAZI × 60 | derived | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
 
@@ -2657,20 +2657,20 @@ Note: Advisor reads both signs. Seeker sees one line, the own figure and a butto
 |---|---|---|---|---|
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Free |   |   |
-| Sign box: hexagram figure - metric.year_hexagram.reader - HEXAGRAM × 64 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the reader's own sign (needs the birth hour) |
+| Sign box: hexagram figure - metric.year_hexagram.reader - HEXAGRAM × 64 | metric | Free | SPECIAL_FAMILY | the reader's own sign (needs the birth hour) |
 | Sign box: hexagram figure - metric.year_hexagram.world - WORLD_YEAR × 9 | metric | Free | NEW_AXIS, SPECIAL_FAMILY | the world's sign |
 | Sign box: caption - tpl_year · title.hex - TEMPLATED × 1 | text.vocab | Free |   | the reader’s own sign |
 | Sign box: caption - tpl_year · title.world - TEMPLATED × 1 | text.vocab | Free |   | the world’s sign, its part named sign, Advisor |
-| Sign box: sign name - tpl_year · hexname - HEXAGRAM × 64 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the reader’s own sign |
+| Sign box: sign name - tpl_year · hexname - HEXAGRAM × 64 | text.vocab | Free | SPECIAL_FAMILY | the reader’s own sign |
 | Sign box: sign name - tpl_year · worldname - WORLD_YEAR × 9 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the world’s sign, Advisor |
 | Sign box: sign name - tpl_year · lived.worldname - WORLD_YEAR × 9 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the world’s sign of the year before, Advisor |
-| Sign box: Chinese name - code.heluo.GRID - HEXAGRAM × 64 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Sign box: Chinese name - code.heluo.GRID - HEXAGRAM × 64 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | World’s sign: part heading - tpl_year · title.world - TEMPLATED × 1 | text.vocab | Advisor, locked for Seeker |   | for this year and the year after |
 | World’s sign: part heading - tpl_year · lived.title.world - TEMPLATED × 1 | text.vocab | Advisor, locked for Seeker |   | for the year before, read in the past tense (Advisor), six of the ten parts |
 | World’s sign: part paragraph - tpl_year · world - WORLD_YEAR × 9 | text.reading | Advisor, locked for Seeker | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
 | World’s sign: part paragraph - tpl_year · lived.world - WORLD_YEAR × 9 | text.reading | Advisor, locked for Seeker | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Advisor) |
 | Own sign: heading with no birth hour - tpl_year · title.hex - TEMPLATED × 1 | text.vocab | Advisor |   |   |
-| Own sign: paragraphs - tpl_year · hex - HEXAGRAM × 64 | text.reading | Advisor, locked for Free and Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
+| Own sign: paragraphs - tpl_year · hex - HEXAGRAM × 64 | text.reading | Advisor, locked for Free and Seeker | SPECIAL_FAMILY |   |
 | Own sign: paragraphs - tpl_year · hex.none - TEMPLATED × 1 | text.reading | Advisor, locked for Free and Seeker |   | the reader has no birth hour |
 | Own sign: line heading - tpl_year · title.hexline - TEMPLATED × 1 | text.vocab | Advisor |   |   |
 | Two signs teaser - tpl_year · tease - JIAZI × 60 | text.teaser | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
@@ -2688,16 +2688,16 @@ Reading page · Seeker, Advisor · 9 fields · component `AlmanacYearB2`.
 |---|---|---|---|---|
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Seeker |   |   |
-| Part guide: parts of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION |   |
-| Weight stroke of the part - metric.parts_of_life.level - DOMAIN × 8 | metric | Seeker | NEW_AXIS |   |
-| State word of the part - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Seeker | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Section heading - tpl_year · title.domain - DOMAIN × 8 (7 to write) | text.vocab | Seeker | NEW_AXIS | a part of life the year god rules |
-| Section heading - tpl_year · title.land - GATE × 4 | text.vocab | Seeker | NEW_AXIS | a landing on a gate |
-| Landing heading: classical name - code.almanac.BOND_KIND - EVENT_KIND × 6 | text.vocab | Seeker | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Part of life: paragraph - tpl_year · domain - GOD·DOMAIN × 30 | text.reading | Seeker | NEW_AXIS | for this year and the year after |
-| Part of life: paragraph - tpl_year · lived.domain - GOD·DOMAIN × 30 | text.reading | Seeker | NEW_AXIS | for the year before, read in the past tense (Seeker and Advisor) |
-| Landing: paragraph - tpl_year · land - EVENT_KIND·GATE × 24 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Landing: paragraph - tpl_year · lived.land - EVENT_KIND·GATE × 24 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Part guide: parts of life - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION |   |
+| Weight stroke of the part - metric.parts_of_life.level - DOMAIN × 8 | metric | Seeker |   |   |
+| State word of the part - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Seeker | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Section heading - tpl_year · title.domain - DOMAIN × 8 (7 to write) | text.vocab | Seeker |   | a part of life the year god rules |
+| Section heading - tpl_year · title.land - GATE × 4 | text.vocab | Seeker |   | a landing on a gate |
+| Landing heading: classical name - code.almanac.BOND_KIND - EVENT_KIND × 6 | text.vocab | Seeker | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Part of life: paragraph - tpl_year · domain - GOD·DOMAIN × 30 | text.reading | Seeker |   | for this year and the year after |
+| Part of life: paragraph - tpl_year · lived.domain - GOD·DOMAIN × 30 | text.reading | Seeker |   | for the year before, read in the past tense (Seeker and Advisor) |
+| Landing: paragraph - tpl_year · land - EVENT_KIND·GATE × 24 | text.reading | Seeker | SPECIAL_FAMILY | for this year and the year after |
+| Landing: paragraph - tpl_year · lived.land - EVENT_KIND·GATE × 24 | text.reading | Seeker | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 
 Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 2 marks.
 
@@ -2714,14 +2714,14 @@ Note: The six strokes are the contents of this reading. The headline has two fix
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Free |   |   |
 | Dates of the year - derived.date - no axis | derived | Free |   |   |
-| Six strokes: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |   |
-| Six strokes: part of life mark - icon.dom - DOMAIN × 8 | icon | Free | NEW_AXIS |   |
-| Six strokes: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free | NEW_AXIS |   |
-| Six strokes: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
-| Other parts list: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION |   |
-| Other parts list: part of life mark - icon.dom - DOMAIN × 8 | icon | Seeker | NEW_AXIS |   |
+| Six strokes: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Free | NOT_IN_STATION |   |
+| Six strokes: part of life mark - icon.dom - DOMAIN × 8 | icon | Free |   |   |
+| Six strokes: weight stroke - metric.parts_of_life.level - DOMAIN × 8 | metric | Free |   |   |
+| Six strokes: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Other parts list: part of life name - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION |   |
+| Other parts list: part of life mark - icon.dom - DOMAIN × 8 | icon | Seeker |   |   |
 | Quiet and also touched line - code.AlmanacViews.also_touched - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION | the year page holds its own copy of the two frames, Quiet first: AlmanacYearB2.jsx:315 |
-| Quiet and also touched line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION |   |
+| Quiet and also touched line - code.positions.DOMAIN_TAXONOMY - DOMAIN × 8 | text.vocab | Seeker | NOT_IN_STATION |   |
 | Teaser for the rest of the year - tpl_year · tease - JIAZI × 60 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Lock line: the whole year opens with Advisor - code.AlmanacYearB2.lock_whole_year - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
 | Lock line: the whole year opens with Advisor - derived.year_name - JIAZI × 60 | derived | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
@@ -2741,10 +2741,10 @@ Reading page · Free, Seeker, Advisor · 5 fields · component `AlmanacYearB2`.
 | Section heading - tpl_year · title.animal - JIAZI × 60 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Section heading - tpl_year · title.seasons - TEMPLATED × 1 | text.vocab | Free |   |   |
 | Section heading - tpl_year · lived.title.seasons - TEMPLATED × 1 | text.vocab | Free |   | for the year before, read in the past tense (Seeker and Advisor) |
-| What the animal brings: paragraph - tpl_year · animal - LANDING × 25 (21 to write), each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| What the animal brings: paragraph - tpl_year · lived.animal - LANDING × 25 (13 to write), each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
-| The seasons: paragraph - tpl_year · seasons - FAMILY·PERIOD·POLE × 13, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| The seasons: paragraph - tpl_year · lived.seasons - FAMILY·PERIOD·POLE × 13, each year sign | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| What the animal brings: paragraph - tpl_year · animal - LANDING × 25 (21 to write), each year sign | text.reading | Free | SPECIAL_FAMILY | for this year and the year after |
+| What the animal brings: paragraph - tpl_year · lived.animal - LANDING × 25 (13 to write), each year sign | text.reading | Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| The seasons: paragraph - tpl_year · seasons - FAMILY·PERIOD·POLE × 13, each year sign | text.reading | Free | SPECIAL_FAMILY | for this year and the year after |
+| The seasons: paragraph - tpl_year · lived.seasons - FAMILY·PERIOD·POLE × 13, each year sign | text.reading | Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 
 Fixed, the same for every reader: 6 interface labels, 2 icons, 1 picture, 1 mark.
 
@@ -2763,15 +2763,15 @@ Note: Advisor only, and only for this year: the month ribbon and the decade are 
 | Month strip: ink dot of each month - image.dot_sign - ELEMENT × 5 | image | Advisor |   |   |
 | Month strip: ink dot of each month - icon.el - ELEMENT × 5 | icon | Advisor |   | the element mark drawn over the dot |
 | Month strip: month letter - derived.date - no axis | derived | Advisor |   |   |
-| Month strip: sign of the month - icon.sign - DAY_SIGN × 8 | icon | Advisor | NEW_AXIS, SPECIAL_FAMILY |   |
-| Decade heading: year of the decade - metric.decade_strip.position - CHART × 1 | metric | Advisor | NEW_AXIS |   |
-| Decade beads - metric.decade_strip.position - CHART × 1 | metric | Advisor | NEW_AXIS |   |
+| Month strip: sign of the month - icon.sign - DAY_SIGN × 8 | icon | Advisor | SPECIAL_FAMILY |   |
+| Decade heading: year of the decade - metric.decade_strip.position - CHART × 1 | metric | Advisor |   |   |
+| Decade beads - metric.decade_strip.position - CHART × 1 | metric | Advisor |   |   |
 | What lies ahead: date - derived.date - no axis | derived | Advisor |   |   |
 | What lies ahead: ink dot - image.dot_sign - ELEMENT × 5 | image | Advisor |   |   |
 | What lies ahead: ink dot - icon.el - ELEMENT × 5 | icon | Advisor |   | the element mark drawn over the dot |
 | What lies ahead: line - code.almanacResolve.ahead - TEMPLATED × 1 | text.template | Advisor | NOT_IN_STATION |   |
 | What lies ahead: line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION |   |
-| What lies ahead: line - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NEW_AXIS, NOT_IN_STATION |   |
+| What lies ahead: line - code.positions.GATES - GATE × 4 | text.vocab | Advisor | NOT_IN_STATION |   |
 | What lies ahead: line - derived.age - no axis | derived | Advisor |   |   |
 
 Fixed, the same for every reader: 8 interface labels, 3 icons, 1 picture, 1 mark.
@@ -2792,17 +2792,17 @@ Note: The contents page of the zodiac reading.
 | Painting of the year - image.year_element - ELEMENT × 5 | image | Free |   | until then: the painting of the element of the year |
 | Dates of the year - derived.date - no axis | derived | Free |   |   |
 | Headline: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Lunar year line - tpl_year · lunar - LUNAR_SIDE × 2 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Lunar year line - tpl_year · lived.lunar - LUNAR_SIDE × 2 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Lunar year line - tpl_year · lunar - LUNAR_SIDE × 2 | text.template | Free | SPECIAL_FAMILY | for this year and the year after |
+| Lunar year line - tpl_year · lived.lunar - LUNAR_SIDE × 2 | text.template | Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 | Lunar year line - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Lunar year line - derived.date - no axis | derived | Free |   |   |
 | Contents: section titles under each part - tpl_year · title.animal - JIAZI × 60 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Contents: section titles under each part - tpl_year · title.seasons - TEMPLATED × 1 | text.vocab | Free |   |   |
 | Contents: section titles under each part - tpl_year · lived.title.seasons - TEMPLATED × 1 | text.vocab | Free |   | for the year before, read in the past tense (Seeker and Advisor) |
-| Contents: section titles under each part - tpl_year · title.star - STAR × 19 (18 to write) | text.vocab | Free | NEW_AXIS | Seeker and up |
-| Contents: section titles under each part - tpl_year · lived.title.star - STAR × 19 (8 to write) | text.vocab | Free | NEW_AXIS | for the year before, read in the past tense (Seeker and Advisor), where a past form is written |
-| Contents: section titles under each part - tpl_year · title.meet - MEET_KIND × 4 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | Seeker and up, a year with a rare meeting |
-| Contents: section titles under each part - tpl_year · lived.title.meet - MEET_KIND × 4 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Contents: section titles under each part - tpl_year · title.star - STAR × 19 (18 to write) | text.vocab | Free |   | Seeker and up |
+| Contents: section titles under each part - tpl_year · lived.title.star - STAR × 19 (8 to write) | text.vocab | Free |   | for the year before, read in the past tense (Seeker and Advisor), where a past form is written |
+| Contents: section titles under each part - tpl_year · title.meet - MEET_KIND × 4 | text.vocab | Free | SPECIAL_FAMILY | Seeker and up, a year with a rare meeting |
+| Contents: section titles under each part - tpl_year · lived.title.meet - MEET_KIND × 4 | text.vocab | Free | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 
 Fixed, the same for every reader: 13 interface labels, 4 icons, 1 picture, 1 mark.
 
@@ -2818,11 +2818,11 @@ Note: Free sees a lock heading, one line and one button. The lock line written f
 |---|---|---|---|---|
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Free |   |   |
-| Star heading - tpl_year · title.star - STAR × 19 (18 to write) | text.vocab | Seeker, locked for Free | NEW_AXIS | for this year and the year after |
-| Star heading - tpl_year · lived.title.star - STAR × 19 (8 to write) | text.vocab | Seeker, locked for Free | NEW_AXIS | for the year before, read in the past tense (Seeker and Advisor), where a past form is written |
-| Star heading: Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Seeker | NEW_AXIS, NOT_IN_STATION |   |
-| Star paragraph - tpl_year · star - STAR × 19 (18 to write) | text.reading | Seeker, locked for Free | NEW_AXIS | for this year and the year after |
-| Star paragraph - tpl_year · lived.star - STAR × 19 (18 to write) | text.reading | Seeker, locked for Free | NEW_AXIS | for the year before, read in the past tense (Seeker and Advisor) |
+| Star heading - tpl_year · title.star - STAR × 19 (18 to write) | text.vocab | Seeker, locked for Free |   | for this year and the year after |
+| Star heading - tpl_year · lived.title.star - STAR × 19 (8 to write) | text.vocab | Seeker, locked for Free |   | for the year before, read in the past tense (Seeker and Advisor), where a past form is written |
+| Star heading: Chinese name - code.stars.STARS - STAR × 19 | text.vocab | Seeker | NOT_IN_STATION |   |
+| Star paragraph - tpl_year · star - STAR × 19 (18 to write) | text.reading | Seeker, locked for Free |   | for this year and the year after |
+| Star paragraph - tpl_year · lived.star - STAR × 19 (18 to write) | text.reading | Seeker, locked for Free |   | for the year before, read in the past tense (Seeker and Advisor) |
 | Lock line: the whole year opens with Advisor - code.AlmanacYearB2.lock_whole_year - TEMPLATED × 1 | text.template | Seeker | NOT_IN_STATION |   |
 | Lock line: the whole year opens with Advisor - derived.year_name - JIAZI × 60 | derived | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
 
@@ -2840,10 +2840,10 @@ Note: Not met in the walk: read from the component (AlmanacYearB2.jsx:256). A se
 |---|---|---|---|---|
 | Back row: year name - derived.year_name - JIAZI × 60 | derived | Seeker | NEW_AXIS, SPECIAL_FAMILY |   |
 | Page count and minutes - derived.reader_progress - no axis | derived | Seeker |   |   |
-| Meeting heading - tpl_year · title.meet - MEET_KIND × 4 | text.vocab | Seeker | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Meeting heading - tpl_year · lived.title.meet - MEET_KIND × 4 | text.vocab | Seeker | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
-| Meeting paragraph - tpl_year · meet - MEET_KIND × 4 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Meeting paragraph - tpl_year · lived.meet - MEET_KIND × 4 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Meeting heading - tpl_year · title.meet - MEET_KIND × 4 | text.vocab | Seeker | SPECIAL_FAMILY | for this year and the year after |
+| Meeting heading - tpl_year · lived.title.meet - MEET_KIND × 4 | text.vocab | Seeker | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Meeting paragraph - tpl_year · meet - MEET_KIND × 4 | text.reading | Seeker | SPECIAL_FAMILY | for this year and the year after |
+| Meeting paragraph - tpl_year · lived.meet - MEET_KIND × 4 | text.reading | Seeker | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 
 Fixed, the same for every reader: 4 interface labels, 2 icons, 1 picture, 1 mark.
 
@@ -2860,8 +2860,8 @@ Reading page · Seeker, Advisor · 5 fields · component `AlmanacYearB2`.
 | Turning points heading - tpl_year · title.turn - TEMPLATED × 1 | text.vocab | Seeker |   | for this year and the year after |
 | Turning points heading - tpl_year · lived.title.turn - TEMPLATED × 1 | text.vocab | Seeker |   | for the year before, read in the past tense (Seeker and Advisor) |
 | Turning point: dates - derived.date - no axis | derived | Seeker |   |   |
-| Turning point: line - tpl_year · turn - TURN_KIND·POLE × 9 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | for this year and the year after |
-| Turning point: line - tpl_year · lived.turn - TURN_KIND·POLE × 9 | text.reading | Seeker | NEW_AXIS, SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
+| Turning point: line - tpl_year · turn - TURN_KIND·POLE × 9 | text.reading | Seeker | SPECIAL_FAMILY | for this year and the year after |
+| Turning point: line - tpl_year · lived.turn - TURN_KIND·POLE × 9 | text.reading | Seeker | SPECIAL_FAMILY | for the year before, read in the past tense (Seeker and Advisor) |
 
 Fixed, the same for every reader: 9 interface labels, 2 icons, 1 picture, 1 mark.
 
@@ -2877,7 +2877,7 @@ Note: Shown only when the gender step was answered "Prefer not to specify". The 
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
-| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free | NEW_AXIS |
+| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free |   |
 | Your seat: Day Master seal - image.stem_seal - STEM × 10 | image | Free | singleton |
 | Your seat: archetype name - STEM.archetype_name - STEM × 10 | text.vocab | Free | singleton |
 | Your seat: sign in words - derived.dm_name - STEM × 10 | derived | Free | singleton |
@@ -2917,7 +2917,7 @@ Note: The fourth step.
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
-| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free | NEW_AXIS |
+| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free |   |
 | Your seat: Day Master seal - image.stem_seal - STEM × 10 | image | Free | singleton |
 | Your seat: archetype name - STEM.archetype_name - STEM × 10 | text.vocab | Free | singleton |
 | Your seat: sign in words - derived.dm_name - STEM × 10 | derived | Free | singleton |
@@ -2939,7 +2939,7 @@ Note: The third step.
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
-| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free | NEW_AXIS |
+| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free |   |
 | Your seat: Day Master seal - image.stem_seal - STEM × 10 | image | Free | singleton |
 | Your seat: archetype name - STEM.archetype_name - STEM × 10 | text.vocab | Free | singleton |
 | Your seat: sign in words - derived.dm_name - STEM × 10 | derived | Free | singleton |
@@ -2962,7 +2962,7 @@ Note: Opened from the hour step by "I only know the general time": six parts of 
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
-| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free | NEW_AXIS |
+| Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10 | image | Free |   |
 | Your seat: Day Master seal - image.stem_seal - STEM × 10 | image | Free | singleton |
 | Your seat: archetype name - STEM.archetype_name - STEM × 10 | text.vocab | Free | singleton |
 | Your seat: sign in words - derived.dm_name - STEM × 10 | derived | Free | singleton |
@@ -3034,8 +3034,8 @@ Note: A hub of tiles. Before anyone is added: the lede, and one tile with the re
 | Person tile: eyebrow (their name, their sign, their seat in the circle) - derived.dm_name - STEM × 10 | derived | Free |   | their Day Master as polarity and element (Yang Fire) |
 | Person tile: eyebrow (their name, their sign, their seat in the circle) - derived.circle_seat - no axis | derived | Free |   | the ending "your Fuel", "your Bond" or "your Mirror", when their stem sits in the reader's circle |
 | Person tile: their archetype name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
-| Person tile: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form |
-| Person tile: the pair's number in the ring - metric.pair_ring.number - PAIR × 1 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Person tile: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form |
+| Person tile: the pair's number in the ring - metric.pair_ring.number - PAIR × 1 | metric | Free | SPECIAL_FAMILY |   |
 
 Fixed, the same for every reader: 23 interface labels, 1 icon, 2 pictures, 0 marks.
 
@@ -3049,16 +3049,16 @@ Note: The first page of "How you two fit".
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form: the name of the bond |
+| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form: the name of the bond |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Painting of the pair - image.compat - COMPAT_ART × 11 | image | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Painting of the pair - image.compat - COMPAT_ART × 11 | image | Free | SPECIAL_FAMILY |   |
 | Eyebrow: the two of you and the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.template | Free | NOT_IN_STATION | the elements of the two Day Masters |
 | Eyebrow: the two of you and the two elements - derived.reader_input - no axis | derived | Free |   | their name in lower case, or "them" |
-| Name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form |
-| Headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY | the headline form |
-| Tie mark: how the two Day Masters stand - metric.pair_relation.tie - PAIR × 1 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form |
+| Headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.reading | Free | SPECIAL_FAMILY | the headline form |
+| Tie mark: how the two Day Masters stand - metric.pair_relation.tie - PAIR × 1 | metric | Free | SPECIAL_FAMILY |   |
 | Tie mark: the two Day Master seals - image.stem_seal - STEM × 10 | image | Free |   |   |
-| Tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 
 Fixed, the same for every reader: 3 interface labels, 2 icons, 1 picture, 0 marks.
 
@@ -3072,12 +3072,12 @@ Note: The second page of "How you two fit". The door at its foot leads to the me
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form: the name of the bond |
+| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form: the name of the bond |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Teaser of the pair (Free) - tpl_compat · teaser - PAIR_RELATION × 5 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Teaser of the pair (Free) - tpl_compat · teaser - PAIR_RELATION × 5 | text.teaser | Free | SPECIAL_FAMILY |   |
 | Teaser of the pair (Free) - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION | slots {You} and {They}: the two elements |
-| The reading of the pair - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.reading | Seeker, locked for Free | NEW_AXIS, SPECIAL_FAMILY | the reading form |
-| Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 | image | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| The reading of the pair - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.reading | Seeker, locked for Free | SPECIAL_FAMILY | the reading form |
+| Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 | image | Free | SPECIAL_FAMILY |   |
 
 Fixed, the same for every reader: 6 interface labels, 3 icons, 1 picture, 0 marks.
 
@@ -3091,12 +3091,12 @@ Note: The closing page of the measures: the Advisor door "How each measure was r
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form: the name of the bond |
+| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form: the name of the bond |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
-| Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 | image | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 | image | Free | SPECIAL_FAMILY |   |
 | Eyebrow of the facts: the two Day Master stems - derived.dm_name - STEM × 10 | derived | Advisor, locked for Free and Seeker |   |   |
 | Facts each measure was read from - code.compatMetrics.facts - PAIR_MEASURE × 7 | text.template | Advisor, locked for Free and Seeker | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION |   |
-| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor, locked for Free and Seeker | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | slot: the tie between two branches |
+| Facts each measure was read from - code.compatMetrics.TIE_WORD - TIE × 7 | text.vocab | Advisor, locked for Free and Seeker | SPECIAL_FAMILY, NOT_IN_STATION | slot: the tie between two branches |
 | Facts each measure was read from - derived.percent_of_chart - no axis | derived | Advisor, locked for Free and Seeker |   | slot: the shares in the Who leads fact |
 
 Fixed, the same for every reader: 16 interface labels, 5 icons, 1 picture, 0 marks.
@@ -3111,12 +3111,12 @@ Note: One block a measure: its name, where the two stand, its mark and one line.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form: the name of the bond |
+| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form: the name of the bond |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Measure: name - code.compatMetrics.labels - PAIR_MEASURE × 7 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
 | Measure: icon - icon.cm - PAIR_MEASURE × 7 | icon | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Measure: where the two stand, in words - code.MetricBars.stand_words - LEVEL × 5 | text.template | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | a level: "{level} of 5" |
-| Measure: where the two stand, in words - code.CompatB1.WHERE - THREAD_STAND × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | a thread: You, clearly to Them, clearly |
+| Measure: where the two stand, in words - code.MetricBars.stand_words - LEVEL × 5 | text.template | Free | SPECIAL_FAMILY, NOT_IN_STATION | a level: "{level} of 5" |
+| Measure: where the two stand, in words - code.CompatB1.WHERE - THREAD_STAND × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION | a thread: You, clearly to Them, clearly |
 | Measure: level stroke - metric.pair_measure.level - PAIR_MEASURE × 7 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measure: bead on the thread between You and Them - metric.pair_measure.level - PAIR_MEASURE × 7 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
 | Measure: its line - code.compatMetrics.facts - PAIR_MEASURE × 7 | text.reading | Free | NEW_AXIS, SPECIAL_FAMILY, COUNT_UNPROVEN, NOT_IN_STATION | today: the first fact of the measure that speaks of the two lives and not of the system (plainFact, CompatB1.jsx:90). A level only |
@@ -3134,7 +3134,7 @@ Note: The opening of "How you two measure": the seven marks in one box. The note
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form: the name of the bond |
+| Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form: the name of the bond |
 | Reader progress (page k of n, minutes) - derived.reader_progress - no axis | derived | Free |   |   |
 | Eyebrow: the two of you and the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.template | Free | NOT_IN_STATION | the elements of the two Day Masters |
 | Eyebrow: the two of you and the two elements - derived.reader_input - no axis | derived | Free |   | their name in lower case, or "them" |
@@ -3165,18 +3165,18 @@ Note: A catalogue: the two seats and the number, the name of the bond, then two 
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
-| The pair's number in the ring - metric.pair_ring.number - PAIR × 1 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| The pair's number in the ring - metric.pair_ring.number - PAIR × 1 | metric | Free | SPECIAL_FAMILY |   |
 | Them: name - derived.reader_input - no axis | derived | Free |   |   |
 | Them: Day Master seal - image.stem_seal - STEM × 10 | image | Free |   |   |
 | Them: archetype name - STEM.archetype_name - STEM × 10 | text.vocab | Free |   |   |
 | Them: sign in words - derived.dm_name - STEM × 10 | derived | Free |   |   |
 | Bond: the two elements - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.template | Free | NOT_IN_STATION | the elements of the two Day Masters |
-| Bond: name - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY | the archetype form |
-| Tile "How you two fit": painting of the pair - image.compat - COMPAT_ART × 11 | image | Free | NEW_AXIS, SPECIAL_FAMILY |   |
-| Tile "How you two fit": headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.teaser | Free | NEW_AXIS, SPECIAL_FAMILY | the headline form |
-| Tile "How you two fit": tie mark: how the two Day Masters stand - metric.pair_relation.tie - PAIR × 1 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Bond: name - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.vocab | Free | SPECIAL_FAMILY | the archetype form |
+| Tile "How you two fit": painting of the pair - image.compat - COMPAT_ART × 11 | image | Free | SPECIAL_FAMILY |   |
+| Tile "How you two fit": headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 | text.teaser | Free | SPECIAL_FAMILY | the headline form |
+| Tile "How you two fit": tie mark: how the two Day Masters stand - metric.pair_relation.tie - PAIR × 1 | metric | Free | SPECIAL_FAMILY |   |
 | Tile "How you two fit": tie mark: the two Day Master seals - image.stem_seal - STEM × 10 | image | Free |   |   |
-| Tile "How you two fit": tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION |   |
+| Tile "How you two fit": tie mark: caption (the sign and the sentence) - code.CompatB1.TIE - PAIR_RELATION × 5 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 | Tile "How you two measure": headline - code.CompatB1.measuresHead - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
 | Tile "How you two measure": headline - code.compatMetrics.labels - PAIR_MEASURE × 7 | text.vocab | Free | NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION | slots: the measure that runs highest and the one that runs lowest |
 | Tile "How you two measure": level stroke of each of the five measures - metric.pair_measure.level - PAIR_MEASURE × 7 | metric | Free | NEW_AXIS, SPECIAL_FAMILY |   |
@@ -3199,7 +3199,7 @@ Note: The plan pill changes with the tier only (TIER_LABELS and TIER_PRICES, inf
 | Birth data: date, time and true solar time - derived.reader_input - no axis | derived | Free | singleton |   |
 | Birth data: date, time and true solar time - derived.true_solar_time - no axis | derived | Free | singleton | the True solar cell, when the place is known and off the standard meridian |
 | Birth data: location - derived.reader_input - no axis | derived | Free | singleton |   |
-| Birth data: energy current - code.ProfileScreen.energy_current - POLARITY × 2 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton |   |
+| Birth data: energy current - code.ProfileScreen.energy_current - POLARITY × 2 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Daily reading: delivery time - derived.reader_input - no axis | derived | Free |   |   |
 | Signed in line: the account email - derived.account_email - no axis | derived | Free |   |   |
 
@@ -3236,7 +3236,7 @@ Note: The seven seats: GOD_POSITION 70. The page is the index of the seats. Thei
 | Seat row: seat in Chinese - POSITION.slot_zh - POSITION × 7 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Seat row: seat name - POSITION.term - GOD·POSITION × 70 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Seat row: seat name - GOD.persona_name - GOD × 10 | text.vocab | Free | singleton | the persona name the code joins in |
-| Seat row: seat name - code.positions.GATES - GATE × 4 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION, singleton | the gate name the code joins in |
+| Seat row: seat name - code.positions.GATES - GATE × 4 | text.vocab | Free | NOT_IN_STATION, singleton | the gate name the code joins in |
 | Seat row: seat name in Chinese - POSITION.term_zh - GOD·POSITION × 70 | text.vocab | Free | NOT_IN_STATION, singleton |   |
 | Seat row: parts of life the seat rules - POSITION.domains - GOD·POSITION × 70 | text.vocab | Free | singleton |   |
 | Energy map: five shares - metric.element_share.percent - ELEMENT × 5 | metric | Free | singleton |   |
@@ -3281,12 +3281,12 @@ Note: Ruling 25: the eight fields the census read as labels are data. The result
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
-| Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |
-| Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |
-| Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |
+| Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
+| Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
+| Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
 | Confidence line - code.ChartResonanceScreen.confNote - TEMPLATED × 1 | text.reading | Free | NOT_IN_STATION |
 | Runner chips - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |
-| Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NEW_AXIS, NOT_IN_STATION |
+| Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
 | Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |
 
 Fixed, the same for every reader: 5 interface labels, 1 icon, 0 pictures, 0 marks.

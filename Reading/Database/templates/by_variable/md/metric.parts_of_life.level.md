@@ -21,21 +21,21 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Outcomes | level 0 to 3 with a direction: open, tested, mixed, quiet |
 | Lives today | engine: `src/engine/almanac/index.js`, `readPeriod` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`AXIS_CHANGED`: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). |
+| Flags | `AXIS_CHANGED`: DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D). |
 | Notes | One mark a part of life. Engine, main run: 10 level and direction pairs met for a day. The direction of a part of life is DOMAIN_STATE (quiet, open, tested, mixed). Its word is code.AlmanacViews.CUE. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.domain.open`: Measures: This year cue - metric.parts_of_life.level - DOMAIN × 8 (metric, from free, NEW_AXIS). When: the outcome the word names
-- `almanac.day.sits.lands`: Top two parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from seeker, NEW_AXIS)
-- `almanac.month`: Tile "Where it lands": weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free, NEW_AXIS)
-- `almanac.month.lands.domains`: Part of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from seeker, NEW_AXIS)
-- `almanac.month.lands.open`: Six parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free, NEW_AXIS)
-- `almanac.year`: Measures tile: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free, NEW_AXIS)
-- `almanac.year.measures.domain`: Weight stroke of the part - metric.parts_of_life.level - DOMAIN × 8 (metric, from seeker, NEW_AXIS)
-- `almanac.year.measures.open`: Six strokes: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free, NEW_AXIS)
+- `guidance.domain.open`: Measures: This year cue - metric.parts_of_life.level - DOMAIN × 8 (metric, from free). When: the outcome the word names
+- `almanac.day.sits.lands`: Top two parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from seeker)
+- `almanac.month`: Tile "Where it lands": weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free)
+- `almanac.month.lands.domains`: Part of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from seeker)
+- `almanac.month.lands.open`: Six parts of life: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free)
+- `almanac.year`: Measures tile: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free)
+- `almanac.year.measures.domain`: Weight stroke of the part - metric.parts_of_life.level - DOMAIN × 8 (metric, from seeker)
+- `almanac.year.measures.open`: Six strokes: weight stroke - metric.parts_of_life.level - DOMAIN × 8 (metric, from free)
 
 ## Members of DOMAIN × 8
 

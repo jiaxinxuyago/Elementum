@@ -21,11 +21,9 @@
       "key": "STRUCTURE_NAME"
     },
     "flags": [
-      "NEW_AXIS",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "STRUCTURE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
     },
     "notes": "Two of the eleven share the English name Rival structure.",
@@ -46,7 +44,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -58,7 +55,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -71,7 +67,6 @@
       "singleton": true,
       "when": "Blueprint: \"A {name} structure\"",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -82,7 +77,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -93,7 +87,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     }

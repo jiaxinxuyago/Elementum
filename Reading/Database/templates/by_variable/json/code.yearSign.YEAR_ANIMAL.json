@@ -24,12 +24,10 @@
       ]
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "ANIMAL: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "ANIMAL: A calendar sign of the year, not of the chart.",
       "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
     },
@@ -47,7 +45,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]

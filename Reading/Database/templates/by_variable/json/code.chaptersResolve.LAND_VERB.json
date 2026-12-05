@@ -24,12 +24,10 @@
       ]
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "EVENT_KIND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
       "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
     },
@@ -54,7 +52,6 @@
         "seeker"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -66,7 +63,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -79,7 +75,6 @@
       "from": "advisor",
       "when": "the verb of the landing kind",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]
@@ -92,7 +87,6 @@
       "from": "advisor",
       "when": "the verb of the landing kind",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]

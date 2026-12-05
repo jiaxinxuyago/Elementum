@@ -1,0 +1,128 @@
+{
+  "$template": "tpl_year · lived.animal",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · lived.animal: the lines of the year signs written so far are written, and the 25 slots of the year sign due next, 丙午, are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate of each sign. A slot points at the place where its line lives today, or it is empty. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:e05badb07dd61e82d28f8bd09564af0fcfba309c2ccc35992c1c6ac1bfd52fe7",
+  "seal_parts": "ad05b1c4dc78feed6084c12fbaca5990494b8e2aeef802ee2b4f553082c0726e9904f8cc9716c5f0195a275e23042d06e8248ad1fd8f1628cc00f8c1f82df39af20c756b8c5cacdca06f81d374d511c332b6fa9d7a3c203d6991490f4c7bfccd0e6f37a3bf013e2b72c724ec08d94e5e3f357305cf7fa78ffd0b467a65cf768462f2096794d89cfffb988dd8e8ef89b7d795179d12ec5c5ae83bf87a94831985c48518ba19cc2e1ee728f27c4b78b26bb7f79a9ad03ff33228993eb0b6f70c7b9d00baf50c06fe05ef70980bba79127fc4330538bc064b0405442ead16ee21298b92bf70f779031cf5644ad95938036b4129c04213f7df53d39d8d1ea3e10426ed3aad178ff8c4ebd61894abd63f9f5c75628a97960b1d4e8e197cdfdc96c9e8afc93e2c1631fb474eb545acbce534231bea1e334a6a36773ec786e3a3ae431aea8a331814520c3844ec745c797a39d7b82f33b93b42e7fa905b5a9ff6da6e1b5ab5a15754bda79000fff4af6b8af30cc5c92a3e7f31daa0aedf9f74fbd87e1128f4257d60e478ba",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (25 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · lived.animal",
+    "name": "Year animal reading, lived form",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "LANDING",
+    "display": "LANDING",
+    "name": "The lead landing of a period, or none",
+    "count": 25,
+    "folder": "Reading/Database/templates/by_axis/json/00_NAMED/LANDING/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "each_year_sign": {
+    "axis": "JIAZI",
+    "signs_written": [
+      "乙巳"
+    ],
+    "sign_due_next": "丙午",
+    "slots_of_the_sign_due": 25,
+    "to_write_for_the_sign_due": 25,
+    "due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "note": "The lines are written again for each year sign. The slots here are the lines of the signs written so far (乙巳), each a pointer, and the cells of the sign due next (丙午), each an empty slot. The due sign has the same cells as 乙巳. When its lines are in the station, the map names them as written and names the sign after it. Not every cell of a sign is reached. The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. The map does not name the cells 丙午 reaches, so every cell has a slot."
+  },
+  "numbers_of_the_map": {
+    "cells": 25,
+    "units": 25,
+    "written": 13,
+    "to_write": 25,
+    "written_and_out_of_reach": 12,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Written for 13 of 25 members. The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads. 12 of the lines pointed at are written and no reader reaches them. The map counts them and does not name them. units is the need of one year sign, and written is the count over every sign written. to_write is the need of the sign due next, 丙午."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"lived.animal.乙巳.bind.day\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.animal.乙巳.bind.day\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 50,
+    "pointer": 25,
+    "computed": 0,
+    "to_write": 25,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"lived.animal.乙巳.clash.year","member":"clash_year","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.clash.year\"]"}},
+    {"slot":"lived.animal.丙午.clash.year","member":"clash_year","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.clash.month","member":"clash_month","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.clash.month\"]"}},
+    {"slot":"lived.animal.丙午.clash.month","member":"clash_month","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.clash.day","member":"clash_day","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.clash.day\"]"}},
+    {"slot":"lived.animal.丙午.clash.day","member":"clash_day","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.clash.hour","member":"clash_hour","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.clash.hour\"]"}},
+    {"slot":"lived.animal.丙午.clash.hour","member":"clash_hour","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.punish.year","member":"punish_year","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.punish.year\"]"}},
+    {"slot":"lived.animal.丙午.punish.year","member":"punish_year","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.punish.month","member":"punish_month","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.punish.month\"]"}},
+    {"slot":"lived.animal.丙午.punish.month","member":"punish_month","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.punish.day","member":"punish_day","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.punish.day\"]"}},
+    {"slot":"lived.animal.丙午.punish.day","member":"punish_day","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.punish.hour","member":"punish_hour","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.punish.hour\"]"}},
+    {"slot":"lived.animal.丙午.punish.hour","member":"punish_hour","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.harm.year","member":"harm_year","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.harm.year\"]"}},
+    {"slot":"lived.animal.丙午.harm.year","member":"harm_year","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.harm.month","member":"harm_month","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.harm.month\"]"}},
+    {"slot":"lived.animal.丙午.harm.month","member":"harm_month","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.harm.day","member":"harm_day","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.harm.day\"]"}},
+    {"slot":"lived.animal.丙午.harm.day","member":"harm_day","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.harm.hour","member":"harm_hour","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.harm.hour\"]"}},
+    {"slot":"lived.animal.丙午.harm.hour","member":"harm_hour","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.bind.year","member":"bind_year","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.bind.year\"]"}},
+    {"slot":"lived.animal.丙午.bind.year","member":"bind_year","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.bind.month","member":"bind_month","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.bind.month\"]"}},
+    {"slot":"lived.animal.丙午.bind.month","member":"bind_month","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.bind.day","member":"bind_day","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.bind.day\"]"}},
+    {"slot":"lived.animal.丙午.bind.day","member":"bind_day","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.bind.hour","member":"bind_hour","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.bind.hour\"]"}},
+    {"slot":"lived.animal.丙午.bind.hour","member":"bind_hour","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.frame.year","member":"frame_year","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.frame.year\"]"}},
+    {"slot":"lived.animal.丙午.frame.year","member":"frame_year","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.frame.month","member":"frame_month","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.frame.month\"]"}},
+    {"slot":"lived.animal.丙午.frame.month","member":"frame_month","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.frame.day","member":"frame_day","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.frame.day\"]"}},
+    {"slot":"lived.animal.丙午.frame.day","member":"frame_day","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.frame.hour","member":"frame_hour","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.frame.hour\"]"}},
+    {"slot":"lived.animal.丙午.frame.hour","member":"frame_hour","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.repeat.year","member":"repeat_year","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.repeat.year\"]"}},
+    {"slot":"lived.animal.丙午.repeat.year","member":"repeat_year","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.repeat.month","member":"repeat_month","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.repeat.month\"]"}},
+    {"slot":"lived.animal.丙午.repeat.month","member":"repeat_month","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.repeat.day","member":"repeat_day","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.repeat.day\"]"}},
+    {"slot":"lived.animal.丙午.repeat.day","member":"repeat_day","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.repeat.hour","member":"repeat_hour","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.repeat.hour\"]"}},
+    {"slot":"lived.animal.丙午.repeat.hour","member":"repeat_hour","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."},
+    {"slot":"lived.animal.乙巳.none","member":"none","year_sign":"乙巳","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.animal.乙巳.none\"]"}},
+    {"slot":"lived.animal.丙午.none","member":"none","year_sign":"丙午","state":"empty","value":"","why":"The year sign due next, 丙午. Nothing is written for it yet."}
+  ]
+}

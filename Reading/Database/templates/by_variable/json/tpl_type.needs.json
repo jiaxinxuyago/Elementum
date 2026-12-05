@@ -21,11 +21,9 @@
       "key": "candidates.needs"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "NEED_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "NEED_STATE: A computed state (ruling 23)."
     },
     "notes": "Slots: El.",
@@ -45,7 +43,6 @@
       "singleton": true,
       "when": "fills {needs}, by the amount of the energy to grow, or same, or balanced",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -57,7 +54,6 @@
       "from": "free",
       "when": "fills {needs}, the form balanced",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

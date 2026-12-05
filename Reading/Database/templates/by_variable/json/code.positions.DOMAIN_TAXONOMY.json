@@ -24,12 +24,10 @@
       ]
     },
     "flags": [
-      "NEW_AXIS",
       "AXIS_CHANGED",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D).",
       "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
     },
@@ -64,7 +62,6 @@
       "from": "free",
       "when": "fills the one or two parts of life",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -76,7 +73,6 @@
       "from": "free",
       "all_shown": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -88,7 +84,6 @@
       "from": "advisor",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -100,7 +95,6 @@
       "from": "advisor",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -112,7 +106,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -124,7 +117,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -136,7 +128,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -148,7 +139,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -160,7 +150,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -172,7 +161,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -184,7 +172,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -196,7 +183,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -208,7 +194,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -220,7 +205,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -232,7 +216,6 @@
       "from": "seeker",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -244,7 +227,6 @@
       "from": "seeker",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -256,7 +238,6 @@
       "from": "seeker",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -268,7 +249,6 @@
       "from": "seeker",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -280,7 +260,6 @@
       "from": "advisor",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -292,7 +271,6 @@
       "from": "advisor",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -303,7 +281,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -315,7 +292,6 @@
       "from": "free",
       "when": "fills the slot {domain}",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -328,7 +304,6 @@
       "singleton": true,
       "when": "Domains: the one or two domain names",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -339,7 +314,6 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -351,7 +325,6 @@
       "from": "seeker",
       "when": "slots: the names of the parts of life",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -363,7 +336,6 @@
       "from": "free",
       "when": "slots: the one or two parts of life that carry the most weight",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -374,7 +346,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -385,7 +356,6 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -397,7 +367,6 @@
       "from": "seeker",
       "when": "slots: the names of the parts of life",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -409,7 +378,6 @@
       "from": "free",
       "when": "slots: the one or two parts of life that carry the most weight",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -420,7 +388,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -431,7 +398,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -442,7 +408,6 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -453,7 +418,6 @@
       "type": "text.vocab",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -464,7 +428,6 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -475,7 +438,6 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     }

@@ -32,7 +32,8 @@
 // run of the tool brings it in step.
 //
 // The folder of an axis, one rule (folderOfAxis): the station folder it names (`station_folder`), else
-// the folder that holds its data (`held_in`), else the folder of its card under 00_NEW_AXES. A form, the
+// the folder that holds its data (`held_in`), else, for a class the owner named in REA_01 (`named_in`), the
+// folder of its card under 00_NAMED, else the folder of its card under 00_NEW_AXES. A form, the
 // alternate and NONE are not classes and have no folder. The facts keyed by no axis have their templates
 // in 00_NO_AXIS, which is not an axis folder.
 //
@@ -56,6 +57,9 @@ export const AXIS_JSON = 'Reading/Database/templates/by_axis/json'
 export const NEW_AXES_DIR = '00_NEW_AXES'
 export const TIER_DIR = { to_write: '1_TO_WRITE', to_home: '2_TO_HOME', part_only: '3_PART_ONLY' }
 export const NO_AXIS_DIR = '00_NO_AXIS'
+// The cards and templates of the classes named in REA_01 that have no station folder of its own (owner Q8, Q26).
+// Its name starts with 00_, so no tool takes it for a station folder.
+export const NAMED_DIR = '00_NAMED'
 // The day the placeholders were made. A fixed date, so the same source gives the same file on every run.
 export const TEMPLATES_MADE = '2026-12-04'
 
@@ -68,6 +72,7 @@ export function folderOfAxis(a) {
   if (!a || a.status === 'obsolete' || a.kind === 'form' || a.kind === 'alternate' || a.id === 'NONE') return null
   if (a.station_folder) return a.station_folder
   if (a.held_in) return a.held_in
+  if (a.named_in) return `${NAMED_DIR}/${a.id}`
   if ((a.flags || []).includes('NEW_AXIS') && TIER_DIR[a.new_axis_tier]) return `${NEW_AXES_DIR}/${TIER_DIR[a.new_axis_tier]}/${a.id}`
   return null
 }

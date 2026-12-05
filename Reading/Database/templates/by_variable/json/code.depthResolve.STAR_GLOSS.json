@@ -22,11 +22,9 @@
       "key": "STAR_GLOSS (line 44)"
     },
     "flags": [
-      "NEW_AXIS",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)."
     },
     "notes": "Nineteen glosses, read only as the draft that stands in for a star unit that is not written (depthResolve.js:126, 131, 153, 173). Dormant: it cannot show today and nobody needs to write for it. It waits behind tpl_stars · STAR · line, reading and arriving: all are written, so no draft line shows.",

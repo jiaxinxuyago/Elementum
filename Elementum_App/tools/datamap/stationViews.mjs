@@ -5,6 +5,7 @@
 //   by_axis/json/00_AXES.md                          the index of every axis: what exists, what is new
 //   by_axis/json/<FOLDER>/README.md                the axis card of each of the 13 station folders
 //   by_axis/json/00_NEW_AXES/<TIER>/<AXIS>/README.md the card of each new axis that has no folder yet
+//   by_axis/json/00_NAMED/<AXIS>/README.md          the card of each class named in REA_01 that has no station folder
 //   by_axis/md/...                                 the same cards and index, for the review view
 //   by_variable/00_INDEX.md                          every variable, by type, with its file
 //   by_variable/{json,md}/<id>                     a record file for each variable the twin tool has no pivot for
@@ -40,7 +41,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { dueOfSign, signsDueWords } from './load.mjs'
-import { buildTemplates, explainTemplate, folderOfAxis, HOLD_HEAD, holdLines, isTemplateFile, readStray, NEW_AXES_DIR, NO_AXIS_DIR, PARKED_CURE, slug, TEMPLATE_SUFFIX, TIER_DIR, WHAT_TO_DO } from './templates.mjs'
+import { buildTemplates, explainTemplate, folderOfAxis, HOLD_HEAD, holdLines, isTemplateFile, readStray, NAMED_DIR, NEW_AXES_DIR, NO_AXIS_DIR, PARKED_CURE, slug, TEMPLATE_SUFFIX, TIER_DIR, WHAT_TO_DO } from './templates.mjs'
 
 export { NEW_AXES_DIR, TIER_DIR, slug }
 
@@ -575,8 +576,10 @@ const homesIn = (v, folder) => Boolean(homeIn(v, folder))
 const isWritten = (v) => v.type !== 'metric' && v.type !== 'derived'
 // The station folder an axis sits in: its own (station_folder), or the folder whose files hold its data (held_in).
 const stationHome = (a) => a.station_folder || a.held_in || null
-const cardHome = (a) => (stationHome(a) ? stationHome(a) : `${NEW_AXES_DIR}/${TIER_DIR[a.new_axis_tier]}/${a.id}`)
-const hasCard = (a) => Boolean(stationHome(a)) || ((a.flags || []).includes('NEW_AXIS') && Boolean(TIER_DIR[a.new_axis_tier]))
+const cardHome = (a) => (stationHome(a) ? stationHome(a) : a.named_in ? `${NAMED_DIR}/${a.id}` : `${NEW_AXES_DIR}/${TIER_DIR[a.new_axis_tier]}/${a.id}`)
+const hasCard = (a) => Boolean(stationHome(a)) || Boolean(a.named_in) || ((a.flags || []).includes('NEW_AXIS') && Boolean(TIER_DIR[a.new_axis_tier]))
+// A class the owner named in REA_01 on 2026-12-05 (Q8, Q26): its row is in the table under the taxonomy there.
+const isNamed = (a) => a.named_in === 'REA_01'
 // Every axis whose card is in the README of a station folder: the axis the folder is the home of, then the others.
 const axesIn = (folder, c) => c.axes.filter((a) => stationHome(a) === folder)
 // The axis a station folder is the home of. The other axes that name the folder are finer classes held inside it.
@@ -588,12 +591,14 @@ const stateOf = (a, c) => {
   if (a.status === 'obsolete') return 'OBSOLETE'
   const inside = stationHome(a) && mainAxisOf(stationHome(a), c) !== a ? `, held in ${stationHome(a)}` : ''
   if ((a.flags || []).includes('NEW_AXIS')) return `${TIER_STATE[a.new_axis_tier] || 'NEW'}${inside}`
+  if (isNamed(a)) return `NAMED in REA_01${inside}`
   if (stationHome(a)) return `EXISTS${inside}`
   return 'named, no folder'
 }
 const markOf = (a) => {
   if (a.status === 'obsolete') return 'OBSOLETE AXIS'
   if ((a.flags || []).includes('NEW_AXIS')) return TIER_MARK[a.new_axis_tier] || 'NEW AXIS'
+  if (isNamed(a)) return 'AXIS NAMED IN REA_01'
   return 'AXIS'
 }
 function varLink(v, c, st, depth) {
@@ -634,6 +639,8 @@ function axisSection(a, c, st, depth, folder, level) {
   else if (isNewAxis && a.new_axis_tier === 'to_home' && !vars.some(isWritten)) L.push('**New axis, with nothing to write.** Every variable of this class is a mark the engine works out or a fact derived from the chart. Nothing is written for it and no station file will come. It needs a name in the catalogue. This folder holds this card and one placeholder template for each of its variables, which says where the value comes from.', '')
   else if (isNewAxis && a.new_axis_tier === 'to_home') L.push('**New axis, written, with no home of its own.** Its content is written and drawn. It lives inside a `TEMPLATED` file or in code, or the engine works it out. It needs a name and a home, and no writing. This folder holds this card and one placeholder template for each of its variables, which points at the place each line lives today.', '')
   else if (isNewAxis) L.push('**New axis, a part or a set.** No variable is keyed by it alone. It is a part of a compound or a set of outcomes a mark shows. It needs a name in the catalogue and nothing else. This folder holds only this card.', '')
+  else if (isNamed(a) && a.station_folder) L.push(`**Named in REA_01, held inside the folder ${tick(a.station_folder)}.** The owner named the class in REA_01 on 2026-12-05, in the table under the taxonomy, and its content stays where it is. ${where} It gets no second folder: one class keeps one home.`, '')
+  else if (isNamed(a)) L.push(`**Named in REA_01, with no station folder of its own.** The owner named the class in REA_01 on 2026-12-05, in the table under the taxonomy, and its content stays where it lives today: ${vars.some(isWritten) ? 'in a `TEMPLATED` file, in code, in the icon set or the picture files, or the engine works it out. The tables below say where each variable lives' : 'every variable of this class is a mark the engine works out or a fact derived from the chart'}. This folder is not a station folder. It holds this card and one placeholder template for each of its variables, which ${vars.some(isWritten) ? 'points at the place each line lives today' : 'says where the value comes from'}.`, '')
   else if (a.held_in && !a.station_folder) L.push(`**Existing class, held inside the folder ${tick(a.held_in)}.** The class has no folder of its own, because its data sits in the files of this folder. ${where}`, '')
   else if (level === 1) L.push(`**Existing axis.** This folder is the station home of the class. ${where} ${here ? 'The station files are the place to edit.' : 'What the files of this folder do hold (retired fields, keys, variables of other classes) is listed at the foot of this card.'} This card is the map of what the folder holds.`, '')
 
@@ -651,7 +658,8 @@ function axisSection(a, c, st, depth, folder, level) {
   for (const s of a.alias_sets || []) rows.push(['Alias set', `${tick(s.id)}: ${esc(s.name)} (${(s.members || []).join(', ')}). ${esc(s.note || '')}`])
   rows.push(['Basis', esc(a.basis)])
   rows.push(['Proof of the count', esc(a.count_source)])
-  rows.push(['Station folder', a.station_folder ? tick(`by_axis/json/${a.station_folder}/`) : a.held_in ? `none of its own. Its data sits in the files of ${tick(`by_axis/json/${a.held_in}/`)}` : 'none yet'])
+  rows.push(['Station folder', a.station_folder ? tick(`by_axis/json/${a.station_folder}/`) : a.held_in ? `none of its own. Its data sits in the files of ${tick(`by_axis/json/${a.held_in}/`)}` : isNamed(a) ? 'none of its own. The content stays where it lives today' : 'none yet'])
+  if (isNamed(a)) rows.push(['Named in', '`Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05)'])
   if (a.status !== 'obsolete') rows.push(['Folder of its templates', folderOfAxis(a) ? tick(`by_axis/json/${folderOfAxis(a)}/`) : a.id === 'NONE' ? `${tick(`by_axis/json/${NO_AXIS_DIR}/`)}, which is not an axis folder` : 'none: not a class of archetypes'])
   rows.push(['Status', a.status])
   if (isNewAxis) rows.push(['New axis tier', `${a.new_axis_tier}: ${TIER_STATE[a.new_axis_tier]}`])
@@ -782,8 +790,9 @@ function oreFiles(folder, c, st) {
   return fileText(L)
 }
 function newAxisCard(a, c, st) {
-  const L = axisSection(a, c, st, 5, null, 1)
-  L.push(...templateTable(cardHome(a), c, 5))
+  const depth = cardHome(a).split('/').length + 2 // by_axis/json and the folder of the card
+  const L = axisSection(a, c, st, depth, null, 1)
+  L.push(...templateTable(cardHome(a), c, depth))
   L.push('## Where this card goes next', '', a.new_axis_tier === 'part_only'
     ? 'A part or a set needs no station files. If a variable comes to be keyed by this class alone, its tier changes in `datamap/axes.json` and the next run moves this card.'
     : !(c.varsByAxis[a.id] || []).some(isWritten)
@@ -792,11 +801,22 @@ function newAxisCard(a, c, st) {
   return fileText(L)
 }
 function newAxesReadme(c) {
-  const list = c.axes.filter((a) => hasCard(a) && !stationHome(a))
+  const list = c.axes.filter((a) => hasCard(a) && !stationHome(a) && !isNamed(a))
+  const named = c.axes.filter(isNamed)
+  const namedHere = named.filter((a) => !stationHome(a))
   const L = ['# New axes: classes the map names that have no station folder yet', '', BANNER, '',
     `The new design draws content keyed by ${num(list.length)} classes that the station never named. Each has a card here, in a folder of its own. The folder holds the card and one placeholder template for each variable keyed by the class. The folders are grouped by what the class still needs, so the folders that hold station files stay easy to see one level up.`, '',
-    ...table(['Folder', 'What it holds', 'Axes'], Object.entries(TIER_DIR).map(([tier, dir]) => [tick(`${dir}/`), { to_write: 'New axes with content still to write. The work to plan.', to_home: 'New axes whose content is written and drawn. Each needs a name and a home, and no writing.', part_only: 'Parts of a compound and sets of outcomes. Each needs a name in the catalogue and nothing else.' }[tier], list.filter((a) => a.new_axis_tier === tier).length])), '',
+    ...table(['Folder', 'What it holds', 'Axes'], Object.entries(TIER_DIR).filter(([tier]) => list.some((a) => a.new_axis_tier === tier)).map(([tier, dir]) => [tick(`${dir}/`), { to_write: 'New axes with content still to write. The work to plan.', to_home: 'New axes whose content is written and drawn. Each needs a name and a home, and no writing.', part_only: 'Parts of a compound and sets of outcomes. Each needs a name in the catalogue and nothing else.' }[tier], list.filter((a) => a.new_axis_tier === tier).length])), '',
+    ...(named.length ? [`The ${num(named.length)} classes the owner named in REA_01 on 2026-12-05 are no longer new. ${num(namedHere.length)} have their cards in [\`${NAMED_DIR}/\`](../${NAMED_DIR}/README.md)${named.length > namedHere.length ? `, ${num(named.length - namedHere.length)} in the README of the station folder that holds them` : ''}.`, ''] : []),
     'No reading tool and no code reads these folders. Each holds a `README.md` and the placeholder templates of its class (`*.template.json`), which hold no reading words. The full list, in taxonomy order, is [`00_AXES.md`](../00_AXES.md).', '']
+  return fileText(L)
+}
+function namedReadme(c) {
+  const list = c.axes.filter((a) => isNamed(a) && !stationHome(a))
+  const L = ['# Classes named in REA_01 that have no station folder', '', BANNER, '',
+    `On 2026-12-05 the owner named ${num(c.axes.filter(isNamed).length)} classes in \`Reading/Documents/REA_01_Archetype_System.md\`, in the table under the taxonomy (owner answers Q8 and Q26, recorded in \`ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md\`). Their content stays where it lives today: inside a \`TEMPLATED\` file, in code, in the icon set or the picture files, or the engine works it out. ${num(list.length)} of them have no station folder of their own, so each has a folder here with its card and one placeholder template for each variable keyed by the class. The others are held inside a station folder and have their card in that folder's \`README.md\`.`, '',
+    ...table(['Axis', 'Count', 'Kind', 'Card'], list.map((a) => [`${tick(a.id)} ${esc(a.name)}`, num(a.count), a.kind, `[${a.id}/](${a.id}/README.md)`])), '',
+    'This is not a station folder: no reading tool and no code reads it. The templates (`*.template.json`) hold no reading words. The full list, in taxonomy order, is [`00_AXES.md`](../00_AXES.md).', '']
   return fileText(L)
 }
 
@@ -807,8 +827,9 @@ function axisIndex(c) {
   const isNewA = (a) => (a.flags || []).includes('NEW_AXIS')
   const tier = (t) => c.axes.filter((a) => isNewA(a) && a.new_axis_tier === t)
   const live = c.axes.filter((a) => a.status !== 'obsolete')
-  const exists = live.filter((a) => stationHome(a) && !isNewA(a))
-  const plain = live.filter((a) => !stationHome(a) && !isNewA(a))
+  const exists = live.filter((a) => stationHome(a) && !isNewA(a) && !isNamed(a))
+  const named = live.filter(isNamed)
+  const plain = live.filter((a) => !stationHome(a) && !isNewA(a) && !isNamed(a))
   const obsolete = c.axes.filter((a) => a.status === 'obsolete')
   const folders = [...new Set(c.axes.filter((a) => a.station_folder).map((a) => a.station_folder))]
   const homes = (a) => [...new Set((c.varsByAxis[a.id] || []).map(homeKind))].join(', ') || 'no variable of its own'
@@ -816,13 +837,14 @@ function axisIndex(c) {
     `The map holds ${num(c.axes.length)} axes. ${num(live.length)} are live and ${num(obsolete.length)} are obsolete. ${num(c.axes.filter(isNewA).length)} are new: the new design draws content keyed by them and the station never named them.`, '',
     ...table(['State', 'What it means', 'Axes'], [
       ['EXISTS', 'The class has station files: a folder of its own, or a named place inside one. The card is in the `README.md` of that folder.', exists.length],
+      ['NAMED in REA_01', 'A class the owner named in REA_01 on 2026-12-05, in the table under the taxonomy. Its content stays where it lives today. Section 2.', named.length],
       ['NEW, to write', 'A new class with content a ruling asks for that is not written. The work to plan. Section 1.', tier('to_write').length],
-      ['NEW, to home', 'A new class whose content is written and drawn. It needs a name and a home, and no writing. Section 2.', tier('to_home').length],
+      ...(tier('to_home').length ? [['NEW, to home', 'A new class whose content is written and drawn. It needs a name and a home, and no writing. Section 2.', tier('to_home').length]] : []),
       ['NEW, part or set', 'A part of a compound or a set of outcomes. It needs a name in the catalogue and nothing else. Section 3.', tier('part_only').length],
       ['named, no folder', 'A form, the alternate or no axis at all. Not a class of archetypes, so it has no folder. Section 7 has a line for each.', plain.length],
       ['OBSOLETE', 'No page of the new design reads it. Kept for reference. Section 5.', obsolete.length],
     ]), '',
-    `A new axis with no folder has its card under ${tick(`${NEW_AXES_DIR}/`)}, in one of three folders by what it still needs. A new axis whose content already sits in the files of a coarser folder has its card inside that folder's \`README.md\`, under "Classes held inside this folder".`, '',
+    `A new axis with no folder has its card under ${tick(`${NEW_AXES_DIR}/`)}, in one of three folders by what it still needs. A class named in REA_01 with no station folder has its card under ${tick(`${NAMED_DIR}/`)}. A class whose content already sits in the files of a coarser folder has its card inside that folder's \`README.md\`, under "Classes held inside this folder".`, '',
     `## 1. New axes with content still to write (${tier('to_write').length})`, '']
   L.push(...table(['Axis', 'Count', 'Kind', 'Variables', 'What waits', 'Card'], tier('to_write').map((a) => {
     const wait = (c.varsByAxis[a.id] || []).filter((v) => v.status === 'planned' || v.status === 'partial')
@@ -831,8 +853,10 @@ function axisIndex(c) {
     if (per.length) lines.push(`${per.length} more variables are written again for each member of this class, one a year: see the card`)
     return [`${tick(a.id)} ${esc(a.name)}`, num(a.count), a.kind, nv(a), lines.join('<br>') || 'see the card', cardLink(a)]
   })), '')
-  L.push(`## 2. New axes that are written and need only a name and a home (${tier('to_home').length})`, '')
-  L.push(...table(['Axis', 'Count', 'Kind', 'Variables', 'Where the content lives today', 'Card'], tier('to_home').map((a) => [`${tick(a.id)} ${esc(a.name)}`, num(a.count), a.kind, nv(a), esc(homes(a)), cardLink(a)])), '')
+  const homed = [...tier('to_home'), ...named]
+  L.push(`## 2. Axes that are written and needed only a name and a home (${homed.length})`, '')
+  L.push(`${num(named.length)} are named in REA_01 since 2026-12-05, in the table under the taxonomy, and their content stays where it lives today. ${tier('to_home').length ? `${num(tier('to_home').length)} still wait for a name.` : 'Every written axis now has a name and a home in REA_01.'}`, '')
+  L.push(...table(['Axis', 'Count', 'Kind', 'State', 'Variables', 'Where the content lives today', 'Card'], homed.map((a) => [`${tick(a.id)} ${esc(a.name)}`, num(a.count), a.kind, stateOf(a, c), nv(a), esc(homes(a)), cardLink(a)])), '')
   L.push(`## 3. New axes that are parts or sets (${tier('part_only').length})`, '')
   L.push(...table(['Axis', 'Count', 'Kind', 'Part of', 'Card'], tier('part_only').map((a) => [`${tick(a.id)} ${esc(a.name)}`, num(a.count), a.kind, ((a.used_by && a.used_by.part_of) || []).map((p) => tick(p)).join(', ') || 'a set of outcomes', cardLink(a)])), '')
   L.push(`## 4. Every axis in taxonomy order (${num(c.axes.length)})`, '')
@@ -1013,8 +1037,9 @@ export function outputs(map, opts = {}) {
   const folders = [...new Set(c.axes.filter((a) => a.station_folder).map((a) => a.station_folder))]
   for (const f of folders) both(`${f}/README.md`, folderCard(f, c, st), 'folder card')
   const fresh = c.axes.filter((a) => hasCard(a) && !stationHome(a))
-  if (fresh.length) both(`${NEW_AXES_DIR}/README.md`, newAxesReadme(c), 'index')
-  for (const a of fresh) both(`${cardHome(a)}/README.md`, newAxisCard(a, c, st), 'new axis card')
+  if (fresh.some((a) => !isNamed(a))) both(`${NEW_AXES_DIR}/README.md`, newAxesReadme(c), 'index')
+  if (fresh.some(isNamed)) both(`${NAMED_DIR}/README.md`, namedReadme(c), 'index')
+  for (const a of fresh) both(`${cardHome(a)}/README.md`, newAxisCard(a, c, st), isNamed(a) ? 'named axis card' : 'new axis card')
   // the files that hold each retired set of a folder: read from the station
   for (const f of folders) fromStation(`${f}/00_ORE_FILES.md`, () => { const text = oreFiles(f, c, st); if (text) both(`${f}/00_ORE_FILES.md`, text, 'ore files', { station: true }) })
 
@@ -1105,7 +1130,7 @@ export const strayLines = (x) => [
 ]
 
 // A card of a new axis that the map no longer places where it lies (its tier changed, or it got a folder), and a
-// placeholder template the map no longer places where it lies. Only a README.md under 00_NEW_AXES that carries
+// placeholder template the map no longer places where it lies. Only a README.md under 00_NEW_AXES or 00_NAMED that carries
 // the generated banner and is not an output counts as a card.
 export function strayCards(list, root = REPO_ROOT) {
   const keep = new Set(list.map((o) => o.path))
@@ -1119,8 +1144,7 @@ export function strayCards(list, root = REPO_ROOT) {
       else if (name === 'README.md' && !keep.has(child) && fs.readFileSync(path.join(root, child), 'utf8').includes(BANNER)) found.push(child)
     }
   }
-  sweep(`${AXIS_JSON}/${NEW_AXES_DIR}`)
-  sweep(`${AXIS_MD}/${NEW_AXES_DIR}`)
+  for (const d of [NEW_AXES_DIR, NAMED_DIR]) { sweep(`${AXIS_JSON}/${d}`); sweep(`${AXIS_MD}/${d}`) }
   return found
 }
 // Take the stray cards and templates away, and the folders they leave empty. A stray template that holds a value
@@ -1134,7 +1158,7 @@ export function pruneStrayCards(list, root = REPO_ROOT, { say = true } = {}) {
   for (const rel of gone) {
     fs.rmSync(path.join(root, rel))
     let dir = path.dirname(path.join(root, rel))
-    while (dir.includes(`${path.sep}${NEW_AXES_DIR}${path.sep}`) && !fs.readdirSync(dir).length) { fs.rmdirSync(dir); dir = path.dirname(dir) }
+    while ([NEW_AXES_DIR, NAMED_DIR].some((d) => dir.includes(`${path.sep}${d}${path.sep}`)) && !fs.readdirSync(dir).length) { fs.rmdirSync(dir); dir = path.dirname(dir) }
   }
   return gone
 }
@@ -1175,7 +1199,8 @@ export async function writeStationViews(opts = {}) {
   const count = (kind, dir) => list.filter((o) => o.kind === kind && o.path.startsWith(`${dir}/`)).length
   const inFolders = count('folder card', AXIS_JSON)
   const fresh = count('new axis card', AXIS_JSON)
-  console.log(`✓ ${inFolders + fresh} axis cards (${inFolders} station folders, ${fresh} new axes) and 00_AXES.md in ${path.join(root, AXIS_JSON)}, copied to by_axis/md`)
+  const namedCards = count('named axis card', AXIS_JSON)
+  console.log(`✓ ${inFolders + fresh + namedCards} axis cards (${inFolders} station folders, ${fresh} new axes, ${namedCards} classes named in REA_01) and 00_AXES.md in ${path.join(root, AXIS_JSON)}, copied to by_axis/md`)
   console.log(`✓ ${count('record', `${VAR_DIR}/md`)} variable records (json + md), the map block in ${count('pivot', `${VAR_DIR}/md`)} pivots and 00_INDEX.md in ${path.join(root, VAR_DIR)}`)
   console.log(`✓ ${count('template', AXIS_JSON)} placeholder templates, one for each variable, in the folder of its axis under ${path.join(root, AXIS_JSON)}`)
   if (pruned.length) console.log(`  took away ${pruned.length} card${pruned.length === 1 ? '' : 's'} or template${pruned.length === 1 ? '' : 's'} the map no longer places there: ${pruned.join(', ')}`)

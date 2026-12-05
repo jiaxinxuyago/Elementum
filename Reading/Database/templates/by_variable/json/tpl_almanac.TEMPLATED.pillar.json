@@ -21,11 +21,9 @@
       "key": "candidates.units[\"TEMPLATED tpl_almanac · pillar.return\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "PILLAR_ECHO: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "PILLAR_ECHO: Computed from a day against the chart."
     },
     "notes": "The two pillar days: return (伏吟) and turned (反吟). The other ten leads of a day read other variables (land, mark, STAR · day).",
@@ -44,7 +42,6 @@
       "from": "free",
       "when": "the reader's own day returns or turns over",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -56,7 +53,6 @@
       "from": "free",
       "when": "the reader's own day returns or turns over",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

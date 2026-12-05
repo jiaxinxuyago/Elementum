@@ -22,14 +22,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["lived.star.guasu"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | The lived form of tpl_year · star. 魁罡 never arrives. To write: 18 of 19. Left out: 魁罡, which never arrives with a year. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.zodiac.stars`: Star paragraph - tpl_year · lived.star - STAR × 19 (18 to write) (text.reading, from seeker, NEW_AXIS). When: for the year before, read in the past tense (Seeker and Advisor)
+- `almanac.year.zodiac.stars`: Star paragraph - tpl_year · lived.star - STAR × 19 (18 to write) (text.reading, from seeker). When: for the year before, read in the past tense (Seeker and Advisor)
 
 ## Members of STAR × 19
 

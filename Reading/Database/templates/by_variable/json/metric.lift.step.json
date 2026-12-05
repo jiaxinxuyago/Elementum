@@ -25,11 +25,9 @@
       "key": "liftOf"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "TIME_SPAN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "TIME_SPAN: A span of the calendar set against the chart, not a chart class. Nothing is written for it: the lift is a metric."
     },
     "notes": "One step a span: a chapter, a decade, a year, a month, a day. The lift of a pillar set against the chart (liftOf). Engine, calendar run: 5 of 5 steps met.",
@@ -58,7 +56,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -69,7 +66,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -81,7 +77,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -92,7 +87,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -107,7 +101,6 @@
         "seeker"
       ],
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -118,7 +111,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -129,7 +121,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -140,7 +131,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -152,7 +142,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -163,7 +152,6 @@
       "type": "metric",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -174,7 +162,6 @@
       "type": "metric",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -185,7 +172,6 @@
       "type": "metric",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -196,7 +182,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -207,7 +192,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -218,7 +202,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -229,7 +212,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -240,7 +222,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -251,7 +232,6 @@
       "type": "metric",
       "from": "free",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

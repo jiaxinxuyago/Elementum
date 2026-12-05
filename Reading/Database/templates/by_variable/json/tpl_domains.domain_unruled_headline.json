@@ -24,11 +24,9 @@
       "key": "candidates.domain_unruled_headline"
     },
     "flags": [
-      "NEW_AXIS",
       "AXIS_CHANGED"
     ],
     "flag_note": {
-      "NEW_AXIS": "DOMAIN: No folder in the station and no name in REA_01. To home: 11 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "AXIS_CHANGED": "DOMAIN: The contract file gives lifeDomain 4 and the Self-Report has its own 5. The engine and every live page use these 8 (ruling D)."
     },
     "notes": "Units 5, not 8, as tpl_domains · domain_unruled. To write: 5 of 8. Left out: Career, Family and Love, which always have a seat.",
@@ -46,9 +44,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "no seat rules the domain",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.domains",
@@ -58,9 +54,7 @@
       "from": "free",
       "singleton": true,
       "when": "no seat rules the domain",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

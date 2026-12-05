@@ -21,12 +21,8 @@
       "path": "TEMPLATED/tpl_almanac.json",
       "key": "candidates.units[\"PUSH · clash.day\"] and its family"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Read by the push worker (tools/build-push-copy.mjs) and sent as a notification. No page of the app draws it.",
     "pages": [],
     "new_since_beta1": true

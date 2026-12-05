@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_stars.json`, key `units["TEMPLATED tpl_stars · star_void.help"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR_KIND: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | A note under a helping and under a testing star whose branch sits on the Empty Seat, each now and lived (depthResolve.js:109). |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.stars.guests`: Empty Seat note - tpl_stars · TEMPLATED · star_void - STAR_KIND × 2 (text.reading, from seeker, NEW_AXIS). When: under a helping or a testing star that shares a place with the Empty Seat
+- `guidance.stars.guests`: Empty Seat note - tpl_stars · TEMPLATED · star_void - STAR_KIND × 2 (text.reading, from seeker). When: under a helping or a testing star that shares a place with the Empty Seat
 
 ## Members of STAR_KIND × 2
 

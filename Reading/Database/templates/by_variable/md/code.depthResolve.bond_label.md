@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/components/reading/depthResolve.js`, resolveBlueprint · bonds[].label, BOND_LABEL |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: BOND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
+| Flags | `NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
 | Notes | Slots: the gate names (code.positions.GATES) and the branch signs of the chart. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.pairings`: Bond: label - code.depthResolve.bond_label - BOND × 6 (text.template, from advisor, NEW_AXIS, NOT_IN_STATION)
+- `guidance.blueprint.pairings`: Bond: label - code.depthResolve.bond_label - BOND × 6 (text.template, from advisor, NOT_IN_STATION)
 
 ## Members of BOND × 6
 

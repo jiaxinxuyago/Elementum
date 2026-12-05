@@ -20,12 +20,8 @@
       "path": "TEMPLATED/tpl_chapters.json",
       "key": "candidates.units[\"ENERGY action · chapter_domain.Career.grow\"] and its family"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "",
     "pages": [
       "guidance.chapters.board",
@@ -44,9 +40,7 @@
       "locked_for": [
         "free"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.decade",
@@ -57,9 +51,7 @@
       "locked_for": [
         "free"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.sections",
@@ -67,9 +59,7 @@
       "shown": "Part-of-life line of the chapter - tpl_chapters · ENERGY · chapter_domain - FAMILY·DOMAIN·DIRECTION × 80",
       "type": "text.reading",
       "from": "seeker",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

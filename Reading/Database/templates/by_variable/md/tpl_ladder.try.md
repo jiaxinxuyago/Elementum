@@ -21,18 +21,18 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_ladder.json`, key `try` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: FAMILY_POLE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `revelation.story.rx`: Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free, NEW_AXIS). When: the step to grow the function of the needed energy
-- `reading.daymaster.five`: Energy row: try line - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free, NEW_AXIS). When: by the function and the role
-- `reading.daymaster.type`: Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free, NEW_AXIS). When: the step to grow the function of the needed energy
-- `reading.energy`: Function tile: teaser line - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free, NEW_AXIS). When: else the last sentence of the step, by function and role
-- `reading.energy.fn.remedy`: To try - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free, NEW_AXIS). When: by the function and the role
-- `reading.energy.fn.where`: To try - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free, NEW_AXIS). When: by the function and the role
+- `revelation.story.rx`: Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: the step to grow the function of the needed energy
+- `reading.daymaster.five`: Energy row: try line - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: by the function and the role
+- `reading.daymaster.type`: Start here: the step - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: the step to grow the function of the needed energy
+- `reading.energy`: Function tile: teaser line - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: else the last sentence of the step, by function and role
+- `reading.energy.fn.remedy`: To try - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: by the function and the role
+- `reading.energy.fn.where`: To try - tpl_ladder · try - FAMILY·POLE × 15 (text.reading, from free). When: by the function and the role
 
 ## Members of FAMILY·POLE × 15
 

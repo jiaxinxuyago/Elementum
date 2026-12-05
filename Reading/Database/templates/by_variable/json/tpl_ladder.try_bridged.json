@@ -21,11 +21,9 @@
       "key": "candidates.try_bridged"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "FAMILY_BRIDGE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "FAMILY_BRIDGE: One of its parts is a computed case (BRIDGE)."
     },
     "notes": "",
@@ -48,7 +46,6 @@
       "from": "free",
       "when": "when the needed energy is already abundant or dominant",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -60,7 +57,6 @@
       "from": "free",
       "when": "when the amount and the role pull apart",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -72,7 +68,6 @@
       "from": "free",
       "when": "when the needed energy is already abundant or dominant",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -84,7 +79,6 @@
       "from": "free",
       "when": "else the last sentence of the bridged step",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -96,7 +90,6 @@
       "from": "free",
       "when": "when the amount and the role pull apart",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -108,7 +101,6 @@
       "from": "free",
       "when": "when the amount and the role pull apart",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

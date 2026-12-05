@@ -22,16 +22,16 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Picked by | the kind of the day’s lead: six landings, a star day, a Void day |
 | Lives today | icons: `src/icons/readingIcons.js`, sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: DAY_SIGN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: DAY_SIGN: Keyed by a day's computed lead. |
+| Flags | `SPECIAL_FAMILY`: DAY_SIGN: Keyed by a day's computed lead. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.week`: Week: sign of each day's lead - icon.sign - DAY_SIGN × 8 (icon, from seeker, NEW_AXIS, SPECIAL_FAMILY)
-- `almanac.day.sits.work.land`: Landing map: sign on each line - icon.sign - DAY_SIGN × 8 (icon, from advisor, NEW_AXIS, SPECIAL_FAMILY)
-- `almanac.month.sits.work.land`: Landing map: sign on each line - icon.sign - DAY_SIGN × 8 (icon, from advisor, NEW_AXIS, SPECIAL_FAMILY)
-- `almanac.year.zodiac.months`: Month strip: sign of the month - icon.sign - DAY_SIGN × 8 (icon, from advisor, NEW_AXIS, SPECIAL_FAMILY)
+- `almanac.day.sits.week`: Week: sign of each day's lead - icon.sign - DAY_SIGN × 8 (icon, from seeker, SPECIAL_FAMILY)
+- `almanac.day.sits.work.land`: Landing map: sign on each line - icon.sign - DAY_SIGN × 8 (icon, from advisor, SPECIAL_FAMILY)
+- `almanac.month.sits.work.land`: Landing map: sign on each line - icon.sign - DAY_SIGN × 8 (icon, from advisor, SPECIAL_FAMILY)
+- `almanac.year.zodiac.months`: Month strip: sign of the month - icon.sign - DAY_SIGN × 8 (icon, from advisor, SPECIAL_FAMILY)
 
 ## Members of DAY_SIGN × 8
 

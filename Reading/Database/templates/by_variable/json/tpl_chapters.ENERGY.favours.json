@@ -24,12 +24,8 @@
       "path": "TEMPLATED/tpl_chapters.json",
       "key": "candidates.units[\"ENERGY action · favours.decade.Career.grow\"] and its family"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "FAMILY_DOMAIN_DIRECTION: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Units 70, not 80: no god rules Love and a decade has no gate, so the ten Love lines are written and never met. To write: 70 of 80. Left out: the ten Love cells. No god rules Love and a decade has no gate.",
     "pages": [
       "guidance.chapters.decade",
@@ -48,9 +44,7 @@
       "locked_for": [
         "free"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.sections",
@@ -58,9 +52,7 @@
       "shown": "This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write)",
       "type": "text.reading",
       "from": "seeker",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.chapters.years",
@@ -68,9 +60,7 @@
       "shown": "This decade favours: lean into and over - tpl_chapters · ENERGY · favours - FAMILY·DOMAIN·DIRECTION × 80 (70 to write)",
       "type": "text.reading",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

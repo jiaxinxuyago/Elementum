@@ -21,13 +21,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["TEMPLATED tpl_almanac · echo.day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.open`: Echo line (the month presses the same gate) - tpl_almanac · TEMPLATED · echo - GATE × 4 (text.reading, from free, NEW_AXIS)
+- `almanac.day.sits.open`: Echo line (the month presses the same gate) - tpl_almanac · TEMPLATED · echo - GATE × 4 (text.reading, from free)
 
 ## Members of GATE × 4
 

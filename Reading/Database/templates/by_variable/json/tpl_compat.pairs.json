@@ -21,11 +21,9 @@
       "key": "candidates.pairs"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8)."
     },
     "notes": "",
@@ -49,7 +47,6 @@
       "from": "free",
       "when": "the archetype form",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -61,7 +58,6 @@
       "from": "free",
       "when": "the archetype form: the name of the bond",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -73,7 +69,6 @@
       "from": "free",
       "when": "the archetype form",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -85,7 +80,6 @@
       "from": "free",
       "when": "the headline form",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -97,7 +91,6 @@
       "from": "free",
       "when": "the archetype form: the name of the bond",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -112,7 +105,6 @@
       ],
       "when": "the reading form",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -124,7 +116,6 @@
       "from": "free",
       "when": "the archetype form: the name of the bond",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -136,7 +127,6 @@
       "from": "free",
       "when": "the archetype form: the name of the bond",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -148,7 +138,6 @@
       "from": "free",
       "when": "the archetype form: the name of the bond",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -160,7 +149,6 @@
       "from": "free",
       "when": "the archetype form",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -172,7 +160,6 @@
       "from": "free",
       "when": "the headline form",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

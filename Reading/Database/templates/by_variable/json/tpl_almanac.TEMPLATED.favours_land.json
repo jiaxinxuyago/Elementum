@@ -21,11 +21,9 @@
       "key": "candidates.units[\"TEMPLATED tpl_almanac · favours_land.bind.day\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
     },
     "notes": "",
@@ -48,7 +46,6 @@
       ],
       "when": "today: the same, when a landing turned that part of life",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -60,7 +57,6 @@
       "from": "seeker",
       "when": "a landing turned the part (favours_land.{kind}.{gate})",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     },
@@ -72,7 +68,6 @@
       "from": "seeker",
       "when": "a landing turned the part (favours_land.{kind}.{gate})",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

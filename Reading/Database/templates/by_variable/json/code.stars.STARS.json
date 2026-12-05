@@ -21,11 +21,9 @@
       "key": "STARS[].en, STARS[].zh, DAY_PILLAR_STARS, and STAR_NAME in depthResolve.js"
     },
     "flags": [
-      "NEW_AXIS",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "NOT_IN_STATION": "A reader sees this text and it lives in code, with no station file."
     },
     "notes": "",
@@ -52,7 +50,6 @@
         "seeker"
       ],
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -63,7 +60,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -75,7 +71,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -87,7 +82,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -99,7 +93,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -110,7 +103,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     },
@@ -121,7 +113,6 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     }

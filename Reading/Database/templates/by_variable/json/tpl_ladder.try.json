@@ -20,12 +20,8 @@
       "path": "TEMPLATED/tpl_ladder.json",
       "key": "candidates.try"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "FAMILY_POLE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "",
     "pages": [
       "revelation.story.rx",
@@ -45,9 +41,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "the step to grow the function of the needed energy",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.daymaster.five",
@@ -56,9 +50,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "by the function and the role",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.daymaster.type",
@@ -67,9 +59,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "the step to grow the function of the needed energy",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy",
@@ -78,9 +68,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "else the last sentence of the step, by function and role",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.remedy",
@@ -89,9 +77,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "by the function and the role",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "reading.energy.fn.where",
@@ -100,9 +86,7 @@
       "type": "text.reading",
       "from": "free",
       "when": "by the function and the role",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

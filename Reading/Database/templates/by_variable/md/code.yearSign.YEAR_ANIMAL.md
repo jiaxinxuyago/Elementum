@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/engine/almanac/yearSign.js`, YEAR_ANIMAL. Also in: components/dashboard/almanac/AlmanacViews.jsx:299 (a second copy of the twelve names) |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: ANIMAL: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: ANIMAL: A calendar sign of the year, not of the chart.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
+| Flags | `SPECIAL_FAMILY`: ANIMAL: A calendar sign of the year, not of the chart.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
 | Notes | The animal is the sign of the year, never of the reader (BIZ_07 pillar 1). The hour finder holds its own copy of the twelve names for the twelve hours (code.ChartResonanceScreen.HOURS). The twelve names are held in two tables. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year`: Zodiac tile: the animal of the year - code.yearSign.YEAR_ANIMAL - ANIMAL × 12 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
+- `almanac.year`: Zodiac tile: the animal of the year - code.yearSign.YEAR_ANIMAL - ANIMAL × 12 (text.vocab, from free, SPECIAL_FAMILY, NOT_IN_STATION)
 
 ## Members of ANIMAL × 12
 

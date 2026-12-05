@@ -21,11 +21,9 @@
       "key": "line 64: energyCurrent"
     },
     "flags": [
-      "NEW_AXIS",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "POLARITY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
     },
     "notes": "Two labels, by the polarity of the Day Master stem.",
@@ -43,7 +41,6 @@
       "from": "free",
       "singleton": true,
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     }

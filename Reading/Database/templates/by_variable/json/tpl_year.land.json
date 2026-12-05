@@ -21,11 +21,9 @@
       "key": "candidates.units[\"land.bind.day\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "EVENT_KIND_GATE: Computed from a period against the chart."
     },
     "notes": "calendar run: all 24 landings met over the sixty years (a repeat lands, though it never leads).",
@@ -43,7 +41,6 @@
       "from": "seeker",
       "when": "for this year and the year after",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

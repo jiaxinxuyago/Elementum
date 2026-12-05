@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Outcomes | met, trace or none for each stem the season asks for first |
 | Lives today | code: `src/components/dashboard/almanac/almanacResolve.js`, seasonSlots |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | One to a few slots a chart. Advisor only, on the month. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.month.sits.work.five`: Birth season slots: the elements the season asks for - metric.season_month.state - CHART × 1 (metric, from advisor, NEW_AXIS). When: the wash of each slot: full when the month brings it, a quarter for a trace, empty for none
+- `almanac.month.sits.work.five`: Birth season slots: the elements the season asks for - metric.season_month.state - CHART × 1 (metric, from advisor). When: the wash of each slot: full when the month brings it, a quarter for a trace, empty for none
 
 ## Members of CHART × 1
 

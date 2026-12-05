@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_ladder.json`, key `in_you` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: FAMILY_VOLUME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | dense run: 25 of 25 met. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `reading.daymaster.five`: Energy row: In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 (text.reading, from free, NEW_AXIS)
-- `reading.energy.own.hold`: In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 (text.reading, from free, NEW_AXIS)
+- `reading.daymaster.five`: Energy row: In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 (text.reading, from free)
+- `reading.energy.own.hold`: In you - tpl_ladder · in_you - FAMILY·VOLUME × 25 (text.reading, from free)
 
 ## Members of FAMILY·VOLUME × 25
 

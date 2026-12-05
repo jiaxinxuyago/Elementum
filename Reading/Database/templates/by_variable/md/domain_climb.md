@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | Variable | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `POSITION.domain_climb` | `POSITION.domain_climb` | text.reading | GOD·POSITION·DOMAIN × 160 | 5 | 1 | 620 | 620 | 0 | live | NEW_AXIS |
+| `POSITION.domain_climb` | `POSITION.domain_climb` | text.reading | GOD·POSITION·DOMAIN × 160 | 5 | 1 | 620 | 620 | 0 | live | none |
 
 Fields that draw `POSITION.domain_climb`, each as `[UI Field] - [Var] - [AXIS] × [Count]`:
 

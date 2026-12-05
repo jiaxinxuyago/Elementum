@@ -7,7 +7,8 @@
 //   Reading/Documents/REA_03A_Data_Variable_Map_Pages.md     written whole: every page and field
 //       (the pages are a companion file so that each document stays under the size github.com
 //       renders. PAGE_COMPANIONS says which areas go into which file: to split again, add a row)
-//   Reading/Documents/REA_01_Archetype_System.md            one block
+//   Reading/Documents/REA_01_Archetype_System.md            two blocks
+//       rea01_named (the table of the classes the owner named on 2026-12-05, under the taxonomy)
 //       rea01 (inside its dated section at the end)
 // A block sits between two marks:
 //   <!-- GENERATED:datamap:<name> START -->   and   <!-- GENERATED:datamap:<name> END -->
@@ -25,6 +26,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { REPO_ROOT, TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, YEAR_AXES, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow, dueOfSign, signsDueWords } from './load.mjs'
 import { sourceLine, samplesOf, MEMBERS_LIMIT } from './devModule.mjs'
+import { folderOfAxis, AXIS_JSON } from './templates.mjs'
 
 export const REA_03 = 'Reading/Documents/REA_03_Reading_Generation_Schema.md'
 export const REA_01 = 'Reading/Documents/REA_01_Archetype_System.md'
@@ -145,10 +147,23 @@ function headlineBlock(map) {
     `- **Axes:** ${num(t.axes)}, of which ${num(t.axes_by_status.live || 0)} live${t.axes_by_status.planned ? `, ${num(t.axes_by_status.planned)} planned` : ''} and ${num(t.axes_by_status.obsolete || 0)} obsolete. Each has its count, basis and proof in [M3](#m3).`,
     `- **Variables:** ${num(t.variables)} on ${s(t.pages, 'page')} and ${s(t.fields, 'field')}. By type: ${byType}.`,
     `- **Units to write:** ${num(w.toWrite)} on chart classes, on ${s(w.planned.length, 'planned variable')}${w.chartPartial.length ? ` and ${s(w.chartPartial.length, 'partial variable')}` : ''}. ${num(all.written)} are written. A year adds the lines of one year sign: ${num(all.year_need)} units.${dueWords(map)}`,
-    `- **New axes:** ${num(t.new_axes)} in three tiers. ${num(tiers.to_write || 0)} have content still to write, ${num(tiers.to_home || 0)} are written and need only a name and a home, ${num(tiers.part_only || 0)} are parts or sets of outcomes.`,
+    `- **New axes:** ${num(t.new_axes)} in ${tierWords(tiers).length === 3 ? 'three tiers' : `${numWord(tierWords(tiers).length)} ${tierWords(tiers).length === 1 ? 'tier' : 'tiers'}`}. ${cap(andList(tierWords(tiers)))}.${namedWords(map)}`,
     `- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: ${F.SPECIAL_FAMILY.words}. Text not in the station: ${F.NOT_IN_STATION.words}. ${cap(F.NO_DOOR.words)} have no door.`,
   ]
 }
+
+// The classes the owner named in REA_01 on 2026-12-05 (Q8, Q26): no longer new. One sentence, or none.
+function namedWords(map) {
+  const n = map.axes.filter((a) => a.named_in === 'REA_01').length
+  if (!n) return ''
+  return `${map.axes.some((a) => a.flags.includes('NEW_AXIS') && a.new_axis_tier === 'to_home') ? '' : ' Every written axis now has a name and a home in REA_01.'} ${num(n)} classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.`
+}
+// The tiers of the new axes in words, each with its count, leaving out a tier that holds none.
+const TIER_CLAUSE = { to_write: 'have content still to write', to_home: 'are written and need only a name and a home', part_only: 'are parts or sets of outcomes' }
+function tierWords(tiers) {
+  return NEW_AXIS_TIERS.filter((k) => tiers[k]).map((k) => `${num(tiers[k])} ${TIER_CLAUSE[k]}`)
+}
+const andList = (l) => (l.length < 2 ? l.join('') : `${l.slice(0, -1).join(', ')} and ${l[l.length - 1]}`)
 
 // ===================================================================
 // Block 1 · flags
@@ -164,13 +179,13 @@ function flagsBlock(map) {
   const partial = variables.filter((v) => v.status === 'partial')
   const { plannedUnits, chartPartial, chartPartialUnits, toWrite } = unitsToWrite(map)
 
-  out.push(`The map holds ${s(t.axes, 'axis', 'axes')}, ${s(t.variables, 'variable')}, ${s(t.pages, 'page')} and ${s(t.fields, 'field')}. ${num(newAxes.length)} axes are new: ${num(byTier('to_write').length)} have content still to write, ${num(byTier('to_home').length)} are written and need only a name and a home, and ${num(byTier('part_only').length)} are parts or sets of outcomes. ${s(special.length, 'field')} home to a special family (${s(t.flags.SPECIAL_FAMILY.axes, 'axis', 'axes')}, ${s(t.flags.SPECIAL_FAMILY.variables, 'variable')}). The totals of every flag, each in its unit, are in M2 under "Flags, counted".`)
+  out.push(`The map holds ${s(t.axes, 'axis', 'axes')}, ${s(t.variables, 'variable')}, ${s(t.pages, 'page')} and ${s(t.fields, 'field')}. ${num(newAxes.length)} axes are new: ${andList(tierWords({ to_write: byTier('to_write').length, to_home: byTier('to_home').length, part_only: byTier('part_only').length }))}.${namedWords(map)} ${s(special.length, 'field')} home to a special family (${s(t.flags.SPECIAL_FAMILY.axes, 'axis', 'axes')}, ${s(t.flags.SPECIAL_FAMILY.variables, 'variable')}). The totals of every flag, each in its unit, are in M2 under "Flags, counted".`)
   out.push('')
   out.push('Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.')
   out.push('')
   out.push('| Flag | Sits on | What it means |')
   out.push('|---|---|---|')
-  out.push('| `NEW_AXIS` | axis, variable, field | New as of the map of 2026-12-04: on that day the axis family had no folder of its own in the station and no name in the taxonomy of REA_01. It must be created. Three tiers: to write, to home, part only. |')
+  out.push('| `NEW_AXIS` | axis, variable, field | New as of the map of 2026-12-04: on that day the axis family had no folder of its own in the station and no name in the taxonomy of REA_01. It must be created. The flag comes off when the class gets a station folder, or when the owner names it in REA_01 (it then carries \`named_in\`). Three tiers: to write, to home, part only. |')
   out.push('| `SPECIAL_FAMILY` | axis, variable, field | The home is not a plain archetype family: a class of the calendar, of two charts at once, of a computed outcome, or a set that grows. |')
   out.push('| `COUNT_UNPROVEN` | axis, variable, field | A count that could not be proven from the code. |')
   out.push('| `AXIS_CHANGED` | axis, variable | The older map gives this axis another count or name than the code does. |')
@@ -226,11 +241,13 @@ function flagsBlock(map) {
   // ---- part 2
   out.push('### 2. New axes that are written and need only a name and a home')
   out.push('')
-  out.push(`Each class below has variables keyed by it and nothing waits to be written. The content lives inside a \`TEMPLATED\` file, inside the folder of a coarser class, or in code, or it is a mark the engine works out. (S) marks a special family.${map.variables.some((v) => dueOfSign(v) > 0) ? ' A line written again for each year sign is counted apart: the lines of the year sign due next are not counted here. They are in the totals, under Written again each year sign.' : ''}`)
+  if (!byTier('to_home').length && map.axes.some((a) => a.named_in === 'REA_01')) {
+    out.push(`Every written axis now has a name and a home in REA_01. On 2026-12-05 the owner named the ${num(map.axes.filter((a) => a.named_in === 'REA_01').length)} classes that stood here, in the table "The axes of the map, named on 2026-12-05" under the taxonomy, and their content stays where it lives (owner answers Q8 and Q26, recorded in \`ComparativeAnalysis/Handoffs/2026-12-04-data-var-map/BACKLOG.md\`). Their cards are under \`templates/by_axis/json/00_NAMED/\`, or in the README of the station folder that holds them.`)
+  } else out.push(`Each class below has variables keyed by it and nothing waits to be written. The content lives inside a \`TEMPLATED\` file, inside the folder of a coarser class, or in code, or it is a mark the engine works out. (S) marks a special family.${map.variables.some((v) => dueOfSign(v) > 0) ? ' A line written again for each year sign is counted apart: the lines of the year sign due next are not counted here. They are in the totals, under Written again each year sign.' : ''}`)
   out.push('')
-  const held = newAxes.filter((a) => a.station_folder)
+  const held = newAxes.filter((a) => a.station_folder && a.new_axis_tier === 'to_home')
   if (held.length) {
-    out.push(`${cap(numWord(held.length))} compounds are new by ruling 55: their content is written and drawn, and it sits today inside the folder of a coarser class, so none has a home of its own. ${held.map((a) => `${axisCell(a)} is held in the folder \`${a.station_folder}\`${a.new_axis_tier === 'to_write' ? ' (it is in part 1, since a planned line is keyed by it)' : ''}`).join('. ')}.`)
+    out.push(`${held.length === 1 ? 'One compound is new by ruling 55: its content is written and drawn, and it sits today inside the folder of a coarser class, so it has no home of its own.' : `${cap(numWord(held.length))} compounds are new by ruling 55: their content is written and drawn, and it sits today inside the folder of a coarser class, so none has a home of its own.`} ${held.map((a) => `${axisCell(a)} is held in the folder \`${a.station_folder}\`${a.new_axis_tier === 'to_write' ? ' (it is in part 1, since a planned line is keyed by it)' : ''}`).join('. ')}.`)
     out.push('')
   }
   const homeRows = byTier('to_home').map((a) => {
@@ -239,8 +256,10 @@ function flagsBlock(map) {
     const pg = uniq(vs.flatMap((v) => pagesOf(map, v)))
     return [code(a.display) + (a.flags.includes('SPECIAL_FAMILY') ? ' (S)' : ''), num(a.count), a.kind, num(vs.length), a.station_folder ? code(a.station_folder) : 'none', esc(firstAndMore(homes, 2)), pg.length ? `${num(pg.length)}: ${esc(firstAndMore(pg, 2))}` : 'no page']
   })
-  out.push(...table(['Axis', 'Count', 'Kind', 'Variables', 'Folder that holds it today', 'Where the content lives', 'Pages'], homeRows))
-  out.push('')
+  if (homeRows.length) {
+    out.push(...table(['Axis', 'Count', 'Kind', 'Variables', 'Folder that holds it today', 'Where the content lives', 'Pages'], homeRows))
+    out.push('')
+  }
 
   // ---- part 3
   out.push('### 3. Parts and sets')
@@ -363,7 +382,7 @@ function totalsBlock(map) {
   const line = (o, order) => (order || Object.keys(o)).filter((k) => o[k]).map((k) => `${k} ${num(o[k])}`).join(', ')
   out.push('| What | Count | Split |')
   out.push('|---|---|---|')
-  out.push(`| Axes | ${num(t.axes)} | By kind: ${line(t.axes_by_kind)}. By status: ${line(t.axes_by_status)}. New: ${num(t.new_axes)} (${NEW_AXIS_TIERS.map((k) => `${TIER_WORD[k]} ${num(t.new_axes_by_tier[k] || 0)}`).join(', ')}) |`)
+  out.push(`| Axes | ${num(t.axes)} | By kind: ${line(t.axes_by_kind)}. By status: ${line(t.axes_by_status)}. New: ${num(t.new_axes)} (${NEW_AXIS_TIERS.filter((k) => t.new_axes_by_tier[k]).map((k) => `${TIER_WORD[k]} ${num(t.new_axes_by_tier[k] || 0)}`).join(', ')}) |`)
   out.push(`| Variables | ${num(t.variables)} | By status: ${line(t.variables_by_status, ['live', 'partial', 'planned', 'dormant'])}. And ${s(t.keys, 'key')} that steer a lookup and hold no content |`)
   out.push(`| Pages | ${num(t.pages)} | By area: ${line(t.pages_by_area, AREAS)}. By kind: ${line(t.pages_by_kind)}. Read from code and not walked: ${num(t.pages_from_code)} |`)
   out.push(`| Fields | ${num(t.fields)} | ${num(t.bindings)} bindings to variables. By type: ${line(t.fields_by_type, TYPES)}. Singleton ${num(t.singleton_fields)}, shown whole ${num(t.all_shown_fields)} |`)
@@ -406,7 +425,7 @@ function totalsBlock(map) {
   out.push('')
   out.push(...table(['Flag', 'Total', 'Bindings of those fields'], FLAGS.map((f) => {
     const x = t.flags[f]
-    const words = f === 'NEW_AXIS' ? `${x.words} (axes: ${NEW_AXIS_TIERS.map((k) => `${num(x.tiers[k])} ${TIER_WORD[k]}`).join(', ')})` : x.words
+    const words = f === 'NEW_AXIS' ? `${x.words} (axes: ${NEW_AXIS_TIERS.filter((k) => x.tiers[k]).map((k) => `${num(x.tiers[k])} ${TIER_WORD[k]}`).join(', ')})` : x.words
     return [code(f), words, x.bindings == null ? '' : num(x.bindings)]
   })))
   out.push('')
@@ -726,15 +745,22 @@ function rea01Block(map) {
   const { axes, varsByAxis, totals: t } = map
   const out = []
   const newAxes = axes.filter((a) => a.flags.includes('NEW_AXIS'))
+  const named = axes.filter((a) => a.named_in === 'REA_01')
   const tier = (k) => newAxes.filter((a) => a.new_axis_tier === k)
-  out.push(`The map of 2026-12-04 holds ${s(t.axes, 'axis', 'axes')}: ${num(t.axes_by_status.live || 0)} live and ${num(t.axes_by_status.obsolete || 0)} obsolete. ${num(newAxes.length)} of the live ones had no folder of their own in the station and no name in this document.`)
+  out.push(`The map of 2026-12-04 holds ${s(t.axes, 'axis', 'axes')}: ${num(t.axes_by_status.live || 0)} live and ${num(t.axes_by_status.obsolete || 0)} obsolete. ${num(newAxes.length + named.length)} of the live ones had no folder of their own in the station and no name in this document.${named.length ? ` On 2026-12-05 the owner named ${num(named.length)} of them in the table under the taxonomy. ${num(newAxes.length)} are still new.` : ''}`)
   out.push('')
   out.push(`**Axes with content still to write (${num(tier('to_write').length)}).**`)
   out.push('')
   out.push(...table(['Axis', 'Count', 'Name', 'Variables'], tier('to_write').map((a) => [code(a.display), num(a.count), esc(a.name), num((varsByAxis[a.id] || []).length)])))
   out.push('')
-  out.push(`**Axes that are written and need only a name and a home (${num(tier('to_home').length)}).** ${tier('to_home').map((a) => `${code(a.display)} ${num(a.count)}`).join(', ')}.`)
-  out.push('')
+  if (tier('to_home').length) {
+    out.push(`**Axes that are written and need only a name and a home (${num(tier('to_home').length)}).** ${tier('to_home').map((a) => `${code(a.display)} ${num(a.count)}`).join(', ')}.`)
+    out.push('')
+  }
+  if (named.length) {
+    out.push(`**Axes that were written and needed only a name and a home, named on 2026-12-05 (${num(named.length)}).** Each has a row in the table under the taxonomy, "The axes of the map, named on 2026-12-05". Their content stays where it lives.`)
+    out.push('')
+  }
   out.push(`**Parts and sets of outcomes (${num(tier('part_only').length)}).** ${tier('part_only').map((a) => `${code(a.display)} ${num(a.count)}`).join(', ')}.`)
   out.push('')
   const changed = axes.filter((a) => a.flags.includes('AXIS_CHANGED') && a.status !== 'obsolete')
@@ -744,6 +770,52 @@ function rea01Block(map) {
   out.push('')
   const dead = axes.filter((a) => a.status === 'obsolete')
   out.push(`**Axes the map retires (${num(dead.length)}).** No content of the new design is keyed by them. ${dead.map((a) => `${code(a.display)} ${num(a.count)}`).join(', ')}.`)
+  return out
+}
+
+// ===================================================================
+// The table of REA_01 under the taxonomy: the classes the owner named on 2026-12-05 (Q8, Q26)
+// ===================================================================
+// One row a class, grouped by kind. Each row says where the content of the class lives today, read from the
+// source of each variable keyed by it, and where its card and placeholder templates sit.
+export const NAMED_GROUPS = [
+  ['primitive', 'Plain classes of the chart'],
+  ['compound', 'Compounds of two or three classes'],
+  ['computed', 'Outcomes the engine works out'],
+  ['calendar', 'Classes of the calendar'],
+  ['pair', 'Classes of two charts'],
+]
+// Where the content of a class lives: each place once, in the order of its variables, five at most.
+export function contentHomes(a, vars) {
+  const out = []
+  if (a.station_folder) out.push(`inside the folder ${code(a.station_folder)}`)
+  for (const v of vars) {
+    const src = v.source || {}
+    const base = String(src.path || '').split('/').pop()
+    const place = src.kind === 'station' ? (/^\(not in the station\)/.test(src.path || '') ? 'not in the station yet' : code(src.path))
+      : src.kind === 'code' ? `code (${code(base)})`
+      : src.kind === 'engine' ? 'the engine (worked out)'
+      : src.kind === 'icon' ? 'the icon set'
+      : src.kind === 'asset' ? 'picture files'
+      : src.kind || 'no source'
+    if (!out.includes(place)) out.push(place)
+  }
+  return out.length > 5 ? `${out.slice(0, 5).join(', ')} and more` : out.join(', ')
+}
+function rea01NamedBlock(map) {
+  const { axes, varsByAxis, AX } = map
+  const named = axes.filter((a) => a.named_in === 'REA_01')
+  const out = [`${s(named.length, 'class', 'classes')}, in five groups by kind. Each row names the class, its count, what its archetypes are and where its content lives today. The last column is the folder of its card and of one placeholder template for each of its variables, under ${code(`${AXIS_JSON}/`)}. No content moved.`]
+  for (const [kind, title] of NAMED_GROUPS) {
+    const list = named.filter((a) => a.kind === kind)
+    if (!list.length) continue
+    out.push('', `**${title} (${num(list.length)}).**`, '')
+    out.push(...table(['Axis (archetype class)', 'Count', 'What its archetypes are', 'Where its content lives', 'Card and templates'], list.map((a) => {
+      const folder = folderOfAxis(a)
+      const parts = (a.of || []).length ? ` (${a.of.map((p) => (AX[p] ? AX[p].display : p)).join(' by ')})` : ''
+      return [`**${a.display}**`, `×${num(a.count)}`, `${esc(a.name)}${parts}`, contentHomes(a, varsByAxis[a.id] || []), `[${folder}/](../Database/templates/by_axis/json/${folder}/README.md)`]
+    })))
+  }
   return out
 }
 
@@ -763,6 +835,7 @@ export function blocks(map) {
     pageindex: pageIndexBlock(map).join('\n'),
     obsolete: lift(obsoleteBlock(map)),
     rea01: rea01Block(map).join('\n'),
+    rea01_named: rea01NamedBlock(map).join('\n'),
   }
 }
 
@@ -797,7 +870,7 @@ function guardParsedTable(text, map) {
 export function outputs(map) {
   const b = blocks(map)
   const out = []
-  const docs = [[REA_03, BLOCKS_REA_03], [REA_01, ['rea01']]]
+  const docs = [[REA_03, BLOCKS_REA_03], [REA_01, ['rea01_named', 'rea01']]]
   for (const [rel, names] of docs) {
     const file = path.join(REPO_ROOT, rel)
     if (!fs.existsSync(file)) throw new Error(`${rel} is missing`)

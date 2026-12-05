@@ -22,14 +22,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Fallback | nothing |
 | Lives today | picture files: `public/concept-arts/sections/star_{family}.png` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR_FAMILY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text. |
+| Flags | `SPECIAL_FAMILY`: STAR_FAMILY: Its true home is a judgement call: the grouping was made for the paintings, and a star reads by STAR in every text. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.hub`: Scene painting - image.star_family - STAR_FAMILY × 8 (image, from free, singleton, NEW_AXIS, SPECIAL_FAMILY). When: Stars: the painting of the first guest's family
-- `guidance.stars.guests`: Star family painting - image.star_family - STAR_FAMILY × 8 (image, from free, NEW_AXIS, SPECIAL_FAMILY)
+- `guidance.hub`: Scene painting - image.star_family - STAR_FAMILY × 8 (image, from free, singleton, SPECIAL_FAMILY). When: Stars: the painting of the first guest's family
+- `guidance.stars.guests`: Star family painting - image.star_family - STAR_FAMILY × 8 (image, from free, SPECIAL_FAMILY)
 
 ## Members of STAR_FAMILY × 8
 

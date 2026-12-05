@@ -22,15 +22,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Fallback | nothing |
 | Lives today | picture files: `public/concept-arts/sections/chapter_{gate}.png` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: GATE: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.chapter`: Chapter painting - image.life_chapter - GATE × 4 (image, from free, NEW_AXIS)
-- `guidance.chapters.gap`: Chapter painting - image.life_chapter - GATE × 4 (image, from free, NEW_AXIS)
-- `guidance.hub`: Scene painting - image.life_chapter - GATE × 4 (image, from free, singleton, NEW_AXIS). When: Life Chapters: the painting of the chapter the reader is in
+- `guidance.chapters.chapter`: Chapter painting - image.life_chapter - GATE × 4 (image, from free)
+- `guidance.chapters.gap`: Chapter painting - image.life_chapter - GATE × 4 (image, from free)
+- `guidance.hub`: Scene painting - image.life_chapter - GATE × 4 (image, from free, singleton). When: Life Chapters: the painting of the chapter the reader is in
 
 ## Members of GATE × 4
 

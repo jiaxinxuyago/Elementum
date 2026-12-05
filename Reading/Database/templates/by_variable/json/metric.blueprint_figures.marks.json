@@ -24,12 +24,8 @@
       "path": "components/reading/depthResolve.js",
       "key": "resolveBlueprint"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "CHART: No folder in the station and no name in REA_01. To home: 7 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Engine, main run: a season asks for 1, 2, 3, 4, 5 stems.",
     "pages": [
       "guidance.blueprint.pairings",
@@ -48,9 +44,7 @@
       "shown": "Ties figure: a line for each bond between gates - metric.blueprint_figures.marks - CHART × 1",
       "type": "metric",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.blueprint.runs",
@@ -59,9 +53,7 @@
       "type": "metric",
       "from": "advisor",
       "singleton": true,
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.blueprint.season",
@@ -69,9 +61,7 @@
       "shown": "Season figure: what the birth month asks for - metric.blueprint_figures.marks - CHART × 1",
       "type": "metric",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.blueprint.seen",
@@ -79,9 +69,7 @@
       "shown": "Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1",
       "type": "metric",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.blueprint.structure",
@@ -89,9 +77,7 @@
       "shown": "Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1",
       "type": "metric",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "guidance.blueprint.unseen",
@@ -99,9 +85,7 @@
       "shown": "Gates figure: which cells are lit and marked - metric.blueprint_figures.marks - CHART × 1",
       "type": "metric",
       "from": "advisor",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -21,17 +21,17 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/components/dashboard/almanac/AlmanacViews.jsx`, Workings · the two rows |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: POLE: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
+| Flags | `NOT_IN_STATION`: A reader sees this text and it lives in code, with no station file. |
 | Notes | Slots: element names and function names. Three phrases, one a pole: grow, release, keep. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NEW_AXIS, NOT_IN_STATION)
-- `almanac.day.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NEW_AXIS, NOT_IN_STATION)
-- `almanac.month.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NEW_AXIS, NOT_IN_STATION)
-- `almanac.month.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NEW_AXIS, NOT_IN_STATION)
+- `almanac.day.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
+- `almanac.day.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
+- `almanac.month.sits.work.energy`: Energy rows: element names - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
+- `almanac.month.sits.work.energy`: Energy rows: function and what the reader does with it - code.AlmanacViews.energy_row - POLE × 3 (text.template, from advisor, NOT_IN_STATION)
 
 ## Members of POLE × 3
 

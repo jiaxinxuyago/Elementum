@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["react.bijie_bang.self.strong"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: YEAR_REACTION_FAMILY_STRENGTH: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart. |
+| Flags | `SPECIAL_FAMILY`: YEAR_REACTION_FAMILY_STRENGTH: Computed from the year against the chart. |
 | Notes | The station writes 44. 羊刃驾杀 for a weak Day Master and 比劫帮身 for a strong one cannot occur. Key shapes: YEAR_REACTION×13.FAMILY_KEY×5.STRENGTH×2 42, YEAR_REACTION.LITERAL.STRENGTH×2 2. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.energy.reactions`: Reaction paragraph - tpl_year · react - YEAR_REACTION·FAMILY·STRENGTH × 42 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: for this year and the year after
+- `almanac.year.energy.reactions`: Reaction paragraph - tpl_year · react - YEAR_REACTION·FAMILY·STRENGTH × 42 (text.reading, from seeker, SPECIAL_FAMILY). When: for this year and the year after
 
 ## Members of YEAR_REACTION·FAMILY·STRENGTH × 42
 

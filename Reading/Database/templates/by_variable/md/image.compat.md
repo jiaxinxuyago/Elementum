@@ -22,17 +22,17 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Fallback | nothing |
 | Lives today | picture files: `public/concept-arts/sections/compat_{a}_{b}.png` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: COMPAT_ART: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: COMPAT_ART: Its home is two charts at once (ruling 8). |
+| Flags | `SPECIAL_FAMILY`: COMPAT_ART: Its home is two charts at once (ruling 8). |
 | Notes | Engine: compatArt over all 25 ordered pairs gives 11 pictures, and 11 are on disk. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.fit.open`: Painting of the pair - image.compat - COMPAT_ART × 11 (image, from free, NEW_AXIS, SPECIAL_FAMILY)
-- `compat.fit.reading`: Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 (image, from free, NEW_AXIS, SPECIAL_FAMILY)
-- `compat.meas.behind`: Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 (image, from free, NEW_AXIS, SPECIAL_FAMILY)
-- `compat.reveal`: Tile "How you two fit": painting of the pair - image.compat - COMPAT_ART × 11 (image, from free, NEW_AXIS, SPECIAL_FAMILY)
+- `compat.fit.open`: Painting of the pair - image.compat - COMPAT_ART × 11 (image, from free, SPECIAL_FAMILY)
+- `compat.fit.reading`: Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 (image, from free, SPECIAL_FAMILY)
+- `compat.meas.behind`: Painting of the pair, at the foot - image.compat - COMPAT_ART × 11 (image, from free, SPECIAL_FAMILY)
+- `compat.reveal`: Tile "How you two fit": painting of the pair - image.compat - COMPAT_ART × 11 (image, from free, SPECIAL_FAMILY)
 
 ## Members of COMPAT_ART × 11
 

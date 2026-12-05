@@ -22,12 +22,8 @@
       "path": "/concept-arts/energy/hero_{el}_{yang|yin}.png",
       "key": "energyHero(el, stem) · journey/inkArt.jsx, periodArt.js"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "ELEMENT_POLARITY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "",
     "pages": [
       "almanac.hub",
@@ -46,9 +42,7 @@
       "shown": "Day tile: painting - image.energy_hero - ELEMENT·POLARITY × 10",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.hub",
@@ -56,9 +50,7 @@
       "shown": "Month tile: painting - image.energy_hero - ELEMENT·POLARITY × 10",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "almanac.month.sits.open",
@@ -66,9 +58,7 @@
       "shown": "Painting of the month - image.energy_hero - ELEMENT·POLARITY × 10",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "compat.add.current",
@@ -76,9 +66,7 @@
       "shown": "Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "compat.add.gender",
@@ -86,9 +74,7 @@
       "shown": "Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "compat.add.hour",
@@ -96,9 +82,7 @@
       "shown": "Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     },
     {
       "page": "compat.add.hourwindow",
@@ -106,9 +90,7 @@
       "shown": "Painting: the element of their Day Master - image.energy_hero - ELEMENT·POLARITY × 10",
       "type": "image",
       "from": "free",
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["lunar.after"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: LUNAR_SIDE: A calendar fact of the year. |
+| Flags | `SPECIAL_FAMILY`: LUNAR_SIDE: A calendar fact of the year. |
 | Notes | Both sides are met over 2024 to 2035. 2026 and 2027 read one side each. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.zodiac.open`: Lunar year line - tpl_year · lunar - LUNAR_SIDE × 2 (text.template, from free, NEW_AXIS, SPECIAL_FAMILY). When: for this year and the year after
+- `almanac.year.zodiac.open`: Lunar year line - tpl_year · lunar - LUNAR_SIDE × 2 (text.template, from free, SPECIAL_FAMILY). When: for this year and the year after
 
 ## Members of LUNAR_SIDE × 2
 

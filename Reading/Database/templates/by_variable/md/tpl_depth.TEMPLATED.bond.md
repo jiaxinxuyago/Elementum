@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · bond.bind.day_hour"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: BOND_GATE_SET: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: BOND_GATE_SET: One of its parts is computed (GATE_SET). |
+| Flags | `SPECIAL_FAMILY`: BOND_GATE_SET: One of its parts is computed (GATE_SET). |
 | Notes | Units as counted: 97 met of 134 written. A bond that dates a change reads lived, coming or past by the reader's age. 37 base lines are never read because both their tense lines are written. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.pairings`: Bond: line - tpl_depth · TEMPLATED · bond - BOND·GATE_SET × 41 (text.reading, from advisor, NEW_AXIS, SPECIAL_FAMILY)
+- `guidance.blueprint.pairings`: Bond: line - tpl_depth · TEMPLATED · bond - BOND·GATE_SET × 41 (text.reading, from advisor, SPECIAL_FAMILY)
 
 ## Members of BOND·GATE_SET × 41
 

@@ -22,15 +22,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/components/dashboard/CodexScreen.jsx`, ENTRIES[].ref |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: CODEX_ENTRY: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
+| Flags | `SPECIAL_FAMILY`: CODEX_ENTRY: A fixed list of entries that can grow, not a class of archetypes.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
 | Notes | Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches. To write: 7 of 8. Left out: the Void entry, which has no line. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `codex.entry`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
-- `codex.hub`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, NEW_AXIS, SPECIAL_FAMILY, NOT_IN_STATION)
+- `codex.entry`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, SPECIAL_FAMILY, NOT_IN_STATION)
+- `codex.hub`: In your chart line - code.CodexScreen.ref - CODEX_ENTRY × 8 (7 to write) (text.template, from free, singleton, SPECIAL_FAMILY, NOT_IN_STATION)
 
 ## Members of CODEX_ENTRY × 8
 

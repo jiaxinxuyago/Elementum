@@ -21,11 +21,9 @@
       "key": "candidates.units[\"GOD bijian · season_need.hidden\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "GOD_SHOWN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "GOD_SHOWN: One of its parts is a computed state (SHOWN)."
     },
     "notes": "main run: 30 of 30 met.",
@@ -42,7 +40,6 @@
       "type": "text.reading",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

@@ -21,23 +21,23 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_compat.json`, key `pairs` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: ELEMENT_PAIR_UNORDERED: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8). |
+| Flags | `SPECIAL_FAMILY`: ELEMENT_PAIR_UNORDERED: Its home is two charts at once (ruling 8). |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `compat.door`: Person tile: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form
-- `compat.fit.open`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form: the name of the bond
-- `compat.fit.open`: Name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form
-- `compat.fit.open`: Headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: the headline form
-- `compat.fit.reading`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form: the name of the bond
-- `compat.fit.reading`: The reading of the pair - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.reading, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: the reading form
-- `compat.meas.behind`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form: the name of the bond
-- `compat.meas.measure`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form: the name of the bond
-- `compat.meas.open`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form: the name of the bond
-- `compat.reveal`: Bond: name - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the archetype form
-- `compat.reveal`: Tile "How you two fit": headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.teaser, from free, NEW_AXIS, SPECIAL_FAMILY). When: the headline form
+- `compat.door`: Person tile: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form
+- `compat.fit.open`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form: the name of the bond
+- `compat.fit.open`: Name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form
+- `compat.fit.open`: Headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.reading, from free, SPECIAL_FAMILY). When: the headline form
+- `compat.fit.reading`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form: the name of the bond
+- `compat.fit.reading`: The reading of the pair - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.reading, from seeker, SPECIAL_FAMILY). When: the reading form
+- `compat.meas.behind`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form: the name of the bond
+- `compat.meas.measure`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form: the name of the bond
+- `compat.meas.open`: Back row: the name of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form: the name of the bond
+- `compat.reveal`: Bond: name - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.vocab, from free, SPECIAL_FAMILY). When: the archetype form
+- `compat.reveal`: Tile "How you two fit": headline of the bond - tpl_compat · pairs - ELEMENT_PAIR_UNORDERED × 15 (text.teaser, from free, SPECIAL_FAMILY). When: the headline form
 
 ## Members of ELEMENT_PAIR_UNORDERED × 15
 

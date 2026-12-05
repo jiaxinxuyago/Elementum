@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["TEMPLATED tpl_almanac · land.year.bind.day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: EVENT_KIND_GATE: No folder in the station and no name in REA_01. To home: 6 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: EVENT_KIND_GATE: Computed from a period against the chart. |
+| Flags | `SPECIAL_FAMILY`: EVENT_KIND_GATE: Computed from a period against the chart. |
 | Notes | Units as counted: 61 met of 67 written. Three moments: 24 base lines, 18 early lines for a reader under sixteen and 12 late lines. b versions: 8 base, 4 late and 1 early (land.year.frame.year.early.b, written on 2026-12-04: the second year card on one landing reads it, components/reading/chaptersResolve.js:197). Six punish alternates (b and late.b) were not met in 51,000 charts. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.decade`: Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from advisor, NEW_AXIS, SPECIAL_FAMILY)
-- `guidance.chapters.years`: Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from advisor, NEW_AXIS, SPECIAL_FAMILY)
+- `guidance.chapters.decade`: Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from advisor, SPECIAL_FAMILY)
+- `guidance.chapters.years`: Year card: landing line - tpl_chapters · TEMPLATED · land - EVENT_KIND·GATE × 24 (text.reading, from advisor, SPECIAL_FAMILY)
 
 ## Members of EVENT_KIND·GATE × 24
 

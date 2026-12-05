@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_depth.json`, key `units["GOD bijian · season_need.hidden"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: GOD_SHOWN: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: GOD_SHOWN: One of its parts is a computed state (SHOWN). |
+| Flags | `SPECIAL_FAMILY`: GOD_SHOWN: One of its parts is a computed state (SHOWN). |
 | Notes | main run: 30 of 30 met. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.season`: Season need: line - tpl_depth · GOD · season_need - GOD·SHOWN × 30 (text.reading, from advisor, NEW_AXIS, SPECIAL_FAMILY)
+- `guidance.blueprint.season`: Season need: line - tpl_depth · GOD · season_need - GOD·SHOWN × 30 (text.reading, from advisor, SPECIAL_FAMILY)
 
 ## Members of GOD·SHOWN × 30
 

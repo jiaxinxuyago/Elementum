@@ -1,0 +1,106 @@
+{
+  "$template": "code.ChartResonanceScreen.HOURS",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.ChartResonanceScreen.HOURS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:113433de6db11a25902ce92363e178eb75e506d05d03a005f0c583322d0044f8",
+  "seal_parts": "2f9173c4dc78feed1bdf8e9bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd44a606a377727d50957973fe8248ad1c283af7f0649381348e8a96a5ebd99307622e0e6f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f396da81185e60cf8a18b49fa67f9d43ee0c7aa2276d7497a78be76e4885b670c46c48cc4bcda0a7bc48518bad61658d1b8fbe76fb7f79a9aebbf71b128993eb0b6f70c7b46aeb76812098b66713208fff0079f6320b4c35c90df07c5ebfe01985dc85ebe03ee4688bb53e462ba92b75a15425f5da96e5efd0a291d4d6a1ad4a19e27d0176ae6e442acd55a89979eaa6ac14527d8c1c6f2943a198fc692ab54b1a9fc7b18b1cd16e18bc976d88691f25288805ca01f83f2711331113ec94889e30638c0970ca82def87ef8cc883bd057f7b341edd",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.ChartResonanceScreen.HOURS",
+    "name": "The twelve branch hours of the hour finder (sign, animal, clock window)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "BRANCH",
+    "display": "BRANCH",
+    "name": "The twelve branches",
+    "count": 12,
+    "folder": "Reading/Database/templates/by_axis/json/00_NAMED/BRANCH/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 36,
+    "units": 36,
+    "written": 36,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx, HOURS.",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/ChartResonanceScreen.jsx",
+      "key": "HOURS"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 36,
+    "pointer": 36,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"子 · part 1","member":"子","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"子"}},
+    {"slot":"子 · part 2","member":"子","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"子"}},
+    {"slot":"子 · part 3","member":"子","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"子"}},
+    {"slot":"丑 · part 1","member":"丑","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"丑"}},
+    {"slot":"丑 · part 2","member":"丑","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"丑"}},
+    {"slot":"丑 · part 3","member":"丑","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"丑"}},
+    {"slot":"寅 · part 1","member":"寅","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"寅"}},
+    {"slot":"寅 · part 2","member":"寅","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"寅"}},
+    {"slot":"寅 · part 3","member":"寅","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"寅"}},
+    {"slot":"卯 · part 1","member":"卯","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"卯"}},
+    {"slot":"卯 · part 2","member":"卯","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"卯"}},
+    {"slot":"卯 · part 3","member":"卯","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"卯"}},
+    {"slot":"辰 · part 1","member":"辰","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"辰"}},
+    {"slot":"辰 · part 2","member":"辰","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"辰"}},
+    {"slot":"辰 · part 3","member":"辰","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"辰"}},
+    {"slot":"巳 · part 1","member":"巳","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"巳"}},
+    {"slot":"巳 · part 2","member":"巳","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"巳"}},
+    {"slot":"巳 · part 3","member":"巳","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"巳"}},
+    {"slot":"午 · part 1","member":"午","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"午"}},
+    {"slot":"午 · part 2","member":"午","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"午"}},
+    {"slot":"午 · part 3","member":"午","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"午"}},
+    {"slot":"未 · part 1","member":"未","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"未"}},
+    {"slot":"未 · part 2","member":"未","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"未"}},
+    {"slot":"未 · part 3","member":"未","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"未"}},
+    {"slot":"申 · part 1","member":"申","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"申"}},
+    {"slot":"申 · part 2","member":"申","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"申"}},
+    {"slot":"申 · part 3","member":"申","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"申"}},
+    {"slot":"酉 · part 1","member":"酉","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"酉"}},
+    {"slot":"酉 · part 2","member":"酉","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"酉"}},
+    {"slot":"酉 · part 3","member":"酉","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"酉"}},
+    {"slot":"戌 · part 1","member":"戌","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"戌"}},
+    {"slot":"戌 · part 2","member":"戌","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"戌"}},
+    {"slot":"戌 · part 3","member":"戌","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"戌"}},
+    {"slot":"亥 · part 1","member":"亥","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"亥"}},
+    {"slot":"亥 · part 2","member":"亥","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"亥"}},
+    {"slot":"亥 · part 3","member":"亥","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx","key":"HOURS","entry":"亥"}}
+  ]
+}

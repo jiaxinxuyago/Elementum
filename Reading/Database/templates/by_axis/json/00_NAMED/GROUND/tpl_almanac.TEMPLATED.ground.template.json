@@ -1,0 +1,71 @@
+{
+  "$template": "tpl_almanac · TEMPLATED · ground",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_almanac · TEMPLATED · ground, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:0c23cbf62cf33d87940ea80eb25baa4f4035d49ef806f47f6443db4662103dc3",
+  "seal_parts": "1949be07dc78feed5c3bce10baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd9450024ab2a402823042d06e8248ad1388ef4c308a10cecd5b21b65226d3f4e032014cca06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a819150b112ec5c5a33a5623351543a6ac48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b7bbff18810640e67ce6e6817b7c89b5ff0dfc64d",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_almanac · TEMPLATED · ground",
+    "name": "Ground line of a period",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GROUND",
+    "display": "GROUND",
+    "name": "The ground under a period's energy",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/00_NAMED/GROUND/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 5,
+    "units": 5,
+    "written": 5,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.units[\"TEMPLATED tpl_almanac · ground.drains\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"TEMPLATED tpl_almanac · ground.drains\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 5,
+    "pointer": 5,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"TEMPLATED tpl_almanac · ground.feeds","member":"feeds","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · ground.feeds\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · ground.drains","member":"drains","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · ground.drains\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · ground.presses","member":"presses","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · ground.presses\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · ground.resists","member":"resists","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · ground.resists\"]"}},
+    {"slot":"TEMPLATED tpl_almanac · ground.matches","member":"matches","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"TEMPLATED tpl_almanac · ground.matches\"]"}}
+  ]
+}

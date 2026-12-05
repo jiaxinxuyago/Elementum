@@ -21,11 +21,9 @@
       "key": "candidates.units[\"lived.lunar.after\"] and its family"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "LUNAR_SIDE: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "LUNAR_SIDE: A calendar fact of the year."
     },
     "notes": "",
@@ -43,7 +41,6 @@
       "from": "free",
       "when": "for the year before, read in the past tense (Seeker and Advisor)",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

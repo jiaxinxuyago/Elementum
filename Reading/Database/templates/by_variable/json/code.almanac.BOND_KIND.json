@@ -22,12 +22,10 @@
       "key": "BOND_KIND keys, and 伏吟 at line 196"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "EVENT_KIND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "EVENT_KIND: Computed from a period's branch against the chart.",
       "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
     },
@@ -45,7 +43,6 @@
       "type": "text.vocab",
       "from": "seeker",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY",
         "NOT_IN_STATION"
       ]

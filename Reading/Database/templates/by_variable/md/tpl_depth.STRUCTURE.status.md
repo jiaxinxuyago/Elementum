@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_depth.json`, key `units["STRUCTURE jianlu_ge · status.formed.none"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STRUCTURE_STATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: STRUCTURE_STATE: Keyed by a computed outcome of the structure rules. |
+| Flags | `SPECIAL_FAMILY`: STRUCTURE_STATE: Keyed by a computed outcome of the structure rules. |
 | Notes | Units 86: the notes the engine asked for over 337,129 charts (87 states, two of which read one note). The station writes 116. 19 are notes by function for the older rules, which the live rules never read, and 11 are structure notes that a path note always replaces. Key shapes: STRUCTURE×11.STRUCTURE_STATUS×3.BREAKER×16 55, STRUCTURE×11.STRUCTURE_STATUS.BREAKER×2.BREAKER_DETAIL×12 42, FAMILY_KEY×5.STRUCTURE_STATUS×3.BREAKER×11 19. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.structure`: Structure state - tpl_depth · STRUCTURE · status - STRUCTURE_STATE × 87 (text.reading, from advisor, NEW_AXIS, SPECIAL_FAMILY)
+- `guidance.blueprint.structure`: Structure state - tpl_depth · STRUCTURE · status - STRUCTURE_STATE × 87 (text.reading, from advisor, SPECIAL_FAMILY)
 
 ## Members of STRUCTURE_STATE × 87
 

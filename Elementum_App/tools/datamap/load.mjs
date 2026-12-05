@@ -265,6 +265,8 @@ export function loadMap(opts = {}) {
   // Ruling 29: the tier of a new axis, worked out again from its variables.
   for (const a of axes) {
     const t = a.new_axis_tier
+    // A class the owner named in REA_01 (Q8, Q26) is not new: it names the document and carries no tier.
+    if ('named_in' in a && (a.named_in !== 'REA_01' || a.flags.includes('NEW_AXIS') || a.status !== 'live')) fail('named_in is REA_01, on a live axis that is not new', a.id)
     if (!a.flags.includes('NEW_AXIS')) { if (t) fail('a tier on an axis that is not new', a.id); continue }
     const vs = varsByAxis[a.id] || []
     const want = vs.some((v) => v.status === 'planned' || (v.status === 'partial' && v.ruling)) ? 'to_write' : vs.length ? 'to_home' : 'part_only'

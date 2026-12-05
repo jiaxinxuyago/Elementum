@@ -21,13 +21,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | code: `src/components/reading/depthResolve.js`, resolveBlueprint · statusLabel |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STRUCTURE_STATUS: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
+| Flags | `NOT_IN_STATION`: The text lives in code and has no station file (ruling 12) |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.blueprint.structure`: Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3 (text.reading, from advisor, NEW_AXIS, NOT_IN_STATION)
+- `guidance.blueprint.structure`: Structure state - code.depthResolve.statusLabel - STRUCTURE_STATUS × 3 (text.reading, from advisor, NOT_IN_STATION)
 
 ## Members of STRUCTURE_STATUS × 3
 

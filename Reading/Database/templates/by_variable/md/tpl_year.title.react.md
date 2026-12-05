@@ -21,15 +21,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["title.react.bijie_bang.self"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: YEAR_REACTION_FAMILY: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: YEAR_REACTION_FAMILY: Computed from the year against the chart. |
+| Flags | `SPECIAL_FAMILY`: YEAR_REACTION_FAMILY: Computed from the year against the chart. |
 | Notes | Key shapes: YEAR_REACTION×13.FAMILY_KEY×5 21, YEAR_REACTION.LITERAL 1. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.energy.open`: Contents: section titles under each part - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: Seeker and up
-- `almanac.year.energy.reactions`: Reaction heading - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 (text.vocab, from seeker, NEW_AXIS, SPECIAL_FAMILY). When: for this year and the year after
+- `almanac.year.energy.open`: Contents: section titles under each part - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 (text.vocab, from free, SPECIAL_FAMILY). When: Seeker and up
+- `almanac.year.energy.reactions`: Reaction heading - tpl_year · title.react - YEAR_REACTION·FAMILY × 22 (text.vocab, from seeker, SPECIAL_FAMILY). When: for this year and the year after
 
 ## Members of YEAR_REACTION·FAMILY × 22
 

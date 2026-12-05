@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["ENERGY action · chapter_manual.grow"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: FAMILY_DIRECTION: No folder in the station and no name in REA_01. To home: 3 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.chapters.decade`: Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS)
-- `guidance.chapters.sections`: Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 (text.reading, from seeker, NEW_AXIS)
+- `guidance.chapters.decade`: Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 (text.reading, from seeker)
+- `guidance.chapters.sections`: Working with it line - tpl_chapters · ENERGY · chapter_manual - FAMILY·DIRECTION × 10 (text.reading, from seeker)
 
 ## Members of FAMILY·DIRECTION × 10
 

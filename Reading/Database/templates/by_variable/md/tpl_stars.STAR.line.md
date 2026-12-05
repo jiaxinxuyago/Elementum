@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_stars.json`, key `units["STAR guasu · line"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR: No folder in the station and no name in REA_01. To home: 8 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Flags | none |
 | Notes | Units 37, not 38: 魁罡 has no arriving line. Key shapes: STAR×19 19, STAR×18.PART 18. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `guidance.stars.guests`: Guest: one line - tpl_stars · STAR · line - STAR × 19 (text.reading, from free, NEW_AXIS)
+- `guidance.stars.guests`: Guest: one line - tpl_stars · STAR · line - STAR × 19 (text.reading, from free)
 
 ## Members of STAR × 19
 

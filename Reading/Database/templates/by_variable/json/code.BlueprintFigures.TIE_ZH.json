@@ -22,11 +22,9 @@
       "key": "TIE_ZH"
     },
     "flags": [
-      "NEW_AXIS",
       "NOT_IN_STATION"
     ],
     "flag_note": {
-      "NEW_AXIS": "BOND: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "NOT_IN_STATION": "The text lives in code and has no station file (ruling 12)"
     },
     "notes": "Six kinds, four signs.",
@@ -43,7 +41,6 @@
       "type": "text.vocab",
       "from": "advisor",
       "flags": [
-        "NEW_AXIS",
         "NOT_IN_STATION"
       ]
     }

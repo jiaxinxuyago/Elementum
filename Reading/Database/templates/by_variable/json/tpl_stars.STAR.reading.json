@@ -22,12 +22,8 @@
       "path": "TEMPLATED/tpl_stars.json",
       "key": "candidates.units[\"STAR guasu · reading.day.coming\"] and its family"
     },
-    "flags": [
-      "NEW_AXIS"
-    ],
-    "flag_note": {
-      "NEW_AXIS": "STAR_GATE: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home."
-    },
+    "flags": [],
+    "flag_note": {},
     "notes": "Units 172 met of 190 written. The 18 hour.lived lines are never read: the Hour Gate has no end. A Year Gate line is never coming.",
     "pages": [
       "guidance.stars.guests"
@@ -44,9 +40,7 @@
       "locked_for": [
         "free"
       ],
-      "flags": [
-        "NEW_AXIS"
-      ]
+      "flags": []
     }
   ],
   "axis": {

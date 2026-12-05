@@ -22,15 +22,15 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_almanac.json`, key `units["STAR taohua · day"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: STAR_DAY: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: STAR_DAY: Computed from a day against the chart. |
+| Flags | `SPECIAL_FAMILY`: STAR_DAY: Computed from a day against the chart. |
 | Notes | Units 5, not 8: five stars can lead a day. 空亡 reads the Void line, and 文昌 and 红鸾 score under the lead line. To write: 5 of 8. Left out: 空亡 (it reads the Void line, tpl_almanac · TEMPLATED · land.void), and 文昌 and 红鸾, which score under the lead line and never lead a day. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: a star day leads
-- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) (text.reading, from free, NEW_AXIS, SPECIAL_FAMILY). When: a star day leads
+- `almanac.day`: Tile "How it sits with you": first sentence of the reading - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) (text.reading, from free, SPECIAL_FAMILY). When: a star day leads
+- `almanac.day.sits.open`: Day reading: what leads the day - tpl_almanac · STAR · day - STAR_DAY × 8 (5 to write) (text.reading, from free, SPECIAL_FAMILY). When: a star day leads
 
 ## Members of STAR_DAY × 8
 

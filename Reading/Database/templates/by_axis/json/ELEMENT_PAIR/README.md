@@ -72,11 +72,11 @@ The files of this folder also hold the content of one other class. Each is an ax
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
-| `ELEMENT_PAIR_CARRY_STATE` | Element pair by carry state | 115 | NEW, to home, held in ELEMENT_PAIR | 2 |
+| `ELEMENT_PAIR_CARRY_STATE` | Element pair by carry state | 115 | NAMED in REA_01, held in ELEMENT_PAIR | 2 |
 
-### NEW AXIS, WRITTEN, NEEDS A HOME · ELEMENT·PAIR·CARRY_STATE × 115: Element pair by carry state
+### AXIS NAMED IN REA_01 · ELEMENT·PAIR·CARRY_STATE × 115: Element pair by carry state
 
-**New axis, held inside the folder `ELEMENT_PAIR`.** The class had no name of its own. Its 2 variables all sit in the files of this folder. It gets no second folder: one class keeps one home.
+**Named in REA_01, held inside the folder `ELEMENT_PAIR`.** The owner named the class in REA_01 on 2026-12-05, in the table under the taxonomy, and its content stays where it is. Its 2 variables all sit in the files of this folder. It gets no second folder: one class keeps one home.
 
 |   |   |
 |---|---|
@@ -90,10 +90,10 @@ The files of this folder also hold the content of one other class. Each is an ax
 | Basis | A pair of elements read by how the chart holds the energy: too little of one it wants, too much of one it does not, or a core with no root. |
 | Proof of the count | src/components/journey/journeyData.js · CARRY_POLES:306. Engine: dense run: 115 of 115 cells met |
 | Station folder | `by_axis/json/ELEMENT_PAIR/` |
+| Named in | `Reading/Documents/REA_01_Archetype_System.md`, the table under the taxonomy (owner, 2026-12-05) |
 | Folder of its templates | `by_axis/json/ELEMENT_PAIR/` |
 | Status | live |
-| New axis tier | to_home: NEW, to home |
-| Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: One of its parts is a computed state (CARRY_STATE). |
+| Flags | `SPECIAL_FAMILY`: One of its parts is a computed state (CARRY_STATE). |
 
 #### Variables homed here (2)
 

@@ -21,11 +21,9 @@
       "key": "candidates.reason"
     },
     "flags": [
-      "NEW_AXIS",
       "SPECIAL_FAMILY"
     ],
     "flag_note": {
-      "NEW_AXIS": "STRENGTH_TEST_OUTCOME: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
       "SPECIAL_FAMILY": "STRENGTH_TEST_OUTCOME: A computed outcome (ruling 23)."
     },
     "notes": "Slots: Core.",
@@ -43,7 +41,6 @@
       "from": "free",
       "when": "fills {reason}, by which of season and root hold",
       "flags": [
-        "NEW_AXIS",
         "SPECIAL_FAMILY"
       ]
     }

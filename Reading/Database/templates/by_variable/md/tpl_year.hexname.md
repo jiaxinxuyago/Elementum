@@ -21,14 +21,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["hexname.1"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: HEXAGRAM: No folder in the station and no name in REA_01. To home: 4 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart. |
+| Flags | `SPECIAL_FAMILY`: HEXAGRAM: Keyed by an outcome the engine works out from the chart and the year, not by a standing class of the chart. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
-- `almanac.year.energy.open`: Contents: section titles under each part - tpl_year · hexname - HEXAGRAM × 64 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: a reader with a birth hour
-- `almanac.year.energy.signs`: Sign box: sign name - tpl_year · hexname - HEXAGRAM × 64 (text.vocab, from free, NEW_AXIS, SPECIAL_FAMILY). When: the reader’s own sign
+- `almanac.year.energy.open`: Contents: section titles under each part - tpl_year · hexname - HEXAGRAM × 64 (text.vocab, from free, SPECIAL_FAMILY). When: a reader with a birth hour
+- `almanac.year.energy.signs`: Sign box: sign name - tpl_year · hexname - HEXAGRAM × 64 (text.vocab, from free, SPECIAL_FAMILY). When: the reader’s own sign
 
 ## Members of HEXAGRAM × 64
 
