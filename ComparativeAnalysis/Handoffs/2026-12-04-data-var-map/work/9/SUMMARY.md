@@ -378,3 +378,31 @@ The re-check (`work/9check/RECHECK.md`) failed round 3 on three paths that still
 - Ordered sequence in `wtG`: the map tool exits 0 and wrote 359 (the new seal) on its first run, then 0 on every run after. `--check`: 914 files agree, no warning. The twin tool's second run changed nothing. `export-reading-templates.mjs --check`: exit 0. Log: `gates_round4.log`.
 - `npm run check`: exit 0, 0 errors, 90 eslint warnings, no warning of the recount, and the worktree was the same before and after (`npm_check_round4.log`).
 - The numbers are unchanged: 359 templates, 11,166 slots (8,707 pointed at, 756 worked out, 909 to write, 794 unreachable), 0 filled.
+
+## Round 5 (2026-12-05): the second re-check mended
+
+The second re-check (`work/9check/RECHECK2.md`) found one must-fix (MF4) and two should-fixes (SF2, SF3). Round 5 is uncommitted on top of `aadade3` in `wtG`: two tools (`tools/datamap/stationViews.mjs`, `tools/datamap/templates.mjs`) and `Reading/Database/datamap/README.md`. No template, no station JSON and nothing under `src` changed. Nothing was committed.
+
+### Not done, or weak
+
+1. **A template moved to a new folder with a value in it now leaves its old file behind.** The run writes the template at its new place with every value. The old file still holds the value, so it is held and named, and the person removes it ("Each value named above belongs in "value" of the same slot in that file: move any that is not there yet ... Then this file holds no words you need: remove it yourself."). This follows the ruling: never delete because the same words stand elsewhere. Until the person removes it, the map tool, `--check` and the twin tool end with exit 1 (case `moved`).
+2. **The 56 cases ran while one message changed.** The cure for a stray copy under another file name was mended during the run: it now names the placed template of the same variable instead of "the map no longer holds the variable". No case of the 56 copies a template under another name. `proof_writer_value.round5.log` (step 10) shows the new message, run after the change.
+3. The weak points of round 4 stand as the re-check judged them: layout-only differences fail `--check` until the run, a rename with other slots reads as dropped, an old stray with no `seal_parts` is held as "the whole file", and the templates are 0.28 MB larger.
+
+### One line per finding, with its proof
+
+| Finding | Mended by | Proof |
+|---|---|---|
+| MF4 | A stray file is taken away only when, read by meaning, it holds nothing the tool did not write: no slot value, no row of `values_with_no_slot`, no field or key of a person's own. Nothing is taken away because the same words stand in another file. | `round5_cases.log`. `strayrowwhy` (the re-check's case) and `straypairwhy` (its second form): held by the map tool, `--check` and the twin tool with the row named, the words the same. `strayvalue` (a value that also stands in the placed template) and `strayroweq` (a row equal in every field to a row of the placed template): held, the words the same. `strayclean` (a clean copy of the tool's own): taken away with exit 0. |
+| SF2 | One wording wherever a person is told to remove words: "or, if you no longer need them, remove them yourself". Every "remove it yourself" comes after the step that keeps the words: "Then this file holds no words you need: remove it yourself." | No line of the 56 case logs says "or remove the words yourself". Logs in `round5/m5/`. |
+| SF3 | The round 3 `seal_note` is held in a list of the tool's former texts and is never named as typed. | `r3sealhead`: held, and the one place named is `what_this_is` with the typed words. No case log names `seal_note`. |
+
+### Cases and gates
+
+- 56 cases (`round5_cases.log`): the checker's 48-case script, 6 more of mine, and 4 stray cases. No word was lost in any of them.
+  - `escaped` shows a difference only because `café` is written back as `café`, the same words.
+  - `moved` shows the phrase twice: once in the template at its new place and once in the held old file.
+- The proofs were run again on the round 5 tools: `proof_writer_value`, `proof_hand_changes`, `proof_sign_due`, `proof_station_behind` and `proof_round4_cures` (`*.round5.log`). Each exits 0 with the worktree unchanged.
+- Ordered sequence (`gates_round5.log`): the map tool exits 0 and says "wrote 0". `--check` agrees on 914 files with no warning. The twin tool's second run changed nothing. `export-reading-templates.mjs --check` exits 0.
+- `npm run check`: exit 0, 0 errors, no recount warning, and the worktree was the same before and after (`npm_check_round5.log`).
+- The numbers are unchanged: 359 templates, 11,166 slots (8,707 pointed at, 756 worked out, 909 to write, 794 unreachable), 0 filled.
