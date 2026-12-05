@@ -1,0 +1,166 @@
+== L L0 vs L1
+prof_picked DIFFERENT box (40, 127, 635, 981)
+prof_picked_low DIFFERENT box (40, 127, 635, 981)
+r_seeker_app-codex DIFFERENT box (38, 264, 436, 1688)
+r_seeker_app-compat DIFFERENT box (41, 444, 520, 1291)
+r_seeker_app-consultant DIFFERENT box (38, 264, 717, 1469)
+r_seeker_app-day DIFFERENT box (63, 220, 666, 1329)
+r_seeker_app-daymaster DIFFERENT box (15, 118, 743, 1688)
+r_seeker_app-draw DIFFERENT box (38, 264, 687, 1059)
+r_seeker_app-guidance DIFFERENT box (46, 302, 634, 1293)
+r_seeker_app-manual DIFFERENT box (37, 264, 498, 1085)
+r_seeker_app-month DIFFERENT box (63, 220, 687, 1293)
+r_seeker_app-pillars DIFFERENT box (67, 116, 701, 1688)
+r_seeker_app-profile DIFFERENT box (40, 127, 633, 1129)
+r_seeker_app-reading DIFFERENT box (15, 118, 743, 1688)
+r_seeker_app-selfreport DIFFERENT box (40, 264, 706, 1216)
+r_seeker_app-today DIFFERENT box (36, 126, 738, 1650)
+r_seeker_app-year DIFFERENT box (218, 220, 693, 317)
+r_seeker_chart-resonance DIFFERENT box (120, 184, 657, 1603)
+r_seeker_compat-friends DIFFERENT box (125, 340, 650, 1574)
+year_advisor_2027-03-01_now DIFFERENT box (63, 244, 640, 1582)
+mentor_owner_L0.context.txt identical 10115 10115 sha 9e658590abc45768
+mentor_plain_L0.context.txt identical 9430 9430 sha 29b8d039436058c9
+mentor_owner_L0.body.json identical 11285 11285 sha 4afebc5b2a5888e4
+mentor_plain_L0.body.json identical 10577 10577 sha 1046ef2236361548
+183 screens, 20 differences; texts differing: 1 of 277 ['r_advisor_app-daymaster']
+== L L0b vs L1b
+prof_empty DIFFERENT box (40, 127, 635, 1129)
+prof_empty_low DIFFERENT box (40, 127, 635, 1129)
+year_advisor_2027-03-01_before DIFFERENT box (63, 244, 640, 1582)
+year_advisor_2027-08-01_after DIFFERENT box (63, 244, 640, 1582)
+year_seeker_2027-03-01_now DIFFERENT box (219, 244, 534, 291)
+year_seeker_2027-08-01_before DIFFERENT box (219, 244, 534, 291)
+82 screens, 6 differences; texts differing: 0 of 103 []
+== L L0 vs L1b
+prof_picked DIFFERENT box (40, 127, 635, 981)
+prof_picked_low DIFFERENT box (40, 127, 635, 981)
+year_advisor_2027-08-01_after DIFFERENT box (63, 244, 640, 1582)
+year_seeker_2027-08-01_before DIFFERENT box (219, 244, 534, 291)
+mentor_owner_L0.context.txt DIFFERENT 10115 0 sha 9e658590abc45768
+mentor_plain_L0.context.txt DIFFERENT 9430 0 sha 29b8d039436058c9
+mentor_owner_L0.body.json DIFFERENT 11285 0 sha 4afebc5b2a5888e4
+mentor_plain_L0.body.json DIFFERENT 10577 0 sha 1046ef2236361548
+82 screens, 109 differences; texts differing: 175 of 277 ['pill_free', 'pill_free_info', 'pill_free_tap', 'pill_free_back', 'pill_advisor', 'pill_advisor_info', 'pill_advisor_tap', 'pill_advisor_back', 'sheet_free', 'sheet_free_dialog', 'sheet_free_low', 'sheet_seeker', 'sheet_seeker_dialog', 'sheet_seeker_low', 'mentor_owner', 'mentor_owner_sent', 'mentor_plain', 'mentor_plain_sent', 'mentor_cons
+== L L0b vs L0
+prof_empty DIFFERENT box (40, 127, 635, 1129)
+prof_empty_low DIFFERENT box (40, 127, 635, 1129)
+prof_picked DIFFERENT box (40, 127, 635, 981)
+prof_picked_low DIFFERENT box (40, 127, 635, 981)
+year_advisor_2027-03-01_before DIFFERENT box (63, 244, 640, 1582)
+year_seeker_2027-03-01_now DIFFERENT box (219, 244, 534, 291)
+82 screens, 6 differences; texts differing: 1 of 103 ['r_advisor_app-daymaster']
+== D B0 vs B1
+depth_seeker_chapters_00 DIFFERENT box (69, 118, 679, 895)
+depth_seeker_chapters_01 DIFFERENT box (69, 118, 529, 431)
+depth_seeker_chapters_02 DIFFERENT box (69, 118, 529, 431)
+depth_seeker_chapters_03 DIFFERENT box (88, 118, 630, 939)
+depth_seeker_chapters_04 DIFFERENT box (69, 118, 529, 431)
+depth_seeker_chapters_05 DIFFERENT box (69, 118, 529, 431)
+mentor_owner_B0.context.txt identical 10115 10115 sha 9e658590abc45768
+mentor_plain_B0.context.txt identical 9430 9430 sha 29b8d039436058c9
+mentor_owner_B0.body.json identical 11285 11285 sha 4afebc5b2a5888e4
+mentor_plain_B0.body.json identical 10577 10577 sha 1046ef2236361548
+133 screens, 6 differences; texts differing: 0 of 229 []
+== A A0 vs A1
+hour_223 DIFFERENT box (36, 366, 744, 734)
+hour_230 DIFFERENT box (36, 366, 744, 734)
+hour_231 DIFFERENT box (36, 366, 744, 734)
+hour_232 DIFFERENT box (36, 366, 744, 734)
+hour_233 DIFFERENT box (36, 366, 744, 734)
+hour_300 DIFFERENT box (36, 366, 744, 734)
+hour_301 DIFFERENT box (36, 366, 744, 734)
+hour_302 DIFFERENT box (36, 366, 744, 734)
+hour_303 DIFFERENT box (36, 366, 744, 734)
+hour_310 DIFFERENT box (36, 366, 744, 734)
+hour_311 DIFFERENT box (36, 366, 744, 734)
+hour_312 DIFFERENT box (36, 366, 744, 734)
+hour_313 DIFFERENT box (36, 366, 744, 734)
+hour_320 DIFFERENT box (36, 366, 744, 734)
+hour_321 DIFFERENT box (36, 366, 744, 734)
+hour_322 DIFFERENT box (36, 366, 744, 734)
+hour_323 DIFFERENT box (36, 366, 744, 734)
+hour_330 DIFFERENT box (36, 366, 744, 734)
+hour_331 DIFFERENT box (36, 366, 744, 734)
+hour_332 DIFFERENT box (36, 366, 744, 734)
+hour_333 DIFFERENT box (36, 366, 744, 734)
+mentor_consentcard DIFFERENT box (40, 523, 614, 818)
+mentor_owner DIFFERENT box (40, 523, 614, 818)
+mentor_owner_sent DIFFERENT box (40, 523, 740, 1038)
+mentor_plain DIFFERENT box (40, 523, 614, 770)
+mentor_plain_sent DIFFERENT box (40, 523, 740, 992)
+pill_advisor_back DIFFERENT box (0, 0, 780, 1688)
+pill_advisor_tap DIFFERENT box (0, 0, 780, 1688)
+pill_free_back DIFFERENT box (0, 0, 780, 1688)
+pill_free_tap DIFFERENT box (0, 0, 780, 1688)
+prof_empty DIFFERENT box (71, 485, 156, 513)
+prof_empty_low DIFFERENT box (71, 485, 156, 513)
+prof_missing DIFFERENT box (71, 485, 156, 513)
+prof_missing_low DIFFERENT box (71, 485, 156, 513)
+prof_null DIFFERENT box (71, 485, 156, 513)
+prof_null_low DIFFERENT box (71, 485, 156, 513)
+r_advisor_app-consultant DIFFERENT box (40, 583, 614, 774)
+r_free_app-consultant DIFFERENT box (40, 583, 614, 728)
+r_seeker_app-consultant DIFFERENT box (40, 583, 614, 728)
+sheet_free DIFFERENT box (44, 466, 736, 1688)
+sheet_free_low DIFFERENT box (44, 254, 736, 1486)
+sheet_seeker DIFFERENT box (40, 99, 736, 1688)
+sheet_seeker_low DIFFERENT box (40, 99, 736, 1486)
+welcome DIFFERENT box (106, 403, 671, 1242)
+year_advisor_2027-03-01_before DIFFERENT box (1, 156, 780, 1688)
+year_advisor_2027-03-01_now DIFFERENT box (59, 204, 716, 1369)
+year_advisor_2027-08-01_after DIFFERENT box (1, 156, 780, 1682)
+year_advisor_2027-08-01_before DIFFERENT box (1, 156, 780, 1682)
+year_free_2027-03-01_after DIFFERENT box (44, 466, 736, 1688)
+year_free_2027-03-01_before DIFFERENT box (44, 466, 736, 1688)
+year_free_2027-08-01_after DIFFERENT box (44, 204, 736, 1688)
+year_free_2027-08-01_before DIFFERENT box (44, 466, 736, 1688)
+year_seeker_2027-03-01_before DIFFERENT box (1, 156, 780, 1688)
+year_seeker_2027-08-01_after DIFFERENT box (1, 156, 780, 1682)
+year_seeker_2027-08-01_before DIFFERENT box (1, 156, 780, 1682)
+mentor_owner_A0.context.txt DIFFERENT 10647 9403 sha b287167fd3310bb4
+mentor_plain_A0.context.txt DIFFERENT 9962 9403 sha 703476a395577c3c
+mentor_owner_A0.body.json DIFFERENT 11929 10552 sha 084510c6cc1faac5
+mentor_plain_A0.body.json DIFFERENT 11149 10552 sha 19f04926123a3b8b
+197 screens, 113 differences; texts differing: 114 of 293 ['pill_free_info', 'pill_free_tap', 'pill_free_back', 'pill_advisor_info', 'pill_advisor_tap', 'pill_advisor_back', 'prof_empty', 'prof_empty_low', 'prof_null', 'prof_null_low', 'prof_missing', 'prof_missing_low', 'sheet_free', 'sheet_free_dialog', 'sheet_free_low', 'sheet_seeker', 'sheet_seeker_dialog', 'sheet_seeker_low', 'hour_000', 'hou
+== S A0 vs A1
+depth_advisor_blueprint_06 DIFFERENT box (62, 548, 702, 629)
+depth_advisor_chapters_07 DIFFERENT box (92, 596, 651, 640)
+depth_seeker_chapters_07 DIFFERENT box (92, 596, 651, 640)
+mentor_consentcard DIFFERENT box (40, 523, 699, 1075)
+mentor_owner DIFFERENT box (40, 523, 590, 818)
+mentor_owner_sent DIFFERENT box (40, 523, 710, 1012)
+mentor_plain DIFFERENT box (40, 523, 590, 770)
+mentor_plain_sent DIFFERENT box (40, 523, 710, 992)
+pill_advisor_back DIFFERENT box (0, 0, 750, 1334)
+pill_advisor_tap DIFFERENT box (0, 0, 750, 1334)
+pill_free_back DIFFERENT box (0, 0, 750, 1334)
+pill_free_tap DIFFERENT box (0, 0, 750, 1334)
+prof_empty DIFFERENT box (40, 127, 605, 1129)
+prof_empty_low DIFFERENT box (70, 13, 605, 1050)
+prof_missing DIFFERENT box (71, 485, 156, 513)
+prof_missing_low DIFFERENT box (71, 147, 156, 175)
+prof_null DIFFERENT box (71, 485, 156, 513)
+prof_null_low DIFFERENT box (71, 147, 156, 175)
+sheet_free DIFFERENT box (44, 412, 706, 1334)
+sheet_free_low DIFFERENT box (44, 200, 706, 1079)
+sheet_seeker DIFFERENT box (44, 412, 706, 1334)
+sheet_seeker_low DIFFERENT box (44, 200, 706, 1079)
+welcome DIFFERENT box (91, 227, 656, 1066)
+year_advisor_2027-03-01_before DIFFERENT box (0, 156, 750, 1334)
+year_advisor_2027-08-01_after DIFFERENT box (0, 156, 750, 1334)
+year_advisor_2027-08-01_before DIFFERENT box (0, 156, 750, 1334)
+year_free_2027-03-01_after DIFFERENT box (44, 412, 706, 1334)
+year_free_2027-03-01_before DIFFERENT box (44, 412, 706, 1334)
+year_free_2027-03-01_now DIFFERENT box (59, 204, 680, 1331)
+year_free_2027-08-01_after DIFFERENT box (44, 412, 706, 1334)
+year_free_2027-08-01_before DIFFERENT box (44, 271, 706, 1334)
+year_free_2027-08-01_now DIFFERENT box (59, 204, 680, 1331)
+year_seeker_2027-03-01_before DIFFERENT box (0, 156, 750, 1334)
+year_seeker_2027-08-01_after DIFFERENT box (0, 156, 750, 1334)
+year_seeker_2027-08-01_before DIFFERENT box (0, 156, 750, 1334)
+mentor_owner_A0.context.txt DIFFERENT 10647 9403 sha b287167fd3310bb4
+mentor_plain_A0.context.txt DIFFERENT 9962 9403 sha 703476a395577c3c
+mentor_owner_A0.body.json DIFFERENT 11929 10552 sha 084510c6cc1faac5
+mentor_plain_A0.body.json DIFFERENT 11149 10552 sha 19f04926123a3b8b
+88 screens, 39 differences; texts differing: 47 of 119 ['pill_free_info', 'pill_free_tap', 'pill_free_back', 'pill_advisor_info', 'pill_advisor_tap', 'pill_advisor_back', 'prof_empty', 'prof_empty_low', 'prof_null', 'prof_null_low', 'prof_missing', 'prof_missing_low', 'sheet_free', 'sheet_free_dialog', 'sheet_free_low', 'sheet_seeker', 'sheet_seeker_dialog', 'sheet_seeker_low', 'year_free_2027-03-
