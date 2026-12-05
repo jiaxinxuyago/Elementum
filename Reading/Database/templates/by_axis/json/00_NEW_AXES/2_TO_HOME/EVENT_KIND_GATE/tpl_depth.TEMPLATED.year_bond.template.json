@@ -1,0 +1,91 @@
+{
+  "$template": "tpl_depth · TEMPLATED · year_bond",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_depth · TEMPLATED · year_bond, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:13975bd72bf04c8895200bf0421498efb85f58555dbadee66e5a82d2d8d825c4",
+  "seal_parts": "0cd0916cdc78feed43fdfa06baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce7d3f020d3fa47c923042d06625ee3a47da539b109d01613471502de1254e8ca269bb523a06f81d374d511c332b6fa9d7a3c203d6991490f378e886b95af02a5d2808a2067f9d43ee0c7aa22ee2ab67ffdf5137112ec5c5a2a8055e09348a7c8c48518ba0d831b7b6de071372284d0beb7f79a9aebbf71b186e37e9eb6f70c7b968b819993e70ccf4d7aa02c1f773bdab27fd1d99c87fd013d495795ffc73ba40da882fbba5095d6b6afe23c396295d43464bd8a09e034dd07e865e89bade89b3b989da67c6d9c9a5907907c61a5a20607bede4333f515705664adc90d797951",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_depth · TEMPLATED · year_bond",
+    "name": "Year landing line (Blueprint copy)",
+    "type": "text.reading",
+    "status": "dormant"
+  },
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "count": 24,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/EVENT_KIND_GATE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 24,
+    "units": 6,
+    "written": 6,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.units[\"TEMPLATED tpl_depth · year_bond.bind.day\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · year_bond.bind.day\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 24,
+    "pointer": 6,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 18
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"clash_year · no line","member":"clash_year","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"TEMPLATED tpl_depth · year_bond.clash.month","member":"clash_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · year_bond.clash.month\"]"}},
+    {"slot":"TEMPLATED tpl_depth · year_bond.clash.day","member":"clash_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · year_bond.clash.day\"]"}},
+    {"slot":"clash_hour · no line","member":"clash_hour","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"punish_year · no line","member":"punish_year","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"punish_month · no line","member":"punish_month","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"punish_day · no line","member":"punish_day","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"punish_hour · no line","member":"punish_hour","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"harm_year · no line","member":"harm_year","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"harm_month · no line","member":"harm_month","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"harm_day · no line","member":"harm_day","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"harm_hour · no line","member":"harm_hour","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"bind_year · no line","member":"bind_year","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"TEMPLATED tpl_depth · year_bond.bind.month","member":"bind_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · year_bond.bind.month\"]"}},
+    {"slot":"TEMPLATED tpl_depth · year_bond.bind.day","member":"bind_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · year_bond.bind.day\"]"}},
+    {"slot":"bind_hour · no line","member":"bind_hour","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"frame_year · no line","member":"frame_year","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"TEMPLATED tpl_depth · year_bond.frame.month","member":"frame_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · year_bond.frame.month\"]"}},
+    {"slot":"TEMPLATED tpl_depth · year_bond.frame.day","member":"frame_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · year_bond.frame.day\"]"}},
+    {"slot":"frame_hour · no line","member":"frame_hour","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"repeat_year · no line","member":"repeat_year","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"repeat_month · no line","member":"repeat_month","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"repeat_day · no line","member":"repeat_day","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."},
+    {"slot":"repeat_hour · no line","member":"repeat_hour","state":"unreachable","cells":1,"why":"Units 6: three kinds on two gates are written. It waits behind tpl_chapters · TEMPLATED · land: read only where Life Chapters has no line for the landing, and it has all 24."}
+  ]
+}

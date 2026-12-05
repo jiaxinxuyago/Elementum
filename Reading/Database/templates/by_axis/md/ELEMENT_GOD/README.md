@@ -13,10 +13,11 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Kind | compound |
 | Count | 50 |
 | Made of | `ELEMENT` × 5, `GOD` × 10 |
-| Members | 50 members: ELEMENT × GOD. Samples: `木_比肩`, `木_劫财`, `木_食神`, `水_正印` |
+| Members | `木_比肩`, `木_劫财`, `木_食神`, `木_伤官`, `木_偏财`, `木_正财`, `木_七杀`, `木_正官`, `木_偏印`, `木_正印`, `火_比肩`, `火_劫财`, `火_食神`, `火_伤官`, `火_偏财`, `火_正财`, `火_七杀`, `火_正官`, `火_偏印`, `火_正印`, `土_比肩`, `土_劫财`, `土_食神`, `土_伤官`, `土_偏财`, `土_正财`, `土_七杀`, `土_正官`, `土_偏印`, `土_正印`, `金_比肩`, `金_劫财`, `金_食神`, `金_伤官`, `金_偏财`, `金_正财`, `金_七杀`, `金_正官`, `金_偏印`, `金_正印`, `水_比肩`, `水_劫财`, `水_食神`, `水_伤官`, `水_偏财`, `水_正财`, `水_七杀`, `水_正官`, `水_偏印`, `水_正印` |
 | Basis | 十神 by 日主五行: the element a god takes is fixed by the Day Master's element, so each god is written once for each of the five. |
 | Proof of the count | src/content/k2.js · K2_CELLS:77 |
 | Station folder | `by_axis/json/ELEMENT_GOD/` |
+| Folder of its templates | `by_axis/json/ELEMENT_GOD/` |
 | Status | live |
 | Flags | none |
 | Note | REA_03 section 1 marks ELEMENT·GOD Planned. It is written 50 of 50 and drawn. |
@@ -63,7 +64,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 
 ## Classes held inside this folder (1)
 
-The files of this folder also hold the content of one finer class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
+The files of this folder also hold the content of one other class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
@@ -80,10 +81,11 @@ The files of this folder also hold the content of one finer class. Each is an ax
 | Kind | compound |
 | Count | 100 |
 | Made of | `ELEMENT` × 5, `GOD` × 10, `DIRECTION` × 2 |
-| Members | 100 members: ELEMENT × GOD × DIRECTION. Samples: `wood_比肩_grow`, `wood_比肩_release`, `wood_劫财_grow`, `water_正印_release` |
+| Members | `wood_比肩_grow`, `wood_比肩_release`, `wood_劫财_grow`, `wood_劫财_release`, `wood_食神_grow`, `wood_食神_release`, `wood_伤官_grow`, `wood_伤官_release`, `wood_偏财_grow`, `wood_偏财_release`, `wood_正财_grow`, `wood_正财_release`, `wood_七杀_grow`, `wood_七杀_release`, `wood_正官_grow`, `wood_正官_release`, `wood_偏印_grow`, `wood_偏印_release`, `wood_正印_grow`, `wood_正印_release`, `fire_比肩_grow`, `fire_比肩_release`, `fire_劫财_grow`, `fire_劫财_release`, `fire_食神_grow`, `fire_食神_release`, `fire_伤官_grow`, `fire_伤官_release`, `fire_偏财_grow`, `fire_偏财_release`, `fire_正财_grow`, `fire_正财_release`, `fire_七杀_grow`, `fire_七杀_release`, `fire_正官_grow`, `fire_正官_release`, `fire_偏印_grow`, `fire_偏印_release`, `fire_正印_grow`, `fire_正印_release`, `earth_比肩_grow`, `earth_比肩_release`, `earth_劫财_grow`, `earth_劫财_release`, `earth_食神_grow`, `earth_食神_release`, `earth_伤官_grow`, `earth_伤官_release`, `earth_偏财_grow`, `earth_偏财_release`, `earth_正财_grow`, `earth_正财_release`, `earth_七杀_grow`, `earth_七杀_release`, `earth_正官_grow`, `earth_正官_release`, `earth_偏印_grow`, `earth_偏印_release`, `earth_正印_grow`, `earth_正印_release`, `metal_比肩_grow`, `metal_比肩_release`, `metal_劫财_grow`, `metal_劫财_release`, `metal_食神_grow`, `metal_食神_release`, `metal_伤官_grow`, `metal_伤官_release`, `metal_偏财_grow`, `metal_偏财_release`, `metal_正财_grow`, `metal_正财_release`, `metal_七杀_grow`, `metal_七杀_release`, `metal_正官_grow`, `metal_正官_release`, `metal_偏印_grow`, `metal_偏印_release`, `metal_正印_grow`, `metal_正印_release`, `water_比肩_grow`, `water_比肩_release`, `water_劫财_grow`, `water_劫财_release`, `water_食神_grow`, `water_食神_release`, `water_伤官_grow`, `water_伤官_release`, `water_偏财_grow`, `water_偏财_release`, `water_正财_grow`, `water_正财_release`, `water_七杀_grow`, `water_七杀_release`, `water_正官_grow`, `water_正官_release`, `water_偏印_grow`, `water_偏印_release`, `water_正印_grow`, `water_正印_release` |
 | Basis | 十神 by 日主五行, read as 喜 or 忌: the same god is a gift where the chart grows its element and a cost where the chart must release it. |
 | Proof of the count | src/content/k2.js · K2_CELLS:77. Engine: dense run: 100 of 100 cells met (catalyst and friction) |
 | Station folder | `by_axis/json/ELEMENT_GOD/` |
+| Folder of its templates | `by_axis/json/ELEMENT_GOD/` |
 | Status | live |
 | New axis tier | to_home: NEW, to home |
 | Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_GOD (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
@@ -116,4 +118,15 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 
 ## Retired sets (6)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 6 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 6 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (4)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`ELEMENT_GOD.adj_chips.template.json`](ELEMENT_GOD.adj_chips.template.json) | [`ELEMENT_GOD.adj_chips`](../../../by_variable/md/adj_chips.md) | `ELEMENT_GOD_DIRECTION` | 300 | 300 | 0 | 0 | 0 |
+| [`ELEMENT_GOD.fn_reading.template.json`](ELEMENT_GOD.fn_reading.template.json) | [`ELEMENT_GOD.fn_reading`](../../../by_variable/md/fn_reading.md) | `ELEMENT_GOD_DIRECTION` | 1,300 | 1,300 | 0 | 0 | 0 |
+| [`ELEMENT_GOD.edge.template.json`](ELEMENT_GOD.edge.template.json) | [`ELEMENT_GOD.edge`](../../../by_variable/md/edge.md) | `ELEMENT_GOD` | 250 | 250 | 0 | 0 | 0 |
+| [`ELEMENT_GOD.edge_latent.template.json`](ELEMENT_GOD.edge_latent.template.json) | [`ELEMENT_GOD.edge_latent`](../../../by_variable/md/ELEMENT_GOD.edge_latent.md) | `ELEMENT_GOD` | 50 | 0 | 0 | 50 | 0 |

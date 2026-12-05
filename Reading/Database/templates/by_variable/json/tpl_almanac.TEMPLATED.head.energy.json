@@ -134,7 +134,21 @@
     "name": "Function of a period's energy by grow, release, even",
     "kind": "computed",
     "count": 13,
-    "members_rule": "FAMILY × POLE, less the cells cut"
+    "members": [
+      "body.grow",
+      "body.release",
+      "body.even",
+      "mind.grow",
+      "mind.release",
+      "expression.grow",
+      "expression.release",
+      "expression.even",
+      "action.grow",
+      "action.release",
+      "action.even",
+      "order.grow",
+      "order.release"
+    ]
   },
   "station_rows": [
     {

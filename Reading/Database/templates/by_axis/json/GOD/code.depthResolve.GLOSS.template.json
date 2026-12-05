@@ -1,0 +1,76 @@
+{
+  "$template": "code.depthResolve.GLOSS",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.depthResolve.GLOSS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:cbbf4583af34057a93c874a42a30014050c5d206502dfef572dd79a419c66aa2",
+  "seal_parts": "de38b113dc78feed702d9430baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb5301c069f5d38aa0957973f625ee3a4c16095c3d9687209fdd04674112f7521792a26c6a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497a8ce1512e885b670cb43446863f3eec89c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b332c4ac7300c28179d85a3558ceec7e31a0bd5f1ceb57af59a49b1f8b5b88e9e0e7303ceb6e24f70",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.depthResolve.GLOSS",
+    "name": "Short gloss of a god, printed inside reading lines",
+    "type": "text.vocab",
+    "status": "dormant"
+  },
+  "axis": {
+    "id": "GOD",
+    "display": "GOD",
+    "name": "The ten gods",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/GOD/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 10,
+    "units": 10,
+    "written": 10,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, GLOSS.",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "GLOSS"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 10,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"比肩","member":"比肩","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"比肩"}},
+    {"slot":"劫财","member":"劫财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"劫财"}},
+    {"slot":"食神","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"食神"}},
+    {"slot":"伤官","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"伤官"}},
+    {"slot":"偏财","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"偏财"}},
+    {"slot":"正财","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"正财"}},
+    {"slot":"七杀","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"七杀"}},
+    {"slot":"正官","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"正官"}},
+    {"slot":"偏印","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"偏印"}},
+    {"slot":"正印","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"GLOSS","entry":"正印"}}
+  ]
+}

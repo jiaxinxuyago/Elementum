@@ -1,0 +1,75 @@
+{
+  "$template": "code.depthResolve.shareWords",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.depthResolve.shareWords, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:0abaa5ffb6bfd3e3897c00bb2f24d2acb9cc25bd3d82568467c8a799be3fdb86",
+  "seal_parts": "71296541dc78feed14f8bc63baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5d7cdc8a1189f7dc0957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497ad54ce2c0885b670cb4344686dd39c1ecc48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b19923f04d22fc1b76657840a91957735",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.depthResolve.shareWords",
+    "name": "A share of the chart in words (nearly half, more than half, two thirds, three quarters)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "count": 1,
+    "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
+  },
+  "forms": {
+    "count": 4,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 4,
+    "units": 4,
+    "written": 4,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, shareWords.",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "shareWords"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 4,
+    "pointer": 4,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}},
+    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}},
+    {"slot":"one · part 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}},
+    {"slot":"one · part 4","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"shareWords","entry":"one"}}
+  ]
+}

@@ -32,7 +32,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of YEAR_REACTION·FAMILY·STRENGTH × 42
 
-The map holds the rule of this class and no list: YEAR_REACTION_FAMILY × STRENGTH, less the cells cut.
+Members: `yangren_qisha.officer.strong`, `shishen_qisha.officer.strong`, `shishen_qisha.output.strong`, `shishen_qisha.officer.weak`, `shishen_qisha.output.weak`, `sha_yin.officer.strong`, `sha_yin.seal.strong`, `sha_yin.officer.weak`, `sha_yin.seal.weak`, `guansha.officer.strong`, `guansha.officer.weak`, `cai_guansha.officer.strong`, `cai_guansha.officer.weak`, `shangguan_guan.officer.strong`, `shangguan_guan.output.strong`, `shangguan_guan.officer.weak`, `shangguan_guan.output.weak`, `guan_yin.officer.strong`, `guan_yin.seal.strong`, `guan_yin.officer.weak`, `guan_yin.seal.weak`, `xiao_shi.output.strong`, `xiao_shi.seal.strong`, `xiao_shi.output.weak`, `xiao_shi.seal.weak`, `shishang_cai.output.strong`, `shishang_cai.wealth.strong`, `shishang_cai.output.weak`, `shishang_cai.wealth.weak`, `shangguan_yin.output.strong`, `shangguan_yin.output.weak`, `bijie_cai.self.strong`, `bijie_cai.wealth.strong`, `bijie_cai.self.weak`, `bijie_cai.wealth.weak`, `cai_yin.seal.strong`, `cai_yin.wealth.strong`, `cai_yin.seal.weak`, `cai_yin.wealth.weak`, `bijie_bang.self.weak`, `feeds_heavy.any.strong`, `feeds_heavy.any.weak`.
 
 ### Station rows (44)
 

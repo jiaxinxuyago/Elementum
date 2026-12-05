@@ -33,6 +33,57 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of ELEMENT·GOD × 50
 
-The map holds the rule of this class and no list: 50 members: ELEMENT × GOD. Samples: `木_比肩`, `木_劫财`, `木_食神`, `水_正印`.
+One row a member.
 
-Nothing is written yet. All 50 units are to be written.
+| Member | State |
+|---|---|
+| `木_比肩` | missing: to be written |
+| `木_劫财` | missing: to be written |
+| `木_食神` | missing: to be written |
+| `木_伤官` | missing: to be written |
+| `木_偏财` | missing: to be written |
+| `木_正财` | missing: to be written |
+| `木_七杀` | missing: to be written |
+| `木_正官` | missing: to be written |
+| `木_偏印` | missing: to be written |
+| `木_正印` | missing: to be written |
+| `火_比肩` | missing: to be written |
+| `火_劫财` | missing: to be written |
+| `火_食神` | missing: to be written |
+| `火_伤官` | missing: to be written |
+| `火_偏财` | missing: to be written |
+| `火_正财` | missing: to be written |
+| `火_七杀` | missing: to be written |
+| `火_正官` | missing: to be written |
+| `火_偏印` | missing: to be written |
+| `火_正印` | missing: to be written |
+| `土_比肩` | missing: to be written |
+| `土_劫财` | missing: to be written |
+| `土_食神` | missing: to be written |
+| `土_伤官` | missing: to be written |
+| `土_偏财` | missing: to be written |
+| `土_正财` | missing: to be written |
+| `土_七杀` | missing: to be written |
+| `土_正官` | missing: to be written |
+| `土_偏印` | missing: to be written |
+| `土_正印` | missing: to be written |
+| `金_比肩` | missing: to be written |
+| `金_劫财` | missing: to be written |
+| `金_食神` | missing: to be written |
+| `金_伤官` | missing: to be written |
+| `金_偏财` | missing: to be written |
+| `金_正财` | missing: to be written |
+| `金_七杀` | missing: to be written |
+| `金_正官` | missing: to be written |
+| `金_偏印` | missing: to be written |
+| `金_正印` | missing: to be written |
+| `水_比肩` | missing: to be written |
+| `水_劫财` | missing: to be written |
+| `水_食神` | missing: to be written |
+| `水_伤官` | missing: to be written |
+| `水_偏财` | missing: to be written |
+| `水_正财` | missing: to be written |
+| `水_七杀` | missing: to be written |
+| `水_正官` | missing: to be written |
+| `水_偏印` | missing: to be written |
+| `水_正印` | missing: to be written |

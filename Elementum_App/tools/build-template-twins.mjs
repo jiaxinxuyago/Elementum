@@ -12,8 +12,10 @@
 //      by_axis files already IS a single-variable view.
 //   3. templates/corpus_review.html, the reading view of the ten stems.
 //   4. The views of the data variable map (Reading/Database/datamap):
-//      the axis cards and _AXES.md, the by-variable records, the map
-//      block of each pivot. Written by tools/datamap/stationViews.mjs,
+//      the axis cards and 00_AXES.md, the by-variable records, the map
+//      block of each pivot, and the placeholder templates
+//      (<variable>.template.json in the folder of its axis, which step 1
+//      skips: a template is not a station file and has no md twin). Written by tools/datamap/stationViews.mjs,
 //      called at the end of this file. If the map is not valid, steps
 //      1 to 3 are whole, step 4 writes nothing and the exit code is 1.
 // Views are GENERATED — never hand-edit; edit the by_axis JSON (or
@@ -62,7 +64,8 @@ for (const axis of fs.readdirSync(JSON_DIR)) {
   fs.mkdirSync(dst, { recursive: true });
   for (const f of fs.readdirSync(src)) {
     if (f === 'README.md') { fs.copyFileSync(path.join(src, f), path.join(dst, f)); continue; }
-    if (!f.endsWith('.json')) continue;
+    // a placeholder template of the data variable map is not a station file: it has no twin (tools/datamap/templates.mjs)
+    if (!f.endsWith('.json') || f.endsWith('.template.json')) continue;
     const t = JSON.parse(fs.readFileSync(path.join(src, f), 'utf8'));
     const L = [];
     L.push(`# ${t.key || t.$archetype}${t.canonical_name ? ` — ${t.canonical_name}` : ''}  ·  ${axis} archetype`);
@@ -225,6 +228,6 @@ console.log(`✓ corpus_review.html (${(order.STEM || []).length} stems) in ${ST
 
 // ── 4 · the data variable map's views ──────────────────────────────
 // Steps 1 and 2 delete and rebuild by_axis/md and by_variable, so the map's
-// files there (the axis cards, _AXES.md, the by-variable records and the map
+// files there (the axis cards, 00_AXES.md, the by-variable records and the map
 // block of each pivot) are written by this same run. Source: Reading/Database/datamap.
 await (await import('./datamap/stationViews.mjs')).writeStationViews();

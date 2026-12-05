@@ -1,0 +1,88 @@
+{
+  "$template": "tpl_year · title.react",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · title.react, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:316760d6d8065da4a4eef886a440ed589a1603b1ed1097d5e9a4d33367fbd4c8",
+  "seal_parts": "3b3d2b1bdc78feed732da201baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccd2333d4b36c2ef670957973fe8248ad1b1dfd3d564206050bf1d995c927b48cd2e0ddc92a06f81d374d511c332b6fa9d7a3c203d6991490f4703900a9cfa00cf887da1c667f9d43ee0c7aa2276d7497abead30f312ec5c5ae83bf87aac753fc3c48518ba64b6237151cb5aabb7f79a9aebbf71b128993eb0b6f70c7b96ff80b90520696ab7f68ba2bc9a98f4c172b4a1750c9bb82b3407f5dcd81d007030bfc1c5999d040caef53e25cd7f11149e73030df93cb8e1a6b7f4421bc0deda820c8fc4ec668db948a92b713dd5d576e372acb0f10172",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · title.react",
+    "name": "Title of a reaction section",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "YEAR_REACTION_FAMILY",
+    "display": "YEAR_REACTION·FAMILY",
+    "name": "Reaction by the function of the year's god",
+    "count": 22,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/YEAR_REACTION_FAMILY/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 22,
+    "units": 22,
+    "written": 22,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"title.react.bijie_bang.self\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"title.react.bijie_bang.self\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 22,
+    "pointer": 22,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"title.react.yangren_qisha.officer","member":"yangren_qisha.officer","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.yangren_qisha.officer\"]"}},
+    {"slot":"title.react.shishen_qisha.officer","member":"shishen_qisha.officer","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.shishen_qisha.officer\"]"}},
+    {"slot":"title.react.shishen_qisha.output","member":"shishen_qisha.output","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.shishen_qisha.output\"]"}},
+    {"slot":"title.react.sha_yin.officer","member":"sha_yin.officer","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.sha_yin.officer\"]"}},
+    {"slot":"title.react.sha_yin.seal","member":"sha_yin.seal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.sha_yin.seal\"]"}},
+    {"slot":"title.react.guansha.officer","member":"guansha.officer","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.guansha.officer\"]"}},
+    {"slot":"title.react.cai_guansha.officer","member":"cai_guansha.officer","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.cai_guansha.officer\"]"}},
+    {"slot":"title.react.shangguan_guan.officer","member":"shangguan_guan.officer","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.shangguan_guan.officer\"]"}},
+    {"slot":"title.react.shangguan_guan.output","member":"shangguan_guan.output","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.shangguan_guan.output\"]"}},
+    {"slot":"title.react.guan_yin.officer","member":"guan_yin.officer","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.guan_yin.officer\"]"}},
+    {"slot":"title.react.guan_yin.seal","member":"guan_yin.seal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.guan_yin.seal\"]"}},
+    {"slot":"title.react.xiao_shi.output","member":"xiao_shi.output","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.xiao_shi.output\"]"}},
+    {"slot":"title.react.xiao_shi.seal","member":"xiao_shi.seal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.xiao_shi.seal\"]"}},
+    {"slot":"title.react.shishang_cai.output","member":"shishang_cai.output","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.shishang_cai.output\"]"}},
+    {"slot":"title.react.shishang_cai.wealth","member":"shishang_cai.wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.shishang_cai.wealth\"]"}},
+    {"slot":"title.react.shangguan_yin.output","member":"shangguan_yin.output","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.shangguan_yin.output\"]"}},
+    {"slot":"title.react.bijie_cai.self","member":"bijie_cai.self","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.bijie_cai.self\"]"}},
+    {"slot":"title.react.bijie_cai.wealth","member":"bijie_cai.wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.bijie_cai.wealth\"]"}},
+    {"slot":"title.react.cai_yin.seal","member":"cai_yin.seal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.cai_yin.seal\"]"}},
+    {"slot":"title.react.cai_yin.wealth","member":"cai_yin.wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.cai_yin.wealth\"]"}},
+    {"slot":"title.react.bijie_bang.self","member":"bijie_bang.self","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.bijie_bang.self\"]"}},
+    {"slot":"title.react.feeds_heavy.any","member":"feeds_heavy.any","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.react.feeds_heavy.any\"]"}}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "$template": "POSITION.slot_zh",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable POSITION.slot_zh, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:dd45c5726818ab5c5885abdad2fd9392f66b121ebc473cee8e4b439d103c27b7",
+  "seal_parts": "fbc4dfa6dc78feedd25f3d50baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cceffa22dcad047cd30957973fe8248ad181f4dc90d9502948e99cb5db82a17ee019ebcdc7a06f81d374d511c332b6fa9d7a3c203d6991490f13e8d1f75a7b2f04c6e38d3467f9d43ee0c7aa2276d7497ae69f65e5885b670c8cd012b880ef7485b8f7637d8bc52f01abe2c3b8c48518ba3e8a1a514b0144a1b7f79a9aebbf71b128993eb0b6f70c7b42cb8fbbc038eac1f0fdc733f9e2be6dde595e6b4ba4abc4eeae5907",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "POSITION.slot_zh",
+    "name": "Seat in Chinese (年干 and the like)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "POSITION",
+    "display": "POSITION",
+    "name": "The seven seats",
+    "count": 7,
+    "folder": "Reading/Database/templates/by_axis/json/POSITION/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 7,
+    "units": 7,
+    "written": 7,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/content/positions.js, SLOTS (line 37).",
+    "source": {
+      "kind": "code",
+      "path": "content/positions.js",
+      "key": "SLOTS (line 37)",
+      "twin": {
+        "kind": "station",
+        "path": "POSITION/*.json",
+        "key": "candidates.slot_zh"
+      }
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 7,
+    "pointer": 7,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"year_stem","member":"year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"SLOTS (line 37)","entry":"year_stem"}},
+    {"slot":"year_branch","member":"year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"SLOTS (line 37)","entry":"year_branch"}},
+    {"slot":"month_stem","member":"month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"SLOTS (line 37)","entry":"month_stem"}},
+    {"slot":"month_branch","member":"month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"SLOTS (line 37)","entry":"month_branch"}},
+    {"slot":"day_branch","member":"day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"SLOTS (line 37)","entry":"day_branch"}},
+    {"slot":"hour_stem","member":"hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"SLOTS (line 37)","entry":"hour_stem"}},
+    {"slot":"hour_branch","member":"hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"SLOTS (line 37)","entry":"hour_branch"}}
+  ]
+}

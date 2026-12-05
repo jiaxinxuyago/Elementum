@@ -1,0 +1,126 @@
+{
+  "$template": "tpl_almanac · GOD · month_line",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_almanac · GOD · month_line: nothing is written yet, and all 60 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:52898454e8b9c70679ca93e06e75026dc456b829148b449ebb8f2bb2a198a41d",
+  "seal_parts": "bba47963dc78feed4a2c2cb1baca5990494b8e2aeef802eeb679cdd882c0726e9904f8cc7c251f73dd58617623042d06380c3b97b0f205567ae8ddc39d75846f99f45e10792a26c6a06f81d374d511c332b6fa9d7a3c203d6991490f8747714b6bb9fc3fa5073a4e58ee807fe0c7aa2276d7497a2b98e6ed12ec5c5a33a562337a72254b19cc2e1e2584018ba6a1400bb7f79a9a321fc4ff28993eb0b6f70c7ba582a5c0afbcde4c0aebff5cce96d1ca1770ae50788d0aa50a543be22d613618400c2707bc1df4ffaf919271d833fb9a5ef6851654bfee317b65c563678096f4d6bdb5a9e8832b1f0e63a6f813b58be260f49be10809b69cae462eafe9be477228d5cb8f04e44bb270792b013027ea2bf347acf410688b0ceec85702917e211c7f3fdb6d8c1d087f7b97fc28565241d9815f4d05c2465a84cc3ca4236510f15fc642a1ef26bda92ab0166cc9b332c75e8a187b3d15157b86456b872d3e5929f0e2f6c38058223b027ea4f523656370435a7dcd29a5da81d76aa68956170fd7aded4623c9cf3676b4d36aecbd18d661ec",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (60 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_almanac · GOD · month_line",
+    "name": "Month line for a part of life (the fuller line)",
+    "type": "text.reading",
+    "status": "planned"
+  },
+  "axis": {
+    "id": "GOD_DOMAIN_PERIOD_SIDE",
+    "display": "GOD·DOMAIN·PERIOD_SIDE",
+    "name": "God by part of life, helping or heavy",
+    "count": 60,
+    "folder": "Reading/Database/templates/by_axis/json/GOD/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 60,
+    "units": 60,
+    "written": 0,
+    "to_write": 60,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key to be written (60 new units).",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "to be written (60 new units)"
+    }
+  },
+  "slot_states": {
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 60,
+    "pointer": 0,
+    "computed": 0,
+    "to_write": 60,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"比肩.Family.helping","member":"比肩.Family.helping","state":"empty","value":""},
+    {"slot":"比肩.Family.heavy","member":"比肩.Family.heavy","state":"empty","value":""},
+    {"slot":"比肩.Social.helping","member":"比肩.Social.helping","state":"empty","value":""},
+    {"slot":"比肩.Social.heavy","member":"比肩.Social.heavy","state":"empty","value":""},
+    {"slot":"比肩.Growth.helping","member":"比肩.Growth.helping","state":"empty","value":""},
+    {"slot":"比肩.Growth.heavy","member":"比肩.Growth.heavy","state":"empty","value":""},
+    {"slot":"劫财.Career.helping","member":"劫财.Career.helping","state":"empty","value":""},
+    {"slot":"劫财.Career.heavy","member":"劫财.Career.heavy","state":"empty","value":""},
+    {"slot":"劫财.Wealth.helping","member":"劫财.Wealth.helping","state":"empty","value":""},
+    {"slot":"劫财.Wealth.heavy","member":"劫财.Wealth.heavy","state":"empty","value":""},
+    {"slot":"劫财.Social.helping","member":"劫财.Social.helping","state":"empty","value":""},
+    {"slot":"劫财.Social.heavy","member":"劫财.Social.heavy","state":"empty","value":""},
+    {"slot":"食神.Career.helping","member":"食神.Career.helping","state":"empty","value":""},
+    {"slot":"食神.Career.heavy","member":"食神.Career.heavy","state":"empty","value":""},
+    {"slot":"食神.Family.helping","member":"食神.Family.helping","state":"empty","value":""},
+    {"slot":"食神.Family.heavy","member":"食神.Family.heavy","state":"empty","value":""},
+    {"slot":"食神.Health.helping","member":"食神.Health.helping","state":"empty","value":""},
+    {"slot":"食神.Health.heavy","member":"食神.Health.heavy","state":"empty","value":""},
+    {"slot":"伤官.Career.helping","member":"伤官.Career.helping","state":"empty","value":""},
+    {"slot":"伤官.Career.heavy","member":"伤官.Career.heavy","state":"empty","value":""},
+    {"slot":"伤官.Social.helping","member":"伤官.Social.helping","state":"empty","value":""},
+    {"slot":"伤官.Social.heavy","member":"伤官.Social.heavy","state":"empty","value":""},
+    {"slot":"伤官.Mind.helping","member":"伤官.Mind.helping","state":"empty","value":""},
+    {"slot":"伤官.Mind.heavy","member":"伤官.Mind.heavy","state":"empty","value":""},
+    {"slot":"偏财.Wealth.helping","member":"偏财.Wealth.helping","state":"empty","value":""},
+    {"slot":"偏财.Wealth.heavy","member":"偏财.Wealth.heavy","state":"empty","value":""},
+    {"slot":"偏财.Family.helping","member":"偏财.Family.helping","state":"empty","value":""},
+    {"slot":"偏财.Family.heavy","member":"偏财.Family.heavy","state":"empty","value":""},
+    {"slot":"偏财.Social.helping","member":"偏财.Social.helping","state":"empty","value":""},
+    {"slot":"偏财.Social.heavy","member":"偏财.Social.heavy","state":"empty","value":""},
+    {"slot":"正财.Career.helping","member":"正财.Career.helping","state":"empty","value":""},
+    {"slot":"正财.Career.heavy","member":"正财.Career.heavy","state":"empty","value":""},
+    {"slot":"正财.Wealth.helping","member":"正财.Wealth.helping","state":"empty","value":""},
+    {"slot":"正财.Wealth.heavy","member":"正财.Wealth.heavy","state":"empty","value":""},
+    {"slot":"正财.Family.helping","member":"正财.Family.helping","state":"empty","value":""},
+    {"slot":"正财.Family.heavy","member":"正财.Family.heavy","state":"empty","value":""},
+    {"slot":"七杀.Career.helping","member":"七杀.Career.helping","state":"empty","value":""},
+    {"slot":"七杀.Career.heavy","member":"七杀.Career.heavy","state":"empty","value":""},
+    {"slot":"七杀.Health.helping","member":"七杀.Health.helping","state":"empty","value":""},
+    {"slot":"七杀.Health.heavy","member":"七杀.Health.heavy","state":"empty","value":""},
+    {"slot":"七杀.Growth.helping","member":"七杀.Growth.helping","state":"empty","value":""},
+    {"slot":"七杀.Growth.heavy","member":"七杀.Growth.heavy","state":"empty","value":""},
+    {"slot":"正官.Career.helping","member":"正官.Career.helping","state":"empty","value":""},
+    {"slot":"正官.Career.heavy","member":"正官.Career.heavy","state":"empty","value":""},
+    {"slot":"正官.Family.helping","member":"正官.Family.helping","state":"empty","value":""},
+    {"slot":"正官.Family.heavy","member":"正官.Family.heavy","state":"empty","value":""},
+    {"slot":"正官.Social.helping","member":"正官.Social.helping","state":"empty","value":""},
+    {"slot":"正官.Social.heavy","member":"正官.Social.heavy","state":"empty","value":""},
+    {"slot":"偏印.Career.helping","member":"偏印.Career.helping","state":"empty","value":""},
+    {"slot":"偏印.Career.heavy","member":"偏印.Career.heavy","state":"empty","value":""},
+    {"slot":"偏印.Mind.helping","member":"偏印.Mind.helping","state":"empty","value":""},
+    {"slot":"偏印.Mind.heavy","member":"偏印.Mind.heavy","state":"empty","value":""},
+    {"slot":"偏印.Growth.helping","member":"偏印.Growth.helping","state":"empty","value":""},
+    {"slot":"偏印.Growth.heavy","member":"偏印.Growth.heavy","state":"empty","value":""},
+    {"slot":"正印.Family.helping","member":"正印.Family.helping","state":"empty","value":""},
+    {"slot":"正印.Family.heavy","member":"正印.Family.heavy","state":"empty","value":""},
+    {"slot":"正印.Health.helping","member":"正印.Health.helping","state":"empty","value":""},
+    {"slot":"正印.Health.heavy","member":"正印.Health.heavy","state":"empty","value":""},
+    {"slot":"正印.Mind.helping","member":"正印.Mind.helping","state":"empty","value":""},
+    {"slot":"正印.Mind.heavy","member":"正印.Mind.heavy","state":"empty","value":""}
+  ]
+}

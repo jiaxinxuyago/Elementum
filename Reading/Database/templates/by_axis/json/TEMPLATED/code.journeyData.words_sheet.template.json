@@ -1,0 +1,83 @@
+{
+  "$template": "code.journeyData.words_sheet",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.journeyData.words_sheet, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:deebe6e0217d79e25a99839a647ce491bed63661633243876f3667a40e1069da",
+  "seal_parts": "113d6952dc78feed1afda921baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaeec3cfd37a1060223042d06e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f047c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497a5b4bc6ef885b670c4f4d0e128bca7391c48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b20a28adcde7d1fa6ed0c71fa5829b2ce3dd2cfa94afed62c1d8ed1e16560708a",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.journeyData.words_sheet",
+    "name": "The words on this page (the words sheet of the Reading tab)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "count": 1,
+    "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
+  },
+  "forms": {
+    "count": 8,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 8,
+    "units": 8,
+    "written": 8,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/journey/journeyData.js, buildGlossary (lines 260 to 283).",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/journeyData.js",
+      "key": "buildGlossary (lines 260 to 283)"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 8,
+    "pointer": 8,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}},
+    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}},
+    {"slot":"one · part 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}},
+    {"slot":"one · part 4","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}},
+    {"slot":"one · part 5","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}},
+    {"slot":"one · part 6","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}},
+    {"slot":"one · part 7","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}},
+    {"slot":"one · part 8","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildGlossary (lines 260 to 283)","entry":"one"}}
+  ]
+}

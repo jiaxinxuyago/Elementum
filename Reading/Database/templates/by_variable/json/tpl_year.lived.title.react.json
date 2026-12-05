@@ -73,7 +73,30 @@
     "name": "Reaction by the function of the year's god",
     "kind": "computed",
     "count": 22,
-    "members_rule": "YEAR_REACTION × FAMILY, less the cells cut"
+    "members": [
+      "yangren_qisha.officer",
+      "shishen_qisha.officer",
+      "shishen_qisha.output",
+      "sha_yin.officer",
+      "sha_yin.seal",
+      "guansha.officer",
+      "cai_guansha.officer",
+      "shangguan_guan.officer",
+      "shangguan_guan.output",
+      "guan_yin.officer",
+      "guan_yin.seal",
+      "xiao_shi.output",
+      "xiao_shi.seal",
+      "shishang_cai.output",
+      "shishang_cai.wealth",
+      "shangguan_yin.output",
+      "bijie_cai.self",
+      "bijie_cai.wealth",
+      "cai_yin.seal",
+      "cai_yin.wealth",
+      "bijie_bang.self",
+      "feeds_heavy.any"
+    ]
   },
   "station_rows": [
     {

@@ -1,0 +1,79 @@
+{
+  "$template": "code.CompatB1.TIE",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.CompatB1.TIE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:e27e572c7881f715ca2f7922a243a12e9bd6e403a61b8a587c032a367d5e290c",
+  "seal_parts": "4211d8a6dc78feed227c98e9baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0e0a54627320c50d0957973fe8248ad1e6f74646afdc785334ca4f3a226d3f4e1cb04b56d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497ab61468fc885b670c394e0cee99dfdc0bc48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b253d24ab502e86aec7e70f66eb021a1e1a45a1e9ed73749b8723485ee68453bf25e9533a2b41f727",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.CompatB1.TIE",
+    "name": "The tie between two Day Masters in words and as a sign (You feed them 生, They shape you 克, You match 比)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "PAIR_RELATION",
+    "display": "PAIR_RELATION",
+    "name": "How one element stands to the other",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/PAIR_RELATION/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 10,
+    "units": 10,
+    "written": 10,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, TIE.",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/tabs/CompatB1.jsx",
+      "key": "TIE"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 10,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"same · part 1","member":"same","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"same"}},
+    {"slot":"same · part 2","member":"same","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"same"}},
+    {"slot":"you-generate · part 1","member":"you-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-generate"}},
+    {"slot":"you-generate · part 2","member":"you-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-generate"}},
+    {"slot":"they-generate · part 1","member":"they-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-generate"}},
+    {"slot":"they-generate · part 2","member":"they-generate","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-generate"}},
+    {"slot":"you-control · part 1","member":"you-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-control"}},
+    {"slot":"you-control · part 2","member":"you-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"you-control"}},
+    {"slot":"they-control · part 1","member":"they-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-control"}},
+    {"slot":"they-control · part 2","member":"they-control","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"TIE","entry":"they-control"}}
+  ]
+}

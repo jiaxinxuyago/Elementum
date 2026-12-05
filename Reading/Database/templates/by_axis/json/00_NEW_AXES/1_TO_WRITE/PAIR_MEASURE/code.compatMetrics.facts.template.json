@@ -1,0 +1,73 @@
+{
+  "$template": "code.compatMetrics.facts",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.compatMetrics.facts, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:285676f5e6a561d3dbe81406c1965cc5aab3a2035af9c19105afd457fad399e6",
+  "seal_parts": "94bd62cddc78feed9370b043baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccaa1a030e71e55d834adc7ed6e8248ad14fc19c9f9362cee84a82ccb282a17ee0766e5d74a06f81d374d511c332b6fa9d7a3c203d6991490f13e8d1f77e2cc0c456faaeb567f9d43ee0c7aa22d3103b5be41cbe09885b670c9a5ab4e16e2215c5c48518ba3e8a1a514b0144a1b7f79a9aebbf71b128993eb0b6f70c7b5180bc98b808ed9255a2f91fd7322c09dddba5e43f3997000ae1f457",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.compatMetrics.facts",
+    "name": "The facts behind a pair measure",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "count": 7,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 7,
+    "units": 53,
+    "written": 53,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 53 sentences counted by the audit of 2026-12-03 over 1,797 pairs. Not recounted: COUNT_UNPROVEN."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].facts.",
+    "source": {
+      "kind": "code",
+      "path": "engine/compatMetrics.js",
+      "key": "compatMetrics · bars[].facts"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 7,
+    "pointer": 7,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"chemistry","member":"chemistry","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].facts","entry":"chemistry"}},
+    {"slot":"comfort","member":"comfort","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].facts","entry":"comfort"}},
+    {"slot":"trust","member":"trust","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].facts","entry":"trust"}},
+    {"slot":"growth","member":"growth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].facts","entry":"growth"}},
+    {"slot":"lasting","member":"lasting","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].facts","entry":"lasting"}},
+    {"slot":"gives","member":"gives","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].facts","entry":"gives"}},
+    {"slot":"leads","member":"leads","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].facts","entry":"leads"}}
+  ]
+}

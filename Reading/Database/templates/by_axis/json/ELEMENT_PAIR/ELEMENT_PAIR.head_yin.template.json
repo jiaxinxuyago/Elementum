@@ -1,0 +1,91 @@
+{
+  "$template": "ELEMENT_PAIR.head_yin",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable ELEMENT_PAIR.head_yin, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:005bb3cf16ebb69c72780bfc505c9f48c0ba15113b2534f36d22d0469dab9822",
+  "seal_parts": "c585a94cdc78feede8f23ce8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc2fcf3adcac03c84123042d06e8248ad17e1bb9d355c40531da183593f20c756bb729ec7da06f81d374d511c332b6fa9d7a3c203d6991490ffd0b467a65cf76847fe15eef67f9d43ee0c7aa2276d7497a546b3b3512ec5c5a69757080554f66ecc48518ba0f1501814b78b26bb7f79a9aebbf71b128993eb0b6f70c7bcc8ed047fb29dfa9bcaad7b308bc6cee58a71386224fc97e59693edf2f9003ed75a10920b6d4db8118dfffaaf07d1a56ad5238017d2e104970a6ebf23f8e4d9eaaff513a4f874fe4c116cc8848f6f98d32ff7c8ec9518e2e67a52f261399e13fa03c0031",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "ELEMENT_PAIR.head_yin",
+    "name": "Energy headline, yin Day Master",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "ELEMENT_PAIR",
+    "display": "ELEMENT·PAIR",
+    "name": "Day Master element by energy element",
+    "count": 25,
+    "folder": "Reading/Database/templates/by_axis/json/ELEMENT_PAIR/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 25,
+    "units": 25,
+    "written": 25,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/ELEMENT_PAIR/*.json, key candidates.head_yin.",
+    "source": {
+      "kind": "station",
+      "path": "ELEMENT_PAIR/*.json",
+      "key": "candidates.head_yin"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 25,
+    "pointer": 25,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"木_木 · head_yin","member":"木_木","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_木.json","key":"candidates.head_yin"}},
+    {"slot":"木_火 · head_yin","member":"木_火","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_火.json","key":"candidates.head_yin"}},
+    {"slot":"木_土 · head_yin","member":"木_土","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_土.json","key":"candidates.head_yin"}},
+    {"slot":"木_金 · head_yin","member":"木_金","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_金.json","key":"candidates.head_yin"}},
+    {"slot":"木_水 · head_yin","member":"木_水","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_水.json","key":"candidates.head_yin"}},
+    {"slot":"火_木 · head_yin","member":"火_木","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_木.json","key":"candidates.head_yin"}},
+    {"slot":"火_火 · head_yin","member":"火_火","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_火.json","key":"candidates.head_yin"}},
+    {"slot":"火_土 · head_yin","member":"火_土","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_土.json","key":"candidates.head_yin"}},
+    {"slot":"火_金 · head_yin","member":"火_金","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_金.json","key":"candidates.head_yin"}},
+    {"slot":"火_水 · head_yin","member":"火_水","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_水.json","key":"candidates.head_yin"}},
+    {"slot":"土_木 · head_yin","member":"土_木","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_木.json","key":"candidates.head_yin"}},
+    {"slot":"土_火 · head_yin","member":"土_火","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_火.json","key":"candidates.head_yin"}},
+    {"slot":"土_土 · head_yin","member":"土_土","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_土.json","key":"candidates.head_yin"}},
+    {"slot":"土_金 · head_yin","member":"土_金","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_金.json","key":"candidates.head_yin"}},
+    {"slot":"土_水 · head_yin","member":"土_水","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_水.json","key":"candidates.head_yin"}},
+    {"slot":"金_木 · head_yin","member":"金_木","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_木.json","key":"candidates.head_yin"}},
+    {"slot":"金_火 · head_yin","member":"金_火","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_火.json","key":"candidates.head_yin"}},
+    {"slot":"金_土 · head_yin","member":"金_土","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_土.json","key":"candidates.head_yin"}},
+    {"slot":"金_金 · head_yin","member":"金_金","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_金.json","key":"candidates.head_yin"}},
+    {"slot":"金_水 · head_yin","member":"金_水","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_水.json","key":"candidates.head_yin"}},
+    {"slot":"水_木 · head_yin","member":"水_木","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_木.json","key":"candidates.head_yin"}},
+    {"slot":"水_火 · head_yin","member":"水_火","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_火.json","key":"candidates.head_yin"}},
+    {"slot":"水_土 · head_yin","member":"水_土","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_土.json","key":"candidates.head_yin"}},
+    {"slot":"水_金 · head_yin","member":"水_金","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_金.json","key":"candidates.head_yin"}},
+    {"slot":"水_水 · head_yin","member":"水_水","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_水.json","key":"candidates.head_yin"}}
+  ]
+}

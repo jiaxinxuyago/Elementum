@@ -1,0 +1,80 @@
+{
+  "$template": "code.dayMetrics.labels",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.dayMetrics.labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:db82d47109eb50a0f7b674ede7ebf089b34ff3bac79e386fb94aa41ffbc8cd4c",
+  "seal_parts": "c933c002dc78feedb48e43d3baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc59603c0f777fd4bd0957973fe8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649bd2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490f6d2f58195a7b2f04c6e38d3467f9d43ee0c7aa22f3f31a71678e2e6b78e25607b19392539d2e0538c48518ba0d831b7bc75a08612284d0beb7f79a9aebbf71b15b41fe74b6f70c7baf7e83ec71df1e0c72cbf3b640ff52492541464bf3b6921d589968d662f982186aa8a3d82a3e4bd5",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.dayMetrics.labels",
+    "name": "Name of a day measure (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect) and the two ends of the thread",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DAY_MEASURE",
+    "display": "DAY_MEASURE",
+    "name": "The five day measures",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 10,
+    "units": 7,
+    "written": 7,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 7 of 10: five names and the two ends of the one thread. 4 cells hold no line by design. The map names them."
+  },
+  "content_lives_today": {
+    "words": "The engine: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends.",
+    "source": {
+      "kind": "engine",
+      "path": "engine/dayMetrics.js",
+      "key": "dayMetrics · bars[].label and ends"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 6,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 4
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"drive · part 1","member":"drive","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"drive"}},
+    {"slot":"drive · part 2","member":"drive","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"mood · part 1","member":"mood","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"mood"}},
+    {"slot":"mood · part 2","member":"mood","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"stamina · part 1","member":"stamina","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"stamina"}},
+    {"slot":"stamina · part 2","member":"stamina","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"closeness · part 1","member":"closeness","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"closeness"}},
+    {"slot":"closeness · part 2","member":"closeness","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/dayMetrics.js, dayMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"mind · part 1","member":"mind","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"mind"}},
+    {"slot":"mind · part 2","member":"mind","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/dayMetrics.js","key":"dayMetrics · bars[].label and ends","entry":"mind"}}
+  ]
+}

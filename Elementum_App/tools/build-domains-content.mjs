@@ -24,7 +24,8 @@ const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const GOD_ZH = { bijian: '比肩', jiecai: '劫财', shishen: '食神', shangguan: '伤官', piancai: '偏财', zhengcai: '正财', qisha: '七杀', zhengguan: '正官', pianyin: '偏印', zhengyin: '正印' };
 
 const seats = {};
-for (const f of fs.readdirSync(ST + 'POSITION').filter((x) => x.endsWith('.json')).sort()) {
+// a placeholder template of the data variable map (<variable>.template.json) is not a station file
+for (const f of fs.readdirSync(ST + 'POSITION').filter((x) => x.endsWith('.json') && !x.endsWith('.template.json')).sort()) {
   const c = read(ST + 'POSITION/' + f).candidates;
   if (c.domain_climb) seats[f.replace('.json', '')] = { domains: c.domain_climb };
 }
@@ -35,7 +36,7 @@ for (const [id, zh] of Object.entries(GOD_ZH)) {
   if (c?.decade_lines) decades[zh] = c.decade_lines;
 }
 const patterns = {};
-for (const f of fs.readdirSync(ST + 'TG_PATTERN').filter((x) => x.endsWith('.json')).sort()) {
+for (const f of fs.readdirSync(ST + 'TG_PATTERN').filter((x) => x.endsWith('.json') && !x.endsWith('.template.json')).sort()) {
   const c = read(ST + 'TG_PATTERN/' + f).candidates;
   if (c.domain_lines) patterns[f.replace('.json', '')] = { readings: c.domain_lines, fused_line: c.fused_line };
 }

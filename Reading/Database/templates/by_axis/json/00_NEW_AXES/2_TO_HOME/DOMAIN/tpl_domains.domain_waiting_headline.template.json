@@ -1,0 +1,75 @@
+{
+  "$template": "tpl_domains · domain_waiting_headline",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_domains · domain_waiting_headline, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:5754872e9d03919f86979f4df5db3b1003ad84503ec79bf364daa45bfa464ce4",
+  "seal_parts": "f6422a2fdc78feed07545bbabaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc974916206a01490c23042d06e8248ad1f4d1fcdb5f11cbee8bd74524d9fecc86204f5060a06f81d374d511c332b6fa9d7a3c203d6991490f3efab8615a7b2f04c6e38d3467f9d43ee0c7aa222a0b66ab76e0bff512ec5c5a1d3e22ad626f4a92c48518ba0d831b7b46b83df04b0144a1b7f79a9aebbf71b17aece477b6f70c7b6239a7af78bbaa9608f59d8600200ee9668ae868196c11fba433c698125a9e3d",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_domains · domain_waiting_headline",
+    "name": "Part of life still waiting, headline",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "count": 8,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/DOMAIN/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 8,
+    "units": 7,
+    "written": 7,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 7, not 8. Written for 7 of 8 members. Left out: Love. Seven are written."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json, key candidates.domain_waiting_headline.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_domains.json",
+      "key": "candidates.domain_waiting_headline"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 8,
+    "pointer": 7,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 1
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"domain_waiting_headline.Career","member":"Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_waiting_headline.Career"}},
+    {"slot":"domain_waiting_headline.Wealth","member":"Wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_waiting_headline.Wealth"}},
+    {"slot":"Love · no line","member":"Love","state":"unreachable","cells":1,"why":"Not written for this member. Left out: Love. Seven are written."},
+    {"slot":"domain_waiting_headline.Family","member":"Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_waiting_headline.Family"}},
+    {"slot":"domain_waiting_headline.Social","member":"Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_waiting_headline.Social"}},
+    {"slot":"domain_waiting_headline.Health","member":"Health","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_waiting_headline.Health"}},
+    {"slot":"domain_waiting_headline.Mind","member":"Mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_waiting_headline.Mind"}},
+    {"slot":"domain_waiting_headline.Growth","member":"Growth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_domains.json","key":"candidates.domain_waiting_headline.Growth"}}
+  ]
+}

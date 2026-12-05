@@ -75,88 +75,229 @@
     "name": "Two different elements, in order",
     "kind": "compound",
     "count": 20,
-    "members_rule": "ELEMENT × ELEMENT, less the cells cut"
+    "members": [
+      "wood_fire",
+      "wood_earth",
+      "wood_metal",
+      "wood_water",
+      "fire_wood",
+      "fire_earth",
+      "fire_metal",
+      "fire_water",
+      "earth_wood",
+      "earth_fire",
+      "earth_metal",
+      "earth_water",
+      "metal_wood",
+      "metal_fire",
+      "metal_earth",
+      "metal_water",
+      "water_wood",
+      "water_fire",
+      "water_earth",
+      "water_metal"
+    ]
   },
-  "station_rows": [
+  "members": [
     {
-      "key": "nature_pair.Wood.Water",
-      "text": "Water is rain and river: it soaks the roots that feed a tree."
+      "member": "wood_fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Wood.Fire",
+          "text": "Fire is heat and light: the flame that a tree's wood becomes."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Wood.Fire",
-      "text": "Fire is heat and light: the flame that a tree's wood becomes."
+      "member": "wood_earth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Wood.Earth",
+          "text": "Earth is the ground: the soil a tree's roots break open."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Wood.Earth",
-      "text": "Earth is the ground: the soil a tree's roots break open."
+      "member": "wood_metal",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Wood.Metal",
+          "text": "Metal is the blade: the pruning edge that shapes a tree."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Wood.Metal",
-      "text": "Metal is the blade: the pruning edge that shapes a tree."
+      "member": "wood_water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Wood.Water",
+          "text": "Water is rain and river: it soaks the roots that feed a tree."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Fire.Wood",
-      "text": "Wood is fuel: the kindling a fire lives on."
+      "member": "fire_wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Fire.Wood",
+          "text": "Wood is fuel: the kindling a fire lives on."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Fire.Earth",
-      "text": "Earth is the ground: the hearth where a fire leaves its warmth."
+      "member": "fire_earth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Fire.Earth",
+          "text": "Earth is the ground: the hearth where a fire leaves its warmth."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Fire.Metal",
-      "text": "Metal is ore and steel: what a fire softens and shapes."
+      "member": "fire_metal",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Fire.Metal",
+          "text": "Metal is ore and steel: what a fire softens and shapes."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Fire.Water",
-      "text": "Water is rain and river: what keeps a fire in bounds."
+      "member": "fire_water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Fire.Water",
+          "text": "Water is rain and river: what keeps a fire in bounds."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Earth.Fire",
-      "text": "Fire is heat and light: the sun that warms the ground."
+      "member": "earth_wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Earth.Wood",
+          "text": "Wood is a tree: the roots that hold a hillside in place."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Earth.Metal",
-      "text": "Metal is ore: what the ground brings up from inside it."
+      "member": "earth_fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Earth.Fire",
+          "text": "Fire is heat and light: the sun that warms the ground."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Earth.Water",
-      "text": "Water is rain and river: what the ground holds and channels."
+      "member": "earth_metal",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Earth.Metal",
+          "text": "Metal is ore: what the ground brings up from inside it."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Earth.Wood",
-      "text": "Wood is a tree: the roots that hold a hillside in place."
+      "member": "earth_water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Earth.Water",
+          "text": "Water is rain and river: what the ground holds and channels."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Metal.Earth",
-      "text": "Earth is the ground: it holds and it absorbs."
+      "member": "metal_wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Metal.Wood",
+          "text": "Wood is a tree that keeps reaching."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Metal.Wood",
-      "text": "Wood is a tree that keeps reaching."
+      "member": "metal_fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Metal.Fire",
+          "text": "Fire is heat and light: the forge that shapes metal."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Metal.Water",
-      "text": "Water is flow: the river that carries things out."
+      "member": "metal_earth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Metal.Earth",
+          "text": "Earth is the ground: it holds and it absorbs."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Metal.Fire",
-      "text": "Fire is heat and light: the forge that shapes metal."
+      "member": "metal_water",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Metal.Water",
+          "text": "Water is flow: the river that carries things out."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Water.Metal",
-      "text": "Metal is stone and ore: the rock a spring rises from."
+      "member": "water_wood",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Water.Wood",
+          "text": "Wood is a tree: what grows wherever water goes."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Water.Wood",
-      "text": "Wood is a tree: what grows wherever water goes."
+      "member": "water_fire",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Water.Fire",
+          "text": "Fire is heat and light: what water cools and puts out."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Water.Fire",
-      "text": "Fire is heat and light: what water cools and puts out."
+      "member": "water_earth",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Water.Earth",
+          "text": "Earth is the ground: the banks that give a river its course."
+        }
+      ]
     },
     {
-      "key": "nature_pair.Water.Earth",
-      "text": "Earth is the ground: the banks that give a river its course."
+      "member": "water_metal",
+      "state": "written",
+      "lines": [
+        {
+          "key": "nature_pair.Water.Metal",
+          "text": "Metal is stone and ore: the rock a spring rises from."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "$template": "ELEMENT_PAIR.mechanism_yin",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable ELEMENT_PAIR.mechanism_yin, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:f5b930f426542d2c93eb7a87ef1ed174b800adc13c4bf4090e188aac6c8da406",
+  "seal_parts": "456435f0dc78feedb9857edbbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc3580efc4d974589623042d06e8248ad17e1bb9d355c40531da183593f20c756bb729ec7df9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f8bba0952a4331aa66ae8081d67f9d43ee0c7aa22c6a9725c51d70d6b12ec5c5a697570809a89cfb7c48518ba0d831b7bc531a142c1417972b7f79a9aebbf71b117993928b6f70c7b0d4bcd418ebb3898c2cc60f0c7708cf30126648b6b308f35b2165af4df4696f846f00f9991e052d39f8753adb25ff18f38f8728771c73b9e3f7e39d75eed660ae3df3d979c12e522d62b2e5e7047d2190adfde197dcba328481143893eb4b311a9ef9133f1cde412d6c3a64e98c0d736eaff64fdf0aae5fb1fc08d55f35ce21c2dbcf5082fb9e8acba663c60112ff446e4a47ba400ab6d77ec2cc16c0a6b9d818c58b415ebaea1fc9f60e2af1eb951494d75170d1acf9b8b39beecf3031319bfd732056ca584ac29aece5e70c905c11f1b54545c4e149b85f921af7062827de0427a2f68e239323c53b3e26ad5ea000e34417fe4",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "ELEMENT_PAIR.mechanism_yin",
+    "name": "Mechanism, the yin Day Master's own wording",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "ELEMENT_PAIR",
+    "display": "ELEMENT·PAIR",
+    "name": "Day Master element by energy element",
+    "count": 25,
+    "folder": "Reading/Database/templates/by_axis/json/ELEMENT_PAIR/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 75,
+    "units": 46,
+    "written": 46,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: A sparse override of the base line and the two turns, written in 19 of 25 files where the yin Day Master reads differently (ruling 4). Units as counted: 46. Written for 19 of 25 members. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/ELEMENT_PAIR/*.json, key candidates.mechanism_yin.",
+    "source": {
+      "kind": "station",
+      "path": "ELEMENT_PAIR/*.json",
+      "key": "candidates.mechanism_yin"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 75,
+    "pointer": 46,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 29
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"木_木 · mechanism_yin.base","member":"木_木","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_木.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"木_木 · mechanism_yin.catalyst_turn","member":"木_木","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_木.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"木_木 · mechanism_yin.friction_turn","member":"木_木","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_木.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"木_火 · mechanism_yin.base","member":"木_火","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_火.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"木_火 · mechanism_yin.friction_turn","member":"木_火","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_火.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"木_火 · no line","member":"木_火","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"木_土 · mechanism_yin.base","member":"木_土","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_土.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"木_土 · mechanism_yin.friction_turn","member":"木_土","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_土.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"木_土 · no line","member":"木_土","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"木_金 · mechanism_yin.base","member":"木_金","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_金.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"木_金 · mechanism_yin.friction_turn","member":"木_金","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_金.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"木_金 · no line","member":"木_金","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"木_水 · mechanism_yin.base","member":"木_水","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_水.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"木_水 · mechanism_yin.catalyst_turn","member":"木_水","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_水.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"木_水 · mechanism_yin.friction_turn","member":"木_水","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/木_水.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"火_木 · mechanism_yin.base","member":"火_木","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_木.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"火_木 · no line","member":"火_木","state":"unreachable","cells":2,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"火_火 · mechanism_yin.catalyst_turn","member":"火_火","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_火.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"火_火 · mechanism_yin.friction_turn","member":"火_火","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/火_火.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"火_火 · no line","member":"火_火","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"火_土 · no line","member":"火_土","state":"unreachable","cells":3,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"火_金 · no line","member":"火_金","state":"unreachable","cells":3,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"火_水 · no line","member":"火_水","state":"unreachable","cells":3,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"土_木 · mechanism_yin.base","member":"土_木","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_木.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"土_木 · no line","member":"土_木","state":"unreachable","cells":2,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"土_火 · mechanism_yin.base","member":"土_火","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_火.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"土_火 · mechanism_yin.catalyst_turn","member":"土_火","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_火.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"土_火 · no line","member":"土_火","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"土_土 · mechanism_yin.base","member":"土_土","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_土.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"土_土 · mechanism_yin.friction_turn","member":"土_土","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_土.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"土_土 · no line","member":"土_土","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"土_金 · mechanism_yin.base","member":"土_金","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_金.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"土_金 · mechanism_yin.friction_turn","member":"土_金","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/土_金.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"土_金 · no line","member":"土_金","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"土_水 · no line","member":"土_水","state":"unreachable","cells":3,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"金_木 · mechanism_yin.base","member":"金_木","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_木.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"金_木 · mechanism_yin.catalyst_turn","member":"金_木","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_木.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"金_木 · mechanism_yin.friction_turn","member":"金_木","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_木.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"金_火 · mechanism_yin.base","member":"金_火","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_火.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"金_火 · mechanism_yin.catalyst_turn","member":"金_火","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_火.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"金_火 · mechanism_yin.friction_turn","member":"金_火","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_火.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"金_土 · mechanism_yin.base","member":"金_土","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_土.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"金_土 · mechanism_yin.catalyst_turn","member":"金_土","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_土.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"金_土 · mechanism_yin.friction_turn","member":"金_土","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_土.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"金_金 · mechanism_yin.base","member":"金_金","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_金.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"金_金 · mechanism_yin.catalyst_turn","member":"金_金","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_金.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"金_金 · mechanism_yin.friction_turn","member":"金_金","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_金.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"金_水 · mechanism_yin.base","member":"金_水","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_水.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"金_水 · mechanism_yin.catalyst_turn","member":"金_水","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_水.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"金_水 · mechanism_yin.friction_turn","member":"金_水","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/金_水.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"水_木 · no line","member":"水_木","state":"unreachable","cells":3,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"水_火 · no line","member":"水_火","state":"unreachable","cells":3,"why":"Not written for this member. A sparse override (ruling 4): written in 19 of the 25 pair files, where the yin Day Master reads differently."},
+    {"slot":"水_土 · mechanism_yin.base","member":"水_土","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_土.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"水_土 · mechanism_yin.catalyst_turn","member":"水_土","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_土.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"水_土 · mechanism_yin.friction_turn","member":"水_土","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_土.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"水_金 · mechanism_yin.base","member":"水_金","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_金.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"水_金 · mechanism_yin.catalyst_turn","member":"水_金","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_金.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"水_金 · mechanism_yin.friction_turn","member":"水_金","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_金.json","key":"candidates.mechanism_yin.friction_turn"}},
+    {"slot":"水_水 · mechanism_yin.base","member":"水_水","form":"base","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_水.json","key":"candidates.mechanism_yin.base"}},
+    {"slot":"水_水 · mechanism_yin.catalyst_turn","member":"水_水","form":"catalyst.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_水.json","key":"candidates.mechanism_yin.catalyst_turn"}},
+    {"slot":"水_水 · mechanism_yin.friction_turn","member":"水_水","form":"friction.turn","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/ELEMENT_PAIR/水_水.json","key":"candidates.mechanism_yin.friction_turn"}}
+  ]
+}

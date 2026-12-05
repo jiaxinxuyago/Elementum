@@ -106,7 +106,8 @@ const WHEN_OPEN = /^(When|Whenever|If|Once)\b/;
 const runs = (t) => { const ws = t.toLowerCase().match(/[a-z’']+/g) || []; const r = new Set(); for (let i = 0; i + 5 <= ws.length; i++) r.add(ws.slice(i, i + 5).join(' ')); return r; };
 
 const fails = []; let n = 0;
-for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json')).sort()) {
+// a placeholder template of the data variable map (<variable>.template.json) is not a seat file
+for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json') && !x.endsWith('.template.json')).sort()) {
   const seat = f.slice(0, -5); const c = JSON.parse(fs.readFileSync(ST + f, 'utf8')).candidates;
   const fields = [];
   for (const k of ['teaser', 'reading', 'relations', 'turn_catalyst', 'turn_friction', 'shadow_line', 'health_line']) if (typeof c[k] === 'string') fields.push([k, k]);

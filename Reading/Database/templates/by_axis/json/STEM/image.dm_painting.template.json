@@ -1,0 +1,100 @@
+{
+  "$template": "image.dm_painting",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable image.dm_painting, with nothing to write: every picture is painted. It gives the variable one file in the folder of its axis, and each slot says where the picture comes from.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:a79bd4cccbc30907ea013a462452d618a7f04a1ceb3263f308b6c9f345c33294",
+  "seal_parts": "ebad7f5ddc78feed45b2500bbaca5990494b8e2aeef802ee1c756de382c0726e2f38ce1cd309fd0e85f4cf90adfac501e8248ad1ab20731680524da61b5df785112f7521a7dd4851f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f3db0880b31a942bb6bb0b4ab67f9d43ee0c7aa2276d7497a93749fe42f640a1888d9345da377e20bc48518ba0540d56a3331ff58b7f79a9aebbf71b128993eb0b6f70c7b9c92ef1a034f960d54d0f9ae8f78b27ac1d84a7516103d3a9e09df4357ea7eade0807517b7496c0b88c62b4ae49680267399a447142326acedd5d4943b94573dc9ca17e4a0e130b142c4bdf5c4074264c9f5bfc864e33c53ce324ae79c805507abbcab7cc906e4c56c06564f2c526cc09956c09f489163fe",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Nothing to write.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "No code reads this file. The value comes from the place each slot names."
+  },
+  "variable": {
+    "id": "image.dm_painting",
+    "name": "Day Master painting (three a Day Master)",
+    "type": "image",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STEM",
+    "display": "STEM",
+    "name": "The ten Day Masters",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/STEM/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 30,
+    "units": 30,
+    "written": 30,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Picture files: Elementum_App/public/concept-arts/stems/dm/{py}-d{1,2,3}.png (dmArt(stem, n) · journey/inkArt.jsx).",
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/stems/dm/{py}-d{1,2,3}.png",
+      "key": "dmArt(stem, n) · journey/inkArt.jsx"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 30,
+    "pointer": 30,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"甲 · part 1","member":"甲","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/jia-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"甲 · part 2","member":"甲","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/jia-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"甲 · part 3","member":"甲","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/jia-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"乙 · part 1","member":"乙","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/yi-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"乙 · part 2","member":"乙","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/yi-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"乙 · part 3","member":"乙","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/yi-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"丙 · part 1","member":"丙","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/bing-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"丙 · part 2","member":"丙","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/bing-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"丙 · part 3","member":"丙","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/bing-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"丁 · part 1","member":"丁","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ding-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"丁 · part 2","member":"丁","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ding-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"丁 · part 3","member":"丁","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ding-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"戊 · part 1","member":"戊","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/wu-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"戊 · part 2","member":"戊","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/wu-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"戊 · part 3","member":"戊","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/wu-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"己 · part 1","member":"己","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ji-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"己 · part 2","member":"己","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ji-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"己 · part 3","member":"己","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ji-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"庚 · part 1","member":"庚","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/geng-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"庚 · part 2","member":"庚","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/geng-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"庚 · part 3","member":"庚","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/geng-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"辛 · part 1","member":"辛","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/xin-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"辛 · part 2","member":"辛","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/xin-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"辛 · part 3","member":"辛","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/xin-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"壬 · part 1","member":"壬","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ren-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"壬 · part 2","member":"壬","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ren-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"壬 · part 3","member":"壬","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/ren-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"癸 · part 1","member":"癸","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/gui-d1.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"癸 · part 2","member":"癸","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/gui-d2.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}},
+    {"slot":"癸 · part 3","member":"癸","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/stems/dm/gui-d3.png","key":"dmArt(stem, n) · journey/inkArt.jsx"}}
+  ]
+}

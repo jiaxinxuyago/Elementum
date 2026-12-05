@@ -162,12 +162,259 @@
     "name": "Day Master by energy element",
     "kind": "compound",
     "count": 50,
-    "members_rule": "50 members: STEM × ELEMENT",
-    "members_sample": [
+    "members": [
       "jia_wood",
       "jia_fire",
       "jia_earth",
+      "jia_metal",
+      "jia_water",
+      "yi_wood",
+      "yi_fire",
+      "yi_earth",
+      "yi_metal",
+      "yi_water",
+      "bing_wood",
+      "bing_fire",
+      "bing_earth",
+      "bing_metal",
+      "bing_water",
+      "ding_wood",
+      "ding_fire",
+      "ding_earth",
+      "ding_metal",
+      "ding_water",
+      "wu_wood",
+      "wu_fire",
+      "wu_earth",
+      "wu_metal",
+      "wu_water",
+      "ji_wood",
+      "ji_fire",
+      "ji_earth",
+      "ji_metal",
+      "ji_water",
+      "geng_wood",
+      "geng_fire",
+      "geng_earth",
+      "geng_metal",
+      "geng_water",
+      "xin_wood",
+      "xin_fire",
+      "xin_earth",
+      "xin_metal",
+      "xin_water",
+      "ren_wood",
+      "ren_fire",
+      "ren_earth",
+      "ren_metal",
+      "ren_water",
+      "gui_wood",
+      "gui_fire",
+      "gui_earth",
+      "gui_metal",
       "gui_water"
     ]
-  }
+  },
+  "members": [
+    {
+      "member": "jia_wood",
+      "state": "painted"
+    },
+    {
+      "member": "jia_fire",
+      "state": "painted"
+    },
+    {
+      "member": "jia_earth",
+      "state": "painted"
+    },
+    {
+      "member": "jia_metal",
+      "state": "painted"
+    },
+    {
+      "member": "jia_water",
+      "state": "painted"
+    },
+    {
+      "member": "yi_wood",
+      "state": "painted"
+    },
+    {
+      "member": "yi_fire",
+      "state": "painted"
+    },
+    {
+      "member": "yi_earth",
+      "state": "painted"
+    },
+    {
+      "member": "yi_metal",
+      "state": "painted"
+    },
+    {
+      "member": "yi_water",
+      "state": "painted"
+    },
+    {
+      "member": "bing_wood",
+      "state": "painted"
+    },
+    {
+      "member": "bing_fire",
+      "state": "painted"
+    },
+    {
+      "member": "bing_earth",
+      "state": "painted"
+    },
+    {
+      "member": "bing_metal",
+      "state": "painted"
+    },
+    {
+      "member": "bing_water",
+      "state": "painted"
+    },
+    {
+      "member": "ding_wood",
+      "state": "painted"
+    },
+    {
+      "member": "ding_fire",
+      "state": "painted"
+    },
+    {
+      "member": "ding_earth",
+      "state": "painted"
+    },
+    {
+      "member": "ding_metal",
+      "state": "painted"
+    },
+    {
+      "member": "ding_water",
+      "state": "painted"
+    },
+    {
+      "member": "wu_wood",
+      "state": "painted"
+    },
+    {
+      "member": "wu_fire",
+      "state": "painted"
+    },
+    {
+      "member": "wu_earth",
+      "state": "painted"
+    },
+    {
+      "member": "wu_metal",
+      "state": "painted"
+    },
+    {
+      "member": "wu_water",
+      "state": "painted"
+    },
+    {
+      "member": "ji_wood",
+      "state": "painted"
+    },
+    {
+      "member": "ji_fire",
+      "state": "painted"
+    },
+    {
+      "member": "ji_earth",
+      "state": "painted"
+    },
+    {
+      "member": "ji_metal",
+      "state": "painted"
+    },
+    {
+      "member": "ji_water",
+      "state": "painted"
+    },
+    {
+      "member": "geng_wood",
+      "state": "painted"
+    },
+    {
+      "member": "geng_fire",
+      "state": "painted"
+    },
+    {
+      "member": "geng_earth",
+      "state": "painted"
+    },
+    {
+      "member": "geng_metal",
+      "state": "painted"
+    },
+    {
+      "member": "geng_water",
+      "state": "painted"
+    },
+    {
+      "member": "xin_wood",
+      "state": "painted"
+    },
+    {
+      "member": "xin_fire",
+      "state": "painted"
+    },
+    {
+      "member": "xin_earth",
+      "state": "painted"
+    },
+    {
+      "member": "xin_metal",
+      "state": "painted"
+    },
+    {
+      "member": "xin_water",
+      "state": "painted"
+    },
+    {
+      "member": "ren_wood",
+      "state": "painted"
+    },
+    {
+      "member": "ren_fire",
+      "state": "painted"
+    },
+    {
+      "member": "ren_earth",
+      "state": "painted"
+    },
+    {
+      "member": "ren_metal",
+      "state": "painted"
+    },
+    {
+      "member": "ren_water",
+      "state": "painted"
+    },
+    {
+      "member": "gui_wood",
+      "state": "painted"
+    },
+    {
+      "member": "gui_fire",
+      "state": "painted"
+    },
+    {
+      "member": "gui_earth",
+      "state": "painted"
+    },
+    {
+      "member": "gui_metal",
+      "state": "painted"
+    },
+    {
+      "member": "gui_water",
+      "state": "painted"
+    }
+  ]
 }

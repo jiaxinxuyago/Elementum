@@ -6,12 +6,12 @@
     "station_text": "An output that repeats text read from the station is written by a normal run, skipped by --check and not counted in writers below.",
     "quoted_reasons": "The reasons of the obsolete rows are quoted from the station as written. They are data and are not held to the prose rules."
   },
-  "hash": "08bf2cf3243eb80f109799cca6084d72140f1a88b4b62aa27dda4e43d4b7e546",
+  "hash": "f33d932902e38c39623025e8a3582dbdf1330803e75fafa95564874dd206ba0a",
   "source": {
-    "axes.json": "f7e333e5a9f4b3ee092dfc59aded34ad8c84c9a286f28868b43e10ad9ef75a67",
-    "variables.json": "02d3920083f4503558b9a30386c7b4ad0ab2942a8667fd87b74733a5c831ed41",
+    "axes.json": "abe24dcc934d161aaa5da67bf1362e03b4418711168fab5217c6548d3407b6b7",
+    "variables.json": "bf8c15d31cd289171d2718201ef320214e5f2c6ec3850bbfd41eabe380bb656b",
     "pages.json": "acb2798fef3af7ec594f839bbf20027f0ffeb8f29fcac27d5ec3509038bb0e3f",
-    "obsolete.json": "f9d7894cfc9ea3ae8130e971aa9a7c365a48ef50559bc0dea5649f7a5af24423"
+    "obsolete.json": "1e27712bac98e53057a7cb96cbc9ec436a723f64da2b38b0338b07fcc4ec84e6"
   },
   "totals": {
     "axes": 133,
@@ -20,10 +20,10 @@
     "pages": 135,
     "fields": 1045,
     "bindings": 1609,
-    "obsolete": 265
+    "obsolete": 272
   },
   "binary": {
-    "Reading/Database/REA_03_generation_schema.xlsx": "85de1a55499f2ae97119f10be2a5ed5c6ba5805d5e0de9eab4fa434629c1a7a9"
+    "Reading/Database/REA_03_generation_schema.xlsx": "f9382b2bf70543c3781b8967d652a5587f9e086b241b83372982646b467e3482"
   },
   "writers": {
     "docs": [
@@ -38,10 +38,10 @@
       "Elementum_App/src/components/dev/dataVarMap.generated.json"
     ],
     "station": {
-      "files": 547,
+      "files": 908,
       "folders": {
-        "Reading/Database/templates/by_axis/json": 111,
-        "Reading/Database/templates/by_axis/md": 111,
+        "Reading/Database/templates/by_axis/json": 471,
+        "Reading/Database/templates/by_axis/md": 112,
         "Reading/Database/templates/by_variable": 1,
         "Reading/Database/templates/by_variable/json": 162,
         "Reading/Database/templates/by_variable/md": 162

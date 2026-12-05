@@ -1,0 +1,78 @@
+{
+  "$template": "tpl_depth · STRUCTURE · reading",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_depth · STRUCTURE · reading, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:6e08e0d9d1a8dea1b1128eff4342f1d3205cda3d315ec73da768195e0543f1e7",
+  "seal_parts": "d549da00dc78feed61124dcebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc28f274ca79a053fd23042d06e8248ad13a3dd3b66e7adf9a845b01f7867716d7f056c98da06f81d374d511c332b6fa9d7a3c203d6991490f44dec185bcaf70373a3bbbd667f9d43ee0c7aa2276d7497a3756e97312ec5c5a2a8055e0a4507d19c48518baf42e529b0900ff45b7f79a9aebbf71b128993eb04070926d29327b5629351e2ff25aad096041809ade6ec4701d8876557560069de84cf55e2726bfbcb0e9bb46e9725814dfb02dce",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_depth · STRUCTURE · reading",
+    "name": "Structure reading (格局)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STRUCTURE",
+    "display": "STRUCTURE",
+    "name": "The eleven structures",
+    "count": 11,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/STRUCTURE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 11,
+    "units": 11,
+    "written": 11,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.units[\"STRUCTURE jianlu_ge · reading\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"STRUCTURE jianlu_ge · reading\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 11,
+    "pointer": 11,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by station key",
+  "slot_note": "The lines of this variable do not sort onto the 11 members of STRUCTURE by their keys, so each is listed by its station key.",
+  "slots": [
+    {"slot":"STRUCTURE jianlu_ge · reading","member":null,"form":"jianlu_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE jianlu_ge · reading\"]"}},
+    {"slot":"STRUCTURE piancai_ge · reading","member":null,"form":"piancai_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE piancai_ge · reading\"]"}},
+    {"slot":"STRUCTURE pianyin_ge · reading","member":null,"form":"pianyin_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE pianyin_ge · reading\"]"}},
+    {"slot":"STRUCTURE qisha_ge · reading","member":null,"form":"qisha_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE qisha_ge · reading\"]"}},
+    {"slot":"STRUCTURE shangguan_ge · reading","member":null,"form":"shangguan_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE shangguan_ge · reading\"]"}},
+    {"slot":"STRUCTURE shishen_ge · reading","member":null,"form":"shishen_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE shishen_ge · reading\"]"}},
+    {"slot":"STRUCTURE yuejie_ge · reading","member":null,"form":"yuejie_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE yuejie_ge · reading\"]"}},
+    {"slot":"STRUCTURE yueren_ge · reading","member":null,"form":"yueren_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE yueren_ge · reading\"]"}},
+    {"slot":"STRUCTURE zhengcai_ge · reading","member":null,"form":"zhengcai_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengcai_ge · reading\"]"}},
+    {"slot":"STRUCTURE zhengguan_ge · reading","member":null,"form":"zhengguan_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengguan_ge · reading\"]"}},
+    {"slot":"STRUCTURE zhengyin_ge · reading","member":null,"form":"zhengyin_ge","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"STRUCTURE zhengyin_ge · reading\"]"}}
+  ]
+}

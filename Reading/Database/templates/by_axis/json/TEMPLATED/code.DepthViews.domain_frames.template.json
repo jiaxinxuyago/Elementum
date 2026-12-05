@@ -1,0 +1,85 @@
+{
+  "$template": "code.DepthViews.domain_frames",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.DepthViews.domain_frames, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:6fae0b2d748d696f88afd2fe12f02330f693b9e40bdf7771670ec68f4b6a9cb2",
+  "seal_parts": "d8ac6624dc78feedc21ed0c8baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc20b24937807d3564adc7ed6e8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0cc099b859e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb690060c76fc1a77a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497a291769ce885b670c089cbc574bd682ecc48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7b020b52c4d65920ca3c30783807189bfb47800520e6aa36d28e824914141b92f79c650554",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.DepthViews.domain_frames",
+    "name": "Lines of a domain page that carry the domain's name (eyebrow, door, lock lines, empty tab lines)",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "count": 1,
+    "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
+  },
+  "forms": {
+    "count": 9,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8",
+      "part 9"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 9,
+    "units": 9,
+    "written": 9,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/journey/DepthViews.jsx, DomainPaper.",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/DepthViews.jsx",
+      "key": "DomainPaper"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 9,
+    "pointer": 9,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"one · part 1","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 2","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 3","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 4","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 5","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 6","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 7","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 8","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}},
+    {"slot":"one · part 9","member":"one","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/journey/DepthViews.jsx","key":"DomainPaper","entry":"one"}}
+  ]
+}

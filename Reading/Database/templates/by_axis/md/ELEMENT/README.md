@@ -16,6 +16,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | 五行: wood, fire, earth, metal, water. Every stem and branch belongs to one of them, so five is the whole class. |
 | Proof of the count | src/contract/archetypeSchema.js · ELEMENTS:52. the map order is the generating cycle: wood, fire, earth, metal, water (ruling D). engine/almanac/index.js ELEMENTS holds the same. engine/dominanceWheel.js EL_ORDER is the wheel’s drawing order, a layout fact |
 | Station folder | `by_axis/json/ELEMENT/` |
+| Folder of its templates | `by_axis/json/ELEMENT/` |
 | Status | live |
 | Flags | none |
 | Part of | `ELEMENT_GOD`, `ELEMENT_PAIR`, `ELEMENT_PAIR`, `ELEMENT_PAIR_OTHER`, `ELEMENT_PAIR_OTHER`, `ELEMENT_GOD_DIRECTION`, `STEM_ELEMENT`, `ELEMENT_POLARITY`, `ELEMENT_PAIR_UNORDERED`, `ELEMENT_PAIR_UNORDERED`, `COMPAT_ART`, `COMPAT_ART`, `SELF_REPORT_CHAPTER_ELEMENT`, `SELF_REPORT_DOMAIN_ELEMENT` |
@@ -93,3 +94,24 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `code.surfaceContent.ENERGY_TILE` | variable | written_no_page | 5 | src/content/reading/surfaceContent.js | Written, and no page of the new design draws it (ruling 11). hook is station text. journeyData.js:407 puts pol on the model row as tag and only the dev bar prints it. art is a picture path The pol field holds the same words as the station field ELEMENT.energy_tile_tag (N4). |   |
 | `code.surfaceContent.RIBBON_INTRO` | variable | written_no_page | 5 | src/content/reading/surfaceContent.js | Written, and no page of the new design draws it (ruling 11). no importer: exported by content/reading/index.js and named by no other file |   |
 | `image.library_tile` | image | image_unused | 74 | /concept-arts/library/{t_el_n_w\|p\|s, g_hero_n}.png · styles/backgrounds.js LIBRARY_DIR | No page of the new design picks a library tile by the element. Four of the 74 files are drawn as fixed pictures (g_hero_3, g_hero_8, g_hero_10 and t_water_6_w, on the next reading buttons and the reading catalogue), and each page lists them under fixed.images. The other 70 files are drawn by the older screens only. |   |
+
+## Placeholder templates in this folder (14)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`tpl_ladder.element_heading.template.json`](tpl_ladder.element_heading.template.json) | [`tpl_ladder · element_heading`](../../../by_variable/md/tpl_ladder.element_heading.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`metric.element_share.percent.template.json`](metric.element_share.percent.template.json) | [`metric.element_share.percent`](../../../by_variable/md/metric.element_share.percent.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |
+| [`metric.volume.band.template.json`](metric.volume.band.template.json) | [`metric.volume.band`](../../../by_variable/md/metric.volume.band.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |
+| [`metric.role.pole.template.json`](metric.role.pole.template.json) | [`metric.role.pole`](../../../by_variable/md/metric.role.pole.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |
+| [`icon.el.template.json`](icon.el.template.json) | [`icon.el`](../../../by_variable/md/icon.el.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`icon.inline-el.template.json`](icon.inline-el.template.json) | [`icon.inline-el`](../../../by_variable/md/icon.inline-el.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`image.year_element.template.json`](image.year_element.template.json) | [`image.year_element`](../../../by_variable/md/image.year_element.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`image.dot_sign.template.json`](image.dot_sign.template.json) | [`image.dot_sign`](../../../by_variable/md/image.dot_sign.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`code.journeyData.EL_HZ.template.json`](code.journeyData.EL_HZ.template.json) | [`code.journeyData.EL_HZ`](../../../by_variable/md/code.journeyData.EL_HZ.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`metric.relation.family.template.json`](metric.relation.family.template.json) | [`metric.relation.family`](../../../by_variable/md/metric.relation.family.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |
+| [`code.archetypeSchema.ELEMENTS.template.json`](code.archetypeSchema.ELEMENTS.template.json) | [`code.archetypeSchema.ELEMENTS`](../../../by_variable/md/code.archetypeSchema.ELEMENTS.md) | `ELEMENT` | 5 | 5 | 0 | 0 | 0 |
+| [`code.dailyGuidance.ELEMENT_HOURS.template.json`](code.dailyGuidance.ELEMENT_HOURS.template.json) | [`code.dailyGuidance.ELEMENT_HOURS`](../../../by_variable/md/code.dailyGuidance.ELEMENT_HOURS.md) | `ELEMENT` | 30 | 30 | 0 | 0 | 0 |
+| [`metric.period_mix.adds.template.json`](metric.period_mix.adds.template.json) | [`metric.period_mix.adds`](../../../by_variable/md/metric.period_mix.adds.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |
+| [`derived.element_colour.template.json`](derived.element_colour.template.json) | [`derived.element_colour`](../../../by_variable/md/derived.element_colour.md) | `ELEMENT` | 5 | 0 | 5 | 0 | 0 |

@@ -33,7 +33,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of FAMILY·DOMAIN·DIRECTION × 80
 
-One row a member. The map holds the rule of this class (80 members: FAMILY × DOMAIN × DIRECTION). The members are listed here by the product of its parts. The text is read from the station file `TEMPLATED/tpl_chapters.json`, which stays the place to edit it.
+One row a member. The text is read from the station file `TEMPLATED/tpl_chapters.json`, which stays the place to edit it.
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|

@@ -1,0 +1,71 @@
+{
+  "$template": "tpl_ladder · element_heading",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_ladder · element_heading, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:c87288ea03d0666ca959646099018970285241b17154f4c3b81fdce204e5fa4c",
+  "seal_parts": "d4e0f4eddc78feed2820c9b1baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce1567d1a4dab1b970957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c3a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a596b77f312ec5c5ae4a709bfea246151c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b68490f90e2cc5639c0e99d6bfaa6a43fdc70e886",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_ladder · element_heading",
+    "name": "Element heading",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/ELEMENT/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 5,
+    "units": 5,
+    "written": 5,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json, key candidates.element_heading.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.element_heading"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 5,
+    "pointer": 5,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"element_heading.Wood","member":"wood","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.element_heading.Wood"}},
+    {"slot":"element_heading.Fire","member":"fire","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.element_heading.Fire"}},
+    {"slot":"element_heading.Earth","member":"earth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.element_heading.Earth"}},
+    {"slot":"element_heading.Metal","member":"metal","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.element_heading.Metal"}},
+    {"slot":"element_heading.Water","member":"water","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.element_heading.Water"}}
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "$template": "code.compatMetrics.labels",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.compatMetrics.labels, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:54a8ce868eeb6e3069d04ea99e3b96c9fa31967ec9de6d2ff6edeb0ae25e2d0c",
+  "seal_parts": "3750431edc78feed606f036ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce13713e554e7fef30957973fe8248ad14fc19c9f9362cee84a82ccb282a17ee0766e5d74d2ca98509e8961ced5a3cbd74232d87d7a3c203d6991490fe273e288f7e669bfaef569a267f9d43ee0c7aa22cce43ae15bafa3db78e256079a5ab4e1c6828c11c48518ba0d831b7b34ddd552740105ecb7f79a9aebbf71b11d68d11fb6f70c7b62882c8fff29b17025e8bafaa313972e9ce9baac6ef4bc06128992438e9c275267fb099d9327318453e6ff2811e20f79a7c5c8d794b68384",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.compatMetrics.labels",
+    "name": "Name of a pair measure (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) and the two ends of a thread",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "PAIR_MEASURE",
+    "display": "PAIR_MEASURE",
+    "name": "The seven pair measures",
+    "count": 7,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/PAIR_MEASURE/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 14,
+    "units": 9,
+    "written": 9,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 9 of 14: seven names and the two ends of a thread. 5 cells hold no line by design. The map names them."
+  },
+  "content_lives_today": {
+    "words": "The engine: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends.",
+    "source": {
+      "kind": "engine",
+      "path": "engine/compatMetrics.js",
+      "key": "compatMetrics · bars[].label and ends"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 14,
+    "pointer": 9,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 5
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"chemistry · part 1","member":"chemistry","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"chemistry"}},
+    {"slot":"chemistry · part 2","member":"chemistry","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"comfort · part 1","member":"comfort","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"comfort"}},
+    {"slot":"comfort · part 2","member":"comfort","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"trust · part 1","member":"trust","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"trust"}},
+    {"slot":"trust · part 2","member":"trust","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"growth · part 1","member":"growth","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"growth"}},
+    {"slot":"growth · part 2","member":"growth","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"lasting · part 1","member":"lasting","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"lasting"}},
+    {"slot":"lasting · part 2","member":"lasting","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/compatMetrics.js, compatMetrics · bars[].label and ends holds no line for this cell."},
+    {"slot":"gives · part 1","member":"gives","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"gives"}},
+    {"slot":"gives · part 2","member":"gives","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"gives"}},
+    {"slot":"leads · part 1","member":"leads","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"leads"}},
+    {"slot":"leads · part 2","member":"leads","state":"pointer","at":{"kind":"engine","file":"Elementum_App/src/engine/compatMetrics.js","key":"compatMetrics · bars[].label and ends","entry":"leads"}}
+  ]
+}

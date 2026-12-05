@@ -1,0 +1,81 @@
+{
+  "$template": "code.yearReactions.REACTION_ID",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.yearReactions.REACTION_ID, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:563daae6c1d362bf7333726813b1b9c90e4f32c22a22b5d8745db082f4b59a0d",
+  "seal_parts": "f3008692dc78feed99a2a695baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccfbf5c4a161f4a44d0957973fe8248ad1358a51117faaa4dbd66984447506bb4fa820bfc0a06f81d374d511c332b6fa9d7a3c203d6991490fe273e288434449b562f2096767f9d43ee0c7aa224cb49b8eab2a5eb0885b670cec20f4eb6cee3c90c48518ba0d831b7b34ddd55264610f7cb7f79a9aebbf71b17aece477b6f70c7b71826f13cd316d50afd49b42a1dbfbecbef74a201f60890059430026c12b94c2e1fbb81353b45091b3c4cd2f7b0c2ac1a1b8b98e9cb1f63a",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.yearReactions.REACTION_ID",
+    "name": "Classical name of a year reaction, printed small beside its heading (食神制杀)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "YEAR_REACTION",
+    "display": "YEAR_REACTION",
+    "name": "The reactions of a year",
+    "count": 14,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/YEAR_REACTION/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 14,
+    "units": 13,
+    "written": 13,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 13, not 14: the year that feeds an energy already too strong (feeds_heavy) has no classical name and prints no mark. Seven of the names are also names of the nine pairings (TG_PATTERN.name_zh), which is why the census matched that key. Written for 13 of 14 members. Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name. 1 cell holds no line by design. The map names it."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/engine/almanac/yearReactions.js, REACTION_ID keys, TABLE names.",
+    "source": {
+      "kind": "code",
+      "path": "engine/almanac/yearReactions.js",
+      "key": "REACTION_ID keys, TABLE names"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 14,
+    "pointer": 13,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 1
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"yangren_qisha","member":"yangren_qisha","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"yangren_qisha"}},
+    {"slot":"shishen_qisha","member":"shishen_qisha","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"shishen_qisha"}},
+    {"slot":"sha_yin","member":"sha_yin","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"sha_yin"}},
+    {"slot":"guansha","member":"guansha","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"guansha"}},
+    {"slot":"cai_guansha","member":"cai_guansha","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"cai_guansha"}},
+    {"slot":"shangguan_guan","member":"shangguan_guan","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"shangguan_guan"}},
+    {"slot":"guan_yin","member":"guan_yin","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"guan_yin"}},
+    {"slot":"xiao_shi","member":"xiao_shi","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"xiao_shi"}},
+    {"slot":"shishang_cai","member":"shishang_cai","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"shishang_cai"}},
+    {"slot":"shangguan_yin","member":"shangguan_yin","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"shangguan_yin"}},
+    {"slot":"bijie_cai","member":"bijie_cai","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"bijie_cai"}},
+    {"slot":"cai_yin","member":"cai_yin","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"cai_yin"}},
+    {"slot":"bijie_bang","member":"bijie_bang","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/engine/almanac/yearReactions.js","key":"REACTION_ID keys, TABLE names","entry":"bijie_bang"}},
+    {"slot":"feeds_heavy","member":"feeds_heavy","state":"unreachable","cells":1,"why":"No line by design: Elementum_App/src/engine/almanac/yearReactions.js, REACTION_ID keys, TABLE names holds no line for this cell. Left out: feeds_heavy, the year that feeds an energy already too strong. It has no classical name."}
+  ]
+}

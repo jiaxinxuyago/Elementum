@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.reading |
 | Axis and count | POLE × 3, each year sign |
 | Axis | `POLE`: Grow, release, keep (primitive) |
-| Each year sign | Written again for each sign of `JIAZI` × 60. Signs written: 丙午, 丁未 (2). By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37). |
+| Each year sign | Written again for each sign of `JIAZI` × 60. Signs written: 丙午, 丁未 (2). By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37). The next sign due is 戊申: 3 to write, each with an empty slot in the placeholder template. |
 | Forms | 1 |
 | Alternates | 1 |
 | Units | 3 for one year sign |

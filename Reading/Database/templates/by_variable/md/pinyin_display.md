@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Station key | In the map as | Why |
 |---|---|---|
-| `STEM.pinyin_display` | obsolete: written_no_page (NO_DOOR). Row `STEM.pinyin_display` of `datamap/obsolete.json` | Written, and no page of the new design draws it (ruling 11). settled from the code: its one reader, share/ShareIdentityCard.jsx:37, sits under ShareCardOverlay, which nothing imports |
+| `STEM.pinyin_display` | obsolete: written_no_page (NO_DOOR). Row `STEM.pinyin_display` of `datamap/obsolete.json` | Written, and no page of the new design draws it (ruling 11). Settled from the code: no file reads it. Its one reader, share/ShareIdentityCard.jsx, was removed on 2026-12-04 with ShareCardOverlay.jsx and share.css, which nothing imported (commit 06f6eaf) |
 
 <!-- GENERATED:datamap:variable END -->
 

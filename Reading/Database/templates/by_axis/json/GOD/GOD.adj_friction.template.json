@@ -1,0 +1,100 @@
+{
+  "$template": "GOD.adj_friction",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable GOD.adj_friction, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:5880ff918f6b1a42658fdab9d138af46764e8d4ab9a3825cfe8e7fe253826f30",
+  "seal_parts": "ed0544f5dc78feede0d7ab2bbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc12642ca5f7d23e4e0957973f625ee3a4c16095c3d9687209fdd04674112f7521792a26c6f9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f3db0880b31a942bb6bb0b4ab67f9d43ee0c7aa2276d7497aa11e7ab812ec5c5a96906e2c452485dfc48518ba0540d56a3331ff58b7f79a9aebbf71b128993eb0b6f70c7b37da9fa919b1122f84b9f1fa500dee7538e653df20b8640c688229ec80dca5129aecf31c8f3a14aafb9dd5dd5b1f97cc5f448bdc761df369ab29effb62d0f7a20e2ecfc4a40e55323553a7de4afc444fbf0fcf4c859a1b6c1a88b53a8adf579623f49e1af9f4b8e54f79c245e10d935d0e516edf97e64059",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "GOD.adj_friction",
+    "name": "Three trait words of a god, to release (fallback)",
+    "type": "text.vocab",
+    "status": "dormant"
+  },
+  "axis": {
+    "id": "GOD",
+    "display": "GOD",
+    "name": "The ten gods",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/GOD/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 30,
+    "units": 30,
+    "written": 30,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/GOD/*.json, key candidates.adj_friction.",
+    "source": {
+      "kind": "station",
+      "path": "GOD/*.json",
+      "key": "candidates.adj_friction"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 30,
+    "pointer": 30,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"bijian · adj_friction[0]","member":"比肩","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/bijian.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"bijian · adj_friction[1]","member":"比肩","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/bijian.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"bijian · adj_friction[2]","member":"比肩","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/bijian.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"jiecai · adj_friction[0]","member":"劫财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/jiecai.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"jiecai · adj_friction[1]","member":"劫财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/jiecai.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"jiecai · adj_friction[2]","member":"劫财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/jiecai.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"shishen · adj_friction[0]","member":"食神","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shishen.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"shishen · adj_friction[1]","member":"食神","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shishen.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"shishen · adj_friction[2]","member":"食神","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shishen.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"shangguan · adj_friction[0]","member":"伤官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shangguan.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"shangguan · adj_friction[1]","member":"伤官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shangguan.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"shangguan · adj_friction[2]","member":"伤官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shangguan.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"piancai · adj_friction[0]","member":"偏财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/piancai.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"piancai · adj_friction[1]","member":"偏财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/piancai.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"piancai · adj_friction[2]","member":"偏财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/piancai.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"zhengcai · adj_friction[0]","member":"正财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengcai.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"zhengcai · adj_friction[1]","member":"正财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengcai.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"zhengcai · adj_friction[2]","member":"正财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengcai.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"qisha · adj_friction[0]","member":"七杀","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/qisha.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"qisha · adj_friction[1]","member":"七杀","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/qisha.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"qisha · adj_friction[2]","member":"七杀","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/qisha.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"zhengguan · adj_friction[0]","member":"正官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengguan.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"zhengguan · adj_friction[1]","member":"正官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengguan.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"zhengguan · adj_friction[2]","member":"正官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengguan.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"pianyin · adj_friction[0]","member":"偏印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/pianyin.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"pianyin · adj_friction[1]","member":"偏印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/pianyin.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"pianyin · adj_friction[2]","member":"偏印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/pianyin.json","key":"candidates.adj_friction[2]"}},
+    {"slot":"zhengyin · adj_friction[0]","member":"正印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengyin.json","key":"candidates.adj_friction[0]"}},
+    {"slot":"zhengyin · adj_friction[1]","member":"正印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengyin.json","key":"candidates.adj_friction[1]"}},
+    {"slot":"zhengyin · adj_friction[2]","member":"正印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengyin.json","key":"candidates.adj_friction[2]"}}
+  ]
+}

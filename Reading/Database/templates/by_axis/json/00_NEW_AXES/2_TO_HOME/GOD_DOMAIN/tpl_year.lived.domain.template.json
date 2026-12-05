@@ -1,0 +1,96 @@
+{
+  "$template": "tpl_year · lived.domain",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · lived.domain, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:786421bee8d789535100c44ceea1576b76d067bb9161a76e4504a7362c93e7c1",
+  "seal_parts": "579a81b1dc78feeda9815b21baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc513498580f20647523042d06e8248ad125650cfb4f61b074b57ac956a0cb38a40fd7428ca06f81d374d511c332b6fa9d7a3c203d6991490f3db0880b31a942bb6bb0b4ab67f9d43ee0c7aa2276d7497a8117483a12ec5c5ae83bf87a5a5fd629c48518ba0540d56a3331ff58b7f79a9aebbf71b128993eb0b6f70c7ba09e4c467d30f42358316133bc27d523a06f3573a66883c09581a901f2c2f58f89e3a042b64bce6fab5be5a261bb545ca6445d19cbb2f2443248f7789dd552cd205351843904054b746d43b87286c18a2046884c2b4d7338094ea8727f33aec5dbdf6a0d47313b5d7bb0ebe38379c7b9b6f0107ea8677acf",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · lived.domain",
+    "name": "Year line of a god for a part of life, lived form",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GOD_DOMAIN",
+    "display": "GOD·DOMAIN",
+    "name": "God by the part of life it rules",
+    "count": 30,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/GOD_DOMAIN/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 30,
+    "units": 30,
+    "written": 30,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"lived.domain.bijian.Family\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.domain.bijian.Family\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 30,
+    "pointer": 30,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"lived.domain.bijian.Family","member":"比肩.Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.bijian.Family\"]"}},
+    {"slot":"lived.domain.bijian.Social","member":"比肩.Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.bijian.Social\"]"}},
+    {"slot":"lived.domain.bijian.Growth","member":"比肩.Growth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.bijian.Growth\"]"}},
+    {"slot":"lived.domain.jiecai.Career","member":"劫财.Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.jiecai.Career\"]"}},
+    {"slot":"lived.domain.jiecai.Wealth","member":"劫财.Wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.jiecai.Wealth\"]"}},
+    {"slot":"lived.domain.jiecai.Social","member":"劫财.Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.jiecai.Social\"]"}},
+    {"slot":"lived.domain.shishen.Career","member":"食神.Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.shishen.Career\"]"}},
+    {"slot":"lived.domain.shishen.Family","member":"食神.Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.shishen.Family\"]"}},
+    {"slot":"lived.domain.shishen.Health","member":"食神.Health","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.shishen.Health\"]"}},
+    {"slot":"lived.domain.shangguan.Career","member":"伤官.Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.shangguan.Career\"]"}},
+    {"slot":"lived.domain.shangguan.Social","member":"伤官.Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.shangguan.Social\"]"}},
+    {"slot":"lived.domain.shangguan.Mind","member":"伤官.Mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.shangguan.Mind\"]"}},
+    {"slot":"lived.domain.piancai.Wealth","member":"偏财.Wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.piancai.Wealth\"]"}},
+    {"slot":"lived.domain.piancai.Family","member":"偏财.Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.piancai.Family\"]"}},
+    {"slot":"lived.domain.piancai.Social","member":"偏财.Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.piancai.Social\"]"}},
+    {"slot":"lived.domain.zhengcai.Career","member":"正财.Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengcai.Career\"]"}},
+    {"slot":"lived.domain.zhengcai.Wealth","member":"正财.Wealth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengcai.Wealth\"]"}},
+    {"slot":"lived.domain.zhengcai.Family","member":"正财.Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengcai.Family\"]"}},
+    {"slot":"lived.domain.qisha.Career","member":"七杀.Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.qisha.Career\"]"}},
+    {"slot":"lived.domain.qisha.Health","member":"七杀.Health","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.qisha.Health\"]"}},
+    {"slot":"lived.domain.qisha.Growth","member":"七杀.Growth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.qisha.Growth\"]"}},
+    {"slot":"lived.domain.zhengguan.Career","member":"正官.Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengguan.Career\"]"}},
+    {"slot":"lived.domain.zhengguan.Family","member":"正官.Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengguan.Family\"]"}},
+    {"slot":"lived.domain.zhengguan.Social","member":"正官.Social","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengguan.Social\"]"}},
+    {"slot":"lived.domain.pianyin.Career","member":"偏印.Career","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.pianyin.Career\"]"}},
+    {"slot":"lived.domain.pianyin.Mind","member":"偏印.Mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.pianyin.Mind\"]"}},
+    {"slot":"lived.domain.pianyin.Growth","member":"偏印.Growth","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.pianyin.Growth\"]"}},
+    {"slot":"lived.domain.zhengyin.Family","member":"正印.Family","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengyin.Family\"]"}},
+    {"slot":"lived.domain.zhengyin.Health","member":"正印.Health","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengyin.Health\"]"}},
+    {"slot":"lived.domain.zhengyin.Mind","member":"正印.Mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.domain.zhengyin.Mind\"]"}}
+  ]
+}

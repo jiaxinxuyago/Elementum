@@ -17,6 +17,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | 生克 between two of the five elements: the Day Master's element against an energy's element, in order. Twenty relations and the five same pairs. |
 | Proof of the count | src/content/pairs.js · PAIR_CELLS:20. mergedReading.js PAIR_HEAD 25, PAIR_HEAD_YIN 25 |
 | Station folder | `by_axis/json/ELEMENT_PAIR/` |
+| Folder of its templates | `by_axis/json/ELEMENT_PAIR/` |
 | Status | live |
 | Flags | none |
 | Part of | `ELEMENT_PAIR_CARRY_STATE` |
@@ -67,7 +68,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 
 ## Classes held inside this folder (1)
 
-The files of this folder also hold the content of one finer class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
+The files of this folder also hold the content of one other class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
@@ -85,10 +86,11 @@ The files of this folder also hold the content of one finer class. Each is an ax
 | Count | 115 |
 | Made of | `ELEMENT_PAIR` × 25, `CARRY_STATE` × 8 |
 | Cells cut | 85 cut of 200: 35 cells do not exist (unrooted is the core's alone, and wide, missing and spared belong to another element), and the 50 catalyst and friction cells have no reader (journeyData.js stateTurn reads six states) |
-| Members | ELEMENT_PAIR × CARRY_STATE, less the cells cut |
+| Members | `木_木_thin`, `木_木_excess`, `木_木_unrooted`, `木_火_wide`, `木_火_missing`, `木_火_spared`, `木_火_thin`, `木_火_excess`, `木_土_wide`, `木_土_missing`, `木_土_spared`, `木_土_thin`, `木_土_excess`, `木_金_wide`, `木_金_missing`, `木_金_spared`, `木_金_thin`, `木_金_excess`, `木_水_wide`, `木_水_missing`, `木_水_spared`, `木_水_thin`, `木_水_excess`, `火_木_wide`, `火_木_missing`, `火_木_spared`, `火_木_thin`, `火_木_excess`, `火_火_thin`, `火_火_excess`, `火_火_unrooted`, `火_土_wide`, `火_土_missing`, `火_土_spared`, `火_土_thin`, `火_土_excess`, `火_金_wide`, `火_金_missing`, `火_金_spared`, `火_金_thin`, `火_金_excess`, `火_水_wide`, `火_水_missing`, `火_水_spared`, `火_水_thin`, `火_水_excess`, `土_木_wide`, `土_木_missing`, `土_木_spared`, `土_木_thin`, `土_木_excess`, `土_火_wide`, `土_火_missing`, `土_火_spared`, `土_火_thin`, `土_火_excess`, `土_土_thin`, `土_土_excess`, `土_土_unrooted`, `土_金_wide`, `土_金_missing`, `土_金_spared`, `土_金_thin`, `土_金_excess`, `土_水_wide`, `土_水_missing`, `土_水_spared`, `土_水_thin`, `土_水_excess`, `金_木_wide`, `金_木_missing`, `金_木_spared`, `金_木_thin`, `金_木_excess`, `金_火_wide`, `金_火_missing`, `金_火_spared`, `金_火_thin`, `金_火_excess`, `金_土_wide`, `金_土_missing`, `金_土_spared`, `金_土_thin`, `金_土_excess`, `金_金_thin`, `金_金_excess`, `金_金_unrooted`, `金_水_wide`, `金_水_missing`, `金_水_spared`, `金_水_thin`, `金_水_excess`, `水_木_wide`, `水_木_missing`, `水_木_spared`, `水_木_thin`, `水_木_excess`, `水_火_wide`, `水_火_missing`, `水_火_spared`, `水_火_thin`, `水_火_excess`, `水_土_wide`, `水_土_missing`, `水_土_spared`, `水_土_thin`, `水_土_excess`, `水_金_wide`, `水_金_missing`, `水_金_spared`, `水_金_thin`, `水_金_excess`, `水_水_thin`, `水_水_excess`, `水_水_unrooted` |
 | Basis | A pair of elements read by how the chart holds the energy: too little of one it wants, too much of one it does not, or a core with no root. |
 | Proof of the count | src/components/journey/journeyData.js · CARRY_POLES:306. Engine: dense run: 115 of 115 cells met |
 | Station folder | `by_axis/json/ELEMENT_PAIR/` |
+| Folder of its templates | `by_axis/json/ELEMENT_PAIR/` |
 | Status | live |
 | New axis tier | to_home: NEW, to home |
 | Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder ELEMENT_PAIR (ruling 55). To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: One of its parts is a computed state (CARRY_STATE). |
@@ -112,4 +114,21 @@ None.
 
 ## Retired sets (10)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 10 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 10 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (10)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`ELEMENT_PAIR.mechanism.template.json`](ELEMENT_PAIR.mechanism.template.json) | [`ELEMENT_PAIR.mechanism`](../../../by_variable/md/mechanism.md) | `ELEMENT_PAIR` | 100 | 100 | 0 | 0 | 0 |
+| [`ELEMENT_PAIR.function.template.json`](ELEMENT_PAIR.function.template.json) | [`ELEMENT_PAIR.function`](../../../by_variable/md/function.md) | `ELEMENT_PAIR` | 175 | 175 | 0 | 0 | 0 |
+| [`ELEMENT_PAIR.cta_verdict.template.json`](ELEMENT_PAIR.cta_verdict.template.json) | [`ELEMENT_PAIR.cta_verdict`](../../../by_variable/md/cta_verdict.md) | `ELEMENT_PAIR` | 25 | 25 | 0 | 0 | 0 |
+| [`ELEMENT_PAIR.carry.template.json`](ELEMENT_PAIR.carry.template.json) | [`ELEMENT_PAIR.carry`](../../../by_variable/md/carry.md) | `ELEMENT_PAIR_CARRY_STATE` | 330 | 330 | 0 | 0 | 0 |
+| [`ELEMENT_PAIR.carry_yin.template.json`](ELEMENT_PAIR.carry_yin.template.json) | [`ELEMENT_PAIR.carry_yin`](../../../by_variable/md/carry_yin.md) | `ELEMENT_PAIR_CARRY_STATE` | 267 | 53 | 0 | 0 | 214 |
+| [`ELEMENT_PAIR.mechanism_yin.template.json`](ELEMENT_PAIR.mechanism_yin.template.json) | [`ELEMENT_PAIR.mechanism_yin`](../../../by_variable/md/mechanism_yin.md) | `ELEMENT_PAIR` | 75 | 46 | 0 | 0 | 29 |
+| [`ELEMENT_PAIR.head.template.json`](ELEMENT_PAIR.head.template.json) | [`ELEMENT_PAIR.head`](../../../by_variable/md/head.md) | `ELEMENT_PAIR` | 25 | 25 | 0 | 0 | 0 |
+| [`ELEMENT_PAIR.head_yin.template.json`](ELEMENT_PAIR.head_yin.template.json) | [`ELEMENT_PAIR.head_yin`](../../../by_variable/md/head_yin.md) | `ELEMENT_PAIR` | 25 | 25 | 0 | 0 | 0 |
+| [`ELEMENT_PAIR.story.template.json`](ELEMENT_PAIR.story.template.json) | [`ELEMENT_PAIR.story`](../../../by_variable/md/story.md) | `ELEMENT_PAIR` | 25 | 25 | 0 | 0 | 0 |
+| [`ELEMENT_PAIR.story_yin.template.json`](ELEMENT_PAIR.story_yin.template.json) | [`ELEMENT_PAIR.story_yin`](../../../by_variable/md/story_yin.md) | `ELEMENT_PAIR` | 25 | 25 | 0 | 0 | 0 |

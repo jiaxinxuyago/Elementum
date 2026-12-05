@@ -1,0 +1,79 @@
+{
+  "$template": "tpl_ladder · condition",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_ladder · condition, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:47acae874cffe631109ce32d0cabff72d46559520cb74ddabae3c0367cf78b84",
+  "seal_parts": "781398bbdc78feedeacfbd40baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc00cab6d1fd34e61323042d06e8248ad19566f976f5d0e24465f1ee312250fed9ad79d9caf9d4ce189e8961ced5a3cbd74232d87d91a13ed07a3c203d6991490f3b0e5616f7e669bfaef569a267f9d43ee0c7aa2276d7497a7551e4cf12ec5c5ae4a709bffce9224fc48518ba9eafc1ac740105ecb7f79a9aebbf71b128993eb0b6f70c7b2f79bc0729ef996fffd51d08017175bccbf5bd252a242deb42d640c921423f6bcc859664",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_ladder · condition",
+    "name": "Condition block of the ladder (heading, body, step)",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "CONDITION",
+    "display": "CONDITION",
+    "name": "The condition of the Day Master",
+    "count": 3,
+    "folder": "Reading/Database/templates/by_axis/json/CONDITION/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 9,
+    "units": 9,
+    "written": 9,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json, key candidates.condition.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.condition"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 9,
+    "pointer": 9,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"condition.Overfueled.heading","member":"Overfueled","form":"heading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Overfueled.heading"}},
+    {"slot":"condition.Overfueled.body","member":"Overfueled","form":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Overfueled.body"}},
+    {"slot":"condition.Overfueled.try","member":"Overfueled","form":"try","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Overfueled.try"}},
+    {"slot":"condition.Balanced.heading","member":"Balanced","form":"heading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Balanced.heading"}},
+    {"slot":"condition.Balanced.body","member":"Balanced","form":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Balanced.body"}},
+    {"slot":"condition.Balanced.try","member":"Balanced","form":"try","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Balanced.try"}},
+    {"slot":"condition.Underfueled.heading","member":"Underfueled","form":"heading","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Underfueled.heading"}},
+    {"slot":"condition.Underfueled.body","member":"Underfueled","form":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Underfueled.body"}},
+    {"slot":"condition.Underfueled.try","member":"Underfueled","form":"try","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.condition.Underfueled.try"}}
+  ]
+}

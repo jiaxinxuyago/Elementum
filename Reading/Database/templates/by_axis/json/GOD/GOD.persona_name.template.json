@@ -1,0 +1,76 @@
+{
+  "$template": "GOD.persona_name",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable GOD.persona_name, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:975fefc1786a840d7f4d539ac801bbf750046ebabd2ccaa8968820d934576642",
+  "seal_parts": "3e9aa505dc78feed76de0a6ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc557bc16c250c63a40957973fe8248ad1c16095c3d9687209fdd04674112f7521792a26c6a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497a7092bc7d12ec5c5a96906e2ce95c4a4dc48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b5cfdd4928f910bf4f506f4abf111b3b1499162ccb87753071166643bb0f33b2f73e1a8a95dbf1a97",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "GOD.persona_name",
+    "name": "Persona name of a god",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GOD",
+    "display": "GOD",
+    "name": "The ten gods",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/GOD/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 10,
+    "units": 10,
+    "written": 10,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/GOD/*.json, key candidates.persona_name.",
+    "source": {
+      "kind": "station",
+      "path": "GOD/*.json",
+      "key": "candidates.persona_name"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 10,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"bijian · persona_name","member":"比肩","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/bijian.json","key":"candidates.persona_name"}},
+    {"slot":"jiecai · persona_name","member":"劫财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/jiecai.json","key":"candidates.persona_name"}},
+    {"slot":"shishen · persona_name","member":"食神","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shishen.json","key":"candidates.persona_name"}},
+    {"slot":"shangguan · persona_name","member":"伤官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/shangguan.json","key":"candidates.persona_name"}},
+    {"slot":"piancai · persona_name","member":"偏财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/piancai.json","key":"candidates.persona_name"}},
+    {"slot":"zhengcai · persona_name","member":"正财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengcai.json","key":"candidates.persona_name"}},
+    {"slot":"qisha · persona_name","member":"七杀","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/qisha.json","key":"candidates.persona_name"}},
+    {"slot":"zhengguan · persona_name","member":"正官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengguan.json","key":"candidates.persona_name"}},
+    {"slot":"pianyin · persona_name","member":"偏印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/pianyin.json","key":"candidates.persona_name"}},
+    {"slot":"zhengyin · persona_name","member":"正印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/GOD/zhengyin.json","key":"candidates.persona_name"}}
+  ]
+}

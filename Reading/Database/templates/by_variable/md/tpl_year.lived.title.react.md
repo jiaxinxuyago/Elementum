@@ -34,7 +34,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of YEAR_REACTION·FAMILY × 22
 
-The map holds the rule of this class and no list: YEAR_REACTION × FAMILY, less the cells cut.
+Members: `yangren_qisha.officer`, `shishen_qisha.officer`, `shishen_qisha.output`, `sha_yin.officer`, `sha_yin.seal`, `guansha.officer`, `cai_guansha.officer`, `shangguan_guan.officer`, `shangguan_guan.output`, `guan_yin.officer`, `guan_yin.seal`, `xiao_shi.output`, `xiao_shi.seal`, `shishang_cai.output`, `shishang_cai.wealth`, `shangguan_yin.output`, `bijie_cai.self`, `bijie_cai.wealth`, `cai_yin.seal`, `cai_yin.wealth`, `bijie_bang.self`, `feeds_heavy.any`.
 
 ### Station rows (11)
 

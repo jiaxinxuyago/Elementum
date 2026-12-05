@@ -18,7 +18,7 @@
     "source": {
       "kind": "code",
       "path": "components/reading/ReadingPillarChartCard.jsx",
-      "key": "line 116: \"Cast without your hour. Close, not exact.\"",
+      "key": "line 116",
       "twin": {
         "kind": "station",
         "path": "TEMPLATED/tpl_hour_chip.json",

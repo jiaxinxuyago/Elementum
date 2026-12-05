@@ -1,0 +1,66 @@
+# NEW AXIS, WRITTEN, NEEDS A HOME · POLARITY × 2: Yang and yin
+
+> GENERATED from the data variable map (`Reading/Database/datamap/`). Do not hand-edit. Change the four JSON files of the map, then run `node tools/build-template-twins.mjs` in `Elementum_App`.
+
+Written and missing are the map's own count. See `Reading/Database/datamap/README.md` for the day it was taken and how to recount.
+
+**New axis, written, with no home of its own.** Its content is written and drawn. It lives inside a `TEMPLATED` file or in code, or the engine works it out. It needs a name and a home, and no writing. This folder holds this card and one placeholder template for each of its variables, which points at the place each line lives today.
+
+|   |   |
+|---|---|
+| Axis | `POLARITY`, shown as POLARITY |
+| Name | Yang and yin |
+| Kind | primitive |
+| Count | 2 |
+| Members | `yang`, `yin` |
+| Basis | 陰陽: each element comes as yang or yin. This splits the five elements into the ten stems and each function into its two gods. |
+| Proof of the count | src/engine/calculator.js · STEM_YIN:32. two values, 0 yang and 1 yin. VARY_CARDINALITY.polarity = 2 |
+| Station folder | none yet |
+| Folder of its templates | `by_axis/json/00_NEW_AXES/2_TO_HOME/POLARITY/` |
+| Status | live |
+| New axis tier | to_home: NEW, to home |
+| Flags | `NEW_AXIS`: No folder in the station and no name in REA_01. To home: 2 variables are keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
+| Part of | `ELEMENT_POLARITY` |
+
+## Variables homed here (2)
+
+### Text (1)
+
+| Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [`code.ProfileScreen.energy_current`](../../../../../by_variable/md/code.ProfileScreen.energy_current.md) | Energy current of the Day Master (Inward / Yin, Forward / Yang) | text.vocab | POLARITY × 2 | 1 | 1 | 2 | 2 | 0 | live | code: `src/components/dashboard/tabs/ProfileScreen.jsx`, line 64: energyCurrent | profile |
+
+### Icons (1)
+
+| Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [`icon.inline-yy`](../../../../../by_variable/md/icon.inline-yy.md) | Taichi mark (drawn inline) | icon | POLARITY × 2 | 1 | 1 | 2 | 2 | 0 | live | icons: drawn inside a component, inline:86dd09, inline:cb04f9 | revelation.naming, reading.daymaster.edge, reading.daymaster.head, reading.daymaster.sign, reading.share |
+
+## New since the Beta 1 design (2)
+
+No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
+
+- [`icon.inline-yy`](../../../../../by_variable/md/icon.inline-yy.md) (icon, live): Taichi mark (drawn inline)
+- [`code.ProfileScreen.energy_current`](../../../../../by_variable/md/code.ProfileScreen.energy_current.md) (text.vocab, live): Energy current of the Day Master (Inward / Yin, Forward / Yang)
+
+## Obsolete here (2)
+
+Retired keys and fields of this class. Nothing is deleted: the content stays where the row says. The full list is `Reading/Database/datamap/obsolete.json`.
+
+| Id | What | Status | Units | Lives in | Why | Replaced by |
+|---|---|---|---|---|---|---|
+| `icon.yy-yang` | icon | icon_unused | 1 | src/components/reading/ReadingSprite.jsx | Yin and yang marks (older): no page of the new design draws it. |   |
+| `icon.yy-yin` | icon | icon_unused | 1 | src/components/reading/ReadingSprite.jsx | Yin and yang marks (older): no page of the new design draws it. |   |
+
+## Placeholder templates in this folder (2)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`icon.inline-yy.template.json`](icon.inline-yy.template.json) | [`icon.inline-yy`](../../../../../by_variable/md/icon.inline-yy.md) | `POLARITY` | 2 | 2 | 0 | 0 | 0 |
+| [`code.ProfileScreen.energy_current.template.json`](code.ProfileScreen.energy_current.template.json) | [`code.ProfileScreen.energy_current`](../../../../../by_variable/md/code.ProfileScreen.energy_current.md) | `POLARITY` | 2 | 2 | 0 | 0 | 0 |
+
+## Where this card goes next
+
+When this class gets station files of its own, the folder `by_axis/json/POLARITY/` is made, `station_folder` is set on the axis in `datamap/axes.json`, and the next run writes this card there.

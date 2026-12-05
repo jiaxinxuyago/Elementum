@@ -1,11 +1,11 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
 - **Variables:** 359 on 135 pages and 1,045 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
-- **Units to write:** 328 on chart classes, on 11 planned variables. 7,845 are written. A year adds the lines of one year sign: 210 units.
+- **Units to write:** 328 on chart classes, on 11 planned variables. 7,845 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 101 in three tiers. 11 have content still to write, 76 are written and need only a name and a home, 14 are parts or sets of outcomes.
 - **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 218 fields. Text not in the station: 88 variables, 311 fields. 78 obsolete rows have no door.
 
@@ -88,7 +88,7 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
 
 The map holds 133 axes, 359 variables, 135 pages and 1,045 fields. 101 axes are new: 11 have content still to write, 76 are written and need only a name and a home, and 14 are parts or sets of outcomes. 218 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
@@ -226,7 +226,7 @@ Units to write on chart classes: 328, all on planned variables. The 7 partial va
 - Missing: `tpl_year · tease` (partial, ruling 24), `JIAZI × 60`: 4 written (2 years). 2 due each year. Fields: almanac.year.energy.signs · Two signs teaser / almanac.year.measures.open · Teaser for the rest of the year
 - Missing: `tpl_year · title.animal` (partial, ruling 24), `JIAZI × 60`: 3 written (3 years). 1 due each year. Fields: almanac.year · Zodiac tile: headline / almanac.year.energy.close · Next row: headline of the zodiac reading / almanac.year.energy.signs · Next row: headline of the zodiac reading / almanac.year.zodiac.animal · Section heading / almanac.year.zodiac.open · Contents: section titles under each part
 - Missing: `image.year_sign` (partial, ASR-3 A), `JIAZI × 60`: 1 written (1 year). 1 due each year. Fields: almanac.hub · Year tile: painting / almanac.year · Zodiac tile: painting of the year / almanac.year.zodiac.open · Painting of the year
-- Written again each year sign: 12 variables, 92 units for a sign in progress and 92 for its lived form. Signs written today: 丙午, 丁未 for a year in progress or ahead, 乙巳 in the lived form. Due next: By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).
+- Written again each year sign: 12 variables, 92 units for a sign in progress and 92 for its lived form. Signs written today: 丙午, 丁未 for a year in progress or ahead, 乙巳 in the lived form. Due next: By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37). The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 
 #### `WORLD_YEAR × 9`  (also a special family)
 
@@ -242,7 +242,7 @@ Units to write on chart classes: 328, all on planned variables. The 7 partial va
 
 ### 2. New axes that are written and need only a name and a home
 
-Each class below has variables keyed by it and nothing waits to be written. The content lives inside a `TEMPLATED` file, inside the folder of a coarser class, or in code, or it is a mark the engine works out. (S) marks a special family.
+Each class below has variables keyed by it and nothing waits to be written. The content lives inside a `TEMPLATED` file, inside the folder of a coarser class, or in code, or it is a mark the engine works out. (S) marks a special family. A line written again for each year sign is counted apart: the lines of the year sign due next are not counted here. They are in the totals, under Written again each year sign.
 
 Five compounds are new by ruling 55: their content is written and drawn, and it sits today inside the folder of a coarser class, so none has a home of its own. `ELEMENT·GOD·DIRECTION × 100` is held in the folder `ELEMENT_GOD`. `ELEMENT·PAIR·CARRY_STATE × 115` is held in the folder `ELEMENT_PAIR`. `GOD·DOMAIN·PERIOD_SIDE × 60` is held in the folder `GOD` (it is in part 1, since a planned line is keyed by it). `GOD·POSITION·DOMAIN × 160` is held in the folder `POSITION`. `TG_PAIRING·DOMAIN × 18` is held in the folder `TG_PATTERN`.
 
@@ -645,7 +645,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
@@ -653,23 +653,23 @@ One entry a family: the pages, and on each page the fields that draw it.
 | Variables | 359 | By status: live 332, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
 | Pages | 135 | By area: firstrun 12, revelation 6, reading 25, guidance 28, codex 2, almanac 36, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 90, catalogue 11, utility 8. Read from code and not walked: 7 |
 | Fields | 1,045 | 1,609 bindings to variables. By type: text.reading 159, text.vocab 213, text.template 122, text.teaser 19, icon 95, image 144, metric 85, derived 208. Singleton 239, shown whole 9 |
-| Obsolete rows | 265 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 120, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
+| Obsolete rows | 272 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 127, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
 
 ### Variables by type and status, and their units
 
-Units of chart classes are what must exist once: Units = Written + Missing on every row. A metric and a derived fact are never written: the cells of a metric are in the column Never written and in no other. A line written again for each year sign, and a variable keyed by the calendar alone, is counted apart as the need of one year. Dormant variables are written and cannot show: nobody writes for them.
+Units of chart classes are what must exist once: Units = Written + Missing on every row. A metric and a derived fact are never written: the cells of a metric are in the column Never written and in no other. A line written again for each year sign, and a variable keyed by the calendar alone, is counted apart as the need of one year. Of the sign due next is the part of that need that waits today: the units of the year sign the map names as due next, each with an empty slot in a placeholder template. Dormant variables are written and cannot show: nobody writes for them.
 
-| Type | Variables | Live | Partial | Planned | Dormant | Units | Written | Missing | Never written | Dormant units | Need of one year | Written over the years |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,498 | 6,170 | 328 | 0 | 23 | 170 | 235 |
-| `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,051 | 1,051 | 0 | 0 | 389 | 3 | 6 |
-| `text.template` | 68 | 66 | 0 | 0 | 2 | 383 | 383 | 0 | 0 | 8 | 34 | 51 |
-| `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 |
-| `icon` | 10 | 10 | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 0 | 0 | 0 |
-| `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 |
-| `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 |
-| `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **all** | 359 | 332 | 7 | 11 | 9 | 8,173 | 7,845 | 328 | 480 | 420 | 210 | 297 |
+| Type | Variables | Live | Partial | Planned | Dormant | Units | Written | Missing | Never written | Dormant units | Need of one year | Written over the years | Of the sign due next |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `text.reading` | 138 | 123 | 2 | 11 | 2 | 6,498 | 6,170 | 328 | 0 | 23 | 170 | 235 | 150 |
+| `text.vocab` | 84 | 76 | 3 | 0 | 5 | 1,051 | 1,051 | 0 | 0 | 389 | 3 | 6 | 0 |
+| `text.template` | 68 | 66 | 0 | 0 | 2 | 383 | 383 | 0 | 0 | 8 | 34 | 51 | 34 |
+| `text.teaser` | 3 | 2 | 1 | 0 | 0 | 30 | 30 | 0 | 0 | 0 | 2 | 4 | 0 |
+| `icon` | 10 | 10 | 0 | 0 | 0 | 50 | 50 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `image` | 13 | 12 | 1 | 0 | 0 | 161 | 161 | 0 | 0 | 0 | 1 | 1 | 0 |
+| `metric` | 26 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 480 | 0 | 0 | 0 | 0 |
+| `derived` | 17 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **all** | 359 | 332 | 7 | 11 | 9 | 8,173 | 7,845 | 328 | 480 | 420 | 210 | 297 | 184 |
 
 **Planned and not written:** 11 variables, 328 units. CBR-1 A: `MEASURES.function_line` 75. CBR-1 A: `MEASURES.day_line` 30. CBR-1 A: `MEASURES.pair_line` 21. CBR-1 A: `MEASURES.domain_line` 9. CBR-1 A: `MEASURES.day_ask` 5. CBR-1 A: `MEASURES.pair_ask` 7. CBR-1 A: `MEASURES.domain_ask` 3. CBR-2 A: `tpl_almanac · GOD · month_line` 60. CBR-3 A: `ELEMENT_GOD.edge_latent` 50. UX7 A: `tpl_almanac · ENERGY · day_portrait` 34. UX7 A: `tpl_almanac · ENERGY · month_portrait` 34.
 
@@ -677,22 +677,22 @@ Units of chart classes are what must exist once: Units = Written + Missing on ev
 
 ### Written again each year sign
 
-12 variables are keyed by a chart class and written again for every year sign (`JIAZI × 60`). A sign in progress needs 92 of their units and its lived form 92. By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).
+12 variables are keyed by a chart class and written again for every year sign (`JIAZI × 60`). A sign in progress needs 92 of their units and its lived form 92. By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37). The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 
-| Variable | Name | Shown as | Units a sign | Signs written | Written |
-|---|---|---|---|---|---|
-| `tpl_year · animal` | Year animal reading | `LANDING × 25 (21 to write), each year sign` | 25 | 丙午, 丁未 | 42 |
-| `tpl_year · closing` | Year closing line | `POLE × 3, each year sign` | 3 | 丙午, 丁未 | 6 |
-| `tpl_year · feel` | How the year feels | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 丙午, 丁未 | 34 |
-| `tpl_year · lived.animal` | Year animal reading, lived form | `LANDING × 25 (13 to write), each year sign` | 25 | 乙巳 | 13 |
-| `tpl_year · lived.closing` | Year closing line, lived form | `POLE × 3, each year sign` | 3 | 乙巳 | 3 |
-| `tpl_year · lived.feel` | How the year felt, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 乙巳 | 17 |
-| `tpl_year · lived.makeup` | The year against your makeup, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 乙巳 | 17 |
-| `tpl_year · lived.mantra` | Year mantra, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 乙巳 | 17 |
-| `tpl_year · lived.seasons` | The seasons of the year, lived form | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 | 乙巳 | 13 |
-| `tpl_year · makeup` | The year against your makeup | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 丙午, 丁未 | 34 |
-| `tpl_year · mantra` | Year mantra | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 丙午, 丁未 | 34 |
-| `tpl_year · seasons` | The seasons of the year | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 | 丙午, 丁未 | 26 |
+| Variable | Name | Shown as | Units a sign | Signs written | Written | Sign due next | To write for it |
+|---|---|---|---|---|---|---|---|
+| `tpl_year · animal` | Year animal reading | `LANDING × 25 (21 to write), each year sign` | 25 | 丙午, 丁未 | 42 | 戊申 | 25 |
+| `tpl_year · closing` | Year closing line | `POLE × 3, each year sign` | 3 | 丙午, 丁未 | 6 | 戊申 | 3 |
+| `tpl_year · feel` | How the year feels | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 丙午, 丁未 | 34 | 戊申 | 17 |
+| `tpl_year · lived.animal` | Year animal reading, lived form | `LANDING × 25 (13 to write), each year sign` | 25 | 乙巳 | 13 | 丙午 | 25 |
+| `tpl_year · lived.closing` | Year closing line, lived form | `POLE × 3, each year sign` | 3 | 乙巳 | 3 | 丙午 | 3 |
+| `tpl_year · lived.feel` | How the year felt, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 乙巳 | 17 | 丙午 | 17 |
+| `tpl_year · lived.makeup` | The year against your makeup, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 乙巳 | 17 | 丙午 | 17 |
+| `tpl_year · lived.mantra` | Year mantra, lived form | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 乙巳 | 17 | 丙午 | 17 |
+| `tpl_year · lived.seasons` | The seasons of the year, lived form | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 | 乙巳 | 13 | 丙午 | 13 |
+| `tpl_year · makeup` | The year against your makeup | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 丙午, 丁未 | 34 | 戊申 | 17 |
+| `tpl_year · mantra` | Year mantra | `FAMILY·ENERGY_STATE × 17, each year sign` | 17 | 丙午, 丁未 | 34 | 戊申 | 17 |
+| `tpl_year · seasons` | The seasons of the year | `FAMILY·PERIOD·POLE × 13, each year sign` | 13 | 丙午, 丁未 | 26 | 戊申 | 13 |
 
 **Keyed by the calendar alone** (one sign or one entry is due a year): `tpl_year · lived.world` `WORLD_YEAR × 9`, `tpl_year · lived.worldname` `WORLD_YEAR × 9`, `tpl_year · tease` `JIAZI × 60`, `tpl_year · title.animal` `JIAZI × 60`, `tpl_year · world` `WORLD_YEAR × 9`, `tpl_year · worldname` `WORLD_YEAR × 9`, `metric.year_hexagram.world` `WORLD_YEAR × 9`, `image.year_sign` `JIAZI × 60`, `derived.pillar_sign` `JIAZI × 60`, `derived.year_name` `JIAZI × 60`.
 
@@ -731,7 +731,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -894,7 +894,7 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 
 | Axis | Name | Count | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|
-| `ALTERNATE` | Alternates a and b | 2 |   | 0 | 0 |   |
+| `ALTERNATE` | Alternates a, b and c | 3 |   | 0 | 0 |   |
 
 **Obsolete (11).** Named by the older documents or the contract file. No content of the new design is keyed by them. Each is also a row of the obsolete block.
 
@@ -1046,7 +1046,7 @@ The basis is the BaZi reason the class exists and why its count is what it is. T
 | `WORLD_PART × 10` | The ten fixed parts one world hexagram is read in: its sign, mood, light, ends, work, what gathers, what is heard, the body, what turns, and what it asks. | src/content/year.js · YEAR_UNITS:3 |
 | `PART × 0` | A fixed set of parts one variant is written in (a heading, a body and a step. A phrase and a description). The number of parts is given on each variable as its forms. | no constant: named on each variable |
 | `TIER × 3` | Not a chart class: the three membership tiers. A line written once a tier is a form of the same archetype. | src/infra/pricing.js · TIERS:9 |
-| `ALTERNATE × 2` | Two versions of the same line, so a daily reader does not meet the same sentence twice running. Not an archetype. | src/components/reading/chaptersResolve.js · second:163 |
+| `ALTERNATE × 3` | Two versions of the same line, so a daily reader does not meet the same sentence twice running. A third version, c, is written where one line is used three times on one page. Not an archetype. | src/components/reading/chaptersResolve.js · nth:170. A line used a second time on a page reads its b version and a third time its c version where one is written. The station holds 4 c lines, all in tpl_chapters · TEMPLATED · ground |
 | `TEMPLATED × 1` | A line or a sentence pattern written once for every reader. No archetype varies it. Its slots fill from other variables. | no constant: The folder TEMPLATED also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains and the year. Each of those is keyed by its own axis in this catalogue. |
 | `CHART × 1` | 命局: a measure or a fact of the whole chart has one value a reader (the condition, the strength score, what the chart takes in and spends). It is no class of archetypes. The classes are its outcomes, named on each metric. | ruling 41. No constant: one chart a reader (store/chartContext.jsx). The outcomes are counted on each metric (CONDITION 3, the strength score 0 to 7) |
 | `PAIR × 1` | 合盘: one number or fact of two charts read together (the ring number, the tie of the two Day Masters). The mirror of CHART for a pair. Its outcomes are named on each metric. | ruling 46. No constant: one pair at a time (engine/compatMetrics.js ringNumber:172, engine/compatibility.js computeCompatibility) |
@@ -1100,20 +1100,20 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 | `ELEMENT·GOD × 50` | 50 members: ELEMENT × GOD. For example: 木_比肩, 木_劫财, 木_食神 to 水_正印. |
 | `ELEMENT·PAIR × 25` | 木_木, 木_火, 木_土, 木_金, 木_水, 火_木, 火_火, 火_土, 火_金, 火_水, 土_木, 土_火, 土_土, 土_金, 土_水, 金_木, 金_火, 金_土, 金_金, 金_水, 水_木, 水_火, 水_土, 水_金, 水_水 |
 | `GOD·POSITION × 70` | 70 members: GOD × POSITION. For example: bijian_year_stem, bijian_year_branch, bijian_month_stem to zhengyin_hour_branch. |
-| `ELEMENT_PAIR_OTHER × 20` | ELEMENT × ELEMENT, less the cells cut |
+| `ELEMENT_PAIR_OTHER × 20` | wood_fire, wood_earth, wood_metal, wood_water, fire_wood, fire_earth, fire_metal, fire_water, earth_wood, earth_fire, earth_metal, earth_water, metal_wood, metal_fire, metal_earth, metal_water, water_wood, water_fire, water_earth, water_metal |
 | `ELEMENT·GOD·DIRECTION × 100` | 100 members: ELEMENT × GOD × DIRECTION. For example: wood_比肩_grow, wood_比肩_release, wood_劫财_grow to water_正印_release. |
-| `ELEMENT·PAIR·CARRY_STATE × 115` | ELEMENT_PAIR × CARRY_STATE, less the cells cut |
+| `ELEMENT·PAIR·CARRY_STATE × 115` | ELEMENT_PAIR × CARRY_STATE, less the cells cut. For example: 木_木_thin, 木_木_excess, 木_木_unrooted to 水_水_unrooted. |
 | `STEM·ELEMENT × 50` | 50 members: STEM × ELEMENT. For example: jia_wood, jia_fire, jia_earth to gui_water. |
 | `ELEMENT·POLARITY × 10` | wood_yang, wood_yin, fire_yang, fire_yin, earth_yang, earth_yin, metal_yang, metal_yin, water_yang, water_yin |
 | `STEM·MONTH × 120` | 10 stems x 12 month branches. For example: 甲_子, 甲_丑, 甲_寅 to 癸_亥. |
-| `GOD·DOMAIN × 30` | GOD × DOMAIN, less the cells cut |
+| `GOD·DOMAIN × 30` | 比肩.Family, 比肩.Social, 比肩.Growth, 劫财.Career, 劫财.Wealth, 劫财.Social, 食神.Career, 食神.Family, 食神.Health, 伤官.Career, 伤官.Social, 伤官.Mind, 偏财.Wealth, 偏财.Family, 偏财.Social, 正财.Career, 正财.Wealth, 正财.Family, 七杀.Career, 七杀.Health, 七杀.Growth, 正官.Career, 正官.Family, 正官.Social, 偏印.Career, 偏印.Mind, 偏印.Growth, 正印.Family, 正印.Health, 正印.Mind |
 | `GOD·DOMAIN·PERIOD_SIDE × 60` | GOD_DOMAIN × PERIOD_SIDE. For example: 比肩.Family.helping, 比肩.Family.heavy, 比肩.Social.helping to 正印.Mind.heavy. |
-| `GOD·POSITION·DOMAIN × 160` | GOD_POSITION × DOMAIN, less the cells cut |
-| `TG_PAIRING·DOMAIN × 18` | TG_PAIRING × DOMAIN, less the cells cut |
-| `STAR·GATE × 68` | STAR × GATE, less the cells cut |
+| `GOD·POSITION·DOMAIN × 160` | GOD_POSITION × DOMAIN, less the cells cut. For example: bijian_year_stem_Family, bijian_year_stem_Social, bijian_year_branch_Family to zhengyin_hour_branch_Mind. |
+| `TG_PAIRING·DOMAIN × 18` | shishen_zhi_sha_Career, shishen_zhi_sha_Health, shang_guan_pei_yin_Career, shang_guan_pei_yin_Mind, xiao_shen_duo_shi_Career, xiao_shen_duo_shi_Health, xiao_shen_duo_shi_Mind, shang_guan_jian_guan_Career, sha_yin_xiang_sheng_Career, sha_yin_xiang_sheng_Mind, sha_yin_xiang_sheng_Growth, bi_jie_duo_cai_Wealth, shi_shang_sheng_cai_Career, shi_shang_sheng_cai_Wealth, cai_guan_xiang_sheng_Career, cai_guan_xiang_sheng_Wealth, guan_yin_xiang_sheng_Career, guan_yin_xiang_sheng_Mind |
+| `STAR·GATE × 68` | STAR × GATE, less the cells cut. For example: tianyi_year, tianyi_month, tianyi_day to kongwang_hour. |
 | `GOD·SHOWN × 30` | 比肩_hidden, 比肩_rooted, 比肩_shown, 劫财_hidden, 劫财_rooted, 劫财_shown, 食神_hidden, 食神_rooted, 食神_shown, 伤官_hidden, 伤官_rooted, 伤官_shown, 偏财_hidden, 偏财_rooted, 偏财_shown, 正财_hidden, 正财_rooted, 正财_shown, 七杀_hidden, 七杀_rooted, 七杀_shown, 正官_hidden, 正官_rooted, 正官_shown, 偏印_hidden, 偏印_rooted, 偏印_shown, 正印_hidden, 正印_rooted, 正印_shown |
 | `GOD·SEEN_KIND × 20` | 比肩_inside, 比肩_plain, 劫财_inside, 劫财_plain, 食神_inside, 食神_plain, 伤官_inside, 伤官_plain, 偏财_inside, 偏财_plain, 正财_inside, 正财_plain, 七杀_inside, 七杀_plain, 正官_inside, 正官_plain, 偏印_inside, 偏印_plain, 正印_inside, 正印_plain |
-| `DOMAIN·GATE × 21` | DOMAIN × GATE, less the cells cut |
+| `DOMAIN·GATE × 21` | Career_month, Career_day, Career_hour, Wealth_month, Wealth_day, Wealth_hour, Family_month, Family_day, Family_hour, Social_month, Social_day, Social_hour, Health_month, Health_day, Health_hour, Mind_month, Mind_day, Mind_hour, Growth_month, Growth_day, Growth_hour |
 | `FAMILY·VOLUME × 25` | body_absent, body_thin, body_present, body_abundant, body_dominant, mind_absent, mind_thin, mind_present, mind_abundant, mind_dominant, expression_absent, expression_thin, expression_present, expression_abundant, expression_dominant, action_absent, action_thin, action_present, action_abundant, action_dominant, order_absent, order_thin, order_present, order_abundant, order_dominant |
 | `FAMILY·LEVEL_BAND × 15` | body_low, body_mid, body_high, mind_low, mind_mid, mind_high, expression_low, expression_mid, expression_high, action_low, action_mid, action_high, order_low, order_mid, order_high |
 | `FAMILY·POLE × 15` | body_grow, body_release, body_keep, mind_grow, mind_release, mind_keep, expression_grow, expression_release, expression_keep, action_grow, action_release, action_keep, order_grow, order_release, order_keep |
@@ -1121,14 +1121,14 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 | `FAMILY·DIRECTION × 10` | body_grow, body_release, mind_grow, mind_release, expression_grow, expression_release, action_grow, action_release, order_grow, order_release |
 | `FAMILY·GATE·DIRECTION × 40` | 40 members: FAMILY × GATE × DIRECTION. For example: body_year_grow, body_year_release, body_month_grow to order_hour_release. |
 | `FAMILY·DOMAIN·DIRECTION × 80` | 80 members: FAMILY × DOMAIN × DIRECTION. For example: body_Career_grow, body_Career_release, body_Wealth_grow to order_Growth_release. |
-| `CONDITION·FAMILY × 12` | CONDITION × FAMILY, less the cells cut |
+| `CONDITION·FAMILY × 12` | Overfueled_mind, Overfueled_expression, Overfueled_action, Overfueled_order, Balanced_mind, Balanced_expression, Balanced_action, Balanced_order, Underfueled_mind, Underfueled_expression, Underfueled_action, Underfueled_order |
 | `LEVEL × 5` | 1, 2, 3, 4, 5 |
 | `LEVEL_BAND × 3` | low, mid, high |
 | `THREAD_STAND × 5` | You, clearly, You, a little, Even, Them, a little, Them, clearly |
 | `LIFT × 5` | Weighs on you, Leans against you, Even, Leans with you, Lifts you |
 | `ENERGY_STATE × 7` | grow, need, heavy, even, core_over, core_under, core_even |
 | `FAMILY·ENERGY_STATE × 17` | body.core_over, body.core_under, body.core_even, mind.grow, mind.need, mind.heavy, expression.grow, expression.need, expression.heavy, expression.even, action.grow, action.need, action.heavy, action.even, order.grow, order.need, order.heavy |
-| `FAMILY·PERIOD·POLE × 13` | FAMILY × POLE, less the cells cut |
+| `FAMILY·PERIOD·POLE × 13` | body.grow, body.release, body.even, mind.grow, mind.release, expression.grow, expression.release, expression.even, action.grow, action.release, action.even, order.grow, order.release |
 | `PERIOD_SIDE × 2` | helping, heavy |
 | `GROUND × 5` | feeds, drains, presses, resists, matches |
 | `GROUND·DIRECTION × 10` | feeds_grow, feeds_release, drains_grow, drains_release, presses_grow, presses_release, resists_grow, resists_release, matches_grow, matches_release |
@@ -1140,24 +1140,24 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 | `STRUCTURE_RULE × 9` | jie, lu, main, middle, none, own, passed, ren, residual |
 | `BREAKER × 16` | alchemist, cured, drained, excess, general, heavy, heavywealth, idle, magistrate, mixed, money, none, peers, starved, unchecked, virtuoso |
 | `BREAKER_DETAIL × 12` | branch, drained, general, guarded, jinshui, officer, output, peers, seal, shielded, shuimu, wealth |
-| `STRUCTURE_STATE × 87` | STRUCTURE × STRUCTURE_STATUS × BREAKER × BREAKER_DETAIL, less the cells cut |
+| `STRUCTURE_STATE × 87` | STRUCTURE × STRUCTURE_STATUS × BREAKER × BREAKER_DETAIL, less the cells cut. For example: 正官\|formed\|cured\|output, 正官\|formed\|cured\|seal, 正官\|formed\|none\|- to 月劫\|strained\|unchecked\|-. |
 | `SHOWN × 3` | hidden, rooted, shown |
 | `SEEN_KIND × 2` | inside, plain |
 | `GATE_SET × 11` | day_hour, month_day, month_day_hour, month_hour, year_day, year_day_hour, year_hour, year_month, year_month_day, year_month_day_hour, year_month_hour |
-| `BOND·GATE_SET × 41` | BOND × GATE_SET, less the cells cut |
+| `BOND·GATE_SET × 41` | BOND × GATE_SET, less the cells cut. For example: bind_day_hour, bind_month_day, bind_month_hour to selfpunish_year_month. |
 | `YEAR_REACTION × 14` | yangren_qisha, shishen_qisha, sha_yin, guansha, cai_guansha, shangguan_guan, guan_yin, xiao_shi, shishang_cai, shangguan_yin, bijie_cai, cai_yin, bijie_bang, feeds_heavy |
-| `YEAR_REACTION·FAMILY × 22` | YEAR_REACTION × FAMILY, less the cells cut |
-| `YEAR_REACTION·FAMILY·STRENGTH × 42` | YEAR_REACTION_FAMILY × STRENGTH, less the cells cut |
+| `YEAR_REACTION·FAMILY × 22` | yangren_qisha.officer, shishen_qisha.officer, shishen_qisha.output, sha_yin.officer, sha_yin.seal, guansha.officer, cai_guansha.officer, shangguan_guan.officer, shangguan_guan.output, guan_yin.officer, guan_yin.seal, xiao_shi.output, xiao_shi.seal, shishang_cai.output, shishang_cai.wealth, shangguan_yin.output, bijie_cai.self, bijie_cai.wealth, cai_yin.seal, cai_yin.wealth, bijie_bang.self, feeds_heavy.any |
+| `YEAR_REACTION·FAMILY·STRENGTH × 42` | YEAR_REACTION_FAMILY × STRENGTH, less the cells cut. For example: yangren_qisha.officer.strong, shishen_qisha.officer.strong, shishen_qisha.output.strong to feeds_heavy.any.weak. |
 | `MEET_KIND × 4` | birth_same, day_opposed, day_same, decade_same |
 | `TURN_KIND × 3` | clash, double, loud |
 | `TURN_KIND·POLE × 9` | clash_grow, clash_release, clash_keep, double_grow, double_release, double_keep, loud_grow, loud_release, loud_keep |
 | `DOMAIN_STATE × 4` | quiet, open, tested, mixed |
 | `EVENT_KIND × 6` | clash, punish, harm, bind, frame, repeat |
 | `EVENT_KIND·GATE × 24` | clash_year, clash_month, clash_day, clash_hour, punish_year, punish_month, punish_day, punish_hour, harm_year, harm_month, harm_day, harm_hour, bind_year, bind_month, bind_day, bind_hour, frame_year, frame_month, frame_day, frame_hour, repeat_year, repeat_month, repeat_day, repeat_hour |
-| `LANDING × 25` | the 24 cells of EVENT_KIND_GATE, and none |
+| `LANDING × 25` | clash_year, clash_month, clash_day, clash_hour, punish_year, punish_month, punish_day, punish_hour, harm_year, harm_month, harm_day, harm_hour, bind_year, bind_month, bind_day, bind_hour, frame_year, frame_month, frame_day, frame_hour, repeat_year, repeat_month, repeat_day, repeat_hour, none |
 | `LEAD_KIND × 12` | clash, punish, harm, bind, frame, repeat, star, void, return, turned, mark, quiet |
 | `PILLAR_ECHO × 2` | return, turned<br>Names: return = 伏吟, the day pillar returns, turned = 反吟, the day pillar turned over |
-| `PERIOD_LEAD × 37` | LEAD_KIND × GATE × MARK × STAR_DAY, less the cells cut |
+| `PERIOD_LEAD × 37` | LEAD_KIND × GATE × MARK × STAR_DAY, less the cells cut. For example: clash.year, clash.month, clash.day to quiet. |
 | `MARK × 5` | year, month, birthday, gate, decade |
 | `STAR_DAY × 8` | tianyi, kongwang, taohua, yima, tiande, yuede, wenchang, hongluan |
 | `DAY_SIGN × 8` | sign-bind, sign-clash, sign-frame, sign-harm, sign-punish, sign-repeat, sign-star, sign-void |
@@ -1186,7 +1186,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 | `WORLD_PART × 10` | asks, body, ends, gathers, heard, light, mood, sign, turns, work |
 | `PART × 0` | named on each variable |
 | `TIER × 3` | free, seeker, advisor |
-| `ALTERNATE × 2` | a, b |
+| `ALTERNATE × 3` | a, b, c |
 | `TEMPLATED × 1` | one |
 | `CHART × 1` | chart |
 | `PAIR × 1` | pair |
@@ -1211,7 +1211,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1478,9 +1478,9 @@ A sentence written once, whose slots fill from other variables.
 | `tpl_almanac · PUSH · turned` | Push line, your day turns over | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_almanac.json · candidates.units["PUSH · turned"] and its family | AXIS_CHANGED, surface: push |
 | `tpl_codex_tests · score` | codex tests: score | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_codex_tests.json · candidates.score | AXIS_CHANGED |
 | `tpl_depth · TEMPLATED · strongest` | Strongest energies line (one element, or two) | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_depth.json · candidates.units["TEMPLATED tpl_depth · strongest.one"] and its family | AXIS_CHANGED |
-| `tpl_hour_chip · pattern` | Hour chip line (cast without your hour) | `TEMPLATED × 1` | 1 of 1 | live | code · components/reading/ReadingPillarChartCard.jsx · line 116: "Cast without your hour. Close, not exact." Station twin: station · TEMPLATED/tpl_hour_chip.json · candidates.pattern | AXIS_CHANGED, NOT_IN_STATION |
+| `tpl_hour_chip · pattern` | Hour chip line (cast without your hour) | `TEMPLATED × 1` | 1 of 1 | live | code · components/reading/ReadingPillarChartCard.jsx · line 116 Station twin: station · TEMPLATED/tpl_hour_chip.json · candidates.pattern | AXIS_CHANGED, NOT_IN_STATION |
 | `tpl_ladder · need_pattern` | ladder: need pattern | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_ladder.json · candidates.need_pattern | AXIS_CHANGED |
-| `tpl_relation_row · pattern` | Relation sentence (an element is your function) | `TEMPLATED × 1` | 1 of 1 | live | code · components/journey/LadderViews.jsx · line 125: {Element} is your {Function}. (and 5 more homes, listed below) Station twin: station · TEMPLATED/tpl_relation_row.json · candidates.pattern | AXIS_CHANGED, NOT_IN_STATION |
+| `tpl_relation_row · pattern` | Relation sentence (an element is your function) | `TEMPLATED × 1` | 1 of 1 | live | code · components/journey/LadderViews.jsx · line 125 (and 5 more homes, listed below) Station twin: station · TEMPLATED/tpl_relation_row.json · candidates.pattern | AXIS_CHANGED, NOT_IN_STATION |
 | `tpl_rx_ribbon · pattern` | rx ribbon: pattern | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_rx_ribbon.json · candidates.pattern | AXIS_CHANGED |
 | `tpl_rx_ribbon · clauses` | rx ribbon: clauses | `TEMPLATED × 1` | 2 of 2 (2 forms) | live | station · TEMPLATED/tpl_rx_ribbon.json · candidates.clauses | AXIS_CHANGED |
 | `tpl_type · name` | type: name | `TEMPLATED × 1` | 1 of 1 | live | station · TEMPLATED/tpl_type.json · candidates.name | AXIS_CHANGED |
@@ -1665,7 +1665,7 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `STEM.archetype_name` | station · STEM/\*.json · candidates.archetype_name | components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads). components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads) |
 | `STEM.dm_claims` | station · STEM/\*.json · candidates.dm_claims | content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149) |
 | `STEM.dm_mechanism` | station · STEM/\*.json · candidates.dm_mechanism | content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149) |
-| `tpl_relation_row · pattern` | code · components/journey/LadderViews.jsx · line 125: {Element} is your {Function}. | components/journey/RunSequence.jsx:69. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216 |
+| `tpl_relation_row · pattern` | code · components/journey/LadderViews.jsx · line 125 | components/journey/RunSequence.jsx:69. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216 |
 | `tpl_type · circle` | station · TEMPLATED/tpl_type.json · candidates.circle | components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door) |
 | `image.dot_sign` | asset · /concept-arts/dots/dotf-{el}.png · InkDot · journey/inkDot.jsx | components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes) |
 | `code.almanacResolve.LIFT_WORD` | code · components/dashboard/almanac/almanacResolve.js · LIFT_WORD | components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters) |
@@ -1729,7 +1729,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
 
 135 pages and 1,045 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
@@ -1878,16 +1878,16 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 08bf2cf3243e). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash f33d932902e3). Do not edit between the marks. -->
 
-265 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
+272 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
 | Status | Rows | What it means |
 |---|---|---|
 | `written_no_page` | 63 | Written, and no page of the new design opens it. The content is kept. Each row is a question for the owner: build a door or let it rest. |
 | `old_design_only` | 20 | Drawn only where the design switch is off. To be deleted when the new design is released. |
 | `parked_by_ruling` | 4 | Parked by an owner ruling. The code stays and nothing opens it. |
-| `retired_ore` | 120 | Retired content, kept in the station under `__ore` for reference. |
+| `retired_ore` | 127 | Retired content, kept in the station under `__ore` for reference. |
 | `held_empty` | 8 | A field that is held and holds no text. |
 | `axis_obsolete` | 12 | An axis the older documents or the contract file name, which no content is keyed by today. |
 | `icon_unused` | 30 | An icon no page of the new design draws. |
@@ -1924,7 +1924,7 @@ Written, and no page of the new design opens it. The content is kept. Each row i
 | `POSITION.turn_friction` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.turn_friction | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
 | `POSITION.shadow_line` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.shadow_line | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
 | `POSITION.health_line` | variable, text.reading | `GOD·POSITION × 70` | 70 | POSITION/\*.json · candidates.health_line | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on | NO_DOOR |
-| `STEM.pinyin_display` | variable, text.reading | `STEM × 10` | 10 | STEM/\*.json · candidates.pinyin_display | Written, and no page of the new design draws it (ruling 11). settled from the code: its one reader, share/ShareIdentityCard.jsx:37, sits under ShareCardOverlay, which nothing imports | NO_DOOR |
+| `STEM.pinyin_display` | variable, text.reading | `STEM × 10` | 10 | STEM/\*.json · candidates.pinyin_display | Written, and no page of the new design draws it (ruling 11). Settled from the code: no file reads it. Its one reader, share/ShareIdentityCard.jsx, was removed on 2026-12-04 with ShareCardOverlay.jsx and share.css, which nothing imported (commit 06f6eaf) | NO_DOOR |
 | `TG_PATTERN.line` | variable, text.reading | `TG_PAIRING × 9` | 9 | TG_PATTERN/\*.json · candidates.line | Written, and no page of the new design draws it (ruling 11). settled from the code: no reader: TG_PATTERNS[].line is named by no screen or resolver | NO_DOOR |
 | `tpl_carry_lead · Overfueled` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_carry_lead.json · candidates.Overfueled | Written, and no page of the new design draws it (ruling 11). settled from the code: buildDiagnosisModel (journeyData.js:915) writes the sentence in code for ReadingDayMasterCard.jsx:205, the older Day Master card. Its route merges into the Reading tab (MERGE_V1), so no page prints it | NO_DOOR |
 | `tpl_carry_lead · Underfueled` | variable, text.template | `TEMPLATED × 1` | 1 | TEMPLATED/tpl_carry_lead.json · candidates.Underfueled | Written, and no page of the new design draws it (ruling 11). settled from the code: buildDiagnosisModel (journeyData.js:915) writes the sentence in code for ReadingDayMasterCard.jsx:205, the older Day Master card. Its route merges into the Reading tab (MERGE_V1), so no page prints it | NO_DOOR |
@@ -2001,7 +2001,7 @@ Parked by an owner ruling. The code stays and nothing opens it.
 | `tpl_self_report · catalyst_close` | variable, text.template | `ELEMENT × 5` | 5 | TEMPLATED/tpl_self_report.json · candidates.catalyst_close | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22). |   |
 | `legacy.selfreport` | page |   |   | src/components/dashboard/SelfReportScreen.jsx and src/content/selfReportContent.js. Station: TEMPLATED/tpl_self_report.json | Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). A reader who owns one still has it sent to the Mentor (consultantPayload.js:162). | NO_DOOR |
 
-### `retired_ore` · 120 rows
+### `retired_ore` · 127 rows
 
 Retired content, kept in the station under `__ore` for reference.
 
@@ -2047,6 +2047,8 @@ Retired content, kept in the station under `__ore` for reference.
 | `ore.GOD.retired_2026-11-29_fw3` | variable, text.reading | `GOD` | 1 | GOD/\*.json · \_\_ore.retired_2026-11-29_fw3 | owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29. |
 | `ore.GOD.retired_2026-11-29_humanized.in_candidates` | variable, text.reading | `GOD` | 1 | GOD/\*.json · \_\_ore.retired_2026-11-29_humanized<br>Files: zhengguan | owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" Retired 2026-11-29. Replaced by: the live field GOD.decade_lines. |
 | `ore.GOD.retired_2026-09-20_batch3.in_candidates` | variable, text.reading | `GOD` | 3 | GOD/\*.json · \_\_ore.retired_2026-09-20_batch3<br>Files: zhengyin | Retired content, kept in the station. Retired 2026-09-20. Replaced by: the live field GOD.domains. |
+| `ore.GOD.retired_2026-12-04_beta1_rescore.in_candidates` | variable, text.reading | `GOD` | 2 | GOD/\*.json · \_\_ore.retired_2026-12-04_beta1_rescore<br>Files: bijian, shangguan | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 2 of them in GOD. The set holds each line as it read before the batch (commit 1832055). Retired 2026-12-04. Replaced by: the live field GOD.decade_lines. |
+| `ore.GOD.retired_2026-12-04_beta1_final.in_candidates` | variable, text.reading | `GOD` | 102 | GOD/\*.json · \_\_ore.retired_2026-12-04_beta1_final<br>Files: all 10 files of GOD | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 102 of them in GOD. The set holds each line as it read before the pass (commit c961787). Retired 2026-12-04. Replaced by: the live field GOD.decade_lines. |
 | `ore.POSITION.domains_round1_retired_2026-10-21.in_candidates` | variable, text.reading | `POSITION` | 407 | POSITION/\*.json · \_\_ore.domains_round1_retired_2026-10-21<br>Files: bijian_day_branch, bijian_hour_branch, bijian_hour_stem, bijian_month_branch, bijian_year_branch, bijian_year_stem, jiecai_day_branch, jiecai_hour_branch, jiecai_hour_stem, jiecai_month_branch, jiecai_month_stem, jiecai_year_branch, jiecai_year_stem, piancai_day_branch, piancai_hour_branch, piancai_hour_stem, piancai_month_branch, piancai_month_stem, piancai_year_branch, piancai_year_stem, pianyin_day_branch, pianyin_hour_branch, pianyin_hour_stem, pianyin_month_branch, pianyin_month_stem, pianyin_year_branch, pianyin_year_stem, qisha_day_branch, qisha_hour_branch, qisha_hour_stem, qisha_month_branch, qisha_month_stem, qisha_year_branch, qisha_year_stem, shangguan_day_branch, shangguan_hour_branch, shangguan_hour_stem, shangguan_month_branch, shangguan_month_stem, shangguan_year_branch, shangguan_year_stem, shishen_day_branch, shishen_hour_branch, shishen_hour_stem, shishen_month_branch, shishen_month_stem, shishen_year_branch, shishen_year_stem, zhengcai_day_branch, zhengcai_hour_branch, zhengcai_hour_stem, zhengcai_month_branch, zhengcai_month_stem, zhengcai_year_branch, zhengcai_year_stem, zhengguan_day_branch, zhengguan_hour_branch, zhengguan_hour_stem, zhengguan_month_branch, zhengguan_month_stem, zhengguan_year_branch, zhengguan_year_stem, zhengyin_day_branch, zhengyin_hour_branch, zhengyin_hour_stem, zhengyin_month_branch, zhengyin_month_stem, zhengyin_year_branch, zhengyin_year_stem | DOM-1 round-1 text replaced by the round-2 revisions (owner B4 A; R2 A 2026-10-21). Kept per the station law: retired text goes to \_\_ore. Retired 2026-10-21. Replaced by: the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.defline. |
 | `ore.POSITION.retired_2026-10-21_section_audit.in_candidates` | variable, text.reading | `POSITION` | 53 | POSITION/\*.json · \_\_ore.retired_2026-10-21_section_audit<br>Files: bijian_day_branch, bijian_month_stem, bijian_year_stem, jiecai_day_branch, jiecai_hour_branch, jiecai_year_branch, jiecai_year_stem, piancai_day_branch, piancai_hour_branch, piancai_month_branch, piancai_month_stem, piancai_year_branch, piancai_year_stem, pianyin_day_branch, pianyin_hour_stem, pianyin_month_branch, pianyin_year_branch, pianyin_year_stem, qisha_year_branch, qisha_year_stem, shangguan_day_branch, shangguan_month_stem, shangguan_year_stem, shishen_day_branch, shishen_hour_stem, shishen_year_branch, zhengcai_day_branch, zhengcai_hour_branch, zhengcai_hour_stem, zhengcai_year_branch, zhengguan_day_branch, zhengguan_hour_branch, zhengguan_month_branch, zhengguan_month_stem, zhengguan_year_branch, zhengyin_hour_stem, zhengyin_month_branch, zhengyin_year_branch | owner 2026-10-17 B4 A (land round 2, re-audit By position); R2 A 2026-10-21 Retired 2026-10-21. Replaced by: the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.defline. |
 | `ore.POSITION.retired_2026-11-14_rulings_round.in_candidates` | variable, text.reading | `POSITION` | 410 | POSITION/\*.json · \_\_ore.retired_2026-11-14_rulings_round<br>Files: all 70 files of POSITION | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. Replaced by: the live field POSITION.domain_climb. |
@@ -2060,6 +2062,8 @@ Retired content, kept in the station under `__ore` for reference.
 | `ore.POSITION.retired_2026-12-01_beta1_audit.in_candidates` | variable, text.reading | `POSITION` | 8 | POSITION/\*.json · \_\_ore.retired_2026-12-01_beta1_audit<br>Files: bijian_month_stem, shangguan_day_branch, shangguan_month_stem, zhengguan_month_branch, zhengguan_month_stem, zhengyin_hour_branch, zhengyin_month_branch, zhengyin_year_branch | Beta 1 content audit 2026-11-30, TWEAK S-006 Retired 2026-12-01. Replaced by: the live field POSITION.turn_catalyst. the live field POSITION.domain_climb. the live field POSITION.health_line. the live field POSITION.reading. the live field POSITION.relations. the live field POSITION.teaser. |
 | `ore.POSITION.retired_2026-11-14_p0_wording.in_candidates` | variable, text.reading | `POSITION` | 22 | POSITION/\*.json · \_\_ore.retired_2026-11-14_p0_wording<br>Files: bijian_year_stem, jiecai_year_stem, piancai_day_branch, piancai_hour_branch, piancai_year_branch, piancai_year_stem, pianyin_month_branch, qisha_hour_branch, qisha_year_stem, shangguan_hour_stem, shishen_day_branch, shishen_hour_branch, zhengcai_month_branch, zhengcai_month_stem, zhengcai_year_branch, zhengcai_year_stem, zhengyin_month_branch | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. Replaced by: the live field POSITION.teaser. the live field POSITION.domain_readings. the live field POSITION.relations. |
 | `ore.POSITION.retired_2026-11-29_dom_fw2.in_candidates` | variable, text.reading | `POSITION` | 7 | POSITION/\*.json · \_\_ore.retired_2026-11-29_dom_fw2<br>Files: piancai_year_branch, piancai_year_stem, pianyin_month_branch, pianyin_month_stem, shangguan_year_stem, shishen_year_branch, shishen_year_stem | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged Retired 2026-11-29. Replaced by: the live field POSITION.teaser. the live field POSITION.turn_catalyst. |
+| `ore.POSITION.retired_2026-12-04_beta1_rescore.in_candidates` | variable, text.reading | `POSITION` | 222 | POSITION/\*.json · \_\_ore.retired_2026-12-04_beta1_rescore<br>Files: bijian_day_branch, bijian_hour_branch, bijian_month_branch, bijian_month_stem, bijian_year_branch, jiecai_day_branch, jiecai_hour_branch, jiecai_hour_stem, jiecai_month_branch, jiecai_year_branch, jiecai_year_stem, piancai_day_branch, piancai_hour_stem, piancai_month_branch, piancai_year_branch, piancai_year_stem, pianyin_day_branch, pianyin_hour_branch, pianyin_hour_stem, pianyin_month_branch, pianyin_month_stem, pianyin_year_branch, pianyin_year_stem, qisha_day_branch, qisha_hour_branch, qisha_hour_stem, qisha_month_branch, qisha_year_branch, qisha_year_stem, shangguan_day_branch, shangguan_hour_branch, shangguan_hour_stem, shangguan_month_branch, shangguan_month_stem, shangguan_year_branch, shishen_day_branch, shishen_hour_branch, shishen_hour_stem, shishen_month_stem, shishen_year_branch, shishen_year_stem, zhengcai_day_branch, zhengcai_hour_branch, zhengcai_hour_stem, zhengcai_month_branch, zhengcai_month_stem, zhengcai_year_branch, zhengcai_year_stem, zhengguan_day_branch, zhengguan_hour_branch, zhengguan_hour_stem, zhengguan_month_branch, zhengguan_month_stem, zhengguan_year_branch, zhengguan_year_stem, zhengyin_day_branch, zhengyin_hour_branch, zhengyin_hour_stem, zhengyin_month_branch, zhengyin_month_stem, zhengyin_year_branch, zhengyin_year_stem | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 222 of them in POSITION. The set holds each line as it read before the batch (commit 1832055). Retired 2026-12-04. Replaced by: the live field POSITION.reading. the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.turn_friction. the live field POSITION.health_line. the live field POSITION.teaser. the live field POSITION.relations. the live field POSITION.turn_catalyst. the live field POSITION.shadow_line. |
+| `ore.POSITION.retired_2026-12-04_beta1_final.in_candidates` | variable, text.reading | `POSITION` | 206 | POSITION/\*.json · \_\_ore.retired_2026-12-04_beta1_final<br>Files: bijian_day_branch, bijian_hour_branch, bijian_hour_stem, bijian_month_branch, bijian_month_stem, jiecai_day_branch, jiecai_hour_branch, jiecai_hour_stem, jiecai_month_branch, jiecai_year_branch, jiecai_year_stem, piancai_day_branch, piancai_hour_branch, piancai_hour_stem, piancai_month_stem, piancai_year_branch, piancai_year_stem, pianyin_day_branch, pianyin_hour_branch, pianyin_hour_stem, pianyin_month_branch, pianyin_year_stem, qisha_day_branch, qisha_hour_branch, qisha_hour_stem, qisha_month_branch, qisha_year_stem, shangguan_day_branch, shangguan_hour_branch, shangguan_hour_stem, shangguan_month_branch, shangguan_month_stem, shangguan_year_branch, shishen_day_branch, shishen_hour_branch, shishen_hour_stem, shishen_month_branch, shishen_month_stem, shishen_year_branch, shishen_year_stem, zhengcai_day_branch, zhengcai_hour_branch, zhengcai_hour_stem, zhengcai_month_branch, zhengcai_month_stem, zhengcai_year_branch, zhengcai_year_stem, zhengguan_day_branch, zhengguan_hour_branch, zhengguan_hour_stem, zhengguan_month_stem, zhengguan_year_branch, zhengyin_day_branch, zhengyin_hour_branch, zhengyin_hour_stem, zhengyin_month_branch, zhengyin_month_stem, zhengyin_year_branch, zhengyin_year_stem | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 206 of them in POSITION. The set holds each line as it read before the pass (commit c961787). Retired 2026-12-04. Replaced by: the live field POSITION.teaser. the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.reading. the live field POSITION.relations. the live field POSITION.health_line. the live field POSITION.turn_catalyst. the live field POSITION.turn_friction. the live field POSITION.shadow_line. |
 | `ore.STEM.retired_2026-11-29_yn1` | variable, text.reading | `STEM` | 10 | STEM/\*.json · \_\_ore.retired_2026-11-29_yn1 | owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29. Replaced by: the live field STEM.yourNature_desc. |
 | `ore.STEM.note.in_candidates` | variable, text.reading | `STEM` | 10 | STEM/\*.json · \_\_ore.note<br>Files: all 10 files of STEM | legacy corpus carried as mining material (fates pending rulings incl. §7 #4 / provisional R4) A note only, not content. |
 | `ore.STEM.ore_gifts_shadows_note.in_candidates` | variable, text.reading | `STEM` | 10 | STEM/\*.json · \_\_ore.ore_gifts_shadows_note<br>Files: all 10 files of STEM | MINED 2026-08-05 — the ore gifts/shadows were rewritten into the candidates-level tagged pools above (band-tier campaign block B); priors in git. A note only, not content. |
@@ -2114,6 +2118,8 @@ Retired content, kept in the station under `__ore` for reference.
 | `ore.TEMPLATED.retired_2026-11-14_bc1` | variable, text.reading | `TEMPLATED` | 1 | TEMPLATED/\*.json · \_\_ore.retired_2026-11-14_bc1<br>Files: tpl_type | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. |
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_world_wood-snake_lived` | variable, text.reading | `TEMPLATED` | 1 | TEMPLATED/\*.json · \_\_ore.replaced_2026-12-02_2026-12-02_world_wood-snake_lived<br>Files: tpl_year | Retired content, kept in the station. Retired 2026-12-02. |
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_rename_54` | variable, text.reading | `TEMPLATED` | 1 | TEMPLATED/\*.json · \_\_ore.replaced_2026-12-02_2026-12-02_rename_54<br>Files: tpl_year | Retired content, kept in the station. Retired 2026-12-02. |
+| `ore.TEMPLATED.retired_2026-12-04_beta1_rescore.in_candidates` | variable, text.reading | `TEMPLATED` | 131 | TEMPLATED/\*.json · \_\_ore.retired_2026-12-04_beta1_rescore<br>Files: tpl_depth, tpl_domains | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 131 of them in TEMPLATED. The set holds each line as it read before the batch (commit 1832055). Retired 2026-12-04. |
+| `ore.TEMPLATED.retired_2026-12-04_beta1_final.in_candidates` | variable, text.reading | `TEMPLATED` | 121 | TEMPLATED/\*.json · \_\_ore.retired_2026-12-04_beta1_final<br>Files: tpl_depth, tpl_domains | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 121 of them in TEMPLATED. The set holds each line as it read before the pass (commit c961787). Retired 2026-12-04. |
 | `ore.TG_PATTERN.retired_2026-11-29_humanized` | variable, text.reading | `TG_PAIRING` | 27 | TG_PATTERN/\*.json · \_\_ore.retired_2026-11-29_humanized | owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29. Replaced by: the live field TG_PATTERN.line. the live field TG_PATTERN.reading. the live field TG_PATTERN.fused_line. |
 | `ore.TG_PATTERN.domains_round1_retired_2026-10-21.in_candidates` | variable, text.reading | `TG_PAIRING` | 31 | TG_PATTERN/\*.json · \_\_ore.domains_round1_retired_2026-10-21<br>Files: all 9 files of TG_PATTERN | DOM-1 round-1 text replaced by the round-2 revisions (owner B4 A; R2 A 2026-10-21). Kept per the station law: retired text goes to \_\_ore. Retired 2026-10-21. Replaced by: the live field TG_PATTERN.domain_lines. the live field TG_PATTERN.fused_line. |
 | `ore.TG_PATTERN.retired_2026-11-14_rulings_round.in_candidates` | variable, text.reading | `TG_PAIRING` | 22 | TG_PATTERN/\*.json · \_\_ore.retired_2026-11-14_rulings_round<br>Files: all 9 files of TG_PATTERN | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. Replaced by: the live field TG_PATTERN.domain_lines. the live field TG_PATTERN.fused_line. |
@@ -2122,6 +2128,7 @@ Retired content, kept in the station under `__ore` for reference.
 | `ore.TG_PATTERN.retired_2026-11-29_au.in_candidates` | variable, text.reading | `TG_PAIRING` | 1 | TG_PATTERN/\*.json · \_\_ore.retired_2026-11-29_au<br>Files: sha_yin_xiang_sheng | owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A) Retired 2026-11-29. Replaced by: the live field TG_PATTERN.domain_lines. |
 | `ore.TG_PATTERN.retired_2026-11-14_fw1` | variable, text.reading | `TG_PAIRING` | 1 | TG_PATTERN/\*.json · \_\_ore.retired_2026-11-14_fw1 | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) Retired 2026-11-14. |
 | `ore.TG_PATTERN.retired_2026-12-01_beta1_audit.in_candidates` | variable, text.reading | `TG_PAIRING` | 1 | TG_PATTERN/\*.json · \_\_ore.retired_2026-12-01_beta1_audit<br>Files: shang_guan_pei_yin | Beta 1 content audit 2026-11-30, TWEAK D-019 Retired 2026-12-01. Replaced by: the live field TG_PATTERN.domain_lines. |
+| `ore.TG_PATTERN.retired_2026-12-04_beta1_rescore.in_candidates` | variable, text.reading | `TG_PAIRING` | 4 | TG_PATTERN/\*.json · \_\_ore.retired_2026-12-04_beta1_rescore<br>Files: guan_yin_xiang_sheng, shang_guan_pei_yin, shi_shang_sheng_cai, shishen_zhi_sha | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 4 of them in TG_PATTERN. The set holds each line as it read before the batch (commit 1832055). Retired 2026-12-04. Replaced by: the live field TG_PATTERN.domain_lines. the live field TG_PATTERN.fused_line. |
 | `ore.FUNCTION_METRICS.Action.retired_gloss` | variable, text.reading | `FUNCTION_MEASURE·BAND × 75` | 15 | FUNCTION_METRICS/Action.json · retired_gloss | Retired draft of 2026-10-15 (owner: no level lines, static bars). Owner ruling CBR-1 A of 2026-12-03 revives these lines: the five files hold 75, which are the planned variable MEASURES.function_line. Retired 2026-10-15. Replaced by: MEASURES.function_line (planned, CBR-1 A). |
 | `ore.FUNCTION_METRICS.Body.retired_gloss` | variable, text.reading | `FUNCTION_MEASURE·BAND × 75` | 15 | FUNCTION_METRICS/Body.json · retired_gloss | Retired draft of 2026-10-15 (owner: no level lines, static bars). Owner ruling CBR-1 A of 2026-12-03 revives these lines: the five files hold 75, which are the planned variable MEASURES.function_line. Retired 2026-10-15. Replaced by: MEASURES.function_line (planned, CBR-1 A). |
 | `ore.FUNCTION_METRICS.Expression.retired_gloss` | variable, text.reading | `FUNCTION_MEASURE·BAND × 75` | 15 | FUNCTION_METRICS/Expression.json · retired_gloss | Retired draft of 2026-10-15 (owner: no level lines, static bars). Owner ruling CBR-1 A of 2026-12-03 revives these lines: the five files hold 75, which are the planned variable MEASURES.function_line. Retired 2026-10-15. Replaced by: MEASURES.function_line (planned, CBR-1 A). |
@@ -2196,7 +2203,7 @@ An icon no page of the new design draws.
 | `icon.inline:537427` | icon, icon |   | 1 | src/components/dashboard/MonthPage.jsx:271, src/components/dashboard/DayPage.jsx:195 | Inline drawings with no id: no page of the new design draws it. |
 | `icon.inline:5c6fb4` | icon, icon |   | 1 | src/components/reading/ReadingDayMasterCard.jsx:168 | Inline drawings with no id: no page of the new design draws it. |
 | `icon.inline:98b418` | icon, icon |   | 1 | src/components/dashboard/MonthPage.jsx:278, src/components/dashboard/DayPage.jsx:203 | Inline drawings with no id: no page of the new design draws it. |
-| `icon.inline:b0d306` | icon, icon |   | 1 | src/components/share/ShareCardOverlay.jsx:73 | Inline drawings with no id: no page of the new design draws it. |
+| `icon.inline:b0d306` | icon, icon |   | 1 | src/components/share/ShareCardOverlay.jsx, a file removed on 2026-12-04 (commit 06f6eaf) | An inline drawing with no id that no page of the new design drew. The file that held it was removed on 2026-12-04 with the other orphan share files, so the drawing is no longer in the code. The row stays as the record. |
 | `icon.inline:d66f38` | icon, icon |   | 1 | src/components/journey/JourneyStage.jsx:534 | Inline drawings with no id: no page of the new design draws it. |
 
 ### `image_unused` · 8 rows

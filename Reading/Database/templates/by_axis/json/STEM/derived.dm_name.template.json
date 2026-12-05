@@ -1,0 +1,76 @@
+{
+  "$template": "derived.dm_name",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable derived.dm_name, with nothing to write: the engine or the app works the value out. It gives the variable one file in the folder of its axis, and each slot says where the value comes from.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:241d229b2587319833c7111081b691d599a93b799dcb7a09bfeeb64f64dbec73",
+  "seal_parts": "731b10c6dc78feed850d18dfbaca5990494b8e2aeef802ee1c756de382c0726e2f38ce1c73f5b6f8f440469ddcf221d2e8248ad1ab20731680524da61b5df785112f7521a7dd4851a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f58197cbd011ea5073a4e67f9d43ee0c7aa2276d7497ab42d647d885b670c4f4d0e12c7184c47d1bab1e9c75a0861a6a1400bc0090274ebbf71b128993eb0b6f70c7beaf160024ae006f1a8fa30b391c82998e5f01a8ef874c0229a6e477004ee7705979ed133e3cde082",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Nothing to write.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "No code reads this file. The value comes from the place each slot names."
+  },
+  "variable": {
+    "id": "derived.dm_name",
+    "name": "The Day Master's stem, as its character or as polarity and element (庚, Yang Metal)",
+    "type": "derived",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STEM",
+    "display": "STEM",
+    "name": "The ten Day Masters",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/STEM/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 10,
+    "units": 0,
+    "written": 0,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/journey/journeyData.js, buildJourneyModel · stem, stemLit.",
+    "source": {
+      "kind": "code",
+      "path": "components/journey/journeyData.js",
+      "key": "buildJourneyModel · stem, stemLit"
+    }
+  },
+  "slot_states": {
+    "computed": "The engine works the value out, or it is a fact of the chart. Nothing is written for it."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 0,
+    "computed": 10,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"甲","member":"甲","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"甲"}},
+    {"slot":"乙","member":"乙","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"乙"}},
+    {"slot":"丙","member":"丙","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"丙"}},
+    {"slot":"丁","member":"丁","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"丁"}},
+    {"slot":"戊","member":"戊","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"戊"}},
+    {"slot":"己","member":"己","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"己"}},
+    {"slot":"庚","member":"庚","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"庚"}},
+    {"slot":"辛","member":"辛","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"辛"}},
+    {"slot":"壬","member":"壬","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"壬"}},
+    {"slot":"癸","member":"癸","state":"computed","at":{"kind":"code","file":"Elementum_App/src/components/journey/journeyData.js","key":"buildJourneyModel · stem, stemLit","entry":"癸"}}
+  ]
+}

@@ -17,6 +17,9 @@
 //      fewer than NNN lines, or is no longer there.
 //   4. Every axis flagged NEW_AXIS that has a folder of its own under
 //      by_axis/json/ with a station JSON file in it.
+//   5. Every placeholder template that is behind the station: it points at other
+//      station keys than the station holds today (tools/datamap/templates.mjs
+//      finds them, and tools/qa-data-var-map.mjs hands the list to report()).
 //
 // Nothing here fails a check: a difference is a warning, so `npm run check`
 // stays green when a content session writes lines. tools/qa-data-var-map.mjs
@@ -72,13 +75,15 @@ function countLines(value, rule) {
 // ---- the station, read once
 export function readStation(root = REPO_ROOT) {
   const dir = path.join(root, STATION_DIR)
-  const folders = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith('_')).map((d) => d.name).sort()
+  // A folder whose name starts with `_` or `00_` is not a station folder (00_NEW_AXES, 00_NO_AXIS). A file that
+  // ends in .template.json is a placeholder of the map (tools/datamap/templates.mjs), not a station file.
+  const folders = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith('_') && !d.name.startsWith('00_')).map((d) => d.name).sort()
   const registry = {} // folder -> key -> [{ file, value }]
   const templated = {} // file -> { units: { key: text } | null, templates: { name: value } }
   const ore = {} // folder -> set name -> files that hold it
   const filesOf = {}
   for (const folder of folders) {
-    const files = fs.readdirSync(path.join(dir, folder)).filter((f) => f.endsWith('.json')).sort()
+    const files = fs.readdirSync(path.join(dir, folder)).filter((f) => f.endsWith('.json') && !f.endsWith('.template.json')).sort()
     filesOf[folder] = files.map((f) => f.slice(0, -5))
     for (const f of files) {
       const name = f.slice(0, -5)
@@ -158,13 +163,20 @@ function idFamily(id, file) {
 }
 const isPrefix = (a, b) => a.length <= b.length && a.every((x, i) => x === b[i])
 
-// ---- the recount
-export function recount(map, opts = {}) {
-  const root = opts.root || REPO_ROOT
-  const st = readStation(root)
-  const rows = []
-  const notes = []
+// Every line of text under a value, with the way to it: [{ steps: ['gifts', 0, 'phrase'], leaf: 'phrase', names: [] }].
+// `names` holds the name an item of a list gives itself under `key` (a bar of a measure: independence), which the way
+// to the line does not spell.
+function* leafPaths(v, steps = [], name = '', names = []) {
+  if (isText(v)) yield { steps, leaf: name, names }
+  else if (Array.isArray(v)) for (let i = 0; i < v.length; i++) yield* leafPaths(v[i], [...steps, i], name, v[i] && typeof v[i] === 'object' && typeof v[i].key === 'string' ? [...names, v[i].key] : names)
+  else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) yield* leafPaths(x, [...steps, k], k, names)
+}
+const keptLeaves = (value, rule) => [...leafPaths(value)].filter((l) => !(rule && rule.only && !rule.only.includes(l.leaf)) && !(rule && rule.skip && rule.skip.includes(l.leaf)))
+// The way to a line as a key a reader can follow: candidates.gifts[0].phrase
+const keyText = (steps) => steps.reduce((out, x) => (typeof x === 'number' ? `${out}[${x}]` : /^[A-Za-z_$][\w$]*$/.test(x) ? `${out}.${x}` : `${out}[${JSON.stringify(x)}]`), 'candidates')
 
+// ---- who claims what in the station: the place of every variable, and the keys each unit family holds
+export function claimsOf(map, st) {
   // -- who claims what
   // Registry keys and templates: claimants by place. Unit families: claimants by file, with the family each names.
   const regClaims = {} // `${folder}|${key}` -> [{ who, files, v }]
@@ -231,9 +243,54 @@ export function recount(map, opts = {}) {
       if (c) (c.late ||= []).push(u)
       else still.push(u)
     }
-    for (const c of list) if (c.late) { c.keys.push(...c.late); delete c.late }
+    for (const c of list) if (c.late) { c.keys.push(...c.late.map((u) => ({ ...u, late: true }))); delete c.late }
     unitsLeft[file] = still
   }
+
+  return { stationVars, placeOf, regClaims, tplClaims, unitClaims, oreClaims, unitsLeft }
+}
+
+// Every line of text the station holds for one variable, in the order of the station, with the place of each:
+//   [{ file: 'STEM/jia.json', key: 'candidates.manifesto', tokens: ['jia'] }]
+// `file` is relative to by_axis/json. `key` is the way to the line inside the file. `tokens` are the words that
+// name the cell: the file name of a member file, the keys on the way down, or the parts of a unit key after
+// the family the variable names. Gives [] for a variable with no place of its own in the station.
+// The count of this list is the count the recount sets against `written`.
+export function linesOfVariable(v, claims, st) {
+  const place = claims.placeOf.get(v.id)
+  if (!place) return []
+  const rule = LEAF_RULES[v.id]
+  const out = []
+  const words = (steps) => steps.filter((x) => typeof x === 'string')
+  if (place.shape === 'registry') {
+    const all = (st.registry[place.folder] || {})[place.key] || []
+    const others = (claims.regClaims[`${place.folder}|${place.key}`] || []).filter((c) => c.files)
+    const mine = place.files ? all.filter((x) => place.files.includes(x.file)) : all.filter((x) => !others.some((c) => c.files.includes(x.file)))
+    for (const x of mine) for (const l of keptLeaves(x.value, rule)) out.push({ file: `${place.folder}/${x.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [x.file, ...l.names, ...words(l.steps)] })
+  } else if (place.shape === 'template') {
+    const t = st.templated[place.file]
+    if (t && place.key in t.templates) for (const l of keptLeaves(t.templates[place.key], rule)) out.push({ file: `TEMPLATED/${place.file}.json`, key: keyText([place.key, ...l.steps]), tokens: [...l.names, ...words(l.steps)] })
+  } else if (place.shape === 'units') {
+    const c = (claims.unitClaims[place.file] || []).find((x) => x.v === v)
+    for (const u of c ? c.keys.filter((k) => isText(k.text)) : []) {
+      const m = /^([A-Z][A-Z_]*)(?: (\S+))? · (.*)$/.exec(u.key)
+      const parts = m ? m[3].split('.') : u.key.split('.')
+      // the value after the namespace names a member too (ENERGY action, SEASON xin.zi), but not the file name of a TEMPLATED or PUSH key
+      const idParts = m && m[2] && m[1] !== 'TEMPLATED' && m[1] !== 'PUSH' ? m[2].split('.') : []
+      const lead = u.late ? c.fallback.parts.length : c.fam.parts.length
+      out.push({ file: `TEMPLATED/${place.file}.json`, key: keyText(['units', u.key]), tokens: [...idParts, ...parts.slice(lead)], unit: u.key })
+    }
+  }
+  return out
+}
+
+// ---- the recount
+export function recount(map, opts = {}) {
+  const root = opts.root || REPO_ROOT
+  const st = readStation(root)
+  const rows = []
+  const notes = []
+  const { stationVars, placeOf, regClaims, tplClaims, unitClaims, oreClaims, unitsLeft } = claimsOf(map, st)
 
   // -- 1. the lines of each station variable
   for (const v of stationVars) {
@@ -306,7 +363,7 @@ export function recount(map, opts = {}) {
     if (!(a.flags || []).includes('NEW_AXIS')) continue
     const own = path.join(st.dir, a.id)
     if (!fs.existsSync(own) || !fs.statSync(own).isDirectory()) continue
-    const files = fs.readdirSync(own).filter((f) => f.endsWith('.json'))
+    const files = fs.readdirSync(own).filter((f) => f.endsWith('.json') && !f.endsWith('.template.json'))
     if (files.length) homed.push({ axis: a.id, display: a.display, folder: `${STATION_DIR}/${a.id}`, files: files.length, tier: a.new_axis_tier || null })
   }
 
@@ -402,7 +459,9 @@ export function citedLines(map) {
 
 // ---- the report, as lines of text
 const pad = (x, n) => String(x).padEnd(n)
-export function report(r, { all = false } = {}) {
+// `templates` is the list of placeholder templates that are behind the station, with the cure in words
+// ({ behind: [paths], cure }), given by tools/qa-data-var-map.mjs from tools/datamap/templates.mjs.
+export function report(r, { all = false, templates = null } = {}) {
   const out = []
   const saysOf = (row) => `${row.says.written} written${row.says.unreachable ? ` and ${row.says.unreachable} out of reach` : ''}, ${row.says.units} ${row.says.units === 1 ? 'unit' : 'units'}${row.says.signs ? `, signs ${row.says.signs.join(' ') || 'none'}` : ''}`
   const holdsOf = (row) => (row.holds == null ? 'not counted' : `${row.holds} ${row.holds === 1 ? 'line' : 'lines'}${row.signs ? `, signs ${row.signs.join(' ') || 'none'}` : ''}`)
@@ -434,7 +493,21 @@ export function report(r, { all = false } = {}) {
   } else out.push(`  Code lines cited in the source: ${c.cited}. None is past the end of its file.`)
   for (const h of r.new_axis_with_station_files) out.push(`  ${h.display} is flagged NEW_AXIS and has a folder of its own with ${h.files} station ${h.files === 1 ? 'file' : 'files'} (${h.folder}). If that folder is its home, take the flag and new_axis_tier off the axis, its variables and its fields in the source.`)
   for (const n of r.notes) out.push(`  Not counted: ${n}`)
-  const warn = r.differ + r.unclaimed.length + r.retired_unclaimed.length + c.stale.length + c.missing.length + r.new_axis_with_station_files.length
+  const late = templates ? templates.behind : []
+  if (late.length) {
+    out.push(`  Placeholder templates behind the station: ${late.length}. A station key was added, removed or renamed since ${late.length === 1 ? 'it was' : 'they were'} written, so ${late.length === 1 ? 'its pointers are' : 'their pointers are'} not the keys the station holds today.`)
+    for (const p of late.slice(0, 5)) out.push(`    ${p.replace(/^Reading\/Database\/templates\/by_axis\/json\//, '')}`)
+    if (late.length > 5) out.push(`    and ${late.length - 5} more`)
+    out.push(`    To bring ${late.length === 1 ? 'it' : 'them'} in step, from Elementum_App: ${templates.cure}`)
+  } else if (templates) out.push('  Every placeholder template points at the keys the station holds today.')
+  const parked = templates && templates.parked ? templates.parked : []
+  if (parked.length) {
+    out.push(`  Placeholder templates that hold a value with no slot: ${parked.length}. A line a writer wrote left its slot (the slot was renamed or taken out of the map, or its line is now in the station).`)
+    for (const p of parked.slice(0, 5)) out.push(`    ${p.replace(/^Reading\/Database\/templates\/by_axis\/json\//, '')}`)
+    if (parked.length > 5) out.push(`    and ${parked.length - 5} more`)
+    out.push(`    ${templates.parked_cure}`)
+  }
+  const warn = r.differ + r.unclaimed.length + r.retired_unclaimed.length + c.stale.length + c.missing.length + r.new_axis_with_station_files.length + late.length + parked.length
   out.push(warn ? `  ${warn} ${warn === 1 ? 'warning' : 'warnings'} of the recount. A warning never fails the check. To bring the map in step: Reading/Database/datamap/README.md, "The recount".` : '  No warning of the recount.')
   return out
 }

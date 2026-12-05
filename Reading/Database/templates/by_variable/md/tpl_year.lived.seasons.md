@@ -13,7 +13,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Type | text.reading |
 | Axis and count | FAMILY·PERIOD·POLE × 13, each year sign |
 | Axis | `FAMILY_PERIOD_POLE`: Function of a period's energy by grow, release, even (computed) |
-| Each year sign | Written again for each sign of `JIAZI` × 60. Signs written: 乙巳 (1). By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37). |
+| Each year sign | Written again for each sign of `JIAZI` × 60. Signs written: 乙巳 (1). By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37). The next sign due is 丙午: 13 to write, each with an empty slot in the placeholder template. |
 | Forms | 1 |
 | Alternates | 1 |
 | Units | 13 for one year sign |
@@ -32,7 +32,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of FAMILY·PERIOD·POLE × 13
 
-The map holds the rule of this class and no list: FAMILY × POLE, less the cells cut.
+Members: `body.grow`, `body.release`, `body.even`, `mind.grow`, `mind.release`, `expression.grow`, `expression.release`, `expression.even`, `action.grow`, `action.release`, `action.even`, `order.grow`, `order.release`.
 
 ### Station rows (15)
 

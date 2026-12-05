@@ -17,6 +17,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | Nine named pairings of gods from the classics: 食神制杀, 伤官配印, 枭神夺食, 伤官见官, 杀印相生, 比劫夺财, 食伤生财, 财官相生, 官印相生. Each holds only under its classical condition. |
 | Proof of the count | src/content/tgPatterns.js · TG_PATTERNS:20. engine/depth/pairings.js PAIRING_RULES keys: 9 |
 | Station folder | `by_axis/json/TG_PATTERN/` |
+| Folder of its templates | `by_axis/json/TG_PATTERN/` |
 | Status | live |
 | Flags | `AXIS_CHANGED`: REA_01 and the folder call it TG·PATTERN ×9. The contract file gives tgPattern ×5, which is a different and obsolete class (CHART_PATTERN). The map names this one TG_PAIRING (ruling D). |
 | Part of | `TG_PAIRING_DOMAIN` |
@@ -38,7 +39,7 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 
 - [`tpl_depth · TG_PATTERN · blueprint_line`](../../../by_variable/md/tpl_depth.TG_PATTERN.blueprint_line.md) (text.reading, live): Pairing line of the Blueprint
 
-## Obsolete here (10)
+## Obsolete here (11)
 
 Retired keys and fields of this class. Nothing is deleted: the content stays where the row says. The full list is `Reading/Database/datamap/obsolete.json`.
 
@@ -54,10 +55,11 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `ore.TG_PATTERN.retired_2026-11-29_au.in_candidates` | variable | retired_ore | 1 | TG_PATTERN/*.json · __ore.retired_2026-11-29_au | owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A) | the live field TG_PATTERN.domain_lines |
 | `ore.TG_PATTERN.retired_2026-11-14_fw1` | variable | retired_ore | 1 | TG_PATTERN/*.json · __ore.retired_2026-11-14_fw1 | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) |   |
 | `ore.TG_PATTERN.retired_2026-12-01_beta1_audit.in_candidates` | variable | retired_ore | 1 | TG_PATTERN/*.json · __ore.retired_2026-12-01_beta1_audit | Beta 1 content audit 2026-11-30, TWEAK D-019 | the live field TG_PATTERN.domain_lines |
+| `ore.TG_PATTERN.retired_2026-12-04_beta1_rescore.in_candidates` | variable | retired_ore | 4 | TG_PATTERN/*.json · __ore.retired_2026-12-04_beta1_rescore | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 4 of them in TG_PATTERN. The set holds each line as it read before the batch (commit 1832055). | the live field TG_PATTERN.domain_lines. the live field TG_PATTERN.fused_line |
 
 ## Classes held inside this folder (1)
 
-The files of this folder also hold the content of one finer class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
+The files of this folder also hold the content of one other class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
@@ -75,10 +77,11 @@ The files of this folder also hold the content of one finer class. Each is an ax
 | Count | 18 |
 | Made of | `TG_PAIRING` × 9, `DOMAIN` × 8 |
 | Cells cut | 54 cut of 72: a pairing targets one to three parts of life |
-| Members | TG_PAIRING × DOMAIN, less the cells cut |
+| Members | `shishen_zhi_sha_Career`, `shishen_zhi_sha_Health`, `shang_guan_pei_yin_Career`, `shang_guan_pei_yin_Mind`, `xiao_shen_duo_shi_Career`, `xiao_shen_duo_shi_Health`, `xiao_shen_duo_shi_Mind`, `shang_guan_jian_guan_Career`, `sha_yin_xiang_sheng_Career`, `sha_yin_xiang_sheng_Mind`, `sha_yin_xiang_sheng_Growth`, `bi_jie_duo_cai_Wealth`, `shi_shang_sheng_cai_Career`, `shi_shang_sheng_cai_Wealth`, `cai_guan_xiang_sheng_Career`, `cai_guan_xiang_sheng_Wealth`, `guan_yin_xiang_sheng_Career`, `guan_yin_xiang_sheng_Mind` |
 | Basis | Each classical pairing is filed under the one to three parts of life it bears on (食伤生财 under Wealth). |
 | Proof of the count | src/content/tgPatterns.js · TG_PATTERNS:20 |
 | Station folder | `by_axis/json/TG_PATTERN/` |
+| Folder of its templates | `by_axis/json/TG_PATTERN/` |
 | Status | live |
 | New axis tier | to_home: NEW, to home |
 | Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder TG_PATTERN (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
@@ -110,6 +113,18 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 | `TG_PATTERN.trigger_gods` | `TG_PAIRING` | 9 | the gods whose meeting makes the pairing: engine/depth/pairings.js tests them |
 | `TG_PATTERN.target_domains` | `TG_PAIRING` | 9 | the parts of life a pairing line is filed under: domainsResolve.js |
 
-## Retired sets (8)
+## Retired sets (9)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 8 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 9 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (5)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`TG_PATTERN.name_zh.template.json`](TG_PATTERN.name_zh.template.json) | [`TG_PATTERN.name_zh`](../../../by_variable/md/name_zh.md) | `TG_PAIRING` | 9 | 9 | 0 | 0 | 0 |
+| [`TG_PATTERN.name_en.template.json`](TG_PATTERN.name_en.template.json) | [`TG_PATTERN.name_en`](../../../by_variable/md/name_en.md) | `TG_PAIRING` | 9 | 9 | 0 | 0 | 0 |
+| [`TG_PATTERN.fused_line.template.json`](TG_PATTERN.fused_line.template.json) | [`TG_PATTERN.fused_line`](../../../by_variable/md/fused_line.md) | `TG_PAIRING` | 9 | 9 | 0 | 0 | 0 |
+| [`TG_PATTERN.domain_lines.template.json`](TG_PATTERN.domain_lines.template.json) | [`TG_PATTERN.domain_lines`](../../../by_variable/md/domain_lines.md) | `TG_PAIRING_DOMAIN` | 18 | 18 | 0 | 0 | 0 |
+| [`tpl_depth.TG_PATTERN.blueprint_line.template.json`](tpl_depth.TG_PATTERN.blueprint_line.template.json) | [`tpl_depth · TG_PATTERN · blueprint_line`](../../../by_variable/md/tpl_depth.TG_PATTERN.blueprint_line.md) | `TG_PAIRING` | 9 | 9 | 0 | 0 | 0 |

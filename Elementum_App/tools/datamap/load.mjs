@@ -221,10 +221,16 @@ export function loadMap(opts = {}) {
         if (!Number.isInteger(pw) || pw < 1 || (v.per_signs_written || []).length !== pw) fail('per_written', i)
         else if (v.written > v.units * pw) fail('units arithmetic', `${i}: written above units × per_written`)
         else if (v.units * pw > v.written + (v.written_unreachable || 0)) fail('units arithmetic', `${i}: a sign written is not whole`)
+        // the next sign due (the owner's ruling on the year signs): one of the signs of the calendar axis, and not one already written
+        if ('per_next_sign' in v) {
+          const sign = v.per_next_sign
+          if (typeof sign !== 'string' || !(pa.members || []).map(String).includes(sign)) fail('per_next_sign is not a sign of the calendar axis', `${i}: ${JSON.stringify(sign)} is not one of the ${pa.count} members of ${v.per}`)
+          else if ((v.per_signs_written || []).includes(sign)) fail('per_next_sign is a sign already written', `${i}: ${sign} is in per_signs_written. Name the sign that is due after it, or take the field out`)
+        }
         ;(varsByAxis[v.per] ||= []).push(v)
       }
     } else {
-      for (const k of ['per_count', 'per_written', 'per_signs_written', 'per_due_next']) if (k in v) fail('a per key on a variable with no per', `${i}: ${k}`)
+      for (const k of ['per_count', 'per_written', 'per_signs_written', 'per_due_next', 'per_next_sign']) if (k in v) fail('a per key on a variable with no per', `${i}: ${k}`)
       if (v.type === 'metric' || v.type === 'derived') {
         if (v.written !== 0) fail('units arithmetic', `${i}: a metric or a derived fact is never written`)
       } else {
@@ -375,6 +381,25 @@ const countBy = (list, fn) => {
 // The totals every output prints. Units of chart classes are what must exist once.
 // A line written again for each year sign, and a variable keyed by the calendar alone, is the need of one year, counted apart.
 // Dormant variables are written and cannot show: nobody writes for them.
+// The units of the year sign due next: for a variable written again for each year sign that names the sign
+// (per_next_sign), the need of one sign, which is its units. Nothing for any other variable.
+export const dueOfSign = (v) => (v.per && v.per_next_sign ? v.units : 0)
+// The signs due next, said one sign at a time: "戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on
+// 6 variables)". A sign whose variables are all lived forms is said as a lived form.
+export function signsDueWords(vars) {
+  const due = vars.filter((v) => dueOfSign(v) > 0)
+  const signs = [...new Set(due.map((v) => v.per_next_sign))]
+  const nf = (n) => Number(n).toLocaleString('en-US')
+  const one = (sign) => {
+    const of = due.filter((v) => v.per_next_sign === sign)
+    const units = of.reduce((n, v) => n + dueOfSign(v), 0)
+    const lived = of.every((v) => v.id.includes('lived.'))
+    return `${lived ? 'the lived form of ' : ''}${sign} (${nf(units)} units on ${nf(of.length)} variable${of.length === 1 ? '' : 's'})`
+  }
+  const parts = signs.map(one)
+  return parts.length < 2 ? parts.join('') : `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}`
+}
+
 export function totalsOf(map) {
   const { axes, variables, pages, obsolete, keys } = map
   const fields = pages.flatMap((p) => p.fields)
@@ -402,6 +427,7 @@ export function totalsOf(map) {
       dormant_units: sum(dormant, (v) => v.units),
       year_need: sum(per, (v) => v.units) + (written ? sum(cal, (v) => v.forms * v.alternates) : 0),
       year_written: sum([...per, ...cal], (v) => v.written),
+      sign_due: sum(per, dueOfSign),
     }
   })
   const all = { type: 'all' }

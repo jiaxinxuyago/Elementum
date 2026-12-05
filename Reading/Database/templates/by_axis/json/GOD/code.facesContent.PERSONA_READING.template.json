@@ -1,0 +1,122 @@
+{
+  "$template": "code.facesContent.PERSONA_READING",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.facesContent.PERSONA_READING, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:b95e03a07ce1147e3bfafdc1a28cc3eeb256f7dc52db9003a1ce31f19cc869ba",
+  "seal_parts": "13025a27dc78feed4fec8179baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca11647ca8f75d50b23042d06e8248ad1c16095c3d9687209fdd04674112f7521792a26c6dea312c89e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f37157a3c203d6991490fa783971589cb83d5fc8083bf67f9d43ee0c7aa2276d7497a56e984f6885b670c5efba4b66d331fb5c48518bae728f27cea4c02afb7f79a9aebbf71b128993eb0b6f70c7baf0bb16c115ff44b5e83f55533fc25ee0024b86a0dea924872977fa36d38ddc44da842255ab3c027ebb7fad6cf97a1e18e5de32ac46a0bcab467bdf5c8d522ac77dff49a261a163aa6b49ca77665a60139e1db537a91126204d6e7c9d5b093574848da9c1aa43e00e3f46ff053390de90900ed130683634bd885c90df5979ea7f2c2528ce574e5a75cb1f3e551cb84e59765833b884caf9fdb989f811f189d4942f437b12393ed5b9253aefb611aada7927609f6a803bf00af0c2518975ade8b8831e0ea442b906a",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.facesContent.PERSONA_READING",
+    "name": "Persona reading sent to the Mentor",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GOD",
+    "display": "GOD",
+    "name": "The ten gods",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/GOD/"
+  },
+  "forms": {
+    "count": 5,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 50,
+    "units": 50,
+    "written": 50,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/content/reading/facesContent.js, PERSONA_READING.",
+    "source": {
+      "kind": "code",
+      "path": "content/reading/facesContent.js",
+      "key": "PERSONA_READING"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 50,
+    "pointer": 50,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"比肩 · part 1","member":"比肩","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"比肩"}},
+    {"slot":"比肩 · part 2","member":"比肩","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"比肩"}},
+    {"slot":"比肩 · part 3","member":"比肩","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"比肩"}},
+    {"slot":"比肩 · part 4","member":"比肩","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"比肩"}},
+    {"slot":"比肩 · part 5","member":"比肩","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"比肩"}},
+    {"slot":"劫财 · part 1","member":"劫财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"劫财"}},
+    {"slot":"劫财 · part 2","member":"劫财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"劫财"}},
+    {"slot":"劫财 · part 3","member":"劫财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"劫财"}},
+    {"slot":"劫财 · part 4","member":"劫财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"劫财"}},
+    {"slot":"劫财 · part 5","member":"劫财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"劫财"}},
+    {"slot":"食神 · part 1","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"食神"}},
+    {"slot":"食神 · part 2","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"食神"}},
+    {"slot":"食神 · part 3","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"食神"}},
+    {"slot":"食神 · part 4","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"食神"}},
+    {"slot":"食神 · part 5","member":"食神","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"食神"}},
+    {"slot":"伤官 · part 1","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"伤官"}},
+    {"slot":"伤官 · part 2","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"伤官"}},
+    {"slot":"伤官 · part 3","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"伤官"}},
+    {"slot":"伤官 · part 4","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"伤官"}},
+    {"slot":"伤官 · part 5","member":"伤官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"伤官"}},
+    {"slot":"偏财 · part 1","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏财"}},
+    {"slot":"偏财 · part 2","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏财"}},
+    {"slot":"偏财 · part 3","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏财"}},
+    {"slot":"偏财 · part 4","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏财"}},
+    {"slot":"偏财 · part 5","member":"偏财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏财"}},
+    {"slot":"正财 · part 1","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正财"}},
+    {"slot":"正财 · part 2","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正财"}},
+    {"slot":"正财 · part 3","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正财"}},
+    {"slot":"正财 · part 4","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正财"}},
+    {"slot":"正财 · part 5","member":"正财","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正财"}},
+    {"slot":"七杀 · part 1","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"七杀"}},
+    {"slot":"七杀 · part 2","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"七杀"}},
+    {"slot":"七杀 · part 3","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"七杀"}},
+    {"slot":"七杀 · part 4","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"七杀"}},
+    {"slot":"七杀 · part 5","member":"七杀","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"七杀"}},
+    {"slot":"正官 · part 1","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正官"}},
+    {"slot":"正官 · part 2","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正官"}},
+    {"slot":"正官 · part 3","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正官"}},
+    {"slot":"正官 · part 4","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正官"}},
+    {"slot":"正官 · part 5","member":"正官","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正官"}},
+    {"slot":"偏印 · part 1","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏印"}},
+    {"slot":"偏印 · part 2","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏印"}},
+    {"slot":"偏印 · part 3","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏印"}},
+    {"slot":"偏印 · part 4","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏印"}},
+    {"slot":"偏印 · part 5","member":"偏印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"偏印"}},
+    {"slot":"正印 · part 1","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正印"}},
+    {"slot":"正印 · part 2","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正印"}},
+    {"slot":"正印 · part 3","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正印"}},
+    {"slot":"正印 · part 4","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正印"}},
+    {"slot":"正印 · part 5","member":"正印","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/reading/facesContent.js","key":"PERSONA_READING","entry":"正印"}}
+  ]
+}

@@ -31,23 +31,19 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of CONDITION·FAMILY × 12
 
-The map holds the rule of this class and no list: CONDITION × FAMILY, less the cells cut.
+One row a member. The text is read from the station file `TEMPLATED/tpl_now_line.json`, which stays the place to edit it.
 
-### Station rows (12)
-
-The rows of this family in `TEMPLATED/tpl_now_line.json`, by station key. The station file stays the place to edit them.
-
-| Station key | Text |
-|---|---|
-| `fn_clause.Overfueled.mind` | It adds to a core that is already full |
-| `fn_clause.Overfueled.order` | It gives your surplus a shape and a use |
-| `fn_clause.Overfueled.action` | It puts your surplus to work |
-| `fn_clause.Overfueled.expression` | It drains off your surplus |
-| `fn_clause.Underfueled.mind` | It refills a core that runs low |
-| `fn_clause.Underfueled.order` | It asks more of a core that is already stretched |
-| `fn_clause.Underfueled.action` | It spends strength you are short of |
-| `fn_clause.Underfueled.expression` | It lets out energy you need to keep |
-| `fn_clause.Balanced.mind` | It keeps your core topped up |
-| `fn_clause.Balanced.order` | It gives your steady strength a shape |
-| `fn_clause.Balanced.action` | It gives your steady strength a job |
-| `fn_clause.Balanced.expression` | It lets your steady strength out |
+| Member | State | Form | Station key | Text |
+|---|---|---|---|---|
+| `Overfueled_mind` | written |   | `fn_clause.Overfueled.mind` | It adds to a core that is already full |
+| `Overfueled_expression` | written |   | `fn_clause.Overfueled.expression` | It drains off your surplus |
+| `Overfueled_action` | written |   | `fn_clause.Overfueled.action` | It puts your surplus to work |
+| `Overfueled_order` | written |   | `fn_clause.Overfueled.order` | It gives your surplus a shape and a use |
+| `Balanced_mind` | written |   | `fn_clause.Balanced.mind` | It keeps your core topped up |
+| `Balanced_expression` | written |   | `fn_clause.Balanced.expression` | It lets your steady strength out |
+| `Balanced_action` | written |   | `fn_clause.Balanced.action` | It gives your steady strength a job |
+| `Balanced_order` | written |   | `fn_clause.Balanced.order` | It gives your steady strength a shape |
+| `Underfueled_mind` | written |   | `fn_clause.Underfueled.mind` | It refills a core that runs low |
+| `Underfueled_expression` | written |   | `fn_clause.Underfueled.expression` | It lets out energy you need to keep |
+| `Underfueled_action` | written |   | `fn_clause.Underfueled.action` | It spends strength you are short of |
+| `Underfueled_order` | written |   | `fn_clause.Underfueled.order` | It asks more of a core that is already stretched |

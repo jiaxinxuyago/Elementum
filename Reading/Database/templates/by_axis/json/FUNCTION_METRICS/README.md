@@ -17,6 +17,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | Three measures for each of the five functions: one for each of its two gods (Independence for 比肩, Competitiveness for 劫财) and one style thread. |
 | Proof of the count | src/content/metrics.js · FUNCTION_METRICS:53. station FUNCTION_METRICS/*.json bars |
 | Station folder | `by_axis/json/FUNCTION_METRICS/` |
+| Folder of its templates | `by_axis/json/FUNCTION_METRICS/` |
 | Status | live |
 | Flags | none |
 | Part of | `FUNCTION_MEASURE_BAND` |
@@ -79,4 +80,13 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 
 ## Retired sets (5)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 5 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 5 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (2)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`FUNCTION_METRICS.bars.template.json`](FUNCTION_METRICS.bars.template.json) | [`FUNCTION_METRICS.bars`](../../../by_variable/md/bars.md) | `FUNCTION_MEASURE` | 60 | 50 | 0 | 0 | 10 |
+| [`metric.function_measure.level.template.json`](metric.function_measure.level.template.json) | [`metric.function_measure.level`](../../../by_variable/md/metric.function_measure.level.md) | `FUNCTION_MEASURE` | 15 | 0 | 15 | 0 | 0 |

@@ -32,7 +32,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of STEM·MONTH × 120
 
-One row a member. The map holds the rule of this class (10 stems x 12 month branches). The members are listed here by the product of its parts. The text is read from the station file `TEMPLATED/tpl_depth.json`, which stays the place to edit it.
+One row a member. The text is read from the station file `TEMPLATED/tpl_depth.json`, which stays the place to edit it.
 
 | Member | State | Form | Station key | Text |
 |---|---|---|---|---|

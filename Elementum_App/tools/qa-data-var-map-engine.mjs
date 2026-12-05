@@ -13,6 +13,9 @@
 //                                                    MORE than the map holds, or a cell the map does not list
 //   --source <dir>     read a scratch copy of the source
 //   --jobs <n>         the number of processes (default: the cores of the machine, four at most)
+//   --dump <file>      also write every cell each run reached, as JSON: { AXIS: [cells, sorted] }. The member
+//                      lists of STRUCTURE_STATE, FAMILY_PERIOD_POLE, YEAR_REACTION_FAMILY_STRENGTH and PERIOD_LEAD
+//                      in axes.json are these cells (tools/datamap/members.mjs says how each list is made)
 //   npm run datamap:engine    the same as the first line
 //
 // It is NOT part of `npm run check`. Run it before a release, and after any change under src/engine
@@ -211,6 +214,11 @@ if (PART) {
     YEAR_REACTION_FAMILY_STRENGTH: { run: 'calendar', reached: cells('YEAR_REACTION_FAMILY_STRENGTH') },
     PERIOD_LEAD: { run: 'calendar', reached: cells('PERIOD_LEAD') },
     TIME_SPAN: { run: 'calendar', reached: cells('TIME_SPAN') },
+  }
+  if (argOf('--dump')) {
+    const dump = Object.fromEntries(Object.entries(PROOFS).map(([id, p]) => [id, [...p.reached].sort()]))
+    fs.writeFileSync(path.resolve(argOf('--dump')), JSON.stringify({ quick: QUICK, charts, cells: dump }, null, 2) + '\n')
+    console.log(`  wrote the cells reached to ${argOf('--dump')}`)
   }
   const fails = []
   const lines = []

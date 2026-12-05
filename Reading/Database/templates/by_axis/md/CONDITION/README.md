@@ -18,6 +18,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | 身强 身弱: whether the Day Master takes in more than it spends. The strength test gives three readings: Overfueled, Balanced, Underfueled. |
 | Proof of the count | src/components/journey/journeyData.js · CONDITION:123. keyed by band: concentrated, balanced, open (contract BANDS). APPROACH adds 2 remedy terms: Channel, Refill. The station folder CONDITION holds 5 files = 3 conditions + 2 remedies |
 | Station folder | `by_axis/json/CONDITION/` |
+| Folder of its templates | `by_axis/json/CONDITION/` |
 | Status | live |
 | Flags | `AXIS_CHANGED`: REA_01 and REA_03 give CONDITION ×3 (+2). The code has two classes, CONDITION 3 and REMEDY 2, and the folder CONDITION holds both (ruling 2). |
 | Part of | `STEM_BAND`, `CONDITION_FAMILY`, `STEM_BAND_PATTERN` |
@@ -69,7 +70,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 
 ## Classes held inside this folder (1)
 
-The files of this folder also hold the content of one finer class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
+The files of this folder also hold the content of one other class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
@@ -87,6 +88,7 @@ The files of this folder also hold the content of one finer class. Each is an ax
 | Basis | The cure for a Day Master out of balance: a strong one is drained or checked (Channel), a weak one is fed (Refill). A Balanced chart needs neither, so the class has two members. |
 | Proof of the count | src/components/journey/journeyData.js · APPROACH:124. APPROACH has 3 keys by band. The balanced one is null, so 2 terms |
 | Station folder | `by_axis/json/CONDITION/` |
+| Folder of its templates | `by_axis/json/CONDITION/` |
 | Status | live |
 | Flags | `AXIS_CHANGED`: REA_01 and REA_03 give the two remedies as (+2) under CONDITION. The code has them as a class of their own (journeyData.js APPROACH), and the map records REMEDY as its own axis (ruling 2). |
 | Note | Held in the folder CONDITION as channel.json and refill.json (ruling 2). |
@@ -125,4 +127,23 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 
 ## Retired sets (2)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 2 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 2 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (12)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`CONDITION.term.template.json`](CONDITION.term.template.json) | [`CONDITION.term`](../../../by_variable/md/term.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |
+| [`CONDITION.defline.template.json`](CONDITION.defline.template.json) | [`CONDITION.defline`](../../../by_variable/md/defline.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |
+| [`CONDITION.fold_verdict.template.json`](CONDITION.fold_verdict.template.json) | [`CONDITION.fold_verdict`](../../../by_variable/md/fold_verdict.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |
+| [`CONDITION.reading.template.json`](CONDITION.reading.template.json) | [`CONDITION.reading`](../../../by_variable/md/reading.md) | `CONDITION` | 57 | 55 | 0 | 0 | 2 |
+| [`CONDITION.run_line.template.json`](CONDITION.run_line.template.json) | [`CONDITION.run_line`](../../../by_variable/md/run_line.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |
+| [`CONDITION.run_short.template.json`](CONDITION.run_short.template.json) | [`CONDITION.run_short`](../../../by_variable/md/run_short.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |
+| [`CONDITION.run_headline.template.json`](CONDITION.run_headline.template.json) | [`CONDITION.run_headline`](../../../by_variable/md/run_headline.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |
+| [`CONDITION.appr_tail.template.json`](CONDITION.appr_tail.template.json) | [`CONDITION.appr_tail`](../../../by_variable/md/appr_tail.md) | `REMEDY` | 2 | 2 | 0 | 0 | 0 |
+| [`REMEDY.term.template.json`](REMEDY.term.template.json) | [`REMEDY.term`](../../../by_variable/md/term.md) | `REMEDY` | 2 | 2 | 0 | 0 | 0 |
+| [`tpl_ladder.condition.template.json`](tpl_ladder.condition.template.json) | [`tpl_ladder · condition`](../../../by_variable/md/tpl_ladder.condition.md) | `CONDITION` | 9 | 9 | 0 | 0 | 0 |
+| [`tpl_now_line.core.template.json`](tpl_now_line.core.template.json) | [`tpl_now_line · core`](../../../by_variable/md/tpl_now_line.core.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |
+| [`icon.ic-condition.template.json`](icon.ic-condition.template.json) | [`icon.ic-condition`](../../../by_variable/md/icon.ic-condition.md) | `CONDITION` | 3 | 3 | 0 | 0 | 0 |

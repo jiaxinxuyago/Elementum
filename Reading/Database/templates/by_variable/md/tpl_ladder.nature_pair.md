@@ -33,31 +33,27 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of ELEMENT_PAIR_OTHER × 20
 
-The map holds the rule of this class and no list: ELEMENT × ELEMENT, less the cells cut.
+One row a member. The text is read from the station file `TEMPLATED/tpl_ladder.json`, which stays the place to edit it.
 
-### Station rows (20)
-
-The rows of this family in `TEMPLATED/tpl_ladder.json`, by station key. The station file stays the place to edit them.
-
-| Station key | Text |
-|---|---|
-| `nature_pair.Wood.Water` | Water is rain and river: it soaks the roots that feed a tree. |
-| `nature_pair.Wood.Fire` | Fire is heat and light: the flame that a tree's wood becomes. |
-| `nature_pair.Wood.Earth` | Earth is the ground: the soil a tree's roots break open. |
-| `nature_pair.Wood.Metal` | Metal is the blade: the pruning edge that shapes a tree. |
-| `nature_pair.Fire.Wood` | Wood is fuel: the kindling a fire lives on. |
-| `nature_pair.Fire.Earth` | Earth is the ground: the hearth where a fire leaves its warmth. |
-| `nature_pair.Fire.Metal` | Metal is ore and steel: what a fire softens and shapes. |
-| `nature_pair.Fire.Water` | Water is rain and river: what keeps a fire in bounds. |
-| `nature_pair.Earth.Fire` | Fire is heat and light: the sun that warms the ground. |
-| `nature_pair.Earth.Metal` | Metal is ore: what the ground brings up from inside it. |
-| `nature_pair.Earth.Water` | Water is rain and river: what the ground holds and channels. |
-| `nature_pair.Earth.Wood` | Wood is a tree: the roots that hold a hillside in place. |
-| `nature_pair.Metal.Earth` | Earth is the ground: it holds and it absorbs. |
-| `nature_pair.Metal.Wood` | Wood is a tree that keeps reaching. |
-| `nature_pair.Metal.Water` | Water is flow: the river that carries things out. |
-| `nature_pair.Metal.Fire` | Fire is heat and light: the forge that shapes metal. |
-| `nature_pair.Water.Metal` | Metal is stone and ore: the rock a spring rises from. |
-| `nature_pair.Water.Wood` | Wood is a tree: what grows wherever water goes. |
-| `nature_pair.Water.Fire` | Fire is heat and light: what water cools and puts out. |
-| `nature_pair.Water.Earth` | Earth is the ground: the banks that give a river its course. |
+| Member | State | Form | Station key | Text |
+|---|---|---|---|---|
+| `wood_fire` | written |   | `nature_pair.Wood.Fire` | Fire is heat and light: the flame that a tree's wood becomes. |
+| `wood_earth` | written |   | `nature_pair.Wood.Earth` | Earth is the ground: the soil a tree's roots break open. |
+| `wood_metal` | written |   | `nature_pair.Wood.Metal` | Metal is the blade: the pruning edge that shapes a tree. |
+| `wood_water` | written |   | `nature_pair.Wood.Water` | Water is rain and river: it soaks the roots that feed a tree. |
+| `fire_wood` | written |   | `nature_pair.Fire.Wood` | Wood is fuel: the kindling a fire lives on. |
+| `fire_earth` | written |   | `nature_pair.Fire.Earth` | Earth is the ground: the hearth where a fire leaves its warmth. |
+| `fire_metal` | written |   | `nature_pair.Fire.Metal` | Metal is ore and steel: what a fire softens and shapes. |
+| `fire_water` | written |   | `nature_pair.Fire.Water` | Water is rain and river: what keeps a fire in bounds. |
+| `earth_wood` | written |   | `nature_pair.Earth.Wood` | Wood is a tree: the roots that hold a hillside in place. |
+| `earth_fire` | written |   | `nature_pair.Earth.Fire` | Fire is heat and light: the sun that warms the ground. |
+| `earth_metal` | written |   | `nature_pair.Earth.Metal` | Metal is ore: what the ground brings up from inside it. |
+| `earth_water` | written |   | `nature_pair.Earth.Water` | Water is rain and river: what the ground holds and channels. |
+| `metal_wood` | written |   | `nature_pair.Metal.Wood` | Wood is a tree that keeps reaching. |
+| `metal_fire` | written |   | `nature_pair.Metal.Fire` | Fire is heat and light: the forge that shapes metal. |
+| `metal_earth` | written |   | `nature_pair.Metal.Earth` | Earth is the ground: it holds and it absorbs. |
+| `metal_water` | written |   | `nature_pair.Metal.Water` | Water is flow: the river that carries things out. |
+| `water_wood` | written |   | `nature_pair.Water.Wood` | Wood is a tree: what grows wherever water goes. |
+| `water_fire` | written |   | `nature_pair.Water.Fire` | Fire is heat and light: what water cools and puts out. |
+| `water_earth` | written |   | `nature_pair.Water.Earth` | Earth is the ground: the banks that give a river its course. |
+| `water_metal` | written |   | `nature_pair.Water.Metal` | Metal is stone and ore: the rock a spring rises from. |

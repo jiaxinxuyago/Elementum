@@ -1,0 +1,71 @@
+{
+  "$template": "icon.fn",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable icon.fn, with nothing to write: every icon is drawn. It gives the variable one file in the folder of its axis, and each slot says where the icon comes from.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:742dd28d78750a6b4ce5c6d80f8acd4a4e17e1bfba39166e1da486a10e069480",
+  "seal_parts": "ecdbc432dc78feedb10793bebaca5990494b8e2aeef802ee1c756de382c0726e2f38ce1c10cbfde617d624d1cb685332e8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497ae6a7ec79e74a3844a43600ef1ed9741bc48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7babfc3ee431a46e0f38cfef83e2c854b181a9cb82",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Nothing to write.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "No code reads this file. The value comes from the place each slot names."
+  },
+  "variable": {
+    "id": "icon.fn",
+    "name": "Function mark",
+    "type": "icon",
+    "status": "live"
+  },
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/FAMILY/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 5,
+    "units": 5,
+    "written": 5,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The icon set: Elementum_App/src/icons/readingIcons.js, fn-action, fn-body, fn-expression, fn-mind, fn-order.",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "fn-action, fn-body, fn-expression, fn-mind, fn-order"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 5,
+    "pointer": 5,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"body","member":"body","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"fn-action, fn-body, fn-expression, fn-mind, fn-order","entry":"body"}},
+    {"slot":"mind","member":"mind","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"fn-action, fn-body, fn-expression, fn-mind, fn-order","entry":"mind"}},
+    {"slot":"expression","member":"expression","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"fn-action, fn-body, fn-expression, fn-mind, fn-order","entry":"expression"}},
+    {"slot":"action","member":"action","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"fn-action, fn-body, fn-expression, fn-mind, fn-order","entry":"action"}},
+    {"slot":"order","member":"order","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"fn-action, fn-body, fn-expression, fn-mind, fn-order","entry":"order"}}
+  ]
+}

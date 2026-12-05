@@ -16,6 +16,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | A line or a sentence pattern written once for every reader. No archetype varies it. Its slots fill from other variables. |
 | Proof of the count | no constant: The folder TEMPLATED also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains and the year. Each of those is keyed by its own axis in this catalogue. |
 | Station folder | `by_axis/json/TEMPLATED/` |
+| Folder of its templates | `by_axis/json/TEMPLATED/` |
 | Status | live |
 | Flags | `AXIS_CHANGED`: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34. |
 | Note | The folder TEMPLATED also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains and the year. Each of those is keyed by its own axis in this catalogue. |
@@ -37,13 +38,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | [`tpl_depth · TEMPLATED · seat`](../../../by_variable/md/tpl_depth.TEMPLATED.seat.md) | Heavy decade bow (a seat line gives way to the decade) | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · seat.heavy_decade"] and its family` | guidance.domain.how, guidance.domain.seats |
 | [`tpl_depth · TEMPLATED · seen`](../../../by_variable/md/tpl_depth.TEMPLATED.seen.md) | Seen and unseen closing line | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · seen.close"] and its family` | guidance.blueprint.unseen |
 | [`tpl_depth · TEMPLATED · strongest`](../../../by_variable/md/tpl_depth.TEMPLATED.strongest.md) | Strongest energies line (one element, or two) | text.template | TEMPLATED × 1 | 2 | 1 | 2 | 2 | 0 | live | this folder: `TEMPLATED/tpl_depth.json`, key `units["TEMPLATED tpl_depth · strongest.one"] and its family` | guidance.blueprint.runs |
-| [`tpl_hour_chip · pattern`](../../../by_variable/md/tpl_hour_chip.pattern.md) | Hour chip line (cast without your hour) | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | code: `src/components/reading/ReadingPillarChartCard.jsx`, line 116: "Cast without your hour. Close, not exact.". Station twin no code reads: `TEMPLATED/tpl_hour_chip.json`, key `pattern` | profile.chart |
+| [`tpl_hour_chip · pattern`](../../../by_variable/md/tpl_hour_chip.pattern.md) | Hour chip line (cast without your hour) | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | code: `src/components/reading/ReadingPillarChartCard.jsx`, line 116. Station twin no code reads: `TEMPLATED/tpl_hour_chip.json`, key `pattern` | profile.chart |
 | [`tpl_ladder · naming_footnote`](../../../by_variable/md/tpl_ladder.naming_footnote.md) | ladder: naming footnote | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `naming_footnote` | revelation.naming, reading.daymaster.head |
 | [`tpl_ladder · model_heading`](../../../by_variable/md/tpl_ladder.model_heading.md) | ladder: model heading | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `model_heading` | revelation.story.model, reading.daymaster.five |
 | [`tpl_ladder · model_close`](../../../by_variable/md/tpl_ladder.model_close.md) | ladder: model close | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `model_close` | revelation.story.model |
 | [`tpl_ladder · circle_close`](../../../by_variable/md/tpl_ladder.circle_close.md) | ladder: circle close | text.reading | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `circle_close` | revelation.story.rx, reading.daymaster.type |
 | [`tpl_ladder · need_pattern`](../../../by_variable/md/tpl_ladder.need_pattern.md) | ladder: need pattern | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_ladder.json`, key `need_pattern` | revelation.story.rx, reading.daymaster.type |
-| [`tpl_relation_row · pattern`](../../../by_variable/md/tpl_relation_row.pattern.md) | Relation sentence (an element is your function) | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | code: `src/components/journey/LadderViews.jsx`, line 125: {Element} is your {Function}.. Station twin no code reads: `TEMPLATED/tpl_relation_row.json`, key `pattern`. Also in: components/journey/RunSequence.jsx:69. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216 | revelation.story.energy, reading.dm.energies, reading.energy, reading.energy.fn.open, reading.sheet, almanac.year and 1 more |
+| [`tpl_relation_row · pattern`](../../../by_variable/md/tpl_relation_row.pattern.md) | Relation sentence (an element is your function) | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | code: `src/components/journey/LadderViews.jsx`, line 125. Station twin no code reads: `TEMPLATED/tpl_relation_row.json`, key `pattern`. Also in: components/journey/RunSequence.jsx:69. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216 | revelation.story.energy, reading.dm.energies, reading.energy, reading.energy.fn.open, reading.sheet, almanac.year and 1 more |
 | [`tpl_rx_ribbon · pattern`](../../../by_variable/md/tpl_rx_ribbon.pattern.md) | rx ribbon: pattern | text.template | TEMPLATED × 1 | 1 | 1 | 1 | 1 | 0 | live | this folder: `TEMPLATED/tpl_rx_ribbon.json`, key `pattern` | reading.dm.energies |
 | [`tpl_rx_ribbon · clauses`](../../../by_variable/md/tpl_rx_ribbon.clauses.md) | rx ribbon: clauses | text.template | TEMPLATED × 1 | 2 | 1 | 2 | 2 | 0 | live | this folder: `TEMPLATED/tpl_rx_ribbon.json`, key `clauses` | reading.dm.energies |
 | [`tpl_stars · TEMPLATED · star_void.own`](../../../by_variable/md/tpl_stars.TEMPLATED.star_void.own.md) | Empty Seat note on the Empty Seat's own card | text.reading | TEMPLATED × 1 | 2 | 1 | 2 | 2 | 0 | live | this folder: `TEMPLATED/tpl_stars.json`, key `units["TEMPLATED tpl_stars · star_void.own"] and .own.lived` | guidance.stars.guests |
@@ -177,7 +178,7 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) (text.reading, live): How sure the hour finder is (three lines)
 - [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) (text.template, live): Result page patterns of the hour finder (the runner chip, the add button)
 
-## Obsolete here (56)
+## Obsolete here (58)
 
 Retired keys and fields of this class. Nothing is deleted: the content stays where the row says. The full list is `Reading/Database/datamap/obsolete.json`.
 
@@ -239,10 +240,12 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `ore.TEMPLATED.retired_2026-11-14_bc1` | variable | retired_ore | 1 | TEMPLATED/*.json · __ore.retired_2026-11-14_bc1 | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) |   |
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_world_wood-snake_lived` | variable | retired_ore | 1 | TEMPLATED/*.json · __ore.replaced_2026-12-02_2026-12-02_world_wood-snake_lived | Retired content, kept in the station. |   |
 | `ore.TEMPLATED.replaced_2026-12-02_2026-12-02_rename_54` | variable | retired_ore | 1 | TEMPLATED/*.json · __ore.replaced_2026-12-02_2026-12-02_rename_54 | Retired content, kept in the station. |   |
+| `ore.TEMPLATED.retired_2026-12-04_beta1_rescore.in_candidates` | variable | retired_ore | 131 | TEMPLATED/*.json · __ore.retired_2026-12-04_beta1_rescore | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 131 of them in TEMPLATED. The set holds each line as it read before the batch (commit 1832055). |   |
+| `ore.TEMPLATED.retired_2026-12-04_beta1_final.in_candidates` | variable | retired_ore | 121 | TEMPLATED/*.json · __ore.retired_2026-12-04_beta1_final | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 121 of them in TEMPLATED. The set holds each line as it read before the pass (commit c961787). |   |
 
 ## Other classes with content in this folder's files (116)
 
-The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains, the year and the first reading. Each family is keyed by its own axis, and most of those axes are new and have their card under `_NEW_AXES`. One row a variable, by file.
+The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains, the year and the first reading. Each family is keyed by its own axis, and most of those axes are new and have their card under `00_NEW_AXES`. One row a variable, by file.
 
 | File | Variable | Type | Axis and count | Units | Written | Missing | Status |
 |---|---|---|---|---|---|---|---|
@@ -320,24 +323,24 @@ The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapter
 | `TEMPLATED/tpl_stars.json` | [`tpl_stars · TEMPLATED · star_void`](../../../by_variable/md/tpl_stars.TEMPLATED.star_void.md) | text.reading | STAR_KIND × 2 | 4 | 4 | 0 | live |
 | `TEMPLATED/tpl_type.json` | [`tpl_type · mode`](../../../by_variable/md/tpl_type.mode.md) | text.vocab | FAMILY × 5 | 5 | 5 | 0 | live |
 | `TEMPLATED/tpl_type.json` | [`tpl_type · needs`](../../../by_variable/md/tpl_type.needs.md) | text.template | NEED_STATE × 7 | 7 | 7 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · animal`](../../../by_variable/md/tpl_year.animal.md) | text.reading | LANDING × 25 (21 to write), each year sign | 25 | 42 over 2 year signs | one sign a year (2 of 60 written) | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · closing`](../../../by_variable/md/tpl_year.closing.md) | text.reading | POLE × 3, each year sign | 3 | 6 over 2 year signs | one sign a year (2 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · animal`](../../../by_variable/md/tpl_year.animal.md) | text.reading | LANDING × 25 (21 to write), each year sign | 25 | 42 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 25 to write) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · closing`](../../../by_variable/md/tpl_year.closing.md) | text.reading | POLE × 3, each year sign | 3 | 6 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 3 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · domain`](../../../by_variable/md/tpl_year.domain.md) | text.reading | GOD·DOMAIN × 30 | 30 | 30 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · feel`](../../../by_variable/md/tpl_year.feel.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · feel`](../../../by_variable/md/tpl_year.feel.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 17 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · hex`](../../../by_variable/md/tpl_year.hex.md) | text.reading | HEXAGRAM × 64 | 448 | 448 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · hexname`](../../../by_variable/md/tpl_year.hexname.md) | text.vocab | HEXAGRAM × 64 | 64 | 64 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · land`](../../../by_variable/md/tpl_year.land.md) | text.reading | EVENT_KIND·GATE × 24 | 24 | 24 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.animal`](../../../by_variable/md/tpl_year.lived.animal.md) | text.reading | LANDING × 25 (13 to write), each year sign | 25 | 13 over 1 year sign | one sign a year (1 of 60 written) | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.closing`](../../../by_variable/md/tpl_year.lived.closing.md) | text.reading | POLE × 3, each year sign | 3 | 3 over 1 year sign | one sign a year (1 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.animal`](../../../by_variable/md/tpl_year.lived.animal.md) | text.reading | LANDING × 25 (13 to write), each year sign | 25 | 13 over 1 year sign | one sign a year (1 of 60 written. 丙午 is due next: 25 to write) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.closing`](../../../by_variable/md/tpl_year.lived.closing.md) | text.reading | POLE × 3, each year sign | 3 | 3 over 1 year sign | one sign a year (1 of 60 written. 丙午 is due next: 3 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.domain`](../../../by_variable/md/tpl_year.lived.domain.md) | text.reading | GOD·DOMAIN × 30 | 30 | 30 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.feel`](../../../by_variable/md/tpl_year.lived.feel.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 17 over 1 year sign | one sign a year (1 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.feel`](../../../by_variable/md/tpl_year.lived.feel.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 17 over 1 year sign | one sign a year (1 of 60 written. 丙午 is due next: 17 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.land`](../../../by_variable/md/tpl_year.lived.land.md) | text.reading | EVENT_KIND·GATE × 24 | 24 | 24 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.lunar`](../../../by_variable/md/tpl_year.lived.lunar.md) | text.template | LUNAR_SIDE × 2 | 2 | 2 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.makeup`](../../../by_variable/md/tpl_year.lived.makeup.md) | text.template | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 17 over 1 year sign | one sign a year (1 of 60 written) | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.mantra`](../../../by_variable/md/tpl_year.lived.mantra.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 17 over 1 year sign | one sign a year (1 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.makeup`](../../../by_variable/md/tpl_year.lived.makeup.md) | text.template | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 17 over 1 year sign | one sign a year (1 of 60 written. 丙午 is due next: 17 to write) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.mantra`](../../../by_variable/md/tpl_year.lived.mantra.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 17 over 1 year sign | one sign a year (1 of 60 written. 丙午 is due next: 17 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.meet`](../../../by_variable/md/tpl_year.lived.meet.md) | text.reading | MEET_KIND × 4 | 4 | 4 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.react`](../../../by_variable/md/tpl_year.lived.react.md) | text.reading | YEAR_REACTION·FAMILY·STRENGTH × 42 | 42 | 42 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.seasons`](../../../by_variable/md/tpl_year.lived.seasons.md) | text.reading | FAMILY·PERIOD·POLE × 13, each year sign | 13 | 13 over 1 year sign | one sign a year (1 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · lived.seasons`](../../../by_variable/md/tpl_year.lived.seasons.md) | text.reading | FAMILY·PERIOD·POLE × 13, each year sign | 13 | 13 over 1 year sign | one sign a year (1 of 60 written. 丙午 is due next: 13 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.star`](../../../by_variable/md/tpl_year.lived.star.md) | text.reading | STAR × 19 (18 to write) | 18 | 18 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.title.meet`](../../../by_variable/md/tpl_year.lived.title.meet.md) | text.vocab | MEET_KIND × 4 | 4 | 4 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.title.react`](../../../by_variable/md/tpl_year.lived.title.react.md) | text.vocab | YEAR_REACTION·FAMILY × 22 (11 to write) | 11 | 11 | 0 | live |
@@ -346,11 +349,11 @@ The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapter
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.world`](../../../by_variable/md/tpl_year.lived.world.md) | text.reading | WORLD_YEAR × 9 | 90 | 10 | 10 due each year (1 year written) | partial |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lived.worldname`](../../../by_variable/md/tpl_year.lived.worldname.md) | text.vocab | WORLD_YEAR × 9 | 9 | 1 | 1 due each year (1 year written) | partial |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · lunar`](../../../by_variable/md/tpl_year.lunar.md) | text.template | LUNAR_SIDE × 2 | 2 | 2 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · makeup`](../../../by_variable/md/tpl_year.makeup.md) | text.template | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written) | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · mantra`](../../../by_variable/md/tpl_year.mantra.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · makeup`](../../../by_variable/md/tpl_year.makeup.md) | text.template | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 17 to write) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · mantra`](../../../by_variable/md/tpl_year.mantra.md) | text.reading | FAMILY·ENERGY_STATE × 17, each year sign | 17 | 34 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 17 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · meet`](../../../by_variable/md/tpl_year.meet.md) | text.reading | MEET_KIND × 4 | 4 | 4 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · react`](../../../by_variable/md/tpl_year.react.md) | text.reading | YEAR_REACTION·FAMILY·STRENGTH × 42 | 42 | 42 | 0 | live |
-| `TEMPLATED/tpl_year.json` | [`tpl_year · seasons`](../../../by_variable/md/tpl_year.seasons.md) | text.reading | FAMILY·PERIOD·POLE × 13, each year sign | 13 | 26 over 2 year signs | one sign a year (2 of 60 written) | live |
+| `TEMPLATED/tpl_year.json` | [`tpl_year · seasons`](../../../by_variable/md/tpl_year.seasons.md) | text.reading | FAMILY·PERIOD·POLE × 13, each year sign | 13 | 26 over 2 year signs | one sign a year (2 of 60 written. 戊申 is due next: 13 to write) | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · star`](../../../by_variable/md/tpl_year.star.md) | text.reading | STAR × 19 (18 to write) | 18 | 18 | 0 | live |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · tease`](../../../by_variable/md/tpl_year.tease.md) | text.teaser | JIAZI × 60 | 120 | 4 | 2 due each year (2 years written) | partial |
 | `TEMPLATED/tpl_year.json` | [`tpl_year · title.animal`](../../../by_variable/md/tpl_year.title.animal.md) | text.vocab | JIAZI × 60 | 60 | 3 | 1 due each year (3 years written) | partial |
@@ -387,6 +390,88 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 | `tpl_cycle_line.feeds` | `ELEMENT` | 1 | cycles.js FEEDS: which element an element feeds. journeyData.js:604 and EnergyJourney.jsx:155 use it to pick the relation, never to print |
 | `tpl_cycle_line.tames` | `ELEMENT` | 1 | cycles.js TAMES: which element an element checks. journeyData.js:606 and EnergyJourney.jsx:154 use it to pick the relation, never to print |
 
-## Retired sets (25)
+## Retired sets (27)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 25 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 27 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (75)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`tpl_almanac.PUSH.return.template.json`](tpl_almanac.PUSH.return.template.json) | [`tpl_almanac · PUSH · return`](../../../by_variable/md/tpl_almanac.PUSH.return.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_almanac.PUSH.turned.template.json`](tpl_almanac.PUSH.turned.template.json) | [`tpl_almanac · PUSH · turned`](../../../by_variable/md/tpl_almanac.PUSH.turned.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_almanac.TEMPLATED.land.void.template.json`](tpl_almanac.TEMPLATED.land.void.template.json) | [`tpl_almanac · TEMPLATED · land.void`](../../../by_variable/md/tpl_almanac.TEMPLATED.land.void.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_almanac.TEMPLATED.land.quiet.template.json`](tpl_almanac.TEMPLATED.land.quiet.template.json) | [`tpl_almanac · TEMPLATED · land.quiet`](../../../by_variable/md/tpl_almanac.TEMPLATED.land.quiet.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_almanac.TEMPLATED.rule.even.template.json`](tpl_almanac.TEMPLATED.rule.even.template.json) | [`tpl_almanac · TEMPLATED · rule.even`](../../../by_variable/md/tpl_almanac.TEMPLATED.rule.even.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_codex_tests.score.template.json`](tpl_codex_tests.score.template.json) | [`tpl_codex_tests · score`](../../../by_variable/md/tpl_codex_tests.score.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_depth.TEMPLATED.bond.none_hard.template.json`](tpl_depth.TEMPLATED.bond.none_hard.template.json) | [`tpl_depth · TEMPLATED · bond.none_hard`](../../../by_variable/md/tpl_depth.TEMPLATED.bond.none_hard.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`tpl_depth.TEMPLATED.bridge.template.json`](tpl_depth.TEMPLATED.bridge.template.json) | [`tpl_depth · TEMPLATED · bridge`](../../../by_variable/md/tpl_depth.TEMPLATED.bridge.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`tpl_depth.TEMPLATED.seat.template.json`](tpl_depth.TEMPLATED.seat.template.json) | [`tpl_depth · TEMPLATED · seat`](../../../by_variable/md/tpl_depth.TEMPLATED.seat.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_depth.TEMPLATED.seen.template.json`](tpl_depth.TEMPLATED.seen.template.json) | [`tpl_depth · TEMPLATED · seen`](../../../by_variable/md/tpl_depth.TEMPLATED.seen.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_depth.TEMPLATED.strongest.template.json`](tpl_depth.TEMPLATED.strongest.template.json) | [`tpl_depth · TEMPLATED · strongest`](../../../by_variable/md/tpl_depth.TEMPLATED.strongest.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`tpl_hour_chip.pattern.template.json`](tpl_hour_chip.pattern.template.json) | [`tpl_hour_chip · pattern`](../../../by_variable/md/tpl_hour_chip.pattern.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_ladder.naming_footnote.template.json`](tpl_ladder.naming_footnote.template.json) | [`tpl_ladder · naming_footnote`](../../../by_variable/md/tpl_ladder.naming_footnote.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_ladder.model_heading.template.json`](tpl_ladder.model_heading.template.json) | [`tpl_ladder · model_heading`](../../../by_variable/md/tpl_ladder.model_heading.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_ladder.model_close.template.json`](tpl_ladder.model_close.template.json) | [`tpl_ladder · model_close`](../../../by_variable/md/tpl_ladder.model_close.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_ladder.circle_close.template.json`](tpl_ladder.circle_close.template.json) | [`tpl_ladder · circle_close`](../../../by_variable/md/tpl_ladder.circle_close.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_ladder.need_pattern.template.json`](tpl_ladder.need_pattern.template.json) | [`tpl_ladder · need_pattern`](../../../by_variable/md/tpl_ladder.need_pattern.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_relation_row.pattern.template.json`](tpl_relation_row.pattern.template.json) | [`tpl_relation_row · pattern`](../../../by_variable/md/tpl_relation_row.pattern.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_rx_ribbon.pattern.template.json`](tpl_rx_ribbon.pattern.template.json) | [`tpl_rx_ribbon · pattern`](../../../by_variable/md/tpl_rx_ribbon.pattern.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_rx_ribbon.clauses.template.json`](tpl_rx_ribbon.clauses.template.json) | [`tpl_rx_ribbon · clauses`](../../../by_variable/md/tpl_rx_ribbon.clauses.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`tpl_stars.TEMPLATED.star_void.own.template.json`](tpl_stars.TEMPLATED.star_void.own.template.json) | [`tpl_stars · TEMPLATED · star_void.own`](../../../by_variable/md/tpl_stars.TEMPLATED.star_void.own.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`tpl_type.name.template.json`](tpl_type.name.template.json) | [`tpl_type · name`](../../../by_variable/md/tpl_type.name.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_type.pattern.template.json`](tpl_type.pattern.template.json) | [`tpl_type · pattern`](../../../by_variable/md/tpl_type.pattern.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_type.circle.template.json`](tpl_type.circle.template.json) | [`tpl_type · circle`](../../../by_variable/md/tpl_type.circle.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`tpl_year.hex.none.template.json`](tpl_year.hex.none.template.json) | [`tpl_year · hex.none`](../../../by_variable/md/tpl_year.hex.none.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.lived.title.feel.template.json`](tpl_year.lived.title.feel.template.json) | [`tpl_year · lived.title.feel`](../../../by_variable/md/tpl_year.lived.title.feel.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.lived.title.mantra.template.json`](tpl_year.lived.title.mantra.template.json) | [`tpl_year · lived.title.mantra`](../../../by_variable/md/tpl_year.lived.title.mantra.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.lived.title.seasons.template.json`](tpl_year.lived.title.seasons.template.json) | [`tpl_year · lived.title.seasons`](../../../by_variable/md/tpl_year.lived.title.seasons.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.lived.title.turn.template.json`](tpl_year.lived.title.turn.template.json) | [`tpl_year · lived.title.turn`](../../../by_variable/md/tpl_year.lived.title.turn.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.lived.title.world.template.json`](tpl_year.lived.title.world.template.json) | [`tpl_year · lived.title.world`](../../../by_variable/md/tpl_year.lived.title.world.md) | `TEMPLATED` | 6 | 6 | 0 | 0 | 0 |
+| [`tpl_year.title.feel.template.json`](tpl_year.title.feel.template.json) | [`tpl_year · title.feel`](../../../by_variable/md/tpl_year.title.feel.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.title.hex.template.json`](tpl_year.title.hex.template.json) | [`tpl_year · title.hex`](../../../by_variable/md/tpl_year.title.hex.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.title.hexline.template.json`](tpl_year.title.hexline.template.json) | [`tpl_year · title.hexline`](../../../by_variable/md/tpl_year.title.hexline.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.title.makeup.template.json`](tpl_year.title.makeup.template.json) | [`tpl_year · title.makeup`](../../../by_variable/md/tpl_year.title.makeup.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.title.mantra.template.json`](tpl_year.title.mantra.template.json) | [`tpl_year · title.mantra`](../../../by_variable/md/tpl_year.title.mantra.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.title.seasons.template.json`](tpl_year.title.seasons.template.json) | [`tpl_year · title.seasons`](../../../by_variable/md/tpl_year.title.seasons.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.title.turn.template.json`](tpl_year.title.turn.template.json) | [`tpl_year · title.turn`](../../../by_variable/md/tpl_year.title.turn.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`tpl_year.title.world.template.json`](tpl_year.title.world.template.json) | [`tpl_year · title.world`](../../../by_variable/md/tpl_year.title.world.md) | `TEMPLATED` | 10 | 10 | 0 | 0 | 0 |
+| [`code.journeyData.words_sheet.template.json`](code.journeyData.words_sheet.template.json) | [`code.journeyData.words_sheet`](../../../by_variable/md/code.journeyData.words_sheet.md) | `TEMPLATED` | 8 | 8 | 0 | 0 | 0 |
+| [`code.depthResolve.stars_claim.template.json`](code.depthResolve.stars_claim.template.json) | [`code.depthResolve.stars_claim`](../../../by_variable/md/code.depthResolve.stars_claim.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.chaptersResolve.claim.template.json`](code.chaptersResolve.claim.template.json) | [`code.chaptersResolve.claim`](../../../by_variable/md/code.chaptersResolve.claim.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.RunSequence.body_mind_line.template.json`](code.RunSequence.body_mind_line.template.json) | [`code.RunSequence.body_mind_line`](../../../by_variable/md/code.RunSequence.body_mind_line.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.DomainsViews.claim.template.json`](code.DomainsViews.claim.template.json) | [`code.DomainsViews.claim`](../../../by_variable/md/code.DomainsViews.claim.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.journeyData.mechTitle.template.json`](code.journeyData.mechTitle.template.json) | [`code.journeyData.mechTitle`](../../../by_variable/md/code.journeyData.mechTitle.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`code.V5Views.AcrossChart.template.json`](code.V5Views.AcrossChart.template.json) | [`code.V5Views.AcrossChart`](../../../by_variable/md/code.V5Views.AcrossChart.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.depthResolve.rescue_label.template.json`](code.depthResolve.rescue_label.template.json) | [`code.depthResolve.rescue_label`](../../../by_variable/md/code.depthResolve.rescue_label.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.depthResolve.missing_label.template.json`](code.depthResolve.missing_label.template.json) | [`code.depthResolve.missing_label`](../../../by_variable/md/code.depthResolve.missing_label.md) | `TEMPLATED` | 7 | 7 | 0 | 0 | 0 |
+| [`code.chaptersResolve.decade_label.template.json`](code.chaptersResolve.decade_label.template.json) | [`code.chaptersResolve.decade_label`](../../../by_variable/md/code.chaptersResolve.decade_label.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.ChaptersViews.year_head.template.json`](code.ChaptersViews.year_head.template.json) | [`code.ChaptersViews.year_head`](../../../by_variable/md/code.ChaptersViews.year_head.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`code.ChaptersViews.years_lock.template.json`](code.ChaptersViews.years_lock.template.json) | [`code.ChaptersViews.years_lock`](../../../by_variable/md/code.ChaptersViews.years_lock.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.chaptersResolve.brings.template.json`](code.chaptersResolve.brings.template.json) | [`code.chaptersResolve.brings`](../../../by_variable/md/code.chaptersResolve.brings.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.depthResolve.domain_intro.template.json`](code.depthResolve.domain_intro.template.json) | [`code.depthResolve.domain_intro`](../../../by_variable/md/code.depthResolve.domain_intro.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.DepthViews.seatHead.template.json`](code.DepthViews.seatHead.template.json) | [`code.DepthViews.seatHead`](../../../by_variable/md/code.DepthViews.seatHead.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.depthResolve.seat_meta.template.json`](code.depthResolve.seat_meta.template.json) | [`code.depthResolve.seat_meta`](../../../by_variable/md/code.depthResolve.seat_meta.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.depthResolve.gap_label.template.json`](code.depthResolve.gap_label.template.json) | [`code.depthResolve.gap_label`](../../../by_variable/md/code.depthResolve.gap_label.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.depthResolve.period_label.template.json`](code.depthResolve.period_label.template.json) | [`code.depthResolve.period_label`](../../../by_variable/md/code.depthResolve.period_label.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`code.domainsResolve.notes.template.json`](code.domainsResolve.notes.template.json) | [`code.domainsResolve.notes`](../../../by_variable/md/code.domainsResolve.notes.md) | `TEMPLATED` | 6 | 6 | 0 | 0 | 0 |
+| [`code.DepthViews.domain_frames.template.json`](code.DepthViews.domain_frames.template.json) | [`code.DepthViews.domain_frames`](../../../by_variable/md/code.DepthViews.domain_frames.md) | `TEMPLATED` | 9 | 9 | 0 | 0 | 0 |
+| [`code.JourneyStage.v5Next.template.json`](code.JourneyStage.v5Next.template.json) | [`code.JourneyStage.v5Next`](../../../by_variable/md/code.JourneyStage.v5Next.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.depthResolve.star_where.template.json`](code.depthResolve.star_where.template.json) | [`code.depthResolve.star_where`](../../../by_variable/md/code.depthResolve.star_where.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`code.DepthViews.stars_years_lock.template.json`](code.DepthViews.stars_years_lock.template.json) | [`code.DepthViews.stars_years_lock`](../../../by_variable/md/code.DepthViews.stars_years_lock.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.depthResolve.shareWords.template.json`](code.depthResolve.shareWords.template.json) | [`code.depthResolve.shareWords`](../../../by_variable/md/code.depthResolve.shareWords.md) | `TEMPLATED` | 4 | 4 | 0 | 0 | 0 |
+| [`code.depthResolve.WHEN.template.json`](code.depthResolve.WHEN.template.json) | [`code.depthResolve.WHEN`](../../../by_variable/md/code.depthResolve.WHEN.md) | `TEMPLATED` | 7 | 7 | 0 | 0 | 0 |
+| [`code.AlmanacDayB1.condition_head.template.json`](code.AlmanacDayB1.condition_head.template.json) | [`code.AlmanacDayB1.condition_head`](../../../by_variable/md/code.AlmanacDayB1.condition_head.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |
+| [`code.CompatB1.measuresHead.template.json`](code.CompatB1.measuresHead.template.json) | [`code.CompatB1.measuresHead`](../../../by_variable/md/code.CompatB1.measuresHead.md) | `TEMPLATED` | 6 | 6 | 0 | 0 | 0 |
+| [`code.almanacResolve.landing_clause.template.json`](code.almanacResolve.landing_clause.template.json) | [`code.almanacResolve.landing_clause`](../../../by_variable/md/code.almanacResolve.landing_clause.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.AlmanacViews.also_touched.template.json`](code.AlmanacViews.also_touched.template.json) | [`code.AlmanacViews.also_touched`](../../../by_variable/md/code.AlmanacViews.also_touched.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.AlmanacMonthB1.landHead.template.json`](code.AlmanacMonthB1.landHead.template.json) | [`code.AlmanacMonthB1.landHead`](../../../by_variable/md/code.AlmanacMonthB1.landHead.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.AlmanacViews.season_month_line.template.json`](code.AlmanacViews.season_month_line.template.json) | [`code.AlmanacViews.season_month_line`](../../../by_variable/md/code.AlmanacViews.season_month_line.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.AlmanacDayB1.void_line.template.json`](code.AlmanacDayB1.void_line.template.json) | [`code.AlmanacDayB1.void_line`](../../../by_variable/md/code.AlmanacDayB1.void_line.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.almanacResolve.ahead.template.json`](code.almanacResolve.ahead.template.json) | [`code.almanacResolve.ahead`](../../../by_variable/md/code.almanacResolve.ahead.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.AlmanacYearB2.lock_whole_year.template.json`](code.AlmanacYearB2.lock_whole_year.template.json) | [`code.AlmanacYearB2.lock_whole_year`](../../../by_variable/md/code.AlmanacYearB2.lock_whole_year.md) | `TEMPLATED` | 1 | 1 | 0 | 0 | 0 |
+| [`code.ChartResonanceScreen.ROUNDS.template.json`](code.ChartResonanceScreen.ROUNDS.template.json) | [`code.ChartResonanceScreen.ROUNDS`](../../../by_variable/md/code.ChartResonanceScreen.ROUNDS.md) | `TEMPLATED` | 15 | 15 | 0 | 0 | 0 |
+| [`code.ChartResonanceScreen.confNote.template.json`](code.ChartResonanceScreen.confNote.template.json) | [`code.ChartResonanceScreen.confNote`](../../../by_variable/md/code.ChartResonanceScreen.confNote.md) | `TEMPLATED` | 3 | 3 | 0 | 0 | 0 |
+| [`code.ChartResonanceScreen.result_templates.template.json`](code.ChartResonanceScreen.result_templates.template.json) | [`code.ChartResonanceScreen.result_templates`](../../../by_variable/md/code.ChartResonanceScreen.result_templates.md) | `TEMPLATED` | 2 | 2 | 0 | 0 | 0 |

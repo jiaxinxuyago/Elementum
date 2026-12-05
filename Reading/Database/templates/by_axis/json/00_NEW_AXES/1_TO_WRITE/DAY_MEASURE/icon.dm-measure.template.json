@@ -1,0 +1,71 @@
+{
+  "$template": "icon.dm-measure",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable icon.dm-measure, with nothing to write: every icon is drawn. It gives the variable one file in the folder of its axis, and each slot says where the icon comes from.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:00fc6cea60787cadf8e9a74c0e1d2313a775b3e4908de0132720b94ed5abe432",
+  "seal_parts": "a5867f54dc78feeddf7c58e6baca5990494b8e2aeef802ee1c756de382c0726e2f38ce1c0b3c089faccf8187cb685332e8248ad164faa1016be7aba79b2fdac4226d3f4efb9e649ba06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497adcddff49e74a3844a43600ef5e2e87adc48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7b3aafb488382cda5e8db69da96ced1d25d4ec11a3",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Nothing to write.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "No code reads this file. The value comes from the place each slot names."
+  },
+  "variable": {
+    "id": "icon.dm-measure",
+    "name": "Day measure mark",
+    "type": "icon",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DAY_MEASURE",
+    "display": "DAY_MEASURE",
+    "name": "The five day measures",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DAY_MEASURE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 5,
+    "units": 5,
+    "written": 5,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The icon set: Elementum_App/src/icons/readingIcons.js, dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina.",
+    "source": {
+      "kind": "icon",
+      "path": "icons/readingIcons.js",
+      "key": "dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 5,
+    "pointer": 5,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"drive","member":"drive","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina","entry":"drive"}},
+    {"slot":"mood","member":"mood","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina","entry":"mood"}},
+    {"slot":"stamina","member":"stamina","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina","entry":"stamina"}},
+    {"slot":"closeness","member":"closeness","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina","entry":"closeness"}},
+    {"slot":"mind","member":"mind","state":"pointer","at":{"kind":"icon","file":"Elementum_App/src/icons/readingIcons.js","key":"dm-closeness, dm-drive, dm-mind, dm-mood, dm-stamina","entry":"mind"}}
+  ]
+}

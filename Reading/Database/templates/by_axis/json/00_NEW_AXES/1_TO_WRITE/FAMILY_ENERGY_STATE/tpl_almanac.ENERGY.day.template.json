@@ -1,0 +1,107 @@
+{
+  "$template": "tpl_almanac · ENERGY · day",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_almanac · ENERGY · day, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:63fe887fbced9de013b0784444b0d4f688af3a2afd638d5c68594d06f5fcef6c",
+  "seal_parts": "0ce11f66dc78feedacbfc07fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccc3084a0e753b9bf623042d06e8248ad12a6803ad0a9e0602f7daff8b01d635023a17e28da06f81d374d511c332b6fa9d52ce6c1b5867d9f4e3fc6940f8aef318054b8a532d82f6db67f9d43e814cb65d9a95ee0a66e509fd12ec5c5a33a5623318d15217c48518ba4456a9e2c8ee2fc0b7f79a9aebbf71b128993eb0b6f70c7b661e399d05fd9cb7d2d587bdce6524f498c32d04f37ea04c6bc99469e3d5f94b1e02c28b38ce9594bfdae676c49e2e81b0f25c995e1a8ca0b6e1bdf0cf22b76ea19ec8771d03dd7131ee2369b51969b4ecf16b60e4141972b3b6f0f18581ff239772c4e7ee3c634db5c2aa21df299f9980f6e7edbcae7059df7a64a30891cfb986a0f9585cbb8877a4d1b85a4e3cfa7a6e92af866dc2a655",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_almanac · ENERGY · day",
+    "name": "Day energy line",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "FAMILY_ENERGY_STATE",
+    "display": "FAMILY·ENERGY_STATE",
+    "name": "Function by the state of its energy",
+    "count": 17,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/FAMILY_ENERGY_STATE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 2,
+    "names": [
+      "a",
+      "b"
+    ]
+  },
+  "numbers_of_the_map": {
+    "cells": 34,
+    "units": 34,
+    "written": 34,
+    "to_write": 0,
+    "written_and_out_of_reach": 4,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. 4 of the lines pointed at are written and no reader reaches them. The map counts them and does not name them."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json, key candidates.units[\"ENERGY action · day.even.a\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_almanac.json",
+      "key": "candidates.units[\"ENERGY action · day.even.a\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 38,
+    "pointer": 38,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"ENERGY body · day.core_over.a","member":"body.core_over","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY body · day.core_over.a\"]"}},
+    {"slot":"ENERGY body · day.core_over.b","member":"body.core_over","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY body · day.core_over.b\"]"}},
+    {"slot":"ENERGY body · day.core_under.a","member":"body.core_under","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY body · day.core_under.a\"]"}},
+    {"slot":"ENERGY body · day.core_under.b","member":"body.core_under","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY body · day.core_under.b\"]"}},
+    {"slot":"ENERGY body · day.core_even.a","member":"body.core_even","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY body · day.core_even.a\"]"}},
+    {"slot":"ENERGY body · day.core_even.b","member":"body.core_even","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY body · day.core_even.b\"]"}},
+    {"slot":"ENERGY mind · day.grow.a","member":"mind.grow","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.grow.a\"]"}},
+    {"slot":"ENERGY mind · day.grow.b","member":"mind.grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.grow.b\"]"}},
+    {"slot":"ENERGY mind · day.need.a","member":"mind.need","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.need.a\"]"}},
+    {"slot":"ENERGY mind · day.need.b","member":"mind.need","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.need.b\"]"}},
+    {"slot":"ENERGY mind · day.heavy.a","member":"mind.heavy","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.heavy.a\"]"}},
+    {"slot":"ENERGY mind · day.heavy.b","member":"mind.heavy","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.heavy.b\"]"}},
+    {"slot":"ENERGY expression · day.grow.a","member":"expression.grow","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.grow.a\"]"}},
+    {"slot":"ENERGY expression · day.grow.b","member":"expression.grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.grow.b\"]"}},
+    {"slot":"ENERGY expression · day.need.a","member":"expression.need","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.need.a\"]"}},
+    {"slot":"ENERGY expression · day.need.b","member":"expression.need","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.need.b\"]"}},
+    {"slot":"ENERGY expression · day.heavy.a","member":"expression.heavy","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.heavy.a\"]"}},
+    {"slot":"ENERGY expression · day.heavy.b","member":"expression.heavy","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.heavy.b\"]"}},
+    {"slot":"ENERGY expression · day.even.a","member":"expression.even","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.even.a\"]"}},
+    {"slot":"ENERGY expression · day.even.b","member":"expression.even","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY expression · day.even.b\"]"}},
+    {"slot":"ENERGY action · day.grow.a","member":"action.grow","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.grow.a\"]"}},
+    {"slot":"ENERGY action · day.grow.b","member":"action.grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.grow.b\"]"}},
+    {"slot":"ENERGY action · day.need.a","member":"action.need","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.need.a\"]"}},
+    {"slot":"ENERGY action · day.need.b","member":"action.need","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.need.b\"]"}},
+    {"slot":"ENERGY action · day.heavy.a","member":"action.heavy","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.heavy.a\"]"}},
+    {"slot":"ENERGY action · day.heavy.b","member":"action.heavy","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.heavy.b\"]"}},
+    {"slot":"ENERGY action · day.even.a","member":"action.even","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.even.a\"]"}},
+    {"slot":"ENERGY action · day.even.b","member":"action.even","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY action · day.even.b\"]"}},
+    {"slot":"ENERGY order · day.grow.a","member":"order.grow","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.grow.a\"]"}},
+    {"slot":"ENERGY order · day.grow.b","member":"order.grow","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.grow.b\"]"}},
+    {"slot":"ENERGY order · day.need.a","member":"order.need","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.need.a\"]"}},
+    {"slot":"ENERGY order · day.need.b","member":"order.need","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.need.b\"]"}},
+    {"slot":"ENERGY order · day.heavy.a","member":"order.heavy","form":"a","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.heavy.a\"]"}},
+    {"slot":"ENERGY order · day.heavy.b","member":"order.heavy","form":"b","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.heavy.b\"]"}},
+    {"slot":"ENERGY mind · day.even.a","member":null,"form":"mind.even.a","state":"pointer","out_of_reach":"Written for a cell that is not a member of the axis. No reader reaches it.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.even.a\"]"}},
+    {"slot":"ENERGY mind · day.even.b","member":null,"form":"mind.even.b","state":"pointer","out_of_reach":"Written for a cell that is not a member of the axis. No reader reaches it.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY mind · day.even.b\"]"}},
+    {"slot":"ENERGY order · day.even.a","member":null,"form":"order.even.a","state":"pointer","out_of_reach":"Written for a cell that is not a member of the axis. No reader reaches it.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.even.a\"]"}},
+    {"slot":"ENERGY order · day.even.b","member":null,"form":"order.even.b","state":"pointer","out_of_reach":"Written for a cell that is not a member of the axis. No reader reaches it.","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json","key":"candidates.units[\"ENERGY order · day.even.b\"]"}}
+  ]
+}

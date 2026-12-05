@@ -31,7 +31,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of STEM·MONTH × 120
 
-One row a member. The map holds the rule of this class (10 stems x 12 month branches). The members are listed here by the product of its parts.
+One row a member.
 
 | Member | State |
 |---|---|

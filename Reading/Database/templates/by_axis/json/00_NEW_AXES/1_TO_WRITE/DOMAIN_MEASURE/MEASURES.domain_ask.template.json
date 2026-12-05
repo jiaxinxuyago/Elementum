@@ -1,0 +1,69 @@
+{
+  "$template": "MEASURES.domain_ask",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable MEASURES.domain_ask: nothing is written yet, and all 3 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:01f8bbf79a7b19595a9c7f049fa8a7bea8b68da4aa5bd74a4420fea5d5763566",
+  "seal_parts": "b8715e67dc78feedfbd2c2e5baca5990494b8e2aeef802ee18990f3a82c0726e9904f8cc41e6810ca862bc5623042d06380c3b97dfa6c005a7e2b16095e346522250fed9bf7492bba06f81d374d511c332b6fa9d7a3c203d6991490ff519c4c8d57d6d42a5073a4e6e408deee0c7aa2276d7497a992da93212ec5c5a199239d2d941257e19cc2e1e8c92a781a6a1400bb7f79a9a03002ea428993eb0b6f70c7b12cfc1769e07080d9114d879",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (3 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "MEASURES.domain_ask",
+    "name": "Domain measure ask line (what the measure measures)",
+    "type": "text.reading",
+    "status": "planned"
+  },
+  "axis": {
+    "id": "DOMAIN_MEASURE",
+    "display": "DOMAIN_MEASURE",
+    "name": "The three measures of a part of life",
+    "count": 3,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 3,
+    "units": 3,
+    "written": 0,
+    "to_write": 3,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Not in the station yet (to be written).",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    }
+  },
+  "slot_states": {
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 3,
+    "pointer": 0,
+    "computed": 0,
+    "to_write": 3,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"weight","member":"weight","state":"empty","value":""},
+    {"slot":"year","member":"year","state":"empty","value":""},
+    {"slot":"effort","member":"effort","state":"empty","value":""}
+  ]
+}

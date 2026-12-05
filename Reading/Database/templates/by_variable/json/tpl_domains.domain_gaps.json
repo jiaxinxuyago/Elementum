@@ -50,92 +50,240 @@
     "name": "Part of life by a gate with no seat for it",
     "kind": "compound",
     "count": 21,
-    "members_rule": "DOMAIN × GATE, less the cells cut"
+    "members": [
+      "Career_month",
+      "Career_day",
+      "Career_hour",
+      "Wealth_month",
+      "Wealth_day",
+      "Wealth_hour",
+      "Family_month",
+      "Family_day",
+      "Family_hour",
+      "Social_month",
+      "Social_day",
+      "Social_hour",
+      "Health_month",
+      "Health_day",
+      "Health_hour",
+      "Mind_month",
+      "Mind_day",
+      "Mind_hour",
+      "Growth_month",
+      "Growth_day",
+      "Growth_hour"
+    ]
   },
-  "station_rows": [
+  "members": [
     {
-      "key": "domain_gaps.Wealth.month",
-      "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
+      "member": "Career_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Career.month",
+          "text": "From sixteen you take work as it comes through study, friends and family, turning the jobs of the moment into a direction of your own."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Wealth.day",
-      "text": "From your mid-thirties you shape your money around a life of your own, deciding for yourself how far it stretches."
+      "member": "Career_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Career.day",
+          "text": "From your mid-thirties you fit work around the life you have chosen, setting your ambitions to match it."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Wealth.hour",
-      "text": "In your Late Chapter, you measure money by what it lets you do this year, the bills met and a good week shared with the people after you."
+      "member": "Career_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Career.hour",
+          "text": "In your Late Chapter, you put your work into the people after you and the hours that are yours, choosing each year what is worth your effort."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Family.month",
-      "text": "From sixteen you carry the ways you grew up with into how you deal with your own relatives, keeping some and quietly dropping others."
+      "member": "Wealth_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Wealth.month",
+          "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Family.day",
-      "text": "From your mid-thirties you run family life on the habits your earlier years built, bringing them into whatever home you make."
+      "member": "Wealth_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Wealth.day",
+          "text": "From your mid-thirties you shape your money around a life of your own, deciding for yourself how far it stretches."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Family.hour",
-      "text": "In your Late Chapter, you meet your family through the younger ones in it and gather close the people who matter most to you."
+      "member": "Wealth_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Wealth.hour",
+          "text": "In your Late Chapter, you measure money by what it lets you do this year, the bills met and a good week shared with the people after you."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Health.month",
-      "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
+      "member": "Family_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Family.month",
+          "text": "From sixteen you carry the ways you grew up with into how you deal with your own relatives, keeping some and quietly dropping others."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Health.day",
-      "text": "From your mid-thirties you lean on habits formed long before, keeping your strength through busy days and full weeks."
+      "member": "Family_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Family.day",
+          "text": "From your mid-thirties you run family life on the habits your earlier years built, bringing them into whatever home you make."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Health.hour",
-      "text": "In your Late Chapter, you take your energy from the life you are in, and the people after you give your days their shape."
+      "member": "Family_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Family.hour",
+          "text": "In your Late Chapter, you meet your family through the younger ones in it and gather close the people who matter most to you."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Career.month",
-      "text": "From sixteen you take work as it comes through study, friends and family, turning the jobs of the moment into a direction of your own."
+      "member": "Social_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Social.month",
+          "text": "Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings the week leaves free."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Career.day",
-      "text": "From your mid-thirties you fit work around the life you have chosen, setting your ambitions to match it."
+      "member": "Social_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Social.day",
+          "text": "From your mid-thirties you see your friends by plan more than by chance, guarding the evenings you set aside for them."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Career.hour",
-      "text": "In your Late Chapter, you put your work into the people after you and the hours that are yours, choosing each year what is worth your effort."
+      "member": "Social_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Social.hour",
+          "text": "In your Late Chapter, you keep company with the younger ones around you and the friends who have lasted, adding new faces as your life changes."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Social.month",
-      "text": "Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings the week leaves free."
+      "member": "Health_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Health.month",
+          "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Social.day",
-      "text": "From your mid-thirties you see your friends by plan more than by chance, guarding the evenings you set aside for them."
+      "member": "Health_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Health.day",
+          "text": "From your mid-thirties you lean on habits formed long before, keeping your strength through busy days and full weeks."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Social.hour",
-      "text": "In your Late Chapter, you keep company with the younger ones around you and the friends who have lasted, adding new faces as your life changes."
+      "member": "Health_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Health.hour",
+          "text": "In your Late Chapter, you take your energy from the life you are in, and the people after you give your days their shape."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Mind.month",
-      "text": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions."
+      "member": "Mind_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Mind.month",
+          "text": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Mind.day",
-      "text": "From your mid-thirties you put your mind to the work and the life in front of you, and you study whatever those two ask of you."
+      "member": "Mind_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Mind.day",
+          "text": "From your mid-thirties you put your mind to the work and the life in front of you, and you study whatever those two ask of you."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Mind.hour",
-      "text": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, following whatever holds your attention that year."
+      "member": "Mind_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Mind.hour",
+          "text": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, following whatever holds your attention that year."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Growth.month",
-      "text": "Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach."
+      "member": "Growth_month",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Growth.month",
+          "text": "Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Growth.day",
-      "text": "From your mid-thirties you grow through the life you already have, its work and its people, changing at the pace that life sets."
+      "member": "Growth_day",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Growth.day",
+          "text": "From your mid-thirties you grow through the life you already have, its work and its people, changing at the pace that life sets."
+        }
+      ]
     },
     {
-      "key": "domain_gaps.Growth.hour",
-      "text": "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you."
+      "member": "Growth_hour",
+      "state": "written",
+      "lines": [
+        {
+          "key": "domain_gaps.Growth.hour",
+          "text": "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you."
+        }
+      ]
     }
   ]
 }

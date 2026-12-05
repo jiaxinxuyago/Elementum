@@ -1,0 +1,74 @@
+{
+  "$template": "code.domainsResolve.OWN",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.domainsResolve.OWN, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:68521c3f541ba98d18bb411cbe1a95f1dc821f77aa69a5a770df8a3c8a699cfb",
+  "seal_parts": "92c0d622dc78feed38a2a9cabaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc002a9f4342f48e690957973fe8248ad1f4d1fcdb5f11cbee8bd74524d9fecc86204f5060a06f81d374d511c332b6fa9d7a3c203d6991490f3efab8616dcc872824b039d867f9d43ee0c7aa2276d7497a054b833a885b670ce38d559370dff280c48518ba46b83df0f94c7ffab7f79a9aebbf71b128993eb0b6f70c7b411d112211cb53cfc95d2b6a15300b482acfb55a0d12a7eb3a8a9d97248080ce",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.domainsResolve.OWN",
+    "name": "A part of life in the reader's words (your money, your work, your body, ...)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "DOMAIN",
+    "display": "DOMAIN",
+    "name": "The eight parts of life",
+    "count": 8,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/DOMAIN/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 8,
+    "units": 8,
+    "written": 8,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/reading/domainsResolve.js, OWN.",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/domainsResolve.js",
+      "key": "OWN"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 8,
+    "pointer": 8,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"Career","member":"Career","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Career"}},
+    {"slot":"Wealth","member":"Wealth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Wealth"}},
+    {"slot":"Love","member":"Love","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Love"}},
+    {"slot":"Family","member":"Family","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Family"}},
+    {"slot":"Social","member":"Social","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Social"}},
+    {"slot":"Health","member":"Health","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Health"}},
+    {"slot":"Mind","member":"Mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Mind"}},
+    {"slot":"Growth","member":"Growth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/domainsResolve.js","key":"OWN","entry":"Growth"}}
+  ]
+}

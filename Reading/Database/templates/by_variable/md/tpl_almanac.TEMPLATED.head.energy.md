@@ -38,7 +38,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of FAMILY·PERIOD·POLE × 13
 
-The map holds the rule of this class and no list: FAMILY × POLE, less the cells cut.
+Members: `body.grow`, `body.release`, `body.even`, `mind.grow`, `mind.release`, `expression.grow`, `expression.release`, `expression.even`, `action.grow`, `action.release`, `action.even`, `order.grow`, `order.release`.
 
 ### Station rows (15)
 

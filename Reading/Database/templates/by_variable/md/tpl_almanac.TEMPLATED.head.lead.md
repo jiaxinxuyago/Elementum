@@ -39,7 +39,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of PERIOD_LEAD × 37
 
-The map holds the rule of this class and no list: LEAD_KIND × GATE × MARK × STAR_DAY, less the cells cut.
+Members: `clash.year`, `clash.month`, `clash.day`, `clash.hour`, `punish.year`, `punish.month`, `punish.day`, `punish.hour`, `harm.year`, `harm.month`, `harm.day`, `harm.hour`, `bind.year`, `bind.month`, `bind.day`, `bind.hour`, `frame.year`, `frame.month`, `frame.day`, `frame.hour`, `repeat.year`, `repeat.month`, `repeat.day`, `repeat.hour`, `star.tianyi`, `star.taohua`, `star.yima`, `star.tiande`, `star.yuede`, `void`, `return`, `turned`, `mark.year`, `mark.month`, `mark.birthday`, `mark.gate`, `quiet`.
 
 ### Station rows (37)
 

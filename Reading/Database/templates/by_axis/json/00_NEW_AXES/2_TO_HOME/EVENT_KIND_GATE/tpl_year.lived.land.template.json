@@ -1,0 +1,90 @@
+{
+  "$template": "tpl_year · lived.land",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · lived.land, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:5d162cc6356f7bc9bd5e861c43bcb980cff20d9bcf8fea3e60ff5ee45a169a28",
+  "seal_parts": "e33d56c1dc78feedb437aa38baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccadf2b011b8c9cf1423042d06e8248ad17da539b109d01613471502de1254e8ca269bb523a06f81d374d511c332b6fa9d7a3c203d6991490f378e886b92bc120fd8007e7267f9d43ee0c7aa2276d7497afd0f2a8b12ec5c5ae83bf87a67a9f04cc48518ba6de07137f4516812b7f79a9aebbf71b128993eb0b6f70c7bbae332937ad18f8aaecdffe5ea3d8555d502efe5e10c7382a136914673ce94ccec37814dc29ea376521f3ccbb97f84072a6b42b74726d42c1cdf0f4977a48421143e220f357cd6db5d07badc9faf19359fc58dd89e38b9d95934058e8d0a4fa6",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · lived.land",
+    "name": "Year landing reading, lived form",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "EVENT_KIND_GATE",
+    "display": "EVENT_KIND·GATE",
+    "name": "Landing by the gate it lands on",
+    "count": 24,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/EVENT_KIND_GATE/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 24,
+    "units": 24,
+    "written": 24,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"lived.land.bind.day\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.land.bind.day\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 24,
+    "pointer": 24,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"lived.land.clash.year","member":"clash_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.clash.year\"]"}},
+    {"slot":"lived.land.clash.month","member":"clash_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.clash.month\"]"}},
+    {"slot":"lived.land.clash.day","member":"clash_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.clash.day\"]"}},
+    {"slot":"lived.land.clash.hour","member":"clash_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.clash.hour\"]"}},
+    {"slot":"lived.land.punish.year","member":"punish_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.punish.year\"]"}},
+    {"slot":"lived.land.punish.month","member":"punish_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.punish.month\"]"}},
+    {"slot":"lived.land.punish.day","member":"punish_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.punish.day\"]"}},
+    {"slot":"lived.land.punish.hour","member":"punish_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.punish.hour\"]"}},
+    {"slot":"lived.land.harm.year","member":"harm_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.harm.year\"]"}},
+    {"slot":"lived.land.harm.month","member":"harm_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.harm.month\"]"}},
+    {"slot":"lived.land.harm.day","member":"harm_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.harm.day\"]"}},
+    {"slot":"lived.land.harm.hour","member":"harm_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.harm.hour\"]"}},
+    {"slot":"lived.land.bind.year","member":"bind_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.bind.year\"]"}},
+    {"slot":"lived.land.bind.month","member":"bind_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.bind.month\"]"}},
+    {"slot":"lived.land.bind.day","member":"bind_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.bind.day\"]"}},
+    {"slot":"lived.land.bind.hour","member":"bind_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.bind.hour\"]"}},
+    {"slot":"lived.land.frame.year","member":"frame_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.frame.year\"]"}},
+    {"slot":"lived.land.frame.month","member":"frame_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.frame.month\"]"}},
+    {"slot":"lived.land.frame.day","member":"frame_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.frame.day\"]"}},
+    {"slot":"lived.land.frame.hour","member":"frame_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.frame.hour\"]"}},
+    {"slot":"lived.land.repeat.year","member":"repeat_year","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.repeat.year\"]"}},
+    {"slot":"lived.land.repeat.month","member":"repeat_month","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.repeat.month\"]"}},
+    {"slot":"lived.land.repeat.day","member":"repeat_day","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.repeat.day\"]"}},
+    {"slot":"lived.land.repeat.hour","member":"repeat_hour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.land.repeat.hour\"]"}}
+  ]
+}

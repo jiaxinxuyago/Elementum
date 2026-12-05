@@ -1,16 +1,16 @@
 {
   "note": "Written by Elementum_App/tools/qa-data-var-map.mjs --write. A record of one run, not kept up by any check: the plain check prints the same table and writes nothing. Never hand-edit.",
-  "source_hash": "08bf2cf3243eb80f109799cca6084d72140f1a88b4b62aa27dda4e43d4b7e546",
+  "source_hash": "b58ed06f900527de466b1d8c8a5b1ded5aaede4188a9a166b9e5b6ccc6a02b72",
   "totals": {
     "station_variables": 205,
     "counted": 197,
     "agree": 197,
     "differ": 0,
     "unclaimed_families": 0,
-    "retired_sets_unclaimed": 7,
-    "cited_lines": 998,
+    "retired_sets_unclaimed": 0,
+    "cited_lines": 996,
     "cited_lines_stale": 0,
-    "cited_files_missing": 2,
+    "cited_files_missing": 0,
     "new_axes_with_station_files": 0
   },
   "variables": [
@@ -2363,63 +2363,11 @@
     }
   ],
   "unclaimed": [],
-  "retired_unclaimed": [
-    {
-      "kind": "retired set",
-      "where": "GOD/*.json",
-      "family": "__ore.retired_2026-12-04_beta1_rescore",
-      "files": 2
-    },
-    {
-      "kind": "retired set",
-      "where": "GOD/*.json",
-      "family": "__ore.retired_2026-12-04_beta1_final",
-      "files": 10
-    },
-    {
-      "kind": "retired set",
-      "where": "POSITION/*.json",
-      "family": "__ore.retired_2026-12-04_beta1_rescore",
-      "files": 62
-    },
-    {
-      "kind": "retired set",
-      "where": "POSITION/*.json",
-      "family": "__ore.retired_2026-12-04_beta1_final",
-      "files": 59
-    },
-    {
-      "kind": "retired set",
-      "where": "TEMPLATED/*.json",
-      "family": "__ore.retired_2026-12-04_beta1_rescore",
-      "files": 2
-    },
-    {
-      "kind": "retired set",
-      "where": "TEMPLATED/*.json",
-      "family": "__ore.retired_2026-12-04_beta1_final",
-      "files": 2
-    },
-    {
-      "kind": "retired set",
-      "where": "TG_PATTERN/*.json",
-      "family": "__ore.retired_2026-12-04_beta1_rescore",
-      "files": 4
-    }
-  ],
+  "retired_unclaimed": [],
   "cited_lines": {
-    "cited": 998,
+    "cited": 996,
     "stale": [],
-    "missing": [
-      {
-        "where": "obsolete row STEM.pinyin_display",
-        "cites": "share/ShareIdentityCard.jsx:37"
-      },
-      {
-        "where": "obsolete row icon.inline:b0d306",
-        "cites": "src/components/share/ShareCardOverlay.jsx:73"
-      }
-    ]
+    "missing": []
   },
   "new_axis_with_station_files": [],
   "not_counted": []

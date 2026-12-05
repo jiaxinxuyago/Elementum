@@ -17,6 +17,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | 日主 by 身强弱: each of the ten Day Masters in each of the three conditions. |
 | Proof of the count | src/content/stemVariants.js · STEM_VARIANTS:18 |
 | Station folder | `by_axis/json/STEM_BAND/` |
+| Folder of its templates | `by_axis/json/STEM_BAND/` |
 | Status | live |
 | Flags | none |
 | Note | REA_03 section 1 marks STEM·BAND Planned. It is written 30 of 30 and drawn. |
@@ -47,4 +48,12 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 
 ## Retired sets (5)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 5 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 5 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (1)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`STEM_BAND.yourNature_desc.template.json`](STEM_BAND.yourNature_desc.template.json) | [`STEM_BAND.yourNature_desc`](../../../by_variable/md/yourNature_desc.md) | `STEM_BAND` | 30 | 30 | 0 | 0 | 0 |

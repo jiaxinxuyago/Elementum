@@ -1,0 +1,141 @@
+{
+  "$template": "POSITION.term_zh",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable POSITION.term_zh, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:58bbb49deead376cd64e994129a29dba29e0f3e02241c42b0294971002c5c9c8",
+  "seal_parts": "a239fe6edc78feed00805e89baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf6669eec60c31c1e0957973fe8248ad1383da95a07fc4255a7ce5d6fbd62212b19ebcdc7a06f81d374d511c332b6fa9d7a3c203d6991490f91bc764e3707154d7343e3f667f9d43ee0c7aa2276d7497af5e78215885b670c8cd012b850111ef7b8f7637d8bc52f019baa2f6ec48518baea50b8a4b076a5feb7f79a9aebbf71b128993eb0b6f70c7b4089c45ace1a0deeef774662e5fb9fb7df6731764c4eb3f777abca0005ae5732bf7340b99e1f71ce40c11ecea60895cc598e9967bc63d20ef57b817700deeaee9c69a12f95ed5011211357f6ddde4df9aa7e6a2b4a759e8e92819fee9ec8703593eb0ea888c554d475bbb43dc10d968a418780d165c5e4a02cb8b1f2c396caed552506107d429549c1dda60f4814340d5c3dd86ca022a10816fecfda51428a79cb0a61b89efe975c7d8827c8a836e44cfcdd0032da9afc3e576af0cd5426a0033579eb28dfa047bef25d3f37cdcfc21948d5d1462f603b5afd3b618f3eab908407a29f65ef4f0b92285d4bebf8d4be4079fb4b322916fdae75591e9f83c41b8b55a307f58f66edb49037e9c2282ee76ad4f3a9a78008c4ae",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "POSITION.term_zh",
+    "name": "Seat name in Chinese",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GOD_POSITION",
+    "display": "GOD·POSITION",
+    "name": "God by seat",
+    "count": 70,
+    "folder": "Reading/Database/templates/by_axis/json/POSITION/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 70,
+    "units": 70,
+    "written": 70,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/content/positions.js, positionZh (line 49), called at components/reading/positionsResolve.js:60.",
+    "source": {
+      "kind": "code",
+      "path": "content/positions.js",
+      "key": "positionZh (line 49), called at components/reading/positionsResolve.js:60",
+      "twin": {
+        "kind": "station",
+        "path": "POSITION/*.json",
+        "key": "candidates.term_zh"
+      }
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 70,
+    "pointer": 70,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"bijian_year_stem","member":"bijian_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"bijian_year_stem"}},
+    {"slot":"bijian_year_branch","member":"bijian_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"bijian_year_branch"}},
+    {"slot":"bijian_month_stem","member":"bijian_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"bijian_month_stem"}},
+    {"slot":"bijian_month_branch","member":"bijian_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"bijian_month_branch"}},
+    {"slot":"bijian_day_branch","member":"bijian_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"bijian_day_branch"}},
+    {"slot":"bijian_hour_stem","member":"bijian_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"bijian_hour_stem"}},
+    {"slot":"bijian_hour_branch","member":"bijian_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"bijian_hour_branch"}},
+    {"slot":"jiecai_year_stem","member":"jiecai_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"jiecai_year_stem"}},
+    {"slot":"jiecai_year_branch","member":"jiecai_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"jiecai_year_branch"}},
+    {"slot":"jiecai_month_stem","member":"jiecai_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"jiecai_month_stem"}},
+    {"slot":"jiecai_month_branch","member":"jiecai_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"jiecai_month_branch"}},
+    {"slot":"jiecai_day_branch","member":"jiecai_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"jiecai_day_branch"}},
+    {"slot":"jiecai_hour_stem","member":"jiecai_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"jiecai_hour_stem"}},
+    {"slot":"jiecai_hour_branch","member":"jiecai_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"jiecai_hour_branch"}},
+    {"slot":"shishen_year_stem","member":"shishen_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shishen_year_stem"}},
+    {"slot":"shishen_year_branch","member":"shishen_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shishen_year_branch"}},
+    {"slot":"shishen_month_stem","member":"shishen_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shishen_month_stem"}},
+    {"slot":"shishen_month_branch","member":"shishen_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shishen_month_branch"}},
+    {"slot":"shishen_day_branch","member":"shishen_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shishen_day_branch"}},
+    {"slot":"shishen_hour_stem","member":"shishen_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shishen_hour_stem"}},
+    {"slot":"shishen_hour_branch","member":"shishen_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shishen_hour_branch"}},
+    {"slot":"shangguan_year_stem","member":"shangguan_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shangguan_year_stem"}},
+    {"slot":"shangguan_year_branch","member":"shangguan_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shangguan_year_branch"}},
+    {"slot":"shangguan_month_stem","member":"shangguan_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shangguan_month_stem"}},
+    {"slot":"shangguan_month_branch","member":"shangguan_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shangguan_month_branch"}},
+    {"slot":"shangguan_day_branch","member":"shangguan_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shangguan_day_branch"}},
+    {"slot":"shangguan_hour_stem","member":"shangguan_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shangguan_hour_stem"}},
+    {"slot":"shangguan_hour_branch","member":"shangguan_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"shangguan_hour_branch"}},
+    {"slot":"piancai_year_stem","member":"piancai_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"piancai_year_stem"}},
+    {"slot":"piancai_year_branch","member":"piancai_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"piancai_year_branch"}},
+    {"slot":"piancai_month_stem","member":"piancai_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"piancai_month_stem"}},
+    {"slot":"piancai_month_branch","member":"piancai_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"piancai_month_branch"}},
+    {"slot":"piancai_day_branch","member":"piancai_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"piancai_day_branch"}},
+    {"slot":"piancai_hour_stem","member":"piancai_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"piancai_hour_stem"}},
+    {"slot":"piancai_hour_branch","member":"piancai_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"piancai_hour_branch"}},
+    {"slot":"zhengcai_year_stem","member":"zhengcai_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengcai_year_stem"}},
+    {"slot":"zhengcai_year_branch","member":"zhengcai_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengcai_year_branch"}},
+    {"slot":"zhengcai_month_stem","member":"zhengcai_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengcai_month_stem"}},
+    {"slot":"zhengcai_month_branch","member":"zhengcai_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengcai_month_branch"}},
+    {"slot":"zhengcai_day_branch","member":"zhengcai_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengcai_day_branch"}},
+    {"slot":"zhengcai_hour_stem","member":"zhengcai_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengcai_hour_stem"}},
+    {"slot":"zhengcai_hour_branch","member":"zhengcai_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengcai_hour_branch"}},
+    {"slot":"qisha_year_stem","member":"qisha_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"qisha_year_stem"}},
+    {"slot":"qisha_year_branch","member":"qisha_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"qisha_year_branch"}},
+    {"slot":"qisha_month_stem","member":"qisha_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"qisha_month_stem"}},
+    {"slot":"qisha_month_branch","member":"qisha_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"qisha_month_branch"}},
+    {"slot":"qisha_day_branch","member":"qisha_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"qisha_day_branch"}},
+    {"slot":"qisha_hour_stem","member":"qisha_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"qisha_hour_stem"}},
+    {"slot":"qisha_hour_branch","member":"qisha_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"qisha_hour_branch"}},
+    {"slot":"zhengguan_year_stem","member":"zhengguan_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengguan_year_stem"}},
+    {"slot":"zhengguan_year_branch","member":"zhengguan_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengguan_year_branch"}},
+    {"slot":"zhengguan_month_stem","member":"zhengguan_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengguan_month_stem"}},
+    {"slot":"zhengguan_month_branch","member":"zhengguan_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengguan_month_branch"}},
+    {"slot":"zhengguan_day_branch","member":"zhengguan_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengguan_day_branch"}},
+    {"slot":"zhengguan_hour_stem","member":"zhengguan_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengguan_hour_stem"}},
+    {"slot":"zhengguan_hour_branch","member":"zhengguan_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengguan_hour_branch"}},
+    {"slot":"pianyin_year_stem","member":"pianyin_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"pianyin_year_stem"}},
+    {"slot":"pianyin_year_branch","member":"pianyin_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"pianyin_year_branch"}},
+    {"slot":"pianyin_month_stem","member":"pianyin_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"pianyin_month_stem"}},
+    {"slot":"pianyin_month_branch","member":"pianyin_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"pianyin_month_branch"}},
+    {"slot":"pianyin_day_branch","member":"pianyin_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"pianyin_day_branch"}},
+    {"slot":"pianyin_hour_stem","member":"pianyin_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"pianyin_hour_stem"}},
+    {"slot":"pianyin_hour_branch","member":"pianyin_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"pianyin_hour_branch"}},
+    {"slot":"zhengyin_year_stem","member":"zhengyin_year_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengyin_year_stem"}},
+    {"slot":"zhengyin_year_branch","member":"zhengyin_year_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengyin_year_branch"}},
+    {"slot":"zhengyin_month_stem","member":"zhengyin_month_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengyin_month_stem"}},
+    {"slot":"zhengyin_month_branch","member":"zhengyin_month_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengyin_month_branch"}},
+    {"slot":"zhengyin_day_branch","member":"zhengyin_day_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengyin_day_branch"}},
+    {"slot":"zhengyin_hour_stem","member":"zhengyin_hour_stem","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengyin_hour_stem"}},
+    {"slot":"zhengyin_hour_branch","member":"zhengyin_hour_branch","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/positions.js","key":"positionZh (line 49), called at components/reading/positionsResolve.js:60","entry":"zhengyin_hour_branch"}}
+  ]
+}

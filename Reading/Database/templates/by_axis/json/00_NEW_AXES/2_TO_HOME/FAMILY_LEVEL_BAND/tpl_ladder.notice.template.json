@@ -1,0 +1,81 @@
+{
+  "$template": "tpl_ladder · notice",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_ladder · notice, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:9fd7b78daf7d2fd5444a863c2f8d3c670760af1e730531d05d9af0575335e270",
+  "seal_parts": "0414d525dc78feed8ad26db7baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cce0b80eb0760c2e3023042d06e8248ad157ac368f618f90fdb10ae2000d6d9ef87cfa7157a06f81d374d511c332b6fa9d7a3c203d6991490f40f180d009f8e6212ef55fc467f9d43ee0c7aa2276d7497a7911492112ec5c5ae4a709bf93f4f037c48518ba47ba5ee3187c7068b7f79a9aebbf71b128993eb0b6f70c7b81c286beb5157274f8974edbf2f740a481d075af0e5d5a9a6ebbee266f81deafe87c490cb77301f296b6adc79931e63081c040f4458147f849b512c1",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_ladder · notice",
+    "name": "You might notice",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "FAMILY_LEVEL_BAND",
+    "display": "FAMILY·LEVEL_BAND",
+    "name": "Function by low, middle, high",
+    "count": 15,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/FAMILY_LEVEL_BAND/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 15,
+    "units": 15,
+    "written": 15,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json, key candidates.notice.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_ladder.json",
+      "key": "candidates.notice"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 15,
+    "pointer": 15,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"notice.Body.low","member":"body_low","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Body.low"}},
+    {"slot":"notice.Body.mid","member":"body_mid","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Body.mid"}},
+    {"slot":"notice.Body.high","member":"body_high","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Body.high"}},
+    {"slot":"notice.Mind.low","member":"mind_low","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Mind.low"}},
+    {"slot":"notice.Mind.mid","member":"mind_mid","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Mind.mid"}},
+    {"slot":"notice.Mind.high","member":"mind_high","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Mind.high"}},
+    {"slot":"notice.Expression.low","member":"expression_low","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Expression.low"}},
+    {"slot":"notice.Expression.mid","member":"expression_mid","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Expression.mid"}},
+    {"slot":"notice.Expression.high","member":"expression_high","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Expression.high"}},
+    {"slot":"notice.Action.low","member":"action_low","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Action.low"}},
+    {"slot":"notice.Action.mid","member":"action_mid","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Action.mid"}},
+    {"slot":"notice.Action.high","member":"action_high","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Action.high"}},
+    {"slot":"notice.Order.low","member":"order_low","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Order.low"}},
+    {"slot":"notice.Order.mid","member":"order_mid","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Order.mid"}},
+    {"slot":"notice.Order.high","member":"order_high","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_ladder.json","key":"candidates.notice.Order.high"}}
+  ]
+}

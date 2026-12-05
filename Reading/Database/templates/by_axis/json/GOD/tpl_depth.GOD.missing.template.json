@@ -1,0 +1,76 @@
+{
+  "$template": "tpl_depth · GOD · missing",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_depth · GOD · missing, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:70755b9f4cb654346c493b58c1fa6a09bf25c0717ea97942fc52d0fd18b9d01d",
+  "seal_parts": "5c1a8805dc78feed2f51ad1cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc36200d1f327fb80e23042d06e8248ad1c16095c3d9687209fdd04674112f7521792a26c6a06f81d374d511c332b6fa9d7a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497ad9e2e30112ec5c5a2a8055e0de3ffed2c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b4feb5415b15e10e2d83a31fb7990fcaec94a4eb4c40556a48b112c3bb45c02bac4c88e1fbeb7c8b6",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_depth · GOD · missing",
+    "name": "Missing god line",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GOD",
+    "display": "GOD",
+    "name": "The ten gods",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/GOD/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 10,
+    "units": 10,
+    "written": 10,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.units[\"GOD bijian · missing\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"GOD bijian · missing\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 10,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"GOD bijian · missing","member":"比肩","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD bijian · missing\"]"}},
+    {"slot":"GOD jiecai · missing","member":"劫财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD jiecai · missing\"]"}},
+    {"slot":"GOD shishen · missing","member":"食神","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD shishen · missing\"]"}},
+    {"slot":"GOD shangguan · missing","member":"伤官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD shangguan · missing\"]"}},
+    {"slot":"GOD piancai · missing","member":"偏财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD piancai · missing\"]"}},
+    {"slot":"GOD zhengcai · missing","member":"正财","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengcai · missing\"]"}},
+    {"slot":"GOD qisha · missing","member":"七杀","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD qisha · missing\"]"}},
+    {"slot":"GOD zhengguan · missing","member":"正官","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengguan · missing\"]"}},
+    {"slot":"GOD pianyin · missing","member":"偏印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD pianyin · missing\"]"}},
+    {"slot":"GOD zhengyin · missing","member":"正印","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengyin · missing\"]"}}
+  ]
+}

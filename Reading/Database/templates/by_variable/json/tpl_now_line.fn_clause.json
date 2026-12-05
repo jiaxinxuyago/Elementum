@@ -51,56 +51,141 @@
     "name": "Condition by function (not the core)",
     "kind": "compound",
     "count": 12,
-    "members_rule": "CONDITION × FAMILY, less the cells cut"
+    "members": [
+      "Overfueled_mind",
+      "Overfueled_expression",
+      "Overfueled_action",
+      "Overfueled_order",
+      "Balanced_mind",
+      "Balanced_expression",
+      "Balanced_action",
+      "Balanced_order",
+      "Underfueled_mind",
+      "Underfueled_expression",
+      "Underfueled_action",
+      "Underfueled_order"
+    ]
   },
-  "station_rows": [
+  "members": [
     {
-      "key": "fn_clause.Overfueled.mind",
-      "text": "It adds to a core that is already full"
+      "member": "Overfueled_mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Overfueled.mind",
+          "text": "It adds to a core that is already full"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Overfueled.order",
-      "text": "It gives your surplus a shape and a use"
+      "member": "Overfueled_expression",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Overfueled.expression",
+          "text": "It drains off your surplus"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Overfueled.action",
-      "text": "It puts your surplus to work"
+      "member": "Overfueled_action",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Overfueled.action",
+          "text": "It puts your surplus to work"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Overfueled.expression",
-      "text": "It drains off your surplus"
+      "member": "Overfueled_order",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Overfueled.order",
+          "text": "It gives your surplus a shape and a use"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Underfueled.mind",
-      "text": "It refills a core that runs low"
+      "member": "Balanced_mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Balanced.mind",
+          "text": "It keeps your core topped up"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Underfueled.order",
-      "text": "It asks more of a core that is already stretched"
+      "member": "Balanced_expression",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Balanced.expression",
+          "text": "It lets your steady strength out"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Underfueled.action",
-      "text": "It spends strength you are short of"
+      "member": "Balanced_action",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Balanced.action",
+          "text": "It gives your steady strength a job"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Underfueled.expression",
-      "text": "It lets out energy you need to keep"
+      "member": "Balanced_order",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Balanced.order",
+          "text": "It gives your steady strength a shape"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Balanced.mind",
-      "text": "It keeps your core topped up"
+      "member": "Underfueled_mind",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Underfueled.mind",
+          "text": "It refills a core that runs low"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Balanced.order",
-      "text": "It gives your steady strength a shape"
+      "member": "Underfueled_expression",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Underfueled.expression",
+          "text": "It lets out energy you need to keep"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Balanced.action",
-      "text": "It gives your steady strength a job"
+      "member": "Underfueled_action",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Underfueled.action",
+          "text": "It spends strength you are short of"
+        }
+      ]
     },
     {
-      "key": "fn_clause.Balanced.expression",
-      "text": "It lets your steady strength out"
+      "member": "Underfueled_order",
+      "state": "written",
+      "lines": [
+        {
+          "key": "fn_clause.Underfueled.order",
+          "text": "It asks more of a core that is already stretched"
+        }
+      ]
     }
   ]
 }

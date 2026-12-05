@@ -31,7 +31,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of GOD·DOMAIN × 30
 
-The map holds the rule of this class and no list: GOD × DOMAIN, less the cells cut.
+Members: `比肩.Family`, `比肩.Social`, `比肩.Growth`, `劫财.Career`, `劫财.Wealth`, `劫财.Social`, `食神.Career`, `食神.Family`, `食神.Health`, `伤官.Career`, `伤官.Social`, `伤官.Mind`, `偏财.Wealth`, `偏财.Family`, `偏财.Social`, `正财.Career`, `正财.Wealth`, `正财.Family`, `七杀.Career`, `七杀.Health`, `七杀.Growth`, `正官.Career`, `正官.Family`, `正官.Social`, `偏印.Career`, `偏印.Mind`, `偏印.Growth`, `正印.Family`, `正印.Health`, `正印.Mind`.
 
 ### Station rows (30)
 

@@ -1,0 +1,83 @@
+{
+  "$template": "code.depthResolve.need_label",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.depthResolve.need_label, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:0a81771597ab4500c04ae57e6c502b1a9176df53b8e48acefcc41fdcf0115d19",
+  "seal_parts": "8d759c1cdc78feed3e55c2bebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccf9491c347b67cf4e4adc7ed6e8248ad100a559f8fed26891b5b2e4ee2250fed988d800bff1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490fdc6c576ba978982824c88a8b67f9d43ee0c7aa224d74d47320ad3668885b670cb434468638561aa9c48518ba11c26f43b1ef3d1db7f79a9aebbf71b128993eb0b6f70c7b7575f38b62e27d47a46af44c1793313c5824898d7710b0d55b80265f05289b39b0451ceac8be9038686e4e423209e8ab",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.depthResolve.need_label",
+    "name": "Label of a season need (rank, stem, persona, where it shows)",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "SHOWN",
+    "display": "SHOWN",
+    "name": "Shown, rooted, hidden",
+    "count": 3,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/SHOWN/"
+  },
+  "forms": {
+    "count": 4,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 12,
+    "units": 10,
+    "written": 10,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: 10 of 12: three state words, five rank words and two absent lines. The rank words and the absent lines are not keyed by the state."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/reading/depthResolve.js, resolveBlueprint · needs[].label, STATE_WORD.",
+    "source": {
+      "kind": "code",
+      "path": "components/reading/depthResolve.js",
+      "key": "resolveBlueprint · needs[].label, STATE_WORD"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 12,
+    "pointer": 12,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"hidden · part 1","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
+    {"slot":"hidden · part 2","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
+    {"slot":"hidden · part 3","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
+    {"slot":"hidden · part 4","member":"hidden","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"hidden"}},
+    {"slot":"rooted · part 1","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
+    {"slot":"rooted · part 2","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
+    {"slot":"rooted · part 3","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
+    {"slot":"rooted · part 4","member":"rooted","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"rooted"}},
+    {"slot":"shown · part 1","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}},
+    {"slot":"shown · part 2","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}},
+    {"slot":"shown · part 3","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}},
+    {"slot":"shown · part 4","member":"shown","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/reading/depthResolve.js","key":"resolveBlueprint · needs[].label, STATE_WORD","entry":"shown"}}
+  ]
+}

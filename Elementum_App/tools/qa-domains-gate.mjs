@@ -26,7 +26,8 @@ const add = (u) => { if (u.text) units.push(u); };
 const GODS = ['bijian', 'jiecai', 'shishen', 'shangguan', 'piancai', 'zhengcai', 'qisha', 'zhengguan', 'pianyin', 'zhengyin'];
 
 // 1 · the seat beats: a seat's units in one domain are one page (R10)
-for (const f of fs.readdirSync(ST + 'POSITION').filter((x) => x.endsWith('.json')).sort()) {
+// a placeholder template of the data variable map (<variable>.template.json) is not a station file
+for (const f of fs.readdirSync(ST + 'POSITION').filter((x) => x.endsWith('.json') && !x.endsWith('.template.json')).sort()) {
   const id = f.replace('.json', ''); const c = rd(ST + 'POSITION/' + f).candidates; if (!c.domain_climb) continue;
   for (const [d, u] of Object.entries(c.domain_climb)) {
     const base = `POSITION ${id} · domain_climb.${d}`; const page = `seat:${id}.${d}`;
@@ -57,7 +58,7 @@ for (const [d, t] of Object.entries(tpl.domain_waiting_headline || {})) add({ ke
 // the Domains notes (re-score rule 6, person first, 2026-12-04): domain_note.ahead.<Domain> and domain_note.love.<before35|from35>.
 // A domain page prints one note (the Love page one of the two by age), so each is its own page; the nine are one family for R16.
 for (const [grp, m] of Object.entries(tpl.domain_note || {})) for (const [k, t] of Object.entries(m)) add({ key: `TEMPLATED tpl_domains · domain_note.${grp}.${k}`, kind: 'note', page: `note:${grp}.${k}`, family: 'note', text: t });
-for (const f of fs.readdirSync(ST + 'TG_PATTERN').filter((x) => x.endsWith('.json')).sort()) {
+for (const f of fs.readdirSync(ST + 'TG_PATTERN').filter((x) => x.endsWith('.json') && !x.endsWith('.template.json')).sort()) {
   const k = f.replace('.json', ''); const c = rd(ST + 'TG_PATTERN/' + f).candidates;
   for (const [d, t] of Object.entries(c.domain_lines || {})) add({ key: `TG_PATTERN ${k} · domain_lines.${d}`, kind: 'pattern', page: `pattern:${k}`, family: 'pattern', text: t });
   add({ key: `TG_PATTERN ${k} · fused_line`, kind: 'fused', page: `pattern:${k}`, family: 'fused', text: c.fused_line });

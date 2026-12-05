@@ -16,6 +16,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | 天干: the ten heavenly stems, five elements by two polarities. The day stem is the Day Master (日主), so there are ten Day Master archetypes. |
 | Proof of the count | src/engine/calculator.js · HS:28. STEM_ELEM maps each to one of 5 elements, STEM_YIN to a polarity: 5 x 2 = 10 |
 | Station folder | `by_axis/json/STEM/` |
+| Folder of its templates | `by_axis/json/STEM/` |
 | Status | live |
 | Flags | none |
 | Part of | `STEM_BAND`, `STEM_ELEMENT`, `STEM_MONTH`, `JIAZI`, `STEM_BAND_PATTERN` |
@@ -68,7 +69,7 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 
 | Id | What | Status | Units | Lives in | Why | Replaced by |
 |---|---|---|---|---|---|---|
-| `STEM.pinyin_display` | variable | written_no_page | 10 | STEM/*.json · candidates.pinyin_display | Written, and no page of the new design draws it (ruling 11). settled from the code: its one reader, share/ShareIdentityCard.jsx:37, sits under ShareCardOverlay, which nothing imports |   |
+| `STEM.pinyin_display` | variable | written_no_page | 10 | STEM/*.json · candidates.pinyin_display | Written, and no page of the new design draws it (ruling 11). Settled from the code: no file reads it. Its one reader, share/ShareIdentityCard.jsx, was removed on 2026-12-04 with ShareCardOverlay.jsx and share.css, which nothing imported (commit 06f6eaf) |   |
 | `code.archetypeSource.STEM_CARD_DATA` | variable | written_no_page | 307 | src/content/archetypeSource.js | The legacy fields of the table (subtitle, chips, yourNature.phrase, blocks, manual) are read by EnergyManualScreen.jsx only, on the route app-manual, which no door leads to. One field of the table is live and is not in this row: identity.elementIntro is sent to the Mentor (consultantPayload.js:148) and is the variable code.archetypeSource.STEM_CARD_DATA.elementIntro (ruling F). A second field of the table also reaches the Mentor: identity.archetypeLabel (components/dashboard/consultantPayload.js:76), the polarity, element and archetype name in one string. It is joined from facts the map already holds, so no variable was added for it. |   |
 | `STEM.who` | variable | held_empty | 0 | STEM/*.json · candidates.who | The field is held in the station and holds no text in any file. No page of the new design reads it. |   |
 | `STEM.energy_faces` | variable | held_empty | 0 | STEM/*.json · candidates.energy_faces | The field is held in the station and holds no text in any file. No page of the new design reads it. |   |
@@ -117,4 +118,28 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 
 ## Retired sets (24)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 24 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 24 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (17)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`STEM.archetype_name.template.json`](STEM.archetype_name.template.json) | [`STEM.archetype_name`](../../../by_variable/md/archetype_name.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`STEM.manifesto.template.json`](STEM.manifesto.template.json) | [`STEM.manifesto`](../../../by_variable/md/manifesto.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`STEM.inscription.template.json`](STEM.inscription.template.json) | [`STEM.inscription`](../../../by_variable/md/inscription.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`STEM.stem_keywords.template.json`](STEM.stem_keywords.template.json) | [`STEM.stem_keywords`](../../../by_variable/md/stem_keywords.md) | `STEM` | 30 | 30 | 0 | 0 | 0 |
+| [`STEM.dm_claims.template.json`](STEM.dm_claims.template.json) | [`STEM.dm_claims`](../../../by_variable/md/dm_claims.md) | `STEM` | 20 | 20 | 0 | 0 | 0 |
+| [`STEM.dm_mechanism.template.json`](STEM.dm_mechanism.template.json) | [`STEM.dm_mechanism`](../../../by_variable/md/dm_mechanism.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`STEM.gifts.template.json`](STEM.gifts.template.json) | [`STEM.gifts`](../../../by_variable/md/gifts.md) | `STEM` | 140 | 140 | 0 | 0 | 0 |
+| [`STEM.shadows.template.json`](STEM.shadows.template.json) | [`STEM.shadows`](../../../by_variable/md/shadows.md) | `STEM` | 140 | 140 | 0 | 0 | 0 |
+| [`STEM.yourNature_desc.template.json`](STEM.yourNature_desc.template.json) | [`STEM.yourNature_desc`](../../../by_variable/md/yourNature_desc.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`STEM.dm_overview.template.json`](STEM.dm_overview.template.json) | [`STEM.dm_overview`](../../../by_variable/md/dm_overview.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`STEM.ladder.template.json`](STEM.ladder.template.json) | [`STEM.ladder`](../../../by_variable/md/ladder.md) | `STEM` | 63 | 63 | 0 | 0 | 0 |
+| [`image.dm_painting.template.json`](image.dm_painting.template.json) | [`image.dm_painting`](../../../by_variable/md/image.dm_painting.md) | `STEM` | 30 | 30 | 0 | 0 | 0 |
+| [`image.dm_stage.template.json`](image.dm_stage.template.json) | [`image.dm_stage`](../../../by_variable/md/image.dm_stage.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`image.stem_seal.template.json`](image.stem_seal.template.json) | [`image.stem_seal`](../../../by_variable/md/image.stem_seal.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`image.stem_medallion.template.json`](image.stem_medallion.template.json) | [`image.stem_medallion`](../../../by_variable/md/image.stem_medallion.md) | `STEM` | 10 | 10 | 0 | 0 | 0 |
+| [`code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json`](code.archetypeSource.STEM_CARD_DATA.elementIntro.template.json) | [`code.archetypeSource.STEM_CARD_DATA.elementIntro`](../../../by_variable/md/code.archetypeSource.STEM_CARD_DATA.elementIntro.md) | `STEM` | 20 | 20 | 0 | 0 | 0 |
+| [`derived.dm_name.template.json`](derived.dm_name.template.json) | [`derived.dm_name`](../../../by_variable/md/derived.dm_name.md) | `STEM` | 10 | 0 | 10 | 0 | 0 |

@@ -17,6 +17,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | The ten gods in their five families (比劫, 印, 食傷, 財, 官殺). It is the same class as the five relations an element can hold to the Day Master. The app names them the five functions: Body, Mind, Expression, Action, Order. |
 | Proof of the count | src/content/k2.js · K2_FUNCTIONS:33. aliases (ruling 3): body = self = own = 比劫. mind = resource = seal = feeds you = 印. expression = output = you feed = 食傷. action = wealth = you shape = 財. order = officer = shapes you = 官殺. journeyData.js FAMILY_FN keys: self, resource, output, wealth, officer. mergedReading.js RELATION_LABELS keys: own, feeds, tames, you_feed, you_tame. engine/almanac/index.js FN_OF_FAMILY uses seal for resource. The station folders FAMILY and FUNCTION_METRICS are both keyed by it |
 | Station folder | `by_axis/json/FAMILY/` |
+| Folder of its templates | `by_axis/json/FAMILY/` |
 | Status | live |
 | Flags | `AXIS_CHANGED`: REA_01 names the five as Core, Root, Drive, Voice, Duty and calls the class retired from live surfaces. The code keys them five ways (K2_FUNCTIONS, FAMILY_FN, RELATION_LABELS, FN_OF_FAMILY, the chartDepth FAMILY map) and every page of the new design draws them as the five functions. |
 | Part of | `FAMILY_VOLUME`, `FAMILY_LEVEL_BAND`, `FAMILY_POLE`, `FAMILY_BRIDGE`, `FAMILY_DIRECTION`, `FAMILY_GATE_DIRECTION`, `FAMILY_DOMAIN_DIRECTION`, `CONDITION_FAMILY`, `FAMILY_ENERGY_STATE`, `FAMILY_PERIOD_POLE`, `YEAR_REACTION_FAMILY`, `FUNCTION_MEASURE` |
@@ -90,4 +91,25 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 
 ## Retired sets (1)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 1 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 1 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (14)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`tpl_cycle_line.relation_labels.template.json`](tpl_cycle_line.relation_labels.template.json) | [`tpl_cycle_line · relation_labels`](../../../by_variable/md/tpl_cycle_line.relation_labels.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.journeyData.REL_HEAD_FALLBACK.template.json`](code.journeyData.REL_HEAD_FALLBACK.template.json) | [`code.journeyData.REL_HEAD_FALLBACK`](../../../by_variable/md/code.journeyData.REL_HEAD_FALLBACK.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`tpl_depth.TEMPLATED.rescue.template.json`](tpl_depth.TEMPLATED.rescue.template.json) | [`tpl_depth · TEMPLATED · rescue`](../../../by_variable/md/tpl_depth.TEMPLATED.rescue.md) | `FAMILY` | 15 | 12 | 0 | 0 | 3 |
+| [`tpl_ladder.function_plain.template.json`](tpl_ladder.function_plain.template.json) | [`tpl_ladder · function_plain`](../../../by_variable/md/tpl_ladder.function_plain.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`tpl_ladder.function_short.template.json`](tpl_ladder.function_short.template.json) | [`tpl_ladder · function_short`](../../../by_variable/md/tpl_ladder.function_short.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`tpl_ladder.mode_plain.template.json`](tpl_ladder.mode_plain.template.json) | [`tpl_ladder · mode_plain`](../../../by_variable/md/tpl_ladder.mode_plain.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`tpl_ladder.need_phrase.template.json`](tpl_ladder.need_phrase.template.json) | [`tpl_ladder · need_phrase`](../../../by_variable/md/tpl_ladder.need_phrase.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`tpl_type.mode.template.json`](tpl_type.mode.template.json) | [`tpl_type · mode`](../../../by_variable/md/tpl_type.mode.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`icon.fn.template.json`](icon.fn.template.json) | [`icon.fn`](../../../by_variable/md/icon.fn.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.dailyGuidance.RELATIONS.template.json`](code.dailyGuidance.RELATIONS.template.json) | [`code.dailyGuidance.RELATIONS`](../../../by_variable/md/code.dailyGuidance.RELATIONS.md) | `FAMILY` | 40 | 40 | 0 | 0 | 0 |
+| [`code.k2.K2_FUNCTIONS.template.json`](code.k2.K2_FUNCTIONS.template.json) | [`code.k2.K2_FUNCTIONS`](../../../by_variable/md/code.k2.K2_FUNCTIONS.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.EnergyJourney.RelationMark.template.json`](code.EnergyJourney.RelationMark.template.json) | [`code.EnergyJourney.RelationMark`](../../../by_variable/md/code.EnergyJourney.RelationMark.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.chaptersResolve.FN_WORD.template.json`](code.chaptersResolve.FN_WORD.template.json) | [`code.chaptersResolve.FN_WORD`](../../../by_variable/md/code.chaptersResolve.FN_WORD.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |
+| [`code.depthResolve.FAMILY_NOUN.template.json`](code.depthResolve.FAMILY_NOUN.template.json) | [`code.depthResolve.FAMILY_NOUN`](../../../by_variable/md/code.depthResolve.FAMILY_NOUN.md) | `FAMILY` | 5 | 5 | 0 | 0 | 0 |

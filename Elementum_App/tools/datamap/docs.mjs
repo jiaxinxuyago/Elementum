@@ -23,7 +23,7 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import { REPO_ROOT, TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, YEAR_AXES, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow } from './load.mjs'
+import { REPO_ROOT, TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, YEAR_AXES, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow, dueOfSign, signsDueWords } from './load.mjs'
 import { sourceLine, samplesOf, MEMBERS_LIMIT } from './devModule.mjs'
 
 export const REA_03 = 'Reading/Documents/REA_03_Reading_Generation_Schema.md'
@@ -102,6 +102,14 @@ const membersLine = (a) => {
 }
 const unitsMissing = (v) => v.units - v.written
 // A variable keyed by the calendar alone (a year sign, a world year) needs one sign or one entry a year, not the whole class.
+// The sentence on the year sign due next: which sign, how many units, on how many variables. Empty when no variable names one.
+function dueWords(map, list) {
+  const due = (list || map.variables).filter((v) => dueOfSign(v) > 0)
+  if (!due.length) return ''
+  const units = due.reduce((n, v) => n + dueOfSign(v), 0)
+  const signs = uniq(due.map((v) => v.per_next_sign))
+  return ` The ${signs.length === 1 ? 'sign' : 'signs'} due next: ${signsDueWords(due)}. In all ${num(units)} units on ${s(due.length, 'variable')}, each with an empty slot in the placeholder template of its variable.`
+}
 const calendarOnly = (v) => !v.per && YEAR_AXES.includes(v.axis)
 const aYear = (v) => v.forms * v.alternates
 // What waits on a variable that is not whole, in words that cannot be read as the whole class missing.
@@ -136,7 +144,7 @@ function headlineBlock(map) {
   return [
     `- **Axes:** ${num(t.axes)}, of which ${num(t.axes_by_status.live || 0)} live${t.axes_by_status.planned ? `, ${num(t.axes_by_status.planned)} planned` : ''} and ${num(t.axes_by_status.obsolete || 0)} obsolete. Each has its count, basis and proof in [M3](#m3).`,
     `- **Variables:** ${num(t.variables)} on ${s(t.pages, 'page')} and ${s(t.fields, 'field')}. By type: ${byType}.`,
-    `- **Units to write:** ${num(w.toWrite)} on chart classes, on ${s(w.planned.length, 'planned variable')}${w.chartPartial.length ? ` and ${s(w.chartPartial.length, 'partial variable')}` : ''}. ${num(all.written)} are written. A year adds the lines of one year sign: ${num(all.year_need)} units.`,
+    `- **Units to write:** ${num(w.toWrite)} on chart classes, on ${s(w.planned.length, 'planned variable')}${w.chartPartial.length ? ` and ${s(w.chartPartial.length, 'partial variable')}` : ''}. ${num(all.written)} are written. A year adds the lines of one year sign: ${num(all.year_need)} units.${dueWords(map)}`,
     `- **New axes:** ${num(t.new_axes)} in three tiers. ${num(tiers.to_write || 0)} have content still to write, ${num(tiers.to_home || 0)} are written and need only a name and a home, ${num(tiers.part_only || 0)} are parts or sets of outcomes.`,
     `- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: ${F.SPECIAL_FAMILY.words}. Text not in the station: ${F.NOT_IN_STATION.words}. ${cap(F.NO_DOOR.words)} have no door.`,
   ]
@@ -210,7 +218,7 @@ function flagsBlock(map) {
       const lived = per.filter((v) => v.id.includes('lived.'))
       const sum = (l) => l.reduce((n, v) => n + v.units, 0)
       const signs = (l) => uniq(l.flatMap((v) => v.per_signs_written || [])).join(', ') || 'none'
-      out.push(`- Written again each year sign: ${s(per.length, 'variable')}, ${num(sum(live))} units for a sign in progress and ${num(sum(lived))} for its lived form. Signs written today: ${signs(live)} for a year in progress or ahead, ${signs(lived)} in the lived form. Due next: ${esc(uniq(per.map((v) => v.per_due_next).filter(Boolean)).join(' '))}`)
+      out.push(`- Written again each year sign: ${s(per.length, 'variable')}, ${num(sum(live))} units for a sign in progress and ${num(sum(lived))} for its lived form. Signs written today: ${signs(live)} for a year in progress or ahead, ${signs(lived)} in the lived form. Due next: ${esc(uniq(per.map((v) => v.per_due_next).filter(Boolean)).join(' '))}${dueWords(map, per)}`)
     }
     out.push('')
   }
@@ -218,7 +226,7 @@ function flagsBlock(map) {
   // ---- part 2
   out.push('### 2. New axes that are written and need only a name and a home')
   out.push('')
-  out.push('Each class below has variables keyed by it and nothing waits to be written. The content lives inside a `TEMPLATED` file, inside the folder of a coarser class, or in code, or it is a mark the engine works out. (S) marks a special family.')
+  out.push(`Each class below has variables keyed by it and nothing waits to be written. The content lives inside a \`TEMPLATED\` file, inside the folder of a coarser class, or in code, or it is a mark the engine works out. (S) marks a special family.${map.variables.some((v) => dueOfSign(v) > 0) ? ' A line written again for each year sign is counted apart: the lines of the year sign due next are not counted here. They are in the totals, under Written again each year sign.' : ''}`)
   out.push('')
   const held = newAxes.filter((a) => a.station_folder)
   if (held.length) {
@@ -363,10 +371,10 @@ function totalsBlock(map) {
   out.push('')
   out.push('#### Variables by type and status, and their units')
   out.push('')
-  out.push('Units of chart classes are what must exist once: Units = Written + Missing on every row. A metric and a derived fact are never written: the cells of a metric are in the column Never written and in no other. A line written again for each year sign, and a variable keyed by the calendar alone, is counted apart as the need of one year. Dormant variables are written and cannot show: nobody writes for them.')
+  out.push('Units of chart classes are what must exist once: Units = Written + Missing on every row. A metric and a derived fact are never written: the cells of a metric are in the column Never written and in no other. A line written again for each year sign, and a variable keyed by the calendar alone, is counted apart as the need of one year. Of the sign due next is the part of that need that waits today: the units of the year sign the map names as due next, each with an empty slot in a placeholder template. Dormant variables are written and cannot show: nobody writes for them.')
   out.push('')
-  out.push(...table(['Type', 'Variables', 'Live', 'Partial', 'Planned', 'Dormant', 'Units', 'Written', 'Missing', 'Never written', 'Dormant units', 'Need of one year', 'Written over the years'],
-    t.units_by_type.map((r) => [r.type === 'all' ? '**all**' : code(r.type), ...['variables', 'live', 'partial', 'planned', 'dormant', 'units_to_exist', 'written', 'missing', 'never_written', 'dormant_units', 'year_need', 'year_written'].map((k) => num(r[k]))])))
+  out.push(...table(['Type', 'Variables', 'Live', 'Partial', 'Planned', 'Dormant', 'Units', 'Written', 'Missing', 'Never written', 'Dormant units', 'Need of one year', 'Written over the years', 'Of the sign due next'],
+    t.units_by_type.map((r) => [r.type === 'all' ? '**all**' : code(r.type), ...['variables', 'live', 'partial', 'planned', 'dormant', 'units_to_exist', 'written', 'missing', 'never_written', 'dormant_units', 'year_need', 'year_written', 'sign_due'].map((k) => num(r[k]))])))
   out.push('')
   const planned = variables.filter((v) => v.status === 'planned')
   const partial = variables.filter((v) => v.status === 'partial')
@@ -382,9 +390,9 @@ function totalsBlock(map) {
     const sum = (l) => l.reduce((n, v) => n + v.units, 0)
     out.push('#### Written again each year sign')
     out.push('')
-    out.push(`${s(per.length, 'variable')} are keyed by a chart class and written again for every year sign (${uniq(per.map((v) => v.per)).map((p) => axisCell(AX[p])).join(', ')}). A sign in progress needs ${num(sum(live))} of their units and its lived form ${num(sum(lived))}. ${esc(uniq(per.map((v) => v.per_due_next).filter(Boolean)).join(' '))}`)
+    out.push(`${s(per.length, 'variable')} are keyed by a chart class and written again for every year sign (${uniq(per.map((v) => v.per)).map((p) => axisCell(AX[p])).join(', ')}). A sign in progress needs ${num(sum(live))} of their units and its lived form ${num(sum(lived))}. ${esc(uniq(per.map((v) => v.per_due_next).filter(Boolean)).join(' '))}${dueWords(map, per)}`)
     out.push('')
-    out.push(...table(['Variable', 'Name', 'Shown as', 'Units a sign', 'Signs written', 'Written'], per.map((v) => [code(v.id), esc(v.name), code(shownAs(v, map)), num(v.units), (v.per_signs_written || []).join(', '), num(v.written)])))
+    out.push(...table(['Variable', 'Name', 'Shown as', 'Units a sign', 'Signs written', 'Written', 'Sign due next', 'To write for it'], per.map((v) => [code(v.id), esc(v.name), code(shownAs(v, map)), num(v.units), (v.per_signs_written || []).join(', '), num(v.written), v.per_next_sign || '', v.per_next_sign ? num(dueOfSign(v)) : ''])))
     out.push('')
   }
   const cal = variables.filter((v) => !v.per && YEAR_AXES.includes(v.axis))

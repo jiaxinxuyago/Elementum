@@ -13,10 +13,11 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Kind | compound |
 | Count | 70 |
 | Made of | `GOD` × 10, `POSITION` × 7 |
-| Members | 70 members: GOD × POSITION. Samples: `bijian_year_stem`, `bijian_year_branch`, `bijian_month_stem`, `zhengyin_hour_branch` |
+| Members | `bijian_year_stem`, `bijian_year_branch`, `bijian_month_stem`, `bijian_month_branch`, `bijian_day_branch`, `bijian_hour_stem`, `bijian_hour_branch`, `jiecai_year_stem`, `jiecai_year_branch`, `jiecai_month_stem`, `jiecai_month_branch`, `jiecai_day_branch`, `jiecai_hour_stem`, `jiecai_hour_branch`, `shishen_year_stem`, `shishen_year_branch`, `shishen_month_stem`, `shishen_month_branch`, `shishen_day_branch`, `shishen_hour_stem`, `shishen_hour_branch`, `shangguan_year_stem`, `shangguan_year_branch`, `shangguan_month_stem`, `shangguan_month_branch`, `shangguan_day_branch`, `shangguan_hour_stem`, `shangguan_hour_branch`, `piancai_year_stem`, `piancai_year_branch`, `piancai_month_stem`, `piancai_month_branch`, `piancai_day_branch`, `piancai_hour_stem`, `piancai_hour_branch`, `zhengcai_year_stem`, `zhengcai_year_branch`, `zhengcai_month_stem`, `zhengcai_month_branch`, `zhengcai_day_branch`, `zhengcai_hour_stem`, `zhengcai_hour_branch`, `qisha_year_stem`, `qisha_year_branch`, `qisha_month_stem`, `qisha_month_branch`, `qisha_day_branch`, `qisha_hour_stem`, `qisha_hour_branch`, `zhengguan_year_stem`, `zhengguan_year_branch`, `zhengguan_month_stem`, `zhengguan_month_branch`, `zhengguan_day_branch`, `zhengguan_hour_stem`, `zhengguan_hour_branch`, `pianyin_year_stem`, `pianyin_year_branch`, `pianyin_month_stem`, `pianyin_month_branch`, `pianyin_day_branch`, `pianyin_hour_stem`, `pianyin_hour_branch`, `zhengyin_year_stem`, `zhengyin_year_branch`, `zhengyin_month_stem`, `zhengyin_month_branch`, `zhengyin_day_branch`, `zhengyin_hour_stem`, `zhengyin_hour_branch` |
 | Basis | 十神 by 宫位: the same god reads differently in each seat (the day branch speaks of the partner, the month pillar of work, the year pillar of roots, the hour pillar of what comes after). Ten gods by seven seats. |
 | Proof of the count | src/content/positions.js · POSITION_READINGS:57. 10 gods x 7 seats = 70 |
 | Station folder | `by_axis/json/POSITION/` |
+| Folder of its templates | `by_axis/json/POSITION/` |
 | Status | live |
 | Flags | `AXIS_CHANGED`: REA_03 section 1 gives POSITION ×7. The folder POSITION holds 70 files, god by seat. The map names the compound GOD_POSITION and keeps POSITION for the seven seats (ruling 1). |
 | Part of | `GOD_POSITION_DOMAIN` |
@@ -52,13 +53,69 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `POSITION.health_line` | variable | written_no_page | 70 | POSITION/*.json · candidates.health_line | Ruling 1: a seat field. The content is written and the new energy page has no door to the seats list. Written, and no page of the new design draws it (ruling 11). text walk: drawn with the switch off, never with it on |   |
 | `POSITION.life_chapter` | variable | held_empty | 0 | POSITION/*.json · candidates.life_chapter | The field is held in the station and holds no text in any file. No page of the new design reads it. |   |
 
-## Classes held inside this folder (1)
+## Classes held inside this folder (2)
 
-The files of this folder also hold the content of one finer class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
+The files of this folder also hold the content of 2 other classes. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
+| `POSITION` | The seven seats | 7 | EXISTS, held in POSITION | 1 |
 | `GOD_POSITION_DOMAIN` | Seat by the part of life it rules | 160 | NEW, to home, held in POSITION | 1 |
+
+### AXIS · POSITION × 7: The seven seats
+
+**Existing class, held inside the folder `POSITION`.** The class has no folder of its own, because its data sits in the files of this folder. Its one variable sits in the files of this folder.
+
+|   |   |
+|---|---|
+| Axis | `POSITION`, shown as POSITION |
+| Name | The seven seats |
+| Kind | primitive |
+| Count | 7 |
+| Members | `year_stem`, `year_branch`, `month_stem`, `month_branch`, `day_branch`, `hour_stem`, `hour_branch` |
+| Basis | 宫位: the seven seats a god can hold. The stems of the year, month and hour, and the four branches. The day stem is the Day Master and holds no god. |
+| Proof of the count | src/content/positions.js · SLOTS:37. engine/calculator.js POS_WEIGHTS has the same 7: yearStem, yearBranch, monthStem, monthBranch, dayBranch, hourStem, hourBranch |
+| Station folder | none of its own. Its data sits in the files of `by_axis/json/POSITION/` |
+| Folder of its templates | `by_axis/json/POSITION/` |
+| Status | live |
+| Flags | none |
+| Part of | `GOD_POSITION` |
+
+#### Variables homed here (1)
+
+##### Text (1)
+
+| Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | Seat in Chinese (年干 and the like) | text.vocab | POSITION × 7 | 1 | 1 | 7 | 7 | 0 | live | code: `src/content/positions.js`, SLOTS (line 37). Station twin no code reads: `POSITION/*.json`, key `slot_zh` | profile.chart |
+
+#### New since the Beta 1 design (1)
+
+No table of the old map (REA_03 as it stood before the Beta 1 design, kept in the archive copy) names these variables.
+
+- [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) (text.vocab, live): Seat in Chinese (年干 and the like)
+
+#### Obsolete here (15)
+
+Retired keys and fields of this class. Nothing is deleted: the content stays where the row says. The full list is `Reading/Database/datamap/obsolete.json`.
+
+| Id | What | Status | Units | Lives in | Why | Replaced by |
+|---|---|---|---|---|---|---|
+| `ore.POSITION.domains_round1_retired_2026-10-21.in_candidates` | variable | retired_ore | 407 | POSITION/*.json · __ore.domains_round1_retired_2026-10-21 | DOM-1 round-1 text replaced by the round-2 revisions (owner B4 A; R2 A 2026-10-21). Kept per the station law: retired text goes to __ore. | the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.defline |
+| `ore.POSITION.retired_2026-10-21_section_audit.in_candidates` | variable | retired_ore | 53 | POSITION/*.json · __ore.retired_2026-10-21_section_audit | owner 2026-10-17 B4 A (land round 2, re-audit By position); R2 A 2026-10-21 | the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.defline |
+| `ore.POSITION.retired_2026-11-14_rulings_round.in_candidates` | variable | retired_ore | 410 | POSITION/*.json · __ore.retired_2026-11-14_rulings_round | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) | the live field POSITION.domain_climb |
+| `ore.POSITION.retired_2026-11-29_humanized.in_candidates` | variable | retired_ore | 569 | POSITION/*.json · __ore.retired_2026-11-29_humanized | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_readings. the live field POSITION.health_line. the live field POSITION.relations. the live field POSITION.shadow_line. the live field POSITION.turn_catalyst. the live field POSITION.turn_friction |
+| `ore.POSITION.retired_2026-11-29_unshown.in_candidates` | variable | retired_ore | 70 | POSITION/*.json · __ore.retired_2026-11-29_unshown | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.life_chapter |
+| `ore.POSITION.retired_2026-11-29_reaudit.in_candidates` | variable | retired_ore | 177 | POSITION/*.json · __ore.retired_2026-11-29_reaudit | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.relations. the live field POSITION.health_line. the live field POSITION.teaser. the live field POSITION.turn_catalyst |
+| `ore.POSITION.retired_2026-11-29_au.in_candidates` | variable | retired_ore | 766 | POSITION/*.json · __ore.retired_2026-11-29_au | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.defline. the live field POSITION.relations. the live field POSITION.health_line. the live field POSITION.teaser |
+| `ore.POSITION.retired_2026-12-03_beta1_batch.in_candidates` | variable | retired_ore | 484 | POSITION/*.json · __ore.retired_2026-12-03_beta1_batch | Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-006); owner AD-ALL A and CS-ALL A, 2026-12-01 | the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.domain_readings. the live field POSITION.shadow_line. the live field POSITION.turn_friction. the live field POSITION.turn_catalyst |
+| `ore.POSITION.retired_2026-11-14_dom_p1.in_candidates` | variable | retired_ore | 48 | POSITION/*.json · __ore.retired_2026-11-14_dom_p1 | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) | the live field POSITION.domain_climb |
+| `ore.POSITION.retired_2026-11-29_dom_p2.in_candidates` | variable | retired_ore | 51 | POSITION/*.json · __ore.retired_2026-11-29_dom_p2 | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_climb. the live field POSITION.reading |
+| `ore.POSITION.retired_2026-12-01_beta1_audit.in_candidates` | variable | retired_ore | 8 | POSITION/*.json · __ore.retired_2026-12-01_beta1_audit | Beta 1 content audit 2026-11-30, TWEAK S-006 | the live field POSITION.turn_catalyst. the live field POSITION.domain_climb. the live field POSITION.health_line. the live field POSITION.reading. the live field POSITION.relations. the live field POSITION.teaser |
+| `ore.POSITION.retired_2026-11-14_p0_wording.in_candidates` | variable | retired_ore | 22 | POSITION/*.json · __ore.retired_2026-11-14_p0_wording | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) | the live field POSITION.teaser. the live field POSITION.domain_readings. the live field POSITION.relations |
+| `ore.POSITION.retired_2026-11-29_dom_fw2.in_candidates` | variable | retired_ore | 7 | POSITION/*.json · __ore.retired_2026-11-29_dom_fw2 | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.teaser. the live field POSITION.turn_catalyst |
+| `ore.POSITION.retired_2026-12-04_beta1_rescore.in_candidates` | variable | retired_ore | 222 | POSITION/*.json · __ore.retired_2026-12-04_beta1_rescore | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 222 of them in POSITION. The set holds each line as it read before the batch (commit 1832055). | the live field POSITION.reading. the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.turn_friction. the live field POSITION.health_line. the live field POSITION.teaser. the live field POSITION.relations. the live field POSITION.turn_catalyst. the live field POSITION.shadow_line |
+| `ore.POSITION.retired_2026-12-04_beta1_final.in_candidates` | variable | retired_ore | 206 | POSITION/*.json · __ore.retired_2026-12-04_beta1_final | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 206 of them in POSITION. The set holds each line as it read before the pass (commit c961787). | the live field POSITION.teaser. the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.reading. the live field POSITION.relations. the live field POSITION.health_line. the live field POSITION.turn_catalyst. the live field POSITION.turn_friction. the live field POSITION.shadow_line |
 
 ### NEW AXIS, WRITTEN, NEEDS A HOME · GOD·POSITION·DOMAIN × 160: Seat by the part of life it rules
 
@@ -72,10 +129,11 @@ The files of this folder also hold the content of one finer class. Each is an ax
 | Count | 160 |
 | Made of | `GOD_POSITION` × 70, `DOMAIN` × 8 |
 | Cells cut | 400 cut of 560: a seat rules two or three of the eight parts of life (POSITION.domains holds 160 names) |
-| Members | GOD_POSITION × DOMAIN, less the cells cut |
+| Members | `bijian_year_stem_Family`, `bijian_year_stem_Social`, `bijian_year_branch_Family`, `bijian_year_branch_Growth`, `bijian_month_stem_Career`, `bijian_month_stem_Social`, `bijian_month_branch_Career`, `bijian_month_branch_Growth`, `bijian_day_branch_Love`, `bijian_day_branch_Social`, `bijian_hour_stem_Family`, `bijian_hour_stem_Growth`, `bijian_hour_branch_Family`, `bijian_hour_branch_Growth`, `jiecai_year_stem_Wealth`, `jiecai_year_stem_Social`, `jiecai_year_branch_Wealth`, `jiecai_year_branch_Family`, `jiecai_month_stem_Career`, `jiecai_month_stem_Social`, `jiecai_month_branch_Career`, `jiecai_month_branch_Wealth`, `jiecai_month_branch_Social`, `jiecai_day_branch_Wealth`, `jiecai_day_branch_Love`, `jiecai_hour_stem_Wealth`, `jiecai_hour_stem_Growth`, `jiecai_hour_branch_Wealth`, `jiecai_hour_branch_Family`, `shishen_year_stem_Social`, `shishen_year_stem_Health`, `shishen_year_branch_Family`, `shishen_year_branch_Health`, `shishen_month_stem_Career`, `shishen_month_stem_Social`, `shishen_month_branch_Career`, `shishen_month_branch_Health`, `shishen_day_branch_Love`, `shishen_day_branch_Family`, `shishen_day_branch_Health`, `shishen_hour_stem_Career`, `shishen_hour_stem_Family`, `shishen_hour_branch_Family`, `shishen_hour_branch_Health`, `shangguan_year_stem_Social`, `shangguan_year_stem_Mind`, `shangguan_year_branch_Family`, `shangguan_year_branch_Growth`, `shangguan_month_stem_Career`, `shangguan_month_stem_Social`, `shangguan_month_branch_Career`, `shangguan_month_branch_Mind`, `shangguan_day_branch_Love`, `shangguan_day_branch_Mind`, `shangguan_hour_stem_Career`, `shangguan_hour_stem_Growth`, `shangguan_hour_branch_Family`, `shangguan_hour_branch_Mind`, `piancai_year_stem_Wealth`, `piancai_year_stem_Family`, `piancai_year_branch_Wealth`, `piancai_year_branch_Family`, `piancai_month_stem_Career`, `piancai_month_stem_Wealth`, `piancai_month_stem_Social`, `piancai_month_branch_Career`, `piancai_month_branch_Wealth`, `piancai_day_branch_Wealth`, `piancai_day_branch_Love`, `piancai_day_branch_Social`, `piancai_hour_stem_Wealth`, `piancai_hour_stem_Growth`, `piancai_hour_branch_Wealth`, `piancai_hour_branch_Family`, `zhengcai_year_stem_Wealth`, `zhengcai_year_stem_Family`, `zhengcai_year_branch_Wealth`, `zhengcai_year_branch_Family`, `zhengcai_month_stem_Career`, `zhengcai_month_stem_Wealth`, `zhengcai_month_branch_Career`, `zhengcai_month_branch_Wealth`, `zhengcai_day_branch_Love`, `zhengcai_day_branch_Family`, `zhengcai_hour_stem_Wealth`, `zhengcai_hour_stem_Family`, `zhengcai_hour_branch_Wealth`, `zhengcai_hour_branch_Family`, `zhengcai_hour_branch_Health`, `qisha_year_stem_Career`, `qisha_year_stem_Social`, `qisha_year_branch_Family`, `qisha_year_branch_Health`, `qisha_year_branch_Growth`, `qisha_month_stem_Career`, `qisha_month_stem_Social`, `qisha_month_branch_Career`, `qisha_month_branch_Health`, `qisha_day_branch_Love`, `qisha_day_branch_Health`, `qisha_hour_stem_Career`, `qisha_hour_stem_Family`, `qisha_hour_stem_Growth`, `qisha_hour_branch_Family`, `qisha_hour_branch_Health`, `qisha_hour_branch_Growth`, `zhengguan_year_stem_Family`, `zhengguan_year_stem_Social`, `zhengguan_year_branch_Family`, `zhengguan_year_branch_Growth`, `zhengguan_month_stem_Career`, `zhengguan_month_stem_Social`, `zhengguan_month_branch_Career`, `zhengguan_month_branch_Social`, `zhengguan_month_branch_Growth`, `zhengguan_day_branch_Love`, `zhengguan_day_branch_Family`, `zhengguan_hour_stem_Career`, `zhengguan_hour_stem_Family`, `zhengguan_hour_stem_Social`, `zhengguan_hour_branch_Family`, `zhengguan_hour_branch_Growth`, `pianyin_year_stem_Social`, `pianyin_year_stem_Mind`, `pianyin_year_branch_Family`, `pianyin_year_branch_Mind`, `pianyin_year_branch_Growth`, `pianyin_month_stem_Career`, `pianyin_month_stem_Mind`, `pianyin_month_branch_Career`, `pianyin_month_branch_Mind`, `pianyin_month_branch_Growth`, `pianyin_day_branch_Love`, `pianyin_day_branch_Mind`, `pianyin_hour_stem_Career`, `pianyin_hour_stem_Mind`, `pianyin_hour_stem_Growth`, `pianyin_hour_branch_Family`, `pianyin_hour_branch_Mind`, `pianyin_hour_branch_Growth`, `zhengyin_year_stem_Family`, `zhengyin_year_stem_Mind`, `zhengyin_year_branch_Family`, `zhengyin_year_branch_Health`, `zhengyin_year_branch_Growth`, `zhengyin_month_stem_Career`, `zhengyin_month_stem_Social`, `zhengyin_month_stem_Mind`, `zhengyin_month_branch_Career`, `zhengyin_month_branch_Mind`, `zhengyin_month_branch_Growth`, `zhengyin_day_branch_Love`, `zhengyin_day_branch_Family`, `zhengyin_day_branch_Health`, `zhengyin_hour_stem_Family`, `zhengyin_hour_stem_Mind`, `zhengyin_hour_stem_Growth`, `zhengyin_hour_branch_Family`, `zhengyin_hour_branch_Health`, `zhengyin_hour_branch_Mind` |
 | Basis | A god in a seat speaks to two or three parts of life: those the god rules that the seat can carry. |
 | Proof of the count | src/content/positions.js · POSITION_READINGS:57 |
 | Station folder | `by_axis/json/POSITION/` |
+| Folder of its templates | `by_axis/json/POSITION/` |
 | Status | live |
 | New axis tier | to_home: NEW, to home |
 | Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder POSITION (ruling 55). To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home. |
@@ -98,34 +156,6 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 
 None.
 
-## Other classes with content in this folder's files (1)
-
-These variables are keyed by another axis of the map and their content sits in this folder's files.
-
-| File | Variable | Type | Axis and count | Units | Written | Missing | Status |
-|---|---|---|---|---|---|---|---|
-| `POSITION/*.json` (a station twin no code reads) | [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | text.vocab | POSITION × 7 | 7 | 7 | 0 | live |
-
-## Obsolete rows of other classes in this folder's files (13)
-
-Retired keys and sets that sit in this folder's files and are keyed by an axis this card does not head. Nothing is deleted.
-
-| Id | Axis | Status | Units | Lives in | Why | Replaced by |
-|---|---|---|---|---|---|---|
-| `ore.POSITION.domains_round1_retired_2026-10-21.in_candidates` | `POSITION` | retired_ore | 407 | POSITION/*.json · __ore.domains_round1_retired_2026-10-21 | DOM-1 round-1 text replaced by the round-2 revisions (owner B4 A; R2 A 2026-10-21). Kept per the station law: retired text goes to __ore. | the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.defline |
-| `ore.POSITION.retired_2026-10-21_section_audit.in_candidates` | `POSITION` | retired_ore | 53 | POSITION/*.json · __ore.retired_2026-10-21_section_audit | owner 2026-10-17 B4 A (land round 2, re-audit By position); R2 A 2026-10-21 | the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.defline |
-| `ore.POSITION.retired_2026-11-14_rulings_round.in_candidates` | `POSITION` | retired_ore | 410 | POSITION/*.json · __ore.retired_2026-11-14_rulings_round | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) | the live field POSITION.domain_climb |
-| `ore.POSITION.retired_2026-11-29_humanized.in_candidates` | `POSITION` | retired_ore | 569 | POSITION/*.json · __ore.retired_2026-11-29_humanized | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_readings. the live field POSITION.health_line. the live field POSITION.relations. the live field POSITION.shadow_line. the live field POSITION.turn_catalyst. the live field POSITION.turn_friction |
-| `ore.POSITION.retired_2026-11-29_unshown.in_candidates` | `POSITION` | retired_ore | 70 | POSITION/*.json · __ore.retired_2026-11-29_unshown | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.life_chapter |
-| `ore.POSITION.retired_2026-11-29_reaudit.in_candidates` | `POSITION` | retired_ore | 177 | POSITION/*.json · __ore.retired_2026-11-29_reaudit | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.relations. the live field POSITION.health_line. the live field POSITION.teaser. the live field POSITION.turn_catalyst |
-| `ore.POSITION.retired_2026-11-29_au.in_candidates` | `POSITION` | retired_ore | 766 | POSITION/*.json · __ore.retired_2026-11-29_au | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_climb. the live field POSITION.domain_readings. the live field POSITION.defline. the live field POSITION.relations. the live field POSITION.health_line. the live field POSITION.teaser |
-| `ore.POSITION.retired_2026-12-03_beta1_batch.in_candidates` | `POSITION` | retired_ore | 484 | POSITION/*.json · __ore.retired_2026-12-03_beta1_batch | Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-006); owner AD-ALL A and CS-ALL A, 2026-12-01 | the live field POSITION.domain_climb. the live field POSITION.reading. the live field POSITION.domain_readings. the live field POSITION.shadow_line. the live field POSITION.turn_friction. the live field POSITION.turn_catalyst |
-| `ore.POSITION.retired_2026-11-14_dom_p1.in_candidates` | `POSITION` | retired_ore | 48 | POSITION/*.json · __ore.retired_2026-11-14_dom_p1 | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) | the live field POSITION.domain_climb |
-| `ore.POSITION.retired_2026-11-29_dom_p2.in_candidates` | `POSITION` | retired_ore | 51 | POSITION/*.json · __ore.retired_2026-11-29_dom_p2 | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.domain_climb. the live field POSITION.reading |
-| `ore.POSITION.retired_2026-12-01_beta1_audit.in_candidates` | `POSITION` | retired_ore | 8 | POSITION/*.json · __ore.retired_2026-12-01_beta1_audit | Beta 1 content audit 2026-11-30, TWEAK S-006 | the live field POSITION.turn_catalyst. the live field POSITION.domain_climb. the live field POSITION.health_line. the live field POSITION.reading. the live field POSITION.relations. the live field POSITION.teaser |
-| `ore.POSITION.retired_2026-11-14_p0_wording.in_candidates` | `POSITION` | retired_ore | 22 | POSITION/*.json · __ore.retired_2026-11-14_p0_wording | owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit) | the live field POSITION.teaser. the live field POSITION.domain_readings. the live field POSITION.relations |
-| `ore.POSITION.retired_2026-11-29_dom_fw2.in_candidates` | `POSITION` | retired_ore | 7 | POSITION/*.json · __ore.retired_2026-11-29_dom_fw2 | owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged | the live field POSITION.teaser. the live field POSITION.turn_catalyst |
-
 ## Keys in this folder's files (2)
 
 A field that only steers a lookup. It is not content and nobody writes for it.
@@ -135,6 +165,18 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 | `POSITION.gate` | `GOD_POSITION` | 70 | the gate of the seat (year, month, day, hour): positionsResolve.js groups seats by it |
 | `POSITION.slot_kind` | `GOD_POSITION` | 70 | stem or branch: positions.js SLOTS |
 
-## Retired sets (13)
+## Retired sets (15)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 13 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 15 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (5)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`POSITION.term.template.json`](POSITION.term.template.json) | [`POSITION.term`](../../../by_variable/md/term.md) | `GOD_POSITION` | 70 | 70 | 0 | 0 | 0 |
+| [`POSITION.term_zh.template.json`](POSITION.term_zh.template.json) | [`POSITION.term_zh`](../../../by_variable/md/term_zh.md) | `GOD_POSITION` | 70 | 70 | 0 | 0 | 0 |
+| [`POSITION.slot_zh.template.json`](POSITION.slot_zh.template.json) | [`POSITION.slot_zh`](../../../by_variable/md/slot_zh.md) | `POSITION` | 7 | 7 | 0 | 0 | 0 |
+| [`POSITION.domains.template.json`](POSITION.domains.template.json) | [`POSITION.domains`](../../../by_variable/md/domains.md) | `GOD_POSITION` | 210 | 160 | 0 | 0 | 50 |
+| [`POSITION.domain_climb.template.json`](POSITION.domain_climb.template.json) | [`POSITION.domain_climb`](../../../by_variable/md/domain_climb.md) | `GOD_POSITION_DOMAIN` | 800 | 620 | 0 | 0 | 180 |

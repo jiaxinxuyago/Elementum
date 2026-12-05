@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | station: `TEMPLATED/tpl_chapters.json`, key `units["TEMPLATED tpl_chapters · ground.drains.grow"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NEW_AXIS`: GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.<br>`SPECIAL_FAMILY`: GROUND_DIRECTION: One of its parts is computed (GROUND). |
-| Notes | Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:170). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts. The axis ALTERNATE lists a and b only. |
+| Notes | Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:170). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts. |
 
 ## Fields that draw it
 

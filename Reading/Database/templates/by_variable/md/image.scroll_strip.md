@@ -43,6 +43,57 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of STEM·ELEMENT × 50
 
-The map holds the rule of this class and no list: 50 members: STEM × ELEMENT. Samples: `jia_wood`, `jia_fire`, `jia_earth`, `gui_water`.
+One row a member.
 
-Written: 50 of 50 units. The content is not station text, so it is not listed here. See "Lives today" above.
+| Member | State |
+|---|---|
+| `jia_wood` | painted |
+| `jia_fire` | painted |
+| `jia_earth` | painted |
+| `jia_metal` | painted |
+| `jia_water` | painted |
+| `yi_wood` | painted |
+| `yi_fire` | painted |
+| `yi_earth` | painted |
+| `yi_metal` | painted |
+| `yi_water` | painted |
+| `bing_wood` | painted |
+| `bing_fire` | painted |
+| `bing_earth` | painted |
+| `bing_metal` | painted |
+| `bing_water` | painted |
+| `ding_wood` | painted |
+| `ding_fire` | painted |
+| `ding_earth` | painted |
+| `ding_metal` | painted |
+| `ding_water` | painted |
+| `wu_wood` | painted |
+| `wu_fire` | painted |
+| `wu_earth` | painted |
+| `wu_metal` | painted |
+| `wu_water` | painted |
+| `ji_wood` | painted |
+| `ji_fire` | painted |
+| `ji_earth` | painted |
+| `ji_metal` | painted |
+| `ji_water` | painted |
+| `geng_wood` | painted |
+| `geng_fire` | painted |
+| `geng_earth` | painted |
+| `geng_metal` | painted |
+| `geng_water` | painted |
+| `xin_wood` | painted |
+| `xin_fire` | painted |
+| `xin_earth` | painted |
+| `xin_metal` | painted |
+| `xin_water` | painted |
+| `ren_wood` | painted |
+| `ren_fire` | painted |
+| `ren_earth` | painted |
+| `ren_metal` | painted |
+| `ren_water` | painted |
+| `gui_wood` | painted |
+| `gui_fire` | painted |
+| `gui_earth` | painted |
+| `gui_metal` | painted |
+| `gui_water` | painted |

@@ -1,0 +1,116 @@
+{
+  "$template": "image.scroll_strip",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable image.scroll_strip, with nothing to write: every picture is painted. It gives the variable one file in the folder of its axis, and each slot says where the picture comes from.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:4922190d59f06447c9dc035e7a735bfcbfcb975378f7ed2d74178e0367f2a51e",
+  "seal_parts": "beff3efddc78feedb9695f9ebaca5990494b8e2aeef802ee1c756de382c0726e2f38ce1c8fcda266fd0f677dadfac501e8248ad18aed9b549fae52cbb691276b5d28369ab8a4e082a06f81d374d511c332b6fa9d7a3c203d6991490fa783971589cb83d5fc8083bf67f9d43ee0c7aa2276d7497a63c474c62f640a1850944658afa2aff6c48518bae728f27cea4c02afb7f79a9aebbf71b128993eb0b6f70c7bf360ff906281247b4f3e40864cb1451408da60bb845a5ce1a8386f9d880c6e23ad9c7a68e0db326bf7ef5370ac2f3da6d6081d0ac70cc36513b26de24563b451cf23884e5a4e8833b84888d15561606f22755941938aa41df9b5adf712b48c87ea48b6d92536676d895204ca0e0ee6ebc55554e01f90bb755263e93b22edbaf254bf8d58bae9a31d193017840b6f8871031b38329c419ab8b3503e844918a2e017c1da1cf2359c9afc447a8cd61cf5b8d3510172ca62da4c7ea1ad0c5575038b356360373f0b6091",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Nothing to write.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "No code reads this file. The value comes from the place each slot names."
+  },
+  "variable": {
+    "id": "image.scroll_strip",
+    "name": "Scroll strip (a Day Master with an energy)",
+    "type": "image",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STEM_ELEMENT",
+    "display": "STEM·ELEMENT",
+    "name": "Day Master by energy element",
+    "count": 50,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/STEM_ELEMENT/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 50,
+    "units": 50,
+    "written": 50,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Picture files: Elementum_App/public/concept-arts/pairs/strip_{py}_{el}.png (stripArt(stem, el) · journey/inkArt.jsx).",
+    "source": {
+      "kind": "asset",
+      "path": "/concept-arts/pairs/strip_{py}_{el}.png",
+      "key": "stripArt(stem, el) · journey/inkArt.jsx"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 50,
+    "pointer": 50,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"jia_wood","member":"jia_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_jia_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"jia_fire","member":"jia_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_jia_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"jia_earth","member":"jia_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_jia_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"jia_metal","member":"jia_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_jia_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"jia_water","member":"jia_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_jia_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"yi_wood","member":"yi_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_yi_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"yi_fire","member":"yi_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_yi_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"yi_earth","member":"yi_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_yi_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"yi_metal","member":"yi_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_yi_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"yi_water","member":"yi_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_yi_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"bing_wood","member":"bing_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_bing_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"bing_fire","member":"bing_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_bing_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"bing_earth","member":"bing_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_bing_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"bing_metal","member":"bing_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_bing_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"bing_water","member":"bing_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_bing_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ding_wood","member":"ding_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ding_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ding_fire","member":"ding_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ding_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ding_earth","member":"ding_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ding_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ding_metal","member":"ding_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ding_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ding_water","member":"ding_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ding_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"wu_wood","member":"wu_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_wu_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"wu_fire","member":"wu_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_wu_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"wu_earth","member":"wu_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_wu_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"wu_metal","member":"wu_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_wu_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"wu_water","member":"wu_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_wu_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ji_wood","member":"ji_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ji_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ji_fire","member":"ji_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ji_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ji_earth","member":"ji_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ji_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ji_metal","member":"ji_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ji_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ji_water","member":"ji_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ji_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"geng_wood","member":"geng_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_geng_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"geng_fire","member":"geng_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_geng_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"geng_earth","member":"geng_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_geng_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"geng_metal","member":"geng_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_geng_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"geng_water","member":"geng_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_geng_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"xin_wood","member":"xin_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_xin_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"xin_fire","member":"xin_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_xin_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"xin_earth","member":"xin_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_xin_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"xin_metal","member":"xin_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_xin_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"xin_water","member":"xin_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_xin_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ren_wood","member":"ren_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ren_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ren_fire","member":"ren_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ren_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ren_earth","member":"ren_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ren_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ren_metal","member":"ren_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ren_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"ren_water","member":"ren_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_ren_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"gui_wood","member":"gui_wood","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_gui_wood.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"gui_fire","member":"gui_fire","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_gui_fire.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"gui_earth","member":"gui_earth","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_gui_earth.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"gui_metal","member":"gui_metal","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_gui_metal.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}},
+    {"slot":"gui_water","member":"gui_water","state":"pointer","at":{"kind":"picture","file":"Elementum_App/public/concept-arts/pairs/strip_gui_water.png","key":"stripArt(stem, el) · journey/inkArt.jsx"}}
+  ]
+}

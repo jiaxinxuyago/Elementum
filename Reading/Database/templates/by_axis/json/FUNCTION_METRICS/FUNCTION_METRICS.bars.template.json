@@ -1,0 +1,132 @@
+{
+  "$template": "FUNCTION_METRICS.bars",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable FUNCTION_METRICS.bars, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:eb4f0b7e2b17f1cea53dff5630ce11c137cb4ff7da8c1db6c36412c7a089c043",
+  "seal_parts": "629b637bdc78feed0920952cbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc87d9548845f02ad80957973fe8248ad12954c39edba80b1ad94a4f380d6d9ef8efa92eb9f1907f919e8961ced5a3cbd74232d87d91a13ed0998c8e7d7a3c203d6991490f8747714b89cb83d5fc8083bf67f9d43ee0c7aa22fff4aae6013f2eb212ec5c5a09cae438a5b7834ac48518ba0d831b7b2584018bea4c02afb7f79a9aebbf71b12f6465e5b6f70c7b32776f81f1ced890af81b655abfd148232e69b2c46be1e660f9df6ada6bc09f59d9f3cfea5863b95038a74f9234842e4b81544843f69aad1562b4bf28a8f13e6b9a51ecfd35a6795895686cff923ae4f88f96422476c32be3615e25f76494737f2a339fef3fb89ecf5649e7248641d82ce63d02e167b68afbd686ed4ef29c35e67145e31ec5c9bcd9c181e24025931c2636d5f4683007abc755926e321c3450034bc389758aab100e312d538036e61e2e2c380ecc02aa9a3d4c7688973ebd5886ce8d743ee0d078fc6a341d3212bc5eb50c73a1388240354297053c044fddffbc16be4a8e89a57c83dc9c256de9b420d",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "FUNCTION_METRICS.bars",
+    "name": "The measures of a function (name, ask line, persona, ends)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "FUNCTION_MEASURE",
+    "display": "FUNCTION_MEASURE",
+    "name": "The fifteen function measures",
+    "count": 15,
+    "folder": "Reading/Database/templates/by_axis/json/FUNCTION_METRICS/"
+  },
+  "forms": {
+    "count": 4,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 60,
+    "units": 50,
+    "written": 50,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units as counted in the station: 50. Each measure has a name and an ask line."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/FUNCTION_METRICS/*.json, key candidates.bars.",
+    "source": {
+      "kind": "station",
+      "path": "FUNCTION_METRICS/*.json",
+      "key": "candidates.bars"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 60,
+    "pointer": 50,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 10
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"Body · bars[0].label","member":"Body.independence","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[0].label"}},
+    {"slot":"Body · bars[0].persona","member":"Body.independence","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[0].persona"}},
+    {"slot":"Body · bars[0].ask","member":"Body.independence","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[0].ask"}},
+    {"slot":"Body.independence · no line","member":"Body.independence","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Body · bars[1].label","member":"Body.competitiveness","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[1].label"}},
+    {"slot":"Body · bars[1].persona","member":"Body.competitiveness","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[1].persona"}},
+    {"slot":"Body · bars[1].ask","member":"Body.competitiveness","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[1].ask"}},
+    {"slot":"Body.competitiveness · no line","member":"Body.competitiveness","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Body · bars[2].label","member":"Body.solo_team","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[2].label"}},
+    {"slot":"Body · bars[2].ends[0]","member":"Body.solo_team","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[2].ends[0]"}},
+    {"slot":"Body · bars[2].ends[1]","member":"Body.solo_team","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[2].ends[1]"}},
+    {"slot":"Body · bars[2].ask","member":"Body.solo_team","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Body.json","key":"candidates.bars[2].ask"}},
+    {"slot":"Mind · bars[0].label","member":"Mind.intuition","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[0].label"}},
+    {"slot":"Mind · bars[0].persona","member":"Mind.intuition","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[0].persona"}},
+    {"slot":"Mind · bars[0].ask","member":"Mind.intuition","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[0].ask"}},
+    {"slot":"Mind.intuition · no line","member":"Mind.intuition","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Mind · bars[1].label","member":"Mind.stability","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[1].label"}},
+    {"slot":"Mind · bars[1].persona","member":"Mind.stability","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[1].persona"}},
+    {"slot":"Mind · bars[1].ask","member":"Mind.stability","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[1].ask"}},
+    {"slot":"Mind.stability · no line","member":"Mind.stability","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Mind · bars[2].label","member":"Mind.instinct_research","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[2].label"}},
+    {"slot":"Mind · bars[2].ends[0]","member":"Mind.instinct_research","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[2].ends[0]"}},
+    {"slot":"Mind · bars[2].ends[1]","member":"Mind.instinct_research","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[2].ends[1]"}},
+    {"slot":"Mind · bars[2].ask","member":"Mind.instinct_research","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Mind.json","key":"candidates.bars[2].ask"}},
+    {"slot":"Expression · bars[0].label","member":"Expression.warmth","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[0].label"}},
+    {"slot":"Expression · bars[0].persona","member":"Expression.warmth","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[0].persona"}},
+    {"slot":"Expression · bars[0].ask","member":"Expression.warmth","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[0].ask"}},
+    {"slot":"Expression.warmth · no line","member":"Expression.warmth","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Expression · bars[1].label","member":"Expression.creativity","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[1].label"}},
+    {"slot":"Expression · bars[1].persona","member":"Expression.creativity","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[1].persona"}},
+    {"slot":"Expression · bars[1].ask","member":"Expression.creativity","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[1].ask"}},
+    {"slot":"Expression.creativity · no line","member":"Expression.creativity","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Expression · bars[2].label","member":"Expression.reserved_expressive","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[2].label"}},
+    {"slot":"Expression · bars[2].ends[0]","member":"Expression.reserved_expressive","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[2].ends[0]"}},
+    {"slot":"Expression · bars[2].ends[1]","member":"Expression.reserved_expressive","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[2].ends[1]"}},
+    {"slot":"Expression · bars[2].ask","member":"Expression.reserved_expressive","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Expression.json","key":"candidates.bars[2].ask"}},
+    {"slot":"Action · bars[0].label","member":"Action.ambition","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[0].label"}},
+    {"slot":"Action · bars[0].persona","member":"Action.ambition","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[0].persona"}},
+    {"slot":"Action · bars[0].ask","member":"Action.ambition","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[0].ask"}},
+    {"slot":"Action.ambition · no line","member":"Action.ambition","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Action · bars[1].label","member":"Action.discipline","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[1].label"}},
+    {"slot":"Action · bars[1].persona","member":"Action.discipline","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[1].persona"}},
+    {"slot":"Action · bars[1].ask","member":"Action.discipline","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[1].ask"}},
+    {"slot":"Action.discipline · no line","member":"Action.discipline","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Action · bars[2].label","member":"Action.focused_multitasking","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[2].label"}},
+    {"slot":"Action · bars[2].ends[0]","member":"Action.focused_multitasking","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[2].ends[0]"}},
+    {"slot":"Action · bars[2].ends[1]","member":"Action.focused_multitasking","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[2].ends[1]"}},
+    {"slot":"Action · bars[2].ask","member":"Action.focused_multitasking","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Action.json","key":"candidates.bars[2].ask"}},
+    {"slot":"Order · bars[0].label","member":"Order.leadership","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[0].label"}},
+    {"slot":"Order · bars[0].persona","member":"Order.leadership","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[0].persona"}},
+    {"slot":"Order · bars[0].ask","member":"Order.leadership","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[0].ask"}},
+    {"slot":"Order.leadership · no line","member":"Order.leadership","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Order · bars[1].label","member":"Order.responsibility","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[1].label"}},
+    {"slot":"Order · bars[1].persona","member":"Order.responsibility","form":"persona","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[1].persona"}},
+    {"slot":"Order · bars[1].ask","member":"Order.responsibility","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[1].ask"}},
+    {"slot":"Order.responsibility · no line","member":"Order.responsibility","state":"unreachable","cells":1,"why":"Units as counted in the station: 50. Each measure has a name and an ask line."},
+    {"slot":"Order · bars[2].label","member":"Order.flexible_structured","form":"label","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[2].label"}},
+    {"slot":"Order · bars[2].ends[0]","member":"Order.flexible_structured","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[2].ends[0]"}},
+    {"slot":"Order · bars[2].ends[1]","member":"Order.flexible_structured","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[2].ends[1]"}},
+    {"slot":"Order · bars[2].ask","member":"Order.flexible_structured","form":"ask","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/FUNCTION_METRICS/Order.json","key":"candidates.bars[2].ask"}}
+  ]
+}

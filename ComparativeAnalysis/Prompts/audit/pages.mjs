@@ -299,7 +299,7 @@ async function dayMasterSurface() {
   const walk = (o, p, pre) => { if (typeof o === 'string') { const k = `${pre} · ${p}`; leaves[k] = o; if (o.length >= 24) (byText[o] ||= k); return; }
     if (Array.isArray(o)) return o.forEach((x, i) => walk(x, `${p}[${i}]`, pre));
     if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (!k.startsWith('__') && !k.startsWith('$')) walk(v, p ? `${p}.${k}` : k, pre); };
-  for (const [ax, pre] of Object.entries(PRE)) for (const f of fs.readdirSync(ST + ax)) { if (!f.endsWith('.json')) continue;
+  for (const [ax, pre] of Object.entries(PRE)) for (const f of fs.readdirSync(ST + ax)) { if (!f.endsWith('.json') || f.endsWith('.template.json')) continue; // a placeholder template of the data variable map is not a station file
     const d = JSON.parse(fs.readFileSync(ST + ax + '/' + f, 'utf8')); const id = ['CONDITION', 'TEMPLATED'].includes(ax) ? f.replace('.json', '') : (d.key || f.replace('.json', ''));
     if (ax === 'TEMPLATED' && !/^tpl_(ladder|type|codex_tests|now_line|rx_ribbon|cycle_line|dx_line)$/.test(id)) continue;
     walk(d.candidates || {}, '', `${pre} ${id}`); }

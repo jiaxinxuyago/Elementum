@@ -1,0 +1,87 @@
+{
+  "$template": "tpl_year · title.world",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · title.world, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:700658208e5b8648d994acffacfd98c45b04701a6aad675d552b1553c5e04e97",
+  "seal_parts": "f7d9dc8ddc78feede9fde77dbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8ccb09cd66acc882e4b0957973fe8248ad12bc5b103a16894f6fe6f345eb57041dc857f84f0bec3da192364eb6beea953bcc7c9719aefd155c1b14df0c40e0bd1cb827f92496f592d06cc78c01a060712f6721d59c37a3c203d6991490f6d2f5819a978982824c88a8b67f9d43ee0c7aa2276d7497afa70fc6e12ec5c5ae83bf87a03404b98c48518bac75a0861d5359fd0b7f79a9aebbf71b128993eb0b6f70c7b289f3552aea8b2976d71ea6839c1127945dedb3c68ea98ed280c59c0e5ae332a218bea5a3141b955",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · title.world",
+    "name": "Titles of the ten parts of the world's sign",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "TEMPLATED",
+    "display": "TEMPLATED",
+    "name": "Written once",
+    "count": 1,
+    "folder": "Reading/Database/templates/by_axis/json/TEMPLATED/"
+  },
+  "forms": {
+    "count": 10,
+    "axis": "WORLD_PART",
+    "names": [
+      "asks",
+      "body",
+      "ends",
+      "gathers",
+      "heard",
+      "light",
+      "mood",
+      "sign",
+      "turns",
+      "work"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 10,
+    "units": 10,
+    "written": 10,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"title.world.asks\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"title.world.asks\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 10,
+    "pointer": 10,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"title.world.asks","member":"one","form":"asks","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.asks\"]"}},
+    {"slot":"title.world.body","member":"one","form":"body","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.body\"]"}},
+    {"slot":"title.world.ends","member":"one","form":"ends","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.ends\"]"}},
+    {"slot":"title.world.gathers","member":"one","form":"gathers","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.gathers\"]"}},
+    {"slot":"title.world.heard","member":"one","form":"heard","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.heard\"]"}},
+    {"slot":"title.world.light","member":"one","form":"light","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.light\"]"}},
+    {"slot":"title.world.mood","member":"one","form":"mood","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.mood\"]"}},
+    {"slot":"title.world.sign","member":"one","form":"sign","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.sign\"]"}},
+    {"slot":"title.world.turns","member":"one","form":"turns","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.turns\"]"}},
+    {"slot":"title.world.work","member":"one","form":"work","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"title.world.work\"]"}}
+  ]
+}

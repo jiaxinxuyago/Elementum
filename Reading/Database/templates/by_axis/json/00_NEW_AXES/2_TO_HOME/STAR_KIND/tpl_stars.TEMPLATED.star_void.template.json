@@ -1,0 +1,73 @@
+{
+  "$template": "tpl_stars · TEMPLATED · star_void",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_stars · TEMPLATED · star_void, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:a73e71bb4e5680ed494da3bc2e3b3cbf0127988697fd3e0c24f52fdee9e8a515",
+  "seal_parts": "39436a23dc78feed4c39468ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cca2233a48d2a346f523042d06e8248ad1421b1c63f0be20fa6b8b7641ec2ba9b4aa43d44dd2ca9850aad5d64ae8acc0f4f8c31f9e7a3c203d6991490f6842c3e6203102e76462ded067f9d43ee0c7aa2276d7497a61ffb19712ec5c5a2ce9e08f3a1072f8c48518ba220516833cebd752b7f79a9aebbf71b128993eb0b6f70c7b3eb8b2687a1e34c1ecb667d39f712085",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_stars · TEMPLATED · star_void",
+    "name": "Empty Seat note beside a star",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STAR_KIND",
+    "display": "STAR_KIND",
+    "name": "Helping and testing stars",
+    "count": 2,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/STAR_KIND/"
+  },
+  "forms": {
+    "count": 2,
+    "axis": "TENSE",
+    "names": [
+      "form 1",
+      "form 2"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 4,
+    "units": 4,
+    "written": 4,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json, key candidates.units[\"TEMPLATED tpl_stars · star_void.help\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_stars.json",
+      "key": "candidates.units[\"TEMPLATED tpl_stars · star_void.help\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 4,
+    "pointer": 4,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"TEMPLATED tpl_stars · star_void.help","member":"help","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"TEMPLATED tpl_stars · star_void.help\"]"}},
+    {"slot":"TEMPLATED tpl_stars · star_void.help.lived","member":"help","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"TEMPLATED tpl_stars · star_void.help.lived\"]"}},
+    {"slot":"TEMPLATED tpl_stars · star_void.test","member":"test","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"TEMPLATED tpl_stars · star_void.test\"]"}},
+    {"slot":"TEMPLATED tpl_stars · star_void.test.lived","member":"test","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json","key":"candidates.units[\"TEMPLATED tpl_stars · star_void.test.lived\"]"}}
+  ]
+}

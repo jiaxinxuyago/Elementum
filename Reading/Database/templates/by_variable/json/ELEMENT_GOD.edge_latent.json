@@ -46,12 +46,259 @@
     "name": "God by the Day Master's element",
     "kind": "compound",
     "count": 50,
-    "members_rule": "50 members: ELEMENT × GOD",
-    "members_sample": [
+    "members": [
       "木_比肩",
       "木_劫财",
       "木_食神",
+      "木_伤官",
+      "木_偏财",
+      "木_正财",
+      "木_七杀",
+      "木_正官",
+      "木_偏印",
+      "木_正印",
+      "火_比肩",
+      "火_劫财",
+      "火_食神",
+      "火_伤官",
+      "火_偏财",
+      "火_正财",
+      "火_七杀",
+      "火_正官",
+      "火_偏印",
+      "火_正印",
+      "土_比肩",
+      "土_劫财",
+      "土_食神",
+      "土_伤官",
+      "土_偏财",
+      "土_正财",
+      "土_七杀",
+      "土_正官",
+      "土_偏印",
+      "土_正印",
+      "金_比肩",
+      "金_劫财",
+      "金_食神",
+      "金_伤官",
+      "金_偏财",
+      "金_正财",
+      "金_七杀",
+      "金_正官",
+      "金_偏印",
+      "金_正印",
+      "水_比肩",
+      "水_劫财",
+      "水_食神",
+      "水_伤官",
+      "水_偏财",
+      "水_正财",
+      "水_七杀",
+      "水_正官",
+      "水_偏印",
       "水_正印"
     ]
-  }
+  },
+  "members": [
+    {
+      "member": "木_比肩",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_劫财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_食神",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_伤官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_偏财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_正财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_七杀",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_正官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_偏印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "木_正印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_比肩",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_劫财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_食神",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_伤官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_偏财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_正财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_七杀",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_正官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_偏印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "火_正印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_比肩",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_劫财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_食神",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_伤官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_偏财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_正财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_七杀",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_正官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_偏印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "土_正印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_比肩",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_劫财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_食神",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_伤官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_偏财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_正财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_七杀",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_正官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_偏印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "金_正印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_比肩",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_劫财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_食神",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_伤官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_偏财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_正财",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_七杀",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_正官",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_偏印",
+      "state": "missing: to be written"
+    },
+    {
+      "member": "水_正印",
+      "state": "missing: to be written"
+    }
+  ]
 }

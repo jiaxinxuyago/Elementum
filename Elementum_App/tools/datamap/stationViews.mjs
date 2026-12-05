@@ -2,14 +2,18 @@
 // ELEMENTUM · the data variable map · the station's views
 // ===================================================================
 // Brings the map (Reading/Database/datamap/) into the database folders. It writes:
-//   by_axis/json/_AXES.md                          the index of every axis: what exists, what is new
+//   by_axis/json/00_AXES.md                          the index of every axis: what exists, what is new
 //   by_axis/json/<FOLDER>/README.md                the axis card of each of the 13 station folders
-//   by_axis/json/_NEW_AXES/<TIER>/<AXIS>/README.md the card of each new axis that has no folder yet
+//   by_axis/json/00_NEW_AXES/<TIER>/<AXIS>/README.md the card of each new axis that has no folder yet
 //   by_axis/md/...                                 the same cards and index, for the review view
-//   by_variable/_INDEX.md                          every variable, by type, with its file
+//   by_variable/00_INDEX.md                          every variable, by type, with its file
 //   by_variable/{json,md}/<id>                     a record file for each variable the twin tool has no pivot for
 //   by_variable/{json,md}/<key>                    the twin tool's 91 pivots, with a map block added
-//   by_axis/{json,md}/<FOLDER>/_ORE_FILES.md       the station files that hold each retired set of a folder
+//   by_axis/{json,md}/<FOLDER>/00_ORE_FILES.md       the station files that hold each retired set of a folder
+//   by_axis/json/<folder of the axis>/<variable>.template.json   the placeholder template of each variable,
+//                                                  made by tools/datamap/templates.mjs (no md copy: the index
+//                                                  00_AXES.md is the view a person reads)
+//   by_axis/{json,md}/00_NO_AXIS/README.md         the card of the folder that holds the templates of the facts keyed by no axis
 //
 //   import { outputs } from './datamap/stationViews.mjs'
 //   outputs(map)            gives [{ path, content }], paths relative to the repo root
@@ -19,17 +23,26 @@
 // row by row), and the pivot files the twin tool has just written (to add the map block).
 // It holds no date and no machine path, so the same map and the same station give the same files.
 // An output that reads the station carries `station: true`: a record that repeats the text of a
-// TEMPLATED file, a pivot with its block, and _ORE_FILES.md. The map tool writes those and does not check them,
+// TEMPLATED file, a pivot with its block, and 00_ORE_FILES.md. The map tool writes those and does not check them,
 // so a station edit with no twin run never turns `npm run check` red. Every other output (the
-// cards, _AXES.md, _INDEX.md, the records of metrics, icons, pictures, code text and planned
+// cards, 00_AXES.md, 00_INDEX.md, the records of metrics, icons, pictures, code text and planned
 // variables) is made from the four source files alone and is checked.
-// It never writes a station JSON file under by_axis/json/<FOLDER>/.
+// It never writes a station JSON file under by_axis/json/<FOLDER>/. The one JSON it writes there is a placeholder
+// template, whose name ends in .template.json, and a reader of the station skips that name.
+// A template is compared by --check, but never against the station of today: it is compared with what the map
+// asks of it for the station keys it points at. A change of words in the station never changes a template. A
+// station key added, removed or renamed leaves a template behind, which is a warning and never a failure, and
+// the next run of the map tool or of the twin tool writes it again.
 // A pivot file keeps every key and every line the twin tool wrote. The block is added, nothing is taken out.
 // ===================================================================
 
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { dueOfSign, signsDueWords } from './load.mjs'
+import { buildTemplates, explainTemplate, folderOfAxis, HOLD_HEAD, holdLines, isTemplateFile, readStray, NEW_AXES_DIR, NO_AXIS_DIR, PARKED_CURE, slug, TEMPLATE_SUFFIX, TIER_DIR, WHAT_TO_DO } from './templates.mjs'
+
+export { NEW_AXES_DIR, TIER_DIR, slug }
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const REPO_ROOT = path.resolve(__dirname, '../../..')
@@ -39,9 +52,8 @@ const AXIS_JSON = `${TPL}/by_axis/json`
 const AXIS_MD = `${TPL}/by_axis/md`
 const VAR_DIR = `${TPL}/by_variable`
 
-// Where a new axis keeps its card until it has a station folder of its own.
-export const NEW_AXES_DIR = '_NEW_AXES'
-export const TIER_DIR = { to_write: '1_TO_WRITE', to_home: '2_TO_HOME', part_only: '3_PART_ONLY' }
+// Where a new axis keeps its card until it has a station folder of its own: NEW_AXES_DIR and TIER_DIR,
+// held in templates.mjs with the one rule that gives the folder of an axis.
 const TIER_MARK = { to_write: 'NEW AXIS, CONTENT TO WRITE', to_home: 'NEW AXIS, WRITTEN, NEEDS A HOME', part_only: 'NEW AXIS, A PART OR A SET' }
 const TIER_STATE = { to_write: 'NEW, to write', to_home: 'NEW, to home', part_only: 'NEW, part or set' }
 
@@ -95,8 +107,12 @@ const plural = (n, one, many) => `${num(n)} ${n === 1 ? one : many}`
 const table = (head, rows) => [`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map((r) => `| ${r.map((c) => (c === '' || c === null || c === undefined ? ' ' : c)).join(' | ')} |`)]
 const fileText = (lines) => lines.join('\n').replace(/\n{3,}/g, '\n\n').replace(/\n*$/, '\n')
 
-// The file name of a variable's record: the id with its separators made plain.
-export const slug = (id) => id.replace(/ · /g, '.').replace(/[^A-Za-z0-9._-]/g, '_')
+// The file name of a variable's record is slug(id): the id with its separators made plain (templates.mjs).
+// The part of the axis index that counts what writers have filled. It changes when a writer fills a slot, so
+// --check does not compare it: a filled slot is counted and never fails.
+const FILLED_START = '<!-- GENERATED:datamap:filled START -->'
+const FILLED_END = '<!-- GENERATED:datamap:filled END -->'
+export const withoutFilled = (text) => { const a = text.indexOf(FILLED_START); const b = text.indexOf(FILLED_END); return a >= 0 && b > a ? text.slice(0, a) + text.slice(b) : text }
 
 // ---- the source, when the loader of Phase 3 is not there -----------
 export function readSource(root = REPO_ROOT) {
@@ -145,7 +161,7 @@ function stationOf(root) {
     files(folder) {
       if (!(folder in folders)) {
         const d = path.join(dir, folder)
-        folders[folder] = fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json')).sort().map((name) => ({ name, json: JSON.parse(fs.readFileSync(path.join(d, name), 'utf8')) })) : []
+        folders[folder] = fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json') && !isTemplateFile(f)).sort().map((name) => ({ name, json: JSON.parse(fs.readFileSync(path.join(d, name), 'utf8')) })) : []
       }
       return folders[folder]
     },
@@ -344,7 +360,7 @@ const writtenCell = (v) => (v.type === 'metric' ? 'computed' : v.type === 'deriv
 const YEAR_AXES = ['JIAZI', 'WORLD_YEAR'] // the same two as YEAR_AXES in load.mjs
 const missingCell = (v) => {
   const m = missingOf(v)
-  if (v.per) return `one sign a year (${v.per_written} of ${v.per_count} written)`
+  if (v.per) return `one sign a year (${v.per_written} of ${v.per_count} written${v.per_next_sign ? `. ${v.per_next_sign} is due next: ${num(dueOfSign(v))} to write` : ''})`
   if (m !== null && m > 0 && YEAR_AXES.includes(v.axis)) {
     const aYear = v.forms * v.alternates
     return `${num(aYear)} due each year (${plural(Math.round(v.written / aYear), 'year', 'years')} written)`
@@ -375,7 +391,7 @@ const homeKind = (v) => {
 }
 
 // The plain record of a variable, for a JSON file.
-const RECORD_KEYS = ['id', 'type', 'name', 'axis', 'count', 'shown_as', 'to_write', 'to_write_note', 'per', 'per_count', 'per_written', 'per_signs_written', 'per_due_next', 'forms', 'form_axis', 'alternates', 'units', 'units_reason', 'written', 'written_note', 'written_unreachable', 'status', 'waits_behind', 'surface', 'ruling', 'outcomes', 'picked_by', 'fallback', 'files_on_disk', 'source', 'flags', 'flag_note', 'notes', 'pages']
+const RECORD_KEYS = ['id', 'type', 'name', 'axis', 'count', 'shown_as', 'to_write', 'to_write_note', 'per', 'per_count', 'per_written', 'per_signs_written', 'per_due_next', 'per_next_sign', 'forms', 'form_axis', 'alternates', 'units', 'units_reason', 'written', 'written_note', 'written_unreachable', 'status', 'waits_behind', 'surface', 'ruling', 'outcomes', 'picked_by', 'fallback', 'files_on_disk', 'source', 'flags', 'flag_note', 'notes', 'pages']
 function recordOf(v) {
   const out = {}
   for (const k of RECORD_KEYS) {
@@ -410,7 +426,7 @@ function recordTable(v, c) {
   const ax = c.AX[v.axis]
   if (ax && v.axis !== 'NONE') rows.push(['Axis', `${tick(ax.id)}: ${esc(ax.name)} (${ax.kind})`])
   if (v.to_write) rows.push(['To write', `${num(v.to_write)} of ${num(v.count)} members. ${esc(v.to_write_note || '')}`])
-  if (v.per) rows.push(['Each year sign', `Written again for each sign of ${tick(v.per)} × ${v.per_count}. Signs written: ${(v.per_signs_written || []).join(', ') || 'none'} (${v.per_written}). ${esc(v.per_due_next || '')}`])
+  if (v.per) rows.push(['Each year sign', `Written again for each sign of ${tick(v.per)} × ${v.per_count}. Signs written: ${(v.per_signs_written || []).join(', ') || 'none'} (${v.per_written}). ${esc(v.per_due_next || '')}${v.per_next_sign ? ` The next sign due is ${v.per_next_sign}: ${num(dueOfSign(v))} to write, each with an empty slot in the placeholder template.` : ''}`])
   rows.push(['Forms', `${v.forms}${v.form_axis ? ` (${tick(v.form_axis)})` : ''}`])
   rows.push(['Alternates', String(v.alternates)])
   rows.push(['Units', `${num(v.units)}${v.per ? ' for one year sign' : ''}${v.units_reason ? `. ${esc(v.units_reason)}` : ''}`])
@@ -557,8 +573,12 @@ const up = (depth) => '../'.repeat(depth)
 const homeIn = (v, folder) => [v.source, v.source && v.source.twin].find((x) => x && x.kind === 'station' && (x.path || '').startsWith(`${folder}/`)) || null
 const homesIn = (v, folder) => Boolean(homeIn(v, folder))
 const isWritten = (v) => v.type !== 'metric' && v.type !== 'derived'
-const cardHome = (a) => (a.station_folder ? a.station_folder : `${NEW_AXES_DIR}/${TIER_DIR[a.new_axis_tier]}/${a.id}`)
-const hasCard = (a) => Boolean(a.station_folder) || ((a.flags || []).includes('NEW_AXIS') && Boolean(TIER_DIR[a.new_axis_tier]))
+// The station folder an axis sits in: its own (station_folder), or the folder whose files hold its data (held_in).
+const stationHome = (a) => a.station_folder || a.held_in || null
+const cardHome = (a) => (stationHome(a) ? stationHome(a) : `${NEW_AXES_DIR}/${TIER_DIR[a.new_axis_tier]}/${a.id}`)
+const hasCard = (a) => Boolean(stationHome(a)) || ((a.flags || []).includes('NEW_AXIS') && Boolean(TIER_DIR[a.new_axis_tier]))
+// Every axis whose card is in the README of a station folder: the axis the folder is the home of, then the others.
+const axesIn = (folder, c) => c.axes.filter((a) => stationHome(a) === folder)
 // The axis a station folder is the home of. The other axes that name the folder are finer classes held inside it.
 const mainAxisOf = (folder, c) => {
   const mine = c.axes.filter((a) => a.station_folder === folder)
@@ -566,9 +586,9 @@ const mainAxisOf = (folder, c) => {
 }
 const stateOf = (a, c) => {
   if (a.status === 'obsolete') return 'OBSOLETE'
-  const inside = a.station_folder && mainAxisOf(a.station_folder, c) !== a ? `, held in ${a.station_folder}` : ''
+  const inside = stationHome(a) && mainAxisOf(stationHome(a), c) !== a ? `, held in ${stationHome(a)}` : ''
   if ((a.flags || []).includes('NEW_AXIS')) return `${TIER_STATE[a.new_axis_tier] || 'NEW'}${inside}`
-  if (a.station_folder) return `EXISTS${inside}`
+  if (stationHome(a)) return `EXISTS${inside}`
   return 'named, no folder'
 }
 const markOf = (a) => {
@@ -610,10 +630,11 @@ function axisSection(a, c, st, depth, folder, level) {
   if (level === 1) L.push(BANNER, '', COUNT_NOTE, '')
   if (a.status === 'obsolete') L.push('**Obsolete.** No page of the new design reads this class and nobody writes for it. It is kept for reference.', '')
   else if (isNewAxis && a.station_folder) L.push(`**New axis, held inside the folder ${tick(a.station_folder)}.** The class had no name of its own. ${where} It gets no second folder: one class keeps one home.`, '')
-  else if (isNewAxis && a.new_axis_tier === 'to_write') L.push('**New axis with content still to write.** It has no station folder yet. This folder holds only this card. The variables that wait are listed under "Still to write".', '')
-  else if (isNewAxis && a.new_axis_tier === 'to_home' && !vars.some(isWritten)) L.push('**New axis, with nothing to write.** Every variable of this class is a mark the engine works out or a fact derived from the chart. Nothing is written for it and no station file will come. It needs a name in the catalogue. This folder holds only this card.', '')
-  else if (isNewAxis && a.new_axis_tier === 'to_home') L.push('**New axis, written, with no home of its own.** Its content is written and drawn. It lives inside a `TEMPLATED` file or in code, or the engine works it out. It needs a name and a home, and no writing. This folder holds only this card.', '')
+  else if (isNewAxis && a.new_axis_tier === 'to_write') L.push('**New axis with content still to write.** It has no station folder yet. This folder holds this card and one placeholder template for each of its variables. The variables that wait are listed under "Still to write".', '')
+  else if (isNewAxis && a.new_axis_tier === 'to_home' && !vars.some(isWritten)) L.push('**New axis, with nothing to write.** Every variable of this class is a mark the engine works out or a fact derived from the chart. Nothing is written for it and no station file will come. It needs a name in the catalogue. This folder holds this card and one placeholder template for each of its variables, which says where the value comes from.', '')
+  else if (isNewAxis && a.new_axis_tier === 'to_home') L.push('**New axis, written, with no home of its own.** Its content is written and drawn. It lives inside a `TEMPLATED` file or in code, or the engine works it out. It needs a name and a home, and no writing. This folder holds this card and one placeholder template for each of its variables, which points at the place each line lives today.', '')
   else if (isNewAxis) L.push('**New axis, a part or a set.** No variable is keyed by it alone. It is a part of a compound or a set of outcomes a mark shows. It needs a name in the catalogue and nothing else. This folder holds only this card.', '')
+  else if (a.held_in && !a.station_folder) L.push(`**Existing class, held inside the folder ${tick(a.held_in)}.** The class has no folder of its own, because its data sits in the files of this folder. ${where}`, '')
   else if (level === 1) L.push(`**Existing axis.** This folder is the station home of the class. ${where} ${here ? 'The station files are the place to edit.' : 'What the files of this folder do hold (retired fields, keys, variables of other classes) is listed at the foot of this card.'} This card is the map of what the folder holds.`, '')
 
   const rows = [
@@ -630,7 +651,8 @@ function axisSection(a, c, st, depth, folder, level) {
   for (const s of a.alias_sets || []) rows.push(['Alias set', `${tick(s.id)}: ${esc(s.name)} (${(s.members || []).join(', ')}). ${esc(s.note || '')}`])
   rows.push(['Basis', esc(a.basis)])
   rows.push(['Proof of the count', esc(a.count_source)])
-  rows.push(['Station folder', a.station_folder ? tick(`by_axis/json/${a.station_folder}/`) : 'none yet'])
+  rows.push(['Station folder', a.station_folder ? tick(`by_axis/json/${a.station_folder}/`) : a.held_in ? `none of its own. Its data sits in the files of ${tick(`by_axis/json/${a.held_in}/`)}` : 'none yet'])
+  if (a.status !== 'obsolete') rows.push(['Folder of its templates', folderOfAxis(a) ? tick(`by_axis/json/${folderOfAxis(a)}/`) : a.id === 'NONE' ? `${tick(`by_axis/json/${NO_AXIS_DIR}/`)}, which is not an axis folder` : 'none: not a class of archetypes'])
   rows.push(['Status', a.status])
   if (isNewAxis) rows.push(['New axis tier', `${a.new_axis_tier}: ${TIER_STATE[a.new_axis_tier]}`])
   rows.push(['Flags', a.flags && a.flags.length ? a.flags.map((f) => `${tick(f)}: ${esc((a.flag_note || {})[f] || '')}`).join('<br>') : 'none'])
@@ -672,14 +694,31 @@ function axisSection(a, c, st, depth, folder, level) {
   } else L.push('None.', '')
   return L
 }
+// The placeholder templates that sit in a folder: one row a template, with its slots by state.
+function templateTable(folder, c, depth) {
+  const T = c.templates
+  if (!T) return []
+  const list = T.files.filter((f) => f.folder === folder)
+  if (!list.length) return []
+  const L = [`## Placeholder templates in this folder (${list.length})`, '',
+    'One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.', '',
+    ...table(['Template', 'Variable', 'Axis', 'Slots', 'Pointed at', 'Worked out', 'To write', 'Unreachable'], list.map((f) => [`[${tick(path.posix.basename(f.path))}](${path.posix.basename(f.path)})`, varLink(c.VAR[f.variable], c, null, depth), tick(f.axis), num(f.counts.slots), num(f.counts.pointer), num(f.counts.computed), num(f.counts.to_write), num(f.counts.unreachable)])), '']
+  return L
+}
+function noAxisCard(c) {
+  const L = ['# No axis: the facts keyed by no class', '', BANNER, '',
+    'This folder is not an axis folder. It holds the placeholder template of each variable the map keys by no axis: a free number, a date or a fact of the chart or of the account. None is text and nothing is written for any of them. Each template says where the value comes from.', '',
+    ...templateTable(NO_AXIS_DIR, c, 3)]
+  return fileText(L)
+}
 function folderCard(folder, c, st) {
-  const mine = c.axes.filter((a) => a.station_folder === folder)
+  const mine = axesIn(folder, c)
   const main = mainAxisOf(folder, c)
   const held = mine.filter((a) => a !== main)
   const L = axisSection(main, c, st, 3, folder, 1)
   if (held.length) {
     L.push(`## Classes held inside this folder (${held.length})`, '')
-    L.push(`The files of this folder also hold the content of ${held.length === 1 ? 'one finer class' : `${held.length} finer classes`}. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.`, '')
+    L.push(`The files of this folder also hold the content of ${held.length === 1 ? 'one other class' : `${held.length} other classes`}. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.`, '')
     L.push(...table(['Axis', 'Name', 'Count', 'State', 'Variables'], held.map((a) => [tick(a.id), esc(a.name), num(a.count), stateOf(a, c), (c.varsByAxis[a.id] || []).length])), '')
     for (const a of held) L.push(...axisSection(a, c, st, 3, folder, 3))
   }
@@ -689,7 +728,7 @@ function folderCard(folder, c, st) {
   if (guests.length) {
     L.push(`## Other classes with content in this folder's files (${guests.length})`, '')
     L.push(folder === 'TEMPLATED'
-      ? 'The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains, the year and the first reading. Each family is keyed by its own axis, and most of those axes are new and have their card under `_NEW_AXES`. One row a variable, by file.'
+      ? 'The folder `TEMPLATED` also holds the unit families of the Almanac, Life Chapters, Stars, the Blueprint, Domains, the year and the first reading. Each family is keyed by its own axis, and most of those axes are new and have their card under `00_NEW_AXES`. One row a variable, by file.'
       : 'These variables are keyed by another axis of the map and their content sits in this folder\'s files.', '')
     const sorted = [...guests].sort((x, y) => (homeIn(x, folder).path < homeIn(y, folder).path ? -1 : homeIn(x, folder).path > homeIn(y, folder).path ? 1 : 0))
     L.push(...table(['File', 'Variable', 'Type', 'Axis and count', 'Units', 'Written', 'Missing', 'Status'], sorted.map((v) => [`${tick(homeIn(v, folder).path)}${homeIn(v, folder) === v.source ? '' : ' (a station twin no code reads)'}`, varLink(v, c, st, 3), v.type, esc(shown(v)), num(v.units), writtenCell(v), missingCell(v), v.status])), '')
@@ -707,7 +746,8 @@ function folderCard(folder, c, st) {
     L.push(...table(['Key', 'Axis', 'Files', 'What it steers'], keys.map((k) => [tick(k.id), tick(k.axis), k.files, esc(k.steers)])), '')
   }
   const sets = c.obsolete.filter((o) => o.status === 'retired_ore' && (o.lives_in || '').startsWith(`${folder}/`))
-  if (sets.length) L.push(`## Retired sets (${sets.length})`, '', `A retired row names a set of retired lines (a key under \`__ore\`), not the files that hold it. The files of this folder that hold each of the ${sets.length} sets are listed in [\`_ORE_FILES.md\`](_ORE_FILES.md). That list is read from the station.`, '')
+  if (sets.length) L.push(`## Retired sets (${sets.length})`, '', `A retired row names a set of retired lines (a key under \`__ore\`), not the files that hold it. The files of this folder that hold each of the ${sets.length} sets are listed in [\`00_ORE_FILES.md\`](00_ORE_FILES.md). That list is read from the station.`, '')
+  L.push(...templateTable(folder, c, 3))
   if (folder === 'STEM_BAND_PATTERN') L.push('## Earlier note', '', 'The words this folder carried before its card, kept as they were:', '', ...STEM_BAND_PATTERN_EARLIER.map((l) => (l ? `> ${l}` : '>')), '')
   return fileText(L)
 }
@@ -743,6 +783,7 @@ function oreFiles(folder, c, st) {
 }
 function newAxisCard(a, c, st) {
   const L = axisSection(a, c, st, 5, null, 1)
+  L.push(...templateTable(cardHome(a), c, 5))
   L.push('## Where this card goes next', '', a.new_axis_tier === 'part_only'
     ? 'A part or a set needs no station files. If a variable comes to be keyed by this class alone, its tier changes in `datamap/axes.json` and the next run moves this card.'
     : !(c.varsByAxis[a.id] || []).some(isWritten)
@@ -751,23 +792,23 @@ function newAxisCard(a, c, st) {
   return fileText(L)
 }
 function newAxesReadme(c) {
-  const list = c.axes.filter((a) => hasCard(a) && !a.station_folder)
+  const list = c.axes.filter((a) => hasCard(a) && !stationHome(a))
   const L = ['# New axes: classes the map names that have no station folder yet', '', BANNER, '',
-    `The new design draws content keyed by ${num(list.length)} classes that the station never named. Each has a card here, in a folder that holds only the card. The folders are grouped by what the class still needs, so the folders that hold station files stay easy to see one level up.`, '',
+    `The new design draws content keyed by ${num(list.length)} classes that the station never named. Each has a card here, in a folder of its own. The folder holds the card and one placeholder template for each variable keyed by the class. The folders are grouped by what the class still needs, so the folders that hold station files stay easy to see one level up.`, '',
     ...table(['Folder', 'What it holds', 'Axes'], Object.entries(TIER_DIR).map(([tier, dir]) => [tick(`${dir}/`), { to_write: 'New axes with content still to write. The work to plan.', to_home: 'New axes whose content is written and drawn. Each needs a name and a home, and no writing.', part_only: 'Parts of a compound and sets of outcomes. Each needs a name in the catalogue and nothing else.' }[tier], list.filter((a) => a.new_axis_tier === tier).length])), '',
-    'No tool reads these folders: each holds a `README.md` and no JSON. The full list, in taxonomy order, is [`_AXES.md`](../_AXES.md).', '']
+    'No reading tool and no code reads these folders. Each holds a `README.md` and the placeholder templates of its class (`*.template.json`), which hold no reading words. The full list, in taxonomy order, is [`00_AXES.md`](../00_AXES.md).', '']
   return fileText(L)
 }
 
 // ---- the index of every axis ---------------------------------------
 function axisIndex(c) {
-  const cardLink = (a) => (hasCard(a) ? `[${a.station_folder ? `${a.station_folder}/` : `${NEW_AXES_DIR}/${TIER_DIR[a.new_axis_tier]}/${a.id}/`}](${cardHome(a)}/README.md)` : 'no card')
+  const cardLink = (a) => (hasCard(a) ? `[${cardHome(a)}/](${cardHome(a)}/README.md)` : 'no card')
   const nv = (a) => (c.varsByAxis[a.id] || []).length
   const isNewA = (a) => (a.flags || []).includes('NEW_AXIS')
   const tier = (t) => c.axes.filter((a) => isNewA(a) && a.new_axis_tier === t)
   const live = c.axes.filter((a) => a.status !== 'obsolete')
-  const exists = live.filter((a) => a.station_folder && !isNewA(a))
-  const plain = live.filter((a) => !a.station_folder && !isNewA(a))
+  const exists = live.filter((a) => stationHome(a) && !isNewA(a))
+  const plain = live.filter((a) => !stationHome(a) && !isNewA(a))
   const obsolete = c.axes.filter((a) => a.status === 'obsolete')
   const folders = [...new Set(c.axes.filter((a) => a.station_folder).map((a) => a.station_folder))]
   const homes = (a) => [...new Set((c.varsByAxis[a.id] || []).map(homeKind))].join(', ') || 'no variable of its own'
@@ -778,7 +819,7 @@ function axisIndex(c) {
       ['NEW, to write', 'A new class with content a ruling asks for that is not written. The work to plan. Section 1.', tier('to_write').length],
       ['NEW, to home', 'A new class whose content is written and drawn. It needs a name and a home, and no writing. Section 2.', tier('to_home').length],
       ['NEW, part or set', 'A part of a compound or a set of outcomes. It needs a name in the catalogue and nothing else. Section 3.', tier('part_only').length],
-      ['named, no folder', 'A form, a tier or a plain set the documents already name. Nothing to create.', plain.length],
+      ['named, no folder', 'A form, the alternate or no axis at all. Not a class of archetypes, so it has no folder. Section 7 has a line for each.', plain.length],
       ['OBSOLETE', 'No page of the new design reads it. Kept for reference. Section 5.', obsolete.length],
     ]), '',
     `A new axis with no folder has its card under ${tick(`${NEW_AXES_DIR}/`)}, in one of three folders by what it still needs. A new axis whose content already sits in the files of a coarser folder has its card inside that folder's \`README.md\`, under "Classes held inside this folder".`, '',
@@ -800,12 +841,115 @@ function axisIndex(c) {
   L.push(...table(['Axis', 'Name', 'Count', 'Why', 'Card'], obsolete.map((a) => [tick(a.id), esc(a.name), num(a.count), esc((a.flag_note || {}).AXIS_CHANGED || a.note || a.basis), cardLink(a)])), '')
   L.push(`## 6. The station folders (${folders.length})`, '')
   L.push('The folders that hold station files, and the axes of the map each one holds.', '')
-  L.push(...table(['Folder', 'Its own axis', 'Finer classes held inside', 'Card'], folders.map((f) => {
-    const mine = c.axes.filter((a) => a.station_folder === f)
+  L.push(...table(['Folder', 'Its own axis', 'Other classes held inside', 'Card'], folders.map((f) => {
+    const mine = axesIn(f, c)
     const main = mainAxisOf(f, c)
     return [tick(`${f}/`), `${tick(main.id)} × ${num(main.count)}${main.status === 'obsolete' ? ' (obsolete)' : ''}`, mine.filter((a) => a !== main).map((a) => `${tick(a.id)} × ${num(a.count)}`).join(', ') || ' ', `[README.md](${f}/README.md)`]
   })), '')
+  L.push(...templateSections(c, live))
   return fileText(L)
+}
+
+// Sections 7 to 10 of the index: every live axis with its folder, its members, its templates and its slots, every
+// template, the sums against the numbers of the map, and what writers have filled so far.
+function templateSections(c, live) {
+  const T = c.templates
+  if (!T) return []
+  const L = []
+  const classes = live.filter((a) => T.byAxis[a.id].is_class)
+  const others = live.filter((a) => !T.byAxis[a.id].is_class)
+  const listed = live.filter((a) => T.byAxis[a.id].members_listed)
+  const notListed = live.filter((a) => !T.byAxis[a.id].members_listed)
+  const folderCell = (a) => {
+    const r = T.byAxis[a.id]
+    if (a.id === 'NONE') return `none: no axis. Its ${r.templates} templates are in ${tick(`${NO_AXIS_DIR}/`)}, which is not an axis folder`
+    if (!r.is_class) return a.kind === 'alternate' ? 'none: an alternate, not a class' : 'none: a form, not a class'
+    return r.folder ? tick(`${r.folder}/`) : 'NO FOLDER'
+  }
+  const membersCell = (a) => {
+    const r = T.byAxis[a.id]
+    if (a.id === 'NONE') return 'no members: it ranges over no class'
+    if (r.members_listed) return `listed (${num(a.members.length)})`
+    return `not listed: ${esc(a.members_rule || 'the map holds a rule')}`
+  }
+  L.push(`## 7. Every live axis: folder, members, templates and slots (${num(live.length)})`, '')
+  L.push(`Every live axis that is a class of archetypes has a folder: ${num(classes.filter((a) => T.byAxis[a.id].folder).length)} of ${num(classes.length)}. The other ${num(others.length)} are forms, the alternate and no axis, which are not classes and have a line here and no folder. The members of ${num(listed.length)} of the ${num(live.length)} live axes are listed in \`datamap/axes.json\`${notListed.length ? `. Not listed: ${notListed.map((a) => tick(a.id)).join(', ')}` : ''}.`, '')
+  L.push('Every variable has one placeholder template, a JSON file named after the variable, in the folder of its axis. A template holds one slot for every member, form and alternate. The columns count those slots by state.', '')
+  L.push(...table(['State of a slot', 'What it means'], [
+    ['Pointed at', 'The line is written and lives elsewhere today: a station file, a file of code, the icon set or a picture file. The slot names the file and the key. The template holds no copy of the words.'],
+    ['Worked out', 'The engine works the value out, or it is a fact of the chart. Nothing is ever written.'],
+    ['To write', 'Nothing is written yet. The slot is empty and a writer fills it. Section 10 counts the ones filled so far.'],
+    ['Unreachable', 'No line is due: the cell cannot occur, or no reader reaches it. Counted, so that the sums reconcile.'],
+  ]), '')
+  L.push(...table(['#', 'Axis', 'Kind', 'Folder', 'Members', 'Variables', 'Templates', 'Slots', 'Pointed at', 'Worked out', 'To write', 'Unreachable'], live.map((a, i) => {
+    const r = T.byAxis[a.id]
+    return [i + 1, tick(a.id), a.kind, folderCell(a), membersCell(a), r.variables, r.templates, num(r.slots), num(r.pointer), num(r.computed), num(r.to_write), num(r.unreachable)]
+  })), '')
+  const t = T.totals
+  L.push(...table(['Total', 'Axes', 'Templates', 'Slots', 'Pointed at', 'Worked out', 'To write', 'Unreachable'], [['Every live axis', num(live.length), num(t.templates), num(t.slots), num(t.pointer), num(t.computed), num(t.to_write), num(t.unreachable)]]), '')
+
+  // ---- every template
+  L.push(`## 8. Every template (${num(T.files.length)})`, '')
+  L.push(`One row a variable, in the order of the map. ${num(T.files.length - t.by_station_key)} templates list their slots by member. ${num(t.by_station_key)} list them by station key, because the keys of the station do not spell the members of the axis (the last column says so).`, '')
+  L.push(...table(['Variable', 'Type', 'Axis', 'Template', 'Slots', 'Pointed at', 'Worked out', 'To write', 'Unreachable', 'Slots listed'], T.files.map((f) => [tick(f.variable), f.type, tick(f.axis), `[${path.posix.basename(f.path)}](${f.folder}/${path.posix.basename(f.path)})`, num(f.counts.slots), num(f.counts.pointer), num(f.counts.computed), num(f.counts.to_write), num(f.counts.unreachable), f.mode])), '')
+
+  // ---- the sums against the map
+  const vars = c.variables
+  const written = vars.filter((v) => v.type !== 'metric' && v.type !== 'derived')
+  const sum = (l, fn) => l.reduce((n, v) => n + fn(v), 0)
+  const mapWritten = sum(written, (v) => v.written)
+  const mapOut = sum(written, (v) => v.written_unreachable || 0)
+  const mapMissing = sum(written.filter((v) => !v.per), (v) => v.units - v.written)
+  const yearKeyed = written.filter((v) => !v.per && YEAR_AXES.includes(v.axis))
+  const chartMissing = sum(written.filter((v) => !v.per && !YEAR_AXES.includes(v.axis) && v.status !== 'dormant'), (v) => v.units - v.written)
+  const yearMissing = sum(yearKeyed, (v) => v.units - v.written)
+  const dueVars = vars.filter((v) => dueOfSign(v) > 0)
+  const signDue = sum(dueVars, dueOfSign)
+  const mapToWrite = mapMissing + signDue
+  const metrics = vars.filter((v) => v.type === 'metric')
+  const derived = vars.filter((v) => v.type === 'derived')
+  const diffs = T.files.map((f) => {
+    const v = c.VAR[f.variable]
+    if (v.type === 'metric' || v.type === 'derived') return null
+    const wantP = v.written + (v.written_unreachable || 0)
+    const wantE = v.per ? dueOfSign(v) : v.units - v.written
+    if (f.counts.pointer === wantP && f.counts.to_write === wantE) return null
+    const cells = v.count * v.forms * v.alternates
+    const why = f.counts.pointer !== wantP && v.source.kind !== 'station'
+      ? (f.counts.pointer < wantP
+        ? `The map counts ${num(v.units)} lines, and the template points at ${num(f.counts.pointer)} cells: a cell holds more than one line, or a line sits beside the table. The lines sit in code, so the template has one slot a cell. ${esc(v.units_reason || '')}`
+        : `The template points at ${num(f.counts.pointer)} cells and the map counts ${num(v.units)} lines: cells share a line, or a line is not keyed by the member. The lines sit in code, so the map does not name the cells. ${esc(v.units_reason || '')}`)
+      : 'The station holds another number of lines than the map counts. The recount of `node tools/qa-data-var-map.mjs` names the variable, and the template says which lines are missing.'
+    return [tick(f.variable), num(f.counts.pointer), num(wantP), f.counts.pointer - wantP, num(f.counts.to_write), num(wantE), f.counts.to_write - wantE, why]
+  }).filter(Boolean)
+  const dP = diffs.reduce((n, r) => n + r[3], 0)
+  const dE = diffs.reduce((n, r) => n + r[6], 0)
+  const sign = (n) => (n > 0 ? `+${num(n)}` : n < 0 ? `-${num(-n)}` : '0')
+  L.push('## 9. The sums of the slots against the numbers of the map', '')
+  L.push('The slots are counted from the templates. The numbers of the map are summed from `datamap/variables.json`. Each line says how the two meet.', '')
+  L.push(...table(['What', 'The templates', 'The map', 'How they meet'], [
+    ['Templates', num(t.templates), `${num(vars.length)} variables`, t.templates === vars.length ? 'One template a variable.' : 'A variable has no template: its axis has no folder.'],
+    ['Slots pointed at', num(t.pointer), `${num(mapWritten)} written and ${num(mapOut)} written and out of reach: ${num(mapWritten + mapOut)}`, t.pointer === mapWritten + mapOut ? 'Equal.' : `${sign(t.pointer - mapWritten - mapOut)}, in ${diffs.filter((r) => r[3]).length} variables listed below (${sign(dP)}).`],
+    ['Slots to write', num(t.to_write), `${num(mapMissing)} units missing: ${num(chartMissing)} on chart classes (the number REA_03 prints) and ${num(yearMissing)} on the ${yearKeyed.length} variables keyed by a year (${YEAR_AXES.join(', ')}), where one year is due each year${signDue ? `. And ${num(signDue)} units of the year sign due next on the ${dueVars.length} variables written again for each year sign, ${signsDueWords(dueVars)}. ${num(mapToWrite)} in all` : ''}`, t.to_write === mapToWrite ? 'Equal.' : `${sign(t.to_write - mapToWrite)}, in ${diffs.filter((r) => r[6]).length} variables listed below (${sign(dE)}).`],
+    ['Slots worked out', num(t.computed), `${num(sum(metrics, (v) => v.units))} units of ${metrics.length} metrics, never written. ${derived.length} derived facts, which have no units`, `${num(sum(metrics, (v) => T.byVariable[v.id] ? T.byVariable[v.id].counts.computed : 0))} slots of metrics, one a unit. ${num(sum(derived, (v) => T.byVariable[v.id] ? T.byVariable[v.id].counts.computed : 0))} slots of derived facts, one a member, or one for a fact with no axis.`],
+    ['Slots unreachable', num(t.unreachable), 'not a number of the map', 'The cells of members by forms by alternates for which no line is due. They are the cells cut under `units`, less the lines the station writes for them all the same, which are pointed at and marked out of reach. For text held in code they are the cells the map names under `cells_with_no_line`.'],
+    ['Every slot', num(t.slots), `${num(sum(vars, (v) => v.count * v.forms * v.alternates))} cells (members by forms by alternates, summed)`, 'More slots than cells: a line written again for each year sign has a slot for each sign written and for the sign due next, a cell that holds several lines has a slot for each, and a fact with no axis has one slot.'],
+  ]), '')
+  if (diffs.length) {
+    L.push(`### The ${diffs.length} variables where the slots are not the numbers of the map`, '')
+    L.push(...table(['Variable', 'Pointed at', 'The map: written', 'Difference', 'To write', 'The map: missing', 'Difference', 'Why'], diffs.map((r) => [r[0], r[1], r[2], sign(r[3]), r[4], r[5], sign(r[6]), r[7]])), '')
+    L.push(`Sum of the differences: pointed at ${sign(dP)}, to write ${sign(dE)}.`, '')
+  } else L.push('No variable differs.', '')
+
+  // ---- what writers have filled: counted on every run, never compared by --check
+  const filled = T.files.filter((f) => f.filled || f.loose)
+  L.push('## 10. Slots a writer has filled', '')
+  L.push('A writer fills the value of an empty slot in a template. This section counts them on every run of the tool. `--check` does not compare it, so a filled slot never fails the check.', '')
+  L.push(FILLED_START)
+  L.push('', `Filled: ${num(t.filled)} of ${num(t.to_write)} slots to write. Still empty: ${num(t.to_write - t.filled)}.`, '')
+  if (filled.length) L.push(...table(['Variable', 'Template', 'Filled', 'To write', 'Values kept with no slot'], filled.map((f) => [tick(f.variable), `[${path.posix.basename(f.path)}](${f.folder}/${path.posix.basename(f.path)})`, num(f.filled), num(f.counts.to_write), num(f.loose)])), '')
+  L.push(FILLED_END, '')
+  return L
 }
 
 // ---- the index of every variable -----------------------------------
@@ -839,6 +983,9 @@ function variableIndex(c) {
 // outputs(map) gives every file this writer owns, as [{ path, content, kind, station? }], paths relative to the repo root.
 // `station: true` marks a file whose content also reads the station. The rest is made from the map alone.
 // opts.root reads the station and the pivots of another checkout (tests).
+// opts.check (the map tool with --check): a template is built for the station keys the file on disk points at, and
+// the cards and the index count those. So a key another session added to the station never turns the check red.
+// A template in order that points at other keys than the station holds today carries `behind: true`.
 export function outputs(map, opts = {}) {
   const root = opts.root || REPO_ROOT
   const c = contextOf(map)
@@ -849,18 +996,30 @@ export function outputs(map, opts = {}) {
   const both = (rel, content, kind, mark = {}) => { out.push({ path: `${AXIS_JSON}/${rel}`, content, kind, ...mark }, { path: `${AXIS_MD}/${rel}`, content, kind, ...mark }) }
   const fromStation = (what, make) => { try { make() } catch (e) { unread.push(`${what}: ${String(e.message).split('\n')[0]}`) } }
 
-  // the axis cards and their index: the map alone
-  both('_AXES.md', axisIndex(c), 'index')
+  // The placeholder templates: one for each variable, in the folder of its axis. They are made first, because
+  // the cards and the index count their slots. Their pointers are read from the keys of the station.
+  let T
+  try { T = buildTemplates(map, { root, frozen: opts.check === true }) } catch (e) { throw new Error(`The placeholder templates could not be made, because a station file could not be read (${String(e.message).split('\n')[0]}). Mend the station file, then run the tool again.`) }
+  if (T.homeless.length) throw new Error(`${T.homeless.length === 1 ? 'A live class has' : `${T.homeless.length} live classes have`} no folder, so the templates of ${T.homeless.length === 1 ? 'its' : 'their'} variables have no place: ${T.homeless.join(', ')}. In datamap/axes.json, set station_folder or held_in on the axis, or flag it NEW_AXIS with a tier.`)
+  c.templates = T
+  // A template whose file on disk holds something a person typed where the tool does not keep it carries `hold`:
+  // whoever writes or checks the outputs leaves that file as it is, prints holdLines(hold) and ends with a failure.
+  // `parked` lists the values this run moves out of a slot, to be printed, and `loose` counts the values with no slot.
+  for (const f of T.files) out.push({ path: f.path, content: f.content, kind: 'template', behind: f.behind, hold: f.hold, parked: f.parked, loose: f.loose, explain: (disk) => explainTemplate(disk, f.content) })
+
+  // the axis cards and their index. The index counts what writers have filled in one marked part, which --check leaves out.
+  both('00_AXES.md', axisIndex(c), 'index', { relaxed: withoutFilled })
+  both(`${NO_AXIS_DIR}/README.md`, noAxisCard(c), 'no axis card')
   const folders = [...new Set(c.axes.filter((a) => a.station_folder).map((a) => a.station_folder))]
   for (const f of folders) both(`${f}/README.md`, folderCard(f, c, st), 'folder card')
-  const fresh = c.axes.filter((a) => hasCard(a) && !a.station_folder)
+  const fresh = c.axes.filter((a) => hasCard(a) && !stationHome(a))
   if (fresh.length) both(`${NEW_AXES_DIR}/README.md`, newAxesReadme(c), 'index')
   for (const a of fresh) both(`${cardHome(a)}/README.md`, newAxisCard(a, c, st), 'new axis card')
   // the files that hold each retired set of a folder: read from the station
-  for (const f of folders) fromStation(`${f}/_ORE_FILES.md`, () => { const text = oreFiles(f, c, st); if (text) both(`${f}/_ORE_FILES.md`, text, 'ore files', { station: true }) })
+  for (const f of folders) fromStation(`${f}/00_ORE_FILES.md`, () => { const text = oreFiles(f, c, st); if (text) both(`${f}/00_ORE_FILES.md`, text, 'ore files', { station: true }) })
 
   // the by-variable files
-  out.push({ path: `${VAR_DIR}/_INDEX.md`, content: variableIndex(c), kind: 'index' })
+  out.push({ path: `${VAR_DIR}/00_INDEX.md`, content: variableIndex(c), kind: 'index' })
   for (const v of c.variables) {
     if (pivotOf(v)) continue
     // A record that repeats the text of a TEMPLATED file reads the station. Every other record is the map alone.
@@ -899,11 +1058,58 @@ export async function loadTheMap(root = REPO_ROOT) {
   return readSource(root)
 }
 
-// A card of a new axis that the map no longer places where it lies (its tier changed, or it got a folder).
-// Only a README.md under _NEW_AXES that carries the generated banner and is not an output counts.
+// A placeholder template that lies where the map places none (its variable is gone or renamed, or its axis moved
+// to another folder): [{ path, moved_to, renamed_to, variable, safe, found, cure }]. `safe` says that taking it away
+// loses nothing: read by meaning, it holds nothing the tool did not write itself. `found` names each place that holds words, with its first
+// words, and `cure` says where the words go. A file that is not safe is never taken away.
+export function strayTemplates(list, root = REPO_ROOT) {
+  const placed = list.filter((o) => o.kind === 'template')
+  if (!placed.length) return [] // the templates were not made in this run: nothing is a stray
+  const keep = new Set(placed.map((o) => o.path))
+  const byName = new Map(placed.map((o) => [path.posix.basename(o.path), o.path]))
+  const out = []
+  const sweep = (rel) => {
+    const dir = path.join(root, rel)
+    if (!fs.existsSync(dir)) return
+    for (const d of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
+      const child = `${rel}/${d.name}`
+      if (d.isDirectory()) { sweep(child); continue }
+      if (!isTemplateFile(d.name) || keep.has(child)) continue
+      const r = readStray(path.join(root, child), placed)
+      // the file the map places for the same variable: by its name, or by the variable the file names (a copy under another name)
+      const moved = byName.get(d.name) || (r.same_variable && r.same_variable[0]) || null
+      // Taken away only when, read by meaning, it holds nothing the tool did not write: no value in a slot, no row
+      // in values_with_no_slot, no field or key of a person's own. Never because the same words stand in another file.
+      const safe = r.found.length === 0
+      const target = moved ? [{ path: moved, variable: r.variable }] : r.renamed_to
+      const cure = target.length === 1
+        ? `${moved ? 'The map places this template' : `The map no longer holds the variable ${r.variable}. A template with the same slots is`} at ${target[0].path}${moved ? '' : ` (the variable ${target[0].variable})`}. Each value named above belongs in "value" of the same slot in that file: move any that is not there yet. Put any other words into a slot whose state is empty there, into the station file where the line belongs, or into an archive file of your choice. Then this file holds no words you need: remove it yourself.`
+        : target.length > 1
+        ? `The map no longer holds the variable ${r.variable}. These templates hold the same slots: ${target.map((x) => x.path).join(', ')}. Move each value named above into "value" of the same slot in the one that is its new place, and any other words into a slot whose state is empty there, into the station file where the line belongs, or into an archive file of your choice. Then this file holds no words you need: remove it yourself.`
+        : `The map no longer holds the variable ${r.variable || 'of this file'}, and no template of the map holds its slots. Move the words named above into the station file where each line belongs, or into an archive file of your choice. Then this file holds no words you need: remove it yourself.`
+      out.push({ path: child, moved_to: moved, renamed_to: r.renamed_to, variable: r.variable, safe, found: r.found, cure })
+    }
+  }
+  sweep(AXIS_JSON)
+  return out
+}
+
+// What the tool says of a template that lies where the map places none and holds words: it is never taken away.
+export const STRAY_WORDS = (n) => `${n} placeholder ${n === 1 ? 'template lies' : 'templates lie'} where the map places none and ${n === 1 ? 'holds' : 'hold'} a value a writer wrote or words typed by hand, so ${n === 1 ? 'it was' : 'they were'} left as ${n === 1 ? 'it is' : 'they are'}`
+// The lines for one such file: the file, each place with its first words, and what to do with them.
+export const strayLines = (x) => [
+  `    ${x.path}`,
+  ...x.found.slice(0, 8).map((f) => `      ${f.place}: ${f.words}${f.what ? `  (${f.what})` : ''}`),
+  ...(x.found.length > 8 ? [`      and ${x.found.length - 8} more ${x.found.length - 8 === 1 ? 'place' : 'places'}`] : []),
+  `    What to do: ${x.cure}`,
+]
+
+// A card of a new axis that the map no longer places where it lies (its tier changed, or it got a folder), and a
+// placeholder template the map no longer places where it lies. Only a README.md under 00_NEW_AXES that carries
+// the generated banner and is not an output counts as a card.
 export function strayCards(list, root = REPO_ROOT) {
   const keep = new Set(list.map((o) => o.path))
-  const found = []
+  const found = strayTemplates(list, root).map((x) => x.path)
   const sweep = (rel) => {
     const dir = path.join(root, rel)
     if (!fs.existsSync(dir)) return
@@ -917,9 +1123,14 @@ export function strayCards(list, root = REPO_ROOT) {
   sweep(`${AXIS_MD}/${NEW_AXES_DIR}`)
   return found
 }
-// Take the stray cards away, and the folders they leave empty.
-export function pruneStrayCards(list, root = REPO_ROOT) {
-  const gone = strayCards(list, root)
+// Take the stray cards and templates away, and the folders they leave empty. A stray template that holds a value
+// a writer wrote, which is in no other template, is never taken away: it is named, and --check keeps failing on it
+// until a person has moved the value.
+export function pruneStrayCards(list, root = REPO_ROOT, { say = true } = {}) {
+  const held = strayTemplates(list, root).filter((x) => !x.safe)
+  if (held.length && say) { console.warn(`! ${STRAY_WORDS(held.length)}:`); for (const x of held) for (const l of strayLines(x)) console.warn(l) }
+  const keepThese = new Set(held.map((x) => x.path))
+  const gone = strayCards(list, root).filter((rel) => !keepThese.has(rel))
   for (const rel of gone) {
     fs.rmSync(path.join(root, rel))
     let dir = path.dirname(path.join(root, rel))
@@ -941,24 +1152,53 @@ export async function writeStationViews(opts = {}) {
     process.exitCode = 1
     return { files: 0, changed: 0, pruned: [], failed: true }
   }
-  const list = outputs(map, { root })
+  let list
+  try { list = outputs(map, { root }) } catch (e) {
+    console.error(`✗ The views of the data variable map were not written and none was removed. ${String((e && e.message) || e)} The station's own views above are complete.`)
+    process.exitCode = 1
+    return { files: 0, changed: 0, pruned: [], failed: true }
+  }
   let changed = 0
+  const held = list.filter((o) => o.hold)
   for (const o of list) {
+    if (o.hold) continue // a person typed something in it that the tool does not keep: the file is left as it is
     const file = path.join(root, o.path)
     if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === o.content) continue
     fs.mkdirSync(path.dirname(file), { recursive: true })
     fs.writeFileSync(file, o.content, 'utf8')
     changed++
+    for (const x of o.parked || []) console.log(parkedLine(o.path, x))
   }
-  const pruned = pruneStrayCards(list, root)
+  const heldFiles = new Set(list.filter((o) => o.hold).map((o) => o.hold.file))
+  const heldStrays = strayTemplates(list, root).filter((x) => !x.safe && !heldFiles.has(x.path))
+  const pruned = pruneStrayCards(list, root, { say: false })
   const count = (kind, dir) => list.filter((o) => o.kind === kind && o.path.startsWith(`${dir}/`)).length
   const inFolders = count('folder card', AXIS_JSON)
   const fresh = count('new axis card', AXIS_JSON)
-  console.log(`✓ ${inFolders + fresh} axis cards (${inFolders} station folders, ${fresh} new axes) and _AXES.md in ${path.join(root, AXIS_JSON)}, copied to by_axis/md`)
-  console.log(`✓ ${count('record', `${VAR_DIR}/md`)} variable records (json + md), the map block in ${count('pivot', `${VAR_DIR}/md`)} pivots and _INDEX.md in ${path.join(root, VAR_DIR)}`)
-  if (pruned.length) console.log(`  took away ${pruned.length} card${pruned.length === 1 ? '' : 's'} the map no longer places there: ${pruned.join(', ')}`)
-  return { files: list.length, changed, pruned }
+  console.log(`✓ ${inFolders + fresh} axis cards (${inFolders} station folders, ${fresh} new axes) and 00_AXES.md in ${path.join(root, AXIS_JSON)}, copied to by_axis/md`)
+  console.log(`✓ ${count('record', `${VAR_DIR}/md`)} variable records (json + md), the map block in ${count('pivot', `${VAR_DIR}/md`)} pivots and 00_INDEX.md in ${path.join(root, VAR_DIR)}`)
+  console.log(`✓ ${count('template', AXIS_JSON)} placeholder templates, one for each variable, in the folder of its axis under ${path.join(root, AXIS_JSON)}`)
+  if (pruned.length) console.log(`  took away ${pruned.length} card${pruned.length === 1 ? '' : 's'} or template${pruned.length === 1 ? '' : 's'} the map no longer places there: ${pruned.join(', ')}`)
+  const loose = list.filter((o) => o.loose && !o.hold)
+  if (loose.length) console.log(looseLine(loose.map((o) => o.path)))
+  if (held.length) {
+    console.error(`✗ ${HOLD_HEAD(held.length)}`)
+    for (const o of held) for (const line of holdLines(o.hold)) console.error(line)
+    console.error(`  ${WHAT_TO_DO}`)
+    process.exitCode = 1
+  }
+  if (heldStrays.length) {
+    console.error(`✗ ${STRAY_WORDS(heldStrays.length)}:`)
+    for (const x of heldStrays) for (const l of strayLines(x)) console.error(l)
+    process.exitCode = 1
+  }
+  return { files: list.length, changed, pruned, held: held.length + heldStrays.length }
 }
+
+// The line the tool prints when a run moves a value out of its slot, and the warning while a template holds one.
+export const parkedLine = (file, x) => `  ! a value left its slot: ${file}, slot "${x.slot}": ${JSON.stringify(x.words)}. ${x.why} It is at the end of the file, under values_with_no_slot.`
+export const looseLine = (paths) => `  ! ${paths.length} placeholder ${paths.length === 1 ? 'template holds' : 'templates hold'} a value with no slot (${paths.slice(0, 5).map((p) => p.split('/').pop()).join(', ')}${paths.length > 5 ? ` and ${paths.length - 5} more` : ''}). A warning, not a failure. ${PARKED_CURE}`
+export { HOLD_HEAD, holdLines, WHAT_TO_DO }
 
 // Run alone: node tools/datamap/stationViews.mjs   writes the views (the pivots must be on disk).
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await writeStationViews()

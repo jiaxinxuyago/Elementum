@@ -113,7 +113,8 @@ const poolPhraseSeen = new Map(); // `${axis}.${field}|${phrase}` -> Set(file)
 for (const axis of fs.readdirSync(STATION)) {
   const dir = path.join(STATION, axis);
   if (!fs.statSync(dir).isDirectory()) continue;
-  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+  // a placeholder template of the data variable map (<variable>.template.json) holds no reading words and is not audited
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && !x.endsWith('.template.json'))) {
     const data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
     const { __ore, ...vars } = data.candidates || {};
     for (const [field, value] of Object.entries(vars)) {
@@ -220,7 +221,7 @@ for (const [id, files] of poolPhraseSeen) {
   const repShared = (a, b) => { const A = repGrams(a), B = repGrams(b); return [...A].filter((g) => B.has(g)); };
   const pairDir = path.join(STATION, 'ELEMENT_PAIR');
   const pairs = {};
-  for (const f of fs.readdirSync(pairDir).filter((x) => x.endsWith('.json') && !x.startsWith('_'))) pairs[f.slice(0, -5)] = JSON.parse(fs.readFileSync(path.join(pairDir, f), 'utf8')).candidates || {};
+  for (const f of fs.readdirSync(pairDir).filter((x) => x.endsWith('.json') && !x.startsWith('_') && !x.endsWith('.template.json'))) pairs[f.slice(0, -5)] = JSON.parse(fs.readFileSync(path.join(pairDir, f), 'utf8')).candidates || {};
   let repN = 0; const repLines = [];
   const report = (rule, where, msg) => { if (rule?.notes.includes('rep-block')) { console.log(`VOICE  ${where} :: ${msg}`); fail++; } else { repN++; if (repLines.length < 12) repLines.push(`REP    ${where} :: ${msg}`); } };
   // fields within one pair cell

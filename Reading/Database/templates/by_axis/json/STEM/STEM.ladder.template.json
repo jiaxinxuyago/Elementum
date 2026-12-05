@@ -1,0 +1,136 @@
+{
+  "$template": "STEM.ladder",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable STEM.ladder, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:f298938373ed892f62c60bd2737f39bac95f53fed742dbb929225a9b5ed315f0",
+  "seal_parts": "d21912c1dc78feedeff1162fbaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc8b12df1a0bc93cd623042d06e8248ad1ab20731680524da61b5df785112f7521a7dd48513f5aa8ae9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb57a3c203d6991490f8747714bde3c970ee7ded81467f9d43ee0c7aa226e0ec623a0da3b1c12ec5c5aa5e6ce52bcb844d4c48518ba8448ba7b8c64875bb7f79a9aebbf71b128993eb0b6f70c7bb948257b9846045e65292a4360dfb8dce8429cf6e162b41d17133e0c73743ce9f07e5278dc73f3b2a3a41f411bbc7065418a666cea9c89a2686e701a4babf2f3a48f9d8d06c619c91ed98fc48f74119475bcbdfcbbb32b929d8c24bd0901e13c77927f4f543841958d1cb0266d5199c269a3eb266f2a82f7ce0905bef2dae6b746936a917e3fde0f4b57659b61b16b103efbe0808bf7460348fc0e08cec946769439f766a6e7f45a2100fa1627702cd64fc54aa8e1d09b4cc5062fa16cfed6de17367b269ff098207ca744a2ff3fd00b8e614a8158c4f102eb2c26ae38318480af538b5b10e8c33a54b92c2ed7d9b90e70ccb5d076b237deaa26df37",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "STEM.ladder",
+    "name": "The Day Master's own rows of the explanation ladder",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STEM",
+    "display": "STEM",
+    "name": "The ten Day Masters",
+    "count": 10,
+    "folder": "Reading/Database/templates/by_axis/json/STEM/"
+  },
+  "forms": {
+    "count": 6,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 60,
+    "units": 63,
+    "written": 63,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units as counted: 63. Six lines a Day Master (element line, recognition, as line, behaviour, contrast, self nature) and three override lines written for one Day Master."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/STEM/*.json, key candidates.ladder.",
+    "source": {
+      "kind": "station",
+      "path": "STEM/*.json",
+      "key": "candidates.ladder"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 63,
+    "pointer": 63,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"jia · ladder.element_line","member":"甲","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/jia.json","key":"candidates.ladder.element_line"}},
+    {"slot":"jia · ladder.recognition","member":"甲","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/jia.json","key":"candidates.ladder.recognition"}},
+    {"slot":"jia · ladder.as_line","member":"甲","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/jia.json","key":"candidates.ladder.as_line"}},
+    {"slot":"jia · ladder.behaviour","member":"甲","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/jia.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"jia · ladder.contrast","member":"甲","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/jia.json","key":"candidates.ladder.contrast"}},
+    {"slot":"jia · ladder.self_nature","member":"甲","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/jia.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"yi · ladder.element_line","member":"乙","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/yi.json","key":"candidates.ladder.element_line"}},
+    {"slot":"yi · ladder.recognition","member":"乙","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/yi.json","key":"candidates.ladder.recognition"}},
+    {"slot":"yi · ladder.as_line","member":"乙","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/yi.json","key":"candidates.ladder.as_line"}},
+    {"slot":"yi · ladder.behaviour","member":"乙","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/yi.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"yi · ladder.contrast","member":"乙","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/yi.json","key":"candidates.ladder.contrast"}},
+    {"slot":"yi · ladder.self_nature","member":"乙","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/yi.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"bing · ladder.element_line","member":"丙","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/bing.json","key":"candidates.ladder.element_line"}},
+    {"slot":"bing · ladder.recognition","member":"丙","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/bing.json","key":"candidates.ladder.recognition"}},
+    {"slot":"bing · ladder.as_line","member":"丙","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/bing.json","key":"candidates.ladder.as_line"}},
+    {"slot":"bing · ladder.behaviour","member":"丙","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/bing.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"bing · ladder.contrast","member":"丙","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/bing.json","key":"candidates.ladder.contrast"}},
+    {"slot":"bing · ladder.self_nature","member":"丙","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/bing.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"ding · ladder.element_line","member":"丁","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ding.json","key":"candidates.ladder.element_line"}},
+    {"slot":"ding · ladder.recognition","member":"丁","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ding.json","key":"candidates.ladder.recognition"}},
+    {"slot":"ding · ladder.as_line","member":"丁","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ding.json","key":"candidates.ladder.as_line"}},
+    {"slot":"ding · ladder.behaviour","member":"丁","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ding.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"ding · ladder.contrast","member":"丁","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ding.json","key":"candidates.ladder.contrast"}},
+    {"slot":"ding · ladder.self_nature","member":"丁","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ding.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"wu · ladder.element_line","member":"戊","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/wu.json","key":"candidates.ladder.element_line"}},
+    {"slot":"wu · ladder.recognition","member":"戊","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/wu.json","key":"candidates.ladder.recognition"}},
+    {"slot":"wu · ladder.as_line","member":"戊","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/wu.json","key":"candidates.ladder.as_line"}},
+    {"slot":"wu · ladder.behaviour","member":"戊","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/wu.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"wu · ladder.contrast","member":"戊","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/wu.json","key":"candidates.ladder.contrast"}},
+    {"slot":"wu · ladder.self_nature","member":"戊","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/wu.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"ji · ladder.element_line","member":"己","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ji.json","key":"candidates.ladder.element_line"}},
+    {"slot":"ji · ladder.recognition","member":"己","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ji.json","key":"candidates.ladder.recognition"}},
+    {"slot":"ji · ladder.as_line","member":"己","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ji.json","key":"candidates.ladder.as_line"}},
+    {"slot":"ji · ladder.behaviour","member":"己","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ji.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"ji · ladder.contrast","member":"己","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ji.json","key":"candidates.ladder.contrast"}},
+    {"slot":"ji · ladder.self_nature","member":"己","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ji.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"geng · ladder.element_line","member":"庚","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.element_line"}},
+    {"slot":"geng · ladder.recognition","member":"庚","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.recognition"}},
+    {"slot":"geng · ladder.as_line","member":"庚","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.as_line"}},
+    {"slot":"geng · ladder.behaviour","member":"庚","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"geng · ladder.contrast","member":"庚","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.contrast"}},
+    {"slot":"geng · ladder.self_nature","member":"庚","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"geng · ladder.overrides[\"in_you.Order.thin\"]","member":"庚","form":"overrides.in_you.Order.thin","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.overrides[\"in_you.Order.thin\"]"}},
+    {"slot":"geng · ladder.overrides[\"notice.Order.low\"]","member":"庚","form":"overrides.notice.Order.low","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.overrides[\"notice.Order.low\"]"}},
+    {"slot":"geng · ladder.overrides[\"need_phrase.Order\"]","member":"庚","form":"overrides.need_phrase.Order","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/geng.json","key":"candidates.ladder.overrides[\"need_phrase.Order\"]"}},
+    {"slot":"xin · ladder.element_line","member":"辛","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/xin.json","key":"candidates.ladder.element_line"}},
+    {"slot":"xin · ladder.recognition","member":"辛","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/xin.json","key":"candidates.ladder.recognition"}},
+    {"slot":"xin · ladder.as_line","member":"辛","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/xin.json","key":"candidates.ladder.as_line"}},
+    {"slot":"xin · ladder.behaviour","member":"辛","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/xin.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"xin · ladder.contrast","member":"辛","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/xin.json","key":"candidates.ladder.contrast"}},
+    {"slot":"xin · ladder.self_nature","member":"辛","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/xin.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"ren · ladder.element_line","member":"壬","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ren.json","key":"candidates.ladder.element_line"}},
+    {"slot":"ren · ladder.recognition","member":"壬","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ren.json","key":"candidates.ladder.recognition"}},
+    {"slot":"ren · ladder.as_line","member":"壬","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ren.json","key":"candidates.ladder.as_line"}},
+    {"slot":"ren · ladder.behaviour","member":"壬","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ren.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"ren · ladder.contrast","member":"壬","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ren.json","key":"candidates.ladder.contrast"}},
+    {"slot":"ren · ladder.self_nature","member":"壬","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/ren.json","key":"candidates.ladder.self_nature"}},
+    {"slot":"gui · ladder.element_line","member":"癸","form":"element_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/gui.json","key":"candidates.ladder.element_line"}},
+    {"slot":"gui · ladder.recognition","member":"癸","form":"recognition","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/gui.json","key":"candidates.ladder.recognition"}},
+    {"slot":"gui · ladder.as_line","member":"癸","form":"as_line","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/gui.json","key":"candidates.ladder.as_line"}},
+    {"slot":"gui · ladder.behaviour","member":"癸","form":"behaviour","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/gui.json","key":"candidates.ladder.behaviour"}},
+    {"slot":"gui · ladder.contrast","member":"癸","form":"contrast","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/gui.json","key":"candidates.ladder.contrast"}},
+    {"slot":"gui · ladder.self_nature","member":"癸","form":"self_nature","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/STEM/gui.json","key":"candidates.ladder.self_nature"}}
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "$template": "code.dailyGuidance.ELEMENT_HOURS",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.dailyGuidance.ELEMENT_HOURS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:5f3ae118a139fd2ac65c425eed2e7f8cf1a14a2fbfdc870b97847b93afb20cc9",
+  "seal_parts": "4f4ef119dc78feed39873e10baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc60cca3a5f00f21d20957973fe8248ad11ff71bc99928ffc90f069c4c226d3f4ece7fb5c33f5aa8ae9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb57a3c203d6991490f3db0880b31a942bb6bb0b4ab67f9d43ee0c7aa2276d7497a416baf88885b670c847552e17495484ac48518ba0540d56a3331ff58b7f79a9aebbf71b128993eb0b6f70c7b972a08c45422849570fa0e2caeb828145d3e0ae79292364d5abe20ccc2d4133a6b1d182980b6a99a443b618ae5ef557019ef6affaefbf847f3a36695783abf18807ea61b4dfb3db936fc3149197b546820ed8db9d936b746879f57a09cfb215570d0b3a169794afc4033a348304037ee9a4d81c30b0d1b3f",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.dailyGuidance.ELEMENT_HOURS",
+    "name": "Best hours of a day by its element, sent to the Mentor",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "ELEMENT",
+    "display": "ELEMENT",
+    "name": "The five elements",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/ELEMENT/"
+  },
+  "forms": {
+    "count": 6,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 30,
+    "units": 30,
+    "written": 30,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/content/dailyGuidance.js, ELEMENT_HOURS.",
+    "source": {
+      "kind": "code",
+      "path": "content/dailyGuidance.js",
+      "key": "ELEMENT_HOURS"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 30,
+    "pointer": 30,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"wood · part 1","member":"wood","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"wood"}},
+    {"slot":"wood · part 2","member":"wood","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"wood"}},
+    {"slot":"wood · part 3","member":"wood","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"wood"}},
+    {"slot":"wood · part 4","member":"wood","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"wood"}},
+    {"slot":"wood · part 5","member":"wood","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"wood"}},
+    {"slot":"wood · part 6","member":"wood","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"wood"}},
+    {"slot":"fire · part 1","member":"fire","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"fire"}},
+    {"slot":"fire · part 2","member":"fire","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"fire"}},
+    {"slot":"fire · part 3","member":"fire","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"fire"}},
+    {"slot":"fire · part 4","member":"fire","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"fire"}},
+    {"slot":"fire · part 5","member":"fire","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"fire"}},
+    {"slot":"fire · part 6","member":"fire","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"fire"}},
+    {"slot":"earth · part 1","member":"earth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"earth"}},
+    {"slot":"earth · part 2","member":"earth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"earth"}},
+    {"slot":"earth · part 3","member":"earth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"earth"}},
+    {"slot":"earth · part 4","member":"earth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"earth"}},
+    {"slot":"earth · part 5","member":"earth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"earth"}},
+    {"slot":"earth · part 6","member":"earth","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"earth"}},
+    {"slot":"metal · part 1","member":"metal","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"metal"}},
+    {"slot":"metal · part 2","member":"metal","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"metal"}},
+    {"slot":"metal · part 3","member":"metal","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"metal"}},
+    {"slot":"metal · part 4","member":"metal","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"metal"}},
+    {"slot":"metal · part 5","member":"metal","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"metal"}},
+    {"slot":"metal · part 6","member":"metal","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"metal"}},
+    {"slot":"water · part 1","member":"water","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"water"}},
+    {"slot":"water · part 2","member":"water","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"water"}},
+    {"slot":"water · part 3","member":"water","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"water"}},
+    {"slot":"water · part 4","member":"water","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"water"}},
+    {"slot":"water · part 5","member":"water","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"water"}},
+    {"slot":"water · part 6","member":"water","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"ELEMENT_HOURS","entry":"water"}}
+  ]
+}

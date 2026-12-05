@@ -1,0 +1,126 @@
+{
+  "$template": "derived.year_name",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable derived.year_name, with nothing to write: the engine or the app works the value out. It gives the variable one file in the folder of its axis, and each slot says where the value comes from.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:38052cbcb7f9a2792336aac00e72ff1b94593d3fa20617784e5029acf0540d0f",
+  "seal_parts": "b9c28320dc78feed925d6ef1baca5990494b8e2aeef802ee1c756de382c0726e2f38ce1cf34afa2c6ec447e1dcf221d2e8248ad13124cb327933c555e28fade199f45e103d17bb5fa06f81d374d511c332b6fa9d7a3c203d6991490f8747714b7cbd011ea5073a4e67f9d43ee0c7aa2276d7497a3c2931f678e2560754810fbce78ac8d0d1bab1e92584018ba6a1400bdf52f480ebbf71b128993eb0b6f70c7b72619aa7b841658a7af0874aa0f8d60769d750f2f008eef7b515076a4a1457586cc498a1e2c1538e776f5656fe116e4f76c801471259cb56e1bd0c4f234487f44eec05da09a67217d31cf9df09936353a32b24e4a365fa29a68ee723f15c520b4466f70826676352219c5cf937dd85749a14f88689cd0f29169453f067ee523e2b802ac6b802d336383d79b7f2af2bf8237997572347aecb0a97993fc0db7262e30b2bfc6bb9c4b2e71e6ecc18ca5083807aa2ae6e5f0d73d5c7df9da223fa0c1797ca27813dc60a24f791b40d9719f4597798ca9a58f72115fb81e0c7928f05cbc87db88992c87fa9fafdd39edf1c81",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Nothing to write.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "No code reads this file. The value comes from the place each slot names."
+  },
+  "variable": {
+    "id": "derived.year_name",
+    "name": "Name of a year by its sign (The Fire Horse year, Fire Horse)",
+    "type": "derived",
+    "status": "live"
+  },
+  "axis": {
+    "id": "JIAZI",
+    "display": "JIAZI",
+    "name": "The sixty signs",
+    "count": 60,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/JIAZI/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 60,
+    "units": 0,
+    "written": 0,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The engine: Elementum_App/src/engine/almanac/yearSign.js, yearSign().element and .animal.",
+    "source": {
+      "kind": "engine",
+      "path": "engine/almanac/yearSign.js",
+      "key": "yearSign().element and .animal"
+    }
+  },
+  "slot_states": {
+    "computed": "The engine works the value out, or it is a fact of the chart. Nothing is written for it."
+  },
+  "slot_count": {
+    "slots": 60,
+    "pointer": 0,
+    "computed": 60,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"甲子","member":"甲子","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"甲子"}},
+    {"slot":"乙丑","member":"乙丑","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"乙丑"}},
+    {"slot":"丙寅","member":"丙寅","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丙寅"}},
+    {"slot":"丁卯","member":"丁卯","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丁卯"}},
+    {"slot":"戊辰","member":"戊辰","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"戊辰"}},
+    {"slot":"己巳","member":"己巳","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"己巳"}},
+    {"slot":"庚午","member":"庚午","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"庚午"}},
+    {"slot":"辛未","member":"辛未","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"辛未"}},
+    {"slot":"壬申","member":"壬申","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"壬申"}},
+    {"slot":"癸酉","member":"癸酉","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"癸酉"}},
+    {"slot":"甲戌","member":"甲戌","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"甲戌"}},
+    {"slot":"乙亥","member":"乙亥","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"乙亥"}},
+    {"slot":"丙子","member":"丙子","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丙子"}},
+    {"slot":"丁丑","member":"丁丑","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丁丑"}},
+    {"slot":"戊寅","member":"戊寅","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"戊寅"}},
+    {"slot":"己卯","member":"己卯","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"己卯"}},
+    {"slot":"庚辰","member":"庚辰","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"庚辰"}},
+    {"slot":"辛巳","member":"辛巳","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"辛巳"}},
+    {"slot":"壬午","member":"壬午","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"壬午"}},
+    {"slot":"癸未","member":"癸未","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"癸未"}},
+    {"slot":"甲申","member":"甲申","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"甲申"}},
+    {"slot":"乙酉","member":"乙酉","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"乙酉"}},
+    {"slot":"丙戌","member":"丙戌","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丙戌"}},
+    {"slot":"丁亥","member":"丁亥","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丁亥"}},
+    {"slot":"戊子","member":"戊子","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"戊子"}},
+    {"slot":"己丑","member":"己丑","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"己丑"}},
+    {"slot":"庚寅","member":"庚寅","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"庚寅"}},
+    {"slot":"辛卯","member":"辛卯","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"辛卯"}},
+    {"slot":"壬辰","member":"壬辰","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"壬辰"}},
+    {"slot":"癸巳","member":"癸巳","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"癸巳"}},
+    {"slot":"甲午","member":"甲午","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"甲午"}},
+    {"slot":"乙未","member":"乙未","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"乙未"}},
+    {"slot":"丙申","member":"丙申","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丙申"}},
+    {"slot":"丁酉","member":"丁酉","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丁酉"}},
+    {"slot":"戊戌","member":"戊戌","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"戊戌"}},
+    {"slot":"己亥","member":"己亥","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"己亥"}},
+    {"slot":"庚子","member":"庚子","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"庚子"}},
+    {"slot":"辛丑","member":"辛丑","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"辛丑"}},
+    {"slot":"壬寅","member":"壬寅","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"壬寅"}},
+    {"slot":"癸卯","member":"癸卯","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"癸卯"}},
+    {"slot":"甲辰","member":"甲辰","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"甲辰"}},
+    {"slot":"乙巳","member":"乙巳","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"乙巳"}},
+    {"slot":"丙午","member":"丙午","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丙午"}},
+    {"slot":"丁未","member":"丁未","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丁未"}},
+    {"slot":"戊申","member":"戊申","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"戊申"}},
+    {"slot":"己酉","member":"己酉","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"己酉"}},
+    {"slot":"庚戌","member":"庚戌","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"庚戌"}},
+    {"slot":"辛亥","member":"辛亥","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"辛亥"}},
+    {"slot":"壬子","member":"壬子","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"壬子"}},
+    {"slot":"癸丑","member":"癸丑","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"癸丑"}},
+    {"slot":"甲寅","member":"甲寅","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"甲寅"}},
+    {"slot":"乙卯","member":"乙卯","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"乙卯"}},
+    {"slot":"丙辰","member":"丙辰","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丙辰"}},
+    {"slot":"丁巳","member":"丁巳","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"丁巳"}},
+    {"slot":"戊午","member":"戊午","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"戊午"}},
+    {"slot":"己未","member":"己未","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"己未"}},
+    {"slot":"庚申","member":"庚申","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"庚申"}},
+    {"slot":"辛酉","member":"辛酉","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"辛酉"}},
+    {"slot":"壬戌","member":"壬戌","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"壬戌"}},
+    {"slot":"癸亥","member":"癸亥","state":"computed","at":{"kind":"engine","file":"Elementum_App/src/engine/almanac/yearSign.js","key":"yearSign().element and .animal","entry":"癸亥"}}
+  ]
+}

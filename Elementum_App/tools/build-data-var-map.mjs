@@ -7,7 +7,8 @@
 //   datamap/docs.mjs          the generated blocks of REA_03 and of REA_01's dated section
 //   datamap/xlsx.mjs          Reading/Database/REA_03_generation_schema.xlsx
 //   datamap/devModule.mjs     src/components/dev/dataVarMap.generated.json (the dev bar's slim copy)
-//   datamap/stationViews.mjs  the axis cards and the by-variable files (loaded only if the file is there)
+//   datamap/stationViews.mjs  the axis cards, the by-variable files and the placeholder templates, one for each
+//                             variable in the folder of its axis (datamap/templates.mjs)
 //   and Reading/Database/datamap/_generated.json, the record of the run.
 //
 //   node tools/build-data-var-map.mjs            write every output
@@ -25,8 +26,24 @@
 //                                        A normal run writes it. --check skips it, because other
 //                                        sessions edit station text and do not always rerun the twin
 //                                        tool, and `npm run check` must not turn red for them.
+//   { ..., relaxed }                     relaxed(text) takes out the part of a file that counts what writers have
+//                                        filled. --check compares the rest, so a filled slot never fails it.
+//   { ..., explain }                     explain(textOnDisk) says in words why a file differs (a template: a missing
+//                                        slot, a slot the map does not hold).
+//   { ..., hold }                        a placeholder template in which a person typed something outside a value
+//                                        (words under another key, a second copy of a slot, words inside a pointer,
+//                                        an extra key, broken JSON). The tool never writes over it: it prints the
+//                                        file, the place and the first words, writes the other files and exits 1.
+//                                        --check fails on it with the same words.
+//   { ..., parked, loose }               the values a run moves out of a slot (printed, one line each), and the count
+//                                        of values a template holds with no slot (a warning while there is one)
+//   { ..., behind: true }                a placeholder template that is in order as a file and points at other
+//                                        station keys than the station holds today. --check passes it and prints
+//                                        a warning with the cure. A plain run writes it again.
 // --check compares every output that comes from the four source files alone: the blocks of REA_03
-// and REA_01, the dev bar's copy, the hash of the workbook, the axis cards and the indexes.
+// and REA_01, the dev bar's copy, the hash of the workbook, the axis cards and the indexes. It also compares
+// the placeholder templates, each with what the map asks of it for the station keys the file points at, so a
+// station key added, removed or renamed by another session never fails the check.
 // Paths are relative to the repo root. Nobody hand-edits a generated file.
 // ===================================================================
 
@@ -68,7 +85,7 @@ for (const w of WRITERS) {
   if (!fs.existsSync(file)) { skipped.push(w.name); continue }
   const mod = await import(pathToFileURL(file).href)
   let list
-  try { list = await mod.outputs(map) } catch (e) {
+  try { list = await mod.outputs(map, { check: CHECK }) } catch (e) {
     console.error(`✗ data variable map: the writer ${w.file} could not make its files and nothing was written.`)
     console.error(`  ${String((e && e.message) || e)}`)
     process.exit(1)
@@ -118,12 +135,18 @@ if (tooBig.length) {
 
 const abs = (p) => path.join(REPO_ROOT, p)
 const differs = []
+const behind = [] // templates in order as files, written for other station keys than the station holds today
+const held = [] // templates in which a person typed something the tool does not keep: never written, never compared
+const loose = [] // templates that hold a value with no slot
+const parked = [] // the values this run moves out of a slot
 let written = 0
 let same = 0
 let skipped_station = 0
 const repaired = []
 for (const o of outputs) {
   if (CHECK && o.station) { skipped_station++; continue }
+  if (o.hold) { held.push(o); continue }
+  if (o.loose) loose.push(o.path)
   const file = abs(o.path)
   const exists = fs.existsSync(file)
   if (o.build) {
@@ -147,46 +170,90 @@ for (const o of outputs) {
     written++
   } else {
     const cur = exists ? fs.readFileSync(file, 'utf8') : null
-    if (cur === o.content) { same++; continue }
-    if (CHECK) { differs.push(`${o.path}: ${exists ? 'differs from what the source gives' : 'missing'}`); continue }
+    if (cur === o.content) { same++; if (CHECK && o.behind) behind.push(o.path); continue }
+    // A part of a file that counts what writers have filled is not compared by --check: a filled slot never fails.
+    if (CHECK && exists && o.relaxed && o.relaxed(cur) === o.relaxed(o.content)) { same++; continue }
+    if (CHECK) { differs.push(`${o.path}: ${!exists ? 'missing' : o.explain ? o.explain(cur) : 'differs from what the source gives'}`); continue }
     fs.mkdirSync(path.dirname(file), { recursive: true })
     fs.writeFileSync(file, o.content)
     written++
+    for (const x of o.parked || []) parked.push([o.path, x])
   }
 }
 
 // A card of a new axis that the map no longer places where it lies (its tier changed, or it got a home).
 // A normal run takes it away. --check fails on it.
 let strays = []
+let straysHeld = []
 if (stationWriter && !ONLY) {
   const { mod, list } = stationWriter
   if (CHECK && typeof mod.strayCards === 'function') {
     strays = mod.strayCards(list, REPO_ROOT)
-    for (const rel of strays) differs.push(`${rel}: a generated card the map no longer places here`)
-  } else if (!CHECK && typeof mod.pruneStrayCards === 'function') strays = mod.pruneStrayCards(list, REPO_ROOT)
+    // a stray template that holds words is not cured by a run: it waits for a person
+    const heldFiles = new Set(held.map((o) => o.hold.file))
+    const withWordsAll = (typeof mod.strayTemplates === 'function' ? mod.strayTemplates(list, REPO_ROOT) : []).filter((x) => !x.safe)
+    straysHeld = withWordsAll.filter((x) => !heldFiles.has(x.path))
+    const withWords = new Set(withWordsAll.map((x) => x.path))
+    for (const rel of strays) { if (withWords.has(rel)) continue; else differs.push(`${rel}: a generated ${rel.endsWith('.template.json') ? 'template' : 'card'} the map no longer places here`) }
+  } else if (!CHECK && typeof mod.pruneStrayCards === 'function') {
+    // a stray template that holds words is left as it is, said with the other held files, and the run ends as a failure
+    const heldFiles = new Set(held.map((o) => o.hold.file))
+    straysHeld = typeof mod.strayTemplates === 'function' ? mod.strayTemplates(list, REPO_ROOT).filter((x) => !x.safe && !heldFiles.has(x.path)) : []
+    strays = mod.pruneStrayCards(list, REPO_ROOT, { say: false })
+  }
 }
 
 const t = map.totals
 const head = `data variable map · ${t.axes} axes, ${t.variables} variables, ${t.pages} pages, ${t.fields} fields, ${t.obsolete} obsolete rows · hash ${map.hash.slice(0, 12)}`
 const writers = ran.map((w) => `${w.name} ${w.files}`).join(', ') + (skipped.length ? ` (not there yet: ${skipped.join(', ')})` : '')
+const sv = stationWriter ? stationWriter.mod : null
+// A template a person typed into, outside a value. Said the same way by a run and by --check, and never with "run the tool".
+const sayHeld = () => {
+  if (held.length) {
+    console.error(`  ${sv.HOLD_HEAD(held.length)}`)
+    for (const o of held) for (const line of sv.holdLines(o.hold)) console.error(line)
+    console.error(`    ${sv.WHAT_TO_DO}`)
+  }
+  if (straysHeld.length) {
+    console.error(`  ${sv.STRAY_WORDS(straysHeld.length)}:`)
+    for (const x of straysHeld) for (const l of sv.strayLines(x)) console.error(l)
+  }
+}
 if (CHECK) {
-  if (differs.length) {
+  if (differs.length || held.length || straysHeld.length) {
     console.error(`✗ ${head}`)
-    console.error(`  ${differs.length} generated file${differs.length === 1 ? '' : 's'} out of step with the source:`)
-    for (const d of differs.slice(0, 40)) console.error(`    ${d}`)
-    if (differs.length > 40) console.error(`    and ${differs.length - 40} more`)
+    sayHeld()
+    if (differs.length) {
+      console.error(`  ${differs.length} generated file${differs.length === 1 ? '' : 's'} out of step with the source:`)
+      for (const d of differs.slice(0, 40)) console.error(`    ${d}`)
+      if (differs.length > 40) console.error(`    and ${differs.length - 40} more`)
+      console.error(`  For ${differs.length === 1 ? 'that file' : 'those files'}, run: node tools/build-data-var-map.mjs${held.length || straysHeld.length ? '. The run does not touch the files named above, which wait for a person.' : ''}`)
+    }
     if (skipped_station) console.error(`  (${skipped_station} files that repeat station text were not compared)`)
-    console.error('  Run: node tools/build-data-var-map.mjs')
     process.exit(1)
   }
   console.log(`✓ ${head}`)
   console.log(`  ${same} generated file${same === 1 ? ' agrees' : 's agree'} with the source. Writers: ${writers}`)
+  if (behind.length) {
+    const names = behind.slice(0, 5).map((p) => p.split('/').pop()).join(', ')
+    console.log(`  ! ${behind.length} placeholder ${behind.length === 1 ? 'template is' : 'templates are'} behind the station: a station key was added, removed or renamed since ${behind.length === 1 ? 'it was' : 'they were'} written (${names}${behind.length > 5 ? ` and ${behind.length - 5} more` : ''}). A warning, not a failure.`)
+    console.log(`    To bring ${behind.length === 1 ? 'it' : 'them'} in step, from Elementum_App: node tools/build-data-var-map.mjs, and when it ends with exit 0, node tools/build-template-twins.mjs, then node tools/build-data-var-map.mjs again.`)
+  }
+  if (loose.length && sv) console.log(sv.looseLine(loose))
   if (skipped_station) console.log(`  ${skipped_station} files that repeat station text were not compared (the twin tool writes them again on its next run)`)
 } else {
   console.log(`✓ ${head}`)
   console.log(`  wrote ${written}, unchanged ${same}. Writers: ${writers}`)
   for (const r of repaired) console.log(`  written again: ${r}`)
-  if (strays.length) console.log(`  took away ${strays.length} card${strays.length === 1 ? '' : 's'} of a new axis that the map no longer places there: ${strays.join(', ')}`)
+  if (strays.length) console.log(`  took away ${strays.length} card${strays.length === 1 ? '' : 's'} or template${strays.length === 1 ? '' : 's'} that the map no longer places there: ${strays.join(', ')}`)
   const md = outputs.filter((o) => !o.build && o.path.endsWith('.md') && o.writer === 'docs')
   if (md.length) console.log(`  documents: ${md.map((o) => `${o.path.split('/').pop()} ${Math.round(Buffer.byteLength(o.content) / 1024)} KB`).join(', ')} (limit ${MD_LIMIT_KB} KB each)`)
+  for (const [file, x] of parked) console.log(sv.parkedLine(file, x))
+  if (loose.length && sv) console.log(sv.looseLine(loose))
+  // A template a person typed into is left as it is. Every other file was written. The run ends as a failure, so that the words are seen.
+  if (held.length || straysHeld.length) {
+    console.error(`✗ The other files were written. Not written:`)
+    sayHeld()
+    process.exit(1)
+  }
 }

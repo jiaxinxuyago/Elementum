@@ -15,6 +15,7 @@
       "乙巳"
     ],
     "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+    "per_next_sign": "丙午",
     "forms": 1,
     "form_axis": null,
     "alternates": 1,
@@ -61,7 +62,21 @@
     "name": "Function of a period's energy by grow, release, even",
     "kind": "computed",
     "count": 13,
-    "members_rule": "FAMILY × POLE, less the cells cut"
+    "members": [
+      "body.grow",
+      "body.release",
+      "body.even",
+      "mind.grow",
+      "mind.release",
+      "expression.grow",
+      "expression.release",
+      "expression.even",
+      "action.grow",
+      "action.release",
+      "action.even",
+      "order.grow",
+      "order.release"
+    ]
   },
   "station_rows": [
     {

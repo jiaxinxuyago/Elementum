@@ -1,0 +1,74 @@
+{
+  "$template": "code.almanacResolve.LIFT_WORD",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.almanacResolve.LIFT_WORD, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:30d3b2a69d86e0c19b09d1b844b19f0cdf1b16cb8b1a319c8ba8a96d5a7807d2",
+  "seal_parts": "a6724903dc78feeda5bbc68ebaca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc85c382171a43ba250957973fe8248ad10d366d1d12cc16c596ccbbbe226d3f4e87e93e19a06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497aeec29ef0885b670c5135926a9c438ec9d28a633ec48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bbe1ce93bced4453c7ce51fbe1d88fe645cc2afd8",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.almanacResolve.LIFT_WORD",
+    "name": "The word of a lift step (Weighs on you to Lifts you)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "LIFT",
+    "display": "LIFT",
+    "name": "The lift of a period",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/LIFT/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 5,
+    "units": 5,
+    "written": 5,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/dashboard/almanac/almanacResolve.js, LIFT_WORD.",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/almanac/almanacResolve.js",
+      "key": "LIFT_WORD",
+      "also": [
+        "components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters)"
+      ]
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 5,
+    "pointer": 5,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"Weighs on you","member":"Weighs on you","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/almanacResolve.js","key":"LIFT_WORD","entry":"Weighs on you"}},
+    {"slot":"Leans against you","member":"Leans against you","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/almanacResolve.js","key":"LIFT_WORD","entry":"Leans against you"}},
+    {"slot":"Even","member":"Even","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/almanacResolve.js","key":"LIFT_WORD","entry":"Even"}},
+    {"slot":"Leans with you","member":"Leans with you","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/almanacResolve.js","key":"LIFT_WORD","entry":"Leans with you"}},
+    {"slot":"Lifts you","member":"Lifts you","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/almanac/almanacResolve.js","key":"LIFT_WORD","entry":"Lifts you"}}
+  ]
+}

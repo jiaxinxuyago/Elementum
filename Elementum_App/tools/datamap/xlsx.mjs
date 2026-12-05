@@ -17,7 +17,7 @@
 
 import crypto from 'node:crypto'
 import ExcelJS from 'exceljs'
-import { TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow } from './load.mjs'
+import { TYPES, AREAS, OBSOLETE_STATUS, NEW_AXIS_TIERS, FLAGS, FLAG_UNIT_RULE, shownAs, displayRow, dueOfSign } from './load.mjs'
 import { waitsLine } from './docs.mjs'
 
 export const XLSX_PATH = 'Reading/Database/REA_03_generation_schema.xlsx'
@@ -116,14 +116,14 @@ export function sheets(map) {
     const rows = variables.map((v) => {
       const written = v.type !== 'metric' && v.type !== 'derived'
       const pg = uniq((fieldsByVar[v.id] || []).map((r) => r.page))
-      return [v.id, v.name, v.type, display(v.axis), v.axis === 'NONE' ? '' : v.count, shownAs(v, map), v.forms, v.form_axis ? display(v.form_axis) : '', v.alternates, v.units, written ? v.written : '', written && !v.per ? v.units - v.written : '', v.to_write ?? '', yes(v.per), (v.per_signs_written || []).join(', '), v.status, v.source.kind, v.source.path || '', cut(Array.isArray(v.source.key) ? v.source.key.join(', ') : v.source.key || ''), (v.source.also || []).join('. '), pg.length, pg.join(', '), v.flags.join(', '), outcomes(v), v.waits_behind || '', v.surface || '', v.ruling || '', cut(v.to_write_note || ''), cut(v.notes || '')]
+      return [v.id, v.name, v.type, display(v.axis), v.axis === 'NONE' ? '' : v.count, shownAs(v, map), v.forms, v.form_axis ? display(v.form_axis) : '', v.alternates, v.units, written ? v.written : '', written && !v.per ? v.units - v.written : '', v.to_write ?? '', yes(v.per), (v.per_signs_written || []).join(', '), v.per_next_sign || '', dueOfSign(v) || '', v.status, v.source.kind, v.source.path || '', cut(Array.isArray(v.source.key) ? v.source.key.join(', ') : v.source.key || ''), (v.source.also || []).join('. '), pg.length, pg.join(', '), v.flags.join(', '), outcomes(v), v.waits_behind || '', v.surface || '', v.ruling || '', cut(v.to_write_note || ''), cut(v.notes || '')]
     })
     list.push({
       name: 'Variables',
-      cols: [{ h: 'Variable', w: 40 }, { h: 'Name', w: 44, wrap: true }, { h: 'Type', w: 14 }, { h: 'Axis', w: 28 }, { h: 'Count', w: 8 }, { h: '[AXIS] × [Count]', w: 44, wrap: true }, { h: 'Forms', w: 7 }, { h: 'Form axis', w: 14 }, { h: 'Alternates', w: 10 }, { h: 'Units', w: 8 }, { h: 'Written', w: 8 }, { h: 'Missing', w: 8 }, { h: 'To write', w: 9 }, { h: 'Each year sign', w: 10 }, { h: 'Year signs written', w: 14 }, { h: 'Status', w: 10 }, { h: 'Source kind', w: 11 }, { h: 'Source path', w: 44, wrap: true }, { h: 'Source key', w: 44, wrap: true }, { h: 'Other homes of the same words', w: 50, wrap: true }, { h: 'Pages', w: 7 }, { h: 'Page ids', w: 50, wrap: true }, { h: 'Flags', w: 30, wrap: true }, { h: 'What a metric can show', w: 40, wrap: true }, { h: 'Dormant: waits behind', w: 40, wrap: true }, { h: 'Surface', w: 9 }, { h: 'Ruling', w: 10 }, { h: 'Members left out (to write)', w: 44, wrap: true }, { h: 'Notes', w: 80, wrap: true }],
+      cols: [{ h: 'Variable', w: 40 }, { h: 'Name', w: 44, wrap: true }, { h: 'Type', w: 14 }, { h: 'Axis', w: 28 }, { h: 'Count', w: 8 }, { h: '[AXIS] × [Count]', w: 44, wrap: true }, { h: 'Forms', w: 7 }, { h: 'Form axis', w: 14 }, { h: 'Alternates', w: 10 }, { h: 'Units', w: 8 }, { h: 'Written', w: 8 }, { h: 'Missing', w: 8 }, { h: 'To write', w: 9 }, { h: 'Each year sign', w: 10 }, { h: 'Year signs written', w: 14 }, { h: 'Year sign due next', w: 12 }, { h: 'To write for the sign due', w: 12 }, { h: 'Status', w: 10 }, { h: 'Source kind', w: 11 }, { h: 'Source path', w: 44, wrap: true }, { h: 'Source key', w: 44, wrap: true }, { h: 'Other homes of the same words', w: 50, wrap: true }, { h: 'Pages', w: 7 }, { h: 'Page ids', w: 50, wrap: true }, { h: 'Flags', w: 30, wrap: true }, { h: 'What a metric can show', w: 40, wrap: true }, { h: 'Dormant: waits behind', w: 40, wrap: true }, { h: 'Surface', w: 9 }, { h: 'Ruling', w: 10 }, { h: 'Members left out (to write)', w: 44, wrap: true }, { h: 'Notes', w: 80, wrap: true }],
       rows,
-      statusCol: 16,
-      flagCol: 23,
+      statusCol: 18,
+      flagCol: 25,
     })
   }
 
@@ -213,10 +213,11 @@ export function sheets(map) {
       add(g, 'dormant units', r.dormant_units, 'written, cannot show today')
       add(g, 'need of one year', r.year_need, 'written again each year sign, or keyed by the calendar alone')
       add(g, 'written over the years written', r.year_written)
+      add(g, 'of the sign due next', r.sign_due, 'the units of the year sign the map names as due next: an empty slot each in the placeholder templates')
     }
     for (const v of variables.filter((x) => x.status === 'planned')) add('Planned and not written', v.id, v.units - v.written, `${v.ruling || ''} · ${shownAs(v, map)}`)
     for (const v of variables.filter((x) => x.status === 'partial')) add('Partial', v.id, v.written, `${waitsLine(v)} · ${shownAs(v, map)}`)
-    for (const v of variables.filter((x) => x.per)) add('Written again each year sign', v.id, v.units, `units a sign · written ${v.written} over ${(v.per_signs_written || []).join(', ')}`)
+    for (const v of variables.filter((x) => x.per)) add('Written again each year sign', v.id, v.units, `units a sign · written ${v.written} over ${(v.per_signs_written || []).join(', ')}${v.per_next_sign ? ` · due next ${v.per_next_sign}, ${dueOfSign(v)} to write` : ''}`)
     add('Pages', 'all', t.pages, `${t.pages_from_code} read from code and not walked`)
     for (const a of AREAS) if (t.pages_by_area[a]) add('Pages by area', AREA_NAME[a], t.pages_by_area[a], `${pages.filter((p) => p.area === a).reduce((n, p) => n + p.fields.length, 0)} fields`)
     for (const [k, n] of Object.entries(t.pages_by_kind)) add('Pages by kind', k, n)

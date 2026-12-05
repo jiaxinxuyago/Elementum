@@ -13,9 +13,15 @@
 //   node tools/qa-data-var-map.mjs --rows     the recount prints every station variable, not only those that differ
 //   node tools/qa-data-var-map.mjs --write    also writes the recount to Reading/Database/datamap/_recount.json
 //
-// After the counts comes the recount (tools/datamap/recount.mjs): the lines the station holds for every
+// After the counts come the members: every list of members that tools/datamap/members.mjs can make again
+// from the engine's lists and the content tables is set against the list in axes.json, member for member.
+// A difference fails the check, like a count. STRUCTURE_STATE can only be listed by the slow engine run:
+// here each of its members is tested for being made of parts the map holds.
+//
+// Then comes the recount (tools/datamap/recount.mjs): the lines the station holds for every
 // variable against `written`, the key families of the station no row of the map claims, the code lines
-// cited in the source that are past the end of their file, and a new axis that has station files of its own.
+// cited in the source that are past the end of their file, a new axis that has station files of its own, and
+// the placeholder templates that point at other station keys than the station holds today.
 // The recount only warns. It never changes the exit code, so a content session that writes lines
 // keeps `npm run check` green. The slow engine runs are a test of their own: tools/qa-data-var-map-engine.mjs.
 //
@@ -36,6 +42,8 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { loadMap, MapError } from './datamap/load.mjs'
 import { recount, report, writeRecount } from './datamap/recount.mjs'
+import { compare as compareMembers, compareNoLine, ENGINE_ONLY } from './datamap/members.mjs'
+import { templateWarnings, BEHIND_CURE, PARKED_CURE } from './datamap/templates.mjs'
 
 import { ELEMENTS, PATTERNS, VARY_CARDINALITY } from '../src/contract/archetypeSchema.js'
 import { HS, EB, STEM_YIN, calculateBaziChart } from '../src/engine/calculator.js'
@@ -57,6 +65,7 @@ import { DEPTH_UNITS } from '../src/content/depth.js'
 import { DOMAINS_CONTENT } from '../src/content/domains.js'
 import { decadePole } from '../src/components/reading/domainsResolve.js'
 import { ALMANAC_UNITS } from '../src/content/almanac.js'
+import { ENERGY_CHAPTER_UNITS } from '../src/content/depthChaptersEnergy.js'
 import { NOW_LINE, TYPE_LINE, CODEX_TESTS } from '../src/content/mergedReading.js'
 import { traitLevel, bandOf } from '../src/engine/functionMetrics.js'
 import { FUNCTION_METRICS } from '../src/content/metrics.js'
@@ -197,7 +206,8 @@ const PROOFS = {
   HEXAGRAM_LINE: ['keys', 'content/year.js YEAR_UNITS, hex.<n>.<line>', () => keyParts(YEAR_UNITS, /^hex\.\d+\.([^.]+)/)],
   WORLD_PART: ['keys', 'content/year.js YEAR_UNITS, world.<sign>.<part>', () => keyParts(YEAR_UNITS, /^world\.[^.]+\.([^.]+)/)],
   TIER: ['list', 'infra/pricing.js TIERS', () => TIERS.length],
-  ALTERNATE: ['keys', 'content/almanac.js ALMANAC_UNITS, ENERGY <function> · day.<state>.<a or b>', () => keyParts(ALMANAC_UNITS, /^ENERGY \S+ · day\.[^.]+\.([^.]+)$/)],
+  // a and b are the two versions of a day line of the Almanac. c is the third version of a ground line of Life Chapters (2026-12-04)
+  ALTERNATE: ['keys', 'content/almanac.js ALMANAC_UNITS, ENERGY <function> · day.<state>.<a or b>, and content/depthChaptersEnergy.js ENERGY_CHAPTER_UNITS, ground.<relation>.<direction>.<b or c>', () => { const out = new Set(); for (const k of Object.keys(ALMANAC_UNITS)) { const m = /^ENERGY \S+ · day\.[^.]+\.([^.]+)$/.exec(k); if (m) out.add(m[1]) } for (const k of Object.keys(ENERGY_CHAPTER_UNITS)) { const m = / · ground\.[^.]+\.[^.]+(?:\.lived)?\.([a-z])$/.exec(k); if (m) out.add(m[1]) } return out.size }],
   // compounds with a table of their own (a count under the product is proven here, not by the product)
   STEM_BAND: ['list', 'content/stemVariants.js STEM_VARIANTS', () => keysOf(STEM_VARIANTS).length],
   ELEMENT_GOD: ['list', 'content/k2.js K2_CELLS', () => keysOf(K2_CELLS).length],
@@ -319,11 +329,47 @@ if (wrong.length) {
 }
 console.log(`✓ data variable map: ${proven.length} of ${map.axes.length} axis counts equal the code (${split}). Live axes: ${liveProven} of ${liveAll}. ${cannot.length} cannot be proven by this test.`)
 
+// ---- the members: each list the code can make again, against the list of the map
+{
+  const rows = await compareMembers(map)
+  const bad = rows.filter((r) => r.state !== 'agrees').map((r) => `${r.id}: ${r.state === 'missing' ? `the map holds a rule and no list, and the code gives ${r.list.length} members. Run node tools/datamap/members.mjs --write` : r.state === 'gone' ? 'tools/datamap/members.mjs lists an axis the map no longer has' : r.why || r.differs.slice(0, 4).join(', ')}`)
+  for (const [id, e] of Object.entries(ENGINE_ONLY)) {
+    const a = map.AX[id]
+    if (!a) { bad.push(`${id}: tools/datamap/members.mjs lists an axis the map no longer has`); continue }
+    if (!Array.isArray(a.members)) { bad.push(`${id}: the map holds no list. Run node tools/qa-data-var-map-engine.mjs --dump <file>, then node tools/datamap/members.mjs --write --engine <file>`); continue }
+    const off = e.partsHold(a.members.map(String), map)
+    if (off.length) bad.push(`${id}: ${off.length} ${off.length === 1 ? 'member names' : 'members name'} a part the map does not hold (${off.slice(0, 3).join(', ')})`)
+  }
+  if (bad.length) {
+    console.error(`✗ data variable map: the members of ${bad.length} ${bad.length === 1 ? 'axis are' : 'axes are'} not the members the code gives`)
+    for (const b of bad) console.error(`    ${b}`)
+    console.error('  Bring the list in Reading/Database/datamap/axes.json in step with the code (node tools/datamap/members.mjs says how), then run node tools/build-data-var-map.mjs.')
+    process.exit(1)
+  }
+  // the cells with no line that the map names on a variable of code text, against the code
+  const cells = await compareNoLine(map)
+  const badCells = cells.filter((r) => r.state !== 'agrees').map((r) => `${r.id}: ${r.state === 'gone' ? 'tools/datamap/members.mjs names a variable the map no longer has' : r.why}`)
+  if (badCells.length) {
+    console.error(`✗ data variable map: the cells with no line of ${badCells.length} ${badCells.length === 1 ? 'variable are' : 'variables are'} not the cells the code gives`)
+    for (const b of badCells) console.error(`    ${b}`)
+    console.error('  Bring cells_with_no_line in Reading/Database/datamap/variables.json in step with the code (node tools/datamap/members.mjs --write), then run node tools/build-data-var-map.mjs.')
+    process.exit(1)
+  }
+  console.log(`✓ data variable map: the cells with no line of ${cells.length} variables of code text equal the code (${cells.reduce((n, r) => n + r.list.length, 0)} cells).`)
+  const noList = map.axes.filter((a) => a.status !== 'obsolete' && !Array.isArray(a.members)).map((a) => a.id)
+  if (ALL) for (const r of rows) console.log(`  ✓ ${pad(`${r.id} (${r.list.length})`, 40)} ${r.how}`)
+  console.log(`✓ data variable map: the members of ${rows.length} axes equal the lists made again from the code, member for member. ${Object.keys(ENGINE_ONLY).join(', ')}: every member is made of parts the map holds, and the slow test (npm run datamap:engine) proves the list.${noList.length ? ` Live axes with a rule and no list: ${noList.join(', ')}.` : ''}`)
+}
+
 // ---- the recount: what the station holds against what the map counts. A warning, never a failure.
 try {
   const r = recount(map)
+  // The placeholder templates that are behind the station. A warning like the others: a session that adds a key
+  // to the station keeps the check green. Only the real source is looked at: a scratch copy has no templates of its own.
+  let templates = null
+  if (sourceArg < 0) { try { templates = { ...templateWarnings(map), cure: BEHIND_CURE, parked_cure: PARKED_CURE } } catch { templates = null } }
   console.log('')
-  for (const line of report(r, { all: ROWS })) console.log(line)
+  for (const line of report(r, { all: ROWS, templates })) console.log(line)
   // The record is of the real source only: a run on a scratch copy never overwrites it.
   if (WRITE && sourceArg < 0) console.log(`  wrote ${writeRecount(r)}`)
   else if (WRITE) console.log('  not written: --write records the recount of the real source, not of a scratch copy')

@@ -13,7 +13,7 @@
         "axis": "STEM",
         "count": 10,
         "units": 10,
-        "why": "Written, and no page of the new design draws it (ruling 11). settled from the code: its one reader, share/ShareIdentityCard.jsx:37, sits under ShareCardOverlay, which nothing imports",
+        "why": "Written, and no page of the new design draws it (ruling 11). Settled from the code: no file reads it. Its one reader, share/ShareIdentityCard.jsx, was removed on 2026-12-04 with ShareCardOverlay.jsx and share.css, which nothing imported (commit 06f6eaf)",
         "replaced_by": null,
         "flags": [
           "NO_DOOR"

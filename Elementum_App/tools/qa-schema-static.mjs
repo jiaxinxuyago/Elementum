@@ -729,7 +729,7 @@ const station = () => {
   if (stationTexts) return stationTexts;
   stationTexts = [];
   const grab = (v) => { if (typeof v === 'string') { if (v.length <= LABEL) stationTexts.push(v); } else if (Array.isArray(v)) v.forEach(grab); else if (v && typeof v === 'object') Object.values(v).forEach(grab); };
-  if (fs.existsSync(STATION)) for (const f of filesUnder(STATION)) if (/\.json$/.test(f)) { try { grab(JSON.parse(fs.readFileSync(f, 'utf8'))); } catch { /* not JSON */ } }
+  if (fs.existsSync(STATION)) for (const f of filesUnder(STATION)) if (/\.json$/.test(f) && !/\.template\.json$/.test(f)) { try { grab(JSON.parse(fs.readFileSync(f, 'utf8'))); } catch { /* not JSON */ } }
   return stationTexts;
 };
 const LABEL = 60;                                            // a label or a heading is no longer than this

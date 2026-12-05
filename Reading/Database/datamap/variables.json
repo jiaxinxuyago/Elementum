@@ -2820,7 +2820,7 @@
         "NEW_AXIS": "GROUND_DIRECTION: No folder in the station and no name in REA_01. To home: 1 variable is keyed by it and nothing waits to be written. The content lives in a TEMPLATED file or in code, or is a mark the engine works out, and the class needs only a name and a home.",
         "SPECIAL_FAMILY": "GROUND_DIRECTION: One of its parts is computed (GROUND)."
       },
-      "notes": "Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:170). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts. The axis ALTERNATE lists a and b only.",
+      "notes": "Units 43 of 44 written. Two moments (the line and its lived form) in an a and a b version are 40 lines. A ground line read a second time on a page reads its b version and a third time its c version where one is written (components/reading/chaptersResolve.js:170). Four c lines were written on 2026-12-04: feeds.release, matches.release, presses.grow and resists.grow, each met. ground.matches.grow.lived.b was not met in 51,000 charts.",
       "read": "yes",
       "reader": [
         "dashboard/almanac/AlmanacHubB1.jsx",
@@ -4065,7 +4065,7 @@
       "source": {
         "kind": "code",
         "path": "components/reading/ReadingPillarChartCard.jsx",
-        "key": "line 116: \"Cast without your hour. Close, not exact.\"",
+        "key": "line 116",
         "twin": {
           "kind": "station",
           "path": "TEMPLATED/tpl_hour_chip.json",
@@ -4865,7 +4865,7 @@
       "source": {
         "kind": "code",
         "path": "components/journey/LadderViews.jsx",
-        "key": "line 125: {Element} is your {Function}.",
+        "key": "line 125",
         "twin": {
           "kind": "station",
           "path": "TEMPLATED/tpl_relation_row.json",
@@ -5376,6 +5376,7 @@
         "丁未"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "戊申",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -5423,6 +5424,7 @@
         "丁未"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "戊申",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -5503,6 +5505,7 @@
         "丁未"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "戊申",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -5706,6 +5709,7 @@
         "乙巳"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "丙午",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -5751,6 +5755,7 @@
         "乙巳"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "丙午",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -5832,6 +5837,7 @@
         "乙巳"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "丙午",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -5951,6 +5957,7 @@
         "乙巳"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "丙午",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -5996,6 +6003,7 @@
         "乙巳"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "丙午",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -6116,6 +6124,7 @@
         "乙巳"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "丙午",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -6647,6 +6656,7 @@
         "丁未"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "戊申",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -6694,6 +6704,7 @@
         "丁未"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "戊申",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -6816,6 +6827,7 @@
         "丁未"
       ],
       "per_due_next": "By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37).",
+      "per_next_sign": "戊申",
       "forms": 1,
       "form_axis": null,
       "alternates": 1,
@@ -12216,6 +12228,9 @@
       "alternates": 1,
       "units": 7,
       "units_reason": "Units 7 of 8: the Void entry has no line. Slots: the four pillars, the Day Master's stem, polarity, element and strength band, the count of each element and the dominant one, the persona names on the three stems (GOD.persona_name), the element and ages of the current decade, the count of patterns between branches.",
+      "cells_with_no_line": [
+        "Void & Empty Branch"
+      ],
       "written": 7,
       "status": "live",
       "source": {
@@ -12352,6 +12367,12 @@
       "alternates": 1,
       "units": 7,
       "units_reason": "7 of 10: five names and the two ends of the one thread.",
+      "cells_with_no_line": [
+        "drive · part 2",
+        "mood · part 2",
+        "stamina · part 2",
+        "closeness · part 2"
+      ],
       "written": 7,
       "status": "live",
       "source": {
@@ -12390,6 +12411,13 @@
       "alternates": 1,
       "units": 9,
       "units_reason": "9 of 14: seven names and the two ends of a thread.",
+      "cells_with_no_line": [
+        "chemistry · part 2",
+        "comfort · part 2",
+        "trust · part 2",
+        "growth · part 2",
+        "lasting · part 2"
+      ],
       "written": 9,
       "status": "live",
       "source": {
@@ -12430,6 +12458,19 @@
       "alternates": 1,
       "units": 27,
       "units_reason": "Units as counted: 27. RARITY holds 25 phrases (11 for a day, 7 for a month, 7 for a year, 7 of them distinct) and RARITY_EXACT holds 2 more for an exact return of the pillar. A quiet period has none.",
+      "cells_with_no_line": [
+        "star · month",
+        "star · year",
+        "return · month",
+        "return · year",
+        "turned · month",
+        "turned · year",
+        "mark · month",
+        "mark · year",
+        "quiet · day",
+        "quiet · month",
+        "quiet · year"
+      ],
       "written": 27,
       "status": "live",
       "source": {
@@ -12469,6 +12510,12 @@
       "alternates": 1,
       "units": 4,
       "units_reason": "Units 4, not 8: four of the eight Codex entries are named here. Three can show on a day, two on a month.",
+      "cells_with_no_line": [
+        "What is BaZi?",
+        "Day Master",
+        "The Council",
+        "Yin / Yang Polarity"
+      ],
       "written": 4,
       "status": "live",
       "source": {
@@ -13154,6 +13201,9 @@
       "alternates": 1,
       "units": 13,
       "units_reason": "Units 13, not 14: the year that feeds an energy already too strong (feeds_heavy) has no classical name and prints no mark. Seven of the names are also names of the nine pairings (TG_PATTERN.name_zh), which is why the census matched that key.",
+      "cells_with_no_line": [
+        "feeds_heavy"
+      ],
       "written": 13,
       "status": "live",
       "source": {
@@ -13190,6 +13240,12 @@
       "alternates": 1,
       "units": 8,
       "units_reason": "8 of 12: frame holds 半合 and 三合, punish holds 刑 and 伏吟, and the other four kinds hold one name.",
+      "cells_with_no_line": [
+        "clash · part 2",
+        "harm · part 2",
+        "bind · part 2",
+        "repeat · part 2"
+      ],
       "written": 8,
       "status": "live",
       "source": {

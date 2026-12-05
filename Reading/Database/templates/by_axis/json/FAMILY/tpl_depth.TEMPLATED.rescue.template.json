@@ -1,0 +1,84 @@
+{
+  "$template": "tpl_depth · TEMPLATED · rescue",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_depth · TEMPLATED · rescue, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:96d8977ea3b0eeb7c63c9ca0de12042fe9dc7156be64cbd62990ca52880088b0",
+  "seal_parts": "4b5db17fdc78feeda6c848b0baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc5f2527f4f70f8de74adc7ed6e8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a98218f9d4ce18aad5d64a440fd66b68fdadfc82f6e9c07a3c203d6991490f40f180d05e42bdb042393b7067f9d43ee0c7aa223d4841af1fe4dc6212ec5c5a2a8055e0786b235bc48518ba0d831b7b47ba5ee3b1ef3d1db7f79a9aebbf71b1ed7937beb6f70c7b21a2017da474185c0a587c5ea99829eff833d9ea96a9b2f2b6c3bf006f4a18f3ef02bd248ecd7f9a32244ee793e1b1b8e9f16828",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_depth · TEMPLATED · rescue",
+    "name": "What protects the structure",
+    "type": "text.template",
+    "status": "live"
+  },
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/FAMILY/"
+  },
+  "forms": {
+    "count": 3,
+    "axis": "TENSE",
+    "names": [
+      "coming",
+      "now",
+      "lived"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 15,
+    "units": 12,
+    "written": 12,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: Units 12, not 15: four functions can protect a structure (officer, output, seal, wealth) and Body never does. Three forms: a decade ahead brings it, the decades that brought it are lived, no decade brings it. Written for 4 of 5 members. Left out: Body. Four functions can protect a structure (officer, output, seal, wealth)."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.units[\"TEMPLATED tpl_depth · rescue.officer\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"TEMPLATED tpl_depth · rescue.officer\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 15,
+    "pointer": 12,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 3
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"body · no line","member":"body","state":"unreachable","cells":3,"why":"Not written for this member. Left out: Body. Four functions can protect a structure (officer, output, seal, wealth)."},
+    {"slot":"TEMPLATED tpl_depth · rescue.seal","member":"mind","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.seal\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.seal.lived","member":"mind","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.seal.lived\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.seal.none","member":"mind","form":"none","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.seal.none\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.output","member":"expression","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.output\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.output.lived","member":"expression","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.output.lived\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.output.none","member":"expression","form":"none","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.output.none\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.wealth","member":"action","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.wealth\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.wealth.lived","member":"action","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.wealth.lived\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.wealth.none","member":"action","form":"none","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.wealth.none\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.officer","member":"order","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.officer\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.officer.lived","member":"order","form":"lived","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.officer.lived\"]"}},
+    {"slot":"TEMPLATED tpl_depth · rescue.officer.none","member":"order","form":"none","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"TEMPLATED tpl_depth · rescue.officer.none\"]"}}
+  ]
+}

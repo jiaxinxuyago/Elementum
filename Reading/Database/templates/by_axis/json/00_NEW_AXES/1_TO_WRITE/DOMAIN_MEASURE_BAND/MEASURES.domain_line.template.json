@@ -1,0 +1,75 @@
+{
+  "$template": "MEASURES.domain_line",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable MEASURES.domain_line: nothing is written yet, and all 9 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:7b7ec7f37d32182c618baed3cda4c5b0ea2203e5d1415ae6970aaaba7655d190",
+  "seal_parts": "072e1a84dc78feedf2c18a2abaca5990494b8e2aeef802ee4fc714bf82c0726e9904f8cc342d3cca06481fcb23042d06380c3b97509fe9a0c83f25d804c712ab514396b60cf7db11a06f81d374d511c332b6fa9d7a3c203d6991490f3b0e5616f7e669bfa5073a4e6ae27147e0c7aa2276d7497a992da93212ec5c5a199239d2d941257e19cc2e1e9eafc1aca6a1400bb7f79a9a40e1e9c428993eb0b6f70c7bb4f60627a49529a4fb6fadd86df60535ef902b64628c237fb5ab6f4b195bd741e549b892",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (9 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "MEASURES.domain_line",
+    "name": "Domain measure line (a line for each band)",
+    "type": "text.reading",
+    "status": "planned"
+  },
+  "axis": {
+    "id": "DOMAIN_MEASURE_BAND",
+    "display": "DOMAIN_MEASURE·BAND",
+    "name": "Domain measure by band",
+    "count": 9,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/1_TO_WRITE/DOMAIN_MEASURE_BAND/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 9,
+    "units": 9,
+    "written": 0,
+    "to_write": 9,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Not in the station yet (to be written).",
+    "source": {
+      "kind": "station",
+      "path": "(not in the station)",
+      "key": "to be written"
+    }
+  },
+  "slot_states": {
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 9,
+    "pointer": 0,
+    "computed": 0,
+    "to_write": 9,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"weight=Weight_low","member":"weight=Weight_low","state":"empty","value":""},
+    {"slot":"weight=Weight_mid","member":"weight=Weight_mid","state":"empty","value":""},
+    {"slot":"weight=Weight_high","member":"weight=Weight_high","state":"empty","value":""},
+    {"slot":"year=This year_low","member":"year=This year_low","state":"empty","value":""},
+    {"slot":"year=This year_mid","member":"year=This year_mid","state":"empty","value":""},
+    {"slot":"year=This year_high","member":"year=This year_high","state":"empty","value":""},
+    {"slot":"effort=How it comes_low","member":"effort=How it comes_low","state":"empty","value":""},
+    {"slot":"effort=How it comes_mid","member":"effort=How it comes_mid","state":"empty","value":""},
+    {"slot":"effort=How it comes_high","member":"effort=How it comes_high","state":"empty","value":""}
+  ]
+}

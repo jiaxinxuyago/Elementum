@@ -1,0 +1,86 @@
+{
+  "$template": "tpl_year · lived.title.star",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_year · lived.title.star, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:c25d92e9899f22940d0d667117041cbb156320693831fae3a92b4d7ec48167c8",
+  "seal_parts": "12ba4319dc78feedf2a6ddb2baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc7f01fdfebf2438660957973fe8248ad1adaab5b7267e510b49c813e66d25a022c0abfcada06f81d374d511c332b6fa9d7a3c203d6991490fa3d13a376dcc872824b039d867f9d43e83a68af41b1f2dbce4074bc712ec5c5ae83bf87a4af4ff42c48518ba0d831b7bd0dcc1ee740105ecb7f79a9aebbf71b12f6465e5b6f70c7baad044d113a0a0666f7dcde45690461ee51f9eed49e41141ada8630b159124d00ef686290f6d8c3613b5cfb5504c60111730259777671271c1eef287123a330d6d569556420b29e0d6244f77",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_year · lived.title.star",
+    "name": "Title of a star section, lived form",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "STAR",
+    "display": "STAR",
+    "name": "The nineteen stars",
+    "count": 19,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/STAR/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 19,
+    "units": 8,
+    "written": 8,
+    "to_write": 0,
+    "written_and_out_of_reach": 1,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04. Why units are not the plain product: A sparse override: 9 titles have a lived form of their own, 魁罡 among them, which never arrives. Written for 8 of 19 members. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress. 1 of the lines pointed at are written and no reader reaches them. The map counts them and does not name them."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json, key candidates.units[\"lived.title.star.hongluan\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_year.json",
+      "key": "candidates.units[\"lived.title.star.hongluan\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words.",
+    "unreachable": "No line is due here: the cell cannot occur, or no reader reaches it. \"cells\" says how many cells one row stands for."
+  },
+  "slot_count": {
+    "slots": 19,
+    "pointer": 9,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 10
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"tianyi · no line","member":"tianyi","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"lived.title.star.wenchang","member":"wenchang","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.wenchang\"]"}},
+    {"slot":"lived.title.star.tiande","member":"tiande","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.tiande\"]"}},
+    {"slot":"lived.title.star.yuede","member":"yuede","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.yuede\"]"}},
+    {"slot":"lu · no line","member":"lu","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"lived.title.star.jinyu","member":"jinyu","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.jinyu\"]"}},
+    {"slot":"lived.title.star.jiangxing","member":"jiangxing","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.jiangxing\"]"}},
+    {"slot":"lived.title.star.hongluan","member":"hongluan","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.hongluan\"]"}},
+    {"slot":"tianxi · no line","member":"tianxi","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"huagai · no line","member":"huagai","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"yima · no line","member":"yima","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"taohua · no line","member":"taohua","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"yangren · no line","member":"yangren","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"jiesha · no line","member":"jiesha","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"lived.title.star.wangshen","member":"wangshen","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.wangshen\"]"}},
+    {"slot":"guchen · no line","member":"guchen","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"guasu · no line","member":"guasu","state":"unreachable","cells":1,"why":"Not written for this member. A sparse override: 8 titles that can show have a lived form of their own. The others share the title of the year in progress."},
+    {"slot":"lived.title.star.kuigang","member":"kuigang","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.kuigang\"]"}},
+    {"slot":"lived.title.star.kongwang","member":"kongwang","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json","key":"candidates.units[\"lived.title.star.kongwang\"]"}}
+  ]
+}

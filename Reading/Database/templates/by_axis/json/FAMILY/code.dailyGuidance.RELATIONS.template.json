@@ -1,0 +1,115 @@
+{
+  "$template": "code.dailyGuidance.RELATIONS",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.dailyGuidance.RELATIONS, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:95cc6cce69a9cf07083cc386081ed2c7ccc342fae80ce37f8a847b84900525f9",
+  "seal_parts": "23259ffcdc78feedfa41c732baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc0673bad3cd99860523042d06e8248ad1d2c354c76398c9e5d0e3e3a5226d3f4ef2a9821847c6aeea9e8961ced5a3cbd74232d87d91a13ed0998c8e7dc24f3715ab1d0bb5c10c3923eb6900607a3c203d6991490f2af3b9b4bb4cca3f5482dc7f67f9d43ee0c7aa2276d7497ada019e57885b670c847552e1dc366ebac48518bab260cc2a5885d5a2b7f79a9aebbf71b128993eb0b6f70c7b4d6a84c350d31dd7df69e0a4f0a380ea2b8c12b37fbcd0fc22b6f09f9a00c21cab764b2f0a459e4a9c8bc6b8df2ef9856136c4f25925d78478708ed831d6cbee112e70cd1cb832e150919c0bb7a4665de7bf07382a636df5988b2c2c10f7024f7bffd05dfad363bf6ad7a2896f3af2c7dbee0928ec06d45e7994254e94ee5aaf35f0a65b166cfc67385a00fdcaf93c2d96d6d5e70bc489c9064bfa22dd182e3d",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.dailyGuidance.RELATIONS",
+    "name": "Daily guidance lines sent to the Mentor",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "FAMILY",
+    "display": "FAMILY",
+    "name": "Function (the five families of the ten gods)",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/FAMILY/"
+  },
+  "forms": {
+    "count": 8,
+    "axis": "PART",
+    "names": [
+      "part 1",
+      "part 2",
+      "part 3",
+      "part 4",
+      "part 5",
+      "part 6",
+      "part 7",
+      "part 8"
+    ]
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 40,
+    "units": 40,
+    "written": 40,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/content/dailyGuidance.js, RELATIONS.",
+    "source": {
+      "kind": "code",
+      "path": "content/dailyGuidance.js",
+      "key": "RELATIONS"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 40,
+    "pointer": 40,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"body · part 1","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"body · part 2","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"body · part 3","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"body · part 4","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"body · part 5","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"body · part 6","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"body · part 7","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"body · part 8","member":"body","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"body"}},
+    {"slot":"mind · part 1","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"mind · part 2","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"mind · part 3","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"mind · part 4","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"mind · part 5","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"mind · part 6","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"mind · part 7","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"mind · part 8","member":"mind","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"mind"}},
+    {"slot":"expression · part 1","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"expression · part 2","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"expression · part 3","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"expression · part 4","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"expression · part 5","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"expression · part 6","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"expression · part 7","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"expression · part 8","member":"expression","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"expression"}},
+    {"slot":"action · part 1","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"action · part 2","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"action · part 3","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"action · part 4","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"action · part 5","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"action · part 6","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"action · part 7","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"action · part 8","member":"action","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"action"}},
+    {"slot":"order · part 1","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}},
+    {"slot":"order · part 2","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}},
+    {"slot":"order · part 3","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}},
+    {"slot":"order · part 4","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}},
+    {"slot":"order · part 5","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}},
+    {"slot":"order · part 6","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}},
+    {"slot":"order · part 7","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}},
+    {"slot":"order · part 8","member":"order","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/content/dailyGuidance.js","key":"RELATIONS","entry":"order"}}
+  ]
+}

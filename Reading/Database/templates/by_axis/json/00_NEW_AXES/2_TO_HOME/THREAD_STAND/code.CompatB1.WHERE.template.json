@@ -1,0 +1,71 @@
+{
+  "$template": "code.CompatB1.WHERE",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable code.CompatB1.WHERE, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:8fef4e1eee10b5a426f92b444322c31f75c5c6b9679afeed59b38bc70d96fcc2",
+  "seal_parts": "1fdb0701dc78feed205a2043baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc23e90538d208a2f10957973fe8248ad18da9481c18962516d08a8b50226d3f4e484a8f1ca06f81d374d511c332b6fa9d7a3c203d6991490f6f3f7fe9b3d5ca7c8cb0365667f9d43ee0c7aa2276d7497a93fa0919885b670c394e0ceec995bc14c48518ba39de8287d5e165b0b7f79a9aebbf71b128993eb0b6f70c7bd6445c2e1d70c21a06ccc17b2ca86096d1f3e627",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "code.CompatB1.WHERE",
+    "name": "The word of a thread stand (You, clearly to Them, clearly)",
+    "type": "text.vocab",
+    "status": "live"
+  },
+  "axis": {
+    "id": "THREAD_STAND",
+    "display": "THREAD_STAND",
+    "name": "The five stands on a thread",
+    "count": 5,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/THREAD_STAND/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 5,
+    "units": 5,
+    "written": 5,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "Code: Elementum_App/src/components/dashboard/tabs/CompatB1.jsx, WHERE.",
+    "source": {
+      "kind": "code",
+      "path": "components/dashboard/tabs/CompatB1.jsx",
+      "key": "WHERE"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 5,
+    "pointer": 5,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"You, clearly","member":"You, clearly","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"You, clearly"}},
+    {"slot":"You, a little","member":"You, a little","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"You, a little"}},
+    {"slot":"Even","member":"Even","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"Even"}},
+    {"slot":"Them, a little","member":"Them, a little","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"Them, a little"}},
+    {"slot":"Them, clearly","member":"Them, clearly","state":"pointer","at":{"kind":"code","file":"Elementum_App/src/components/dashboard/tabs/CompatB1.jsx","key":"WHERE","entry":"Them, clearly"}}
+  ]
+}

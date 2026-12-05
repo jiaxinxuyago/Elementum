@@ -16,6 +16,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Basis | 十神: what a stem is to the Day Master, by the relation of the two elements and by polarity. 比肩, 劫财, 食神, 伤官, 偏财, 正财, 七杀, 正官, 偏印, 正印. |
 | Proof of the count | src/engine/almanac/index.js · GOD_ID:36. also content/k2.js GOD_FN (10 keys), content/tgNames.js TG_PERSONA (10). calculator.js getTenGod returns one of the 10 |
 | Station folder | `by_axis/json/GOD/` |
+| Folder of its templates | `by_axis/json/GOD/` |
 | Status | live |
 | Flags | none |
 | Part of | `ELEMENT_GOD`, `GOD_POSITION`, `ELEMENT_GOD_DIRECTION`, `GOD_DOMAIN`, `GOD_SHOWN`, `GOD_SEEN_KIND` |
@@ -40,7 +41,7 @@ No table of the old map (REA_03 as it stood before the Beta 1 design, kept in th
 - [`tpl_depth · GOD · missing`](../../../by_variable/md/tpl_depth.GOD.missing.md) (text.reading, live): Missing god line
 - [`code.depthResolve.GLOSS`](../../../by_variable/md/code.depthResolve.GLOSS.md) (text.vocab, dormant): Short gloss of a god, printed inside reading lines
 
-## Obsolete here (36)
+## Obsolete here (38)
 
 Retired keys and fields of this class. Nothing is deleted: the content stays where the row says. The full list is `Reading/Database/datamap/obsolete.json`.
 
@@ -80,12 +81,14 @@ Retired keys and fields of this class. Nothing is deleted: the content stays whe
 | `ore.GOD.retired_2026-11-29_fw3` | variable | retired_ore | 1 | GOD/*.json · __ore.retired_2026-11-29_fw3 | owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" |   |
 | `ore.GOD.retired_2026-11-29_humanized.in_candidates` | variable | retired_ore | 1 | GOD/*.json · __ore.retired_2026-11-29_humanized | owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now" | the live field GOD.decade_lines |
 | `ore.GOD.retired_2026-09-20_batch3.in_candidates` | variable | retired_ore | 3 | GOD/*.json · __ore.retired_2026-09-20_batch3 | Retired content, kept in the station. | the live field GOD.domains |
+| `ore.GOD.retired_2026-12-04_beta1_rescore.in_candidates` | variable | retired_ore | 2 | GOD/*.json · __ore.retired_2026-12-04_beta1_rescore | Domains corrective batch of 2026-12-04 (re-score rules 1 to 10): 359 rows were written again in the station, 2 of them in GOD. The set holds each line as it read before the batch (commit 1832055). | the live field GOD.decade_lines |
+| `ore.GOD.retired_2026-12-04_beta1_final.in_candidates` | variable | retired_ore | 102 | GOD/*.json · __ore.retired_2026-12-04_beta1_final | Domains final pass of 2026-12-04 (the Hour era and the decade "You" gate rules): 429 rows were written again in the station, 102 of them in GOD. The set holds each line as it read before the pass (commit c961787). | the live field GOD.decade_lines |
 | `image.persona_painting` | image | image_unused | 0 | Elementum_App/public/concept-arts/personas/{god}.png | static: PERSONA_ART is drawn where EJ_LIVE and not DP2 (JourneyStage.jsx:1478). 0 of 10 files exist. ASR-2 A: the persona seal slot is hidden. |   |
 | `GOD.keyword` | variable | written_no_page | 10 | GOD/*.json · candidates.keyword | Written, and no page of the new design draws it (rulings 1 and 11). Its only reader is the block WHO RUNS IT of the older domains section of an energy (components/journey/JourneyStage.jsx:1573 to 1576, the journey screen elsec with the part dom), which is the obsolete page legacy.energy.domains: no door of the new design opens it. The base had it as read with no reader named. |   |
 
 ## Classes held inside this folder (1)
 
-The files of this folder also hold the content of one finer class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
+The files of this folder also hold the content of one other class. Each is an axis of the map with its own count. None has a folder of its own, so its card is here.
 
 | Axis | Name | Count | State | Variables |
 |---|---|---|---|---|
@@ -106,6 +109,7 @@ The files of this folder also hold the content of one finer class. Each is an ax
 | Basis | A god's period (a decade, a month, a day) read for one part of life it rules, as a period the chart welcomes or one that weighs on it. |
 | Proof of the count | src/components/reading/domainsResolve.js · decadePole:74. Engine: main run: all 120 decade lines met (60 cells in two tenses), and all 120 day and month pairs |
 | Station folder | `by_axis/json/GOD/` |
+| Folder of its templates | `by_axis/json/GOD/` |
 | Status | live |
 | New axis tier | to_write: NEW, to write |
 | Flags | `NEW_AXIS`: No folder of its own in the station and no name in REA_01: its content is held today inside the folder GOD (ruling 55). To write: 1 of its 3 variables wait for content a ruling asks for (CBR-2 A).<br>`SPECIAL_FAMILY`: One of its parts is computed for the period (PERIOD_SIDE). |
@@ -146,6 +150,22 @@ A field that only steers a lookup. It is not content and nobody writes for it.
 |---|---|---|---|
 | `GOD.ruling_domains` | `GOD` | 10 | the three parts of life a god rules: engine/almanac/index.js RULING and k2.js GOD_RULING_DOMAINS steer every domain lookup |
 
-## Retired sets (21)
+## Retired sets (23)
 
-A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 21 sets are listed in [`_ORE_FILES.md`](_ORE_FILES.md). That list is read from the station.
+A retired row names a set of retired lines (a key under `__ore`), not the files that hold it. The files of this folder that hold each of the 23 sets are listed in [`00_ORE_FILES.md`](00_ORE_FILES.md). That list is read from the station.
+
+## Placeholder templates in this folder (9)
+
+One file for each variable whose axis has its folder here. A template holds a slot for every member, form and alternate, and no reading words: a slot points at the place its line lives today, or is empty and waits for a writer. The reading code does not read these files yet. How a template works is in `Reading/Database/README.md`.
+
+| Template | Variable | Axis | Slots | Pointed at | Worked out | To write | Unreachable |
+|---|---|---|---|---|---|---|---|
+| [`GOD.persona_name.template.json`](GOD.persona_name.template.json) | [`GOD.persona_name`](../../../by_variable/md/persona_name.md) | `GOD` | 10 | 10 | 0 | 0 | 0 |
+| [`GOD.adj_catalyst.template.json`](GOD.adj_catalyst.template.json) | [`GOD.adj_catalyst`](../../../by_variable/md/adj_catalyst.md) | `GOD` | 30 | 30 | 0 | 0 | 0 |
+| [`GOD.adj_friction.template.json`](GOD.adj_friction.template.json) | [`GOD.adj_friction`](../../../by_variable/md/adj_friction.md) | `GOD` | 30 | 30 | 0 | 0 | 0 |
+| [`GOD.decade_lines.template.json`](GOD.decade_lines.template.json) | [`GOD.decade_lines`](../../../by_variable/md/decade_lines.md) | `GOD_DOMAIN_PERIOD_SIDE` | 120 | 120 | 0 | 0 | 0 |
+| [`tpl_almanac.GOD.favours.template.json`](tpl_almanac.GOD.favours.template.json) | [`tpl_almanac · GOD · favours`](../../../by_variable/md/tpl_almanac.GOD.favours.md) | `GOD_DOMAIN_PERIOD_SIDE` | 120 | 120 | 0 | 0 | 0 |
+| [`tpl_depth.GOD.missing.template.json`](tpl_depth.GOD.missing.template.json) | [`tpl_depth · GOD · missing`](../../../by_variable/md/tpl_depth.GOD.missing.md) | `GOD` | 10 | 10 | 0 | 0 | 0 |
+| [`tpl_almanac.GOD.month_line.template.json`](tpl_almanac.GOD.month_line.template.json) | [`tpl_almanac · GOD · month_line`](../../../by_variable/md/tpl_almanac.GOD.month_line.md) | `GOD_DOMAIN_PERIOD_SIDE` | 60 | 0 | 0 | 60 | 0 |
+| [`code.depthResolve.GLOSS.template.json`](code.depthResolve.GLOSS.template.json) | [`code.depthResolve.GLOSS`](../../../by_variable/md/code.depthResolve.GLOSS.md) | `GOD` | 10 | 10 | 0 | 0 | 0 |
+| [`code.facesContent.PERSONA_READING.template.json`](code.facesContent.PERSONA_READING.template.json) | [`code.facesContent.PERSONA_READING`](../../../by_variable/md/code.facesContent.PERSONA_READING.md) | `GOD` | 50 | 50 | 0 | 0 | 0 |

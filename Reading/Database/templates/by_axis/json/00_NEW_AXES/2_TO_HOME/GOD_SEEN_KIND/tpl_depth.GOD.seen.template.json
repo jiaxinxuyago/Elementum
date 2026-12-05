@@ -1,0 +1,86 @@
+{
+  "$template": "tpl_depth · GOD · seen",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable tpl_depth · GOD · seen, with nothing to write: every line is written. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. Each slot points at the place where its line lives today. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:375d70d08f3b014854d0d97cd523097e7756b2adf94d0b1b6831f530c88d69b1",
+  "seal_parts": "1163e41bdc78feed0f156762baca5990494b8e2aeef802ee8ef7df4382c0726e9904f8cc183b878545ceeabb23042d06e8248ad174ca9eb2f721db030653ac00e2317107006f1942a06f81d374d511c332b6fa9d7a3c203d6991490fe2ba3e223d5af0b64802fdee67f9d43ee0c7aa2276d7497ab8585f5212ec5c5a2a8055e0c5e44912c48518bab48638ee8b5b8b65b7f79a9aebbf71b128993eb0b6f70c7b6bc2b4a4f50beb8c571d10e9ba4ae9f3cfc10984729371bbcf21062a7b9791d5cf901428c26b673f3cecd74263a2b94179db2e785433bc2c028172a01f8285eb6800f475eeb6dee7b7bdbd93fe04581a",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "No slot of this template is empty. To change a line that exists, edit the file its pointer names.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "tpl_depth · GOD · seen",
+    "name": "Seen and unseen line of a god",
+    "type": "text.reading",
+    "status": "live"
+  },
+  "axis": {
+    "id": "GOD_SEEN_KIND",
+    "display": "GOD·SEEN_KIND",
+    "name": "God seen plainly or carried inside",
+    "count": 20,
+    "folder": "Reading/Database/templates/by_axis/json/00_NEW_AXES/2_TO_HOME/GOD_SEEN_KIND/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 20,
+    "units": 20,
+    "written": 20,
+    "to_write": 0,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json, key candidates.units[\"GOD bijian · seen.inside\"] and its family.",
+    "source": {
+      "kind": "station",
+      "path": "TEMPLATED/tpl_depth.json",
+      "key": "candidates.units[\"GOD bijian · seen.inside\"] and its family"
+    }
+  },
+  "slot_states": {
+    "pointer": "The line is written and lives elsewhere today. \"at\" names the file and the key. This file holds no copy of the words."
+  },
+  "slot_count": {
+    "slots": 20,
+    "pointer": 20,
+    "computed": 0,
+    "to_write": 0,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"GOD bijian · seen.inside","member":"比肩_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD bijian · seen.inside\"]"}},
+    {"slot":"GOD bijian · seen.plain","member":"比肩_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD bijian · seen.plain\"]"}},
+    {"slot":"GOD jiecai · seen.inside","member":"劫财_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD jiecai · seen.inside\"]"}},
+    {"slot":"GOD jiecai · seen.plain","member":"劫财_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD jiecai · seen.plain\"]"}},
+    {"slot":"GOD shishen · seen.inside","member":"食神_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD shishen · seen.inside\"]"}},
+    {"slot":"GOD shishen · seen.plain","member":"食神_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD shishen · seen.plain\"]"}},
+    {"slot":"GOD shangguan · seen.inside","member":"伤官_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD shangguan · seen.inside\"]"}},
+    {"slot":"GOD shangguan · seen.plain","member":"伤官_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD shangguan · seen.plain\"]"}},
+    {"slot":"GOD piancai · seen.inside","member":"偏财_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD piancai · seen.inside\"]"}},
+    {"slot":"GOD piancai · seen.plain","member":"偏财_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD piancai · seen.plain\"]"}},
+    {"slot":"GOD zhengcai · seen.inside","member":"正财_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengcai · seen.inside\"]"}},
+    {"slot":"GOD zhengcai · seen.plain","member":"正财_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengcai · seen.plain\"]"}},
+    {"slot":"GOD qisha · seen.inside","member":"七杀_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD qisha · seen.inside\"]"}},
+    {"slot":"GOD qisha · seen.plain","member":"七杀_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD qisha · seen.plain\"]"}},
+    {"slot":"GOD zhengguan · seen.inside","member":"正官_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengguan · seen.inside\"]"}},
+    {"slot":"GOD zhengguan · seen.plain","member":"正官_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengguan · seen.plain\"]"}},
+    {"slot":"GOD pianyin · seen.inside","member":"偏印_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD pianyin · seen.inside\"]"}},
+    {"slot":"GOD pianyin · seen.plain","member":"偏印_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD pianyin · seen.plain\"]"}},
+    {"slot":"GOD zhengyin · seen.inside","member":"正印_inside","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengyin · seen.inside\"]"}},
+    {"slot":"GOD zhengyin · seen.plain","member":"正印_plain","state":"pointer","at":{"kind":"station","file":"Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json","key":"candidates.units[\"GOD zhengyin · seen.plain\"]"}}
+  ]
+}

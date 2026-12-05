@@ -18,7 +18,7 @@
     "source": {
       "kind": "code",
       "path": "components/journey/LadderViews.jsx",
-      "key": "line 125: {Element} is your {Function}.",
+      "key": "line 125",
       "twin": {
         "kind": "station",
         "path": "TEMPLATED/tpl_relation_row.json",

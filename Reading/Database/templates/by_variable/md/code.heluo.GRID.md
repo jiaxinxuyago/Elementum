@@ -32,7 +32,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 ## Members of HEXAGRAM × 64
 
-One row a member. The map holds the rule of this class (64 members: HEXAGRAM). The members are listed here by the run 1 to n.
+One row a member.
 
 | Member | State |
 |---|---|

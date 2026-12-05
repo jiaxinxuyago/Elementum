@@ -44,7 +44,7 @@ export function validateTemplate(file, opts = {}) {
       gate(fp + '.desc', v.desc, { budget: s.desc.max_words, capOpen: true }); const n = sentences(v.desc); if (n > s.desc.sentences_max) F(fp, `desc ${n} sentences > ${s.desc.sentences_max}`);
       gate(fp + '.phrase', v.phrase, {}); if (/^(The|A) [a-z]+$/.test(String(v.phrase))) F(fp, 'bare image phrase');
       if (s.side === 'shadow' && VIRTUE_HEAD.test(String(v.phrase).trim())) R.readFlags.push(`${fp} :: the shadow chip opens on a virtue word ("${v.phrase}"): a shadow chip is a symptom or a cost, never a virtue (gifts are not tested; not blocking, the read decides)`);
-      const all = new Set(); for (const f2 of fs.readdirSync(S + 'STEM')) if (f2.endsWith('.json') && f2 !== STEMS[stem]?.file + '.json') { const c = J('STEM/' + f2); [...(c.gifts || []), ...(c.shadows || [])].forEach((x) => all.add(String(x.phrase).toLowerCase())); } if (all.has(String(v.phrase).toLowerCase())) F(fp, `phrase "${v.phrase}" already sits in another stem's pool`);
+      const all = new Set(); for (const f2 of fs.readdirSync(S + 'STEM')) if (f2.endsWith('.json') && !f2.endsWith('.template.json') && f2 !== STEMS[stem]?.file + '.json') { const c = J('STEM/' + f2); [...(c.gifts || []), ...(c.shadows || [])].forEach((x) => all.add(String(x.phrase).toLowerCase())); } if (all.has(String(v.phrase).toLowerCase())) F(fp, `phrase "${v.phrase}" already sits in another stem's pool`);
       texts[fp] = v.desc;
     } else if (s.card === 'ELEMENT_PAIR.carry') {
       gate(fp + '.clause', v.clause, { budget: s.clause.max, min: s.clause.min }); gate(fp + '.remedy', v.remedy, { budget: s.remedy.max, min: s.remedy.min });

@@ -1,0 +1,116 @@
+{
+  "$template": "ELEMENT_GOD.edge_latent",
+  "placeholder": true,
+  "what_this_is": "A placeholder for the variable ELEMENT_GOD.edge_latent: nothing is written yet, and all 50 slots are empty and wait for a writer. It gives the variable one file in the folder of its axis, with a slot for every member, form and alternate. It holds no reading words.",
+  "made": "2026-12-04",
+  "generated_note": "GENERATED from the data variable map (Reading/Database/datamap). The one thing a person edits here is the \"value\" of a slot whose state is empty. Everything else is written again by node tools/build-data-var-map.mjs. If anything else is typed into this file, the tool leaves the whole file as it is and says where the words are, so that none are lost.",
+  "seal": "sha256:96eb3ed3c157e863e2a6a88ae48ee8a1cd90b41be85f140bd0239b426f00ed7b",
+  "seal_parts": "8f8337d2dc78feed31a16d8dbaca5990494b8e2aeef802ee19df290a82c0726e9904f8cc667123b73891360423042d06380c3b97196d9336762259edee6dc3435d28369aade3beb7a06f81d374d511c332b6fa9d7a3c203d6991490fa783971589cb83d5a5073a4e82b84e64e0c7aa2276d7497ae6d351f812ec5c5a6dd8a29ccaab1b2d19cc2e1ee728f27ca6a1400bb7f79a9a8f87b40828993eb0b6f70c7bb0970b9109a979cad5c74c48c8f77ce1704d15f507a757aa9e0ba971a347ea00e2ff13e29dc4dae7d3f200e45f5408a084cafe526a70ca722260acd16160bc43a9ed9308d7280bc5830a82ba4df4fcb268858f83913ab890f8ec9932a04856ec1d493d41f2fb368dd53869110842e29c01129ec4c1208f535090adcbf6f82047ff8dcfb6c3df512efd9e9b4b939938d191d237d7e0a9841a695ea21fbd56307e47b059919f2ca29c22fb759c29c26d1a1bbc4b029ab535c04706faba96358277a2ccf889386484fe",
+  "seal_note": "The mark of the tool. seal is a hash of everything in this file but the value of each slot. seal_parts is a short hash of each line of the header and of each slot. They let the tool see that nothing but a value was changed by hand, and name the place of a change even when the map no longer holds the variable. Never edit them.",
+  "how_to_use": {
+    "writer": "Write a line into \"value\" of a slot whose state is empty (50 here). Change nothing else. The tool keeps every value on its next run and the index counts it.",
+    "tool": "node tools/build-data-var-map.mjs makes a missing template, adds a missing slot and writes the pointers again. It never changes or removes a value, and it never writes over words typed anywhere else in the file: it leaves that file as it is and names the place. With --check it writes nothing and fails on a missing template, a missing slot, a slot the map does not hold and anything typed outside a value.",
+    "reader": "The reading code does not read this file yet. It reads each line from the place its pointer names. The owner ruled that where the code reads from changes after the release. This file is the place made ready for that day."
+  },
+  "variable": {
+    "id": "ELEMENT_GOD.edge_latent",
+    "name": "Edge lead for an energy to grow that the chart holds thin or absent",
+    "type": "text.reading",
+    "status": "planned"
+  },
+  "axis": {
+    "id": "ELEMENT_GOD",
+    "display": "ELEMENT·GOD",
+    "name": "God by the Day Master's element",
+    "count": 50,
+    "folder": "Reading/Database/templates/by_axis/json/ELEMENT_GOD/"
+  },
+  "forms": {
+    "count": 1,
+    "axis": null,
+    "names": []
+  },
+  "alternates": {
+    "count": 1,
+    "names": []
+  },
+  "numbers_of_the_map": {
+    "cells": 50,
+    "units": 50,
+    "written": 0,
+    "to_write": 50,
+    "written_and_out_of_reach": 0,
+    "note": "cells is members by forms by alternates. units is what must exist. written and to_write are the count of the map, taken on 2026-12-04."
+  },
+  "content_lives_today": {
+    "words": "The station file Reading/Database/templates/by_axis/json/ELEMENT_GOD/*.json, key candidates.edge (a new key, to be written).",
+    "source": {
+      "kind": "station",
+      "path": "ELEMENT_GOD/*.json",
+      "key": "candidates.edge (a new key, to be written)"
+    }
+  },
+  "slot_states": {
+    "empty": "Nothing is written yet. A writer puts the line in \"value\"."
+  },
+  "slot_count": {
+    "slots": 50,
+    "pointer": 0,
+    "computed": 0,
+    "to_write": 50,
+    "unreachable": 0
+  },
+  "slots_listed": "by member",
+  "slots": [
+    {"slot":"木_比肩","member":"木_比肩","state":"empty","value":""},
+    {"slot":"木_劫财","member":"木_劫财","state":"empty","value":""},
+    {"slot":"木_食神","member":"木_食神","state":"empty","value":""},
+    {"slot":"木_伤官","member":"木_伤官","state":"empty","value":""},
+    {"slot":"木_偏财","member":"木_偏财","state":"empty","value":""},
+    {"slot":"木_正财","member":"木_正财","state":"empty","value":""},
+    {"slot":"木_七杀","member":"木_七杀","state":"empty","value":""},
+    {"slot":"木_正官","member":"木_正官","state":"empty","value":""},
+    {"slot":"木_偏印","member":"木_偏印","state":"empty","value":""},
+    {"slot":"木_正印","member":"木_正印","state":"empty","value":""},
+    {"slot":"火_比肩","member":"火_比肩","state":"empty","value":""},
+    {"slot":"火_劫财","member":"火_劫财","state":"empty","value":""},
+    {"slot":"火_食神","member":"火_食神","state":"empty","value":""},
+    {"slot":"火_伤官","member":"火_伤官","state":"empty","value":""},
+    {"slot":"火_偏财","member":"火_偏财","state":"empty","value":""},
+    {"slot":"火_正财","member":"火_正财","state":"empty","value":""},
+    {"slot":"火_七杀","member":"火_七杀","state":"empty","value":""},
+    {"slot":"火_正官","member":"火_正官","state":"empty","value":""},
+    {"slot":"火_偏印","member":"火_偏印","state":"empty","value":""},
+    {"slot":"火_正印","member":"火_正印","state":"empty","value":""},
+    {"slot":"土_比肩","member":"土_比肩","state":"empty","value":""},
+    {"slot":"土_劫财","member":"土_劫财","state":"empty","value":""},
+    {"slot":"土_食神","member":"土_食神","state":"empty","value":""},
+    {"slot":"土_伤官","member":"土_伤官","state":"empty","value":""},
+    {"slot":"土_偏财","member":"土_偏财","state":"empty","value":""},
+    {"slot":"土_正财","member":"土_正财","state":"empty","value":""},
+    {"slot":"土_七杀","member":"土_七杀","state":"empty","value":""},
+    {"slot":"土_正官","member":"土_正官","state":"empty","value":""},
+    {"slot":"土_偏印","member":"土_偏印","state":"empty","value":""},
+    {"slot":"土_正印","member":"土_正印","state":"empty","value":""},
+    {"slot":"金_比肩","member":"金_比肩","state":"empty","value":""},
+    {"slot":"金_劫财","member":"金_劫财","state":"empty","value":""},
+    {"slot":"金_食神","member":"金_食神","state":"empty","value":""},
+    {"slot":"金_伤官","member":"金_伤官","state":"empty","value":""},
+    {"slot":"金_偏财","member":"金_偏财","state":"empty","value":""},
+    {"slot":"金_正财","member":"金_正财","state":"empty","value":""},
+    {"slot":"金_七杀","member":"金_七杀","state":"empty","value":""},
+    {"slot":"金_正官","member":"金_正官","state":"empty","value":""},
+    {"slot":"金_偏印","member":"金_偏印","state":"empty","value":""},
+    {"slot":"金_正印","member":"金_正印","state":"empty","value":""},
+    {"slot":"水_比肩","member":"水_比肩","state":"empty","value":""},
+    {"slot":"水_劫财","member":"水_劫财","state":"empty","value":""},
+    {"slot":"水_食神","member":"水_食神","state":"empty","value":""},
+    {"slot":"水_伤官","member":"水_伤官","state":"empty","value":""},
+    {"slot":"水_偏财","member":"水_偏财","state":"empty","value":""},
+    {"slot":"水_正财","member":"水_正财","state":"empty","value":""},
+    {"slot":"水_七杀","member":"水_七杀","state":"empty","value":""},
+    {"slot":"水_正官","member":"水_正官","state":"empty","value":""},
+    {"slot":"水_偏印","member":"水_偏印","state":"empty","value":""},
+    {"slot":"水_正印","member":"水_正印","state":"empty","value":""}
+  ]
+}
