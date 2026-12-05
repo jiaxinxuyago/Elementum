@@ -24,7 +24,8 @@ if (!subject || !text) { console.error('usage: node tools/send-report.mjs --subj
 const key = process.env.ELEMENTUM_REPORT_KEY;
 if (!key) { console.error('ELEMENTUM_REPORT_KEY not set — cannot send'); process.exit(2); }
 
-const res = await fetch('https://elementum-push.jiaxinxuyago.workers.dev/report', {
+const siteConfig = JSON.parse(fs.readFileSync(new URL('../site.config.json', import.meta.url), 'utf8'));
+const res = await fetch(`${siteConfig.pushWorkerUrl}/report`, {
   method: 'POST',
   headers: { 'x-report-key': key, 'Content-Type': 'application/json' },
   body: JSON.stringify({ subject, text }),

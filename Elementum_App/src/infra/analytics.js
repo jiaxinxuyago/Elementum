@@ -11,9 +11,10 @@
 // the dev site, and on localhost.
 // ─────────────────────────────────────────────────────────────────────────────
 import { IS_DEV_TOOLS } from '../devtools.js';
+import siteConfig from '../../site.config.json';
 
-// The Worker's address (deployed 2026-10-23, INF_02 §1.9).
-const ANALYTICS_URL = 'https://elementum-analytics.jiaxinxuyago.workers.dev';
+// The Worker's address (deployed 2026-10-23, INF_02 §1.9), from site.config.json (CR-1 f).
+const ANALYTICS_URL = siteConfig.analyticsWorkerUrl;
 
 const DEVICE_KEY = 'elementum_aid';
 const SESSION_KEY = 'elementum_sid';

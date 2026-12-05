@@ -8,6 +8,8 @@
 // require a visible notification for every push received.
 // ─────────────────────────────────────────────────────────────────────────────
 
+// A copy of site.config.json pushWorkerUrl: a service worker in public/ is not
+// bundled and cannot import the config. Change both together (CR-1 f).
 const PUSH_MESSAGE_URL = 'https://elementum-push.jiaxinxuyago.workers.dev/message';
 
 self.addEventListener('push', (event) => {
