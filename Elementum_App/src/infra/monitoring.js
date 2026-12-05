@@ -23,7 +23,7 @@ function scrub(event) {
 
 export function initMonitoring() {
   if (!SENTRY_DSN || IS_DEV_TOOLS || typeof window === 'undefined' || /^(localhost|127\.)/.test(window.location.hostname)) return;
-  import('@sentry/browser').then((S) => {
+  import('./sentry.js').then((S) => {
     S.init({
       dsn: SENTRY_DSN,
       sendDefaultPii: false,

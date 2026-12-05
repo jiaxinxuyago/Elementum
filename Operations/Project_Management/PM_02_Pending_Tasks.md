@@ -285,7 +285,7 @@ Record: `Memory/handoffs/2026-12-04-qa-and-code-review/REVIEW.md` (the criteria,
 | h | 228 exports with no importer outside their own file. Delete, or drop the `export` word | A-M11 |
 | i | ✅ DONE 2026-12-04: `export-screens-html.mjs` and `tools/batchGenerate.js` removed. `capture-replicas.mjs` no longer captures the ten retired routes | A-M8 |
 | j | ✅ DONE 2026-12-04: the 36 images deleted from `public/` (6.1 MB). The source copies in `Design/Assets/` stay | P-8 |
-| k | Sentry is imported whole (419 KB, 175 KB of it never started). Import only what is used | P-3 |
+| k | ✅ DONE 2026-12-05: `infra/sentry.js` re-exports only `init` and `captureException`. The chunk went from 419 KB to 89 KB, a test error still reaches the ingest address. Was: Sentry is imported whole (419 KB, 175 KB of it never started). Import only what is used | P-3 |
 | l | Design tokens: three seal reds and three inks close to the token values, 148 off-scale corner radii. A visible change of a few units, so it goes through the design director | P-7 |
 | m | Smaller items: the two fixed back targets (Codex, chart resonance), the push time that ignores minutes and summer time, the layout-property transitions, the `ALMANAC_PUSH` variable missing from the push worker's config, the billing portal link that carries the same id as the Founding link (check it in Stripe before the button is wired) | C-L1, C-L2, P-15, S-13, S-14 |
 | n | Three cosmetic items on the unreleased design at 360 wide (the friends caption, the year card label), and the profile notice "Location not confirmed" beside a confirmed city. For the design pass session | QA |
