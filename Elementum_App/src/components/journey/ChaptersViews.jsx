@@ -204,7 +204,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
 // where it lands (the board, then each part of life), working with it, each decade, each year. A chapter that
 // runs on keeps its name over the pages that follow. Nothing is reworded.
 // UX-R1b A: the line that explained the gates and decades is not shown here. The reading closes on the door to
-// the Codex (`codex`, handed over by DepthViews).
+// the Codex (`codex`, handed over by DepthViews). F14 (owner Q16, 2026-12-04): the pill here reads "Grow". The older page above (EnergyChaptersPage, drawn where the design pass is off) keeps "Seek".
 const CHAP_ART = (c) => (String(c.name).match(/Early|Rising|Home|Late/) || [''])[0];
 // LCV2 (owner 2026-12-03, dev only): "the user won't be able to understand these represent age". Every bare number that
 // stands for an age gets its word: the chapter's span here, the decades' age line on the opening page.
@@ -250,7 +250,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
         if (seeker && c.manual) out.push({ key: k('manual'), group: g, c, node: (
           <>
             <Sec>Working with it</Sec><U u={c.manual} />
-            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} ink={false} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
+            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Grow</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} ink={false} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
           </>
         ) });
       }

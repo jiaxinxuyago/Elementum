@@ -27,7 +27,7 @@ import {
   paperHair, cardstockBg, withAlpha,
 } from '../../../styles/tokens';
 
-import { IS_DEV_TOOLS } from '../../../devtools.js';
+import { IS_DEV_TOOLS } from '../../../devtools.js'; import { DP2 } from '../../../designPass.js';
 const IS_DEV = IS_DEV_TOOLS;
 
 export default function ProfileScreen() {
@@ -50,7 +50,7 @@ export default function ProfileScreen() {
   // ── Resolved display values ────────────────────────────────────
   const locName = birthData?.location && typeof birthData.location === 'object'
     ? birthData.location.name
-    : birthData?.location || 'Beijing';
+    : birthData?.location || (DP2 ? 'Not set' : 'Beijing');   // F2 (owner Q2, 2026-12-04): with no place picked the design pass says so. elementum.life keeps "Beijing"
   const locationNotConfirmed = !(birthData?.location
     && typeof birthData.location === 'object'
     && typeof birthData.location.longitude === 'number');

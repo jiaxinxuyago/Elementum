@@ -14,7 +14,7 @@
 
 import { resolveElementFaces, yearEnergy, energyContext, elementScore, flowLevel, BRANCH_ELEM } from '../../engine/index.js';
 import { periodOf, isoDay } from '../../engine/almanac/index.js';
-import { ENG1 } from '../../designPass.js';
+import { ENG1, DP2 } from '../../designPass.js';
 import { STEM_CARD_DATA, TG_PERSONA, getDailyGuidance, composeSelfReport } from '../../content/index.js';
 import { PERSONA_READING, DM_READING } from '../../content/reading/index.js';
 
@@ -132,12 +132,12 @@ export function buildConsultantPayload(chart, selfReport) {
       };
       return { previous: slim(lps[i - 1]), current: slim(lps[i]), next: slim(lps[i + 1]) };
     })(),
-    selfReport: selfReport ? {
+    ...(DP2 ? {} : { selfReport: selfReport ? {   // F9 (owner Q11, 2026-12-04): the design pass leaves the Self-Report out, with the composed report below. elementum.life sends both as before, in the same order
       lifeChapter: selfReport.chapter || null,
       liveDomains: selfReport.domains || [],
       inTheirWords: selfReport.context || null,
       updated: selfReport.at || null,
-    } : null,
+    } : null }),
 
     // ── The authored voice (owner directive 2026-07: the consultant digests the
     // LATEST reading content and speaks in its fashion). Composed at message time
@@ -156,14 +156,14 @@ export function buildConsultantPayload(chart, selfReport) {
         }
         return out;
       })(),
-      // The composed Self-Report — the app's own current-voice reading of them.
-      composedReport: (() => {
+      // The composed Self-Report — the app's own current-voice reading of them. Not built on the design pass (F9).
+      ...(DP2 ? {} : { composedReport: (() => {
         try {
           const rep = composeSelfReport(chart, selfReport);
           const sections = rep?.sections || (Array.isArray(rep) ? rep : null);
           return sections ? sections.map((s) => ({ title: s.title, quote: s.quote || undefined, body: s.body })) : null;
         } catch { return null; }
-      })(),
+      })() }),
     },
   };
 

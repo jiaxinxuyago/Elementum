@@ -20,7 +20,7 @@ import { buildConsultantPayload } from './consultantPayload.js';
 import siteConfig from '../../../site.config.json';
 import { Icon } from '../shared/icons';
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
-import { GUIDE } from '../guidance/guideName.js';
+import { GUIDE } from '../guidance/guideName.js'; import { DP2 } from '../../designPass.js';
 import { ink, inkSoft, inkLight, bronzeDark, silk, cream, paperHair, quietBg } from '../../styles/tokens';
 
 const LLM_URL = siteConfig.llmWorkerUrl;
@@ -85,13 +85,13 @@ export default function AIConsultantScreen({ onBack }) {
   const { user } = useAuth();
   // Derived-once values (recompute only if the chart / entitlement changes) —
   // useMemo, not refs, so they're never read during render via `.current`.
-  const selfReport = useMemo(() => (hasSelfReport ? readSelfReport() : null), [hasSelfReport]);
+  const selfReport = useMemo(() => (hasSelfReport && !DP2 ? readSelfReport() : null), [hasSelfReport]);   // F9 (owner Q11, 2026-12-04): the design pass does not read the Self-Report, so nothing of it reaches the Mentor and no line names it
   const srActive = hasSelfReport && !!selfReport;
   // The chart context sent with every request (stable string ⇒ prompt-cache hits).
   const contextPayload = useMemo(() => buildConsultantPayload(chart, selfReport), [chart, selfReport]);
   const [consented, setConsented] = useState(readConsent);
   const [busy, setBusy] = useState(false);
-  const opening = srActive
+  const opening = DP2 ? "I've read your chart. I know what the chart says. Tell me what's actually on your mind." : srActive   // F8 (owner Q10): the Energy Manual has no door on the design pass, so the greeting names the chart alone there
     ? "I've read your chart, your Manual, and your Self-Report. I know where you actually are right now, not just what the chart says. Tell me what's on your mind."
     // GD10 (owner 2026-12-02): Self-Report left the Guidance hub on the dev build, so the greeting no longer points to it there
     : `I've read your chart and your Manual. I know what the chart says. Tell me what's actually on your mind.${GUIDE.selfReportHint}`;
@@ -254,7 +254,7 @@ export default function AIConsultantScreen({ onBack }) {
         </button>
         {contextOpen && (
           <div className="mo-in" style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkSoft, marginTop: 4, lineHeight: 1.5 }}>
-            {['✓ Full chart', '✓ Energy Manual', srActive ? '✓ Self-Report' : GUIDE.selfReportOff].filter(Boolean).join(' · ')}
+            {(DP2 ? ['✓ Full chart'] : ['✓ Full chart', '✓ Energy Manual', srActive ? '✓ Self-Report' : GUIDE.selfReportOff]).filter(Boolean).join(' · ')}
           </div>
         )}
       </div>
@@ -270,8 +270,8 @@ export default function AIConsultantScreen({ onBack }) {
       {!consented ? (
         <div style={{ flexShrink: 0, padding: '14px 20px 18px', borderTop: `1px solid ${paperHair}`, background: cream }}>
           <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, lineHeight: 1.55, color: inkSoft, margin: '0 0 10px' }}>
-            {GUIDE.subject} reads your chart. When you send a message, <strong>your chart and
-            life context are sent to our AI provider (Anthropic)</strong> to compose the reply.
+            {/* F17 (owner 2026-12-05): the dev link sends no Self-Report (F9), so its notice names the messages. One string, so elementum.life draws as before */}
+            {GUIDE.subject} reads your chart. When you send a message, <strong>{`your chart and ${DP2 ? 'your messages' : 'life context'} are sent to our AI provider (Anthropic)`}</strong> to compose the reply.
             They are not used for training, and your conversation is never stored on our
             servers. Details in <a href="/legal#privacy" target="_blank" rel="noopener" style={{ color: bronzeDark }}>the privacy policy</a>.
           </p>

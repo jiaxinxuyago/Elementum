@@ -28,7 +28,7 @@
       "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
       "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
     },
-    "notes": "Slots: the branch character and animal of a runner hour. The mark (~) by the outcome.",
+    "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome.",
     "pages": [
       "profile.hour.result"
     ],

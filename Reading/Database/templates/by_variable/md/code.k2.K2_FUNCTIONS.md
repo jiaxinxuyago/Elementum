@@ -76,6 +76,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `almanac.month.sits.work.energy`: Energy rows: function and what the reader does with it - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from advisor, NOT_IN_STATION). When: slot: the function the element is to the Day Master
 - `almanac.year`: Energy tile: function line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION)
 - `almanac.year`: Energy tile: three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: the third word: the function of the year stem
+- `almanac.year.unwritten`: Function line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION)
 - `almanac.year.energy.open`: Function line - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION)
 - `almanac.year.energy.open`: Three keywords - code.k2.K2_FUNCTIONS - FAMILY × 5 (text.vocab, from free, NOT_IN_STATION). When: the third word: the function of the year stem
 

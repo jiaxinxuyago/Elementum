@@ -21,7 +21,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Status | live |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["seasons.丁未.action.even"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `SPECIAL_FAMILY`: FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout. |
+| Flags | `SPECIAL_FAMILY`: FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten). |
 | Notes | Written for 丙午 and 丁未: 13 lines a sign the engine can reach, and 2 a sign that are written and never met. |
 
 ## Fields that draw it

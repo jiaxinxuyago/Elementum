@@ -4720,7 +4720,7 @@
           "components/journey/EnergyJourney.jsx:252",
           "components/journey/FunctionReading.jsx:37",
           "components/journey/MergedViews.jsx:382",
-          "components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216"
+          "components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345"
         ]
       },
       "aliases": [
@@ -4733,6 +4733,7 @@
         "reading.energy.fn.open",
         "reading.sheet",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.energy.open"
       ],
       "flags": [
@@ -5222,7 +5223,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Written for 丙午 and 丁未: 42 lines the engine can reach and 8 it cannot (a repeat never leads a year). The reach differs by sign: 13 to 21 of the 25, and 21 for each of these two. Key shapes: JIAZI×2.EVENT_KIND×6.GATE×4 48, JIAZI×2.LITERAL 2. To write: 21 of 25. The reach of one sign: 21 of the 25 landings for 丙午 and for 丁未. A repeat never leads a year. The reach differs by sign, 13 to 21.",
       "read": "yes",
@@ -5267,7 +5268,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Written for 丙午 and 丁未.",
       "read": "yes",
@@ -5345,7 +5346,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Written for 丙午 and 丁未: 17 lines a sign the engine can reach, and 2 a sign that are written and never met (mind.even, order.even).",
       "read": "yes",
@@ -5541,7 +5542,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "LANDING: Computed from a period against the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "The lived form of tpl_year · animal. Written for 乙巳: 13 lines the engine can reach and 12 it cannot (in a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads). Key shapes: JIAZI.EVENT_KIND×6.GATE×4 24, JIAZI.LITERAL 1. 13 of 25 is not a gap: the other 12 cannot be reached in a Snake year. To write: 13 of 25. The reach of one sign: 13 of the 25 landings for 乙巳. In a Snake year a bind and a harm are always outranked by a punish, and a repeat never leads.",
       "read": "yes",
@@ -5584,7 +5585,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "The lived form of tpl_year · closing. Written for 乙巳.",
       "read": "yes",
@@ -5663,7 +5664,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "The lived form of tpl_year · feel. Written for 乙巳.",
       "read": "yes",
@@ -5779,7 +5780,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "The lived form of tpl_year · makeup. Written for 乙巳.",
       "read": "yes",
@@ -5825,7 +5826,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "The lived form of tpl_year · mantra. Written for 乙巳.",
       "read": "yes",
@@ -5940,7 +5941,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "The lived form of tpl_year · seasons. Written for 乙巳.",
       "read": "yes",
@@ -6456,7 +6457,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Written for 丙午 and 丁未, as tpl_year · feel.",
       "read": "yes",
@@ -6504,7 +6505,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "FAMILY_ENERGY_STATE: No folder in the station and no name in REA_01. To write: 2 of its 12 variables wait for content a ruling asks for (UX7 A). Written again for each year sign (JIAZI): No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_ENERGY_STATE: Keyed by a computed state of a period (ENERGY_STATE). Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Written for 丙午 and 丁未, as tpl_year · feel.",
       "read": "yes",
@@ -6621,7 +6622,7 @@
         "SPECIAL_FAMILY"
       ],
       "flag_note": {
-        "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "FAMILY_PERIOD_POLE: Computed for a period, not a standing class of the chart. Written again for each year sign (JIAZI): A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Written for 丙午 and 丁未: 13 lines a sign the engine can reach, and 2 a sign that are written and never met.",
       "read": "yes",
@@ -6694,7 +6695,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Two forms: the teaser shown to Free for Seeker and the one shown to Seeker for Advisor. Written for 丙午 and 丁未. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
@@ -6736,7 +6737,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Written for 乙巳, 丙午 and 丁未. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "read": "yes",
@@ -8580,6 +8581,7 @@
         "almanac.month.sits.work.five",
         "almanac.month.sits.work.land",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.energy.open",
         "almanac.year.zodiac.months",
         "profile.chart"
@@ -9275,6 +9277,7 @@
       "pages": [
         "almanac.hub",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.zodiac.open"
       ],
       "flags": [],
@@ -9304,6 +9307,7 @@
       "pages": [
         "almanac.hub",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.zodiac.open"
       ],
       "flags": [
@@ -9312,7 +9316,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "ASR-3 A: one painting a year sign. The Year page shows three years (2025, 2026, 2027), and one of the three is painted (the Fire Horse). The Fire Goat is due before 4 February 2027. The full class is 60 and grows one a year. Keyed by the calendar class alone: one is due a year (ruling 26).",
       "files_on_disk": 1,
@@ -9383,6 +9387,7 @@
         "almanac.month.sits.work.energy",
         "almanac.month.sits.work.land",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.energy.open",
         "almanac.year.zodiac.months"
       ],
@@ -10163,6 +10168,7 @@
         "almanac.month.sits.open",
         "almanac.month.sits.work.energy",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.energy.open"
       ],
       "flags": [
@@ -10783,6 +10789,7 @@
         "almanac.month.sits.work.five",
         "almanac.month.sits.work.land",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.energy.open",
         "almanac.year.energy.portrait",
         "almanac.year.zodiac.months",
@@ -11162,6 +11169,7 @@
         "almanac.month.sits.behind",
         "almanac.month.sits.open",
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.energy.open",
         "almanac.year.measures.open",
         "almanac.year.zodiac.months",
@@ -12609,7 +12617,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "One of the sixty stem and branch signs. Worked out, never written.",
       "proof": "periodOf (engine/almanac/index.js:80) gives the stem and branch of a day, a month or a year. AlmanacDayB1.jsx:342 prints the day's two signs after \"What each measure was read from\".",
@@ -12702,6 +12710,7 @@
       },
       "pages": [
         "almanac.year",
+        "almanac.year.unwritten",
         "almanac.year.energy.close",
         "almanac.year.energy.open",
         "almanac.year.energy.portrait",
@@ -12722,7 +12731,7 @@
       ],
       "flag_note": {
         "NEW_AXIS": "JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).",
-        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout."
+        "SPECIAL_FAMILY": "JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten)."
       },
       "notes": "Never written: the element name of the year stem joined to the animal name of the year branch (code.yearSign.YEAR_ANIMAL). One name a year sign. The year page shows three at a time (the year before, this year, the year after).",
       "proof": "yearResolve.js:78 builds `The ${sign.element} ${sign.animal} year`. AlmanacYearB2.jsx:91 builds the switch label `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`. Both read the year pillar (periodOf year), so the name ranges over the sixty signs.",
@@ -13101,8 +13110,8 @@
       "flag_note": {
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
-      "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours.",
-      "proof": "ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146), `The {top.animal} Hour` (:148) and top.win (:150). The runner chips print h.br and h.animal (:161).",
+      "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version.",
+      "proof": "ChartResonanceScreen.jsx:21 to 34 HOURS holds twelve rows: branch, animal, window, and the tags the answers score. The result page prints top.br (:146) and top.win as its title (:148). The runner chips print h.br and h.win (:161). The animal column is printed only where the design pass is off (:148, :150 and :161).",
       "proposed_by": "2P4"
     },
     {
@@ -13200,8 +13209,8 @@
         "AXIS_CHANGED": "TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.",
         "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
       },
-      "notes": "Slots: the branch character and animal of a runner hour. The mark (~) by the outcome.",
-      "proof": "ChartResonanceScreen.jsx:161 `also resonant · {branch} {animal}` (two chips) and :165 `Add this hour to my chart {(~)} →`, where (~) shows unless the outcome is high.",
+      "notes": "Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome.",
+      "proof": "ChartResonanceScreen.jsx:161 `also resonant · {branch} {clock window}` (two chips) and :165 `Add this hour to my chart {(~)} →`, where (~) shows unless the outcome is high.",
       "proposed_by": "2P4"
     },
     {

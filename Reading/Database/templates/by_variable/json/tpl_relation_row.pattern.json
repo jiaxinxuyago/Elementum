@@ -29,7 +29,7 @@
         "components/journey/EnergyJourney.jsx:252",
         "components/journey/FunctionReading.jsx:37",
         "components/journey/MergedViews.jsx:382",
-        "components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216"
+        "components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345"
       ]
     },
     "flags": [
@@ -48,6 +48,7 @@
       "reading.energy.fn.open",
       "reading.sheet",
       "almanac.year",
+      "almanac.year.unwritten",
       "almanac.year.energy.open"
     ],
     "new_since_beta1": false
@@ -109,6 +110,16 @@
       "page": "almanac.year",
       "field": "Energy tile: function line",
       "shown": "Energy tile: function line - tpl_relation_row · pattern - TEMPLATED × 1",
+      "type": "text.template",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.unwritten",
+      "field": "Function line",
+      "shown": "Function line - tpl_relation_row · pattern - TEMPLATED × 1",
       "type": "text.template",
       "from": "free",
       "flags": [

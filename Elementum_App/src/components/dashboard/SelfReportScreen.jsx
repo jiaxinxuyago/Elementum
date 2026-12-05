@@ -17,6 +17,7 @@ import { useUpgrade } from './UpgradeModal.jsx';
 import AuthModal, { PURCHASE_INTENT_KEY } from './AuthModal.jsx';
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
 import { GUIDE } from '../guidance/guideName.js';
+import { DP2 } from '../../designPass.js';
 import {
   ink, inkSoft, inkLight, bronzeDark, gold, silk,
   paperHair, cardstockBg, pigments, withAlpha,
@@ -299,7 +300,10 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
   return (
     <div>
       <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14, lineHeight: 1.6, color: inkSoft, margin: '0 0 18px' }}>
-        A one-time calibration that tunes your readings, and {GUIDE.inline}, to how your energy actually shows up in your life.
+        {/* F9 (owner Q11): the dev link sends nothing of the Self-Report to the Mentor, so its two lines leave the Mentor out */}
+        {DP2
+          ? 'A one-time calibration that tunes your readings to how your energy actually shows up in your life.'
+          : <>A one-time calibration that tunes your readings, and {GUIDE.inline}, to how your energy actually shows up in your life.</>}
       </p>
 
       {/* What it tunes */}
@@ -314,7 +318,7 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
         <Bullet>The domains most alive for you right now</Bullet>
         <Bullet>Anything you want your readings to know, in your own words</Bullet>
         <div style={{ marginTop: 6, paddingTop: 12, borderTop: `1px solid ${paperHair}`, fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, color: inkLight, lineHeight: 1.5 }}>
-          Feeds directly into {GUIDE.feeds} and contextualizes your readings.
+          {DP2 ? 'Puts your readings in the context of your life.' : <>Feeds directly into {GUIDE.feeds} and contextualizes your readings.</>}
         </div>
       </div>
 

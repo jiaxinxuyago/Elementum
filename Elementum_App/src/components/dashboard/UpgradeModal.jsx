@@ -34,7 +34,7 @@ export const ARCHETYPE_NAMES = {
 };
 import { Icon } from '../shared/icons';
 import StemSeal from '../shared/StemSeal.jsx';
-import { GUIDE } from '../guidance/guideName.js';
+import { GUIDE } from '../guidance/guideName.js'; import { DP2 } from '../../designPass.js';
 import { ink, inkSoft, inkLight, bronzeDark, gold, advisor, cream, metal, wood, fire, earth, water, pigments } from '../../styles/tokens';
 
 const UpgradeContext = createContext(null);
@@ -81,8 +81,8 @@ export function UpgradeModalProvider({ children }) {
   );
 }
 
-// Tier feature lists (DES_04 §21 modal copy).
-const SEEKER_FEATURES = [
+// Tier feature lists (DES_04 §21 modal copy). F8 (owner Q10, 2026-12-04): the Energy Manual and the Elemental Draw have no door on the design pass, so the lists do not name them there. elementum.life keeps its lists.
+const SEEKER_FEATURES = DP2 ? ['Full Energy Map readings', 'Advanced BaZi Codex'] : [
   'Your Energy Manual: 5-domain living document',
   'Full Energy Map readings',
   'Advanced BaZi Codex',
@@ -98,7 +98,7 @@ const ADVISOR_FEATURES = [
 const FOUNDING_FEATURES = [
   'Seeker for life: every full reading, forever',
   `Advisor for your first 12 months: ${GUIDE.founding} + AI-tailored daily readings`,
-  'Energy Manual, full readings, Codex, unlimited Draw',
+  DP2 ? 'Full readings and the Codex' : 'Energy Manual, full readings, Codex, unlimited Draw',
   'Founding member, locked in before public launch',
 ];
 
@@ -610,8 +610,8 @@ function CeremonyScreen({ element, stemKey, onDone }) {
 // ───────────────────────────────────────────────────────────────────
 function WelcomeToSeekerScreen({ element, stemKey, archetype, onDone }) {
   const flood = FLOOD_COLOR[element] || FLOOD_COLOR.Metal;
-  const unlocked = [
-    'Energy Manual: your 5-domain living document',
+  const unlocked = [   // F8 (owner Q10): the design pass does not name the Energy Manual, which has no door there
+    ...(DP2 ? [] : ['Energy Manual: your 5-domain living document']),
     'Full Energy Map readings',
     'Life Chapters: your decade-by-decade arc',
   ];

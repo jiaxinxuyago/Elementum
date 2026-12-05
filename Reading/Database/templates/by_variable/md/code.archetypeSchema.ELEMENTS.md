@@ -152,6 +152,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `almanac.month.sits.work.five`: Birth season line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from advisor, NOT_IN_STATION). When: slots: the elements asked for
 - `almanac.month.sits.work.land`: Landing clause - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from advisor, NOT_IN_STATION). When: slots: the two elements
 - `almanac.year`: Energy tile: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION)
+- `almanac.year.unwritten`: Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION)
 - `almanac.year.energy.open`: Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION)
 - `almanac.year.energy.portrait`: What you are made of: paragraph - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from free, NOT_IN_STATION). When: the slots {dm} and {top}
 - `almanac.year.zodiac.months`: What lies ahead: line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 (text.vocab, from advisor, NOT_IN_STATION)

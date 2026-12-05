@@ -1646,15 +1646,15 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     units={V5_UNITS[name]}
                     next={V5_ORDER[name] ? { label: V5_TITLE[V5_ORDER[name]], title: v5Next[V5_ORDER[name]], art: SECTION_ART[V5_ORDER[name]], onGo: () => openDepth(V5_ORDER[name], null, 'catalogue') } : null}>
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
-                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles') : null} />}
-                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
+                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles', name) : null} />}
+                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
                   </LeafReader>
                 ) : (<>
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
-                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles') : null} />}
-                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
+                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles', name) : null} />}
+                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
                 </>)}
               </div></div>
             </div>
@@ -1780,7 +1780,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
             </div>
             <div className="wp-inner">
               <p className="wp-body">{fnNote.body}</p>
-              <button className="wp-codex" onClick={() => { setFnOpen(null); if (onOpenCodex) onOpenCodex(); }}>
+              <button className="wp-codex" onClick={() => { setFnOpen(null); if (onOpenCodex) onOpenCodex(undefined, screen); }}>
                 <span className="wp-cx-ic"><Use id="ic-codex" /></span>
                 <span className="wp-cx-tx"><b>Deeper in the Codex</b><small>the full reading of this word</small></span>
                 <span className="wp-cx-go"><Use id="ico-arrow-r" /></span>

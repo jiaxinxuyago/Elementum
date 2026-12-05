@@ -61,6 +61,7 @@
       "almanac.month.sits.open",
       "almanac.month.sits.work.energy",
       "almanac.year",
+      "almanac.year.unwritten",
       "almanac.year.energy.open"
     ],
     "new_since_beta1": true
@@ -592,6 +593,16 @@
       "type": "text.vocab",
       "from": "free",
       "when": "the third word: the function of the year stem",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.unwritten",
+      "field": "Function line",
+      "shown": "Function line - code.k2.K2_FUNCTIONS - FAMILY × 5",
+      "type": "text.vocab",
+      "from": "free",
       "flags": [
         "NOT_IN_STATION"
       ]

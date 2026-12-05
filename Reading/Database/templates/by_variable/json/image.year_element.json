@@ -28,6 +28,7 @@
     "pages": [
       "almanac.hub",
       "almanac.year",
+      "almanac.year.unwritten",
       "almanac.year.zodiac.open"
     ],
     "new_since_beta1": true
@@ -46,6 +47,15 @@
       "page": "almanac.year",
       "field": "Zodiac tile: painting of the year",
       "shown": "Zodiac tile: painting of the year - image.year_element - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "when": "until then: the painting of the element of the year",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.unwritten",
+      "field": "Painting of the year",
+      "shown": "Painting of the year - image.year_element - ELEMENT × 5",
       "type": "image",
       "from": "free",
       "when": "until then: the painting of the element of the year",

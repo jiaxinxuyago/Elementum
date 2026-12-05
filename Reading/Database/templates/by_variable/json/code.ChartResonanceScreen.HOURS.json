@@ -26,7 +26,7 @@
     "flag_note": {
       "NOT_IN_STATION": "The words live in code and have no station file (ruling 12)."
     },
-    "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours.",
+    "notes": "Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version.",
     "pages": [
       "profile.hour.result"
     ],
@@ -37,16 +37,6 @@
       "page": "profile.hour.result",
       "field": "Found hour: branch character",
       "shown": "Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12",
-      "type": "text.vocab",
-      "from": "free",
-      "flags": [
-        "NOT_IN_STATION"
-      ]
-    },
-    {
-      "page": "profile.hour.result",
-      "field": "Found hour: name",
-      "shown": "Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12",
       "type": "text.vocab",
       "from": "free",
       "flags": [

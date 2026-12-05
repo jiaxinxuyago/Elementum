@@ -22,14 +22,13 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | code: `src/components/dashboard/ChartResonanceScreen.jsx`, HOURS |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
-| Notes | Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. |
+| Notes | Three parts a branch hour: the character, the animal name, the clock window. 36 units. The animal names repeat code.yearSign.YEAR_ANIMAL, here as the names of the twelve double-hours. The new design does not print the animal (ruling Q9 of 4 December): the hour reads by its character and its clock window. The twelve names stay in the table for the older version. |
 
 ## Fields that draw it
 
 Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `profile.hour.result`: Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
-- `profile.hour.result`: Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
 - `profile.hour.result`: Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
 - `profile.hour.result`: Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 (text.vocab, from free, NOT_IN_STATION)
 

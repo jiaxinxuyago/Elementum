@@ -53,7 +53,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `guidance.blueprint.pairings`: Ties figure: element ink dots - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
 - `guidance.blueprint.runs`: Share figure: five ink dots sized by share - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
 - `guidance.blueprint.season`: Season figure: birth month ink dot - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
-- `guidance.blueprint.season`: Seek and Ease: ink dots - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
+- `guidance.blueprint.season`: Grow and Release: ink dots - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
 - `guidance.blueprint.seen`: Gates figure: element ink dots - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
 - `guidance.blueprint.structure`: Gates figure: element ink dots - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
 - `guidance.blueprint.structure`: Hidden stems of the strongest seat - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
@@ -89,6 +89,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `almanac.month.sits.work.land`: Landing map: ink dot of the month's branch element - icon.el - ELEMENT × 5 (icon, from advisor)
 - `almanac.month.sits.work.land`: Landing map: ink dot of each gate - icon.el - ELEMENT × 5 (icon, from advisor, singleton)
 - `almanac.year`: Energy tile: ink dot of the year element - icon.el - ELEMENT × 5 (icon, from free). When: the element mark drawn over the dot
+- `almanac.year.unwritten`: Ink dot of the year element - icon.el - ELEMENT × 5 (icon, from free). When: the element mark drawn over the dot
 - `almanac.year.energy.open`: Ink dot of the year element - icon.el - ELEMENT × 5 (icon, from free). When: the element mark drawn over the dot
 - `almanac.year.zodiac.months`: Month strip: ink dot of each month - icon.el - ELEMENT × 5 (icon, from advisor). When: the element mark drawn over the dot
 - `almanac.year.zodiac.months`: What lies ahead: ink dot - icon.el - ELEMENT × 5 (icon, from advisor). When: the element mark drawn over the dot

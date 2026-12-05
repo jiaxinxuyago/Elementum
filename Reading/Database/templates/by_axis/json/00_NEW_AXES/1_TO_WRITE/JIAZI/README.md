@@ -21,7 +21,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Folder of its templates | `by_axis/json/00_NEW_AXES/1_TO_WRITE/JIAZI/` |
 | Status | live |
 | New axis tier | to_write: NEW, to write |
-| Flags | `NEW_AXIS`: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).<br>`SPECIAL_FAMILY`: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout. |
+| Flags | `NEW_AXIS`: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).<br>`SPECIAL_FAMILY`: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten). |
 | Note | The contract file lists annualPillar 60 as available. No list of the sixty stands in code: the count is the least common multiple of 10 and 12. |
 
 ## Still to write (3)
@@ -45,14 +45,14 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [`image.year_sign`](../../../../../by_variable/md/image.year_sign.md) | Year sign painting | image | JIAZI × 60 | 1 | 1 | 60 | 1 | 1 due each year (1 year written) | partial | picture files: `public/concept-arts/sections/yearsign_{el}_{animal}.png` | almanac.hub, almanac.year, almanac.year.zodiac.open |
+| [`image.year_sign`](../../../../../by_variable/md/image.year_sign.md) | Year sign painting | image | JIAZI × 60 | 1 | 1 | 60 | 1 | 1 due each year (1 year written) | partial | picture files: `public/concept-arts/sections/yearsign_{el}_{animal}.png` | almanac.hub, almanac.year, almanac.year.unwritten, almanac.year.zodiac.open |
 
 ### Derived facts (2)
 
 | Variable | Name | Type | Axis and count | Forms | Alternates | Units | Written | Missing | Status | Lives today | Pages that draw it |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | [`derived.pillar_sign`](../../../../../by_variable/md/derived.pillar_sign.md) | The sign of a pillar, of the chart or of a date (its stem and branch) | derived | JIAZI × 60 | 1 | 1 | 0 | worked out |   | live | engine: `src/engine/almanac/index.js`, `periodOf` | almanac.day.cond.why.1 |
-| [`derived.year_name`](../../../../../by_variable/md/derived.year_name.md) | Name of a year by its sign (The Fire Horse year, Fire Horse) | derived | JIAZI × 60 | 1 | 1 | 0 | worked out |   | live | engine: `src/engine/almanac/yearSign.js`, `yearSign().element and .animal` | almanac.year, almanac.year.energy.close, almanac.year.energy.open, almanac.year.energy.portrait, almanac.year.energy.reactions, almanac.year.energy.signs and 8 more |
+| [`derived.year_name`](../../../../../by_variable/md/derived.year_name.md) | Name of a year by its sign (The Fire Horse year, Fire Horse) | derived | JIAZI × 60 | 1 | 1 | 0 | worked out |   | live | engine: `src/engine/almanac/yearSign.js`, `yearSign().element and .animal` | almanac.year, almanac.year.unwritten, almanac.year.energy.close, almanac.year.energy.open, almanac.year.energy.portrait, almanac.year.energy.reactions and 9 more |
 
 ## Written again for each member of this class (12)
 

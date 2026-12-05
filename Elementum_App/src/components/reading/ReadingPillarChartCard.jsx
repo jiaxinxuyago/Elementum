@@ -60,7 +60,7 @@ function Pillar({ col }) {
   );
 }
 
-export default function ReadingPillarChartCard({ pillars, energies, positions = [], patterns, hourUnknown, onBack, onDiscoverHour, onOpenChapters }) {
+export default function ReadingPillarChartCard({ pillars, energies, positions = [], patterns, hourUnknown, onBack, onDiscoverHour, onOpenChapters, onOpenCodex }) {
   return (
     <div className="reading-fill">
       <img className="ground-img" src="/backgrounds/bg-reading-01-side-margins.png" alt="" />
@@ -115,7 +115,11 @@ export default function ReadingPillarChartCard({ pillars, energies, positions = 
         {hourUnknown && (
           <div className="hour-chip">Cast without your hour. Close, not exact. <span className="go" style={{ cursor: 'pointer' }} onClick={onDiscoverHour}>Discover it →</span></div>
         )}
-        <div className="codex-link" style={{ marginTop: 10 }}>What&apos;s a pillar? → Codex</div>
+        {/* F1 (owner Q2, 2026-12-04): on the design pass the line opens the Codex at the entry that explains a pillar.
+            Without a handler (elementum.life) it stays the plain line it was. */}
+        {onOpenCodex
+          ? <div className="codex-link" style={{ marginTop: 10, cursor: 'pointer' }} role="button" tabIndex={0} onClick={onOpenCodex} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpenCodex(); } }}>What&apos;s a pillar? → Codex</div>
+          : <div className="codex-link" style={{ marginTop: 10 }}>What&apos;s a pillar? → Codex</div>}
       </div>
     </div>
   );

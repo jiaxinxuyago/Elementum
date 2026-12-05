@@ -31,6 +31,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 
 - `almanac.hub`: Year tile: painting - image.year_element - ELEMENT × 5 (image, from free). When: it is not painted yet: the element's season
 - `almanac.year`: Zodiac tile: painting of the year - image.year_element - ELEMENT × 5 (image, from free). When: until then: the painting of the element of the year
+- `almanac.year.unwritten`: Painting of the year - image.year_element - ELEMENT × 5 (image, from free). When: until then: the painting of the element of the year
 - `almanac.year.zodiac.open`: Painting of the year - image.year_element - ELEMENT × 5 (image, from free). When: until then: the painting of the element of the year
 
 ## Members of ELEMENT × 5

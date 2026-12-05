@@ -32,7 +32,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `reading.catalogue`: Wheel node: role pip - metric.role.pole - ELEMENT × 5 (metric, from free, singleton)
 - `reading.sheet`: Raised wheel: release and grow zones - metric.role.pole - ELEMENT × 5 (metric, from free, singleton)
 - `reading.sheet`: Raised wheel: role pip of each node - metric.role.pole - ELEMENT × 5 (metric, from free, singleton)
-- `guidance.blueprint.season`: Seek and Ease: ink dots - metric.role.pole - ELEMENT × 5 (metric, from advisor, singleton)
+- `guidance.blueprint.season`: Grow and Release: ink dots - metric.role.pole - ELEMENT × 5 (metric, from advisor, singleton)
 - `guidance.chapters.board`: Decade grow or release arrow - metric.role.pole - ELEMENT × 5 (metric, from free)
 - `guidance.chapters.chapter`: Chapter energy: function line - metric.role.pole - ELEMENT × 5 (metric, from free, singleton). When: the word grow or release
 - `guidance.chapters.chapter`: Chapter energy: grow or release arrow - metric.role.pole - ELEMENT × 5 (metric, from free, singleton)

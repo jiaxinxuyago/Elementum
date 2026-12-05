@@ -549,7 +549,11 @@ function FlagsView({ map, jump, toAxis, open, setOpen, openAxis, setOpenAxis }) 
   };
   const T = data.tiers;
   const specialIds = Object.keys(data.special);
-  const specialFields = specialIds.reduce((s, id) => s + data.special[id].length, 0);
+  // F15 (2026-12-04): the number on each fold is read from totals.flags of the map copy, the one count of a flag
+  // (flagTotalsOf, tools/datamap/load.mjs), so the dev bar, REA_03 and the workbook show one number. The lists under a
+  // fold are still built here: where a list is not that number of rows, a line under the fold says why.
+  const F = map.totals.flags;
+  const specialRows = specialIds.reduce((s, id) => s + data.special[id].length, 0);
   const byField = specialIds.filter((id) => !(map.axes[id]?.flags || []).includes('SPECIAL_FAMILY'));   // not flagged itself: a field binding on it is
   const offVars = Object.keys(data.offStation);
   return (
@@ -557,23 +561,23 @@ function FlagsView({ map, jump, toAxis, open, setOpen, openAxis, setOpenAxis }) 
       <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.45, marginBottom: 8, ...wrap }}>
         What needs a decision or a hand. A new axis is a class with no station folder and no name in REA_01. A special family is a field whose home is not a plain class of one chart. Each field row opens its page in the picker.
       </div>
-      <Fold accent={C.fire} label="New axes: content to write" count={T.to_write.length} open={!!open.to_write} onToggle={() => toggle('to_write')}>
+      <Fold accent={C.fire} label="New axes: content to write" count={F.NEW_AXIS.tiers.to_write} open={!!open.to_write} onToggle={() => toggle('to_write')}>
         {T.to_write.map(([id, a]) => axisRow(id, a, null, 'to_write'))}
       </Fold>
-      <Fold accent={C.amber} label="New axes: written, in need of a name and a home" count={T.to_home.length} open={!!open.to_home} onToggle={() => toggle('to_home')}>
+      <Fold accent={C.amber} label="New axes: written, in need of a name and a home" count={F.NEW_AXIS.tiers.to_home} open={!!open.to_home} onToggle={() => toggle('to_home')}>
         {T.to_home.map(([id, a]) => axisRow(id, a, null, 'to_home'))}
       </Fold>
-      <Fold accent={C.amber} label="New axes: a part of a compound only" count={T.part_only.length} open={!!open.part_only} onToggle={() => toggle('part_only')}>
+      <Fold accent={C.amber} label="New axes: a part of a compound only" count={F.NEW_AXIS.tiers.part_only} open={!!open.part_only} onToggle={() => toggle('part_only')}>
         {T.part_only.map(([id, a]) => axisRow(id, a, null, 'part_only'))}
       </Fold>
-      <Fold accent={C.amber} label="Special families and their fields" count={`${specialIds.length} axes · ${specialFields} fields`} open={!!open.special} onToggle={() => toggle('special')}>
-        <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.4, marginBottom: 4, ...wrap }}>{specialIds.length - byField.length} axes are flagged in the source{byField.length ? `. ${byField.length} more ${byField.length === 1 ? 'is' : 'are'} here because a field binding on ${byField.length === 1 ? 'it' : 'them'} is flagged: ${byField.map((id) => map.axes[id]?.display || id).join(', ')}` : ''}.</div>
+      <Fold accent={C.amber} label="Special families and their fields" count={`${F.SPECIAL_FAMILY.axes} axes · ${F.SPECIAL_FAMILY.fields} fields`} open={!!open.special} onToggle={() => toggle('special')}>
+        <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.4, marginBottom: 4, ...wrap }}>{specialIds.length - byField.length} axes are flagged in the source{byField.length ? `. ${byField.length} more ${byField.length === 1 ? 'is' : 'are'} here because a field binding on ${byField.length === 1 ? 'it' : 'them'} is flagged: ${byField.map((id) => map.axes[id]?.display || id).join(', ')}` : ''}.{specialRows !== F.SPECIAL_FAMILY.fields ? ` A field bound to more than one of these axes is listed under each, so the rows below add up to ${specialRows}.` : ''}</div>
         {specialIds.map((id) => axisRow(id, map.axes[id], data.special[id], 'special'))}
       </Fold>
-      <Fold label="Count not proven" count={data.unproven.length} open={!!open.unproven} onToggle={() => toggle('unproven')}>
+      <Fold label="Count not proven" count={`${F.COUNT_UNPROVEN.fields} fields`} open={!!open.unproven} onToggle={() => toggle('unproven')}>
         {data.unproven.map((f, i) => <JumpRow key={i} map={map} f={f} jump={jump} />)}
       </Fold>
-      <Fold label="Axis changed since the old map" count={`${data.changed.length} axes · ${data.changedVars.length} variables`} open={!!open.changed} onToggle={() => toggle('changed')}>
+      <Fold label="Axis changed since the old map" count={`${F.AXIS_CHANGED.axes} axes · ${F.AXIS_CHANGED.variables} variables`} open={!!open.changed} onToggle={() => toggle('changed')}>
         {data.changed.map(([id, a]) => (
           <div key={id} style={{ fontSize: 10.5, lineHeight: 1.45, ...wrap }}>
             <button type="button" onClick={() => toAxis(id)} style={linkBtn}>{a.display || id} × {a.count}</button> <span style={{ color: C.soft }}>{a.name}</span>{a.status !== 'live' ? <span style={{ color: C.clay }}> · {a.status}</span> : null}
@@ -581,7 +585,8 @@ function FlagsView({ map, jump, toAxis, open, setOpen, openAxis, setOpenAxis }) 
         ))}
         <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.45, marginTop: 4, ...wrap }}>Variables: {data.changedVars.map(([id]) => id).join(', ')}</div>
       </Fold>
-      <Fold label="Text a reader sees that is not in the station" count={`${offVars.length} variables`} open={!!open.off} onToggle={() => toggle('off')}>
+      <Fold label="Text a reader sees that is not in the station" count={`${F.NOT_IN_STATION.variables} variables`} open={!!open.off} onToggle={() => toggle('off')}>
+        {offVars.length !== F.NOT_IN_STATION.variables ? <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.4, marginBottom: 4, ...wrap }}>{F.NOT_IN_STATION.variables} variables carry the flag in the source. Listed below: the {offVars.length} that a field of a page draws with the flag on its binding.</div> : null}
         {offVars.map((v) => (
           <div key={v} style={{ marginBottom: 3 }}>
             <div style={{ fontFamily: MONO, fontSize: 10, color: C.soft, ...wrap }}>{v} <span style={{ color: C.dimmer }}>{map.variables[v]?.source}</span></div>

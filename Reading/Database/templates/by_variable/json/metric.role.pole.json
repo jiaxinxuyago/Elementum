@@ -85,8 +85,8 @@
     },
     {
       "page": "guidance.blueprint.season",
-      "field": "Seek and Ease: ink dots",
-      "shown": "Seek and Ease: ink dots - metric.role.pole - ELEMENT × 5",
+      "field": "Grow and Release: ink dots",
+      "shown": "Grow and Release: ink dots - metric.role.pole - ELEMENT × 5",
       "type": "metric",
       "from": "advisor",
       "singleton": true,

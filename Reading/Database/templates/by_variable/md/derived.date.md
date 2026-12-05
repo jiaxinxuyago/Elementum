@@ -68,6 +68,7 @@ Each line reads `[UI Field] - [Var] - [AXIS] × [Count]`.
 - `almanac.month.sits.behind`: Days to plan around this month: date - derived.date - no axis (derived, from seeker)
 - `almanac.month.sits.open`: Eyebrow: the date and the element of the month - derived.date - no axis (derived, from free)
 - `almanac.year`: Zodiac tile: dates of the year - derived.date - no axis (derived, from free)
+- `almanac.year.unwritten`: Dates of the year - derived.date - no axis (derived, from free)
 - `almanac.year.energy.open`: Dates of the year - derived.date - no axis (derived, from free)
 - `almanac.year.measures.open`: Dates of the year - derived.date - no axis (derived, from free)
 - `almanac.year.zodiac.months`: Month strip: month letter - derived.date - no axis (derived, from advisor)

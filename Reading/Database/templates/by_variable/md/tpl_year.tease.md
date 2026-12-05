@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Ruling | ruling 24 |
 | Lives today | station: `TEMPLATED/tpl_year.json`, key `units["tease.advisor.丁未"] and its family` |
 | New since the Beta 1 design | yes: the old map did not hold it |
-| Flags | `NEW_AXIS`: JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).<br>`SPECIAL_FAMILY`: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout. |
+| Flags | `NEW_AXIS`: JIAZI: No folder in the station and no name in REA_01. To write: 3 of its 17 variables wait for content a ruling asks for (ASR-3 A, ruling 24).<br>`SPECIAL_FAMILY`: JIAZI: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten). |
 | Notes | Two forms: the teaser shown to Free for Seeker and the one shown to Seeker for Advisor. Written for 丙午 and 丁未. Keyed by the calendar class alone: one is due a year (ruling 26). |
 
 ## Fields that draw it

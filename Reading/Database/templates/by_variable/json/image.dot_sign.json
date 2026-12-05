@@ -71,6 +71,7 @@
       "almanac.month.sits.work.energy",
       "almanac.month.sits.work.land",
       "almanac.year",
+      "almanac.year.unwritten",
       "almanac.year.energy.open",
       "almanac.year.zodiac.months"
     ],
@@ -275,8 +276,8 @@
     },
     {
       "page": "guidance.blueprint.season",
-      "field": "Seek and Ease: ink dots",
-      "shown": "Seek and Ease: ink dots - image.dot_sign - ELEMENT × 5",
+      "field": "Grow and Release: ink dots",
+      "shown": "Grow and Release: ink dots - image.dot_sign - ELEMENT × 5",
       "type": "image",
       "from": "advisor",
       "singleton": true,
@@ -585,6 +586,14 @@
       "page": "almanac.year",
       "field": "Energy tile: ink dot of the year element",
       "shown": "Energy tile: ink dot of the year element - image.dot_sign - ELEMENT × 5",
+      "type": "image",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.unwritten",
+      "field": "Ink dot of the year element",
+      "shown": "Ink dot of the year element - image.dot_sign - ELEMENT × 5",
       "type": "image",
       "from": "free",
       "flags": []

@@ -68,7 +68,10 @@ const AIConsultantScreen = lazy(() => import('./components/dashboard/AIConsultan
 const DayPage = lazy(() => import('./components/dashboard/DayPage.jsx'));
 const MonthPage = lazy(() => import('./components/dashboard/MonthPage.jsx'));
 const YearPage = lazy(() => import('./components/dashboard/YearPage.jsx'));
-const DevBar = lazy(() => import('./components/dev/DevBar.jsx'));
+// B23 (owner 2026-12-05): a build without the dev tools (elementum.life) holds no dev bar code.
+// DEVTOOLS_BUILD is the build-time half of IS_DEV_TOOLS (devtools.js), written here so the bundler drops the import.
+const DEVTOOLS_BUILD = import.meta.env.DEV || import.meta.env.VITE_DEVTOOLS === '1';
+const DevBar = DEVTOOLS_BUILD ? lazy(() => import('./components/dev/DevBar.jsx')) : null;
 import { IS_DEV_TOOLS } from './devtools.js';
 import { MERGE_V1 } from './components/journey/mergeFlag.js';
 import { DEPTH_LIVE, V5_LIVE } from './liveFlags.js';
@@ -280,7 +283,7 @@ function Shell({ children }) {
         padding: 20,
       }}
     >
-      {IS_DEV && showDev && <Suspense fallback={null}><DevBar /></Suspense>}
+      {DEVTOOLS_BUILD && IS_DEV && showDev && <Suspense fallback={null}><DevBar /></Suspense>}
       {children}
     </div>
   );
@@ -544,7 +547,7 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   // Dev-only: the screen on show, for the dev bar's Schema tab (it names the page of the map from it).
-  useEffect(() => { if (IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);
+  useEffect(() => { if (DEVTOOLS_BUILD && IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);
 
   const goto = (name) => () => setScreen(name);
 
@@ -576,7 +579,12 @@ export default function App() {
   // `onTabChange` callback by every DashboardShell render.
   const routeTab = (tabKey) => setScreen(`app-${tabKey}`);
   // UX-R5 (owner 2026-12-02): a reading page can open the Codex at the entry that explains its terms
-  const openCodexAt = (key) => { try { if (key) sessionStorage.setItem('elm.codex.open', key); } catch { /* storage off */ } setScreen('app-codex'); };
+  // F1 (batch 3, dev link): a section of Guidance passes its name, so the Codex's Back can reopen it (codexBack below)
+  const openCodexAt = (key, section) => {
+    try { if (key) sessionStorage.setItem('elm.codex.open', key); } catch { /* storage off */ }
+    setScreen('app-codex');
+    if (DP2 && screen === 'app-guidance' && GUIDE_SECTIONS.includes(section)) codexSection.current = section;
+  };
 
   // Back handler: previous in the linear sequence, respecting conditionals
   // (so that a user on step5 who came through step4a returns to step4a).
@@ -589,6 +597,18 @@ export default function App() {
     const from = NAV.cameFrom[name];
     setScreen(from && from !== name && (from.startsWith('app-') || from === 'compat-friends') ? from : fallback);
   };
+  // F1 (batch 3), on main's backFrom: on the dev link the Codex's Back also reopens the section of Guidance it was
+  // opened from (Life Chapters, Stars, the Blueprint, the Domains), which backFrom alone returns to as the hub, and
+  // from the reveal goes to Your reading (backFrom's fallback is Guidance). The section is held only while the
+  // Codex is on screen. Without DP2 the Back is backFrom itself, as on elementum.life.
+  const codexSection = useRef(null);
+  useEffect(() => { if (screen !== 'app-codex') codexSection.current = null; }, [screen]);
+  const codexBack = DP2 ? () => {
+    const from = NAV.cameFrom['app-codex'], section = codexSection.current;
+    if (from === 'reveal') { setScreen('app-reading'); return; }
+    backFrom('app-codex', 'app-guidance')();
+    if (section && from === 'app-guidance') setSectionTarget(section);
+  } : backFrom('app-codex', 'app-guidance');
   const hourScreenRef = useRef('step4');
   const leaveHour = (from) => { hourScreenRef.current = from; setScreen('step5'); };
   const back = () => {
@@ -730,7 +750,7 @@ export default function App() {
       );
       break;
     case 'app-guidance':
-      if (DP2) { rendered = <JourneyStage key={`guide-${sectionTarget || 'hub'}`} hub="guidance" openSection={sectionTarget} onOpenRoute={setScreen} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={(k) => openCodexAt(typeof k === 'string' ? k : null)} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />; break; }
+      if (DP2) { rendered = <JourneyStage key={`guide-${sectionTarget || 'hub'}`} hub="guidance" openSection={sectionTarget} onOpenRoute={setScreen} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={(k, section) => openCodexAt(typeof k === 'string' ? k : null, section)} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />; break; }
       rendered = (
         <DashboardShell active="guidance" onTabChange={routeTab}>
           <GuidanceScreen onOpen={routeOpen} />
@@ -740,7 +760,7 @@ export default function App() {
     case 'app-codex':
       rendered = (
         <DashboardShell active="guidance" onTabChange={routeTab} veil>
-          <CodexScreen onBack={backFrom('app-codex', 'app-guidance')} />
+          <CodexScreen onBack={codexBack} />
         </DashboardShell>
       );
       break;
@@ -791,7 +811,7 @@ export default function App() {
       break;
     case 'app-pillars':
       // D13 P5 — the 八字 Four-Pillars data page; "Discover it" → hour flow.
-      rendered = <ReadingPillarChartScreen onBack={goto(MERGE_V1 ? 'app-reading' : 'app-daymaster')} onDiscoverHour={goto('chart-resonance')} onOpenChapters={DEPTH_LIVE ? () => openSection('chapters') : undefined} />;
+      rendered = <ReadingPillarChartScreen onBack={goto(MERGE_V1 ? 'app-reading' : 'app-daymaster')} onDiscoverHour={goto('chart-resonance')} onOpenChapters={DEPTH_LIVE ? () => openSection('chapters') : undefined} onOpenCodex={DP2 ? () => openCodexAt('fourpillars') : undefined} />;
       break;
     case 'app-compat':
       rendered = (

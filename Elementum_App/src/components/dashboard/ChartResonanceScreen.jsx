@@ -16,7 +16,7 @@ import {
 import { calculateBaziChart } from '../../engine/index.js';
 import { Icon } from '../shared/icons';
 import { ink, inkSoft, inkLight, bronzeDark, silk, paperHair, cardstockBg } from '../../styles/tokens';
-
+import { DP2 } from '../../designPass.js';   // F7 (owner Q9, 2026-12-04: "Sign and clock, no animal"): on the design pass no animal names the reader's hour, and the clock title draws lining figures (the face's own 1 reads as a letter). elementum.life keeps the animal
 // 12 时辰 — branch · animal · clock window · representative hour · tags.
 const HOURS = [
   { br: '子', animal: 'Rat',     win: '11pm–1am', h: 0,  tags: ['night', 'still', 'inward'] },
@@ -144,10 +144,10 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
       <Eyebrow>Your hour resonates with</Eyebrow>
       <div style={{ textAlign: 'center', margin: '8px 0 16px' }}>
         <div style={{ fontFamily: "'Noto Serif SC', serif", fontSize: 56, color: bronzeDark, lineHeight: 1 }}>{top.br}</div>
-        <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6 }}>
-          The {top.animal} Hour
+        <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6, ...(DP2 ? { fontVariantNumeric: 'lining-nums' } : null) }}>
+          {DP2 ? top.win : <>The {top.animal} Hour</>}
         </div>
-        <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>
+        {DP2 ? null : <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>}
       </div>
       <section style={{ background: cardstockBg, border: `1px solid ${paperHair}`, borderRadius: 16, padding: '16px 18px', marginBottom: 12 }}>
         <p style={{ ...pStyle, margin: 0 }}>{confNote}</p>
@@ -158,7 +158,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
           <span key={h.br} style={{
             fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkLight,
             border: `1px solid ${paperHair}`, borderRadius: 999, padding: '4px 10px',
-          }}>also resonant · {h.br} {h.animal}</span>
+          }}>also resonant · {h.br} {DP2 ? h.win : h.animal}</span>
         ))}
       </div>
       <button type="button" onClick={apply} style={cta}>

@@ -14,7 +14,7 @@
 //     mode "ties"       the branches only, with a line for each bond
 //   ShareFigure  the five signs sized by their share of the chart
 //   SeasonFigure the birth month and the stems its season asks for
-//   SeekEase     the Seek and Ease marks as ink dot signs
+//   SeekEase     the Grow and Release marks as ink dot signs (F14, owner Q16: drawn only where the design pass is on. The older Blueprint page keeps Seek and Ease)
 // ===================================================================
 import StemSeal from '../shared/StemSeal.jsx';
 
@@ -158,8 +158,8 @@ export function SeekEase({ seek = [], ease = [], Use }) {
   if (!seek.length && !ease.length) return null;
   return (
     <div className="bpf-se">
-      {seek.length ? <span className="bpf-seside"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{seek.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
-      {ease.length ? <span className="bpf-seside"><span className="role-pill fric"><Use id="ar-down" />Ease</span>{ease.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
+      {seek.length ? <span className="bpf-seside"><span className="role-pill cat"><Use id="ar-up" />Grow</span>{seek.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
+      {ease.length ? <span className="bpf-seside"><span className="role-pill fric"><Use id="ar-down" />Release</span>{ease.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
     </div>
   );
 }

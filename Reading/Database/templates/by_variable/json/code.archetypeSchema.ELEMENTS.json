@@ -85,6 +85,7 @@
       "almanac.month.sits.work.five",
       "almanac.month.sits.work.land",
       "almanac.year",
+      "almanac.year.unwritten",
       "almanac.year.energy.open",
       "almanac.year.energy.portrait",
       "almanac.year.zodiac.months",
@@ -1507,6 +1508,16 @@
       "page": "almanac.year",
       "field": "Energy tile: function line",
       "shown": "Energy tile: function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
+      "type": "text.vocab",
+      "from": "free",
+      "flags": [
+        "NOT_IN_STATION"
+      ]
+    },
+    {
+      "page": "almanac.year.unwritten",
+      "field": "Function line",
+      "shown": "Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5",
       "type": "text.vocab",
       "from": "free",
       "flags": [

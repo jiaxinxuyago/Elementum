@@ -22,7 +22,7 @@ Written and missing are the map's own count. See `Reading/Database/datamap/READM
 | Lives today | code: `src/components/dashboard/ChartResonanceScreen.jsx`, line 161 and 165 |
 | New since the Beta 1 design | yes: the old map did not hold it |
 | Flags | `AXIS_CHANGED`: TEMPLATED: REA_01 gives TEMPLATED ×21 and REA_03 section 2.3 about 41. The folder holds 34 files and 181 templates and unit families, and _ORDER.json lists 29 of the 34.<br>`NOT_IN_STATION`: The words live in code and have no station file (ruling 12). |
-| Notes | Slots: the branch character and animal of a runner hour. The mark (~) by the outcome. |
+| Notes | Slots: the branch character and clock window of a runner hour. The mark (~) by the outcome. |
 
 ## Fields that draw it
 

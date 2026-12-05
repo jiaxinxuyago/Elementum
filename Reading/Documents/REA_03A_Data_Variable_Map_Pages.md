@@ -2,9 +2,9 @@
 
 > **A generated companion of [REA_03](REA_03_Reading_Generation_Schema.md), the data variable map.** This file is written whole by `Elementum_App/tools/build-data-var-map.mjs` from `Reading/Database/datamap/pages.json`. Never edit it: change the source and run the tool. REA_03 holds the law, the flags, the totals, the axis catalogue, the variables, the obsolete list and the index of these pages (M5). The pages are a file of their own so that each document stays small enough for github.com to render.
 
-<!-- Made from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). -->
+<!-- Made from Reading/Database/datamap/ (source hash aabb6eadd273). -->
 
-135 pages and 1,045 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+136 pages and 1,050 fields, by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 How to read a table. The first column is the display form `[UI Field] - [Var] - [AXIS] × [Count]`, one row for each variable a field can draw. `(n to write)` means the variable is read for fewer members than its axis holds. `, each year sign` means the line is written again for every year. `no axis` is a derived number or date. A field with more than one row draws them together or picks between them. Where it picks, the last column says when. **From** is the lowest tier that sees the field, and a tier after "locked for" sees a lock in its place. **Marks** holds the flags of the variable, "singleton" for the reader's own persistent chart data drawn once, and "all shown" for a set every reader sees whole. A catalogue or an art page lists its singletons first. A field that one tier sees and the same tier meets locked has its reason under the table. The types, the flags and the axes are explained in REA_03.
 
@@ -15,7 +15,7 @@ How to read a table. The first column is the display form `[UI Field] - [Var] - 
 - **Reading (25).** [`reading.catalogue`](#reading-catalogue), [`reading.daymaster.claims`](#reading-daymaster-claims), [`reading.daymaster.edge`](#reading-daymaster-edge), [`reading.daymaster.five`](#reading-daymaster-five), [`reading.daymaster.head`](#reading-daymaster-head), [`reading.daymaster.run`](#reading-daymaster-run), [`reading.daymaster.sign`](#reading-daymaster-sign), [`reading.daymaster.type`](#reading-daymaster-type), [`reading.dm.condition`](#reading-dm-condition), [`reading.dm.core`](#reading-dm-core), [`reading.dm.energies`](#reading-dm-energies), [`reading.dm.run`](#reading-dm-run), [`reading.dm.who`](#reading-dm-who), [`reading.energy`](#reading-energy), [`reading.energy.fn.keywords`](#reading-energy-fn-keywords), [`reading.energy.fn.measures`](#reading-energy-fn-measures), [`reading.energy.fn.open`](#reading-energy-fn-open), [`reading.energy.fn.remedy`](#reading-energy-fn-remedy), [`reading.energy.fn.where`](#reading-energy-fn-where), [`reading.energy.own.hold`](#reading-energy-own-hold), [`reading.energy.own.nature`](#reading-energy-own-nature), [`reading.energy.own.why`](#reading-energy-own-why), [`reading.share`](#reading-share), [`reading.sheet`](#reading-sheet), [`reading.wordsheet`](#reading-wordsheet)
 - **Guidance (28).** [`guidance.blueprint.open`](#guidance-blueprint-open), [`guidance.blueprint.pairings`](#guidance-blueprint-pairings), [`guidance.blueprint.runs`](#guidance-blueprint-runs), [`guidance.blueprint.season`](#guidance-blueprint-season), [`guidance.blueprint.seen`](#guidance-blueprint-seen), [`guidance.blueprint.structure`](#guidance-blueprint-structure), [`guidance.blueprint.unseen`](#guidance-blueprint-unseen), [`guidance.chapters.board`](#guidance-chapters-board), [`guidance.chapters.chapter`](#guidance-chapters-chapter), [`guidance.chapters.close`](#guidance-chapters-close), [`guidance.chapters.decade`](#guidance-chapters-decade), [`guidance.chapters.gap`](#guidance-chapters-gap), [`guidance.chapters.open`](#guidance-chapters-open), [`guidance.chapters.sections`](#guidance-chapters-sections), [`guidance.chapters.years`](#guidance-chapters-years), [`guidance.domain.decade`](#guidance-domain-decade), [`guidance.domain.how`](#guidance-domain-how), [`guidance.domain.locked`](#guidance-domain-locked), [`guidance.domain.open`](#guidance-domain-open), [`guidance.domain.seats`](#guidance-domain-seats), [`guidance.domain.year`](#guidance-domain-year), [`guidance.domains`](#guidance-domains), [`guidance.hub`](#guidance-hub), [`guidance.mentor`](#guidance-mentor), [`guidance.stars.close`](#guidance-stars-close), [`guidance.stars.guests`](#guidance-stars-guests), [`guidance.stars.open`](#guidance-stars-open), [`guidance.stars.years`](#guidance-stars-years)
 - **Codex (2).** [`codex.entry`](#codex-entry), [`codex.hub`](#codex-hub)
-- **Almanac (36).** [`almanac.day`](#almanac-day), [`almanac.day.cond.behind`](#almanac-day-cond-behind), [`almanac.day.cond.measures`](#almanac-day-cond-measures), [`almanac.day.cond.open`](#almanac-day-cond-open), [`almanac.day.cond.why.1`](#almanac-day-cond-why-1), [`almanac.day.cond.why.2`](#almanac-day-cond-why-2), [`almanac.day.sits.behind`](#almanac-day-sits-behind), [`almanac.day.sits.lands`](#almanac-day-sits-lands), [`almanac.day.sits.open`](#almanac-day-sits-open), [`almanac.day.sits.week`](#almanac-day-sits-week), [`almanac.day.sits.work.energy`](#almanac-day-sits-work-energy), [`almanac.day.sits.work.five`](#almanac-day-sits-work-five), [`almanac.day.sits.work.land`](#almanac-day-sits-work-land), [`almanac.hub`](#almanac-hub), [`almanac.month`](#almanac-month), [`almanac.month.lands.domains`](#almanac-month-lands-domains), [`almanac.month.lands.open`](#almanac-month-lands-open), [`almanac.month.sits.behind`](#almanac-month-sits-behind), [`almanac.month.sits.open`](#almanac-month-sits-open), [`almanac.month.sits.work.energy`](#almanac-month-sits-work-energy), [`almanac.month.sits.work.five`](#almanac-month-sits-work-five), [`almanac.month.sits.work.land`](#almanac-month-sits-work-land), [`almanac.year`](#almanac-year), [`almanac.year.energy.close`](#almanac-year-energy-close), [`almanac.year.energy.open`](#almanac-year-energy-open), [`almanac.year.energy.portrait`](#almanac-year-energy-portrait), [`almanac.year.energy.reactions`](#almanac-year-energy-reactions), [`almanac.year.energy.signs`](#almanac-year-energy-signs), [`almanac.year.measures.domain`](#almanac-year-measures-domain), [`almanac.year.measures.open`](#almanac-year-measures-open), [`almanac.year.zodiac.animal`](#almanac-year-zodiac-animal), [`almanac.year.zodiac.months`](#almanac-year-zodiac-months), [`almanac.year.zodiac.open`](#almanac-year-zodiac-open), [`almanac.year.zodiac.stars`](#almanac-year-zodiac-stars), [`almanac.year.zodiac.meetings`](#almanac-year-zodiac-meetings), [`almanac.year.zodiac.turns`](#almanac-year-zodiac-turns)
+- **Almanac (37).** [`almanac.day`](#almanac-day), [`almanac.day.cond.behind`](#almanac-day-cond-behind), [`almanac.day.cond.measures`](#almanac-day-cond-measures), [`almanac.day.cond.open`](#almanac-day-cond-open), [`almanac.day.cond.why.1`](#almanac-day-cond-why-1), [`almanac.day.cond.why.2`](#almanac-day-cond-why-2), [`almanac.day.sits.behind`](#almanac-day-sits-behind), [`almanac.day.sits.lands`](#almanac-day-sits-lands), [`almanac.day.sits.open`](#almanac-day-sits-open), [`almanac.day.sits.week`](#almanac-day-sits-week), [`almanac.day.sits.work.energy`](#almanac-day-sits-work-energy), [`almanac.day.sits.work.five`](#almanac-day-sits-work-five), [`almanac.day.sits.work.land`](#almanac-day-sits-work-land), [`almanac.hub`](#almanac-hub), [`almanac.month`](#almanac-month), [`almanac.month.lands.domains`](#almanac-month-lands-domains), [`almanac.month.lands.open`](#almanac-month-lands-open), [`almanac.month.sits.behind`](#almanac-month-sits-behind), [`almanac.month.sits.open`](#almanac-month-sits-open), [`almanac.month.sits.work.energy`](#almanac-month-sits-work-energy), [`almanac.month.sits.work.five`](#almanac-month-sits-work-five), [`almanac.month.sits.work.land`](#almanac-month-sits-work-land), [`almanac.year`](#almanac-year), [`almanac.year.unwritten`](#almanac-year-unwritten), [`almanac.year.energy.close`](#almanac-year-energy-close), [`almanac.year.energy.open`](#almanac-year-energy-open), [`almanac.year.energy.portrait`](#almanac-year-energy-portrait), [`almanac.year.energy.reactions`](#almanac-year-energy-reactions), [`almanac.year.energy.signs`](#almanac-year-energy-signs), [`almanac.year.measures.domain`](#almanac-year-measures-domain), [`almanac.year.measures.open`](#almanac-year-measures-open), [`almanac.year.zodiac.animal`](#almanac-year-zodiac-animal), [`almanac.year.zodiac.months`](#almanac-year-zodiac-months), [`almanac.year.zodiac.open`](#almanac-year-zodiac-open), [`almanac.year.zodiac.stars`](#almanac-year-zodiac-stars), [`almanac.year.zodiac.meetings`](#almanac-year-zodiac-meetings), [`almanac.year.zodiac.turns`](#almanac-year-zodiac-turns)
 - **Compatibility (14).** [`compat.add.current`](#compat-add-current), [`compat.add.date`](#compat-add-date), [`compat.add.gender`](#compat-add-gender), [`compat.add.hour`](#compat-add-hour), [`compat.add.hourwindow`](#compat-add-hourwindow), [`compat.add.leave`](#compat-add-leave), [`compat.add.name`](#compat-add-name), [`compat.door`](#compat-door), [`compat.fit.open`](#compat-fit-open), [`compat.fit.reading`](#compat-fit-reading), [`compat.meas.behind`](#compat-meas-behind), [`compat.meas.measure`](#compat-meas-measure), [`compat.meas.open`](#compat-meas-open), [`compat.reveal`](#compat-reveal)
 - **Profile (7).** [`profile`](#profile), [`profile.auth`](#profile-auth), [`profile.chart`](#profile-chart), [`profile.hour.intro`](#profile-hour-intro), [`profile.hour.question`](#profile-hour-question), [`profile.hour.result`](#profile-hour-result), [`profile.recovery`](#profile-recovery)
 - **Upgrade (3).** [`upgrade.ceremony`](#upgrade-ceremony), [`upgrade.sheet`](#upgrade-sheet), [`upgrade.welcome`](#upgrade-welcome)
@@ -1121,7 +1121,7 @@ Fixed, the same for every reader: 6 interface labels, 2 icons, 1 picture, 0 mark
 
 Reading page · Advisor · 12 fields · component `BlueprintPage`.
 
-Note: When the chart has no season cell this page does not exist and the Seek and Ease marks close the page before it.
+Note: When the chart has no season cell this page does not exist and the Grow and Release marks close the page before it.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1140,9 +1140,9 @@ Note: When the chart has no season cell this page does not exist and the Seek an
 | Season and structure bridge line - tpl_depth · TEMPLATED · bridge - TEMPLATED × 1 | text.template | Advisor |   |   |
 | Season and structure bridge line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Advisor | NOT_IN_STATION | fills the slot {element} |
 | Season need: line - tpl_depth · GOD · season_need - GOD·SHOWN × 30 | text.reading | Advisor | SPECIAL_FAMILY |   |
-| Seek and Ease: ink dots - metric.role.pole - ELEMENT × 5 | metric | Advisor | singleton |   |
-| Seek and Ease: ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
-| Seek and Ease: ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
+| Grow and Release: ink dots - metric.role.pole - ELEMENT × 5 | metric | Advisor | singleton |   |
+| Grow and Release: ink dots - image.dot_sign - ELEMENT × 5 | image | Advisor | singleton |   |
+| Grow and Release: ink dots - icon.el - ELEMENT × 5 | icon | Advisor | singleton |   |
 
 Fixed, the same for every reader: 9 interface labels, 4 icons, 1 picture, 0 marks.
 
@@ -1788,7 +1788,7 @@ Fixed, the same for every reader: 24 interface labels, 4 icons, 3 pictures, 0 ma
 
 Utility page · Free, Seeker, Advisor · 3 fields · component `AIConsultantScreen` · read from the component, not walked.
 
-Note: A utility page. Every string on it is fixed. What varies is the conversation, which is typed by the reader and written by the model, and the context sent with each message. The consent card and the context row still name the Energy Manual, which has no door in the new design.
+Note: A utility page. Every string on it is fixed. What varies is the conversation, which is typed by the reader and written by the model, and the context sent with each message. The greeting and the context row name the chart alone: the Energy Manual has no door in the new design (ruling Q10 of 4 December) and the Self-Report is not read (ruling Q11).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1808,7 +1808,7 @@ Note: A utility page. Every string on it is fixed. What varies is the conversati
 | Mentor context (sent to the model, never drawn) - derived.date - no axis | derived | Advisor |   | today, the month, the year and the twelve months of the year, with the level of each |
 | Mentor context (sent to the model, never drawn) - derived.age - no axis | derived | Advisor |   | the decade the reader is in, the one before and the one after |
 
-Fixed, the same for every reader: 18 interface labels, 3 icons, 1 picture, 0 marks.
+Fixed, the same for every reader: 16 interface labels, 3 icons, 1 picture, 0 marks.
 
 <a id="guidance-stars-close"></a>
 
@@ -1898,7 +1898,7 @@ Fixed, the same for every reader: 8 interface labels, 3 icons, 2 pictures, 0 mar
 
 Reading page · Free, Seeker, Advisor · 4 fields · component `CodexScreen`.
 
-Note: Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line "In your chart" does.
+Note: Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line "In your chart" does. Its Back returns to the screen that opened it, and to the reading that opened it (Life Chapters, Stars, the Blueprint). A Codex opened by its address goes back to Guidance (App.jsx codexBack).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -1921,7 +1921,7 @@ Fixed, the same for every reader: 6 interface labels, 3 icons, 2 pictures, 0 mar
 
 Catalogue page · Free, Seeker, Advisor · 4 fields · component `CodexScreen`.
 
-Note: Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line "In your chart" does.
+Note: Every string of the Codex is code text in CodexScreen.jsx, with no station file (ruling 12, NOT_IN_STATION). The entries do not vary with the chart. Only the line "In your chart" does. Its Back returns to the screen that opened it, and to the reading that opened it (Life Chapters, Stars, the Blueprint). A Codex opened by its address goes back to Guidance (App.jsx codexBack).
 
 **Singletons: the reader's own persistent data (1 field, 5 rows).**
 
@@ -1945,7 +1945,7 @@ Free and locked for Free, the field "Entry explanation": e.body: two paragraphs 
 
 Fixed, the same for every reader: 5 interface labels, 2 icons, 2 pictures, 0 marks.
 
-## Almanac · 36 pages, 272 fields
+## Almanac · 37 pages, 278 fields
 
 <a id="almanac-day"></a>
 
@@ -2512,7 +2512,7 @@ Fixed, the same for every reader: 10 interface labels, 2 icons, 1 picture, 0 mar
 
 Catalogue page · Free, Seeker, Advisor · 16 fields · component `AlmanacYearB2`.
 
-Note: A catalogue with no persistent chart data of the reader: every field is read for the picked year, so none is a singleton. The switch offers three years. A year with no written reading falls back to the older layout (ruling 24, obsolete_pages_4.json). No singleton on this page: the dev bar shows every field (ruling 36).
+Note: A catalogue with no persistent chart data of the reader: every field is read for the picked year, so none is a singleton. The switch offers three years. A year with no written reading opens the page almanac.year.unwritten in this layout (ruling Q12 of 4 December). The older layouts are no longer reached. No singleton on this page: the dev bar shows every field (ruling 36).
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -2540,6 +2540,29 @@ Note: A catalogue with no persistent chart data of the reader: every field is re
 | Measures tile: state word - code.AlmanacViews.CUE - DOMAIN_STATE × 4 | text.vocab | Free | SPECIAL_FAMILY, NOT_IN_STATION |   |
 
 Fixed, the same for every reader: 15 interface labels, 3 icons, 1 picture, 2 marks.
+
+<a id="almanac-year-unwritten"></a>
+
+### `almanac.year.unwritten` · The Almanac, year: a year with no reading yet
+
+Utility page · Free, Seeker, Advisor · 6 fields · component `AlmanacYearB2` · read from the component, not walked.
+
+Note: Ruling Q12 of 4 December: a year with no reading opens in the new layout, on the year the reader picked, with its name, dates and sign and one line in place of the reading. The line names the year, so it is true on each of the three tabs. Read from code and from a walk with the clock set to 1 March 2027 and 1 August 2027 (work/10). No singleton on this page: the dev bar shows every field (ruling 36).
+
+| Field - Var - Axis × Count | Type | From | Marks | When |
+|---|---|---|---|---|
+| Year switch: year names - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Painting of the year - image.year_sign - JIAZI × 60 | image | Free | NEW_AXIS, SPECIAL_FAMILY | when the year sign is painted |
+| Painting of the year - image.year_element - ELEMENT × 5 | image | Free |   | until then: the painting of the element of the year |
+| Dates of the year - derived.date - no axis | derived | Free |   |   |
+| Headline: year name - derived.year_name - JIAZI × 60 | derived | Free | NEW_AXIS, SPECIAL_FAMILY |   |
+| Ink dot of the year element - image.dot_sign - ELEMENT × 5 | image | Free |   |   |
+| Ink dot of the year element - icon.el - ELEMENT × 5 | icon | Free |   | the element mark drawn over the dot |
+| Function line - tpl_relation_row · pattern - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |   |
+| Function line - code.archetypeSchema.ELEMENTS - ELEMENT × 5 | text.vocab | Free | NOT_IN_STATION |   |
+| Function line - code.k2.K2_FUNCTIONS - FAMILY × 5 | text.vocab | Free | NOT_IN_STATION |   |
+
+Fixed, the same for every reader: 7 interface labels, 2 icons, 1 picture, 0 marks.
 
 <a id="almanac-year-energy-close"></a>
 
@@ -3184,7 +3207,7 @@ Note: A catalogue: the two seats and the number, the name of the bond, then two 
 
 Fixed, the same for every reader: 11 interface labels, 7 icons, 1 picture, 1 mark.
 
-## Profile · 7 pages, 25 fields
+## Profile · 7 pages, 24 fields
 
 <a id="profile"></a>
 
@@ -3203,7 +3226,7 @@ Note: The plan pill changes with the tier only (TIER_LABELS and TIER_PRICES, inf
 | Daily reading: delivery time - derived.reader_input - no axis | derived | Free |   |   |
 | Signed in line: the account email - derived.account_email - no axis | derived | Free |   |   |
 
-Fixed, the same for every reader: 37 interface labels, 2 icons, 1 picture, 0 marks.
+Fixed, the same for every reader: 38 interface labels, 2 icons, 1 picture, 0 marks.
 
 <a id="profile-auth"></a>
 
@@ -3225,7 +3248,7 @@ Fixed, the same for every reader: 28 interface labels, 2 icons, 0 pictures, 0 ma
 
 Reading page · Free, Seeker, Advisor · 11 fields · component `ReadingPillarChartScreen`.
 
-Note: The seven seats: GOD_POSITION 70. The page is the index of the seats. Their full readings are not opened from here.
+Note: The seven seats: GOD_POSITION 70. The page is the index of the seats. Their full readings are not opened from here. The foot line What's a pillar? opens the Codex at its entry What is BaZi? (ReadingPillarChartCard.jsx:118, App.jsx openCodexAt). The Codex's Back returns to this page.
 
 | Field - Var - Axis × Count | Type | From | Marks | When |
 |---|---|---|---|---|
@@ -3275,21 +3298,20 @@ Fixed, the same for every reader: 2 interface labels, 1 icon, 0 pictures, 0 mark
 
 ### `profile.hour.result` · Finding your hour: result
 
-Flow page · Free, Seeker, Advisor · 6 fields · component `ChartResonanceScreen`.
+Flow page · Free, Seeker, Advisor · 5 fields · component `ChartResonanceScreen`.
 
 Note: Ruling 25: the eight fields the census read as labels are data. The result ranges over BRANCH 12.
 
 | Field - Var - Axis × Count | Type | From | Marks |
 |---|---|---|---|
 | Found hour: branch character - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
-| Found hour: name - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
 | Found hour: clock window - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
 | Confidence line - code.ChartResonanceScreen.confNote - TEMPLATED × 1 | text.reading | Free | NOT_IN_STATION |
 | Runner chips - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |
 | Runner chips - code.ChartResonanceScreen.HOURS - BRANCH × 12 | text.vocab | Free | NOT_IN_STATION |
 | Add this hour button - code.ChartResonanceScreen.result_templates - TEMPLATED × 1 | text.template | Free | NOT_IN_STATION |
 
-Fixed, the same for every reader: 5 interface labels, 1 icon, 0 pictures, 0 marks.
+Fixed, the same for every reader: 4 interface labels, 1 icon, 0 pictures, 0 marks.
 
 <a id="profile-recovery"></a>
 
@@ -3335,7 +3357,7 @@ Note: The heading is what the reader tapped to get here, a fixed string that eac
 | Feature ticks: colour of the Day Master element - derived.element_colour - ELEMENT × 5 | derived | Free | singleton |
 | Resume card: the account email - derived.account_email - no axis | derived | Free |   |
 
-Fixed, the same for every reader: 41 interface labels, 1 icon, 0 pictures, 0 marks.
+Fixed, the same for every reader: 39 interface labels, 1 icon, 0 pictures, 0 marks.
 
 <a id="upgrade-welcome"></a>
 
@@ -3353,7 +3375,7 @@ Note: An art page. Its singletons are the seal and the name.
 | Welcome line: Day Master name - STEM.archetype_name - STEM × 10 | text.template | Free |   |
 | Screen wash: colour of the Day Master element - derived.element_colour - ELEMENT × 5 | derived | Free |   |
 
-Fixed, the same for every reader: 8 interface labels, 0 icons, 0 pictures, 0 marks.
+Fixed, the same for every reader: 7 interface labels, 0 icons, 0 pictures, 0 marks.
 
 ## App shell · 2 pages, 0 fields
 

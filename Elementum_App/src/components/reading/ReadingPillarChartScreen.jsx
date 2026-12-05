@@ -12,7 +12,7 @@ import { buildPillars } from './pillars.js';
 import { resolvePositions } from './positionsResolve.js';
 import { useReading } from './useReading.js';
 
-export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpenChapters }) {
+export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpenChapters, onOpenCodex }) {
   const { chart, ec, hourUnknown } = useReading();
   if (!ec || !chart) return null;
   const pillars = buildPillars(chart, hourUnknown);
@@ -31,6 +31,7 @@ export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpe
         onBack={onBack}
         onDiscoverHour={onDiscoverHour}
         onOpenChapters={onOpenChapters}
+        onOpenCodex={onOpenCodex}
       />
     </div>
   );

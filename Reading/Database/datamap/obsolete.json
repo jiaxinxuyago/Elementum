@@ -1138,7 +1138,7 @@
       "lives_in": "TEMPLATED/tpl_self_report.json · candidates.chapter_element",
       "status": "parked_by_ruling",
       "retired": null,
-      "why": "Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22).",
+      "why": "Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it The new design no longer sends a Self-Report to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162).",
       "replaced_by": null,
       "flags": []
     },
@@ -1153,7 +1153,7 @@
       "lives_in": "TEMPLATED/tpl_self_report.json · candidates.domain_element",
       "status": "parked_by_ruling",
       "retired": null,
-      "why": "Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22).",
+      "why": "Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it The new design no longer sends a Self-Report to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162).",
       "replaced_by": null,
       "flags": []
     },
@@ -1168,7 +1168,7 @@
       "lives_in": "TEMPLATED/tpl_self_report.json · candidates.catalyst_close",
       "status": "parked_by_ruling",
       "retired": null,
-      "why": "Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22).",
+      "why": "Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it The new design no longer sends a Self-Report to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162).",
       "replaced_by": null,
       "flags": []
     },
@@ -5062,7 +5062,7 @@
       "lives_in": "src/components/dashboard/SelfReportScreen.jsx and src/content/selfReportContent.js. Station: TEMPLATED/tpl_self_report.json",
       "status": "parked_by_ruling",
       "retired": null,
-      "why": "Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). A reader who owns one still has it sent to the Mentor (consultantPayload.js:162).",
+      "why": "Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). The new design no longer sends it to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162). Its screen no longer says it does: the two lines of the purchase step that named the Mentor leave it out (PurchaseGate, SelfReportScreen.jsx).",
       "replaced_by": null,
       "flags": [
         "NO_DOOR"
@@ -5123,8 +5123,8 @@
       "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 535 to 543, 550 and 564 to 567 (TopAreas at 336, Ribbon at 217)",
       "status": "old_design_only",
       "retired": null,
-      "why": "AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530).",
-      "replaced_by": "almanac.year and its three readings (AlmanacYearB2.jsx)",
+      "why": "No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release.",
+      "replaced_by": "almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx)",
       "flags": [],
       "card_shape": "the top of the page and the cards with no class of their own",
       "draws": "The back row, the year switch, the hero (the painting of the year, its ink dot, dates, name, three keywords and the lunar line), then the plain cards: where the year lands in eight parts of life, and for Advisor the months strip and the decade box.",
@@ -5159,8 +5159,8 @@
       "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 532, 545 to 549, 551 and 555 to 563",
       "status": "old_design_only",
       "retired": null,
-      "why": "AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530).",
-      "replaced_by": "almanac.year and its three readings (AlmanacYearB2.jsx)",
+      "why": "No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release.",
+      "replaced_by": "almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx)",
       "flags": [],
       "card_shape": "div.al-card.yr-sec, one card a section",
       "draws": "One card for each section of the year reading, about 25 of them: the line to keep with the lift meter and how the year feels, then what you are made of, the animal, the seasons, each reaction, part of life, landing, star and meeting, the turning points, the ten parts of the world sign and the reader’s own sign with its line.",
@@ -5216,8 +5216,8 @@
       "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, line 552",
       "status": "old_design_only",
       "retired": null,
-      "why": "AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530).",
-      "replaced_by": "almanac.year and its three readings (AlmanacYearB2.jsx)",
+      "why": "No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release.",
+      "replaced_by": "almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx)",
       "flags": [],
       "card_shape": "div.al-card.yr-close",
       "draws": "The closing line of the year on a card of its own.",
@@ -5238,8 +5238,8 @@
       "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 553, 554 and 558",
       "status": "old_design_only",
       "retired": null,
-      "why": "AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530).",
-      "replaced_by": "almanac.year and its three readings (AlmanacYearB2.jsx)",
+      "why": "No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release.",
+      "replaced_by": "almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx)",
       "flags": [],
       "card_shape": "div.al-card.al-lock.yr-tease",
       "draws": "A lock card: the heading The year’s two signs, the teaser for Advisor and one button. Seeker only. Free would see the teaser for Seeker in the same shape.",
@@ -5260,8 +5260,8 @@
       "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 568 to 569",
       "status": "old_design_only",
       "retired": null,
-      "why": "AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530).",
-      "replaced_by": "almanac.year and its three readings (AlmanacYearB2.jsx)",
+      "why": "No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release.",
+      "replaced_by": "almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx)",
       "flags": [],
       "card_shape": "div.al-card.al-behind",
       "draws": "The last card: Behind this reading, with the door to the Codex entry on decades and years. Labels only.",
@@ -5280,7 +5280,7 @@
       "lives_in": "src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearOld, lines 578 to 602",
       "status": "old_design_only",
       "retired": null,
-      "why": "The year page before the year reading was written: the Almanac hero and, for Advisor, the energy card, the landing card, eight parts of life, the months and the decade. Free and Seeker see one lock line. With the design switch on it shows only as the last fallback: AlmanacYearB1 (line 530) hands over to it when the picked year has no reading. The census met it for a date before 3 February 2026.",
+      "why": "The year page before the year reading was written: the Almanac hero and, for Advisor, the energy card, the landing card, eight parts of life, the months and the decade. Free and Seeker see one lock line. With the design switch on it is no longer reached (ruling Q12 of 4 December): AlmanacYearB1, which handed over to it (line 530), has no caller. The census met it for a date before 3 February 2026.",
       "replaced_by": "almanac.year and its three readings (AlmanacYearB2.jsx)",
       "flags": [],
       "card_shape": "the whole page",
@@ -5294,7 +5294,7 @@
         "metric.decade_strip.position"
       ],
       "raw_fields": 13,
-      "for_the_owner": "Reached only through two fallbacks in a row. Listed for reference."
+      "for_the_owner": "Not reached where the design switch is on. It is the year page of elementum.life until the release. Listed for reference."
     }
   ]
 }

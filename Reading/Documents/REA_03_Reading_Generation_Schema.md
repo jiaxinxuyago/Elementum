@@ -1,13 +1,13 @@
 # REA_03 · Reading Generation Schema: the data variable map
 
 <!-- GENERATED:datamap:headline START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
 
 - **Axes:** 133, of which 122 live and 11 obsolete. Each has its count, basis and proof in [M3](#m3).
-- **Variables:** 359 on 135 pages and 1,045 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
+- **Variables:** 359 on 136 pages and 1,050 fields. By type: reading text 138, vocabulary 84, sentence patterns 68, teaser text 3, icons 10, pictures 13, metrics 26, derived facts 17.
 - **Units to write:** 328 on chart classes, on 11 planned variables. 7,845 are written. A year adds the lines of one year sign: 210 units. The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 - **New axes:** 25 in two tiers. 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy.
-- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 218 fields. Text not in the station: 88 variables, 311 fields. 78 obsolete rows have no door.
+- **Flags:** [M1 · Flags for the owner](#m1) gathers every flagged item, work to plan first. Special families: 67 axes, 116 variables, 221 fields. Text not in the station: 88 variables, 311 fields. 78 obsolete rows have no door.
 
 <!-- GENERATED:datamap:headline END -->
 
@@ -88,9 +88,9 @@ Everything between two marks is written by `Elementum_App/tools/build-data-var-m
 ## M1 · Flags for the owner
 
 <!-- GENERATED:datamap:flags START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
 
-The map holds 133 axes, 359 variables, 135 pages and 1,045 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 218 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
+The map holds 133 axes, 359 variables, 136 pages and 1,050 fields. 25 axes are new: 11 have content still to write and 14 are parts or sets of outcomes. Every written axis now has a name and a home in REA_01. 76 classes that were new on 2026-12-04 are named there since 2026-12-05, in the table under the taxonomy. 221 fields home to a special family (67 axes, 116 variables). The totals of every flag, each in its unit, are in M2 under "Flags, counted".
 
 Read in this order. Part 1 is the work to plan. Parts 2 and 3 need a name and a home and no writing. Part 4 lists the fields whose home is not a plain archetype family. Part 5 holds the other flags. Part 6 points at the judgement calls and at the defects met on the way.
 
@@ -130,7 +130,7 @@ A ruling asks for content keyed by each of these classes and it is not all writt
 | `tpl_year · title.animal` | Title of the animal section | `JIAZI × 60` | 3 written (3 years). 1 due each year | ruling 24 | almanac.year, almanac.year.energy.close and 3 more |
 | `tpl_year · world` | The world's sign for the year, in ten parts | `WORLD_YEAR × 9` | 20 written (2 years). 10 due each year | ruling 24 | almanac.year.energy.signs |
 | `tpl_year · worldname` | Name of the world's sign | `WORLD_YEAR × 9` | 2 written (2 years). 1 due each year | ruling 24 | almanac.year.energy.open, almanac.year.energy.signs |
-| `image.year_sign` | Year sign painting | `JIAZI × 60` | 1 written (1 year). 1 due each year | ASR-3 A | almanac.hub, almanac.year and 1 more |
+| `image.year_sign` | Year sign painting | `JIAZI × 60` | 1 written (1 year). 1 due each year | ASR-3 A | almanac.hub, almanac.year and 2 more |
 
 Units to write on chart classes: 328, all on planned variables. The 7 partial variables are keyed by the calendar alone and need one sign or one entry a year, not the whole class.
 
@@ -221,11 +221,11 @@ Units to write on chart classes: 328, all on planned variables. The 7 partial va
 - Name: The sixty signs. Kind: calendar.
 - Members: no list constant in code. The count is lcm(10, 12) = 60. VARY_CARDINALITY.annualPillar = 60. tpl_year holds written units for these year signs: (丁未, 丙午, 乙巳). For example: 甲子, 乙丑, 丙寅 to 癸亥.
 - Basis: 六十甲子: stems and branches step together, so a year, a month, a day or an hour carries one of sixty signs. The year reading is written once a year sign.
-- Why special: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout.
+- Why special: A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten).
 - Complete today (nothing waits to be written or drawn): 14 of its 17 variables: `tpl_year · animal`, `tpl_year · closing`, `tpl_year · feel`, `tpl_year · lived.animal`, `tpl_year · lived.closing`, `tpl_year · lived.feel`, `tpl_year · lived.makeup`, `tpl_year · lived.mantra` and 6 more.
 - Missing: `tpl_year · tease` (partial, ruling 24), `JIAZI × 60`: 4 written (2 years). 2 due each year. Fields: almanac.year.energy.signs · Two signs teaser / almanac.year.measures.open · Teaser for the rest of the year
 - Missing: `tpl_year · title.animal` (partial, ruling 24), `JIAZI × 60`: 3 written (3 years). 1 due each year. Fields: almanac.year · Zodiac tile: headline / almanac.year.energy.close · Next row: headline of the zodiac reading / almanac.year.energy.signs · Next row: headline of the zodiac reading / almanac.year.zodiac.animal · Section heading / almanac.year.zodiac.open · Contents: section titles under each part
-- Missing: `image.year_sign` (partial, ASR-3 A), `JIAZI × 60`: 1 written (1 year). 1 due each year. Fields: almanac.hub · Year tile: painting / almanac.year · Zodiac tile: painting of the year / almanac.year.zodiac.open · Painting of the year
+- Missing: `image.year_sign` (partial, ASR-3 A), `JIAZI × 60`: 1 written (1 year). 1 due each year. Fields: almanac.hub · Year tile: painting / almanac.year · Zodiac tile: painting of the year / almanac.year.unwritten · Painting of the year / almanac.year.zodiac.open · Painting of the year
 - Written again each year sign: 12 variables, 92 units for a sign in progress and 92 for its lived form. Signs written today: 丙午, 丁未 for a year in progress or ahead, 乙巳 in the lived form. Due next: By 4 February 2027 the lived form of 丙午 and the Fire Goat painting. By 1 July 2027 the year after, 戊申 (rulings 24 and 37). The signs due next: 戊申 (92 units on 6 variables) and the lived form of 丙午 (92 units on 6 variables). In all 184 units on 12 variables, each with an empty slot in the placeholder template of its variable.
 
 #### `WORLD_YEAR × 9`  (also a special family)
@@ -265,12 +265,12 @@ No variable is keyed by these alone. Each is a part of a compound or a set of ou
 
 ### 4. Fields that home to a special family
 
-218 fields draw a variable whose home is not a plain archetype family: a class of the calendar, of two charts at once, or an outcome the engine works out. The table groups them by family with the reason. A field that draws variables of two families is counted under each, so the Fields column sums to more than 218. Part 7 lists every one of them, page by page.
+221 fields draw a variable whose home is not a plain archetype family: a class of the calendar, of two charts at once, or an outcome the engine works out. The table groups them by family with the reason. A field that draws variables of two families is counted under each, so the Fields column sums to more than 221. Part 7 lists every one of them, page by page.
 
 | Family | Count | Kind | Fields | Pages | Why it is special |
 |---|---|---|---|---|---|
 | **Keyed by the calendar** |   |   |   |   |   |
-| `JIAZI` | 60 | calendar | 33 | 16 | A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a Seeker or Advisor who picks that year meets the older year layout. |
+| `JIAZI` | 60 | calendar | 36 | 17 | A calendar class, not a chart class: one sign is due each year, and three are written (乙巳 lived, 丙午, 丁未). Due next (ruling 37): by 4 February 2027 the Fire Horse year 丙午 in its lived form and the Fire Goat painting. By 1 July 2027 the Earth Monkey year 戊申, which the year switch offers from that day. Until each is written a reader who picks that year meets the page that says its reading is being written (almanac.year.unwritten). |
 | `ANIMAL` | 12 | calendar | 1 | 1 | A calendar sign of the year, not of the chart. |
 | `WORLD_YEAR` | 9 | calendar | 4 | 2 | A calendar class that grows: one entry a year, nine entered. |
 | `PERIOD` | 3 | calendar | 9 | 7 | A calendar horizon, not a chart class. Where one archetype is written for a day and for a month, it is a form. |
@@ -364,7 +364,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `POSITION.slot_zh` | `POSITION × 7` | 7 | live | content/positions.js | 1 |
 | `code.journeyData.REL_HEAD_FALLBACK` | `FAMILY × 5` | 5 | dormant | components/journey/journeyData.js | 0 |
 | `tpl_hour_chip · pattern` | `TEMPLATED × 1` | 1 | live | components/reading/ReadingPillarChartCard.jsx | 1 |
-| `tpl_relation_row · pattern` | `TEMPLATED × 1` | 1 | live | components/journey/LadderViews.jsx (and 5 more) | 7 |
+| `tpl_relation_row · pattern` | `TEMPLATED × 1` | 1 | live | components/journey/LadderViews.jsx (and 5 more) | 8 |
 | `code.CodexScreen.ENTRIES` | `CODEX_ENTRY × 8` | 40 | live | components/dashboard/CodexScreen.jsx | 2 |
 | `code.journeyData.words_sheet` | `TEMPLATED × 1` | 8 | live | components/journey/journeyData.js | 1 |
 | `code.depthResolve.GLOSS` | `GOD × 10` | 10 | dormant | components/reading/depthResolve.js | 0 |
@@ -384,7 +384,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.dailyGuidance.RELATIONS` | `FAMILY × 5` | 40 | live | content/dailyGuidance.js | 1 |
 | `code.facesContent.PERSONA_READING` | `GOD × 10` | 50 | live | content/reading/facesContent.js | 1 |
 | `code.archetypeSource.STEM_CARD_DATA.elementIntro` | `STEM × 10` | 20 | live | content/archetypeSource.js | 1 |
-| `code.k2.K2_FUNCTIONS` | `FAMILY × 5` | 5 | live | content/k2.js (and 1 more) | 29 |
+| `code.k2.K2_FUNCTIONS` | `FAMILY × 5` | 5 | live | content/k2.js (and 1 more) | 30 |
 | `code.MergedViews.pillOf` | `POLE × 3` | 3 | live | components/journey/MergedViews.jsx (and 2 more) | 6 |
 | `code.journeyData.EL_HZ` | `ELEMENT × 5` | 5 | live | components/journey/journeyData.js (and 2 more) | 2 |
 | `code.RunSequence.body_mind_line` | `TEMPLATED × 1` | 1 | live | components/journey/RunSequence.jsx | 1 |
@@ -392,7 +392,7 @@ The largest, by units: `code.archetypeSource.STEM_CARD_DATA` 307, `code.archetyp
 | `code.EnergyJourney.RelationMark` | `FAMILY × 5` | 5 | live | components/journey/EnergyJourney.jsx | 3 |
 | `code.journeyData.mechTitle` | `TEMPLATED × 1` | 2 | live | components/journey/journeyData.js | 1 |
 | `code.V5Views.AcrossChart` | `TEMPLATED × 1` | 3 | live | components/journey/V5Views.jsx | 1 |
-| `code.archetypeSchema.ELEMENTS` | `ELEMENT × 5` | 5 | live | contract/archetypeSchema.js (and 2 more) | 61 |
+| `code.archetypeSchema.ELEMENTS` | `ELEMENT × 5` | 5 | live | contract/archetypeSchema.js (and 2 more) | 62 |
 | `code.positions.DOMAIN_TAXONOMY` | `DOMAIN × 8` | 8 | live | content/positions.js (and 1 more) | 17 |
 | `code.depthResolve.statusLabel` | `STRUCTURE_STATUS × 3` | 3 | live | components/reading/depthResolve.js | 1 |
 | `code.depthResolve.rescue_label` | `TEMPLATED × 1` | 1 | live | components/reading/depthResolve.js | 1 |
@@ -545,7 +545,7 @@ One entry a family: the pages, and on each page the fields that draw it.
 - `DAY_MEASURE·BAND × 15`, 2 fields on 1 page. `almanac.day.cond.measures`: Measure: its line (Drive) / Measure: its line (Stamina, Intimacy, Instinct vs Intellect).
 - `PAIR_MEASURE·BAND × 21`, 1 field on 1 page. `compat.meas.measure`: Measure: its line.
 - `DOMAIN_MEASURE·BAND × 9`, 1 field on 1 page. `guidance.domain.open`: Measure line (planned).
-- `JIAZI × 60`, 33 fields on 16 pages. `almanac.day.cond.why.1`: Eyebrow: the sign of the day. `almanac.hub`: Year tile: painting. `almanac.year`: Year switch: year names / Energy tile: year name / Zodiac tile: painting of the year / Zodiac tile: headline. `almanac.year.energy.close`: Back row: year name / Closing line / Next row: headline of the zodiac reading. `almanac.year.energy.open`: Back row: year name / Headline: year name. `almanac.year.energy.portrait`: Back row: year name. `almanac.year.energy.reactions`: Back row: year name / Lock line: the whole year opens with Advisor. `almanac.year.energy.signs`: Back row: year name / Two signs teaser / Next row: headline of the zodiac reading. `almanac.year.measures.domain`: Back row: year name. `almanac.year.measures.open`: Back row: year name / Teaser for the rest of the year / Lock line: the whole year opens with Advisor. `almanac.year.zodiac.animal`: Back row: year name / Section heading. `almanac.year.zodiac.months`: Back row: year name. `almanac.year.zodiac.open`: Back row: year name / Painting of the year / Headline: year name / Lunar year line / Contents: section titles under each part. `almanac.year.zodiac.stars`: Back row: year name / Lock line: the whole year opens with Advisor. `almanac.year.zodiac.meetings`: Back row: year name. `almanac.year.zodiac.turns`: Back row: year name.
+- `JIAZI × 60`, 36 fields on 17 pages. `almanac.day.cond.why.1`: Eyebrow: the sign of the day. `almanac.hub`: Year tile: painting. `almanac.year`: Year switch: year names / Energy tile: year name / Zodiac tile: painting of the year / Zodiac tile: headline. `almanac.year.unwritten`: Year switch: year names / Painting of the year / Headline: year name. `almanac.year.energy.close`: Back row: year name / Closing line / Next row: headline of the zodiac reading. `almanac.year.energy.open`: Back row: year name / Headline: year name. `almanac.year.energy.portrait`: Back row: year name. `almanac.year.energy.reactions`: Back row: year name / Lock line: the whole year opens with Advisor. `almanac.year.energy.signs`: Back row: year name / Two signs teaser / Next row: headline of the zodiac reading. `almanac.year.measures.domain`: Back row: year name. `almanac.year.measures.open`: Back row: year name / Teaser for the rest of the year / Lock line: the whole year opens with Advisor. `almanac.year.zodiac.animal`: Back row: year name / Section heading. `almanac.year.zodiac.months`: Back row: year name. `almanac.year.zodiac.open`: Back row: year name / Painting of the year / Headline: year name / Lunar year line / Contents: section titles under each part. `almanac.year.zodiac.stars`: Back row: year name / Lock line: the whole year opens with Advisor. `almanac.year.zodiac.meetings`: Back row: year name. `almanac.year.zodiac.turns`: Back row: year name.
 - `ANIMAL × 12`, 1 field on 1 page. `almanac.year`: Zodiac tile: the animal of the year.
 - `WORLD_YEAR × 9`, 4 fields on 2 pages. `almanac.year.energy.open`: Contents: section titles under each part. `almanac.year.energy.signs`: Sign box: hexagram figure / Sign box: sign name / World’s sign: part paragraph.
 - `PERIOD × 3`, 9 fields on 7 pages. `almanac.day`: Header: three keywords. `almanac.day.sits.work.energy`: Loudness ripples. `almanac.hub`: Day tile: three keywords / Month tile: three keywords / Year tile: three keywords. `almanac.month`: Header: three keywords. `almanac.month.sits.work.energy`: Loudness ripples. `almanac.year`: Energy tile: three keywords. `almanac.year.energy.open`: Three keywords.
@@ -564,14 +564,14 @@ One entry a family: the pages, and on each page the fields that draw it.
 ## M2 · Totals
 
 <!-- GENERATED:datamap:totals START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
 
 | What | Count | Split |
 |---|---|---|
 | Axes | 133 | By kind: primitive 37, computed 46, compound 29, pair 7, calendar 8, form 5, alternate 1. By status: live 122, obsolete 11. New: 25 (to write 11, part only 14) |
 | Variables | 359 | By status: live 332, partial 7, planned 11, dormant 9. And 14 keys that steer a lookup and hold no content |
-| Pages | 135 | By area: firstrun 12, revelation 6, reading 25, guidance 28, codex 2, almanac 36, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 90, catalogue 11, utility 8. Read from code and not walked: 7 |
-| Fields | 1,045 | 1,609 bindings to variables. By type: text.reading 159, text.vocab 213, text.template 122, text.teaser 19, icon 95, image 144, metric 85, derived 208. Singleton 239, shown whole 9 |
+| Pages | 136 | By area: firstrun 12, revelation 6, reading 25, guidance 28, codex 2, almanac 37, compat 14, profile 7, upgrade 3, app 2. By kind: art 6, flow 20, reading 90, catalogue 11, utility 9. Read from code and not walked: 8 |
+| Fields | 1,050 | 1,618 bindings to variables. By type: text.reading 159, text.vocab 212, text.template 123, text.teaser 19, icon 95, image 146, metric 85, derived 211. Singleton 239, shown whole 9 |
 | Obsolete rows | 272 | written_no_page 63, old_design_only 20, parked_by_ruling 4, retired_ore 127, held_empty 8, axis_obsolete 12, icon_unused 30, image_unused 8 |
 
 ### Variables by type and status, and their units
@@ -621,12 +621,12 @@ One unit for each number, and the same numbers in this document, in the workbook
 
 | Flag | Total | Bindings of those fields |
 |---|---|---|
-| `NEW_AXIS` | 25 axes, 41 variables, 81 fields (axes: 11 to write, 14 part only) | 91 |
-| `SPECIAL_FAMILY` | 67 axes, 116 variables, 218 fields | 278 |
+| `NEW_AXIS` | 25 axes, 41 variables, 84 fields (axes: 11 to write, 14 part only) | 94 |
+| `SPECIAL_FAMILY` | 67 axes, 116 variables, 221 fields | 281 |
 | `COUNT_UNPROVEN` | 0 axes, 2 variables, 4 fields | 4 |
 | `AXIS_CHANGED` | 10 axes, 120 variables |   |
 | `NO_DOOR` | 78 obsolete rows |   |
-| `NOT_IN_STATION` | 88 variables, 311 fields | 450 |
+| `NOT_IN_STATION` | 88 variables, 311 fields | 452 |
 
 ### Pages and fields by area
 
@@ -637,9 +637,9 @@ One unit for each number, and the same numbers in this document, in the workbook
 | Reading | 25 | 285 | 409 |
 | Guidance | 28 | 275 | 482 |
 | Codex | 2 | 8 | 16 |
-| Almanac | 36 | 272 | 458 |
+| Almanac | 37 | 278 | 468 |
 | Compatibility | 14 | 107 | 122 |
-| Profile | 7 | 25 | 30 |
+| Profile | 7 | 24 | 29 |
 | Upgrade | 3 | 7 | 7 |
 | App shell | 2 | 0 | 0 |
 
@@ -650,7 +650,7 @@ One unit for each number, and the same numbers in this document, in the workbook
 ## M3 · The axis family catalogue (was §1)
 
 <!-- GENERATED:datamap:axes START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
 
 133 axes: 122 live and 11 obsolete. An axis family is a class of archetypes: the smallest set of chart facts a field's content differs by. Its count is the number of variants that must exist. A compound is shown with `·` between its parts, and its id joins them with `_`.
 
@@ -662,12 +662,12 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
-| `ELEMENT` | The five elements | 5 |   | `ELEMENT` | 14 | 312 |   |
+| `ELEMENT` | The five elements | 5 |   | `ELEMENT` | 14 | 316 |   |
 | `POLARITY` | Yang and yin | 2 |   |   | 2 | 6 |   |
 | `STEM` | The ten Day Masters | 10 |   | `STEM` | 17 | 156 |   |
-| `BRANCH` | The twelve branches | 12 |   |   | 1 | 4 |   |
+| `BRANCH` | The twelve branches | 12 |   |   | 1 | 3 |   |
 | `GOD` | The ten gods | 10 |   | `GOD` | 6 | 19 |   |
-| `FAMILY` | Function (the five families of the ten gods) | 5 |   | `FAMILY` | 14 | 84 | AXIS_CHANGED |
+| `FAMILY` | Function (the five families of the ten gods) | 5 |   | `FAMILY` | 14 | 85 | AXIS_CHANGED |
 | `CONDITION` | The condition of the Day Master | 3 |   | `CONDITION` | 10 | 33 | AXIS_CHANGED |
 | `REMEDY` | The remedy | 2 |   | `CONDITION` | 2 | 2 | AXIS_CHANGED |
 | `STRENGTH` | Strong or weak | 2 |   |   | 0 | 0 | NEW_AXIS (part only) |
@@ -690,9 +690,9 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 | `FUNCTION_MEASURE` | The fifteen function measures | 15 | FAMILY | `FUNCTION_METRICS` | 2 | 22 |   |
 | `DAY_MEASURE` | The five day measures | 5 |   |   | 5 | 13 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `DOMAIN_MEASURE` | The three measures of a part of life | 3 | DOMAIN |   | 2 | 4 | NEW_AXIS (to write), SPECIAL_FAMILY |
-| `TEMPLATED` | Written once | 1 |   | `TEMPLATED` | 75 | 156 | AXIS_CHANGED |
+| `TEMPLATED` | Written once | 1 |   | `TEMPLATED` | 75 | 157 | AXIS_CHANGED |
 | `CHART` | The whole chart | 1 |   |   | 7 | 19 |   |
-| `NONE` | No class | 0 |   |   | 12 | 235 |   |
+| `NONE` | No class | 0 |   |   | 12 | 236 |   |
 | `CODEX_ENTRY` | The entries of the Codex | 8 |   |   | 3 | 10 | SPECIAL_FAMILY |
 
 **Compound (26).** Two or more classes multiplied. The count is the product, less the cells the engine cannot reach.
@@ -778,7 +778,7 @@ Three tables follow: the catalogue by kind, then the basis and the proof of ever
 
 | Axis | Name | Count | Made of | Station folder | Variables | Bindings | Flags |
 |---|---|---|---|---|---|---|---|
-| `JIAZI` | The sixty signs | 60 | STEM × BRANCH |   | 17 | 32 | NEW_AXIS (to write), SPECIAL_FAMILY |
+| `JIAZI` | The sixty signs | 60 | STEM × BRANCH |   | 17 | 35 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `ANIMAL` | The twelve animals | 12 |   |   | 1 | 1 | SPECIAL_FAMILY |
 | `WORLD_YEAR` | The years with a world hexagram | 9 |   |   | 5 | 7 | NEW_AXIS (to write), SPECIAL_FAMILY |
 | `SOLAR_TERM` | The twelve month-opening terms | 12 |   |   | 0 | 0 | NEW_AXIS (part only), SPECIAL_FAMILY |
@@ -1130,7 +1130,7 @@ In taxonomy order. A class of up to thirty members is listed whole. A larger cla
 ## M4 · The variables (was §3 to §6)
 
 <!-- GENERATED:datamap:variables START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
 
 359 variables: one table a type, sorted by axis in the order of the catalogue. Dormant variables have a table of their own at the end, and 14 keys that hold no content follow them.
 
@@ -1584,7 +1584,7 @@ The map holds one variable for one set of words, whatever the number of copies (
 | `STEM.archetype_name` | station · STEM/\*.json · candidates.archetype_name | components/onboarding/WelcomeScreen.jsx:19 WELCOME_PLATES (a code copy the welcome screen reads). components/dashboard/UpgradeModal.jsx:31 ARCHETYPE_NAMES (a code copy the upgrade welcome reads) |
 | `STEM.dm_claims` | station · STEM/\*.json · candidates.dm_claims | content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149) |
 | `STEM.dm_mechanism` | station · STEM/\*.json · candidates.dm_mechanism | content/reading/readingContent.js:14 DM_READING (a code copy the Mentor is sent, components/dashboard/consultantPayload.js:149) |
-| `tpl_relation_row · pattern` | code · components/journey/LadderViews.jsx · line 125 | components/journey/RunSequence.jsx:69. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171 and 216 |
+| `tpl_relation_row · pattern` | code · components/journey/LadderViews.jsx · line 125 | components/journey/RunSequence.jsx:69. components/journey/EnergyJourney.jsx:252. components/journey/FunctionReading.jsx:37. components/journey/MergedViews.jsx:382. components/dashboard/almanac/AlmanacYearB2.jsx:171, 216 and 345 |
 | `tpl_type · circle` | station · TEMPLATED/tpl_type.json · candidates.circle | components/dashboard/tabs/CompatB1.jsx:206 (the cta form typed as a literal, the headline of the compatibility door) |
 | `image.dot_sign` | asset · /concept-arts/dots/dotf-{el}.png · InkDot · journey/inkDot.jsx | components/journey/journey.css:71 (the five plates embedded as data URIs for the wheel nodes) |
 | `code.almanacResolve.LIFT_WORD` | code · components/dashboard/almanac/almanacResolve.js · LIFT_WORD | components/reading/chaptersResolve.js:30 LIFT_WORD (the same five words, read by Life Chapters) |
@@ -1648,9 +1648,9 @@ These never change with the chart, so they are not variables. A page counts them
 ## M5 · The pages: index (was §9)
 
 <!-- GENERATED:datamap:pageindex START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
 
-135 pages and 1,045 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
+136 pages and 1,050 fields. The tables of every page, one row a field in the form `[UI Field] - [Var] - [AXIS] × [Count]`, are in the generated companion [REA_03A](REA_03A_Data_Variable_Map_Pages.md). They are a file of their own so that each document stays small enough for github.com to render. This index lists every page by area, then in the order of the source. A page id names a page template, not a numbered page: a reading whose page count changes with the chart is one template for each kind of page.
 
 | Area | Page | Name | Kind | Tiers | Fields | Bindings |
 |---|---|---|---|---|---|---|
@@ -1750,6 +1750,7 @@ These never change with the chart, so they are not variables. A page counts them
 | Almanac | [`almanac.month.sits.work.five`](REA_03A_Data_Variable_Map_Pages.md#almanac-month-sits-work-five) | The Almanac, month, the Advisor's workings (a page the door adds): five | reading | Advisor | 6 | 10 |
 | Almanac | [`almanac.month.sits.work.land`](REA_03A_Data_Variable_Map_Pages.md#almanac-month-sits-work-land) | The Almanac, month, the Advisor's workings (a page the door adds): land | reading | Advisor | 8 | 14 |
 | Almanac | [`almanac.year`](REA_03A_Data_Variable_Map_Pages.md#almanac-year) | The Almanac, year: the year switch and the three tiles | catalogue | Free, Seeker, Advisor | 16 | 22 |
+| Almanac | [`almanac.year.unwritten`](REA_03A_Data_Variable_Map_Pages.md#almanac-year-unwritten) | The Almanac, year: a year with no reading yet | utility | Free, Seeker, Advisor | 6 | 10 |
 | Almanac | [`almanac.year.energy.close`](REA_03A_Data_Variable_Map_Pages.md#almanac-year-energy-close) | The Almanac, year, the year's energy: close | reading | Free, Seeker, Advisor | 4 | 5 |
 | Almanac | [`almanac.year.energy.open`](REA_03A_Data_Variable_Map_Pages.md#almanac-year-energy-open) | The Almanac, year, the year's energy: open | reading | Free, Seeker, Advisor | 9 | 24 |
 | Almanac | [`almanac.year.energy.portrait`](REA_03A_Data_Variable_Map_Pages.md#almanac-year-energy-portrait) | The Almanac, year, the year's energy: portrait | reading | Free, Seeker, Advisor | 8 | 16 |
@@ -1782,7 +1783,7 @@ These never change with the chart, so they are not variables. A page counts them
 | Profile | [`profile.chart`](REA_03A_Data_Variable_Map_Pages.md#profile-chart) | The birth chart (four pillars) | reading | Free, Seeker, Advisor | 11 | 14 |
 | Profile | [`profile.hour.intro`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-intro) | Finding your hour: intro | flow | Free, Seeker, Advisor | 0 | 0 |
 | Profile | [`profile.hour.question`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-question) | Finding your hour: question | flow | Free, Seeker, Advisor | 2 | 2 |
-| Profile | [`profile.hour.result`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-result) | Finding your hour: result | flow | Free, Seeker, Advisor | 6 | 7 |
+| Profile | [`profile.hour.result`](REA_03A_Data_Variable_Map_Pages.md#profile-hour-result) | Finding your hour: result | flow | Free, Seeker, Advisor | 5 | 6 |
 | Profile | [`profile.recovery`](REA_03A_Data_Variable_Map_Pages.md#profile-recovery) | The password recovery sheet (from code, not walked) | utility | Free, Seeker, Advisor | 0 | 0 |
 | Upgrade | [`upgrade.ceremony`](REA_03A_Data_Variable_Map_Pages.md#upgrade-ceremony) | The purchase ceremony (from code, not walked) | art | Free, Seeker, Advisor | 2 | 2 |
 | Upgrade | [`upgrade.sheet`](REA_03A_Data_Variable_Map_Pages.md#upgrade-sheet) | The upgrade sheet | utility | Free, Seeker, Advisor | 2 | 2 |
@@ -1797,7 +1798,7 @@ These never change with the chart, so they are not variables. A page counts them
 ## M6 · Obsolete (was §8)
 
 <!-- GENERATED:datamap:obsolete START -->
-<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash 1fcbc1e0fe14). Do not edit between the marks. -->
+<!-- Made by Elementum_App/tools/build-data-var-map.mjs from Reading/Database/datamap/ (source hash aabb6eadd273). Do not edit between the marks. -->
 
 272 rows: what the app holds and the new design does not use. Nothing here is deleted: the content stays where the row says it lives. Grouped by status. Reasons are quoted from the station as written. Nothing in this list is authored further until the owner rules on it.
 
@@ -1902,12 +1903,12 @@ Drawn only where the design switch is off. To be deleted when the new design is 
 | `tpl_verdict_line · clauses` | variable, text.template | `ROLE_STATE × 8` | 12 | TEMPLATED/tpl_verdict_line.json · candidates.clauses | Drawn only where the design switch is off. To be deleted on release (ruling 11). settled from the code: static: the pole and verb line of the older shelf pills | NO_DOOR |
 | `legacy.manual` | page |   |   | src/components/dashboard/EnergyManualScreen.jsx. Its text: src/content STEM_CARD_DATA and TG_CARD_DATA, held in the station only as \_\_ore (STEM and GOD files) | The Energy Manual opens by its route alone. No door of the new design leads to it (work/1a/pages.json obsolete_pages, ruling 11). To be deleted on release. Replaced by: The readings of the new design: reading.daymaster.\*, reading.dm.\*, guidance.domain.\*, guidance.chapters.\*. | NO_DOOR |
 | `legacy.energy.domains` | page |   |   | src/components/journey/JourneyStage.jsx (the block elSec === 'dom', near line 1461) and EnergyJourney.jsx DomainMap and DomainTiles. Station: POSITION/\*.json and GOD/\*.json | The domains section of an energy (the journey screen elsec with the part dom) is still drawn by the journey stage, and no door of the new design opens it: the new energy page is two tiles (EP1) and its doors lead to the parts mech and fn only (JourneyStage.jsx:1048 to 1050. The door openSec('dom') at line 1067 and line 1129 sits in the branch the switch turns off). The dev hook \_\_journeyGo('elsec', el, 'dom') alone reaches it. Replaced by: guidance.domain.\* (the Domains reading in Guidance) and reading.energy.fn.where (the three doors of an energy to grow). | NO_DOOR |
-| `almanac.year.fallback.page` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 535 to 543, 550 and 564 to 567 (TopAreas at 336, Ribbon at 217) | AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530). Replaced by: almanac.year and its three readings (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
-| `almanac.year.fallback.yr-sec` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 532, 545 to 549, 551 and 555 to 563 | AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530). Replaced by: almanac.year and its three readings (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
-| `almanac.year.fallback.yr-close` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, line 552 | AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530). Replaced by: almanac.year and its three readings (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
-| `almanac.year.fallback.lock` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 553, 554 and 558 | AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530). Replaced by: almanac.year and its three readings (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
-| `almanac.year.fallback.behind` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 568 to 569 | AlmanacYearB2.jsx:101 draws this older layout (Fallback, AlmanacYearB1) when the picked year has no reading or the model fails. With the clock of today every year the switch offers has a reading, so no reader meets it. From 4 February 2027 the year before (the Fire Horse year in its lived form) and the year after (the Earth Monkey year) have none, and a Seeker or Advisor who picks one lands here. AlmanacYearB1 keeps its own switch state, so it opens on this year in the older layout. Picking the empty year again inside it falls through to AlmanacYearOld (line 530). Replaced by: almanac.year and its three readings (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
-| `almanac.year.old` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearOld, lines 578 to 602 | The year page before the year reading was written: the Almanac hero and, for Advisor, the energy card, the landing card, eight parts of life, the months and the decade. Free and Seeker see one lock line. With the design switch on it shows only as the last fallback: AlmanacYearB1 (line 530) hands over to it when the picked year has no reading. The census met it for a date before 3 February 2026. Replaced by: almanac.year and its three readings (AlmanacYearB2.jsx). For the owner: Reached only through two fallbacks in a row. Listed for reference. |   |
+| `almanac.year.fallback.page` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 535 to 543, 550 and 564 to 567 (TopAreas at 336, Ribbon at 217) | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
+| `almanac.year.fallback.yr-sec` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 532, 545 to 549, 551 and 555 to 563 | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
+| `almanac.year.fallback.yr-close` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, line 552 | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
+| `almanac.year.fallback.lock` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 553, 554 and 558 | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
+| `almanac.year.fallback.behind` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearB1, lines 568 to 569 | No longer reached (ruling Q12 of 4 December). Until then AlmanacYearB2.jsx:101 drew this older layout (Fallback, AlmanacYearB1) when the picked year had no reading or the model failed, and it opened on this year, not on the year picked. A year with no reading now opens the page almanac.year.unwritten in the new layout. AlmanacYearB1 stays in AlmanacViews.jsx with no caller, to be deleted on release. Replaced by: almanac.year and its three readings, and almanac.year.unwritten for a year with no reading (AlmanacYearB2.jsx). For the owner: A defect of the year switch to rule on (ruling 24). The need is on the year variables: one year sign and one lived form a year (JIAZI). |   |
+| `almanac.year.old` | page |   |   | src/components/dashboard/almanac/AlmanacViews.jsx · AlmanacYearOld, lines 578 to 602 | The year page before the year reading was written: the Almanac hero and, for Advisor, the energy card, the landing card, eight parts of life, the months and the decade. Free and Seeker see one lock line. With the design switch on it is no longer reached (ruling Q12 of 4 December): AlmanacYearB1, which handed over to it (line 530), has no caller. The census met it for a date before 3 February 2026. Replaced by: almanac.year and its three readings (AlmanacYearB2.jsx). For the owner: Not reached where the design switch is on. It is the year page of elementum.life until the release. Listed for reference. |   |
 
 ### `parked_by_ruling` · 4 rows
 
@@ -1915,10 +1916,10 @@ Parked by an owner ruling. The code stays and nothing opens it.
 
 | Id | What | Axis × count | Units | Lives in | Why, and what replaced it | Flags |
 |---|---|---|---|---|---|---|
-| `tpl_self_report · chapter_element` | variable, text.template | `SELF_REPORT_CHAPTER·ELEMENT × 25` | 25 | TEMPLATED/tpl_self_report.json · candidates.chapter_element | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22). |   |
-| `tpl_self_report · domain_element` | variable, text.template | `SELF_REPORT_DOMAIN·ELEMENT × 25` | 25 | TEMPLATED/tpl_self_report.json · candidates.domain_element | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22). |   |
-| `tpl_self_report · catalyst_close` | variable, text.template | `ELEMENT × 5` | 5 | TEMPLATED/tpl_self_report.json · candidates.catalyst_close | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it A reader who owns a Self-Report still has it sent to the Mentor (consultantPayload.js:162, ruling 22). |   |
-| `legacy.selfreport` | page |   |   | src/components/dashboard/SelfReportScreen.jsx and src/content/selfReportContent.js. Station: TEMPLATED/tpl_self_report.json | Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). A reader who owns one still has it sent to the Mentor (consultantPayload.js:162). | NO_DOOR |
+| `tpl_self_report · chapter_element` | variable, text.template | `SELF_REPORT_CHAPTER·ELEMENT × 25` | 25 | TEMPLATED/tpl_self_report.json · candidates.chapter_element | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it The new design no longer sends a Self-Report to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162). |   |
+| `tpl_self_report · domain_element` | variable, text.template | `SELF_REPORT_DOMAIN·ELEMENT × 25` | 25 | TEMPLATED/tpl_self_report.json · candidates.domain_element | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it The new design no longer sends a Self-Report to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162). |   |
+| `tpl_self_report · catalyst_close` | variable, text.template | `ELEMENT × 5` | 5 | TEMPLATED/tpl_self_report.json · candidates.catalyst_close | Parked by owner ruling GD14: the Self-Report has no door and its code stays. settled from the code: parked by ruling GD14: the route app-selfreport still opens and the Guidance hub has no door to it The new design no longer sends a Self-Report to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162). |   |
+| `legacy.selfreport` | page |   |   | src/components/dashboard/SelfReportScreen.jsx and src/content/selfReportContent.js. Station: TEMPLATED/tpl_self_report.json | Parked by owner ruling GD14: the Self-Report has no door in the new design and its code stays (rulings 11 and 22). The new design no longer sends it to the Mentor (ruling Q11 of 4 December, consultantPayload.js:139 and 162). Its screen no longer says it does: the two lines of the purchase step that named the Mentor leave it out (PurchaseGate, SelfReportScreen.jsx). | NO_DOOR |
 
 ### `retired_ore` · 127 rows
 

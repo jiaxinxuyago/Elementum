@@ -50,6 +50,7 @@
       "almanac.month.sits.behind",
       "almanac.month.sits.open",
       "almanac.year",
+      "almanac.year.unwritten",
       "almanac.year.energy.open",
       "almanac.year.measures.open",
       "almanac.year.zodiac.months",
@@ -423,6 +424,14 @@
       "page": "almanac.year",
       "field": "Zodiac tile: dates of the year",
       "shown": "Zodiac tile: dates of the year - derived.date - no axis",
+      "type": "derived",
+      "from": "free",
+      "flags": []
+    },
+    {
+      "page": "almanac.year.unwritten",
+      "field": "Dates of the year",
+      "shown": "Dates of the year - derived.date - no axis",
       "type": "derived",
       "from": "free",
       "flags": []

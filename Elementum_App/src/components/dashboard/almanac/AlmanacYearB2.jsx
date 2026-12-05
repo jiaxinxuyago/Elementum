@@ -26,7 +26,7 @@
 // Every word of the reading is the year-reading session's (yearResolve.js,
 // REA_20). This file only places it. The shared pieces of the Almanac come
 // in as `kit` from AlmanacViews.jsx, so the two files do not import each
-// other. A year whose words are not written falls back to the page before.
+// other. A year whose words are not written stays in this layout (YearUnwritten, at the foot of this file: F6).
 // ===================================================================
 import React from 'react';
 import { useChart, isHourUnknown } from '../../../store/chartContext.jsx';
@@ -77,7 +77,7 @@ function SixBars({ rows, kit, lived, onPick = null, has = null }) {
 }
 
 export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
-  const { Use, Sprite, Dot, Back, Words, Meter, YearArt, Hexagram, YearSwitch, Ribbon, useModel, Fallback, YEAR_ANIMAL, HEX_LINES, fmt } = kit;
+  const { Use, Sprite, Dot, Back, Words, Meter, YearArt, Hexagram, YearSwitch, Ribbon, useModel, YEAR_ANIMAL, HEX_LINES, fmt } = kit;
   const { tier, chart, birthData } = useChart(); const { openUpgrade } = useUpgrade();
   const today = isoDay(new Date());
   const [which, setWhich] = React.useState('now');
@@ -85,7 +85,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
   const plan = React.useMemo(() => yearPlan(today, tier), [today, tier]);
   const item = plan.find((x) => x.which === which) || plan.find((x) => x.which === 'now');
   const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
-  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
+  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return false; } }, [chart, item.date, item.lived, bd, birthData]);   // null: the year has no reading. false: reading it failed
   const m = useModel('year', item.date);
   // the three years of the switch, named by the year's own element and animal (never the reader's)
   const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier, YEAR_ANIMAL]);
@@ -97,8 +97,8 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
     if (typeof window !== 'undefined' && window.scrollY) window.scrollTo(0, 0);
   }, [page, which]);
   // the year's painting for the zodiac page: its animal in its element's season when that one is painted, the element's season until then
-  const art = useArtSrc(y ? sectionArt('yearsign', `${y.sign.element}_${y.sign.animal}`) : null, y ? sectionArt('year', y.sign.element) : null);
-  if (!y || !m) return <Fallback onBack={onBack} onOpenCodex={onOpenCodex} />;
+  const bare = React.useMemo(() => yearBare(item.date, YEAR_ANIMAL), [item.date, YEAR_ANIMAL]); const signOf = y ? y.sign : bare; const art = useArtSrc(sectionArt('yearsign', `${signOf.element}_${signOf.animal}`), sectionArt('year', signOf.element));
+  if (!y || !m) return y === null ? <YearUnwritten kit={kit} sign={signOf} m={m} art={art} tabs={tabs} which={item.which} onPick={setWhich} onLocked={(it) => openUpgrade?.(it.locked)} onBack={onBack} top={top} /> : <main className="al"><Back label="Almanac · Year" onBack={onBack} /></main>;   // F6: the line that the reading is being written shows only for a year with no reading. A failed model shows the Back row alone, as the other Almanac pages do
 
   const depth = item.depth; const full = depth === 'seeker' || depth === 'advisor'; const adv = depth === 'advisor';
   const S = y.sign; const e = m.energy; const lived = !!item.lived;
@@ -321,6 +321,31 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
     <main className="al yc" ref={top}><Sprite />
       {back}
       {reader('measures', landTitle, null, mSections)}
+    </main>
+  );
+}
+
+// F6 (owner Q12, 2026-12-04: "A plain 'being written' page"). A year with no reading opens in this layout, on the year
+// the reader picked: what a written year opens on (its painting, its dates, its name, its sign) and one line in place
+// of the reading. The older year layouts are not reached from here. It is added at the foot of the file so that no
+// line above moves. This file draws only where the design pass is on (AlmanacYear, AlmanacViews.jsx).
+// A year's sign with no reading to give it: the element of its stem and the animal of its branch, as the switch names it.
+const yearBare = (date, YEAR_ANIMAL) => { const p = periodOf('year', date); return { element: STEM_ELEM[p.stem], animal: YEAR_ANIMAL[p.branch], start: p.start, end: p.end }; };
+function YearUnwritten({ kit, sign, m, art, tabs, which, onPick, onLocked, onBack, top }) {
+  const { Sprite, Dot, Back, YearSwitch, fmt } = kit;
+  return (
+    <main className="al yc" ref={top}><Sprite />
+      <Back label="Almanac · Year" onBack={onBack} />
+      <YearSwitch items={tabs} which={which} onPick={onPick} onLocked={onLocked} />
+      <section className="alp paper yc-unwritten">
+        <div className="alp-sec">
+          {art.src ? <img className="paper-art yc-art" src={art.src} alt="" /> : null}
+          <span className="paper-ey">{fmt(sign.start)} {sign.start.slice(0, 4)} to {fmt(sign.end)} {sign.end.slice(0, 4)}</span>
+          <h1 className="paper-h">The {sign.element} {sign.animal} year</h1>
+          <span className="yc-pfn"><Dot el={sign.element} size={30} />{m ? `${m.energy.el} is your ${m.energy.fn}` : null}</span>
+          <p className="paper-p">The reading for the {sign.element} {sign.animal} year is being written.</p>
+        </div>
+      </section>
     </main>
   );
 }
