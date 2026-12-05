@@ -268,3 +268,75 @@ every file that changed its name or its bytes, with the names of chunks taken ou
   replace: before 'flex`,alignItems:`center`,gap:5},children:[`Ask `,' [['h']]  after [['p']]
 
 --- what changed in assets/HorizonHeader.js (names of chunks taken out) ---
+  replace: before 'import{' [['b']]  after [['_']]
+  replace: before 'import{bt as e,' [['p']]  after [['f']]
+
+--- what changed in assets/MonthPage.js (names of chunks taken out) ---
+  replace: before 's,p as c,r as l,u,y as d}from"./tokens.js";import{' [['C']]  after [['b']]
+  replace: before ',r as l,u,y as d}from"./tokens.js";import{Ct as f,' [['d']]  after [['f']]
+  replace: before 'u,y as d}from"./tokens.js";import{Ct as f,dt as p,' [['pt']]  after [['r']]
+  replace: before '}from"./tokens.js";import{Ct as f,dt as p,pt as m,' [['r']]  after [['ut']]
+  replace: before 'cViews.js";import{t as v}from"./BackBar.js";var y=' [['m']]  after [['p']]
+  replace: before '})}var x=e(f(),1),S=!0;function C(e){let{chart:t}=' [['p']]  after [['h']]
+  replace: before 'clarations`]};function O({onBack:e}){let{chart:t}=' [['p']]  after [['h']]
+  replace: before 'etMonth(),d=w[a],f=t?.dayMaster?.element||`Metal`,' [['m']]  after [['p']]
+  replace: before 'yMaster?.element||`Metal`,m=t?.currentFlowMonth,_=' [['m']]  after [['p']]
+  replace: before 'etal`,m=t?.currentFlowMonth,_=m?.stemElement||f,x=' [['m']]  after [['p']]
+  replace: before 'currentFlowMonth,_=m?.stemElement||f,x=m?.stem?`${' [['m']]  after [['p']]
+  replace: before 'owMonth,_=m?.stemElement||f,x=m?.stem?`${m.stem}${' [['m']]  after [['p']]
+  replace: before 'rginTop:6},children:(0,y.jsx)(g,{pigment:_,artSrc:' [['h']]  after [['m']]
+
+--- what changed in assets/ReadingDayMasterScreen.js (names of chunks taken out) ---
+  replace: before 'import{a as e}from"./rolldown-runtime.js";import{' [['C']]  after [['b']]
+  replace: before 'a as e}from"./rolldown-runtime.js";import{Ct as t,' [['p']]  after [['f']]
+
+--- what changed in assets/ReadingPillarChartScreen.js (names of chunks taken out) ---
+  replace: before 'import{' [['p']]  after [['f']]
+
+--- what changed in assets/SelfReportScreen.js (names of chunks taken out) ---
+  replace: before 's s,r as c,u as l,y as u}from"./tokens.js";import{' [['Ct']]  after [['B']]
+  replace: before ' l,y as u}from"./tokens.js";import{Ct as d,D as f,' [['H']]  after [['N']]
+  replace: before '"./tokens.js";import{Ct as d,D as f,H as p,O as m,' [['P']]  after [['V']]
+  replace: before 'ns.js";import{Ct as d,D as f,H as p,O as m,P as h,' [['V']]  after [['_']]
+  insert: before 'import{Ct as d,D as f,H as p,O as m,P as h,V as g,' [['']]  after [['bt as ']]
+  replace: before 's f,H as p,O as m,P as h,V as g,_,dt as v,ft as y,' [['p']]  after [['n']]
+  replace: before ' p,O as m,P as h,V as g,_,dt as v,ft as y,pt as b,' [['r']]  after [['u']]
+  replace: before 's";import{t as C}from"./HorizonHeader.js";var w=e(' [['d']]  after [['_']]
+  replace: before '{t as C}from"./HorizonHeader.js";var w=e(d(),1),T=' [['b']]  after [['y']]
+  replace: before ':t,hasSelfReport:o,chart:l,refreshEntitlements:u}=' [['v']]  after [['x']]
+  replace: before 'Report:o,chart:l,refreshEntitlements:u}=v(),{user:' [['d']]  after [['_']]
+  replace: before 'ort:o,chart:l,refreshEntitlements:u}=v(),{user:d}=' [['y']]  after [['v']]
+  replace: before 'reshEntitlements:u}=v(),{user:d}=y(),{openUpgrade:' [['b']]  after [['y']]
+  replace: before 'hEntitlements:u}=v(),{user:d}=y(),{openUpgrade:b}=' [['_']]  after [['g']]
+  replace: before 'tlements:u}=v(),{user:d}=y(),{openUpgrade:b}=_(),[' [['x']]  after [['b']]
+  replace: before 'State)(`idle`),R=k(),z=e=>{if(typeof window>`u`||!' [['h']]  after [['p']]
+  replace: before 'w>`u`||!h.selfReportCheckout)return;let t=new URL(' [['h']]  after [['p']]
+  replace: before 'g`)}else window.location.href=t.toString()},B=()=>' [['d']]  after [['_']]
+  replace: before 'else window.location.href=t.toString()},B=()=>d?z(' [['d']]  after [['_']]
+  replace: before 'ng()},B=()=>d?z(d):A(!0);(0,w.useEffect)(()=>{if(!' [['d']]  after [['_']]
+  replace: before 'u`)return;let e=null;try{e=sessionStorage.getItem(' [['p']]  after [['h']]
+  replace: before 'em(p),e===`selfreport`&&sessionStorage.removeItem(' [['p']]  after [['h']]
+  replace: before 'elfreport`&&!o&&queueMicrotask(()=>L(`resume`))},[' [['d']]  after [['_']]
+  replace: before ":`Checkout didn't open? Reopen it →`,onFoot:()=>z(" [['d']]  after [['_']]
+  replace: before ' Reopen it →`,onFoot:()=>z(d)}):!o&&M===`resume`&&' [['d']]  after [['_']]
+  replace: before '`resume`&&d?(0,T.jsx)(P,{headline:`Signed in as ${' [['d']]  after [['_']]
+  replace: before 'taLabel:`Continue to checkout — ${m}`,onCta:()=>z(' [['d']]  after [['_']]
+  replace: before 't`})]}):(0,T.jsx)(N,{tier:t,onBuy:B,onUpgrade:()=>' [['b']]  after [['y']]
+  replace: before 'nBuy:B,onUpgrade:()=>b(`Self-Report`)}),(0,T.jsx)(' [['g']]  after [['d']]
+  replace: before 'nUpgrade:()=>b(`Self-Report`)}),(0,T.jsx)(g,{open:' [['x']]  after [['b']]
+  replace: before '-time calibration that tunes your readings, and `,' [['x']]  after [['b']]
+  replace: before ',lineHeight:1.5},children:[`Feeds directly into `,' [['x']]  after [['b']]
+
+--- what changed in assets/YearPage.js (names of chunks taken out) ---
+  replace: before 's s,r as c,u as l,y as u}from"./tokens.js";import{' [['C']]  after [['b']]
+  replace: before ' c,u as l,y as u}from"./tokens.js";import{Ct as d,' [['d']]  after [['f']]
+  replace: before 'l,y as u}from"./tokens.js";import{Ct as d,dt as f,' [['pt']]  after [['r']]
+  replace: before '}from"./tokens.js";import{Ct as d,dt as f,pt as p,' [['r']]  after [['ut']]
+  replace: before 'import{t as _}from"./BackBar.js";var v=e(d(),1),y=' [['p']]  after [['f']]
+  replace: before ' v=e(d(),1),y=p(),b=!0;function x(e){let{chart:t}=' [['f']]  after [['m']]
+  replace: before 'ter`,`Water`];function w({onBack:e}){let{chart:r}=' [['f']]  after [['m']]
+  replace: before '?`${i.stem}${i.branch||``}`:null,d=S[c]||`A year`,' [['p']]  after [['f']]
+  replace: before 'rginTop:6},children:(0,y.jsx)(g,{pigment:c,artSrc:' [['m']]  after [['p']]
+  replace: before 'o}${u?` · ${u}`:``} · ${c} Year`,title:d,subtitle:' [['p']]  after [['f']]
+
+--- what changed in assets/appCore.js (names of chunks taken out) ---
