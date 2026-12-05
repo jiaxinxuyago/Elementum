@@ -1,0 +1,2681 @@
+before: 336 files   after: 334 files
+gone: 2  assets/DevBar-_-1O_2pV.js, assets/pricing-BbylsL9F.js
+new: 0  
+same name and same bytes: 301
+renamed (the hash in the name changed): 31
+same name, other bytes: 2  index.html, sw.js
+
+every file that changed its name or its bytes, with the names of chunks taken out and the short names of exports taken out:
+  OTHER CODE  assets/AIConsultantScreen-DwhJGKSi.js  ->  assets/AIConsultantScreen-BNFXB4t5.js   (12652 -> 12822 bytes)
+  OTHER CODE  assets/AlmanacViews-CvkBbHwZ.js  ->  assets/AlmanacViews-n25tvKKf.js   (58609 -> 58607 bytes)
+  same code   assets/BackBar-Di8T9Son.js  ->  assets/BackBar-DUmcNnqE.js
+  OTHER CODE  assets/ChartResonanceScreen-D6cdypPG.js  ->  assets/ChartResonanceScreen-B3x8PiNr.js   (7216 -> 7325 bytes)
+  OTHER CODE  assets/CodexScreen-CAwaOtJe.js  ->  assets/CodexScreen-C0fwRNr8.js   (9526 -> 9526 bytes)
+  OTHER CODE  assets/CompatFriendFlow-BnXrPw9U.js  ->  assets/CompatFriendFlow-CgHplE12.js   (23419 -> 23417 bytes)
+  same code   assets/DayPage-C3XhS3mq.js  ->  assets/DayPage-ZmIjqIcS.js
+  OTHER CODE  assets/ElementalDrawScreen-zgH9uMqg.js  ->  assets/ElementalDrawScreen-CW819j2s.js   (7714 -> 7714 bytes)
+  OTHER CODE  assets/EnergyManualScreen--WU5wCQK.js  ->  assets/EnergyManualScreen-Dk2S0Y1x.js   (7543 -> 7543 bytes)
+  same code   assets/HorizonHeader-CZXFGlAs.js  ->  assets/HorizonHeader-BprTLdXC.js
+  OTHER CODE  assets/MonthPage-CGQ3kuor.js  ->  assets/MonthPage-D20Uhri-.js   (6318 -> 6318 bytes)
+  OTHER CODE  assets/ReadingDayMasterScreen-DaJvYG3c.js  ->  assets/ReadingDayMasterScreen-8J179TOk.js   (12072 -> 12072 bytes)
+  OTHER CODE  assets/ReadingPillarChartScreen-DJ0f8srH.js  ->  assets/ReadingPillarChartScreen-CK1P2YJU.js   (5751 -> 6020 bytes)
+  OTHER CODE  assets/SelfReportScreen-CSsEMano.js  ->  assets/SelfReportScreen-BnR0KJSS.js   (13010 -> 13210 bytes)
+  OTHER CODE  assets/YearPage-C_cpYWN2.js  ->  assets/YearPage-CxIyyL4I.js   (4545 -> 4545 bytes)
+  same code   assets/almanac-BtamZur4.js  ->  assets/almanac-DUrkylY4.js
+  OTHER CODE  assets/appCore-DxO8DSjI.js  ->  assets/appCore-Cr-ebGVd.js   (315430 -> 315440 bytes)
+  same code   assets/content-DGkXVvuK.js  ->  assets/content-RN86dCOD.js
+  same code   assets/content-Cvgr7CXw.js  ->  assets/content-DJTQ9_d3.js
+  same code   assets/depth-CDHHfwDt.js  ->  assets/depth-enU1Ja65.js
+  same code   assets/facesContent-BZzU8U6y.js  ->  assets/facesContent-DjZp6AZ1.js
+  OTHER CODE  assets/index-CrZfah7G.js  ->  assets/index-Byup1OQI.js   (704969 -> 705167 bytes)
+  OTHER CODE  assets/journeyDefs-D_FqudY9.js  ->  assets/journeyDefs-CQUslYLy.js   (18936 -> 18936 bytes)
+  OTHER CODE  assets/paperPage-BHsJtPf4.js  ->  assets/paperPage-BbzfNIbu.js   (16298 -> 16298 bytes)
+  same code   assets/pillars-C7rbD-Mh.js  ->  assets/pillars-PXfVeYKh.js
+  same code   assets/prod-Bv_2qBDh.js  ->  assets/prod-BjsduRb_.js
+  same code   assets/readingContent-KV75QT4O.js  ->  assets/readingContent-DvHR75HE.js
+  same code   assets/readingResolve-C7GBMvi1.js  ->  assets/readingResolve-DbH3ALm3.js
+  same code   assets/tokens-Cx57Fz8z.js  ->  assets/tokens-BJCox1Nd.js
+  OTHER CODE  assets/useReading-CA1nKq3Q.js  ->  assets/useReading-D56LVlM_.js   (2015 -> 2015 bytes)
+  same code   assets/yearSign-DDr9-pPj.js  ->  assets/yearSign-DLR2o1BH.js
+  OTHER CODE  index.html  ->  index.html   (2949 -> 2871 bytes)
+  OTHER CODE  sw.js  ->  sw.js   (4382 -> 4333 bytes)
+
+14 of 33 changed files hold the same code but for chunk names and the short names of exports. 19 hold other code: assets/AIConsultantScreen.js, assets/AlmanacViews.js, assets/ChartResonanceScreen.js, assets/CodexScreen.js, assets/CompatFriendFlow.js, assets/ElementalDrawScreen.js, assets/EnergyManualScreen.js, assets/MonthPage.js, assets/ReadingDayMasterScreen.js, assets/ReadingPillarChartScreen.js, assets/SelfReportScreen.js, assets/YearPage.js, assets/appCore.js, assets/index.js, assets/journeyDefs.js, assets/paperPage.js, assets/useReading.js, index.html, sw.js
+
+--- what changed in assets/AIConsultantScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  163 pieces only before, 174 pieces only after
+  after:   w,
+  before:  w }
+  after:   T }
+  before:  T }
+  after:   O }
+  before:  O }
+  after:   k }
+  before:  k }
+  after:   A }
+  before:  A,
+  after:   M,
+  before:  M }
+  after:   N }
+  before: var N=e(C(),
+  after:  var P=e(v(),
+  before: P=[`Wood`,
+  after:  F=[`Wood`,
+  before: F=e=>e&&T[e]||null,
+  before: I=[`Jan`,
+  after:  I=e=>e&&E[e]||null,
+  after:  L=[`Jan`,
+  before: function L(e,
+  after:  function R(e,
+  before: c=j(`year`,
+  after:  c=M(`year`,
+  before: let e=j(`month`,
+  after:  let e=M(`month`,
+  before: m:I[Number(e.start.slice(5,
+  after:  m:L[Number(e.start.slice(5,
+  before: c=A(new Date(a,
+  after:  c=j(new Date(a,
+  before: function R(e,
+  after:  function z(e,
+  before: r=w[n.stem]?.identity||{
+  after:  r=T[n.stem]?.identity||{
+  before: for(let t of P)try{
+  after:  for(let t of F)try{
+  before: persona:F(e.god),
+  after:  persona:I(e.god),
+  before: absent:F(r.absentGod),
+  before: lead:F(r.leadGod)}
+  after:  absent:I(r.absentGod),
+  after:  lead:I(r.leadGod)}
+  before: F(t?.zh)?{
+  before: persona:F(t.zh),
+  after:  I(t?.zh)?{
+  after:  persona:I(t.zh),
+  before: stemName:w[t.stem]?.identity?.archetypeName||null,
+  after:  stemName:T[t.stem]?.identity?.archetypeName||null,
+  before: date:S?A(e):e.toISOString().slice(0,
+  after:  date:w?j(e):e.toISOString().slice(0,
+  before: let t=D(e);
+  after:  let t=O(e);
+  before: persona:F(e.currentFlowDay.stemTenGod?.zh)}
+  after:  persona:I(e.currentFlowDay.stemTenGod?.zh)}
+  before: persona:F(e.currentFlowMonth.stemTenGod?.zh)}
+  after:  persona:I(e.currentFlowMonth.stemTenGod?.zh)}
+  before: persona:F(e.currentFlowYear.stemTenGod?.zh)}
+  after:  persona:I(e.currentFlowYear.stemTenGod?.zh)}
+  before: return S?L(e,
+  after:  return w?R(e,
+  before: persona:F(e.stemTenGod?.zh),
+  after:  persona:I(e.stemTenGod?.zh),
+  after:  ..._?{
+  after:  }
+  after:  :{
+  before: :null,
+  after:  :null}
+  after:  ,
+  before: dayMasterReading:k[n.stem]||null,
+  after:  dayMasterReading:A[n.stem]||null,
+  before: for(let t of P){
+  after:  for(let t of F){
+  before: n&&O[n]&&(e[t]={
+  before: persona:F(n),
+  before: ...O[n]}
+  after:  n&&k[n]&&(e[t]={
+  after:  persona:I(n),
+  after:  ...k[n]}
+  after:  ..._?{
+  after:  }
+  after:  :{
+  before: let n=E(e,
+  after:  let n=D(e,
+  after:  }
+  before: var z=y(),
+  before: B=v.llmWorkerUrl,
+  before: V=`elementum_consultant_consent_v1`,
+  before: H=()=>{
+  after:  var B=b(),
+  after:  V=x.llmWorkerUrl,
+  after:  H=`elementum_consultant_consent_v1`,
+  after:  U=()=>{
+  before: return localStorage.getItem(V)===`1`}
+  after:  return localStorage.getItem(H)===`1`}
+  before: U=e=>`elementum_consultant_chat_v1:${
+  after:  W=e=>`elementum_consultant_chat_v1:${
+  before: W=60,
+  before: G=e=>{
+  after:  G=60,
+  after:  K=e=>{
+  before: let t=JSON.parse(localStorage.getItem(U(e))||`[]`);
+  after:  let t=JSON.parse(localStorage.getItem(W(e))||`[]`);
+  before: K=`elementum_selfreport_v1`;
+  before: function q(){
+  after:  q=`elementum_selfreport_v1`;
+  after:  function J(){
+  before: return JSON.parse(localStorage.getItem(K)||`null`)}
+  after:  return JSON.parse(localStorage.getItem(q)||`null`)}
+  before: function J(e,
+  after:  function Y(e,
+  before: i=w[n]?.identity?.archetypeName||`${
+  after:  i=T[n]?.identity?.archetypeName||`${
+  before: function Y({
+  after:  function X({
+  before: =b(),
+  after:  =C(),
+  before: =_(),
+  after:  =y(),
+  before: N.useMemo)(()=>n?q():null,
+  after:  P.useMemo)(()=>n&&!_?J():null,
+  before: N.useMemo)(()=>R(t,
+  after:  P.useMemo)(()=>z(t,
+  before: N.useState)(H),
+  before: [y,
+  before: S]=(0,
+  before: N.useState)(!1),
+  before: C=a?`I've read your chart,
+  after:  P.useState)(U),
+  after:  [b,
+  after:  x]=(0,
+  after:  P.useState)(!1),
+  after:  w=_?`I've read your chart. I know what the chart says. Tell me what's actually on your mind.`:a?`I've read your chart,
+  before: [w,
+  before: T]=(0,
+  before: N.useState)(()=>G(r?.id)),
+  before: [E,
+  before: D]=(0,
+  before: N.useState)(``),
+  before: [O,
+  before: k]=(0,
+  before: N.useState)(``),
+  before: [A,
+  before: j]=(0,
+  before: N.useState)(!1),
+  before: P=(0,
+  before: N.useRef)(null),
+  after:  [T,
+  after:  E]=(0,
+  after:  P.useState)(()=>K(r?.id)),
+  after:  [D,
+  after:  O]=(0,
+  after:  P.useState)(``),
+  after:  [k,
+  after:  A]=(0,
+  after:  P.useState)(``),
+  after:  [j,
+  after:  M]=(0,
+  after:  P.useState)(!1),
+  before: N.useRef)(null),
+  before: I=e=>{
+  after:  P.useRef)(null),
+  after:  I=(0,
+  after:  P.useRef)(null),
+  after:  L=e=>{
+  before: D(``),
+  before: clearInterval(F.current),
+  before: F.current=setInterval(()=>{
+  after:  O(``),
+  after:  clearInterval(I.current),
+  after:  I.current=setInterval(()=>{
+  before: D(t.slice(0,
+  after:  O(t.slice(0,
+  before: n>=t.length&&(clearInterval(F.current),
+  before: T(t=>[...t,
+  after:  n>=t.length&&(clearInterval(I.current),
+  after:  E(t=>[...t,
+  before: D(``))}
+  after:  O(``))}
+  before: N.useEffect)(()=>(w.length||I(C),
+  before: ()=>clearInterval(F.current)),
+  after:  P.useEffect)(()=>(T.length||L(w),
+  after:  ()=>clearInterval(I.current)),
+  before: N.useEffect)(()=>{
+  after:  P.useEffect)(()=>{
+  before: let e=G(r.id);
+  before: e.length&&(clearInterval(F.current),
+  after:  let e=K(r.id);
+  after:  e.length&&(clearInterval(I.current),
+  before: D(``),
+  before: T(e)}
+  after:  O(``),
+  after:  E(e)}
+  before: N.useEffect)(()=>{
+  before: if(!(!r?.id||!w.length))try{
+  before: localStorage.setItem(U(r.id),
+  before: JSON.stringify(w.slice(-W)))}
+  after:  P.useEffect)(()=>{
+  after:  if(!(!r?.id||!T.length))try{
+  after:  localStorage.setItem(W(r.id),
+  after:  JSON.stringify(T.slice(-G)))}
+  before: [w,
+  after:  [T,
+  before: N.useEffect)(()=>{
+  before: P.current&&(P.current.scrollTop=P.current.scrollHeight)}
+  after:  P.useEffect)(()=>{
+  after:  F.current&&(F.current.scrollTop=F.current.scrollHeight)}
+  before: [w,
+  before: E]);
+  before: let L=async()=>{
+  before: let e=O.trim();
+  before: if(!e||E||y)return;
+  before: let t=[...w,
+  after:  [T,
+  after:  D]);
+  after:  let R=async()=>{
+  after:  let e=k.trim();
+  after:  if(!e||D||b)return;
+  after:  let t=[...T,
+  before: T(t),
+  before: k(``),
+  before: S(!0),
+  before: D(`…`);
+  after:  E(t),
+  after:  A(``),
+  after:  x(!0),
+  after:  O(`…`);
+  before: =await x.auth.getSession(),
+  after:  =await S.auth.getSession(),
+  before: D(``),
+  before: I(`${
+  after:  O(``),
+  after:  L(`${
+  before: B}
+  after:  V}
+  before: D(``),
+  before: I(e.error===`advisor required`?h.locked:e.error||`${
+  after:  O(``),
+  after:  L(e.error===`advisor required`?h.locked:e.error||`${
+  before: D(c);
+  after:  O(c);
+  before: T(e=>[...e,
+  after:  E(e=>[...e,
+  before: D(``)}
+  after:  O(``)}
+  before: D(``),
+  before: I(`${
+  after:  O(``),
+  after:  L(`${
+  before: S(!1)}
+  after:  x(!1)}
+  before: z.jsxs)(`div`,
+  after:  B.jsxs)(`div`,
+  before: z.jsxs)(`div`,
+  after:  B.jsxs)(`div`,
+  before: z.jsx)(M,
+  after:  B.jsx)(N,
+  before: z.jsx)(`div`,
+  after:  B.jsx)(`div`,
+  before: z.jsxs)(`button`,
+  after:  B.jsxs)(`button`,
+  before: onClick:()=>j(e=>!e),
+  after:  onClick:()=>M(e=>!e),
+  before: z.jsx)(g,
+  after:  B.jsx)(g,
+  before: A?`Context loaded`:`Context loaded,
+  after:  j?`Context loaded`:`Context loaded,
+  before: A&&(0,
+  before: z.jsx)(`div`,
+  after:  j&&(0,
+  after:  B.jsx)(`div`,
+  before: children:[`✓ Full chart`,
+  after:  children:(_?[`✓ Full chart`]:[`✓ Full chart`,
+  before: a?`✓ Self-Report`:h.selfReportOff].filter(Boolean).join(` · `)}
+  after:  a?`✓ Self-Report`:h.selfReportOff]).filter(Boolean).join(` · `)}
+  before: z.jsxs)(`div`,
+  after:  B.jsxs)(`div`,
+  before: ref:P,
+  after:  ref:F,
+  before: children:[w.map((e,
+  after:  children:[T.map((e,
+  before: z.jsx)(X,
+  after:  B.jsx)(Z,
+  before: E&&(0,
+  before: z.jsx)(X,
+  after:  D&&(0,
+  after:  B.jsx)(Z,
+  before: text:E,
+  after:  text:D,
+  before: z.jsxs)(`div`,
+  after:  B.jsxs)(`div`,
+  before: z.jsx)(`input`,
+  after:  B.jsx)(`input`,
+  before: value:O,
+  before: onChange:e=>k(e.target.value),
+  after:  value:k,
+  after:  onChange:e=>A(e.target.value),
+  before: e.key===`Enter`&&L()}
+  after:  e.key===`Enter`&&R()}
+  before: z.jsx)(`button`,
+  after:  B.jsx)(`button`,
+  before: onClick:L,
+  before: disabled:!O.trim()||!!E||y,
+  after:  onClick:R,
+  after:  disabled:!k.trim()||!!D||b,
+  before: background:O.trim()&&!E&&!y?p:`#D8D0C0`,
+  after:  background:k.trim()&&!D&&!b?p:`#D8D0C0`,
+  before: cursor:O.trim()&&!E&&!y?`pointer`:`default`,
+  after:  cursor:k.trim()&&!D&&!b?`pointer`:`default`,
+  before: z.jsx)(g,
+  after:  B.jsx)(g,
+  before: z.jsxs)(`div`,
+  after:  B.jsxs)(`div`,
+  before: z.jsxs)(`p`,
+  after:  B.jsxs)(`p`,
+  before: z.jsx)(`strong`,
+  after:  B.jsx)(`strong`,
+  before: children:`your chart and life context are sent to our AI provider (Anthropic)`}
+  after:  children:`your chart and ${
+  after:  _?`your messages`:`life context`}
+  after:   are sent to our AI provider (Anthropic)`}
+  before: z.jsx)(`a`,
+  after:  B.jsx)(`a`,
+  before: z.jsx)(`button`,
+  after:  B.jsx)(`button`,
+  before: localStorage.setItem(V,
+  after:  localStorage.setItem(H,
+  before: function X({
+  after:  function Z({
+  before: z.jsx)(`div`,
+  after:  B.jsx)(`div`,
+  before: z.jsxs)(`div`,
+  after:  B.jsxs)(`div`,
+  before: z.jsx)(`span`,
+  after:  B.jsx)(`span`,
+  before:  J,
+  after:   X,
+
+--- what changed in assets/AlmanacViews.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  124 pieces only before, 124 pieces only after
+  before:  A,
+  after:   pe,
+  before:  pe }
+  after:   me }
+  after:   A,
+  before:  me,
+  before: var F=e(ae(),
+  after:  var F=e(f(),
+  before: I=_(),
+  after:  I=g(),
+  before: F.useState)(ie);
+  after:  F.useState)(ae);
+  before: let e=()=>t(ie());
+  after:  let e=()=>t(ae());
+  before: track:u=!0,
+  before: Use:p,
+  before: children:ee}
+  after:  track:d=!0,
+  after:  Use:f,
+  after:  children:g}
+  before: b]=(0,
+  after:  re]=(0,
+  before: [ie,
+  before: ae]=(0,
+  before: F.useState)(()=>f(`elm.v5.mode`,
+  after:  [ae,
+  after:  b]=(0,
+  after:  F.useState)(()=>m(`elm.v5.mode`,
+  before: let t=u?re():null;
+  after:  let t=d?ie():null;
+  before: ae(t);
+  before: let n=f(l,
+  after:  b(t);
+  after:  let n=m(u,
+  before: te(l,
+  after:  te(u,
+  before: w=v>1&&(g||ne>=a),
+  before: T=w&&(g||ie===`cards`),
+  after:  w=v>1&&(l||ne>=a),
+  after:  T=w&&(l||ae===`cards`),
+  before: b(e=>Math.abs(n-e)>40?n:e)}
+  after:  re(e=>Math.abs(n-e)>40?n:e)}
+  before: g&&D()}
+  after:  l&&D()}
+  before: h(t>0?`fwd`:`back`,
+  after:  ee(t>0?`fwd`:`back`,
+  before: A=n=>{
+  after:  de=n=>{
+  before: u&&(m({
+  after:  d&&(h({
+  before: r===v-1&&d(e)))}
+  after:  r===v-1&&p(e)))}
+  before: h(i>0?`fwd`:`back`,
+  after:  ee(i>0?`fwd`:`back`,
+  before: u&&(m({
+  after:  d&&(h({
+  before: r===v-1&&d(e))}
+  after:  r===v-1&&p(e))}
+  before: u,
+  after:  d,
+  before: let de=e=>{
+  after:  let fe=e=>{
+  before: A(e.clientX-t.left<t.width/3?-1:1)}
+  after:  de(e.clientX-t.left<t.width/3?-1:1)}
+  before: u&&t.scrollTop+t.clientHeight>=t.scrollHeight-80&&_.current?.closest(`.jscreen`)?.classList.contains(`active`)!==!1&&d(e)}
+  after:  d&&t.scrollTop+t.clientHeight>=t.scrollHeight-80&&_.current?.closest(`.jscreen`)?.classList.contains(`active`)!==!1&&p(e)}
+  before: let fe=xe(ne);
+  after:  let pe=xe(ne);
+  before: fe}
+  after:  pe}
+  before: fe}
+  after:  pe}
+  before: g?null:(0,
+  after:  l?null:(0,
+  before: onClick:de,
+  before: children:ee}
+  after:  onClick:fe,
+  after:  children:g}
+  before: onClick:()=>A(-1),
+  after:  onClick:()=>de(-1),
+  before: children:p?(0,
+  before: I.jsx)(p,
+  after:  children:f?(0,
+  after:  I.jsx)(f,
+  before: onClick:()=>A(1),
+  after:  onClick:()=>de(1),
+  before: children:p?(0,
+  before: I.jsx)(p,
+  after:  children:f?(0,
+  after:  I.jsx)(f,
+  before: children:p?(0,
+  before: I.jsx)(p,
+  after:  children:f?(0,
+  after:  I.jsx)(f,
+  before: F.useState)(re),
+  before: r=ie();
+  after:  F.useState)(ie),
+  after:  r=ae();
+  before: ge[r.gate]}
+  after:  _e[r.gate]}
+  before: ge[r.gate]}
+  after:  _e[r.gate]}
+  before: me[n]}
+  after:  he[n]}
+  before: me[e.god]}
+  after:  he[e.god]}
+  before: let a=pe(e,
+  after:  let a=me(e,
+  before: let n=typeof t.date==`string`?t.date:M(t.date||new Date),
+  before: i=he(e,
+  after:  let n=typeof t.date==`string`?t.date:j(t.date||new Date),
+  after:  i=ge(e,
+  before: M(e),
+  after:  j(e),
+  before: let e=j(i,
+  before: N(`month`,
+  after:  let e=A(i,
+  after:  M(`month`,
+  before: t=j(i,
+  before: N(`year`,
+  after:  t=A(i,
+  after:  M(`year`,
+  before: let r=N(`month`,
+  after:  let r=M(`month`,
+  before: o=j(i,
+  after:  o=A(i,
+  before: let s=N(`year`,
+  after:  let s=M(`year`,
+  before: c=j(i,
+  after:  c=A(i,
+  before: let r=N(`month`,
+  after:  let r=M(`month`,
+  before: a=j(i,
+  after:  a=A(i,
+  before: M(e)}
+  after:  j(e)}
+  before: p=j(i,
+  before: N(`year`,
+  after:  p=A(i,
+  after:  M(`year`,
+  before: M(e)}
+  after:  j(e)}
+  before: let t=u[e]||`metal`;
+  after:  let t=d[e]||`metal`;
+  before: Object.fromEntries(Object.values(A).flatMap(e=>e.bars.filter(e=>e.god).map(e=>[e.god,
+  after:  Object.fromEntries(Object.values(de).flatMap(e=>e.bars.filter(e=>e.god).map(e=>[e.god,
+  before: `mind`].map(e=>g?`<symbol id="jny-dm-${
+  after:  `mind`].map(e=>l?`<symbol id="jny-dm-${
+  before: ee[`dm-${
+  after:  _[`dm-${
+  before: de[e]}
+  after:  fe[e]}
+  before: return g?(0,
+  after:  return l?(0,
+  before: __html:ee[`sign-${
+  after:  __html:_[`sign-${
+  before: fe}
+  after:  pe}
+  before: return g?(0,
+  after:  return l?(0,
+  before: return g?(0,
+  after:  return l?(0,
+  before: if(g)return(0,
+  after:  if(l)return(0,
+  before: children:_e.filter(t=>e[t]>0).map(t=>(0,
+  after:  children:N.filter(t=>e[t]>0).map(t=>(0,
+  before: if(g){
+  after:  if(l){
+  before: ..._e.map(t=>e.presence[t]??0));
+  after:  ...N.map(t=>e.presence[t]??0));
+  before: children:_e.map(t=>{
+  after:  children:N.map(t=>{
+  before: children:_e.map(t=>{
+  after:  children:N.map(t=>{
+  before: g?(0,
+  after:  l?(0,
+  before: __html:ee[`sign-${
+  after:  __html:_[`sign-${
+  before: if(g){
+  after:  if(l){
+  before: return g?(0,
+  after:  return l?(0,
+  before: hourUnknown:p(r),
+  after:  hourUnknown:re(r),
+  before: minChars:g?200:900,
+  after:  minChars:l?200:900,
+  before: a=g&&n&&i?.dayMaster?.stem?se(i.dayMaster.stem,
+  after:  a=l&&n&&i?.dayMaster?.stem?se(i.dayMaster.stem,
+  before: g?` al-advice`:``}
+  after:  l?` al-advice`:``}
+  before: children:g?(0,
+  after:  children:l?(0,
+  before: g?(0,
+  after:  l?(0,
+  before: if(!g||!n||!e?.stem||!e?.branch)return null;
+  after:  if(!l||!n||!e?.stem||!e?.branch)return null;
+  before: i]=F.useState(()=>M(new Date)),
+  after:  i]=F.useState(()=>j(new Date)),
+  before: g?(0,
+  after:  l?(0,
+  before: g?null:(0,
+  after:  l?null:(0,
+  before: children:g?`Your day in eight measures`:`Your domains`}
+  after:  children:l?`Your day in eight measures`:`Your domains`}
+  before: children:g?`longer bar,
+  after:  children:l?`longer bar,
+  before: g?(0,
+  after:  l?(0,
+  before: M(new Date));
+  after:  j(new Date));
+  before: g?(0,
+  after:  l?(0,
+  before: g?null:(0,
+  after:  l?null:(0,
+  before: g?` wash s-${
+  after:  l?` wash s-${
+  before: borderStyle:g?void 0:e.state===`none`?`dashed`:`solid`,
+  after:  borderStyle:l?void 0:e.state===`none`?`dashed`:`solid`,
+  before: children:g?`Your month in eight measures`:`Your domains`}
+  after:  children:l?`Your month in eight measures`:`Your domains`}
+  before: g?(0,
+  after:  l?(0,
+  before: g?null:(0,
+  after:  l?null:(0,
+  before: what:g?`Where the month lands,
+  after:  what:l?`Where the month lands,
+  before: M(new Date));
+  after:  j(new Date));
+  before: g&&ht[n.branch||r.branch]?`The ${
+  after:  l&&ht[n.branch||r.branch]?`The ${
+  before: art:g?(0,
+  after:  art:l?(0,
+  before: g?null:(0,
+  after:  l?null:(0,
+  before: children:g?`Your year in eight measures`:`Your domains`}
+  after:  children:l?`Your year in eight measures`:`Your domains`}
+  before: g?(0,
+  after:  l?(0,
+  before: M(new Date)),
+  after:  j(new Date)),
+  before: M(new Date));
+  after:  j(new Date));
+  before: U(M(a))]}
+  after:  U(j(a))]}
+  before: now:M(a),
+  after:  now:j(a),
+  before: g?(0,
+  after:  l?(0,
+
+--- what changed in assets/ChartResonanceScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  96 pieces only before, 104 pieces only after
+  after:   _,
+  before: var _=e(g(),
+  after:  var v=e(d(),
+  before: v=f(),
+  before: y=[{
+  after:  y=p(),
+  after:  b=[{
+  before: b=[{
+  after:  x=[{
+  before: function x(e){
+  after:  function S(e){
+  before: t)=>b[t].opts[e]?.tags||[]),
+  before: n=y.map(e=>({
+  after:  t)=>x[t].opts[e]?.tags||[]),
+  after:  n=b.map(e=>({
+  before: function S({
+  after:  function C({
+  before: setChart:f}
+  before: =m(),
+  before: [g,
+  before: y]=(0,
+  before: _.useState)(`intro`),
+  before: [S,
+  before: O]=(0,
+  before: _.useState)(0),
+  before: [k,
+  before: A]=(0,
+  before: _.useState)([]),
+  before: [j,
+  before: M]=(0,
+  before: _.useState)(null),
+  before: N=e=>{
+  before: let t=[...k,
+  after:  setChart:d}
+  after:  =_(),
+  after:  [p,
+  after:  b]=(0,
+  after:  v.useState)(`intro`),
+  after:  [C,
+  after:  k]=(0,
+  after:  v.useState)(0),
+  after:  [A,
+  after:  j]=(0,
+  after:  v.useState)([]),
+  after:  [M,
+  after:  N]=(0,
+  after:  v.useState)(null),
+  after:  P=e=>{
+  after:  let t=[...A,
+  before: A(t),
+  before: S+1<b.length?O(S+1):(M(x(t)),
+  before: y(`result`))}
+  after:  j(t),
+  after:  C+1<x.length?k(C+1):(N(S(t)),
+  after:  b(`result`))}
+  before: P=()=>{
+  before: let e=j.top,
+  after:  F=()=>{
+  after:  let e=M.top,
+  before: hourResonance:j.confidence}
+  after:  hourResonance:M.confidence}
+  before: hourResonance:j.confidence}
+  after:  hourResonance:M.confidence}
+  before: f(t({
+  after:  d(t({
+  before: gender:h(i),
+  before: longitude:u(i),
+  before: utcOffsetMinutes:p(i),
+  before: location:d(i)}
+  after:  gender:m(i),
+  after:  longitude:f(i),
+  after:  utcOffsetMinutes:h(i),
+  after:  location:g(i)}
+  before: if(g===`intro`)return(0,
+  before: v.jsxs)(C,
+  after:  if(p===`intro`)return(0,
+  after:  y.jsxs)(w,
+  before: v.jsx)(w,
+  after:  y.jsx)(T,
+  before: v.jsx)(T,
+  after:  y.jsx)(E,
+  before: v.jsx)(`p`,
+  after:  y.jsx)(`p`,
+  before: style:E,
+  after:  style:D,
+  before: v.jsx)(`button`,
+  after:  y.jsx)(`button`,
+  before: onClick:()=>y(`rounds`),
+  before: style:D,
+  after:  onClick:()=>b(`rounds`),
+  after:  style:O,
+  before: if(g===`rounds`){
+  before: let e=b[S];
+  after:  if(p===`rounds`){
+  after:  let e=x[C];
+  before: v.jsxs)(C,
+  after:  y.jsxs)(w,
+  before: S}
+  after:  C}
+  before: onBack:()=>S===0?y(`intro`):(O(S-1),
+  before: A(k.slice(0,
+  after:  onBack:()=>C===0?b(`intro`):(k(C-1),
+  after:  j(A.slice(0,
+  before: v.jsxs)(`div`,
+  after:  y.jsxs)(`div`,
+  before: children:[S+1,
+  after:  children:[C+1,
+  before: b.length]}
+  after:  x.length]}
+  before: v.jsx)(T,
+  after:  y.jsx)(E,
+  before: v.jsx)(`div`,
+  after:  y.jsx)(`div`,
+  before: v.jsx)(`button`,
+  after:  y.jsx)(`button`,
+  before: onClick:()=>N(t),
+  after:  onClick:()=>P(t),
+  before: let F=j.top,
+  before: I={
+  after:  let I=M.top,
+  after:  L={
+  before: [j.confidence];
+  after:  [M.confidence];
+  before: v.jsxs)(C,
+  after:  y.jsxs)(w,
+  before: v.jsx)(w,
+  after:  y.jsx)(T,
+  before: v.jsxs)(`div`,
+  after:  y.jsxs)(`div`,
+  before: v.jsx)(`div`,
+  after:  y.jsx)(`div`,
+  before: children:F.br}
+  after:  children:I.br}
+  before: v.jsxs)(`div`,
+  after:  y.jsx)(`div`,
+  before: marginTop:6}
+  after:  marginTop:6,
+  after:  ...u?{
+  after:  fontVariantNumeric:`lining-nums`}
+  after:  :null}
+  after:  children:u?I.win:(0,
+  after:  y.jsxs)(y.Fragment,
+  after:  {
+  before: F.animal,
+  after:  I.animal,
+  after:  )}
+  before: (0,
+  before: v.jsx)(`div`,
+  after:  u?null:(0,
+  after:  y.jsx)(`div`,
+  before: children:F.win}
+  after:  children:I.win}
+  before: v.jsx)(`section`,
+  after:  y.jsx)(`section`,
+  before: v.jsx)(`p`,
+  after:  y.jsx)(`p`,
+  before: ...E,
+  after:  ...D,
+  before: children:I}
+  after:  children:L}
+  before: v.jsx)(`div`,
+  after:  y.jsx)(`div`,
+  before: children:j.runners.slice(1).map(e=>(0,
+  before: v.jsxs)(`span`,
+  after:  children:M.runners.slice(1).map(e=>(0,
+  after:  y.jsxs)(`span`,
+  before: e.animal]}
+  after:  u?e.win:e.animal]}
+  before: v.jsxs)(`button`,
+  after:  y.jsxs)(`button`,
+  before: onClick:P,
+  before: style:D,
+  after:  onClick:F,
+  after:  style:O,
+  before: j.confidence===`high`?``:`(~)`,
+  after:  M.confidence===`high`?``:`(~)`,
+  before: function C({
+  after:  function w({
+  before: v.jsxs)(`div`,
+  after:  y.jsxs)(`div`,
+  before: v.jsxs)(`button`,
+  after:  y.jsxs)(`button`,
+  before: v.jsx)(l,
+  after:  y.jsx)(l,
+  before: v.jsx)(`div`,
+  after:  y.jsx)(`div`,
+  before: var w=({
+  after:  var T=({
+  before: v.jsx)(`div`,
+  after:  y.jsx)(`div`,
+  before: T=({
+  after:  E=({
+  before: v.jsx)(`h1`,
+  after:  y.jsx)(`h1`,
+  before: E={
+  after:  D={
+  before: D={
+  after:  O={
+  before:  S }
+  after:   C }
+
+--- what changed in assets/CodexScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  5 pieces only before, 5 pieces only after
+  before: var m=e(d(),
+  after:  var m=e(l(),
+  before: h=l(),
+  after:  h=u(),
+  before: tier:d}
+  before: =u(),
+  after:  tier:u}
+  after:  =d(),
+  before: let b=d===`free`,
+  after:  let b=u===`free`,
+
+--- what changed in assets/CompatFriendFlow.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  304 pieces only before, 304 pieces only after
+  after:   D,
+  before:  ae,
+  before:  oe }
+  after:   ae }
+  before:  le,
+  after:   oe,
+  before: var D=e(ae(),
+  after:  var O=e(b(),
+  before: O=te(),
+  before: k=[`January`,
+  after:  k=ee(),
+  after:  le=[`January`,
+  before: D.useMemo)(()=>{
+  after:  O.useMemo)(()=>{
+  before: D.useState)(a>=0?a:0);
+  after:  O.useState)(a>=0?a:0);
+  before: O.jsx)(b,
+  after:  k.jsx)(C,
+  before: O.jsxs)(O.Fragment,
+  after:  k.jsxs)(k.Fragment,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: D.useState)(e.month?e.month-1:0);
+  after:  O.useState)(e.month?e.month-1:0);
+  before: O.jsx)(b,
+  after:  k.jsx)(C,
+  before: O.jsxs)(O.Fragment,
+  after:  k.jsxs)(k.Fragment,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: values:k.map((e,
+  after:  values:le.map((e,
+  before: formatter:e=>k[e]}
+  after:  formatter:e=>le[e]}
+  before: D.useMemo)(()=>Array.from({
+  before: length:ee(e.year,
+  after:  O.useMemo)(()=>Array.from({
+  after:  length:d(e.year,
+  before: D.useState)(e.day?e.day-1:0),
+  after:  O.useState)(e.day?e.day-1:0),
+  before: O.jsx)(b,
+  after:  k.jsx)(C,
+  before: O.jsxs)(O.Fragment,
+  after:  k.jsxs)(k.Fragment,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: color:f,
+  after:  color:p,
+  before: D.useMemo)(()=>Array.from({
+  after:  O.useMemo)(()=>Array.from({
+  before: D.useState)(e.hour==null?9:e.hour);
+  after:  O.useState)(e.hour==null?9:e.hour);
+  before: O.jsx)(b,
+  after:  k.jsx)(C,
+  before: O.jsxs)(O.Fragment,
+  after:  k.jsxs)(k.Fragment,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`a`,
+  after:  k.jsx)(`a`,
+  before: O.jsx)(`a`,
+  after:  k.jsx)(`a`,
+  before: color:g,
+  after:  color:_,
+  before: color:d,
+  after:  color:f,
+  before: color:d,
+  after:  color:f,
+  before: color:h,
+  after:  color:g,
+  before: color:m,
+  after:  color:h,
+  before: D.useState)(e.hourWindow||`morning`);
+  after:  O.useState)(e.hourWindow||`morning`);
+  before: O.jsx)(b,
+  after:  k.jsx)(C,
+  before: O.jsxs)(O.Fragment,
+  after:  k.jsxs)(k.Fragment,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsxs)(`button`,
+  after:  k.jsxs)(`button`,
+  before: f}
+  after:  p}
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(p,
+  after:  k.jsx)(m,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: color:f,
+  after:  color:p,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(`a`,
+  after:  k.jsx)(`a`,
+  before: D.useState)(e.gender||`prefer-not`),
+  after:  O.useState)(e.gender||`prefer-not`),
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: f}
+  after:  p}
+  before: color:e===`prefer-not`?C:o,
+  after:  color:e===`prefer-not`?E:o,
+  before: O.jsx)(b,
+  after:  k.jsx)(C,
+  before: O.jsx)(O.Fragment,
+  after:  k.jsx)(k.Fragment,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: D.useState)(e.polarity||`yang`),
+  after:  O.useState)(e.polarity||`yang`),
+  before: O.jsxs)(`button`,
+  after:  k.jsxs)(`button`,
+  before: f}
+  after:  p}
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(b,
+  after:  k.jsx)(C,
+  before: O.jsxs)(O.Fragment,
+  after:  k.jsxs)(k.Fragment,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: color:C,
+  after:  color:E,
+  before: O.jsx)(`br`,
+  after:  k.jsx)(`br`,
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: t)=>oe[e]?.identity?.archetypeName||`${
+  after:  t)=>ae[e]?.identity?.archetypeName||`${
+  before: hour:x(t),
+  before: hourUnknown:w(t),
+  before: gender:E(t),
+  before: longitude:_(t),
+  before: utcOffsetMinutes:S(t),
+  before: location:y(t)}
+  after:  hour:y(t),
+  after:  hourUnknown:T(t),
+  after:  gender:S(t),
+  after:  longitude:x(t),
+  after:  utcOffsetMinutes:w(t),
+  after:  location:te(t)}
+  before: return se(),
+  after:  return oe(),
+  before: O.jsxs)(`svg`,
+  after:  k.jsxs)(`svg`,
+  before: O.jsx)(`circle`,
+  after:  k.jsx)(`circle`,
+  before: O.jsx)(`g`,
+  after:  k.jsx)(`g`,
+  before: O.jsx)(`circle`,
+  after:  k.jsx)(`circle`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsx)(re,
+  after:  k.jsx)(D,
+  before: O.jsx)(`b`,
+  after:  k.jsx)(`b`,
+  before: O.jsx)(`small`,
+  after:  k.jsx)(`small`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsxs)(`span`,
+  after:  k.jsxs)(`span`,
+  before: O.jsx)(U,
+  after:  k.jsx)(U,
+  before: O.jsx)(re,
+  after:  k.jsx)(D,
+  before: O.jsx)(`b`,
+  after:  k.jsx)(`b`,
+  before: O.jsx)(`small`,
+  after:  k.jsx)(`small`,
+  before: O.jsx)(`small`,
+  after:  k.jsx)(`small`,
+  before: O.jsxs)(`button`,
+  after:  k.jsxs)(`button`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsx)(`small`,
+  after:  k.jsx)(`small`,
+  before: =T(),
+  after:  =re(),
+  before: D.useState)(`name`),
+  after:  O.useState)(`name`),
+  before: D.useState)(pe),
+  before: [ee,
+  before: d]=(0,
+  before: D.useState)(!1),
+  before: f=e=>u(t=>({
+  after:  O.useState)(pe),
+  after:  [d,
+  after:  f]=(0,
+  after:  O.useState)(!1),
+  after:  p=e=>u(t=>({
+  before: p=typeof window<`u`?window.innerHeight:844,
+  before: m=p<720,
+  before: h=p<790?3:5,
+  before: g=(0,
+  before: D.useMemo)(()=>{
+  after:  m=typeof window<`u`?window.innerHeight:844,
+  after:  h=m<720,
+  after:  g=m<790?3:5,
+  after:  _=(0,
+  after:  O.useMemo)(()=>{
+  before: _=(0,
+  before: D.useMemo)(()=>Array.from({
+  after:  v=(0,
+  after:  O.useMemo)(()=>Array.from({
+  before: v=(0,
+  before: D.useMemo)(()=>Array.from({
+  after:  y=(0,
+  after:  O.useMemo)(()=>Array.from({
+  before: [y,
+  before: b]=(0,
+  before: D.useState)(``),
+  before: [te,
+  after:  [b,
+  before: D.useState)(()=>Math.max(0,
+  before: g.indexOf(1991))),
+  before: [S,
+  before: C]=(0,
+  before: D.useState)(0),
+  after:  O.useState)(``),
+  after:  [ee,
+  after:  S]=(0,
+  after:  O.useState)(()=>Math.max(0,
+  after:  _.indexOf(1991))),
+  after:  [C,
+  after:  w]=(0,
+  after:  O.useState)(0),
+  before: re]=(0,
+  before: D.useState)(0),
+  before: [ae,
+  before: oe]=(0,
+  before: D.useState)(9),
+  before: [se,
+  before: k]=(0,
+  before: D.useState)(`morning`),
+  after:  te]=(0,
+  after:  O.useState)(0),
+  after:  [D,
+  after:  ae]=(0,
+  after:  O.useState)(9),
+  after:  [oe,
+  after:  le]=(0,
+  after:  O.useState)(`morning`),
+  before: D.useState)(`prefer-not`),
+  after:  O.useState)(`prefer-not`),
+  before: D.useState)(`yang`),
+  after:  O.useState)(`yang`),
+  before: D.useMemo)(()=>{
+  after:  O.useMemo)(()=>{
+  before: D.useMemo)(()=>{
+  after:  O.useMemo)(()=>{
+  before: ye=I?ce(String(I.element).toLowerCase(),
+  after:  ye=I?se(String(I.element).toLowerCase(),
+  before: be=le(ye,
+  after:  be=ce(ye,
+  before: o===`name`&&!y.trim()?e():d(!0)}
+  after:  o===`name`&&!b.trim()?e():f(!0)}
+  before: hourUnknownOther:w(a)}
+  after:  hourUnknownOther:T(a)}
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: values:_,
+  after:  values:v,
+  before: onChange:re,
+  after:  onChange:te,
+  before: visibleRows:h}
+  after:  visibleRows:g}
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: selectedIndex:S,
+  before: onChange:C,
+  after:  selectedIndex:C,
+  after:  onChange:w,
+  before: visibleRows:h}
+  after:  visibleRows:g}
+  before: O.jsxs)(`div`,
+  after:  k.jsxs)(`div`,
+  before: O.jsx)(`span`,
+  after:  k.jsx)(`span`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: values:g,
+  before: selectedIndex:te,
+  before: onChange:x,
+  before: visibleRows:h}
+  after:  values:_,
+  after:  selectedIndex:ee,
+  after:  onChange:S,
+  after:  visibleRows:g}
+  before: f({
+  before: year:g[te],
+  before: month:S+1,
+  before: day:_[E]}
+  after:  p({
+  after:  year:_[ee],
+  after:  month:C+1,
+  after:  day:v[E]}
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(l,
+  after:  k.jsx)(l,
+  before: values:v,
+  before: selectedIndex:ae,
+  before: onChange:oe,
+  after:  values:y,
+  after:  selectedIndex:D,
+  after:  onChange:ae,
+  before: visibleRows:h}
+  after:  visibleRows:g}
+  before: O.jsxs)(O.Fragment,
+  after:  k.jsxs)(k.Fragment,
+  before: O.jsx)(`button`,
+  after:  k.jsx)(`button`,
+  before: O.jsx)(`button`,
+  after:  k.jsx)(`button`,
+  before: f({
+  after:  p({
+  before: f({
+  before: hour:v[ae],
+  after:  p({
+  after:  hour:y[D],
+  before: O.jsx)(`div`,
+  after:  k.jsx)(`div`,
+  before: O.jsx)(W,
+  after:  k.jsx)(W,
+  before: on:se===e.id,
+  before: onPick:()=>k(e.id),
+  after:  on:oe===e.id,
+  after:  onPick:()=>le(e.id),
+  before: O.jsx)(`button`,
+  after:  k.jsx)(`button`,
+  before: f({
+  after:  p({
+  before: f({
+  after:  p({
+  before: hourWindow:se,
+  after:  hourWindow:oe,
+  ... 208 more lines
+
+--- what changed in assets/ElementalDrawScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  7 pieces only before, 7 pieces only after
+  before: h=e(f(),
+  after:  h=e(u(),
+  before: g=u(),
+  after:  g=d(),
+  before: =d(),
+  after:  =f(),
+  before: f]=(0,
+  after:  d]=(0,
+  before: f(`idle`),
+  after:  d(`idle`),
+  before: f(`drawn`),
+  after:  d(`drawn`),
+  before: f(`revealed`)}
+  after:  d(`revealed`)}
+
+--- what changed in assets/EnergyManualScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  10 pieces only before, 10 pieces only after
+  before: var b=e(h(),
+  after:  var b=e(f(),
+  before: x=f(),
+  after:  x=p(),
+  before: chart:h,
+  after:  chart:p,
+  before: =p(),
+  after:  =m(),
+  before: L=h?.dayMaster?.stem||`庚`,
+  before: R=h?.dayMaster?.element||`Metal`,
+  after:  L=p?.dayMaster?.stem||`庚`,
+  after:  R=p?.dayMaster?.element||`Metal`,
+  before: H=h?.tenGods||{
+  after:  H=p?.tenGods||{
+  before: G=(h?.luckPillars||[]).find(e=>e.isCurrent),
+  before: K=h?.currentFlowYear,
+  after:  G=(p?.luckPillars||[]).find(e=>e.isCurrent),
+  after:  K=p?.currentFlowYear,
+  before: after:m&&G&&K?.start&&K?.end?(0,
+  after:  after:h&&G&&K?.start&&K?.end?(0,
+
+--- what changed in assets/MonthPage.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  10 pieces only before, 10 pieces only after
+  before: var y=f();
+  after:  var y=p();
+  before: var x=e(h(),
+  after:  var x=e(f(),
+  before: =m();
+  after:  =h();
+  before: =m(),
+  after:  =h(),
+  before: h=t?.currentFlowMonth,
+  before: _=h?.stemElement||f,
+  before: x=h?.stem?`${
+  before: h.stem}
+  after:  p=t?.currentFlowMonth,
+  after:  _=p?.stemElement||f,
+  after:  x=p?.stem?`${
+  after:  p.stem}
+  before: h.branch||``}
+  after:  p.branch||``}
+  before: artSrc:p(_),
+  after:  artSrc:m(_),
+
+--- what changed in assets/ReadingDayMasterScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  2 pieces only before, 2 pieces only after
+  before: var l=e(n(),
+  after:  var l=e(t(),
+  before: u=t(),
+  after:  u=n(),
+
+--- what changed in assets/ReadingPillarChartScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  16 pieces only before, 35 pieces only after
+  before: onOpenChapters:u}
+  after:  onOpenChapters:u,
+  after:  onOpenCodex:d}
+  before: (0,
+  after:  d?(0,
+  after:  i.jsx)(`div`,
+  after:  {
+  after:  className:`codex-link`,
+  after:  style:{
+  after:  marginTop:10,
+  after:  cursor:`pointer`}
+  after:  ,
+  after:  role:`button`,
+  after:  tabIndex:0,
+  after:  onClick:d,
+  after:  onKeyDown:e=>{
+  after:  (e.key===`Enter`||e.key===` `)&&(e.preventDefault(),
+  after:  d())}
+  after:  ,
+  after:  children:`What's a pillar? → Codex`}
+  after:  ):(0,
+  before: onOpenChapters:o}
+  after:  onOpenChapters:o,
+  after:  onOpenCodex:c}
+  before: chart:c,
+  before: ec:l,
+  before: hourUnknown:u}
+  after:  chart:l,
+  after:  ec:u,
+  after:  hourUnknown:d}
+  before: if(!l||!c)return null;
+  before: let d=r(c,
+  before: u),
+  before: f=n(c,
+  before: u);
+  after:  if(!u||!l)return null;
+  after:  let f=r(l,
+  after:  d),
+  after:  p=n(l,
+  after:  d);
+  before: pillars:d,
+  before: energies:l.energies,
+  before: positions:f,
+  before: hourUnknown:u,
+  after:  pillars:f,
+  after:  energies:u.energies,
+  after:  positions:p,
+  after:  hourUnknown:d,
+  before: onOpenChapters:o}
+  after:  onOpenChapters:o,
+  after:  onOpenCodex:c}
+
+--- what changed in assets/SelfReportScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  224 pieces only before, 231 pieces only after
+  before:  t }
+  before: from"./pricing.js";
+  before: import {
+  before:  d,
+  after:   t,
+  after:   S,
+  after:   d,
+  before:  S }
+  after:   C }
+  before:  C }
+  after:   w }
+  before: var w=e(x(),
+  after:  var T=e(v(),
+  before: T=y(),
+  before: E=`elementum_selfreport_v1`,
+  before: D=[`Transition`,
+  after:  E=x(),
+  after:  D=`elementum_selfreport_v1`,
+  after:  O=[`Transition`,
+  before: O=[`Career`,
+  after:  k=[`Career`,
+  before: function k(){
+  after:  function A(){
+  before: return JSON.parse(localStorage.getItem(E)||`null`)}
+  after:  return JSON.parse(localStorage.getItem(D)||`null`)}
+  before: function A({
+  after:  function j({
+  before: tier:n,
+  before: hasSelfReport:s,
+  before: chart:u,
+  before: refreshEntitlements:d}
+  before: =b(),
+  before: {
+  before: user:f}
+  before: =v(),
+  before: {
+  before: openUpgrade:y}
+  before: =_(),
+  before: [x,
+  before: A]=(0,
+  before: w.useState)(!1),
+  before: [M,
+  before: R]=(0,
+  before: w.useState)(`idle`),
+  before: z=k(),
+  after:  tier:t,
+  after:  hasSelfReport:o,
+  after:  chart:l,
+  after:  refreshEntitlements:u}
+  after:  =S(),
+  after:  {
+  after:  user:d}
+  after:  =y(),
+  after:  {
+  after:  openUpgrade:_}
+  after:  =g(),
+  after:  [v,
+  after:  x]=(0,
+  after:  T.useState)(!1),
+  after:  [j,
+  after:  N]=(0,
+  after:  T.useState)(`idle`),
+  after:  z=A(),
+  before: if(typeof window>`u`||!p.selfReportCheckout)return;
+  before: let t=new URL(p.selfReportCheckout);
+  before: m(`checkout_click`,
+  after:  if(typeof window>`u`||!f.selfReportCheckout)return;
+  after:  let t=new URL(f.selfReportCheckout);
+  after:  p(`checkout_click`,
+  before: R(`waiting`)}
+  after:  N(`waiting`)}
+  before: V=()=>f?B(f):A(!0);
+  after:  V=()=>d?B(d):x(!0);
+  before: w.useEffect)(()=>{
+  before: if(!f||typeof window>`u`)return;
+  after:  T.useEffect)(()=>{
+  after:  if(!d||typeof window>`u`)return;
+  before: e=sessionStorage.getItem(g),
+  before: e===`selfreport`&&sessionStorage.removeItem(g)}
+  after:  e=sessionStorage.getItem(h),
+  after:  e===`selfreport`&&sessionStorage.removeItem(h)}
+  before: e===`selfreport`&&!s&&queueMicrotask(()=>R(`resume`))}
+  after:  e===`selfreport`&&!o&&queueMicrotask(()=>N(`resume`))}
+  before: [f]);
+  after:  [d]);
+  before: w.useState)(z?.chapter||null),
+  after:  T.useState)(z?.chapter||null),
+  before: w.useState)(z?.domains||[]),
+  after:  T.useState)(z?.domains||[]),
+  before: w.useState)(z?.context||``),
+  after:  T.useState)(z?.context||``),
+  before: w.useState)(z?.at||null),
+  after:  T.useState)(z?.at||null),
+  before: w.useState)(`form`),
+  after:  T.useState)(`form`),
+  before: localStorage.setItem(E,
+  after:  localStorage.setItem(D,
+  before: $=X===`report`?S(u,
+  after:  $=X===`report`?C(l,
+  before: T.jsxs)(`main`,
+  after:  E.jsxs)(`main`,
+  before: T.jsx)(C,
+  after:  E.jsx)(w,
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: s?!s&&M===`waiting`?(0,
+  before: T.jsx)(F,
+  after:  o?!o&&j===`waiting`?(0,
+  after:  E.jsx)(I,
+  before: onCta:()=>d(),
+  after:  onCta:()=>u(),
+  before: onFoot:()=>B(f)}
+  before: ):!s&&M===`resume`&&f?(0,
+  before: T.jsx)(F,
+  after:  onFoot:()=>B(d)}
+  after:  ):!o&&j===`resume`&&d?(0,
+  after:  E.jsx)(I,
+  before: f.email}
+  after:  d.email}
+  before: t}
+  after:  b}
+  before: onCta:()=>B(f)}
+  before: ):s?X===`report`&&$?(0,
+  before: T.jsx)(j,
+  after:  onCta:()=>B(d)}
+  after:  ):o?X===`report`&&$?(0,
+  after:  E.jsx)(M,
+  before: T.jsxs)(T.Fragment,
+  after:  E.jsxs)(E.Fragment,
+  before: T.jsxs)(`p`,
+  after:  E.jsxs)(`p`,
+  before: color:r,
+  after:  color:n,
+  before: T.jsx)(`em`,
+  after:  E.jsx)(`em`,
+  before: T.jsx)(`button`,
+  after:  E.jsx)(`button`,
+  before: T.jsx)(I,
+  after:  E.jsx)(L,
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: children:D.map(e=>{
+  after:  children:O.map(e=>{
+  before: T.jsx)(L,
+  after:  E.jsx)(R,
+  before: T.jsx)(I,
+  after:  E.jsx)(L,
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: children:O.map(e=>{
+  after:  children:k.map(e=>{
+  before: T.jsx)(L,
+  after:  E.jsx)(R,
+  before: T.jsx)(I,
+  after:  E.jsx)(L,
+  before: T.jsx)(`textarea`,
+  after:  E.jsx)(`textarea`,
+  before: c}
+  after:  s}
+  before: background:a,
+  after:  background:i,
+  before: color:o}
+  after:  color:a}
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: T.jsx)(`button`,
+  after:  E.jsx)(`button`,
+  before: background:l,
+  before: color:i,
+  after:  background:c,
+  after:  color:r,
+  before: T.jsx)(N,
+  after:  E.jsx)(P,
+  before: tier:n,
+  after:  tier:t,
+  before: onUpgrade:()=>y(`Self-Report`)}
+  after:  onUpgrade:()=>_(`Self-Report`)}
+  before: T.jsx)(P,
+  after:  E.jsx)(F,
+  before: T.jsx)(h,
+  after:  E.jsx)(m,
+  before: open:x,
+  after:  open:v,
+  before: onClose:()=>A(!1),
+  after:  onClose:()=>x(!1),
+  before: function j({
+  after:  function M({
+  before: onEdit:t}
+  after:  onEdit:r}
+  before: let[i,
+  after:  let[d,
+  before: T.jsxs)(`article`,
+  after:  E.jsxs)(`article`,
+  before: background:a,
+  after:  background:i,
+  before: c}
+  after:  s}
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: c}
+  after:  s}
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: color:l,
+  after:  color:c,
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: color:o,
+  after:  color:a,
+  before: i&&(0,
+  before: T.jsxs)(`div`,
+  after:  d&&(0,
+  after:  E.jsxs)(`div`,
+  before: children:[i,
+  after:  children:[d,
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: color:u,
+  after:  color:l,
+  before: T.jsxs)(`section`,
+  after:  E.jsxs)(`section`,
+  before: d(n,
+  after:  u(t,
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: color:l,
+  after:  color:c,
+  before: T.jsx)(`h3`,
+  after:  E.jsx)(`h3`,
+  before: color:o,
+  after:  color:a,
+  before: T.jsxs)(`blockquote`,
+  after:  E.jsxs)(`blockquote`,
+  before: d(`#D4AF37`,
+  after:  u(`#D4AF37`,
+  before: background:d(`#D4AF37`,
+  after:  background:u(`#D4AF37`,
+  before: T.jsx)(`p`,
+  after:  E.jsx)(`p`,
+  before: color:r,
+  after:  color:n,
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: color:s.water.deep,
+  after:  color:o.water.deep,
+  before: T.jsx)(`p`,
+  after:  E.jsx)(`p`,
+  before: color:r,
+  after:  color:n,
+  before: T.jsx)(`button`,
+  after:  E.jsx)(`button`,
+  before: onClick:t,
+  after:  onClick:r,
+  before: color:l}
+  after:  color:c}
+  before: function M({
+  after:  function N({
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: color:r}
+  after:  color:n}
+  before: T.jsx)(`span`,
+  after:  E.jsx)(`span`,
+  before: background:s.water.deep,
+  after:  background:o.water.deep,
+  before: T.jsx)(`span`,
+  after:  E.jsx)(`span`,
+  before: function N({
+  after:  function P({
+  before: onBuy:p,
+  before: onUpgrade:m}
+  after:  onBuy:f,
+  after:  onUpgrade:p}
+  before: let h=e===`seeker`||e===`advisor`,
+  before: g=s.water.deep;
+  after:  let m=e===`seeker`||e===`advisor`,
+  after:  h=o.water.deep;
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: T.jsxs)(`p`,
+  after:  E.jsx)(`p`,
+  before: color:r,
+  after:  color:n,
+  after:  children:_?`A one-time calibration that tunes your readings to how your energy actually shows up in your life.`:(0,
+  after:  E.jsxs)(E.Fragment,
+  after:  {
+  before: f.inline,
+  after:  d.inline,
+  after:  )}
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: background:a,
+  after:  background:i,
+  before: c}
+  after:  s}
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: color:l,
+  after:  color:c,
+  before: T.jsx)(M,
+  after:  E.jsx)(N,
+  before: T.jsx)(M,
+  after:  E.jsx)(N,
+  before: T.jsx)(M,
+  after:  E.jsx)(N,
+  before: T.jsxs)(`div`,
+  after:  E.jsx)(`div`,
+  before: c}
+  after:  s}
+  before: color:u,
+  after:  color:l,
+  after:  children:_?`Puts your readings in the context of your life.`:(0,
+  after:  E.jsxs)(E.Fragment,
+  after:  {
+  before: f.feeds,
+  after:  d.feeds,
+  after:  )}
+  before: h?(0,
+  before: T.jsxs)(`div`,
+  after:  m?(0,
+  after:  E.jsxs)(`div`,
+  before: background:d(s.water.base,
+  after:  background:u(o.water.base,
+  before: d(s.water.base,
+  after:  u(o.water.base,
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: T.jsx)(`span`,
+  after:  E.jsx)(`span`,
+  before: color:o}
+  after:  color:a}
+  before: T.jsxs)(`span`,
+  after:  E.jsxs)(`span`,
+  before: color:g,
+  after:  color:h,
+  before: children:[t,
+  after:  children:[b,
+  before: T.jsxs)(`button`,
+  after:  E.jsxs)(`button`,
+  before: onClick:p,
+  after:  onClick:f,
+  before: background:l,
+  before: color:i,
+  after:  background:c,
+  after:  color:r,
+  before: t]}
+  after:  b]}
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: color:u,
+  after:  color:l,
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: background:a,
+  after:  background:i,
+  before: c}
+  after:  s}
+  before: T.jsx)(`div`,
+  after:  E.jsx)(`div`,
+  before: color:r,
+  after:  color:n,
+  before: T.jsx)(`button`,
+  after:  E.jsx)(`button`,
+  before: onClick:m,
+  after:  onClick:p,
+  before: d(n,
+  after:  u(t,
+  before: background:d(n,
+  after:  background:u(t,
+  before: color:l,
+  after:  color:c,
+  before: function P({
+  after:  function F({
+  before: T.jsxs)(`div`,
+  after:  E.jsxs)(`div`,
+  before: background:a,
+  after:  background:i,
+  before: c}
+  after:  s}
+  before: T.jsx)(`p`,
+  after:  E.jsx)(`p`,
+  before: color:r,
+  after:  color:n,
+  before: T.jsx)(`button`,
+  after:  E.jsx)(`button`,
+  before: c}
+  after:  s}
+  before: color:l,
+  after:  color:c,
+  before: function F({
+  after:  function I({
+  before: ctaLabel:n,
+  before: onCta:a,
+  before: footLabel:o,
+  before: onFoot:c}
+  after:  ctaLabel:t,
+  after:  onCta:i,
+  after:  footLabel:a,
+  ... 55 more lines
+
+--- what changed in assets/YearPage.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  7 pieces only before, 7 pieces only after
+  before: var v=e(m(),
+  after:  var v=e(d(),
+  before: y=d(),
+  after:  y=f(),
+  before: =p();
+  after:  =m();
+  before: =p(),
+  after:  =m(),
+  before: m=c===l.catalyst?`${
+  after:  f=c===l.catalyst?`${
+  before: artSrc:f(c),
+  after:  artSrc:p(c),
+  before: subtitle:m,
+  after:  subtitle:f,
+
+--- what changed in assets/appCore.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  4570 pieces only before, 4572 pieces only after
+  before:  o }
+  before: from"./pricing.js";
+  before: import {
+  before:  _,
+  after:   o,
+  before:  u,
+  before:  v }
+  after:   u }
+  after:   F,
+  after:   P,
+  after:   _,
+  before:  ge,
+  before:  he,
+  after:   v,
+  before:  _e }
+  after:   he }
+  before:  De,
+  before:  Oe,
+  before:  P,
+  after:   I,
+  after:   _e,
+  after:   ge,
+  before:  Ae,
+  before:  ke }
+  after:   De,
+  after:   Oe }
+  after:   Ae,
+  before:  F,
+  before:  He,
+  before:  I,
+  after:   L,
+  after:   R,
+  before:  Ue,
+  after:   ke,
+  before:  Ge,
+  before:  We }
+  after:   He,
+  after:   Ue }
+  after:   Ge,
+  after:   We,
+  before:  et,
+  before:  qe,
+  before:  tt }
+  after:   qe }
+  before:  nt }
+  after:   et }
+  before:  at,
+  before:  it,
+  before:  rt }
+  after:   nt,
+  after:   rt,
+  after:   tt }
+  after:   at,
+  before:  dt,
+  after:   it,
+  before:  st,
+  before:  ut }
+  after:   st }
+  after:   B,
+  before:  Dt,
+  before:  Et,
+  before:  L,
+  before:  R,
+  after:   dt,
+  after:   ut,
+  before:  yt }
+  after:   yt,
+  after:   z }
+  after:   Dt,
+  after:   Et,
+  before:  Nt,
+  before:  Pt,
+  before:  Ft }
+  after:   Nt }
+  before: var z=e(he(),
+  after:  var V=e(j(),
+  before: function It(e,
+  after:  function Pt(e,
+  before: var Lt=(()=>{
+  after:  var Ft=(()=>{
+  before: function Rt(e){
+  after:  function It(e){
+  before: var B=null;
+  before: function zt(e={
+  after:  var H=null;
+  after:  function Lt(e={
+  before: return B||(e.includeStyleProperties?(B=e.includeStyleProperties,
+  before: B):(B=Rt(window.getComputedStyle(document.documentElement)),
+  before: B))}
+  before: function Bt(e,
+  after:  return H||(e.includeStyleProperties?(H=e.includeStyleProperties,
+  after:  H):(H=It(window.getComputedStyle(document.documentElement)),
+  after:  H))}
+  after:  function Rt(e,
+  before: function Vt(e){
+  before: let t=Bt(e,
+  after:  function zt(e){
+  after:  let t=Rt(e,
+  before: n=Bt(e,
+  after:  n=Rt(e,
+  before: function Ht(e){
+  before: let t=Bt(e,
+  after:  function Bt(e){
+  after:  let t=Rt(e,
+  before: n=Bt(e,
+  after:  n=Rt(e,
+  before: function V(e,
+  after:  function U(e,
+  before: width:t.width||Vt(e),
+  before: height:t.height||Ht(e)}
+  after:  width:t.width||zt(e),
+  after:  height:t.height||Bt(e)}
+  before: function Ut(){
+  after:  function Vt(){
+  before: var Wt=16384;
+  before: function Gt(e){
+  before: (e.width>Wt||e.height>Wt)&&(e.width>Wt&&e.height>Wt?e.width>e.height?(e.height*=Wt/e.width,
+  before: e.width=Wt):(e.width*=Wt/e.height,
+  before: e.height=Wt):e.width>Wt?(e.height*=Wt/e.width,
+  before: e.width=Wt):(e.width*=Wt/e.height,
+  before: e.height=Wt))}
+  before: function Kt(e,
+  after:  var Ht=16384;
+  after:  function Ut(e){
+  after:  (e.width>Ht||e.height>Ht)&&(e.width>Ht&&e.height>Ht?e.width>e.height?(e.height*=Ht/e.width,
+  after:  e.width=Ht):(e.width*=Ht/e.height,
+  after:  e.height=Ht):e.width>Ht?(e.height*=Ht/e.width,
+  after:  e.width=Ht):(e.width*=Ht/e.height,
+  after:  e.height=Ht))}
+  after:  function Wt(e,
+  before: function qt(e){
+  after:  function Gt(e){
+  before: async function Jt(e){
+  after:  async function Kt(e){
+  before: async function Yt(e,
+  after:  async function qt(e,
+  before: Jt(i)}
+  before: var H=(e,
+  after:  Kt(i)}
+  after:  var Jt=(e,
+  before: return n===null?!1:n.constructor.name===t.name||H(n,
+  after:  return n===null?!1:n.constructor.name===t.name||Jt(n,
+  before: function Xt(e){
+  after:  function Yt(e){
+  before: function Zt(e,
+  after:  function Xt(e,
+  before: return zt(t).map(t=>`${
+  after:  return Lt(t).map(t=>`${
+  before: function U(e,
+  after:  function W(e,
+  before: a=n.cssText?Xt(n):Zt(n,
+  after:  a=n.cssText?Yt(n):Xt(n,
+  before: function Qt(e,
+  after:  function Zt(e,
+  before: let o=Lt();
+  after:  let o=Ft();
+  before: s.appendChild(U(o,
+  after:  s.appendChild(W(o,
+  before: function $t(e,
+  after:  function Qt(e,
+  before: Qt(e,
+  after:  Zt(e,
+  before: Qt(e,
+  after:  Zt(e,
+  before: var en=`application/font-woff`,
+  before: tn=`image/jpeg`,
+  before: nn={
+  before: woff:en,
+  before: woff2:en,
+  after:  var $t=`application/font-woff`,
+  after:  en=`image/jpeg`,
+  after:  tn={
+  after:  woff:$t,
+  after:  woff2:$t,
+  before: jpg:tn,
+  before: jpeg:tn,
+  after:  jpg:en,
+  after:  jpeg:en,
+  before: function rn(e){
+  after:  function nn(e){
+  after:  function rn(e){
+  after:  return tn[nn(e).toLowerCase()]||``}
+  before: return nn[rn(e).toLowerCase()]||``}
+  before: function on(e){
+  before: function sn(e){
+  after:  function on(e){
+  before: function cn(e,
+  after:  function sn(e,
+  before: async function ln(e,
+  after:  async function cn(e,
+  before: var un={
+  after:  var ln={
+  before: function dn(e,
+  after:  function un(e,
+  before: async function fn(e,
+  after:  async function dn(e,
+  before: let r=dn(e,
+  after:  let r=un(e,
+  before: if(un[r]!=null)return un[r];
+  after:  if(ln[r]!=null)return ln[r];
+  before: i=cn(await ln(e,
+  after:  i=sn(await cn(e,
+  before: on(n))),
+  after:  an(n))),
+  before: return un[r]=i,
+  after:  return ln[r]=i,
+  before: async function pn(e){
+  after:  async function fn(e){
+  before: `?e.cloneNode(!1):qt(t)}
+  before: async function W(e,
+  after:  `?e.cloneNode(!1):Gt(t)}
+  after:  async function G(e,
+  before: qt(t.toDataURL())}
+  after:  Gt(t.toDataURL())}
+  before: return qt(await fn(n,
+  before: an(n),
+  after:  return Gt(await dn(n,
+  after:  rn(n),
+  before: async function mn(e,
+  after:  async function pn(e,
+  before: if(e?.contentDocument?.body)return await wn(e.contentDocument.body,
+  after:  if(e?.contentDocument?.body)return await Cn(e.contentDocument.body,
+  before: async function hn(e,
+  after:  async function mn(e,
+  before: return H(e,
+  before: HTMLCanvasElement)?pn(e):H(e,
+  before: HTMLVideoElement)?W(e,
+  before: t):H(e,
+  before: HTMLIFrameElement)?mn(e,
+  before: t):e.cloneNode(_n(e))}
+  before: var gn=e=>e.tagName!=null&&e.tagName.toUpperCase()===`SLOT`,
+  before: _n=e=>e.tagName!=null&&e.tagName.toUpperCase()===`SVG`;
+  before: async function vn(e,
+  after:  return Jt(e,
+  after:  HTMLCanvasElement)?fn(e):Jt(e,
+  after:  HTMLVideoElement)?G(e,
+  after:  t):Jt(e,
+  after:  HTMLIFrameElement)?pn(e,
+  after:  t):e.cloneNode(gn(e))}
+  after:  var hn=e=>e.tagName!=null&&e.tagName.toUpperCase()===`SLOT`,
+  after:  gn=e=>e.tagName!=null&&e.tagName.toUpperCase()===`SVG`;
+  after:  async function _n(e,
+  before: if(_n(t))return t;
+  after:  if(gn(t))return t;
+  before: return r=gn(e)&&e.assignedNodes?Rt(e.assignedNodes()):H(e,
+  before: HTMLIFrameElement)&&e.contentDocument?.body?Rt(e.contentDocument.body.childNodes):Rt((e.shadowRoot??e).childNodes),
+  before: r.length===0||H(e,
+  after:  return r=hn(e)&&e.assignedNodes?It(e.assignedNodes()):Jt(e,
+  after:  HTMLIFrameElement)&&e.contentDocument?.body?It(e.contentDocument.body.childNodes):It((e.shadowRoot??e).childNodes),
+  after:  r.length===0||Jt(e,
+  before: r)=>e.then(()=>wn(r,
+  after:  r)=>e.then(()=>Cn(r,
+  before: function yn(e,
+  after:  function vn(e,
+  before: r.transformOrigin=i.transformOrigin):zt(n).forEach(n=>{
+  after:  r.transformOrigin=i.transformOrigin):Lt(n).forEach(n=>{
+  before: H(e,
+  after:  Jt(e,
+  before: function bn(e,
+  after:  function yn(e,
+  before: H(e,
+  after:  Jt(e,
+  before: H(e,
+  after:  Jt(e,
+  before: function xn(e,
+  after:  function bn(e,
+  before: if(H(e,
+  after:  if(Jt(e,
+  before: function Sn(e,
+  after:  function xn(e,
+  before: return H(t,
+  before: Element)&&(yn(e,
+  after:  return Jt(t,
+  after:  Element)&&(vn(e,
+  before: $t(e,
+  after:  Qt(e,
+  before: bn(e,
+  after:  yn(e,
+  before: xn(e,
+  after:  bn(e,
+  before: async function Cn(e,
+  after:  async function Sn(e,
+  before: !n&&i&&!r[a]&&(r[a]=await wn(i,
+  after:  !n&&i&&!r[a]&&(r[a]=await Cn(i,
+  before: async function wn(e,
+  after:  async function Cn(e,
+  before: return!n&&t.filter&&!t.filter(e)?null:Promise.resolve(e).then(e=>hn(e,
+  before: t)).then(n=>vn(e,
+  after:  return!n&&t.filter&&!t.filter(e)?null:Promise.resolve(e).then(e=>mn(e,
+  after:  t)).then(n=>_n(e,
+  before: t)).then(n=>Sn(e,
+  after:  t)).then(n=>xn(e,
+  before: t)).then(e=>Cn(e,
+  after:  t)).then(e=>Sn(e,
+  before: var Tn=/url\((['"]?)([^'"]+?)\1\)/g,
+  before: En=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,
+  before: Dn=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,
+  after:  var wn=/url\((['"]?)([^'"]+?)\1\)/g,
+  after:  Tn=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,
+  after:  En=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,
+  before: function On(e){
+  after:  function Dn(e){
+  before: function kn(e){
+  after:  function On(e){
+  before: return e.replace(Tn,
+  after:  return e.replace(wn,
+  before: t.filter(e=>!sn(e))}
+  before: async function An(e,
+  after:  t.filter(e=>!on(e))}
+  after:  async function kn(e,
+  before: let a=n?It(t,
+  after:  let a=n?Pt(t,
+  before: o=an(t),
+  after:  o=rn(t),
+  before: return s=i?cn(await i(a),
+  before: o):await fn(a,
+  after:  return s=i?sn(await i(a),
+  after:  o):await dn(a,
+  before: e.replace(On(t),
+  after:  e.replace(Dn(t),
+  before: function jn(e,
+  after:  function An(e,
+  before: return t?e.replace(Dn,
+  after:  return t?e.replace(En,
+  before: r]=En.exec(e)||[];
+  after:  r]=Tn.exec(e)||[];
+  before: function Mn(e){
+  before: return e.search(Tn)!==-1}
+  before: async function Nn(e,
+  after:  function jn(e){
+  after:  return e.search(wn)!==-1}
+  after:  async function Mn(e,
+  before: if(!Mn(e))return e;
+  before: let r=jn(e,
+  after:  if(!jn(e))return e;
+  after:  let r=An(e,
+  before: return kn(r).reduce((e,
+  before: r)=>e.then(e=>An(e,
+  after:  return On(r).reduce((e,
+  after:  r)=>e.then(e=>kn(e,
+  before: async function Pn(e,
+  after:  async function Nn(e,
+  before: let i=await Nn(r,
+  after:  let i=await Mn(r,
+  before: async function Fn(e,
+  after:  async function Pn(e,
+  before: await Pn(`background`,
+  after:  await Nn(`background`,
+  before: t)||await Pn(`background-image`,
+  after:  t)||await Nn(`background-image`,
+  before: await Pn(`mask`,
+  after:  await Nn(`mask`,
+  before: t)||await Pn(`-webkit-mask`,
+  after:  t)||await Nn(`-webkit-mask`,
+  before: t)||await Pn(`mask-image`,
+  after:  t)||await Nn(`mask-image`,
+  before: t)||await Pn(`-webkit-mask-image`,
+  after:  t)||await Nn(`-webkit-mask-image`,
+  before: async function In(e,
+  after:  async function Fn(e,
+  before: let n=H(e,
+  after:  let n=Jt(e,
+  before: if(!(n&&!sn(e.src))&&!(H(e,
+  before: SVGImageElement)&&!sn(e.href.baseVal)))return;
+  after:  if(!(n&&!on(e.src))&&!(Jt(e,
+  after:  SVGImageElement)&&!on(e.href.baseVal)))return;
+  before: i=await fn(r,
+  before: an(r),
+  after:  i=await dn(r,
+  after:  rn(r),
+  before: async function Ln(e,
+  after:  async function In(e,
+  before: let n=Rt(e.childNodes).map(e=>Rn(e,
+  after:  let n=It(e.childNodes).map(e=>Ln(e,
+  before: async function Rn(e,
+  after:  async function Ln(e,
+  before: H(e,
+  before: Element)&&(await Fn(e,
+  after:  Jt(e,
+  after:  Element)&&(await Pn(e,
+  before: await In(e,
+  after:  await Fn(e,
+  before: await Ln(e,
+  after:  await In(e,
+  before: function zn(e,
+  after:  function Rn(e,
+  before: var Bn={
+  after:  var zn={
+  before: async function Vn(e){
+  before: let t=Bn[e];
+  after:  async function Bn(e){
+  after:  let t=zn[e];
+  before: Bn[e]=t,
+  after:  zn[e]=t,
+  before: async function Hn(e,
+  after:  async function Vn(e,
+  before: ln(a,
+  after:  cn(a,
+  before: function Un(e){
+  after:  function Hn(e){
+  ... 8742 more lines
+
+--- what changed in assets/index.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  6016 pieces only before, 6026 pieces only after
+  before: "assets/pricing.js",
+  before: "assets/DevBar.js",
+  before:  m,
+  before:  p }
+  before: from"./pricing.js";
+  before: import {
+  before:  ie,
+  after:   m,
+  before:  re,
+  after:   p,
+  before: var ae=i((e=>{
+  after:  var re=i((e=>{
+  before: E());
+  after:  te());
+  before: function ee(){
+  after:  function E(){
+  before: function te(){
+  after:  function ee(){
+  before: d!==null&&!(d.expirationTime>t&&ee());
+  after:  d!==null&&!(d.expirationTime>t&&E());
+  before: i?E():S=!1}
+  after:  i?te():S=!1}
+  before: var E;
+  before: if(typeof y==`function`)E=function(){
+  before: y(te)}
+  after:  var te;
+  after:  if(typeof y==`function`)te=function(){
+  after:  y(ee)}
+  before: ne.port1.onmessage=te,
+  before: E=function(){
+  after:  ne.port1.onmessage=ee,
+  after:  te=function(){
+  before: else E=function(){
+  before: _(te,
+  after:  else te=function(){
+  after:  _(ee,
+  before: E()))),
+  after:  te()))),
+  before: e.unstable_shouldYield=ee,
+  after:  e.unstable_shouldYield=E,
+  before: oe=i(((e,
+  after:  ie=i(((e,
+  before: t.exports=ae()}
+  after:  t.exports=re()}
+  before: D=i((e=>{
+  after:  ae=i((e=>{
+  before: function ee(e,
+  after:  function E(e,
+  before: function te(e,
+  after:  function ee(e,
+  before: return ee(e.type,
+  after:  return E(e.type,
+  before: function E(e){
+  after:  function te(e){
+  before: )):o!=null&&(E(o)&&(o=te(o,
+  after:  )):o!=null&&(te(o)&&(o=ee(o,
+  before: function D(e,
+  after:  function se(e,
+  before: function se(e){
+  after:  function ce(e){
+  before: var O=typeof reportError==`function`?reportError:function(e){
+  after:  var D=typeof reportError==`function`?reportError:function(e){
+  before: ce={
+  before: map:D,
+  after:  O={
+  after:  map:se,
+  before: D(e,
+  after:  se(e,
+  before: return D(e,
+  after:  return se(e,
+  before: return D(e,
+  after:  return se(e,
+  before: if(!E(e))throw Error(`React.Children.only expected to receive a single React element child.`);
+  after:  if(!te(e))throw Error(`React.Children.only expected to receive a single React element child.`);
+  before: e.Children=ce,
+  after:  e.Children=O,
+  before: return ee(e.type,
+  after:  return E(e.type,
+  before: return ee(e,
+  after:  return E(e,
+  before: e.isValidElement=E,
+  after:  e.isValidElement=te,
+  before: _init:se}
+  after:  _init:ce}
+  before: O)}
+  after:  D)}
+  before: O(e)}
+  after:  D(e)}
+  before: se=i(((e,
+  after:  oe=i(((e,
+  before: t.exports=D()}
+  after:  t.exports=ae()}
+  before: O=i((e=>{
+  before: var t=se();
+  after:  se=i((e=>{
+  after:  var t=oe();
+  before: t.exports=O()}
+  after:  t.exports=se()}
+  before: le=i((e=>{
+  before: var t=oe(),
+  before: n=se(),
+  after:  D=i((e=>{
+  after:  var t=ie(),
+  after:  n=oe(),
+  before: ee=Symbol.for(`react.activity`),
+  before: te=Symbol.for(`react.memo_cache_sentinel`),
+  before: E=Symbol.iterator;
+  after:  E=Symbol.for(`react.activity`),
+  after:  ee=Symbol.for(`react.memo_cache_sentinel`),
+  after:  te=Symbol.iterator;
+  before: return typeof e!=`object`||!e?null:(e=E&&e[E]||e[`@@iterator`],
+  after:  return typeof e!=`object`||!e?null:(e=te&&e[te]||e[`@@iterator`],
+  before: function ie(e){
+  after:  function ae(e){
+  before: case ee:return`Activity`}
+  after:  case E:return`Activity`}
+  before: t===null?ie(e.type)||`Memo`:t;
+  after:  t===null?ae(e.type)||`Memo`:t;
+  before: return ie(e(t))}
+  after:  return ae(e(t))}
+  before: var ae=Array.isArray,
+  after:  var se=Array.isArray,
+  before: le={
+  after:  k={
+  before: ue=[],
+  before: k=-1;
+  after:  le=[],
+  after:  ue=-1;
+  before: 0>k||(e.current=ue[k],
+  before: ue[k]=null,
+  before: k--)}
+  after:  0>ue||(e.current=le[ue],
+  after:  le[ue]=null,
+  after:  ue--)}
+  before: k++,
+  before: ue[k]=e.current,
+  after:  ue++,
+  after:  le[ue]=e.current,
+  before: j=de(null),
+  after:  j=de(null),
+  before: switch(A(me,
+  after:  switch(A(j,
+  before: A(j,
+  after:  A(me,
+  before: fe(j),
+  before: fe(me)}
+  after:  fe(me),
+  after:  fe(j)}
+  before: t!==n&&(A(j,
+  after:  t!==n&&(A(me,
+  before: j.current===e&&(fe(pe),
+  before: fe(j)),
+  after:  me.current===e&&(fe(pe),
+  after:  fe(me)),
+  before: Qf._currentValue=le)}
+  after:  Qf._currentValue=k)}
+  before: function M(e){
+  after:  function St(e){
+  before: function St(e){
+  after:  function Ct(e){
+  before: function Ct(e){
+  after:  function wt(e){
+  before: function wt(e){
+  after:  function Tt(e){
+  before: function Tt(e){
+  after:  function Et(e){
+  before: var Et=new Set,
+  before: Dt={
+  after:  var Dt=new Set,
+  after:  Ot={
+  before: function Ot(e,
+  after:  function kt(e,
+  before: kt(e,
+  after:  At(e,
+  before: kt(e+`Capture`,
+  after:  At(e+`Capture`,
+  before: function kt(e,
+  after:  function At(e,
+  before: for(Dt[e]=t,
+  after:  for(Ot[e]=t,
+  before: e++)Et.add(t[e])}
+  before: var At=RegExp(`^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u03
+  before: jt={
+  after:  e++)Dt.add(t[e])}
+  after:  var jt=RegExp(`^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u03
+  after:  Mt={
+  before: Mt={
+  after:  Nt={
+  before: function Nt(e){
+  before: return De.call(Mt,
+  before: e)?!0:De.call(jt,
+  before: e)?!1:At.test(e)?Mt[e]=!0:(jt[e]=!0,
+  after:  function Pt(e){
+  after:  return De.call(Nt,
+  after:  e)?!0:De.call(Mt,
+  after:  e)?!1:jt.test(e)?Nt[e]=!0:(Mt[e]=!0,
+  before: function Pt(e,
+  after:  function Ft(e,
+  before: if(Nt(t))if(n===null)e.removeAttribute(t);
+  after:  if(Pt(t))if(n===null)e.removeAttribute(t);
+  before: function Ft(e,
+  after:  function It(e,
+  before: function It(e,
+  after:  function Lt(e,
+  before: function Lt(e){
+  after:  function Rt(e){
+  before: function Rt(e){
+  after:  function zt(e){
+  before: function zt(e,
+  after:  function Bt(e,
+  before: function Bt(e){
+  after:  function Vt(e){
+  before: var t=Rt(e)?`checked`:`value`;
+  before: e._valueTracker=zt(e,
+  after:  var t=zt(e)?`checked`:`value`;
+  after:  e._valueTracker=Bt(e,
+  before: function Vt(e){
+  after:  function Ht(e){
+  before: return e&&(r=Rt(e)?e.checked?`true`:`false`:e.value),
+  after:  return e&&(r=zt(e)?e.checked?`true`:`false`:e.value),
+  before: function Ht(e){
+  after:  function Ut(e){
+  before: var Ut=/[\n"\\]/g;
+  before: function Wt(e){
+  before: return e.replace(Ut,
+  after:  var Wt=/[\n"\\]/g;
+  after:  function Gt(e){
+  after:  return e.replace(Wt,
+  before: function Gt(e,
+  after:  function Kt(e,
+  before: t==null?o!==`submit`&&o!==`reset`||e.removeAttribute(`value`):o===`number`?(t===0&&e.value===``||e.value!=t)&&(e.value=``+Lt(t)):e.value!==``+Lt(t)&&(e.value=``+Lt(t)),
+  before: t==null?n==null?r!=null&&e.removeAttribute(`value`):qt(e,
+  after:  t==null?o!==`submit`&&o!==`reset`||e.removeAttribute(`value`):o===`number`?(t===0&&e.value===``||e.value!=t)&&(e.value=``+Rt(t)):e.value!==``+Rt(t)&&(e.value=``+Rt(t)),
+  after:  t==null?n==null?r!=null&&e.removeAttribute(`value`):Jt(e,
+  before: Lt(n)):qt(e,
+  after:  Rt(n)):Jt(e,
+  before: Lt(t)),
+  after:  Rt(t)),
+  before: s!=null&&typeof s!=`function`&&typeof s!=`symbol`&&typeof s!=`boolean`?e.name=``+Lt(s):e.removeAttribute(`name`)}
+  before: function Kt(e,
+  after:  s!=null&&typeof s!=`function`&&typeof s!=`symbol`&&typeof s!=`boolean`?e.name=``+Rt(s):e.removeAttribute(`name`)}
+  after:  function qt(e,
+  before: Bt(e);
+  after:  Vt(e);
+  before: n=n==null?``:``+Lt(n),
+  before: t=t==null?n:``+Lt(t),
+  after:  n=n==null?``:``+Rt(n),
+  after:  t=t==null?n:``+Rt(t),
+  before: Bt(e)}
+  before: function qt(e,
+  after:  Vt(e)}
+  after:  function Jt(e,
+  before: t===`number`&&Ht(e.ownerDocument)===e||e.defaultValue===``+n||(e.defaultValue=``+n)}
+  before: function Jt(e,
+  after:  t===`number`&&Ut(e.ownerDocument)===e||e.defaultValue===``+n||(e.defaultValue=``+n)}
+  after:  function Yt(e,
+  before: for(n=``+Lt(n),
+  after:  for(n=``+Rt(n),
+  before: function Yt(e,
+  after:  function Xt(e,
+  before: if(t!=null&&(t=``+Lt(t),
+  after:  if(t!=null&&(t=``+Rt(t),
+  before: e.defaultValue=n==null?``:``+Lt(n)}
+  before: function Xt(e,
+  after:  e.defaultValue=n==null?``:``+Rt(n)}
+  after:  function Zt(e,
+  before: if(ae(r)){
+  after:  if(se(r)){
+  before: n=Lt(t),
+  after:  n=Rt(t),
+  before: Bt(e)}
+  before: function Zt(e,
+  after:  Vt(e)}
+  after:  function Qt(e,
+  before: var Qt=new Set(`animationIterationCount aspectRatio borderImageOutset borderImageSlice borderImageWidth boxFlex boxFlexGroup boxOrdinalGroup columnCount columns flex flexGrow flexPositive flexShrink flexNegative flexOrder gridArea gridRow gridRowEnd 
+  before: function $t(e,
+  after:  var $t=new Set(`animationIterationCount aspectRatio borderImageOutset borderImageSlice borderImageWidth boxFlex boxFlexGroup boxOrdinalGroup columnCount columns flex flexGrow flexPositive flexShrink flexNegative flexOrder gridArea gridRow gridRowEnd 
+  after:  function en(e,
+  before: n):typeof n!=`number`||n===0||Qt.has(t)?t===`float`?e.cssFloat=n:e[t]=(``+n).trim():e[t]=n+`px`}
+  before: function en(e,
+  after:  n):typeof n!=`number`||n===0||$t.has(t)?t===`float`?e.cssFloat=n:e[t]=(``+n).trim():e[t]=n+`px`}
+  after:  function tn(e,
+  before: t.hasOwnProperty(a)&&n[a]!==r&&$t(e,
+  after:  t.hasOwnProperty(a)&&n[a]!==r&&en(e,
+  before: else for(var o in t)t.hasOwnProperty(o)&&$t(e,
+  after:  else for(var o in t)t.hasOwnProperty(o)&&en(e,
+  before: function tn(e){
+  after:  function nn(e){
+  before: var nn=new Map([[`acceptCharset`,
+  after:  var rn=new Map([[`acceptCharset`,
+  before: rn=/^[\u0000-\u001F ]*j[\r\n\t]*a[\r\n\t]*v[\r\n\t]*a[\r\n\t]*s[\r\n\t]*c[\r\n\t]*r[\r\n\t]*i[\r\n\t]*p[\r\n\t]*t[\r\n\t]*:/i;
+  before: function an(e){
+  before: return rn.test(``+e)?`javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')`:e}
+  before: function on(){
+  after:  an=/^[\u0000-\u001F ]*j[\r\n\t]*a[\r\n\t]*v[\r\n\t]*a[\r\n\t]*s[\r\n\t]*c[\r\n\t]*r[\r\n\t]*i[\r\n\t]*p[\r\n\t]*t[\r\n\t]*:/i;
+  after:  function on(e){
+  after:  return an.test(``+e)?`javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')`:e}
+  after:  function sn(){
+  before: var sn=null;
+  before: function cn(e){
+  after:  var cn=null;
+  after:  function ln(e){
+  before: var ln=null,
+  before: un=null;
+  before: function dn(e){
+  before: var t=St(e);
+  after:  var un=null,
+  after:  dn=null;
+  after:  function fn(e){
+  after:  var t=Ct(e);
+  before: case`input`:if(Gt(e,
+  after:  case`input`:if(Kt(e,
+  before: for(n=n.querySelectorAll(`input[name="`+Wt(``+t)+`"][type="radio"]`),
+  after:  for(n=n.querySelectorAll(`input[name="`+Gt(``+t)+`"][type="radio"]`),
+  before: Gt(r,
+  after:  Kt(r,
+  before: r.form===e.form&&Vt(r)}
+  after:  r.form===e.form&&Ht(r)}
+  before: case`textarea`:Yt(e,
+  after:  case`textarea`:Xt(e,
+  before: t!=null&&Jt(e,
+  after:  t!=null&&Yt(e,
+  before: var fn=!1;
+  before: function pn(e,
+  after:  var pn=!1;
+  after:  function mn(e,
+  before: if(fn)return e(t,
+  after:  if(pn)return e(t,
+  before: fn=!0;
+  after:  pn=!0;
+  before: if(fn=!1,
+  before: (ln!==null||un!==null)&&(bu(),
+  before: ln&&(t=ln,
+  before: e=un,
+  before: un=ln=null,
+  before: dn(t),
+  after:  if(pn=!1,
+  after:  (un!==null||dn!==null)&&(bu(),
+  after:  un&&(t=un,
+  after:  e=dn,
+  after:  dn=un=null,
+  after:  fn(t),
+  before: t++)dn(e[t])}
+  after:  t++)fn(e[t])}
+  before: function mn(e,
+  after:  function hn(e,
+  before: var hn=!(typeof window>`u`||window.document===void 0||window.document.createElement===void 0),
+  before: gn=!1;
+  before: if(hn)try{
+  before: var _n={
+  after:  var gn=!(typeof window>`u`||window.document===void 0||window.document.createElement===void 0),
+  after:  _n=!1;
+  after:  if(gn)try{
+  after:  var vn={
+  before: Object.defineProperty(_n,
+  after:  Object.defineProperty(vn,
+  before: gn=!0}
+  after:  _n=!0}
+  before: _n,
+  before: _n),
+  after:  vn,
+  after:  vn),
+  before: _n,
+  before: _n)}
+  after:  vn,
+  after:  vn)}
+  before: gn=!1}
+  before: var vn=null,
+  before: yn=null,
+  before: bn=null;
+  before: function xn(){
+  before: if(bn)return bn;
+  after:  _n=!1}
+  after:  var yn=null,
+  after:  bn=null,
+  after:  xn=null;
+  after:  function Sn(){
+  after:  if(xn)return xn;
+  before: t=yn,
+  after:  t=bn,
+  before: i=`value`in vn?vn.value:vn.textContent,
+  after:  i=`value`in yn?yn.value:yn.textContent,
+  before: return bn=i.slice(e,
+  after:  return xn=i.slice(e,
+  before: function Sn(e){
+  after:  function Cn(e){
+  before: function Cn(){
+  before: return!0}
+  after:  return!0}
+  after:  function Tn(){
+  before: function Tn(e){
+  after:  function En(e){
+  before: return this.isDefaultPrevented=(i.defaultPrevented==null?!1===i.returnValue:i.defaultPrevented)?Cn:wn,
+  before: this.isPropagationStopped=wn,
+  after:  return this.isDefaultPrevented=(i.defaultPrevented==null?!1===i.returnValue:i.defaultPrevented)?wn:Tn,
+  after:  this.isPropagationStopped=Tn,
+  before: this.isDefaultPrevented=Cn)}
+  after:  this.isDefaultPrevented=wn)}
+  before: this.isPropagationStopped=Cn)}
+  after:  this.isPropagationStopped=wn)}
+  ... 11642 more lines
+
+--- what changed in assets/journeyDefs.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  1 pieces only before, 1 pieces only after
+  before: r?n(y,
+  after:  n?r(y,
+
+--- what changed in assets/paperPage.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  7 pieces only before, 7 pieces only after
+  before: var a=e(i(),
+  after:  var a=e(n(),
+  before: src:r=null,
+  before: shape:i=`band`,
+  after:  src:n=null,
+  after:  shape:r=`band`,
+  before: let s=r||M(e,
+  after:  let s=n||M(e,
+  before: c=A(n?s:null,
+  after:  c=A(i?s:null,
+  before: return n?c.painted?(0,
+  after:  return i?c.painted?(0,
+  before: i}
+  after:  r}
+
+--- what changed in assets/useReading.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  5 pieces only before, 5 pieces only after
+  before: var s=e(a(),
+  after:  var s=e(i(),
+  before: =i(),
+  after:  =a(),
+  before: a=(0,
+  after:  i=(0,
+  before: ec:a,
+  after:  ec:i,
+  before: sel:l||a&&a.energies[0].el,
+  after:  sel:l||i&&i.energies[0].el,
+
+--- what changed in index.html (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  1 pieces only before, 0 pieces only after
+  before:     <link rel="modulepreload" crossorigin href="/assets/pricing.js">
+
+--- what changed in sw.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  18 pieces only before, 14 pieces only after
+  before: r)=>(n=new URL(n+".js",
+  before: r).href,
+  after:  l)=>(n=new URL(n+".js",
+  after:  l).href,
+  before: self.define=(r,
+  before: i)=>{
+  before: const l=s||("document"in self?document.currentScript.src:"")||location.href;
+  before: if(e[l])return;
+  after:  self.define=(l,
+  after:  r)=>{
+  after:  const i=s||("document"in self?document.currentScript.src:"")||location.href;
+  after:  if(e[i])return;
+  before: l),
+  before: u={
+  after:  i),
+  after:  t={
+  before: uri:l}
+  after:  uri:i}
+  before: e[l]=Promise.all(r.map(s=>u[s]||o(s))).then(s=>(i(...s),
+  after:  e[i]=Promise.all(l.map(s=>t[s]||o(s))).then(s=>(r(...s),
+  before: url:"assets/pricing.js",
+  before: revision:*}
+  before: ,
+  before: {
+  before: url:"assets/appCore.js",
+  after:  url:"assets/appCore.css",
+  before: url:"assets/appCore.css",
+  after:  url:"assets/appCore.js",
+  before: url:"assets/CompatFriendFlow.css",
+  after:  url:"assets/CompatFriendFlow.js",
+  before: url:"assets/CompatFriendFlow.js",
+  after:  url:"assets/CompatFriendFlow.css",
