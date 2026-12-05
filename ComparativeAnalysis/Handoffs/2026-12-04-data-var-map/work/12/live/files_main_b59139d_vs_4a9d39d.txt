@@ -1,0 +1,35 @@
+before: 336 files   after: 336 files
+gone: 0  
+new: 0  
+same name and same bytes: 311
+renamed (the hash in the name changed): 23
+same name, other bytes: 2  index.html, sw.js
+
+every file that changed its name or its bytes, with the names of chunks taken out:
+  same code   assets/AIConsultantScreen-DwhJGKSi.js  ->  assets/AIConsultantScreen-CulfqEZo.js
+  same code   assets/AlmanacViews-CvkBbHwZ.js  ->  assets/AlmanacViews-CjFj-R1m.js
+  same code   assets/BackBar-Di8T9Son.js  ->  assets/BackBar-DQhvdNNd.js
+  same code   assets/ChartResonanceScreen-D6cdypPG.js  ->  assets/ChartResonanceScreen-rsni0Vjq.js
+  same code   assets/CodexScreen-CAwaOtJe.js  ->  assets/CodexScreen-CNxymksq.js
+  same code   assets/CompatFriendFlow-BnXrPw9U.js  ->  assets/CompatFriendFlow-Zb2niwjQ.js
+  same code   assets/DayPage-C3XhS3mq.js  ->  assets/DayPage-N-nNbA-b.js
+  same code   assets/DevBar-_-1O_2pV.js  ->  assets/DevBar-B0VZNILK.js
+  same code   assets/ElementalDrawScreen-zgH9uMqg.js  ->  assets/ElementalDrawScreen-CO44d5GY.js
+  same code   assets/EnergyManualScreen--WU5wCQK.js  ->  assets/EnergyManualScreen-DDDFD_3d.js
+  same code   assets/HorizonHeader-CZXFGlAs.js  ->  assets/HorizonHeader-CgVGKz3u.js
+  same code   assets/MonthPage-CGQ3kuor.js  ->  assets/MonthPage-QSgMn7fD.js
+  same code   assets/ReadingDayMasterScreen-DaJvYG3c.js  ->  assets/ReadingDayMasterScreen-CrMmGNj_.js
+  same code   assets/ReadingPillarChartScreen-DJ0f8srH.js  ->  assets/ReadingPillarChartScreen-2GeNLtWf.js
+  same code   assets/SelfReportScreen-CSsEMano.js  ->  assets/SelfReportScreen-Ccz6ZKbQ.js
+  same code   assets/YearPage-C_cpYWN2.js  ->  assets/YearPage-CNRn_iKh.js
+  same code   assets/appCore-DxO8DSjI.js  ->  assets/appCore-CCxf-z56.js
+  same code   assets/index-CrZfah7G.js  ->  assets/index-B7Cssa8q.js
+  same code   assets/journeyDefs-D_FqudY9.js  ->  assets/journeyDefs-Ciim88Lu.js
+  same code   assets/paperPage-BHsJtPf4.js  ->  assets/paperPage-73xtzp_w.js
+  same code   assets/pillars-C7rbD-Mh.js  ->  assets/pillars-DPnouk1I.js
+  same code   assets/readingResolve-C7GBMvi1.js  ->  assets/readingResolve-DjswK40L.js
+  same code   assets/useReading-CA1nKq3Q.js  ->  assets/useReading-CYGdM0VM.js
+  same code   index.html  ->  index.html
+  OTHER CODE  sw.js  ->  sw.js   (4382 -> 4382 bytes)
+
+24 of 25 changed files hold the same code but for chunk names. 1 hold other code: sw.js

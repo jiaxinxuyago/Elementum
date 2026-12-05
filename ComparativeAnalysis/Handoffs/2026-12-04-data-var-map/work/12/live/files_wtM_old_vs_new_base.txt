@@ -1,0 +1,10 @@
+before: 334 files   after: 334 files
+gone: 0  
+new: 0  
+same name and same bytes: 334
+renamed (the hash in the name changed): 0
+same name, other bytes: 0  
+
+every file that changed its name or its bytes, with the names of chunks taken out:
+
+0 of 0 changed files hold the same code but for chunk names. 0 hold other code: 

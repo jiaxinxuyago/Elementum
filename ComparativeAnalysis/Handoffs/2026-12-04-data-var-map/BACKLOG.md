@@ -216,3 +216,5 @@ Pushed in `968d794` on top of main. Applied cleanly. On main: the ordered tool s
 04:59 UTC, 5 December: two builders on Opus started, each in a worktree of its own made from main with B16 in it. One brings the three batches of dev-link fixes onto main and proves the live site unchanged against today's main (`work/12/`). One puts the 76 rows into REA_01 and takes `NEW_AXIS` off the 76 (B11, `work/13/`). Each gets a checker before it is pushed.
 
 05:03 UTC, 5 December: both deploys of `968d794` succeeded. elementum.life checked: no dev bar, no dev hook, no map request. dev.elementum.life now answers with a Cloudflare Access sign-in page to a browser with no sign-in. Not a change of this work: noted for the owner.
+
+The owner, 05:54 UTC, 5 December, verbatim: "Notify me the dev link fixes when they land". The director sends a notification when the three batches are on main and both deploys have succeeded.
