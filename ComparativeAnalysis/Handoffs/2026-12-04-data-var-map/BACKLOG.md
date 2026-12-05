@@ -169,3 +169,14 @@ Recorded as they came back, in the owner's own choice of option or own words.
 - Q21 The dev bar's code in the live build, in the owner's words: "Take it out as long as it does not affect my dev link test". The dev link keeps the dev bar whole. New item B23.
 - Q22 The 18 Hour Gate lines only a reader born 1900 to 1905 reaches: "Keep them (Recommended)". They stay in the station and leave the hold list of F10.
 - Q23 The example charts in the rules for the BaZi reader, in the owner's words: "1995-04-29 is a real person's data, save it as golden chart that help me to do reading content analysis and feedback. This is the examplar reading templates to help me iterate and give feedback before scaling generation". The director's reading: the golden chart stays the golden chart inside the house, for the owner's analysis and feedback, and nothing about it changes in the tools. Because it is a real person's data, the document that goes to an outside reader works its examples on invented charts. New item B24.
+- Q24 The Mentor's privacy notice: "Reword on the dev link (Recommended)". On the dev link it reads "your chart and your messages are sent to our AI provider (Anthropic)". elementum.life keeps today's wording. New item F17, dev link only.
+- Q25 The likely engine fault in the shares (F16): "Ask the BaZi reader first (Recommended)". Nothing changes in the engine. The question is in the rules for the reader, section S2.
+- Q26 The 76 written axes: "Yes, put them in (Recommended)". The rows of `B11_AXES_HOMES_PROPOSAL.md` go into REA_01 and the new-axis flag comes off the 76. B11 is now todo, after B10 and B16 land (the same source files).
+
+| # | Item | State |
+|---|---|---|
+| B22 | Empty slots for the next year sign, 戊申, in the 12 templates of the year lines (Q20) | todo, with the mending of B16 if the builder can take it, or right after |
+| B23 | The dev bar's code leaves the live build. The dev link keeps it whole (Q21) | todo, dev-link fixes batch 2 |
+| B24 | The rules for the BaZi reader work their examples on invented charts. The golden chart stays as it is inside the house (Q23) | todo |
+| F17 | The Mentor's privacy notice on the dev link (Q24) | todo, dev-link fixes batch 2 |
+| B11 | The 76 rows into REA_01 (Q26) | todo, after B10 and B16 |
