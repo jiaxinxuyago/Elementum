@@ -182,3 +182,5 @@ Recorded as they came back, in the owner's own choice of option or own words.
 | B11 | The 76 rows into REA_01 (Q26) | todo, after B10 and B16 |
 
 The owner, 00:28 UTC, 5 December, on the director's reading of Q23 (the golden chart stays as it is inside the house, and the document for the outside BaZi reader works its examples on invented charts): "Approved". The director takes this as approval of that reading and of the hand-offs listed with it, and of nothing else.
+
+Standing instruction from the owner, 00:34 UTC, 5 December, verbatim: "If Fable runs out, switch to Opus 5.5". How the director applies it: when an agent stops on a Fable usage limit, it is started again from its ledger on Opus (the `model` setting of a new agent), and new agents are started on Opus until Fable is back. An agent that is resumed by message keeps the model it has, so a stopped one is replaced, not resumed.
