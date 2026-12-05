@@ -76,3 +76,5 @@ The ruling on Q5 put `per_next_sign: "戊申"` on all 12 variables written again
 Nothing was done for this beyond the ruling: it changes which lines a writer is asked for first.
 
 A second point on the same slots, for the owner to know and not to rule: the year animal has a slot for all 25 landings of the sign due, and the map says a sign reaches 13 to 21 of them and does not name which. The template says so.
+
+Ruling on Q7 (the director, 2026-12-05): A. Built: `source_edits_round3c.mjs`, see SUMMARY.md, the end of "Round 3".
