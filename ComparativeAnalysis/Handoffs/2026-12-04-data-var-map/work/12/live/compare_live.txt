@@ -1,0 +1,84 @@
+# Live build compare: origin/main b59139d (A, A2) against wtM (B, B2), no dev tools, vite preview 5223 / 5224, one at a time
+# Captures, UTC: A 05:02-05:10, B 05:11-05:19, A2 05:20-05:28, B2 05:29-05:36 on 2026-12-05. Clock in the page: 5 Dec 2026 10:00 (lib.mjs date) except F6 cases (1 Mar / 1 Aug 2027) as the scripts set.
+## routes A vs B
+81 screens compared, 0 differences
+## routes A vs A2
+81 screens compared, 0 differences
+## routes B vs B2
+81 screens compared, 0 differences
+## routes A2 vs B2
+81 screens compared, 0 differences
+## touched A vs B
+F14          DIFFERENT  333 pixels, box (88, 118, 529, 1206)
+14 screens compared, 1 differences
+## touched A vs A2
+F14          DIFFERENT  333 pixels, box (88, 118, 529, 1206)
+14 screens compared, 1 differences
+## touched B vs B2
+14 screens compared, 0 differences
+## touched A2 vs B2
+14 screens compared, 0 differences
+## hour A vs B
+6 screens compared, 0 differences
+## hour A vs A2
+6 screens compared, 0 differences
+## hour B vs B2
+6 screens compared, 0 differences
+## hour A2 vs B2
+6 screens compared, 0 differences
+## f17 A vs B
+1 screens compared, 0 differences
+## f17 A vs A2
+1 screens compared, 0 differences
+## f17 B vs B2
+1 screens compared, 0 differences
+## f17 A2 vs B2
+1 screens compared, 0 differences
+## doors A vs B
+guidance_codex DIFFERENT  4912 pixels, box (46, 302, 596, 1015)
+3 screens compared, 1 differences
+## doors A vs A2
+guidance_codex DIFFERENT  4912 pixels, box (46, 302, 596, 1015)
+3 screens compared, 1 differences
+## doors B vs B2
+3 screens compared, 0 differences
+## doors A2 vs B2
+3 screens compared, 0 differences
+## b3touched A vs B
+30 screens compared, 0 differences
+## b3touched A vs A2
+30 screens compared, 0 differences
+## b3touched B vs B2
+30 screens compared, 0 differences
+## b3touched A2 vs B2
+30 screens compared, 0 differences
+## f9f6 A vs B
+F6_written   DIFFERENT  6022 pixels, box (63, 220, 693, 1410)
+7 screens compared, 1 differences
+## f9f6 A vs A2
+7 screens compared, 0 differences
+## f9f6 B vs B2
+F6_written   DIFFERENT  6022 pixels, box (63, 220, 693, 1410)
+F9_free      DIFFERENT  1475 pixels, box (40, 264, 491, 675)
+F9_free_foot DIFFERENT  1475 pixels, box (40, 264, 491, 675)
+7 screens compared, 3 differences
+## f9f6 A2 vs B2
+F9_free      DIFFERENT  1475 pixels, box (40, 264, 491, 675)
+F9_free_foot DIFFERENT  1475 pixels, box (40, 264, 491, 675)
+7 screens compared, 2 differences
+## texts
+routes A vs B: 81 texts compared, 0 different
+b3touched A vs B: 27 texts compared, 0 different
+hour A vs B: 6 texts compared, 0 different
+routes A vs A2: 81 texts compared, 1 different
+b3touched A vs A2: 27 texts compared, 0 different
+hour A vs A2: 6 texts compared, 0 different
+routes B vs B2: 81 texts compared, 0 different
+b3touched B vs B2: 27 texts compared, 0 different
+hour B vs B2: 6 texts compared, 0 different
+routes A2 vs B2: 81 texts compared, 1 different
+b3touched A2 vs B2: 27 texts compared, 0 different
+hour A2 vs B2: 6 texts compared, 0 different
+advisor_app-daymaster: DIFFERENT at 3435
+  A: ...'energy. Green ones lift your chart, rust ones weigh on it. Tap to go on YOUR READING · STARS 1 of 18 · 3 min Read it all as one page YOUR STARS Six guests sit in your chart, and a '
+  B: ...'energy. Green ones lift your chart, rust ones weigh on it. The Early Chapter BIRTH TO 15 · LIVED Wood over Water Action · reach and resources · you grow it LIFTS YOU THE ENERGY Fro'

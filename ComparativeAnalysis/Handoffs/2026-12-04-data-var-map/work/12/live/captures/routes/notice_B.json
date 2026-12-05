@@ -1,0 +1,12 @@
+{
+ "notice": {
+  "free": "The consultant reads your chart. When you send a message, your chart and life context are sent to our AI provider (Anthropic) to compose the reply. They are not used for training, and your conversation is never stored on our servers. Details in the privacy policy.",
+  "seeker": "The consultant reads your chart. When you send a message, your chart and life context are sent to our AI provider (Anthropic) to compose the reply. They are not used for training, and your conversation is never stored on our servers. Details in the privacy policy.",
+  "advisor": "The consultant reads your chart. When you send a message, your chart and life context are sent to our AI provider (Anthropic) to compose the reply. They are not used for training, and your conversation is never stored on our servers. Details in the privacy policy."
+ },
+ "errs": {
+  "free": [],
+  "seeker": [],
+  "advisor": []
+ }
+}

@@ -1,0 +1,6 @@
+doors/guidance_codex                     A 51199947da59 A2 7617a9f7308c B 7617a9f7308c B2 7617a9f7308c  same pixels in both builds · noisy (one build captured two ways)
+f9f6/F6_written                          A 7507d0cbdc0a A2 7507d0cbdc0a B 2e892e0a5c6e B2 7507d0cbdc0a  same pixels in both builds · noisy (one build captured two ways)
+f9f6/F9_free                             A 86a5e0e542fa A2 86a5e0e542fa B 86a5e0e542fa B2 a8fceeae4cb6  same pixels in both builds · noisy (one build captured two ways)
+f9f6/F9_free_foot                        A 86a5e0e542fa A2 86a5e0e542fa B 86a5e0e542fa B2 a8fceeae4cb6  same pixels in both builds · noisy (one build captured two ways)
+touched/F14                              A ee1dac5cb228 A2 104275fa715c B 104275fa715c B2 104275fa715c  same pixels in both builds · noisy (one build captured two ways)
+142 screens, 4 captures each: 142 have a capture of origin/main pixel identical to a capture of wtM, 0 have none. 5 screens were captured two ways by the same build (noise).
