@@ -12,10 +12,17 @@ F8_low       identical  780x1688  sha256 274007649363fb58
 F8c          identical  780x1688  sha256 4180883d6e140c06
 F9_owner     identical  780x1688  sha256 31856f3459378a68
 F9_plain     identical  780x1688  sha256 19a9c38f40d3c790
-F9_owner     context identical  10107 bytes  sha256 7af8537301b6cef4
-F9_plain     context identical  9427 bytes  sha256 158cc2d834386df5
-14 screens compared, 0 differences
-note: this is the second round, after the director's rulings on F6 and F7 (build after: scratchpad/h/dist_after2).
-The two builds were first captured at the same time. In that run one screen of the build BEFORE (F9_owner, the Mentor's
-greeting still arriving) came out 1,271 pixels off. Taken one after the other, twice more on each build, it is the
-same on both (sha256 31856f3459378a68, as in the first round). The set above is the build before retaken on its own.
+hour_intro   identical  780x1688  sha256 b4cae414710a94de
+hour_question1 identical  780x1688  sha256 cea1896fcf726a01
+hour_question2 identical  780x1688  sha256 459f26b862edee75
+hour_question3 identical  780x1688  sha256 ca4c1a6c3dab5120
+hour_result_si identical  780x1688  sha256 e157b27ffab7864e
+hour_result_wu identical  780x1688  sha256 654632004f0368fa
+F9_owner     context identical  10110 bytes  sha256 858d30d1c3995be7
+F9_plain     context identical  9430 bytes  sha256 29b8d039436058c9
+20 screens compared, 0 differences
+note: third round, after the ruling on the figures of the hour title (build after: scratchpad/h/dist_after3). Each build was
+captured on its own. The hour_* rows are every screen of the hour finder: the intro, the three questions and two results.
+The Mentor context holds today's date, and the day turned over (UTC) between the first capture of the build before and
+this capture of the build after: those two contexts differed by the date alone ("today" in the payload). The build before
+was captured again on the same day, and the rows above are that pair.

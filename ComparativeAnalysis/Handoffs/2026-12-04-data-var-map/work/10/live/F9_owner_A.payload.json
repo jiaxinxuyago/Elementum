@@ -180,11 +180,11 @@
       }
     },
     "today": {
-      "date": "2026-12-04",
-      "weekday": "Friday"
+      "date": "2026-12-05",
+      "weekday": "Saturday"
     },
     "dailyGuidance": {
-      "todayStem": "壬",
+      "todayStem": "癸",
       "todayElement": "Water",
       "relationToThem": "A day to express",
       "tone": "expression",
@@ -217,7 +217,7 @@
     "currents": {
       "day": {
         "element": "Water",
-        "persona": "The Artisan"
+        "persona": "The Virtuoso"
       },
       "month": {
         "element": "Earth",

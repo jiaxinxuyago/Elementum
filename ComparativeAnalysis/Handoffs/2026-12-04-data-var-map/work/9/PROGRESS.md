@@ -68,3 +68,8 @@ Worktree: scratchpad/wtG (main at 2c761e3). Notes and one-off scripts: this fold
 - DONE: everything of round 1, and the rulings of round 2.
 - NOT DONE: see the head of SUMMARY.md. Q5 and Q6 wait for the owner.
 - Nothing is in hand. Nothing is committed. The renames are staged by git mv, the rest is unstaged.
+
+## Round 3 (2026-12-05, the buddy check: work/9check/CHECK.md, FAIL on M1 and M2, six should-fix)
+wtG now holds round 1 and 2 as one local commit 1ddca01 (made by the director, not pushed). Round 3 is uncommitted work on top of it.
+To mend: M1 validate-template.mjs skip and a search by behaviour. M2 the tool never erases what a person typed (hold the file, say where, exit non-zero). S1 no reader words in a template (tpl_hour_chip). S2 picture pointers name the real file. S3 code cells with no line are not pointers. S4 a line gone from the station is said so in the template. S5 a station pointer must have the tool's shape. S6 a parked value is printed and warned about.
+PLAN: a seal in each template (a hash of all but the values) tells the tool's own text from a hand change. A hand change that the tool would erase holds the file. See the decisions below as they are taken.
