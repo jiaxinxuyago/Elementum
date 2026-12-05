@@ -1,0 +1,186 @@
+{
+ "pillars": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-pillars",
+   "journey": null,
+   "text": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS YEAR 乙 亥 藏干 壬 甲 MONTH 庚 辰 藏干 "
+  },
+  "page_errors": 0
+ },
+ "day": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? 日主 Day Ma"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-day",
+   "journey": null,
+   "text": "ALMANAC · DAY SATURDAY 5 DEC · A WATER DAY Water loosens your tongue, and plans for later "
+  },
+  "page_errors": 0
+ },
+ "month": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? 日主 Day Ma"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-month",
+   "journey": null,
+   "text": "ALMANAC · MONTH 7 NOV TO 6 DEC · AN EARTH MONTH Earth keeps you in your head, and home dra"
+  },
+  "page_errors": 0
+ },
+ "year": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? 日主 Day Ma"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-year",
+   "journey": null,
+   "text": "ALMANAC · YEAR THE YEAR BEFORE Wood Snake THIS YEAR Fire Horse THE YEAR AFTER Fire Goat TH"
+  },
+  "page_errors": 0
+ },
+ "compat": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? 日主 Day Ma"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-compat",
+   "journey": null,
+   "text": "YOUR CIRCLE YOU The Blade YANG METAL 76 % THEM The Ocean YANG WATER METAL MEETS WATER The "
+  },
+  "page_errors": 0
+ },
+ "guidance_codex": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "text": "Guidance You know your five energies. Four readings look at the same chart from a new side"
+  },
+  "page_errors": 0
+ },
+ "guidance_hub": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "text": "Guidance You know your five energies. Four readings look at the same chart from a new side"
+  },
+  "page_errors": 0
+ },
+ "chapters": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? 日主 Day Ma"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "text": "Guidance You know your five energies. Four readings look at the same chart from a new side"
+  },
+  "page_errors": 0
+ },
+ "stars": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "text": "Guidance You know your five energies. Four readings look at the same chart from a new side"
+  },
+  "page_errors": 0
+ },
+ "blueprint": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "text": "Guidance You know your five energies. Four readings look at the same chart from a new side"
+  },
+  "page_errors": 0
+ },
+ "word_pop": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-reading",
+   "journey": "catalogue",
+   "text": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your chart is heaviest in what fee"
+  },
+  "page_errors": 0
+ },
+ "address": {
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "text": "Guidance You know your five energies. Four readings look at the same chart from a new side"
+  },
+  "page_errors": 0
+ }
+}

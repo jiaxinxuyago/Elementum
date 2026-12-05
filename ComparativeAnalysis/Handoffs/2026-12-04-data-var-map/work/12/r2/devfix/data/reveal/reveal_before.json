@@ -1,0 +1,21 @@
+{
+ "at": {
+  "hash": "#/reveal",
+  "journey": "catalogue",
+  "text": "YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your chart is "
+ },
+ "pill": true,
+ "codex_button": true,
+ "opened": {
+  "hash": "#/app-codex",
+  "journey": null,
+  "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 Wha"
+ },
+ "back": "Back",
+ "after": {
+  "hash": "#/app-guidance",
+  "journey": "gcat",
+  "text": "Guidance You know your five energies. Four readings look at the same c"
+ },
+ "page_errors": 0
+}

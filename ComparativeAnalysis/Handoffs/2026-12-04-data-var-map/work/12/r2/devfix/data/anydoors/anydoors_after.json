@@ -1,0 +1,86 @@
+{
+ "app-today": [],
+ "app-day": [],
+ "app-month": [],
+ "app-year": [],
+ "app-guidance": [
+  {
+   "door": "BaZi Codex",
+   "tapped": true,
+   "opened": "#/app-codex",
+   "back": "Back",
+   "after": {
+    "hash": "#/app-guidance",
+    "journey": "gcat",
+    "text": "Guidance You know your five energies. Four readings look at the same c"
+   },
+   "page_errors": 0
+  }
+ ],
+ "app-reading": [],
+ "app-pillars": [
+  {
+   "door": "What's a pillar? → Codex",
+   "tapped": true,
+   "opened": "#/app-codex",
+   "back": "Back",
+   "after": {
+    "hash": "#/app-pillars",
+    "journey": null,
+    "text": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS YEAR 乙 亥 "
+   },
+   "page_errors": 0
+  }
+ ],
+ "app-compat": [],
+ "app-profile": [],
+ "app-draw": [
+  {
+   "door": "BaZi Codex",
+   "tapped": true,
+   "opened": "#/app-codex",
+   "back": "Back",
+   "after": {
+    "hash": "#/app-guidance",
+    "journey": "gcat",
+    "text": "Guidance You know your five energies. Four readings look at the same c"
+   },
+   "page_errors": 0
+  }
+ ],
+ "app-manual": [],
+ "app-selfreport": [],
+ "app-consultant": [],
+ "compat-friends": [],
+ "address": {
+  "back": "Back",
+  "after": {
+   "hash": "#/app-guidance",
+   "journey": "gcat",
+   "text": "Guidance You know your five energies. Four readings look at the same c"
+  },
+  "page_errors": 0
+ },
+ "resonance_from_app-profile": {
+  "tapped": true,
+  "opened": "#/chart-resonance",
+  "back": "Back",
+  "after": {
+   "hash": "#/app-profile",
+   "journey": null,
+   "text": "YOUR PROFILE Account & Settings BIRTH DATA BIRTH DATE 1995 / 04 / 29 B"
+  },
+  "page_errors": 0
+ },
+ "resonance_from_app-pillars": {
+  "tapped": true,
+  "opened": "#/chart-resonance",
+  "back": "Back",
+  "after": {
+   "hash": "#/app-pillars",
+   "journey": null,
+   "text": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS YEAR 乙 亥 "
+  },
+  "page_errors": 0
+ }
+}

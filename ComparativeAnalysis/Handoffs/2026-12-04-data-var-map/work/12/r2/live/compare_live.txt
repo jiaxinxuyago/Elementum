@@ -1,0 +1,42 @@
+# Round 2 live compare: main b0828a3 build (A, A2) against wtR build (B, B2), no dev tools, vite preview 5223 / 5224, one build at a time.
+# UTC 2026-12-05: A 07:46-07:55, B 07:55-08:05, A2 08:05-08:14, B2 08:14-08:24. In-page clock 5 Dec 2026 10:00 (F6 cases 1 Mar / 1 Aug 2027).
+routes A vs B: 81 screens compared, 0 differences 
+touched A vs B: 14 screens compared, 0 differences 
+hour A vs B: 6 screens compared, 0 differences 
+f17 A vs B: 1 screens compared, 0 differences 
+doors A vs B: 3 screens compared, 0 differences 
+b3touched A vs B: 30 screens compared, 0 differences 
+f9f6 A vs B: 7 screens compared, 0 differences 
+routes A2 vs B2: 81 screens compared, 0 differences 
+touched A2 vs B2: 14 screens compared, 0 differences 
+hour A2 vs B2: 6 screens compared, 0 differences 
+f17 A2 vs B2: 1 screens compared, 0 differences 
+doors A2 vs B2: 3 screens compared, 0 differences 
+b3touched A2 vs B2: 30 screens compared, 0 differences 
+f9f6 A2 vs B2: 7 screens compared, 0 differences 
+routes A vs A2: 81 screens compared, 0 differences 
+touched A vs A2: 14 screens compared, 0 differences 
+hour A vs A2: 6 screens compared, 0 differences 
+f17 A vs A2: 1 screens compared, 0 differences 
+doors A vs A2: 3 screens compared, 0 differences 
+b3touched A vs A2: 30 screens compared, 0 differences 
+f9f6 A vs A2: 7 screens compared, 0 differences 
+routes B vs B2: 81 screens compared, 0 differences 
+touched B vs B2: 14 screens compared, 0 differences 
+hour B vs B2: 6 screens compared, 0 differences 
+f17 B vs B2: 1 screens compared, 0 differences 
+doors B vs B2: 3 screens compared, 0 differences 
+b3touched B vs B2: 30 screens compared, 0 differences 
+f9f6 B vs B2: 7 screens compared, 0 differences 
+
+## texts
+routes A vs B: 81 texts compared, 0 different · b3touched: 27 texts compared, 0 different · hour: 6 texts compared, 0 different
+routes A2 vs B2: 81 texts compared, 0 different · b3touched: 27 texts compared, 0 different · hour: 6 texts compared, 0 different
+routes A vs A2: 81 texts compared, 0 different · b3touched: 27 texts compared, 0 different · hour: 6 texts compared, 0 different
+routes B vs B2: 81 texts compared, 0 different · b3touched: 27 texts compared, 0 different · hour: 6 texts compared, 0 different
+
+## the Mentor request (a Self-Report owner, a reader without one), the F17 request, the notice, the logs of the touched screens, the doors
+A owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 067d05d7a6f15e7e · notice 8335ada0e02b0696 · capture log d2d5d94a75a08a8a · f1_doors fcddca5bb493d24f · f9f6 96406ebe6c7da091 · any doors 7aa4758283eb62fb
+A2 owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 067d05d7a6f15e7e · notice 8335ada0e02b0696 · capture log d2d5d94a75a08a8a · f1_doors fcddca5bb493d24f · f9f6 96406ebe6c7da091 · any doors 7aa4758283eb62fb
+B owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 067d05d7a6f15e7e · notice 8335ada0e02b0696 · capture log d2d5d94a75a08a8a · f1_doors fcddca5bb493d24f · f9f6 96406ebe6c7da091 · any doors 7aa4758283eb62fb
+B2 owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 067d05d7a6f15e7e · notice 8335ada0e02b0696 · capture log d2d5d94a75a08a8a · f1_doors fcddca5bb493d24f · f9f6 96406ebe6c7da091 · any doors 7aa4758283eb62fb

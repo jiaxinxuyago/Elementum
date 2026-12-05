@@ -1,0 +1,96 @@
+{
+ "F9_seeker": {
+  "calibration": null,
+  "foot": null,
+  "mentor_named": false,
+  "page_errors": 0
+ },
+ "F9_free": {
+  "calibration": null,
+  "foot": null,
+  "mentor_named": false,
+  "page_errors": 0
+ },
+ "F6_written_model_fails": {
+  "patched": {
+   "model": 1,
+   "read": 1
+  },
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR",
+  "page_errors": []
+ },
+ "F6_written_reading_fails": {
+  "patched": {
+   "model": 1,
+   "read": 1
+  },
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR THE FIRE HORSE YEAR · 3 FEB 2026 TO 3 FEB 2027 Fire sharpens you, and a home matter gathers force Leadership Responsibility Order 1 of 5 · 1 min ",
+  "page_errors": []
+ },
+ "F6_written_both_fail": {
+  "patched": {
+   "model": 1,
+   "read": 1
+  },
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR",
+  "page_errors": []
+ },
+ "F6_written": {
+  "main": [
+   "al yc"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Wood Snake THIS YEAR Fire Horse THE YEAR AFTER Fire Goat THE YEAR’S ENERGY The Fire Horse year Fire is your Order Leadership Resp",
+  "page_errors": []
+ },
+ "F6_no_reading_seeker": {
+  "tab": true,
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Fire Horse THIS YEAR Fire Goat THE YEAR AFTER Earth Monkey FROM 1 JULY 4 FEB 2027 TO 3 FEB 2028 The Fire Goat year Responsibility",
+  "page_errors": []
+ },
+ "F6_no_reading_advisor": {
+  "tab": true,
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Fire Horse THIS YEAR Fire Goat THE YEAR AFTER Earth Monkey FROM 1 JULY 4 FEB 2027 TO 3 FEB 2028 The Fire Goat year Responsibility",
+  "page_errors": []
+ },
+ "F6_no_reading_model_fails": {
+  "patched": {
+   "model": 1,
+   "read": 1
+  },
+  "tab": false,
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR",
+  "page_errors": []
+ }
+}

@@ -1,0 +1,38 @@
+8,12d7
+< +  // F1 (owner, batch 3): on the dev link the Codex's Back returns to the screen that opened it, and to the reading
+< +  // section that opened it (Life Chapters, Stars, the Blueprint). It is set only when the app itself opens the Codex,
+< +  // so a Codex opened by its address goes back to Guidance, as before.
+< +  const codexFrom = useRef(null);
+< +    if (DP2 && name !== screen) codexFrom.current = name === 'app-codex' ? { route: screen === 'reveal' ? 'app-reading' : screen, section: null } : null;
+15a11
+> +  // F1 (batch 3, dev link): a section of Guidance passes its name, so the Codex's Back can reopen it (codexBack below)
+19,25c15
+< +    if (DP2 && codexFrom.current && GUIDE_SECTIONS.includes(section)) codexFrom.current.section = section;
+< +  };
+< +  // The Codex's own Back (F1). With DP2 false, or with nothing to return to, it goes to Guidance.
+< +  const codexBack = () => {
+< +    const from = DP2 ? codexFrom.current : null;
+< +    setScreen(from ? from.route : 'app-guidance');
+< +    if (from?.section) setSectionTarget(from.section);
+---
+> +    if (DP2 && screen === 'app-guidance' && GUIDE_SECTIONS.includes(section)) codexSection.current = section;
+26a17,28
+> +  // F1 (batch 3), on main's backFrom: on the dev link the Codex's Back also reopens the section of Guidance it was
+> +  // opened from (Life Chapters, Stars, the Blueprint, the Domains), which backFrom alone returns to as the hub, and
+> +  // from the reveal goes to Your reading (backFrom's fallback is Guidance). The section is held only while the
+> +  // Codex is on screen. Without DP2 the Back is backFrom itself, as on elementum.life.
+> +  const codexSection = useRef(null);
+> +  useEffect(() => { if (screen !== 'app-codex') codexSection.current = null; }, [screen]);
+> +  const codexBack = DP2 ? () => {
+> +    const from = NAV.cameFrom['app-codex'], section = codexSection.current;
+> +    if (from === 'reveal') { setScreen('app-reading'); return; }
+> +    backFrom('app-codex', 'app-guidance')();
+> +    if (section && from === 'app-guidance') setSectionTarget(section);
+> +  } : backFrom('app-codex', 'app-guidance');
+29c31
+< -          <CodexScreen onBack={goto('app-guidance')} />
+---
+> -          <CodexScreen onBack={backFrom('app-codex', 'app-guidance')} />
+31,32d32
+< -      rendered = <JourneyStage key={sectionTarget || 'reading'} onOpenGuidance={goto('app-guidance')} openEl={energyTarget} openSection={sectionTarget} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={goto('app-codex')} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />;
+< +      rendered = <JourneyStage key={sectionTarget || 'reading'} onOpenGuidance={goto('app-guidance')} openEl={energyTarget} openSection={sectionTarget} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={DP2 ? (k, section) => openCodexAt(null, section) : goto('app-codex')} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />;

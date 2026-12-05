@@ -1,0 +1,581 @@
+diff --git a/Elementum_App/src/App.jsx b/Elementum_App/src/App.jsx
+index ddf79a5..beac603 100644
+--- a/Elementum_App/src/App.jsx
++++ b/Elementum_App/src/App.jsx
+@@ -68,7 +68,10 @@ const AIConsultantScreen = lazy(() => import('./components/dashboard/AIConsultan
+ const DayPage = lazy(() => import('./components/dashboard/DayPage.jsx'));
+ const MonthPage = lazy(() => import('./components/dashboard/MonthPage.jsx'));
+ const YearPage = lazy(() => import('./components/dashboard/YearPage.jsx'));
+-const DevBar = lazy(() => import('./components/dev/DevBar.jsx'));
++// B23 (owner 2026-12-05): a build without the dev tools (elementum.life) holds no dev bar code.
++// DEVTOOLS_BUILD is the build-time half of IS_DEV_TOOLS (devtools.js), written here so the bundler drops the import.
++const DEVTOOLS_BUILD = import.meta.env.DEV || import.meta.env.VITE_DEVTOOLS === '1';
++const DevBar = DEVTOOLS_BUILD ? lazy(() => import('./components/dev/DevBar.jsx')) : null;
+ import { IS_DEV_TOOLS } from './devtools.js';
+ import { MERGE_V1 } from './components/journey/mergeFlag.js';
+ import { DEPTH_LIVE, V5_LIVE } from './liveFlags.js';
+@@ -280,7 +283,7 @@ function Shell({ children }) {
+         padding: 20,
+       }}
+     >
+-      {IS_DEV && showDev && <Suspense fallback={null}><DevBar /></Suspense>}
++      {DEVTOOLS_BUILD && IS_DEV && showDev && <Suspense fallback={null}><DevBar /></Suspense>}
+       {children}
+     </div>
+   );
+@@ -544,7 +547,7 @@ export default function App() {
+     // eslint-disable-next-line react-hooks/exhaustive-deps
+   }, []);
+   // Dev-only: the screen on show, for the dev bar's Schema tab (it names the page of the map from it).
+-  useEffect(() => { if (IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);
++  useEffect(() => { if (DEVTOOLS_BUILD && IS_DEV && typeof window !== 'undefined') window.__screen = screen; }, [screen]);
+ 
+   const goto = (name) => () => setScreen(name);
+ 
+@@ -576,7 +579,12 @@ export default function App() {
+   // `onTabChange` callback by every DashboardShell render.
+   const routeTab = (tabKey) => setScreen(`app-${tabKey}`);
+   // UX-R5 (owner 2026-12-02): a reading page can open the Codex at the entry that explains its terms
+-  const openCodexAt = (key) => { try { if (key) sessionStorage.setItem('elm.codex.open', key); } catch { /* storage off */ } setScreen('app-codex'); };
++  // F1 (batch 3, dev link): a section of Guidance passes its name, so the Codex's Back can reopen it (codexBack below)
++  const openCodexAt = (key, section) => {
++    try { if (key) sessionStorage.setItem('elm.codex.open', key); } catch { /* storage off */ }
++    setScreen('app-codex');
++    if (DP2 && screen === 'app-guidance' && GUIDE_SECTIONS.includes(section)) codexSection.current = section;
++  };
+ 
+   // Back handler: previous in the linear sequence, respecting conditionals
+   // (so that a user on step5 who came through step4a returns to step4a).
+@@ -589,6 +597,18 @@ export default function App() {
+     const from = NAV.cameFrom[name];
+     setScreen(from && from !== name && (from.startsWith('app-') || from === 'compat-friends') ? from : fallback);
+   };
++  // F1 (batch 3), on main's backFrom: on the dev link the Codex's Back also reopens the section of Guidance it was
++  // opened from (Life Chapters, Stars, the Blueprint, the Domains), which backFrom alone returns to as the hub, and
++  // from the reveal goes to Your reading (backFrom's fallback is Guidance). The section is held only while the
++  // Codex is on screen. Without DP2 the Back is backFrom itself, as on elementum.life.
++  const codexSection = useRef(null);
++  useEffect(() => { if (screen !== 'app-codex') codexSection.current = null; }, [screen]);
++  const codexBack = DP2 ? () => {
++    const from = NAV.cameFrom['app-codex'], section = codexSection.current;
++    if (from === 'reveal') { setScreen('app-reading'); return; }
++    backFrom('app-codex', 'app-guidance')();
++    if (section && from === 'app-guidance') setSectionTarget(section);
++  } : backFrom('app-codex', 'app-guidance');
+   const hourScreenRef = useRef('step4');
+   const leaveHour = (from) => { hourScreenRef.current = from; setScreen('step5'); };
+   const back = () => {
+@@ -730,7 +750,7 @@ export default function App() {
+       );
+       break;
+     case 'app-guidance':
+-      if (DP2) { rendered = <JourneyStage key={`guide-${sectionTarget || 'hub'}`} hub="guidance" openSection={sectionTarget} onOpenRoute={setScreen} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={(k) => openCodexAt(typeof k === 'string' ? k : null)} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />; break; }
++      if (DP2) { rendered = <JourneyStage key={`guide-${sectionTarget || 'hub'}`} hub="guidance" openSection={sectionTarget} onOpenRoute={setScreen} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={(k, section) => openCodexAt(typeof k === 'string' ? k : null, section)} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />; break; }
+       rendered = (
+         <DashboardShell active="guidance" onTabChange={routeTab}>
+           <GuidanceScreen onOpen={routeOpen} />
+@@ -740,7 +760,7 @@ export default function App() {
+     case 'app-codex':
+       rendered = (
+         <DashboardShell active="guidance" onTabChange={routeTab} veil>
+-          <CodexScreen onBack={backFrom('app-codex', 'app-guidance')} />
++          <CodexScreen onBack={codexBack} />
+         </DashboardShell>
+       );
+       break;
+@@ -791,7 +811,7 @@ export default function App() {
+       break;
+     case 'app-pillars':
+       // D13 P5 — the 八字 Four-Pillars data page; "Discover it" → hour flow.
+-      rendered = <ReadingPillarChartScreen onBack={goto(MERGE_V1 ? 'app-reading' : 'app-daymaster')} onDiscoverHour={goto('chart-resonance')} onOpenChapters={DEPTH_LIVE ? () => openSection('chapters') : undefined} />;
++      rendered = <ReadingPillarChartScreen onBack={goto(MERGE_V1 ? 'app-reading' : 'app-daymaster')} onDiscoverHour={goto('chart-resonance')} onOpenChapters={DEPTH_LIVE ? () => openSection('chapters') : undefined} onOpenCodex={DP2 ? () => openCodexAt('fourpillars') : undefined} />;
+       break;
+     case 'app-compat':
+       rendered = (
+diff --git a/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx b/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx
+index 608ec30..1858a7e 100644
+--- a/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx
++++ b/Elementum_App/src/components/dashboard/AIConsultantScreen.jsx
+@@ -20,7 +20,7 @@ import { buildConsultantPayload } from './consultantPayload.js';
+ import siteConfig from '../../../site.config.json';
+ import { Icon } from '../shared/icons';
+ import HorizonHeader from '../guidance/HorizonHeader.jsx';
+-import { GUIDE } from '../guidance/guideName.js';
++import { GUIDE } from '../guidance/guideName.js'; import { DP2 } from '../../designPass.js';
+ import { ink, inkSoft, inkLight, bronzeDark, silk, cream, paperHair, quietBg } from '../../styles/tokens';
+ 
+ const LLM_URL = siteConfig.llmWorkerUrl;
+@@ -85,13 +85,13 @@ export default function AIConsultantScreen({ onBack }) {
+   const { user } = useAuth();
+   // Derived-once values (recompute only if the chart / entitlement changes) —
+   // useMemo, not refs, so they're never read during render via `.current`.
+-  const selfReport = useMemo(() => (hasSelfReport ? readSelfReport() : null), [hasSelfReport]);
++  const selfReport = useMemo(() => (hasSelfReport && !DP2 ? readSelfReport() : null), [hasSelfReport]);   // F9 (owner Q11, 2026-12-04): the design pass does not read the Self-Report, so nothing of it reaches the Mentor and no line names it
+   const srActive = hasSelfReport && !!selfReport;
+   // The chart context sent with every request (stable string ⇒ prompt-cache hits).
+   const contextPayload = useMemo(() => buildConsultantPayload(chart, selfReport), [chart, selfReport]);
+   const [consented, setConsented] = useState(readConsent);
+   const [busy, setBusy] = useState(false);
+-  const opening = srActive
++  const opening = DP2 ? "I've read your chart. I know what the chart says. Tell me what's actually on your mind." : srActive   // F8 (owner Q10): the Energy Manual has no door on the design pass, so the greeting names the chart alone there
+     ? "I've read your chart, your Manual, and your Self-Report. I know where you actually are right now, not just what the chart says. Tell me what's on your mind."
+     // GD10 (owner 2026-12-02): Self-Report left the Guidance hub on the dev build, so the greeting no longer points to it there
+     : `I've read your chart and your Manual. I know what the chart says. Tell me what's actually on your mind.${GUIDE.selfReportHint}`;
+@@ -254,7 +254,7 @@ export default function AIConsultantScreen({ onBack }) {
+         </button>
+         {contextOpen && (
+           <div className="mo-in" style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkSoft, marginTop: 4, lineHeight: 1.5 }}>
+-            {['✓ Full chart', '✓ Energy Manual', srActive ? '✓ Self-Report' : GUIDE.selfReportOff].filter(Boolean).join(' · ')}
++            {(DP2 ? ['✓ Full chart'] : ['✓ Full chart', '✓ Energy Manual', srActive ? '✓ Self-Report' : GUIDE.selfReportOff]).filter(Boolean).join(' · ')}
+           </div>
+         )}
+       </div>
+@@ -270,8 +270,8 @@ export default function AIConsultantScreen({ onBack }) {
+       {!consented ? (
+         <div style={{ flexShrink: 0, padding: '14px 20px 18px', borderTop: `1px solid ${paperHair}`, background: cream }}>
+           <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, lineHeight: 1.55, color: inkSoft, margin: '0 0 10px' }}>
+-            {GUIDE.subject} reads your chart. When you send a message, <strong>your chart and
+-            life context are sent to our AI provider (Anthropic)</strong> to compose the reply.
++            {/* F17 (owner 2026-12-05): the dev link sends no Self-Report (F9), so its notice names the messages. One string, so elementum.life draws as before */}
++            {GUIDE.subject} reads your chart. When you send a message, <strong>{`your chart and ${DP2 ? 'your messages' : 'life context'} are sent to our AI provider (Anthropic)`}</strong> to compose the reply.
+             They are not used for training, and your conversation is never stored on our
+             servers. Details in <a href="/legal#privacy" target="_blank" rel="noopener" style={{ color: bronzeDark }}>the privacy policy</a>.
+           </p>
+diff --git a/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx b/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
+index f615d5a..927cfe1 100644
+--- a/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
++++ b/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
+@@ -16,7 +16,7 @@ import {
+ import { calculateBaziChart } from '../../engine/index.js';
+ import { Icon } from '../shared/icons';
+ import { ink, inkSoft, inkLight, bronzeDark, silk, paperHair, cardstockBg } from '../../styles/tokens';
+-
++import { DP2 } from '../../designPass.js';   // F7 (owner Q9, 2026-12-04: "Sign and clock, no animal"): on the design pass no animal names the reader's hour, and the clock title draws lining figures (the face's own 1 reads as a letter). elementum.life keeps the animal
+ // 12 时辰 — branch · animal · clock window · representative hour · tags.
+ const HOURS = [
+   { br: '子', animal: 'Rat',     win: '11pm–1am', h: 0,  tags: ['night', 'still', 'inward'] },
+@@ -144,10 +144,10 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
+       <Eyebrow>Your hour resonates with</Eyebrow>
+       <div style={{ textAlign: 'center', margin: '8px 0 16px' }}>
+         <div style={{ fontFamily: "'Noto Serif SC', serif", fontSize: 56, color: bronzeDark, lineHeight: 1 }}>{top.br}</div>
+-        <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6 }}>
+-          The {top.animal} Hour
++        <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6, ...(DP2 ? { fontVariantNumeric: 'lining-nums' } : null) }}>
++          {DP2 ? top.win : <>The {top.animal} Hour</>}
+         </div>
+-        <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>
++        {DP2 ? null : <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>}
+       </div>
+       <section style={{ background: cardstockBg, border: `1px solid ${paperHair}`, borderRadius: 16, padding: '16px 18px', marginBottom: 12 }}>
+         <p style={{ ...pStyle, margin: 0 }}>{confNote}</p>
+@@ -158,7 +158,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
+           <span key={h.br} style={{
+             fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkLight,
+             border: `1px solid ${paperHair}`, borderRadius: 999, padding: '4px 10px',
+-          }}>also resonant · {h.br} {h.animal}</span>
++          }}>also resonant · {h.br} {DP2 ? h.win : h.animal}</span>
+         ))}
+       </div>
+       <button type="button" onClick={apply} style={cta}>
+diff --git a/Elementum_App/src/components/dashboard/SelfReportScreen.jsx b/Elementum_App/src/components/dashboard/SelfReportScreen.jsx
+index 67f84a6..56c1b8f 100644
+--- a/Elementum_App/src/components/dashboard/SelfReportScreen.jsx
++++ b/Elementum_App/src/components/dashboard/SelfReportScreen.jsx
+@@ -17,6 +17,7 @@ import { useUpgrade } from './UpgradeModal.jsx';
+ import AuthModal, { PURCHASE_INTENT_KEY } from './AuthModal.jsx';
+ import HorizonHeader from '../guidance/HorizonHeader.jsx';
+ import { GUIDE } from '../guidance/guideName.js';
++import { DP2 } from '../../designPass.js';
+ import {
+   ink, inkSoft, inkLight, bronzeDark, gold, silk,
+   paperHair, cardstockBg, pigments, withAlpha,
+@@ -299,7 +300,10 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
+   return (
+     <div>
+       <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14, lineHeight: 1.6, color: inkSoft, margin: '0 0 18px' }}>
+-        A one-time calibration that tunes your readings, and {GUIDE.inline}, to how your energy actually shows up in your life.
++        {/* F9 (owner Q11): the dev link sends nothing of the Self-Report to the Mentor, so its two lines leave the Mentor out */}
++        {DP2
++          ? 'A one-time calibration that tunes your readings to how your energy actually shows up in your life.'
++          : <>A one-time calibration that tunes your readings, and {GUIDE.inline}, to how your energy actually shows up in your life.</>}
+       </p>
+ 
+       {/* What it tunes */}
+@@ -314,7 +318,7 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
+         <Bullet>The domains most alive for you right now</Bullet>
+         <Bullet>Anything you want your readings to know, in your own words</Bullet>
+         <div style={{ marginTop: 6, paddingTop: 12, borderTop: `1px solid ${paperHair}`, fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, color: inkLight, lineHeight: 1.5 }}>
+-          Feeds directly into {GUIDE.feeds} and contextualizes your readings.
++          {DP2 ? 'Puts your readings in the context of your life.' : <>Feeds directly into {GUIDE.feeds} and contextualizes your readings.</>}
+         </div>
+       </div>
+ 
+diff --git a/Elementum_App/src/components/dashboard/UpgradeModal.jsx b/Elementum_App/src/components/dashboard/UpgradeModal.jsx
+index f43883e..1c27a2d 100644
+--- a/Elementum_App/src/components/dashboard/UpgradeModal.jsx
++++ b/Elementum_App/src/components/dashboard/UpgradeModal.jsx
+@@ -34,7 +34,7 @@ export const ARCHETYPE_NAMES = {
+ };
+ import { Icon } from '../shared/icons';
+ import StemSeal from '../shared/StemSeal.jsx';
+-import { GUIDE } from '../guidance/guideName.js';
++import { GUIDE } from '../guidance/guideName.js'; import { DP2 } from '../../designPass.js';
+ import { ink, inkSoft, inkLight, bronzeDark, gold, advisor, cream, metal, wood, fire, earth, water, pigments } from '../../styles/tokens';
+ 
+ const UpgradeContext = createContext(null);
+@@ -81,8 +81,8 @@ export function UpgradeModalProvider({ children }) {
+   );
+ }
+ 
+-// Tier feature lists (DES_04 §21 modal copy).
+-const SEEKER_FEATURES = [
++// Tier feature lists (DES_04 §21 modal copy). F8 (owner Q10, 2026-12-04): the Energy Manual and the Elemental Draw have no door on the design pass, so the lists do not name them there. elementum.life keeps its lists.
++const SEEKER_FEATURES = DP2 ? ['Full Energy Map readings', 'Advanced BaZi Codex'] : [
+   'Your Energy Manual: 5-domain living document',
+   'Full Energy Map readings',
+   'Advanced BaZi Codex',
+@@ -98,7 +98,7 @@ const ADVISOR_FEATURES = [
+ const FOUNDING_FEATURES = [
+   'Seeker for life: every full reading, forever',
+   `Advisor for your first 12 months: ${GUIDE.founding} + AI-tailored daily readings`,
+-  'Energy Manual, full readings, Codex, unlimited Draw',
++  DP2 ? 'Full readings and the Codex' : 'Energy Manual, full readings, Codex, unlimited Draw',
+   'Founding member, locked in before public launch',
+ ];
+ 
+@@ -610,8 +610,8 @@ function CeremonyScreen({ element, stemKey, onDone }) {
+ // ───────────────────────────────────────────────────────────────────
+ function WelcomeToSeekerScreen({ element, stemKey, archetype, onDone }) {
+   const flood = FLOOD_COLOR[element] || FLOOD_COLOR.Metal;
+-  const unlocked = [
+-    'Energy Manual: your 5-domain living document',
++  const unlocked = [   // F8 (owner Q10): the design pass does not name the Energy Manual, which has no door there
++    ...(DP2 ? [] : ['Energy Manual: your 5-domain living document']),
+     'Full Energy Map readings',
+     'Life Chapters: your decade-by-decade arc',
+   ];
+diff --git a/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx b/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx
+index 452121b..0c36f58 100644
+--- a/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx
++++ b/Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx
+@@ -26,7 +26,7 @@
+ // Every word of the reading is the year-reading session's (yearResolve.js,
+ // REA_20). This file only places it. The shared pieces of the Almanac come
+ // in as `kit` from AlmanacViews.jsx, so the two files do not import each
+-// other. A year whose words are not written falls back to the page before.
++// other. A year whose words are not written stays in this layout (YearUnwritten, at the foot of this file: F6).
+ // ===================================================================
+ import React from 'react';
+ import { useChart, isHourUnknown } from '../../../store/chartContext.jsx';
+@@ -77,7 +77,7 @@ function SixBars({ rows, kit, lived, onPick = null, has = null }) {
+ }
+ 
+ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
+-  const { Use, Sprite, Dot, Back, Words, Meter, YearArt, Hexagram, YearSwitch, Ribbon, useModel, Fallback, YEAR_ANIMAL, HEX_LINES, fmt } = kit;
++  const { Use, Sprite, Dot, Back, Words, Meter, YearArt, Hexagram, YearSwitch, Ribbon, useModel, YEAR_ANIMAL, HEX_LINES, fmt } = kit;
+   const { tier, chart, birthData } = useChart(); const { openUpgrade } = useUpgrade();
+   const today = isoDay(new Date());
+   const [which, setWhich] = React.useState('now');
+@@ -85,7 +85,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
+   const plan = React.useMemo(() => yearPlan(today, tier), [today, tier]);
+   const item = plan.find((x) => x.which === which) || plan.find((x) => x.which === 'now');
+   const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
+-  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
++  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: isHourUnknown(birthData), lived: item.lived }); } catch (err) { console.warn('[year]', err); return false; } }, [chart, item.date, item.lived, bd, birthData]);   // null: the year has no reading. false: reading it failed
+   const m = useModel('year', item.date);
+   // the three years of the switch, named by the year's own element and animal (never the reader's)
+   const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier, YEAR_ANIMAL]);
+@@ -97,8 +97,8 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
+     if (typeof window !== 'undefined' && window.scrollY) window.scrollTo(0, 0);
+   }, [page, which]);
+   // the year's painting for the zodiac page: its animal in its element's season when that one is painted, the element's season until then
+-  const art = useArtSrc(y ? sectionArt('yearsign', `${y.sign.element}_${y.sign.animal}`) : null, y ? sectionArt('year', y.sign.element) : null);
+-  if (!y || !m) return <Fallback onBack={onBack} onOpenCodex={onOpenCodex} />;
++  const bare = React.useMemo(() => yearBare(item.date, YEAR_ANIMAL), [item.date, YEAR_ANIMAL]); const signOf = y ? y.sign : bare; const art = useArtSrc(sectionArt('yearsign', `${signOf.element}_${signOf.animal}`), sectionArt('year', signOf.element));
++  if (!y || !m) return y === null ? <YearUnwritten kit={kit} sign={signOf} m={m} art={art} tabs={tabs} which={item.which} onPick={setWhich} onLocked={(it) => openUpgrade?.(it.locked)} onBack={onBack} top={top} /> : <main className="al"><Back label="Almanac · Year" onBack={onBack} /></main>;   // F6: the line that the reading is being written shows only for a year with no reading. A failed model shows the Back row alone, as the other Almanac pages do
+ 
+   const depth = item.depth; const full = depth === 'seeker' || depth === 'advisor'; const adv = depth === 'advisor';
+   const S = y.sign; const e = m.energy; const lived = !!item.lived;
+@@ -324,3 +324,28 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
+     </main>
+   );
+ }
++
++// F6 (owner Q12, 2026-12-04: "A plain 'being written' page"). A year with no reading opens in this layout, on the year
++// the reader picked: what a written year opens on (its painting, its dates, its name, its sign) and one line in place
++// of the reading. The older year layouts are not reached from here. It is added at the foot of the file so that no
++// line above moves. This file draws only where the design pass is on (AlmanacYear, AlmanacViews.jsx).
++// A year's sign with no reading to give it: the element of its stem and the animal of its branch, as the switch names it.
++const yearBare = (date, YEAR_ANIMAL) => { const p = periodOf('year', date); return { element: STEM_ELEM[p.stem], animal: YEAR_ANIMAL[p.branch], start: p.start, end: p.end }; };
++function YearUnwritten({ kit, sign, m, art, tabs, which, onPick, onLocked, onBack, top }) {
++  const { Sprite, Dot, Back, YearSwitch, fmt } = kit;
++  return (
++    <main className="al yc" ref={top}><Sprite />
++      <Back label="Almanac · Year" onBack={onBack} />
++      <YearSwitch items={tabs} which={which} onPick={onPick} onLocked={onLocked} />
++      <section className="alp paper yc-unwritten">
++        <div className="alp-sec">
++          {art.src ? <img className="paper-art yc-art" src={art.src} alt="" /> : null}
++          <span className="paper-ey">{fmt(sign.start)} {sign.start.slice(0, 4)} to {fmt(sign.end)} {sign.end.slice(0, 4)}</span>
++          <h1 className="paper-h">The {sign.element} {sign.animal} year</h1>
++          <span className="yc-pfn"><Dot el={sign.element} size={30} />{m ? `${m.energy.el} is your ${m.energy.fn}` : null}</span>
++          <p className="paper-p">The reading for the {sign.element} {sign.animal} year is being written.</p>
++        </div>
++      </section>
++    </main>
++  );
++}
+diff --git a/Elementum_App/src/components/dashboard/consultantPayload.js b/Elementum_App/src/components/dashboard/consultantPayload.js
+index 0c886db..c1c317e 100644
+--- a/Elementum_App/src/components/dashboard/consultantPayload.js
++++ b/Elementum_App/src/components/dashboard/consultantPayload.js
+@@ -14,7 +14,7 @@
+ 
+ import { resolveElementFaces, yearEnergy, energyContext, elementScore, flowLevel, BRANCH_ELEM } from '../../engine/index.js';
+ import { periodOf, isoDay } from '../../engine/almanac/index.js';
+-import { ENG1 } from '../../designPass.js';
++import { ENG1, DP2 } from '../../designPass.js';
+ import { STEM_CARD_DATA, TG_PERSONA, getDailyGuidance, composeSelfReport } from '../../content/index.js';
+ import { PERSONA_READING, DM_READING } from '../../content/reading/index.js';
+ 
+@@ -132,12 +132,12 @@ export function buildConsultantPayload(chart, selfReport) {
+       };
+       return { previous: slim(lps[i - 1]), current: slim(lps[i]), next: slim(lps[i + 1]) };
+     })(),
+-    selfReport: selfReport ? {
++    ...(DP2 ? {} : { selfReport: selfReport ? {   // F9 (owner Q11, 2026-12-04): the design pass leaves the Self-Report out, with the composed report below. elementum.life sends both as before, in the same order
+       lifeChapter: selfReport.chapter || null,
+       liveDomains: selfReport.domains || [],
+       inTheirWords: selfReport.context || null,
+       updated: selfReport.at || null,
+-    } : null,
++    } : null }),
+ 
+     // ── The authored voice (owner directive 2026-07: the consultant digests the
+     // LATEST reading content and speaks in its fashion). Composed at message time
+@@ -156,14 +156,14 @@ export function buildConsultantPayload(chart, selfReport) {
+         }
+         return out;
+       })(),
+-      // The composed Self-Report — the app's own current-voice reading of them.
+-      composedReport: (() => {
++      // The composed Self-Report — the app's own current-voice reading of them. Not built on the design pass (F9).
++      ...(DP2 ? {} : { composedReport: (() => {
+         try {
+           const rep = composeSelfReport(chart, selfReport);
+           const sections = rep?.sections || (Array.isArray(rep) ? rep : null);
+           return sections ? sections.map((s) => ({ title: s.title, quote: s.quote || undefined, body: s.body })) : null;
+         } catch { return null; }
+-      })(),
++      })() }),
+     },
+   };
+ 
+diff --git a/Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx b/Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx
+index 1412bd5..bdcbe83 100644
+--- a/Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx
++++ b/Elementum_App/src/components/dashboard/tabs/ProfileScreen.jsx
+@@ -27,7 +27,7 @@ import {
+   paperHair, cardstockBg, withAlpha,
+ } from '../../../styles/tokens';
+ 
+-import { IS_DEV_TOOLS } from '../../../devtools.js';
++import { IS_DEV_TOOLS } from '../../../devtools.js'; import { DP2 } from '../../../designPass.js';
+ const IS_DEV = IS_DEV_TOOLS;
+ 
+ export default function ProfileScreen() {
+@@ -50,7 +50,7 @@ export default function ProfileScreen() {
+   // ── Resolved display values ────────────────────────────────────
+   const locName = birthData?.location && typeof birthData.location === 'object'
+     ? birthData.location.name
+-    : birthData?.location || 'Beijing';
++    : birthData?.location || (DP2 ? 'Not set' : 'Beijing');   // F2 (owner Q2, 2026-12-04): with no place picked the design pass says so. elementum.life keeps "Beijing"
+   const locationNotConfirmed = !(birthData?.location
+     && typeof birthData.location === 'object'
+     && typeof birthData.location.longitude === 'number');
+diff --git a/Elementum_App/src/components/dev/SchemaTab.jsx b/Elementum_App/src/components/dev/SchemaTab.jsx
+index a10fa7b..aa08a21 100644
+--- a/Elementum_App/src/components/dev/SchemaTab.jsx
++++ b/Elementum_App/src/components/dev/SchemaTab.jsx
+@@ -549,7 +549,11 @@ function FlagsView({ map, jump, toAxis, open, setOpen, openAxis, setOpenAxis })
+   };
+   const T = data.tiers;
+   const specialIds = Object.keys(data.special);
+-  const specialFields = specialIds.reduce((s, id) => s + data.special[id].length, 0);
++  // F15 (2026-12-04): the number on each fold is read from totals.flags of the map copy, the one count of a flag
++  // (flagTotalsOf, tools/datamap/load.mjs), so the dev bar, REA_03 and the workbook show one number. The lists under a
++  // fold are still built here: where a list is not that number of rows, a line under the fold says why.
++  const F = map.totals.flags;
++  const specialRows = specialIds.reduce((s, id) => s + data.special[id].length, 0);
+   const byField = specialIds.filter((id) => !(map.axes[id]?.flags || []).includes('SPECIAL_FAMILY'));   // not flagged itself: a field binding on it is
+   const offVars = Object.keys(data.offStation);
+   return (
+@@ -557,23 +561,23 @@ function FlagsView({ map, jump, toAxis, open, setOpen, openAxis, setOpenAxis })
+       <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.45, marginBottom: 8, ...wrap }}>
+         What needs a decision or a hand. A new axis is a class with no station folder and no name in REA_01. A special family is a field whose home is not a plain class of one chart. Each field row opens its page in the picker.
+       </div>
+-      <Fold accent={C.fire} label="New axes: content to write" count={T.to_write.length} open={!!open.to_write} onToggle={() => toggle('to_write')}>
++      <Fold accent={C.fire} label="New axes: content to write" count={F.NEW_AXIS.tiers.to_write} open={!!open.to_write} onToggle={() => toggle('to_write')}>
+         {T.to_write.map(([id, a]) => axisRow(id, a, null, 'to_write'))}
+       </Fold>
+-      <Fold accent={C.amber} label="New axes: written, in need of a name and a home" count={T.to_home.length} open={!!open.to_home} onToggle={() => toggle('to_home')}>
++      <Fold accent={C.amber} label="New axes: written, in need of a name and a home" count={F.NEW_AXIS.tiers.to_home} open={!!open.to_home} onToggle={() => toggle('to_home')}>
+         {T.to_home.map(([id, a]) => axisRow(id, a, null, 'to_home'))}
+       </Fold>
+-      <Fold accent={C.amber} label="New axes: a part of a compound only" count={T.part_only.length} open={!!open.part_only} onToggle={() => toggle('part_only')}>
++      <Fold accent={C.amber} label="New axes: a part of a compound only" count={F.NEW_AXIS.tiers.part_only} open={!!open.part_only} onToggle={() => toggle('part_only')}>
+         {T.part_only.map(([id, a]) => axisRow(id, a, null, 'part_only'))}
+       </Fold>
+-      <Fold accent={C.amber} label="Special families and their fields" count={`${specialIds.length} axes · ${specialFields} fields`} open={!!open.special} onToggle={() => toggle('special')}>
+-        <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.4, marginBottom: 4, ...wrap }}>{specialIds.length - byField.length} axes are flagged in the source{byField.length ? `. ${byField.length} more ${byField.length === 1 ? 'is' : 'are'} here because a field binding on ${byField.length === 1 ? 'it' : 'them'} is flagged: ${byField.map((id) => map.axes[id]?.display || id).join(', ')}` : ''}.</div>
++      <Fold accent={C.amber} label="Special families and their fields" count={`${F.SPECIAL_FAMILY.axes} axes · ${F.SPECIAL_FAMILY.fields} fields`} open={!!open.special} onToggle={() => toggle('special')}>
++        <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.4, marginBottom: 4, ...wrap }}>{specialIds.length - byField.length} axes are flagged in the source{byField.length ? `. ${byField.length} more ${byField.length === 1 ? 'is' : 'are'} here because a field binding on ${byField.length === 1 ? 'it' : 'them'} is flagged: ${byField.map((id) => map.axes[id]?.display || id).join(', ')}` : ''}.{specialRows !== F.SPECIAL_FAMILY.fields ? ` A field bound to more than one of these axes is listed under each, so the rows below add up to ${specialRows}.` : ''}</div>
+         {specialIds.map((id) => axisRow(id, map.axes[id], data.special[id], 'special'))}
+       </Fold>
+-      <Fold label="Count not proven" count={data.unproven.length} open={!!open.unproven} onToggle={() => toggle('unproven')}>
++      <Fold label="Count not proven" count={`${F.COUNT_UNPROVEN.fields} fields`} open={!!open.unproven} onToggle={() => toggle('unproven')}>
+         {data.unproven.map((f, i) => <JumpRow key={i} map={map} f={f} jump={jump} />)}
+       </Fold>
+-      <Fold label="Axis changed since the old map" count={`${data.changed.length} axes · ${data.changedVars.length} variables`} open={!!open.changed} onToggle={() => toggle('changed')}>
++      <Fold label="Axis changed since the old map" count={`${F.AXIS_CHANGED.axes} axes · ${F.AXIS_CHANGED.variables} variables`} open={!!open.changed} onToggle={() => toggle('changed')}>
+         {data.changed.map(([id, a]) => (
+           <div key={id} style={{ fontSize: 10.5, lineHeight: 1.45, ...wrap }}>
+             <button type="button" onClick={() => toAxis(id)} style={linkBtn}>{a.display || id} × {a.count}</button> <span style={{ color: C.soft }}>{a.name}</span>{a.status !== 'live' ? <span style={{ color: C.clay }}> · {a.status}</span> : null}
+@@ -581,7 +585,8 @@ function FlagsView({ map, jump, toAxis, open, setOpen, openAxis, setOpenAxis })
+         ))}
+         <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.45, marginTop: 4, ...wrap }}>Variables: {data.changedVars.map(([id]) => id).join(', ')}</div>
+       </Fold>
+-      <Fold label="Text a reader sees that is not in the station" count={`${offVars.length} variables`} open={!!open.off} onToggle={() => toggle('off')}>
++      <Fold label="Text a reader sees that is not in the station" count={`${F.NOT_IN_STATION.variables} variables`} open={!!open.off} onToggle={() => toggle('off')}>
++        {offVars.length !== F.NOT_IN_STATION.variables ? <div style={{ fontSize: 10.5, color: C.dim, lineHeight: 1.4, marginBottom: 4, ...wrap }}>{F.NOT_IN_STATION.variables} variables carry the flag in the source. Listed below: the {offVars.length} that a field of a page draws with the flag on its binding.</div> : null}
+         {offVars.map((v) => (
+           <div key={v} style={{ marginBottom: 3 }}>
+             <div style={{ fontFamily: MONO, fontSize: 10, color: C.soft, ...wrap }}>{v} <span style={{ color: C.dimmer }}>{map.variables[v]?.source}</span></div>
+diff --git a/Elementum_App/src/components/journey/BlueprintFigures.jsx b/Elementum_App/src/components/journey/BlueprintFigures.jsx
+index 6b67c64..a947ab6 100644
+--- a/Elementum_App/src/components/journey/BlueprintFigures.jsx
++++ b/Elementum_App/src/components/journey/BlueprintFigures.jsx
+@@ -14,7 +14,7 @@
+ //     mode "ties"       the branches only, with a line for each bond
+ //   ShareFigure  the five signs sized by their share of the chart
+ //   SeasonFigure the birth month and the stems its season asks for
+-//   SeekEase     the Seek and Ease marks as ink dot signs
++//   SeekEase     the Grow and Release marks as ink dot signs (F14, owner Q16: drawn only where the design pass is on. The older Blueprint page keeps Seek and Ease)
+ // ===================================================================
+ import StemSeal from '../shared/StemSeal.jsx';
+ 
+@@ -158,8 +158,8 @@ export function SeekEase({ seek = [], ease = [], Use }) {
+   if (!seek.length && !ease.length) return null;
+   return (
+     <div className="bpf-se">
+-      {seek.length ? <span className="bpf-seside"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{seek.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
+-      {ease.length ? <span className="bpf-seside"><span className="role-pill fric"><Use id="ar-down" />Ease</span>{ease.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
++      {seek.length ? <span className="bpf-seside"><span className="role-pill cat"><Use id="ar-up" />Grow</span>{seek.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
++      {ease.length ? <span className="bpf-seside"><span className="role-pill fric"><Use id="ar-down" />Release</span>{ease.map((e) => <Dot key={e} el={e} size={26} Use={Use} />)}</span> : null}
+     </div>
+   );
+ }
+diff --git a/Elementum_App/src/components/journey/ChaptersViews.jsx b/Elementum_App/src/components/journey/ChaptersViews.jsx
+index 5a3c595..594e6a0 100644
+--- a/Elementum_App/src/components/journey/ChaptersViews.jsx
++++ b/Elementum_App/src/components/journey/ChaptersViews.jsx
+@@ -204,7 +204,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
+ // where it lands (the board, then each part of life), working with it, each decade, each year. A chapter that
+ // runs on keeps its name over the pages that follow. Nothing is reworded.
+ // UX-R1b A: the line that explained the gates and decades is not shown here. The reading closes on the door to
+-// the Codex (`codex`, handed over by DepthViews).
++// the Codex (`codex`, handed over by DepthViews). F14 (owner Q16, 2026-12-04): the pill here reads "Grow". The older page above (EnergyChaptersPage, drawn where the design pass is off) keeps "Seek".
+ const CHAP_ART = (c) => (String(c.name).match(/Early|Rising|Home|Late/) || [''])[0];
+ // LCV2 (owner 2026-12-03, dev only): "the user won't be able to understand these represent age". Every bare number that
+ // stands for an age gets its word: the chapter's span here, the decades' age line on the opening page.
+@@ -250,7 +250,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
+         if (seeker && c.manual) out.push({ key: k('manual'), group: g, c, node: (
+           <>
+             <Sec>Working with it</Sec><U u={c.manual} />
+-            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} ink={false} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
++            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Grow</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} ink={false} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
+           </>
+         ) });
+       }
+diff --git a/Elementum_App/src/components/journey/JourneyStage.jsx b/Elementum_App/src/components/journey/JourneyStage.jsx
+index 0ee3f77..0c0dcdb 100644
+--- a/Elementum_App/src/components/journey/JourneyStage.jsx
++++ b/Elementum_App/src/components/journey/JourneyStage.jsx
+@@ -1646,15 +1646,15 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl
+                     units={V5_UNITS[name]}
+                     next={V5_ORDER[name] ? { label: V5_TITLE[V5_ORDER[name]], title: v5Next[V5_ORDER[name]], art: SECTION_ART[V5_ORDER[name]], onGo: () => openDepth(V5_ORDER[name], null, 'catalogue') } : null}>
+                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
+-                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles') : null} />}
+-                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
+-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
++                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles', name) : null} />}
++                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
++                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
+                   </LeafReader>
+                 ) : (<>
+                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
+-                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles') : null} />}
+-                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
+-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
++                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles', name) : null} />}
++                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
++                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars', name) : null} />}
+                 </>)}
+               </div></div>
+             </div>
+@@ -1780,7 +1780,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl
+             </div>
+             <div className="wp-inner">
+               <p className="wp-body">{fnNote.body}</p>
+-              <button className="wp-codex" onClick={() => { setFnOpen(null); if (onOpenCodex) onOpenCodex(); }}>
++              <button className="wp-codex" onClick={() => { setFnOpen(null); if (onOpenCodex) onOpenCodex(undefined, screen); }}>
+                 <span className="wp-cx-ic"><Use id="ic-codex" /></span>
+                 <span className="wp-cx-tx"><b>Deeper in the Codex</b><small>the full reading of this word</small></span>
+                 <span className="wp-cx-go"><Use id="ico-arrow-r" /></span>
+diff --git a/Elementum_App/src/components/reading/ReadingPillarChartCard.jsx b/Elementum_App/src/components/reading/ReadingPillarChartCard.jsx
+index c7c66a7..10c7ef7 100644
+--- a/Elementum_App/src/components/reading/ReadingPillarChartCard.jsx
++++ b/Elementum_App/src/components/reading/ReadingPillarChartCard.jsx
+@@ -60,7 +60,7 @@ function Pillar({ col }) {
+   );
+ }
+ 
+-export default function ReadingPillarChartCard({ pillars, energies, positions = [], patterns, hourUnknown, onBack, onDiscoverHour, onOpenChapters }) {
++export default function ReadingPillarChartCard({ pillars, energies, positions = [], patterns, hourUnknown, onBack, onDiscoverHour, onOpenChapters, onOpenCodex }) {
+   return (
+     <div className="reading-fill">
+       <img className="ground-img" src="/backgrounds/bg-reading-01-side-margins.png" alt="" />
+@@ -115,7 +115,11 @@ export default function ReadingPillarChartCard({ pillars, energies, positions =
+         {hourUnknown && (
+           <div className="hour-chip">Cast without your hour. Close, not exact. <span className="go" style={{ cursor: 'pointer' }} onClick={onDiscoverHour}>Discover it →</span></div>
+         )}
+-        <div className="codex-link" style={{ marginTop: 10 }}>What&apos;s a pillar? → Codex</div>
++        {/* F1 (owner Q2, 2026-12-04): on the design pass the line opens the Codex at the entry that explains a pillar.
++            Without a handler (elementum.life) it stays the plain line it was. */}
++        {onOpenCodex
++          ? <div className="codex-link" style={{ marginTop: 10, cursor: 'pointer' }} role="button" tabIndex={0} onClick={onOpenCodex} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpenCodex(); } }}>What&apos;s a pillar? → Codex</div>
++          : <div className="codex-link" style={{ marginTop: 10 }}>What&apos;s a pillar? → Codex</div>}
+       </div>
+     </div>
+   );
+diff --git a/Elementum_App/src/components/reading/ReadingPillarChartScreen.jsx b/Elementum_App/src/components/reading/ReadingPillarChartScreen.jsx
+index 528cd16..c78eada 100644
+--- a/Elementum_App/src/components/reading/ReadingPillarChartScreen.jsx
++++ b/Elementum_App/src/components/reading/ReadingPillarChartScreen.jsx
+@@ -12,7 +12,7 @@ import { buildPillars } from './pillars.js';
+ import { resolvePositions } from './positionsResolve.js';
+ import { useReading } from './useReading.js';
+ 
+-export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpenChapters }) {
++export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpenChapters, onOpenCodex }) {
+   const { chart, ec, hourUnknown } = useReading();
+   if (!ec || !chart) return null;
+   const pillars = buildPillars(chart, hourUnknown);
+@@ -31,6 +31,7 @@ export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpe
+         onBack={onBack}
+         onDiscoverHour={onDiscoverHour}
+         onOpenChapters={onOpenChapters}
++        onOpenCodex={onOpenCodex}
+       />
+     </div>
+   );

@@ -1,0 +1,43 @@
+{
+ "F9_seeker": {
+  "calibration": null,
+  "foot": null,
+  "mentor_named": false,
+  "page_errors": 0
+ },
+ "F9_free": {
+  "calibration": null,
+  "foot": null,
+  "mentor_named": false,
+  "page_errors": 0
+ },
+ "F6_written": {
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR 3 FEB 2026 TO 3 FEB 2027 Fire sharpens you, and a home matter gathers force 1 of 5 · 1 min Read it all as one page WHAT THE YEAR CARRIES Fire, ov",
+  "page_errors": []
+ },
+ "F6_no_reading_seeker": {
+  "tab": false,
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR 4 FEB 2027 TO 3 FEB 2028 Fire sharpens you The year's energy, where it lands, your domains and its twelve months open with Advisor. Open with Adv",
+  "page_errors": []
+ },
+ "F6_no_reading_advisor": {
+  "tab": false,
+  "main": [
+   "al"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR 4 FEB 2027 TO 3 FEB 2028 Fire sharpens you 1 of 5 · 1 min Read it all as one page WHAT THE YEAR CARRIES Fire ORDER · YOU GROW IT Earth underneath",
+  "page_errors": []
+ }
+}

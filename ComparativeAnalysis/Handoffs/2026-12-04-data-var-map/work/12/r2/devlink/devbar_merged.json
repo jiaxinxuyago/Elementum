@@ -1,0 +1,232 @@
+{
+ "panel": {
+  "tabs": [
+   "Chart",
+   "Schema"
+  ],
+  "head": "DEV ONLY · NOT SHIPPED"
+ },
+ "requests_at_load": [
+  "/assets/DevBar-*.js",
+  "/assets/schemaPage-*.js"
+ ],
+ "seed_stem": true,
+ "tier_click": true,
+ "jump": {
+  "step1": {
+   "hash": "step1",
+   "screen": "step1"
+  },
+  "step2": {
+   "hash": "step2",
+   "screen": "step2"
+  },
+  "step3": {
+   "hash": "step3",
+   "screen": "step3"
+  },
+  "step4": {
+   "hash": "step4",
+   "screen": "step4"
+  },
+  "step4a": {
+   "hash": "step4a",
+   "screen": "step4a"
+  },
+  "step5": {
+   "hash": "step5",
+   "screen": "step5"
+  },
+  "step6": {
+   "hash": "step6",
+   "screen": "step6"
+  },
+  "step6a": {
+   "hash": "step6a",
+   "screen": "step6a"
+  },
+  "step7": {
+   "hash": "step7",
+   "screen": "step7"
+  },
+  "step7a": {
+   "hash": "step7a",
+   "screen": "step7a"
+  },
+  "app-today": {
+   "hash": "app-today",
+   "screen": "app-today"
+  },
+  "app-guidance": {
+   "hash": "app-guidance",
+   "screen": "app-guidance"
+  },
+  "app-reading": {
+   "hash": "app-reading",
+   "screen": "app-reading"
+  },
+  "app-compat": {
+   "hash": "app-compat",
+   "screen": "app-compat"
+  },
+  "app-profile": {
+   "hash": "app-profile",
+   "screen": "app-profile"
+  },
+  "app-day": {
+   "hash": "app-day",
+   "screen": "app-day"
+  },
+  "app-month": {
+   "hash": "app-month",
+   "screen": "app-month"
+  },
+  "app-year": {
+   "hash": "app-year",
+   "screen": "app-year"
+  },
+  "app-codex": {
+   "hash": "app-codex",
+   "screen": "app-codex"
+  },
+  "app-manual": {
+   "hash": "app-manual",
+   "screen": "app-manual"
+  },
+  "app-selfreport": {
+   "hash": "app-selfreport",
+   "screen": "app-selfreport"
+  },
+  "app-consultant": {
+   "hash": "app-consultant",
+   "screen": "app-consultant"
+  },
+  "app-pillars": {
+   "hash": "app-pillars",
+   "screen": "app-pillars"
+  },
+  "chart-resonance": {
+   "hash": "chart-resonance",
+   "screen": "chart-resonance"
+  },
+  "compat-friends": {
+   "hash": "compat-friends",
+   "screen": "compat-friends"
+  }
+ },
+ "jump_ok": "25 of 25",
+ "doors": {
+  "life chapters": "chapters",
+  "blueprint": "blueprint",
+  "album": "catalogue"
+ },
+ "device": {
+  "on": true,
+  "off": true
+ },
+ "map_requested_before_schema_tab": false,
+ "map_requested_on_schema_tab": [
+  "/assets/dataVarMap.generated-*.json"
+ ],
+ "schema_foot": "136 pages · 1050 fields · 359 variables · 133 axes",
+ "schema_pages": {
+  "app-today": {
+   "hook_names": [
+    "almanac.hub"
+   ],
+   "tab_shows": [
+    "almanac.hub"
+   ],
+   "rows": 36,
+   "rows_found_on_screen": 36
+  },
+  "app-year": {
+   "hook_names": [
+    "almanac.year"
+   ],
+   "tab_shows": [
+    "almanac.year"
+   ],
+   "rows": 22,
+   "rows_found_on_screen": 22
+  },
+  "app-profile": {
+   "hook_names": [
+    "profile"
+   ],
+   "tab_shows": [
+    "profile"
+   ],
+   "rows": 6,
+   "rows_found_on_screen": 5
+  },
+  "app-pillars": {
+   "hook_names": [
+    "profile.chart"
+   ],
+   "tab_shows": [
+    "profile.chart"
+   ],
+   "rows": 14,
+   "rows_found_on_screen": 13
+  },
+  "app-codex": {
+   "hook_names": [
+    "codex.entry",
+    "codex.hub"
+   ],
+   "tab_shows": [
+    "codex.entry",
+    "codex.hub"
+   ],
+   "rows": 13,
+   "rows_found_on_screen": 13
+  },
+  "app-consultant": {
+   "hook_names": [
+    "guidance.mentor"
+   ],
+   "tab_shows": [
+    "guidance.mentor"
+   ],
+   "rows": 15,
+   "rows_found_on_screen": 1
+  },
+  "chart-resonance": {
+   "hook_names": [
+    "profile.hour.intro"
+   ],
+   "tab_shows": [
+    "profile.hour.intro"
+   ],
+   "rows": 0,
+   "rows_found_on_screen": 0
+  }
+ },
+ "axes": {
+  "button": "Axes · 133",
+  "rows": 133
+ },
+ "flags": [
+  "▾ New axes: content to write 11",
+  "▸ New axes: written, in need of a name and a home 0",
+  "▸ New axes: a part of a compound only 14",
+  "▸ Special families and their fields 67 axes · 221 fields",
+  "▸ Count not proven 4 fields",
+  "▸ Axis changed since the old map 10 axes · 120 variables",
+  "▸ Text a reader sees that is not in the station 88 variables"
+ ],
+ "before_view": {
+  "html_class": "dp-before",
+  "pressed": [
+   "Before the pass",
+   "Desktop frame"
+  ],
+  "guidance": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+ },
+ "new_view": {
+  "html_class": "dp1 dp2",
+  "guidance": "9:41 ●●● ⌃ ▮ YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your chart is heavies"
+ },
+ "page_errors": []
+}

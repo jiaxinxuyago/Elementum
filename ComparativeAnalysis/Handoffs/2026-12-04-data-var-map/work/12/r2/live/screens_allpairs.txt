@@ -1,0 +1,1 @@
+142 screens, 4 captures each: 142 have a capture of build A pixel identical to a capture of build B, 0 have none. 0 screens were drawn two ways by one build (noise).

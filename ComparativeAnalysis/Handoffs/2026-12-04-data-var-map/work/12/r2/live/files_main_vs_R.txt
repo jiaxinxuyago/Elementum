@@ -1,0 +1,35 @@
+before: 335 files   after: 334 files
+gone: 1  assets/DevBar-DGgEcvcL.js
+new: 0  
+same name and same bytes: 309
+renamed (the hash in the name changed): 23
+same name, other bytes: 2  index.html, sw.js
+
+every file that changed its name or its bytes, with the names of chunks taken out and the short names of exports taken out:
+  OTHER CODE  assets/AIConsultantScreen-CRc5-bO2.js  ->  assets/AIConsultantScreen-AefD0eBJ.js   (12650 -> 12820 bytes)
+  OTHER CODE  assets/AlmanacViews-BhUByITI.js  ->  assets/AlmanacViews-WudaBr2T.js   (58604 -> 58604 bytes)
+  same code   assets/BackBar-4X3ohETh.js  ->  assets/BackBar-CuqBJ9Nt.js
+  OTHER CODE  assets/ChartResonanceScreen-B6_WHQlG.js  ->  assets/ChartResonanceScreen-BNrwcaf0.js   (7211 -> 7320 bytes)
+  OTHER CODE  assets/CodexScreen-uWZdBkJi.js  ->  assets/CodexScreen-B0kx5XnA.js   (9525 -> 9525 bytes)
+  OTHER CODE  assets/CompatFriendFlow-9tBcBoPt.js  ->  assets/CompatFriendFlow-DVN1f0cS.js   (23454 -> 23454 bytes)
+  same code   assets/DayPage-DAzXAZ6D.js  ->  assets/DayPage-BAtpmeca.js
+  OTHER CODE  assets/ElementalDrawScreen-BLMMgCGR.js  ->  assets/ElementalDrawScreen-D2X9yC62.js   (7713 -> 7713 bytes)
+  OTHER CODE  assets/EnergyManualScreen-deeAhor2.js  ->  assets/EnergyManualScreen-DmcdiIQW.js   (7542 -> 7542 bytes)
+  same code   assets/HorizonHeader-Ci_diwFX.js  ->  assets/HorizonHeader-DJFSqycC.js
+  OTHER CODE  assets/MonthPage-Dwo0zLo0.js  ->  assets/MonthPage-DlRhNZwB.js   (6317 -> 6317 bytes)
+  same code   assets/ReadingDayMasterScreen-C9riw4H4.js  ->  assets/ReadingDayMasterScreen-BKXZnLpw.js
+  OTHER CODE  assets/ReadingPillarChartScreen-CUChbi82.js  ->  assets/ReadingPillarChartScreen-fdK6BCif.js   (5751 -> 6020 bytes)
+  OTHER CODE  assets/SelfReportScreen-3LGm4YLz.js  ->  assets/SelfReportScreen-CULDj0Zz.js   (12981 -> 13210 bytes)
+  OTHER CODE  assets/YearPage-bDiirC1s.js  ->  assets/YearPage-CM2r8pVJ.js   (4544 -> 4544 bytes)
+  OTHER CODE  assets/appCore-DU2BBKnS.js  ->  assets/appCore-BR4aOiru.js   (315403 -> 315441 bytes)
+  OTHER CODE  assets/index-DftGgltZ.js  ->  assets/index-U6JwoIMB.js   (705926 -> 706114 bytes)
+  same code   assets/journeyDefs-D5ClHLgi.js  ->  assets/journeyDefs-fzKghcdW.js
+  OTHER CODE  assets/paperPage-BNtV2IAo.js  ->  assets/paperPage-CnDHbzdX.js   (16298 -> 16298 bytes)
+  same code   assets/pillars-BqFFAgXJ.js  ->  assets/pillars-CL0rDuXH.js
+  same code   assets/readingResolve-Bwm6Q-kD.js  ->  assets/readingResolve-BflssPWw.js
+  same code   assets/sentry-ThZS679Q.js  ->  assets/sentry-Dzzc6Xvy.js
+  OTHER CODE  assets/useReading-YSEQs3k5.js  ->  assets/useReading-C_OI5Pbq.js   (2014 -> 2014 bytes)
+  same code   index.html  ->  index.html
+  OTHER CODE  sw.js  ->  sw.js   (4335 -> 4335 bytes)
+
+9 of 25 changed files hold the same code but for chunk names and the short names of exports. 16 hold other code: assets/AIConsultantScreen.js, assets/AlmanacViews.js, assets/ChartResonanceScreen.js, assets/CodexScreen.js, assets/CompatFriendFlow.js, assets/ElementalDrawScreen.js, assets/EnergyManualScreen.js, assets/MonthPage.js, assets/ReadingPillarChartScreen.js, assets/SelfReportScreen.js, assets/YearPage.js, assets/appCore.js, assets/index.js, assets/paperPage.js, assets/useReading.js, sw.js

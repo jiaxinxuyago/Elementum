@@ -39,3 +39,23 @@
 ## Step 6 (done)
 - eslint 0 errors (91 warnings, the same 91 as main). npm run check exit 0. Journey 17/17. Route sweep all nine counts 0 on wtM and on main. Schema short form: 22 pass, 0 fail, exit 1 as always. Four builds exit 0.
 - wtM0 removed. Servers 5222 to 5225 stopped.
+
+# Round 2, on main b0828a3
+
+## Step 1, 2 (done)
+- wtR at b0828a3 (nine CR-1 commits over 4a9d39d), node_modules linked.
+- `git -C wtM diff 4a9d39d 8c5df2f -- Elementum_App/src ':!...generated.json' | git apply --3way` (the patch is the checked code.diff, byte for byte but for index lines): 13 files clean, App.jsx one conflict (the Codex's onBack).
+- Resolved as ruled: main's backFrom stays. Removed batch 3's codexFrom ref, its line in setScreen, its codexBack, and the section passing on Your reading. Kept, behind DP2 and on backFrom: the section of Guidance (codexSection) and reveal -> Your reading. See SUMMARY round 2.
+- eslint 0 errors after the resolve.
+
+## Step 3 (done)
+- update_source.py: run 1 "4 changes", run 2 "0 changes". Main's map source is unchanged since 4a9d39d; the four source files end byte identical to wtM's.
+- map tool exit 0 (wrote 69), twins exit 0, map tool "wrote 0, unchanged 1418", --check exit 0 "916 agree". Every non-code file wtR changes is byte identical to wtM's.
+
+## Steps 4 to 6, round 2 (done)
+- Builds exit 0: live main, live wtR, dev link main, dev link wtR. wtR0 (clean main b0828a3) made for them and removed at the end.
+- Live: 4 runs (A, A2 main; B, B2 wtR), 142 screens each plus the door walker: every screen pixel identical in all four runs, texts identical, the Mentor request byte identical, every Codex Back the same. No noise this round.
+- Dev bar walk: same but the ruled F15 folds and the Schema foot.
+- Dev server, before (main) and after (wtR): 41 sheets in r2/devfix. Codex Back: day, month, year, compat, word sheet, hub, address the same as main (main's backFrom). Pillars new (F1 batch 1 door). Life Chapters, Stars, Blueprint reopen their section (kept). The reveal goes to Your reading (kept). Stale-section probe passes.
+- Gates: eslint 0 errors (same 91 warnings as main), npm run check exit 0, journey 17/17, route sweep all 0 (main all 0), schema short form 22 pass 0 fail.
+- origin/main at the end: f4fd2d0, which adds handoff files only (no file under Elementum_App or Reading/Database/datamap differs from b0828a3).

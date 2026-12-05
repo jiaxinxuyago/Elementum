@@ -66,3 +66,86 @@ That is 142 screens per run, in 7 runs: A and A2 (main `b59139d`), A3 and A4 (ma
 - Builds: all four exit 0 (live and dev link, for main and wtM).
 
 Clean-up: wtM0 removed. Servers on 5222 to 5225 stopped. Vite caches were kept in `scratchpad/w12/vc` so the shared `node_modules/.vite` was not written. PNG captures are in `scratchpad/w12/` (live, devlink, devfix).
+
+---
+
+# Round 2, on main b0828a3
+
+The worktree is `scratchpad/wtR`, detached at `b0828a3`, with the batches uncommitted on top: 87 files, all staged by `git apply --3way` and `git add` of the resolved `App.jsx`. Nothing was committed or pushed, and wtM (`8c5df2f`) was not touched. `origin/main` has since moved to `f4fd2d0`, which adds handoff files only: nothing under `Elementum_App` or `Reading/Database/datamap` differs. Files: `r2/code.diff`. The change from the round 1 code: `r2/code_round1_vs_round2.txt`.
+
+## Not done, or weak
+
+1. F9 batch 3 (the Self-Report purchase step): no reader can see it while the sale is off. This is unchanged from round 1.
+2. On elementum.life, no Codex door sits on the day, month, year, compat or pillars pages. The door walker found only the Guidance tile, plus the word sheet on Your reading and the reveal. All of those behave as on main.
+3. The kept section return was proved for Life Chapters, Stars and the Blueprint, and for the stale case. The Domains (the word sheet inside a Guidance section) is covered by the same code but was not walked.
+
+## The overlap with 280ce28, as ruled
+
+`git apply --3way`: 13 files applied clean. `App.jsx` had one conflict, the Codex's `onBack`. Main's `backFrom` stays for both sites.
+
+**Taken out (main's `backFrom` already does the job):**
+- the `codexFrom` ref and its line in `setScreen` (the screen the Codex was opened from)
+- batch 3's own `codexBack`
+- the section passing on Your reading. `app-reading` is back to main's `onOpenCodex={goto('app-codex')}`.
+
+The dev server shows the same Back as main for day, month, year, compat, the Guidance hub card, the word sheet and the Codex opened by its address: the sheets are pixel identical before and after.
+
+**Kept, behind DP2, built on `backFrom` (main lacks both):**
+1. **The Guidance section.** A Codex opened from Life Chapters, Stars or the Blueprint (or the Domains) inside Guidance returns to that section. With `backFrom` alone it returns to the Guidance hub, as the main dev server shows.
+   - `openCodexAt(key, section)` records the section in the `codexSection` ref, only under DP2 and only when the Codex is opened from `app-guidance`.
+   - A `useEffect` clears the ref as soon as the screen is not the Codex, so the section cannot outlive the visit. `r2/devfix/data/stale_section_after.json` proves it: leave by the tab bar, reopen from the hub card, and Back lands on the hub.
+   - `codexBack` calls `backFrom('app-codex', 'app-guidance')()` and then, if the Codex came from `app-guidance`, sets the section.
+2. **The reveal.** A Codex opened from the reveal (the word sheet's "Deeper in the Codex") returns to Your reading, the screen the reveal hands over to. `backFrom` rejects `reveal` (it is not an `app-` screen), so main falls back to Guidance.
+
+Without DP2, `codexBack` is `backFrom('app-codex', 'app-guidance')` itself, so the live site has main's exact Back.
+
+Also kept (not back code): the batch-1 F1 door on the birth chart, `onOpenCodex={DP2 ? () => openCodexAt('fourpillars') : undefined}`, and the JourneyStage lines that pass the section name. Those lines are DP2 only, and on the word sheet the extra argument is ignored by main's `goto`.
+
+The renamed exports (`2000145`) and the lint boundaries (`ad29c14`) needed nothing: eslint gives 0 errors and the same 91 warnings as main, and all builds pass.
+
+## Proofs (`r2/`)
+
+**Map:** `update_source.py` made 4 changes, then 0. Main's map source has not changed since 4a9d39d, and the four source files end byte identical to wtM's. The tool sequence ran in order: the map tool exited 0 (wrote 69), the twin tool exited 0, the map tool again wrote 0, and `--check` exited 0 (916 files agree). Every generated file is byte identical to wtM's except `REA_03_generation_schema.xlsx`, whose zip members are identical (only the zip's own times differ).
+
+**Live site** (`r2/live/compare_live.txt`, `r2/live/screens_allpairs.txt`):
+- Builds without dev tools, one served at a time: A and A2 are main, B and B2 are wtR. The runs went 07:46 to 08:24 UTC. The clock in the page was 5 Dec 2026 10:00.
+- Each run took 142 screens: all 27 still routes as Free, Seeker, and Advisor with a Self-Report, plus every touched screen and the Mentor with its notice.
+- All 142 screens are pixel identical in all four runs. There was no noise this time.
+- Texts are identical.
+- The Mentor request body is byte identical in every run: for the owner of a Self-Report, sha256 `858d30d1c3995be7` (10,110 bytes); for a reader without one, `29b8d039436058c9` (9,430 bytes). The F17 request and the notice are identical too.
+- Every Codex Back on live is the same as main:
+  - the Guidance tile and the address both go to Guidance
+  - the word sheet goes to Your reading
+  - the reveal goes to Guidance
+  - the hour finder goes back to the profile or to the birth chart
+
+  Sources: `anydoors_*`, `doors_*`, `reveal_A/B.json`.
+- Files: 335 to 334. Only the `DevBar-*.js` chunk is gone. There is no `DevBar`, `data-devbar` or `dataVarMap` in any live file of wtR (main has one each). See `r2/live/files_main_vs_R.txt` and `devbar_names.txt`.
+
+**Dev link** (`r2/devlink/devbar_compare.txt`): `VITE_DEVTOOLS=1` builds on 5225. The walk is the same as main except for the ruled F15 flag folds and the Schema foot (136 pages, 1050 fields). Jump to Screen gave 25 of 25, the before view worked both ways, and there were 0 page errors.
+
+**Every fix on the dev server** (`r2/devfix/*.jpg`, 41 sheets, before = main, after = wtR):
+- F1:
+  - the birth chart's line opens the Codex, and Back returns to the birth chart
+  - Life Chapters, Stars and the Blueprint return to their section
+  - the reveal returns to Your reading
+  - the other doors behave as on main
+- F2: "Not set".
+- F6: the year with no reading is drawn as asked. On a failure the page shows the Back row alone, as main does.
+- F7: the clock window is the title.
+- F8: no Energy Manual or Draw on the sheet, the welcome-back screen or the Mentor.
+- F9: no Self-Report in the Mentor context (9,280 characters).
+- F14: Grow and Release.
+- F15: the flag totals.
+- F17: "your messages".
+- The before view keeps the old words.
+
+**Gates on wtR:**
+- eslint: 0 errors.
+- `npm run check`: exit 0.
+- Journey sweep: 17 of 17.
+- Route sweep: all nine counts 0, the same as on main.
+- Schema sweep, short form: 22 pass, 0 fail, exit 1 as always.
+- Builds: all four exit 0.
+
+wtR0 is removed. The servers on ports 5222 to 5225 are stopped.
