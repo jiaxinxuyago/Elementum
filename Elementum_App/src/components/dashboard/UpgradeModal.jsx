@@ -107,7 +107,7 @@ const FOUNDING_FEATURES = [
 // the phone frame (App.jsx) so it overlays only the phone surface.
 // ───────────────────────────────────────────────────────────────────
 import { STEM_PINYIN as STEM_KEY } from '../../engine/index.js';
-import { track } from '../../infra/analytics.js';
+import { track } from '../../infra/index.js';
 
 export function UpgradeModalHost() {
   const {

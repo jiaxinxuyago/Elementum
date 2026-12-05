@@ -36,11 +36,22 @@ export default defineConfig([
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
   // ───────────────────────────────────────────────────────────────────────────
-  // Module-boundary enforcement (architecture restructuring, 2026-07).
-  // Cross-chunk imports MUST go through the chunk barrel (engine/index.js,
-  // content/index.js, contract/index.js, content/reading/index.js), never a
-  // deep source file. Same-folder sibling imports use './file.js' (no chunk
-  // segment in the specifier) and are intentionally NOT matched here.
+  // Module boundaries (DEV_03 A1; CR-1 a, 2026-12-05). Code outside a chunk
+  // imports it through its barrel: engine/index.js, the two engine sub-barrels
+  // engine/almanac/index.js and engine/depth/index.js, contract/index.js,
+  // infra/index.js, content/reading/index.js, and content/index.js for the files
+  // it re-exports. Patterns, not a file list, so a new file is covered at once.
+  // Inside a chunk, imports are relative ('./x.js', '../calculator.js') and carry
+  // no chunk segment, so they are not matched. The kept deep doors, each named:
+  //   · content/*.js other than the barrel's own files: the reading content
+  //     modules (positions, ladder, depth …) are imported one by one so each
+  //     rides with the screen that needs it (DEV_03 P3)
+  //   · engine/functionMetrics.js, engine/dayMetrics.js: they import content
+  //     words (CR-1 b). Through the engine barrel they would load that content
+  //     with the shell. Remove these two once CR-1 b lands
+  //   · engine/almanac/yearSign.js, yearReactions.js, heluo.js: they import the
+  //     almanac barrel, so the barrel cannot re-export them without a cycle
+  //   · infra/monitoring.js: main.jsx starts it before anything else
   // ───────────────────────────────────────────────────────────────────────────
   {
     files: ['src/**/*.{js,jsx}'],
@@ -49,27 +60,23 @@ export default defineConfig([
         patterns: [
           {
             group: [
-              // engine — import from engine/index.js
-              '**/engine/calculator.js', '**/engine/buildEnergyChart.js',
-              '**/engine/compatibility.js', '**/engine/dominanceWheel.js',
-              '**/engine/energyRoles.js', '**/engine/temporal.js',
-              // content root — import from content/index.js
+              '**/engine/*.js', '!**/engine/index.js',
+              '!**/engine/functionMetrics.js', '!**/engine/dayMetrics.js',
+              '**/engine/*/*.js', '!**/engine/almanac/index.js', '!**/engine/depth/index.js',
+              '!**/engine/almanac/yearSign.js', '!**/engine/almanac/yearReactions.js', '!**/engine/almanac/heluo.js',
+              '**/contract/*.js', '!**/contract/index.js',
+              '**/infra/*.js', '!**/infra/index.js', '!**/infra/monitoring.js',
+              '**/content/reading/*.js', '!**/content/reading/index.js',
               '**/content/archetypeSource.js', '**/content/resolveVariant.js',
               '**/content/tgNames.js', '**/content/dailyGuidance.js',
               '**/content/archetypeCoverage.js', '**/content/stemVariants.js',
-              // contract — import from contract/index.js
-              '**/contract/archetypeSchema.js',
-              // reading copy — import from content/reading/index.js
-              '**/content/reading/surfaceContent.js',
-              '**/content/reading/facesContent.js',
-              '**/content/reading/readingContent.js',
-              // infra — import from infra/index.js
-              '**/infra/endpoints.js', '**/infra/links.js',
+              '**/content/selfReportContent.js',
             ],
             message:
               'Cross-chunk deep import. Import from the chunk barrel instead ' +
-              '(engine/index.js, content/index.js, contract/index.js, ' +
-              'content/reading/index.js).',
+              '(engine/index.js, engine/almanac/index.js, engine/depth/index.js, ' +
+              'contract/index.js, infra/index.js, content/index.js, content/reading/index.js). ' +
+              'The kept deep doors are listed in eslint.config.js.',
           },
         ],
       }],

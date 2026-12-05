@@ -20,7 +20,7 @@ import { ELEMENT_TO_PIGMENT } from '../../styles/elementPigments.js';
 import { TG_PERSONA } from '../../content/index.js';
 import { SLOTS, GATES, CHAPTERS, positionTerm, positionZh, POSITION_READINGS } from '../../content/positions.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
-import { pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/pairings.js';
+import { pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/index.js';
 import { structureOf } from '../../engine/depth/index.js';
 
 const GOD_ID = {

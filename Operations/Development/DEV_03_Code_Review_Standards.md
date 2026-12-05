@@ -108,8 +108,14 @@ without reading git history?*
 
 - **A1 — Module boundaries (lint-backed, zero tolerance).** Five chunks — engine /
   content / UI / infra / contract — imported only via their barrels
-  (`engine/index.js`, `content/index.js`, `content/reading/index.js`,
-  `contract/index.js`, `infra/index.js`). `npx eslint .` must report **0 errors**;
+  (`engine/index.js` with its two sub-barrels `engine/almanac/index.js` and
+  `engine/depth/index.js`, `content/index.js`, `content/reading/index.js`,
+  `contract/index.js`, `infra/index.js`). The lint rule is written as path patterns
+  (2026-12-05, CR-1 a), so a new file is covered without being listed. Its kept deep
+  doors are named with their reason in `eslint.config.js`: the reading content
+  modules (one per screen, P3), `engine/functionMetrics.js` and `dayMetrics.js` until
+  CR-1 b, the three almanac files the almanac barrel cannot re-export without a cycle,
+  and `infra/monitoring.js`. `npx eslint .` must report **0 errors**;
   a new `no-restricted-imports` violation or a new eslint-disable of it: HIGH.
   Direction rule: engine imports nothing from UI/content; contract imports nothing.
 - **A2 — Single source of truth (no hardcoding).** A literal that already has a

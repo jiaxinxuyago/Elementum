@@ -23,8 +23,7 @@ import { SLOT_RANK, CHAPTERS, GATES, DOMAIN_TAXONOMY } from '../../content/posit
 import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { periodOf } from '../../engine/almanac/index.js';
-import { structureOf } from '../../engine/depth/chartDepth.js';
-import { pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/pairings.js';
+import { structureOf, pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/index.js';
 import { BLUEPRINT_RULES_LIVE, DOM7_LIVE } from '../../liveFlags.js';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 

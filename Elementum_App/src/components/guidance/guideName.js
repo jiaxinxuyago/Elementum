@@ -14,7 +14,7 @@
 // (Not the Sage: that is the persona of 正印 in the reading.)
 // ===================================================================
 import { DP2 } from '../../designPass.js';
-import { SELF_REPORT_FOR_SALE } from '../../infra/pricing.js';
+import { SELF_REPORT_FOR_SALE } from '../../infra/index.js';
 
 export const GUIDE = DP2
   ? { name: 'Your Mentor', ask: 'Ask your Mentor', subject: 'Your Mentor', inline: 'your Mentor', feeds: 'your Mentor', eyebrow: 'Ask',

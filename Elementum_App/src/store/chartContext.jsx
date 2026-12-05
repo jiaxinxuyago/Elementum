@@ -10,8 +10,7 @@ import { createContext, useContext, useState, useEffect, useMemo, useCallback } 
 import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow, setLegacyChapterTurn, setLegacyBirthInstant, setLegacyTermTable } from '../engine/index.js';
 import { ENG1, ENG5, ENG6, ENG7, ENG8 } from '../designPass.js';
 import { utcOffsetMinutesAt } from '../lib/birthZone.js';
-import { supabase } from '../infra/supabase.js';
-import { effectiveTier } from '../infra/entitlement.js';
+import { supabase, effectiveTier } from '../infra/index.js';
 import { useAuth } from './authContext.jsx';
 
 const ChartContext = createContext(null);

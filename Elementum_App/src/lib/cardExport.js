@@ -9,7 +9,7 @@
 
 import { toPng, toBlob } from 'html-to-image';
 import { getCardFontEmbedCSS } from './fontEmbed.js';
-import { track } from '../infra/analytics.js';
+import { track } from '../infra/index.js';
 
 // 2× so a 540×960 logical card exports at 1080×1920 — the native story canvas.
 const PIXEL_RATIO = 2;

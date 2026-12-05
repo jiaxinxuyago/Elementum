@@ -7,7 +7,7 @@
 // Entitlements (tier) are read separately (chartContext) once a session exists.
 // ===================================================================
 import { createContext, useContext, useEffect, useState, useCallback } from 'react';
-import { supabase, hasAuth } from '../infra/supabase.js';
+import { supabase, hasAuth } from '../infra/index.js';
 
 const AuthContext = createContext(null);
 // Resolved by every auth method when supabase is null (config-absent build).

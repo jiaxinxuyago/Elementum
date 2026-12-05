@@ -22,7 +22,7 @@ import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { GATES } from '../../content/positions.js';
 import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, DOM7, childhoodDecade, MINOR_AGE, ROMANCE_GUESTS } from './domainsResolve.js';
-import { pairingContext, pairingHolds, STATE_PAIRING, stateHoldsPairing, ruleStrength } from '../../engine/depth/pairings.js';
+import { pairingContext, pairingHolds, STATE_PAIRING, stateHoldsPairing, ruleStrength } from '../../engine/depth/index.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf, STRUCTURE_NAME } from '../../engine/depth/index.js';
 import { relationOf } from '../../engine/index.js';
 // Life Chapters, energy first (owner 2026-10-21, L1–L10 A, live): its own resolver; the round-1 path retired (A4)

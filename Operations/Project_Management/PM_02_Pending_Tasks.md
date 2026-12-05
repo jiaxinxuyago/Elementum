@@ -275,7 +275,7 @@ Record: `Memory/handoffs/2026-12-04-qa-and-code-review/REVIEW.md` (the criteria,
 
 | # | Item | Review code |
 |---|---|---|
-| a | Make the boundary rule true: the lint rule lists 19 files and misses 76 deep imports. Replace the list with patterns, name the two sub-barrels (`engine/almanac`, `engine/depth`) in DEV_03 A1 | A-H2 |
+| a | ✅ DONE 2026-12-05: the rule is path patterns, 25 deep imports now go through the barrels, the kept doors are named in `eslint.config.js` and `DEV_03` A1. Was: Make the boundary rule true: the lint rule lists 19 files and misses 76 deep imports. Replace the list with patterns, name the two sub-barrels (`engine/almanac`, `engine/depth`) in DEV_03 A1 | A-H2 |
 | b | The engine imports three content files (`compatContent.js`, `metrics.js`, `k2.js`). Move the numeric tables into the engine unchanged and leave the words in content | A-H1 |
 | c | Give the resolver layer a home. About 2,260 lines of pure logic (`*Resolve.js`, `journeyData.js`) live under `components/` and are imported by tools. Update DEV_02 and the app README, which still describe the April tree and do not account for `store/`, `lib/`, `services/`, `icons/`, `styles/` and the three flag files | assessment |
 | d | Retire finished switches: fold the nine release flags that are always true, delete the Legacy almanac pages and the dead arms. Flag by flag, with the sweeps | A-M7 |

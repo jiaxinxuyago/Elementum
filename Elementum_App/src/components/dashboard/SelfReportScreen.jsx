@@ -21,7 +21,7 @@ import {
   ink, inkSoft, inkLight, bronzeDark, gold, silk,
   paperHair, cardstockBg, pigments, withAlpha,
 } from '../../styles/tokens';
-import { track } from '../../infra/analytics.js';
+import { track } from '../../infra/index.js';
 
 const KEY = 'elementum_selfreport_v1';
 const CHAPTERS = ['Transition', 'Building', 'Thriving', 'Challenging', 'Exploring'];

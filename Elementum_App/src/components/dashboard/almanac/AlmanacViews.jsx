@@ -17,7 +17,7 @@ import { READING_ICONS } from '../../../icons/readingIcons.js';
 import { SIGN_V1 } from '../../../icons/obsolete/readingIconsV1.jsx';
 import { GATES } from '../../../content/positions.js';
 import { resolveAlmanac, almanacPushCodes } from './almanacResolve.js';
-import { syncPushSchedule } from '../../../infra/push.js';
+import { syncPushSchedule } from '../../../infra/index.js';
 import { ALMANAC_PUSH } from '../../../liveFlags.js';
 import { IS_DEV_TOOLS } from '../../../devtools.js';
 import { isoDay, ELEMENTS, KIND, periodOf } from '../../../engine/almanac/index.js';

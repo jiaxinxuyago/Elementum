@@ -23,7 +23,7 @@ import { IS_DEV_TOOLS } from '../../devtools.js';
 import { useReading } from '../reading/useReading.js';
 import { useChart } from '../../store/chartContext.jsx';
 import { useUpgrade } from '../dashboard/UpgradeModal.jsx';
-import { TIER_PRICES } from '../../infra/pricing.js';
+import { TIER_PRICES } from '../../infra/index.js';
 import { STEM_CARD_DATA } from '../../content/index.js';
 import { downloadCardPng, shareCard, copyText } from '../../lib/cardExport.js';
 import MetricBars, { MeasureDeep } from './MetricBars.jsx';
@@ -63,7 +63,7 @@ import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, mark
 import { elementArt } from '../../styles/backgrounds.js';
 import { resolveAlmanac } from '../dashboard/almanac/almanacResolve.js';
 import { isoDay } from '../../engine/almanac/index.js';
-import { track } from '../../infra/analytics.js';
+import { track } from '../../infra/index.js';
 
 const FIRSTRUN_KEY = 'elementum_journey_v1_done';
 const CEREMONY_MS = 2800;

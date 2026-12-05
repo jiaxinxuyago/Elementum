@@ -29,7 +29,7 @@ import {
   resolveLocationName,
 } from '../store/chartContext.jsx';
 import { calculateBaziChart } from '../engine/index.js';
-import { track } from '../infra/analytics.js';
+import { track } from '../infra/index.js';
 
 // Ceremonial handoff timing — DES_04 §8 → §9
 const SPOT_MS = 820;          // each energy's moment in the front spotlight

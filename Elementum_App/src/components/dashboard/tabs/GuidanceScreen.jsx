@@ -17,7 +17,7 @@ import HorizonHeader from '../../guidance/HorizonHeader.jsx';
 import InkTile from '../../guidance/InkTile.jsx';
 import { DEPTH_LIVE } from '../../../liveFlags.js';
 import { DRAW_ON } from '../../../designPass.js';
-import { SELF_REPORT_FOR_SALE } from '../../../infra/pricing.js';
+import { SELF_REPORT_FOR_SALE } from '../../../infra/index.js';
 
 const TIER_RANK = { free: 0, seeker: 1, advisor: 2 };
 

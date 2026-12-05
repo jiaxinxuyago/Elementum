@@ -4,4 +4,4 @@
 export { structureOf, stateV2, branchBonds, godProfile, flowYears, STRUCTURE_NAME, GATE_OF } from './chartDepth.js';
 export { starsOf, arrivingStars, voidOf, STARS, DAY_PILLAR_STARS } from './stars.js';
 export { seasonOf } from './season.js';
-export { PAIRING_RULES, STATE_PAIRING, pairingContext, pairingHolds } from './pairings.js';
+export { PAIRING_RULES, STATE_PAIRING, pairingContext, pairingHolds, stateHoldsPairing, ruleStrength } from './pairings.js';

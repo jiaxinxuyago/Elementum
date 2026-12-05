@@ -222,7 +222,7 @@ function ScreenFallback() {
 import { SILK, INK_LIGHT } from './styles/tokens.jsx';
 import { SCREEN_BG, PLATE_BG } from './styles/backgrounds.js';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
-import { track, trackAppOpen } from './infra/analytics.js';
+import { track, trackAppOpen } from './infra/index.js';
 
 // Dev-only. DevBar + phone-frame sit side-by-side on desktop; on mobile
 // viewports the DevBar hides so the phone frame fills the screen.
