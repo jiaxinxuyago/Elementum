@@ -13,4 +13,4 @@ node $T/b2/f17.mjs $B $OUT/f17 $SUF 2>&1
 node $T/b3/f1_doors.mjs $B $OUT/doors $SUF 2>&1
 node $T/b3/live_touched.mjs $B $OUT/b3touched $SUF 2>&1
 node $T/b3/f9_f6.mjs $B $OUT/f9f6 $SUF live 2>&1
-PID=$(ss -ltnp "sport = :$PORT" | grep -o 'pid=[0-9]*' | head -1 | cut -d= -f2); echo "stopping pid $PID on $PORT"; [ -n "$PID" ] && kill $PID
+PID=$(lsof -t -iTCP:$PORT -sTCP:LISTEN | head -1); echo "stopping pid $PID on $PORT"; [ -n "$PID" ] && kill $PID
