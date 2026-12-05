@@ -109,7 +109,7 @@ Chart A, the reader of the app, called "you": an invented birth, 1984-09-13 at 1
 
 The day: 2026-12-07, 乙卯. To 庚, 乙 is 正财, and the hidden 乙 of 卯 is 正财 too. 庚 on 卯 is 胎, value -0.25. Lift: Wood in the stem and Wood in the branch, and the chart grows Wood, so +1.0. Ties: 卯 with 戌 (Day) 六合, +2. 卯 with 酉 (Month) 冲, -2. 卯 with 子 (Year) 刑, -1. The day's stem 乙 combines with the Day stem 庚 (天干五合). Stars: 桃花 (the birth Day branch 戌 gives 卯) and 红鸾 (the birth Year branch 子 gives 卯). 天德 and 月德, found from the birth month 酉, are 寅 and 庚, and the day carries neither. The day is in 空亡.
 
-Chart B, the other person, called "them": an invented birth, 1991-04-28 at 16:00 in Beijing. 辛未 壬辰 戊辰 庚申. 日主 戊, yang Earth. 得令 yes (辰, Earth). 得地 yes (辰 and 未). 得势 no (辛, 壬 and 庚: no 比劫 and no 印). 6 points: strong, Overfueled (身强). Shares: Earth 46, Metal 21, Water 19, Wood 13, Fire 1. It grows Metal, Water and Wood and releases Earth and Fire.
+Chart B, the other person, called "them": an invented birth, 1991-04-28 at 16:00 in Beijing. 辛未 壬辰 戊辰 庚申. 日主 戊, yang Earth. 得令 yes (辰, Earth). 得地 yes (辰 and 未, and 申 hides Earth too). 得势 no (辛, 壬 and 庚: no 比劫 and no 印). 6 points: strong, Overfueled (身强). Shares: Earth 46, Metal 21, Water 19, Wood 13, Fire 1. It grows Metal, Water and Wood and releases Earth and Fire.
 
 ## The five day measures
 
@@ -327,7 +327,7 @@ The buddy check is `work/11/CHECK.md`. What changed in this document:
 - S2: the weight a 合化 moves is given (80, 55 and 90 percent), with when each applies, and the two rounding steps.
 - S1: the birth time is named as a longitude correction with no 均时差. The turn of the birth day at 23:00 and of the measured day at midnight are stated. Three questions added (S1d to S1f).
 - The sentence on the public site is corrected: S2, S3, S4, the lift of S5 and the star tables of S8 run there as written, and S1 runs there in an older form.
-- S6: two branches of a trio are named 半合 and 拱合. Question S6d added. The examples and measure 4 use the same names.
+- S6: two branches of a trio are named 半合 and 拱合. Question S6d added. Measure 4 uses the same names.
 - S8: every base of the table is named as the birth chart's. Question S8d on 天德 and 月德 added.
 - Q14: the third treatment is told (no line for the god on a sign of 0), with question Q14d. Chart C, an invented birth, is added as a plain 中和 chart.
 - Smaller: S3 and S5 each gain a clause (a transformed stem in 得势, the rounding of the lift). 火土同宫 is named in S7 and asked in 1a. The spread is measured again on 3,000 charts and 59,971 pairs. Two questions that leaned are made even (1c, 5c). Two uses of "close to" are replaced by the numbers.
