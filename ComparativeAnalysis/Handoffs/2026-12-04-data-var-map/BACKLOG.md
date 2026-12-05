@@ -22,7 +22,7 @@ Sources: `work/6/MORNING_REPORT.md` sections 5 and 6, `work/6/FINAL_CHECK.md`, `
 | # | Item | Status |
 |---|---|---|
 | B9 | Move the three active handoff folders of this session to `Memory/handoffs/` and correct every citation | todo, after B1 to B8 (the tools read the folder) |
-| B10 | The names that start with an underscore (`_AXES.md`, `_NEW_AXES/`, `_INDEX.md`) | waits: Q1 |
+| B10 | The names that start with an underscore (`_AXES.md`, `_NEW_AXES/`, `_INDEX.md`) | done. Pushed in `968d794` (04:57 UTC, 5 December) after five rounds and a final check of PASS WITH NOTES (`work/9check/RECHECK3.md`) |
 | B11 | A one-page proposal of a home for each of the 76 written axes | waits: Q8 |
 | B12 | REA_05 sections 1 to 3 name the map, the cards and the tool | todo |
 
@@ -81,7 +81,7 @@ Recorded as each set came back, in the owner's own choice of option.
 
 | # | Item | Status |
 |---|---|---|
-| B10 | Rename `_AXES.md`, `_NEW_AXES/`, `_INDEX.md` (and the other generated names that start with an underscore) to `00_`, in the two tools and every citation | doing, with B16 (builder started 22:24 UTC, own worktree) |
+| B10 | Rename `_AXES.md`, `_NEW_AXES/`, `_INDEX.md` (and the other generated names that start with an underscore) to `00_`, in the two tools and every citation | done. Pushed in `968d794` (04:57 UTC, 5 December) after five rounds and a final check of PASS WITH NOTES (`work/9check/RECHECK3.md`) |
 | B11 | The 76 written axes: a row each in REA_01, as a one-page proposal first | the proposal is written (`B11_AXES_HOMES_PROPOSAL.md`), waits on the owner's yes before the rows go in and the flag comes off |
 | B13 | Archive the April profile page, 18 prompt field cards and 23 rewrite stations. Correct the four documents that cite the page as a twin | todo |
 | B14 | Move the five dead templated files to a retired folder, with the tool changes | todo |
@@ -102,7 +102,7 @@ The owner, verbatim: "Now, please check and confirm all the database folders and
 
 | # | Item | Status |
 |---|---|---|
-| B16 | The audit is done (`B16_STRUCTURE_SKELETON.md`): 96 of the 122 live axes have a card and no template file, 8 have no folder, 23 have no list of members, and the 11 planned variables have no place waiting. Build: every axis folder, every member list, one template file a variable with a slot for every member, generated from the map and checked. Done together with B10 (the rename to `00_`) | todo, starts when B1 is in (the same tool files) Builder started 22:24 UTC. |
+| B16 | The audit is done (`B16_STRUCTURE_SKELETON.md`): 96 of the 122 live axes have a card and no template file, 8 have no folder, 23 have no list of members, and the 11 planned variables have no place waiting. Build: every axis folder, every member list, one template file a variable with a slot for every member, generated from the map and checked. Done together with B10 (the rename to `00_`) | done. Pushed in `968d794` (04:57 UTC, 5 December) after five rounds and a final check of PASS WITH NOTES (`work/9check/RECHECK3.md`) |
 
 | F15 | The dev bar reads the flag totals from the map copy and no longer counts them itself (left over from B5) | doing, with the dev-link fixes |
 
@@ -175,7 +175,7 @@ Recorded as they came back, in the owner's own choice of option or own words.
 
 | # | Item | State |
 |---|---|---|
-| B22 | Empty slots for the next year sign, 戊申, in the 12 templates of the year lines (Q20) | todo, with the mending of B16 if the builder can take it, or right after |
+| B22 | Empty slots for the next year sign, 戊申, in the 12 templates of the year lines (Q20) | done. Pushed in `968d794` (04:57 UTC, 5 December) after five rounds and a final check of PASS WITH NOTES (`work/9check/RECHECK3.md`) |
 | B23 | The dev bar's code leaves the live build. The dev link keeps it whole (Q21) | built at 03:01 UTC, 5 December, not pushed (local commit `308fa6d` on top of batch 1). The live build holds no dev bar code: 54 of 54 live screens pixel identical, a map change now touches 0 of 334 live files (25 of 335 before), the dev link's dev bar walks the same before and after. `work/10/b2/SUMMARY.md`. Its check follows the check of batch 1 Buddy check at 04:28 UTC, 5 December: PASS WITH NOTES, no must fix and no should fix (`work/10check/CHECK_B2.md`). |
 | B24 | The rules for the BaZi reader work their examples on invented charts. The golden chart stays as it is inside the house (Q23) | written at 00:32 UTC, 5 December: Charts A and B are invented births (1984-09-13 and 1991-04-28), every example run again with the engine, the measured day is 2026-12-07. Third check at 00:35 UTC, 5 December: PASS WITH NOTES, no must fix and no should fix (`work/11/RECHECK2.md`). All thirteen worked numbers match the engine and the rules as written, and no trace of the old charts is left. Done: sent to the owner. Weaker than before in two places, in the writer's words: no example now shows 天乙, 天德, 月德 or 文昌, and the Chemistry example shows neither 五合 nor 克 |
 | F17 | The Mentor's privacy notice on the dev link (Q24) | built at 03:01 UTC, 5 December, not pushed (in `308fa6d`). Dev link: "your chart and your messages are sent to our AI provider (Anthropic)". The live build keeps today's words, pixel identical. The request under the design switch carries the chart reading and the messages only Buddy check at 04:28 UTC, 5 December: PASS WITH NOTES, no must fix and no should fix (`work/10check/CHECK_B2.md`). |
@@ -207,3 +207,8 @@ Batch 2 of the dev-link fixes, the buddy check (04:28 UTC, 5 December): PASS WIT
 B16 round 5 built (04:39 UTC, 5 December): a stray template is taken away only when it holds nothing the tool did not write. 56 cases, no word lost. Three tool files changed, no template. Frozen as `21bb585` (not pushed). The same checker confirms it (`work/9check/RECHECK3.md`).
 
 Batch 3 of the dev-link fixes built (04:41 UTC, 5 December), frozen as a local commit that is not pushed on top of batches 1 and 2 (`work/10/b3/SUMMARY.md`). F1: under the design switch the Codex's own Back returns to the screen it was opened from, on all 10 doors (before: Guidance every time). F9: the Self-Report screen no longer says it feeds the Mentor, and it merges with main's change that turned the sale off. F6: "is being written" shows only for a year with no reading, and a failed page shows the Back row alone, as other failed Almanac pages do. The live build: 30 of 30 touched screens pixel identical. The owner's dev link test: the same 17 results. Its check comes with the landing on main, after B16.
+
+
+## B10, B16 and B22 landed (04:57 UTC, 5 December)
+
+Pushed in `968d794` on top of main. Applied cleanly. On main: the ordered tool sequence wrote 0, the twin tool twice changed nothing, `--check` agrees on 914 files, `export-reading-templates.mjs --check` passes, eslint 0 errors, `npm run check` exit 0 with no recount warning, both builds exit 0, the production build holds no template and no map file. No station JSON changed. Under `src` only the dev bar's map copy. Next: B11 (the 76 rows into REA_01), then the three batches of dev-link fixes on top.
