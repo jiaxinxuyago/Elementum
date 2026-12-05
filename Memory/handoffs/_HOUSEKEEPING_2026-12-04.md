@@ -354,3 +354,8 @@ The owner ruled every item of `PM_02` HK-11 A, and added two items from the code
 | HK-11 g | Done. Every claim in the five September notes was searched in the key documents, the newest note, the handoffs, the evaluations and the code. Two notes (2026-09-21, 2026-09-23) held nothing that lives only there. Three held a few lines found nowhere else: three working rules, the sampling-test backlog and echo measurements of 2026-09-16, and two chart counts. Those lines are carried into `Memory/2026-12-04_housekeeping-qa-and-code-review.md` §3 and §4, and the five notes (57 KB) are deleted. They are in git history at `2f36c924`. |
 | HK-11 j | The mirror in `Elementum_App/public/Library/` stays until the owner confirms. Deleting it removes the library pages from the dev link. |
 | HK-11 m | The design pass session moves its three folders. |
+
+## Round 3, 2026-12-05
+
+- `ComparativeAnalysis/Handoffs/2026-10-01-geng-golden-v07/` (44 files, 568 KB) came back in `c3e5b7d6`, a broad commit of the data var map session. It was byte for byte what HK-11 e removed in `f991cde8`, and nothing reads it (the benchmark lives in `ComparativeAnalysis/Evaluations/handoff-geng-golden-2026-10-01/benchmark`). Removed again. A session that commits with `git add -A` from an older working tree can bring it back once more.
+
