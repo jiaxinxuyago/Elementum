@@ -1,84 +1,84 @@
-# Live build compare: origin/main b59139d (A, A2) against wtM (B, B2), no dev tools, vite preview 5223 / 5224, one at a time
-# Captures, UTC: A 05:02-05:10, B 05:11-05:19, A2 05:20-05:28, B2 05:29-05:36 on 2026-12-05. Clock in the page: 5 Dec 2026 10:00 (lib.mjs date) except F6 cases (1 Mar / 1 Aug 2027) as the scripts set.
-## routes A vs B
-81 screens compared, 0 differences
-## routes A vs A2
-81 screens compared, 0 differences
-## routes B vs B2
-81 screens compared, 0 differences
-## routes A2 vs B2
-81 screens compared, 0 differences
-## touched A vs B
-F14          DIFFERENT  333 pixels, box (88, 118, 529, 1206)
-14 screens compared, 1 differences
-## touched A vs A2
-F14          DIFFERENT  333 pixels, box (88, 118, 529, 1206)
-14 screens compared, 1 differences
-## touched B vs B2
-14 screens compared, 0 differences
-## touched A2 vs B2
-14 screens compared, 0 differences
-## hour A vs B
-6 screens compared, 0 differences
-## hour A vs A2
-6 screens compared, 0 differences
-## hour B vs B2
-6 screens compared, 0 differences
-## hour A2 vs B2
-6 screens compared, 0 differences
-## f17 A vs B
-1 screens compared, 0 differences
-## f17 A vs A2
-1 screens compared, 0 differences
-## f17 B vs B2
-1 screens compared, 0 differences
-## f17 A2 vs B2
-1 screens compared, 0 differences
-## doors A vs B
-guidance_codex DIFFERENT  4912 pixels, box (46, 302, 596, 1015)
-3 screens compared, 1 differences
-## doors A vs A2
-guidance_codex DIFFERENT  4912 pixels, box (46, 302, 596, 1015)
-3 screens compared, 1 differences
-## doors B vs B2
-3 screens compared, 0 differences
-## doors A2 vs B2
-3 screens compared, 0 differences
-## b3touched A vs B
-30 screens compared, 0 differences
-## b3touched A vs A2
-30 screens compared, 0 differences
-## b3touched B vs B2
-30 screens compared, 0 differences
-## b3touched A2 vs B2
-30 screens compared, 0 differences
-## f9f6 A vs B
-F6_written   DIFFERENT  6022 pixels, box (63, 220, 693, 1410)
-7 screens compared, 1 differences
-## f9f6 A vs A2
-7 screens compared, 0 differences
-## f9f6 B vs B2
-F6_written   DIFFERENT  6022 pixels, box (63, 220, 693, 1410)
-F9_free      DIFFERENT  1475 pixels, box (40, 264, 491, 675)
-F9_free_foot DIFFERENT  1475 pixels, box (40, 264, 491, 675)
-7 screens compared, 3 differences
-## f9f6 A2 vs B2
-F9_free      DIFFERENT  1475 pixels, box (40, 264, 491, 675)
-F9_free_foot DIFFERENT  1475 pixels, box (40, 264, 491, 675)
-7 screens compared, 2 differences
-## texts
+# Live build compare, no dev tools, vite preview 5223 (main) / 5224 (wtM), one build served at a time. 390x844 at scale 2.
+# Builds: A, A2 = origin/main b59139d; A3, A4 = main 4a9d39d (B11); B, B2 = wtM on b59139d; B3 = wtM on 4a9d39d (byte identical to B: live/files_wtM_old_vs_new_base.txt).
+# UTC on 2026-12-05: A 05:02, B 05:11, A2 05:20, B2 05:29, A3 05:49, B3 06:05, A4 06:15 (each about 8 min). In-page clock 5 Dec 2026 10:00 (F6 cases: 1 Mar and 1 Aug 2027).
+
+## Final pair on today's main: A4 vs B3
+routes: 81 screens compared, 0 differences 
+touched: F6c          DIFFERENT  4343 pixels, box (63, 244, 640, 1582) F7           DIFFERENT  1906 pixels, box (184, 184, 593, 1603) F8c          DIFFERENT  3539 pixels, box (38, 264, 717, 1469) 14 screens compared, 3 differences 
+hour: 6 screens compared, 0 differences 
+f17: 1 screens compared, 0 differences 
+doors: 3 screens compared, 0 differences 
+b3touched: 30 screens compared, 0 differences 
+f9f6: 7 screens compared, 0 differences 
+F6c and F7: A4 alone drew them otherwise (A, A2, A3 and B, B2, B3 agree). F8c: B3 alone drew it otherwise. See screens_allpairs.txt.
+
+## Every pair
+routes A vs B: 81 screens compared, 0 differences 
+touched A vs B: F14          DIFFERENT  333 pixels, box (88, 118, 529, 1206) 14 screens compared, 1 differences 
+hour A vs B: 6 screens compared, 0 differences 
+f17 A vs B: 1 screens compared, 0 differences 
+doors A vs B: guidance_codex DIFFERENT  4912 pixels, box (46, 302, 596, 1015) 3 screens compared, 1 differences 
+b3touched A vs B: 30 screens compared, 0 differences 
+f9f6 A vs B: F6_written   DIFFERENT  6022 pixels, box (63, 220, 693, 1410) 7 screens compared, 1 differences 
+routes A2 vs B2: 81 screens compared, 0 differences 
+touched A2 vs B2: 14 screens compared, 0 differences 
+hour A2 vs B2: 6 screens compared, 0 differences 
+f17 A2 vs B2: 1 screens compared, 0 differences 
+doors A2 vs B2: 3 screens compared, 0 differences 
+b3touched A2 vs B2: 30 screens compared, 0 differences 
+f9f6 A2 vs B2: F9_free      DIFFERENT  1475 pixels, box (40, 264, 491, 675) F9_free_foot DIFFERENT  1475 pixels, box (40, 264, 491, 675) 7 screens compared, 2 differences 
+routes A3 vs B3: free_app-codex DIFFERENT  3847 pixels, box (38, 264, 436, 1688) free_app-compat DIFFERENT  6276 pixels, box (41, 444, 520, 1291) free_app-consultant DIFFERENT  3539 pixels, box (38, 264, 717, 1469) free_app-day DIFFERENT  7063 pixels, box (63, 220, 716, 1325) free_app-daymaster DIFFERENT  7848 pixels, box (15, 118, 743, 1688) free_app-draw DIFFERENT  2025 pixels, box (38, 264, 687, 961) free_app-guidance DIFFERENT  4912 pixels, box (46, 302, 596, 1015) free_app-manual DIFFERENT  2044 pixels, box (37, 264, 498, 1085) free_app-month DIFFERENT  6930 pixels, box (63, 220, 687, 1175) free_app-pillars DIFFERENT  3706 pixels, box (67, 116, 701, 1688) free_app-profile DIFFERENT  5127 pixels, box (40, 127, 635, 1129) free_app-reading DIFFERENT  7848 pixels, box (15, 118, 743, 1688) free_app-selfreport DIFFERENT  1475 pixels, box (40, 264, 491, 675) free_app-today DIFFERENT  9865 pixels, box (36, 126, 716, 1429) free_app-year DIFFERENT  3076 pixels, box (218, 220, 693, 317) free_chart-resonance DIFFERENT  1845 pixels, box (120, 184, 657, 1603) free_compat-friends DIFFERENT  1785 pixels, box (125, 340, 650, 1574) free_step1   DIFFERENT  1722 pixels, box (133, 474, 640, 1574) free_step2   DIFFERENT  2020 pixels, box (215, 474, 559, 1574) free_step3   DIFFERENT  1030 pixels, box (266, 474, 559, 1574) free_step4   DIFFERENT  1504 pixels, box (254, 474, 559, 1574) free_step4a  DIFFERENT  1547 pixels, box (121, 474, 653, 1574) free_step5   DIFFERENT  1043 pixels, box (116, 340, 647, 1574) free_step6   DIFFERENT  940 pixels, box (141, 340, 633, 1574) free_step6a  DIFFERENT  1711 pixels, box (139, 340, 638, 1574) free_step7   DIFFERENT  1840 pixels, box (113, 340, 665, 1573) free_step7a  DIFFERENT  2971 pixels, box (128, 340, 665, 1573) 81 screens compared, 27 differences 
+touched A3 vs B3: F8c          DIFFERENT  3539 pixels, box (38, 264, 717, 1469) 14 screens compared, 1 differences 
+hour A3 vs B3: hour_result_wu DIFFERENT  1756 pixels, box (184, 184, 593, 1603) 6 screens compared, 1 differences 
+f17 A3 vs B3: 1 screens compared, 0 differences 
+doors A3 vs B3: 3 screens compared, 0 differences 
+b3touched A3 vs B3: 30 screens compared, 0 differences 
+f9f6 A3 vs B3: 7 screens compared, 0 differences 
+routes A vs A2: 81 screens compared, 0 differences 
+touched A vs A2: F14          DIFFERENT  333 pixels, box (88, 118, 529, 1206) 14 screens compared, 1 differences 
+hour A vs A2: 6 screens compared, 0 differences 
+f17 A vs A2: 1 screens compared, 0 differences 
+doors A vs A2: guidance_codex DIFFERENT  4912 pixels, box (46, 302, 596, 1015) 3 screens compared, 1 differences 
+b3touched A vs A2: 30 screens compared, 0 differences 
+f9f6 A vs A2: 7 screens compared, 0 differences 
+routes B vs B2: 81 screens compared, 0 differences 
+touched B vs B2: 14 screens compared, 0 differences 
+hour B vs B2: 6 screens compared, 0 differences 
+f17 B vs B2: 1 screens compared, 0 differences 
+doors B vs B2: 3 screens compared, 0 differences 
+b3touched B vs B2: 30 screens compared, 0 differences 
+f9f6 B vs B2: F6_written   DIFFERENT  6022 pixels, box (63, 220, 693, 1410) F9_free      DIFFERENT  1475 pixels, box (40, 264, 491, 675) F9_free_foot DIFFERENT  1475 pixels, box (40, 264, 491, 675) 7 screens compared, 3 differences 
+routes A3 vs A4: free_app-codex DIFFERENT  3847 pixels, box (38, 264, 436, 1688) free_app-compat DIFFERENT  6276 pixels, box (41, 444, 520, 1291) free_app-consultant DIFFERENT  3539 pixels, box (38, 264, 717, 1469) free_app-day DIFFERENT  7063 pixels, box (63, 220, 716, 1325) free_app-daymaster DIFFERENT  7848 pixels, box (15, 118, 743, 1688) free_app-draw DIFFERENT  2025 pixels, box (38, 264, 687, 961) free_app-guidance DIFFERENT  4912 pixels, box (46, 302, 596, 1015) free_app-manual DIFFERENT  2044 pixels, box (37, 264, 498, 1085) free_app-month DIFFERENT  6930 pixels, box (63, 220, 687, 1175) free_app-pillars DIFFERENT  3706 pixels, box (67, 116, 701, 1688) free_app-profile DIFFERENT  5127 pixels, box (40, 127, 635, 1129) free_app-reading DIFFERENT  7848 pixels, box (15, 118, 743, 1688) free_app-selfreport DIFFERENT  1475 pixels, box (40, 264, 491, 675) free_app-today DIFFERENT  9865 pixels, box (36, 126, 716, 1429) free_app-year DIFFERENT  3076 pixels, box (218, 220, 693, 317) free_chart-resonance DIFFERENT  1845 pixels, box (120, 184, 657, 1603) free_compat-friends DIFFERENT  1785 pixels, box (125, 340, 650, 1574) free_step1   DIFFERENT  1722 pixels, box (133, 474, 640, 1574) free_step2   DIFFERENT  2020 pixels, box (215, 474, 559, 1574) free_step3   DIFFERENT  1030 pixels, box (266, 474, 559, 1574) free_step4   DIFFERENT  1504 pixels, box (254, 474, 559, 1574) free_step4a  DIFFERENT  1547 pixels, box (121, 474, 653, 1574) free_step5   DIFFERENT  1043 pixels, box (116, 340, 647, 1574) free_step6   DIFFERENT  940 pixels, box (141, 340, 633, 1574) free_step6a  DIFFERENT  1711 pixels, box (139, 340, 638, 1574) free_step7   DIFFERENT  1840 pixels, box (113, 340, 665, 1573) free_step7a  DIFFERENT  2971 pixels, box (128, 340, 665, 1573) 81 screens compared, 27 differences 
+touched A3 vs A4: F6c          DIFFERENT  4343 pixels, box (63, 244, 640, 1582) F7           DIFFERENT  1906 pixels, box (184, 184, 593, 1603) 14 screens compared, 2 differences 
+hour A3 vs A4: hour_result_wu DIFFERENT  1756 pixels, box (184, 184, 593, 1603) 6 screens compared, 1 differences 
+f17 A3 vs A4: 1 screens compared, 0 differences 
+doors A3 vs A4: 3 screens compared, 0 differences 
+b3touched A3 vs A4: 30 screens compared, 0 differences 
+f9f6 A3 vs A4: 7 screens compared, 0 differences 
+
+## Texts
 routes A vs B: 81 texts compared, 0 different
 b3touched A vs B: 27 texts compared, 0 different
 hour A vs B: 6 texts compared, 0 different
-routes A vs A2: 81 texts compared, 1 different
-b3touched A vs A2: 27 texts compared, 0 different
-hour A vs A2: 6 texts compared, 0 different
-routes B vs B2: 81 texts compared, 0 different
-b3touched B vs B2: 27 texts compared, 0 different
-hour B vs B2: 6 texts compared, 0 different
 routes A2 vs B2: 81 texts compared, 1 different
 b3touched A2 vs B2: 27 texts compared, 0 different
 hour A2 vs B2: 6 texts compared, 0 different
-advisor_app-daymaster: DIFFERENT at 3435
-  A: ...'energy. Green ones lift your chart, rust ones weigh on it. Tap to go on YOUR READING · STARS 1 of 18 · 3 min Read it all as one page YOUR STARS Six guests sit in your chart, and a '
-  B: ...'energy. Green ones lift your chart, rust ones weigh on it. The Early Chapter BIRTH TO 15 · LIVED Wood over Water Action · reach and resources · you grow it LIFTS YOU THE ENERGY Fro'
+routes A3 vs B3: 81 texts compared, 0 different
+b3touched A3 vs B3: 27 texts compared, 0 different
+hour A3 vs B3: 6 texts compared, 0 different
+routes A4 vs B3: 81 texts compared, 0 different
+b3touched A4 vs B3: 27 texts compared, 0 different
+hour A4 vs B3: 6 texts compared, 0 different
+routes A vs A2: 81 texts compared, 1 different
+b3touched A vs A2: 27 texts compared, 0 different
+hour A vs A2: 6 texts compared, 0 different
+The one text difference (A vs A2) is A2's advisor app-daymaster: hidden journey card text read at another moment. A, B, B2 agree.
+
+## The Mentor request (owner of a Self-Report, and a reader without one), the notice, the F17 request
+A owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 request 067d05d7a6f15e7e · notice 8335ada0e02b0696
+A2 owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 request 067d05d7a6f15e7e · notice 8335ada0e02b0696
+A3 owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 request 067d05d7a6f15e7e · notice 8335ada0e02b0696
+A4 owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 request 067d05d7a6f15e7e · notice 8335ada0e02b0696
+B owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 request 067d05d7a6f15e7e · notice 8335ada0e02b0696
+B2 owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 request 067d05d7a6f15e7e · notice 8335ada0e02b0696
+B3 owner 858d30d1c3995be7 10110 B · plain 29b8d039436058c9 9430 B · f17 request 067d05d7a6f15e7e · notice 8335ada0e02b0696

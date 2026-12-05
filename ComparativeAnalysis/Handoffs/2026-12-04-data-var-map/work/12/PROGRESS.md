@@ -28,3 +28,14 @@
 - wtM0 checked out at 4a9d39d. All four builds again exit 0.
 - New wtM live build is byte identical to the wtM live build on b59139d (334 of 334 files: `live/files_wtM_old_vs_new_base.txt`).
 - Dev server captures of the fixes ("after") were taken on wtM at b59139d; the app code is the same on 4a9d39d (only the map JSON differs).
+
+## Final live compare on 4a9d39d (done)
+- A3 and A4 (main 4a9d39d) against B3 (wtM on 4a9d39d). A4 vs B3: 81 of 81 routes identical; 3 touched screens differ, each a one-off of a single run (F6c and F7 in A4, F8c in B3). Seven runs tabulated: `live/screens_allpairs.txt`. Texts, Mentor contexts, F17 request, notice identical.
+
+## Step 5 (done)
+- Dev bar walk on both dev-link builds at 4a9d39d (5225): same in everything but the Flags folds (F15) and the Schema foot (136 pages, 1050 fields: F6 page, F7 field). `devlink/devbar_compare.txt`.
+- Every fix on the dev server (5222), before = main 4a9d39d, after = wtM: 40 sheets in `devfix/`, logs `devfix/devfix_before.log`, `devfix_after.log`.
+
+## Step 6 (done)
+- eslint 0 errors (91 warnings, the same 91 as main). npm run check exit 0. Journey 17/17. Route sweep all nine counts 0 on wtM and on main. Schema short form: 22 pass, 0 fail, exit 1 as always. Four builds exit 0.
+- wtM0 removed. Servers 5222 to 5225 stopped.

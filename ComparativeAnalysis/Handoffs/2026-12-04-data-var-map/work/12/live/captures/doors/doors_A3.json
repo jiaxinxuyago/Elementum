@@ -1,0 +1,138 @@
+{
+ "pillars": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-pillars",
+   "journey": null,
+   "text": "YOUR ENERGIES · PILLAR CHART FOUR PILLARS · EIGHT CHARACTERS YEAR 乙 亥 藏干 壬 甲 MONTH 庚 辰 藏干 "
+  },
+  "page_errors": 0
+ },
+ "day": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-day",
+   "journey": null,
+   "text": "ALMANAC · DAY SATURDAY 5 DEC · A WATER DAY Water loosens your tongue, and plans for later "
+  },
+  "page_errors": 0
+ },
+ "month": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-month",
+   "journey": null,
+   "text": "ALMANAC · MONTH 7 NOV TO 6 DEC · AN EARTH MONTH Earth keeps you in your head, and home dra"
+  },
+  "page_errors": 0
+ },
+ "year": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-year",
+   "journey": null,
+   "text": "ALMANAC · YEAR 3 FEB 2026 TO 3 FEB 2027 Fire sharpens you, and a home matter gathers force"
+  },
+  "page_errors": 0
+ },
+ "compat": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-compat",
+   "journey": null,
+   "text": "YOUR CIRCLE Who completes your chart? In the old rite of hé hūn, two birth charts are laid"
+  },
+  "page_errors": 0
+ },
+ "guidance_codex": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": null,
+   "text": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+  },
+  "page_errors": 0
+ },
+ "guidance_hub": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-guidance",
+   "journey": null,
+   "text": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+  },
+  "page_errors": 0
+ },
+ "chapters": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-guidance",
+   "journey": null,
+   "text": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+  },
+  "page_errors": 0
+ },
+ "stars": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-guidance",
+   "journey": null,
+   "text": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+  },
+  "page_errors": 0
+ },
+ "blueprint": {
+  "tapped": false,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-guidance",
+   "journey": null,
+   "text": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+  },
+  "page_errors": 0
+ },
+ "word_pop": {
+  "tapped": true,
+  "before_tap": null,
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": null,
+   "text": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+  },
+  "page_errors": 0
+ },
+ "address": {
+  "codex": {
+   "hash": "#/app-codex",
+   "journey": null,
+   "text": "THE REFERENCE The Codex The eight characters, explained plainly 四柱 What is BaZi? BaZi (八字,"
+  },
+  "back_button": "Back",
+  "after_back": {
+   "hash": "#/app-guidance",
+   "journey": null,
+   "text": "YOUR GUIDANCE Paths Forward Three ways to walk with your chart, from a daily question to a"
+  },
+  "page_errors": 0
+ }
+}
