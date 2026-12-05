@@ -1,0 +1,10 @@
+prof_empty DIFFERENT box (40, 127, 635, 1129)
+prof_empty_low DIFFERENT box (40, 127, 635, 1129)
+year_free_2027-03-01_now DIFFERENT box (219, 244, 534, 291)
+year_free_2027-08-01_after DIFFERENT box (219, 244, 534, 291)
+year_seeker_2027-08-01_before DIFFERENT box (219, 244, 534, 291)
+mentor_owner_L0.context.txt identical 10115 10115 sha 9e658590abc45768
+mentor_plain_L0.context.txt identical 9430 9430 sha 29b8d039436058c9
+mentor_owner_L0.body.json identical 11285 11285 sha 4afebc5b2a5888e4
+mentor_plain_L0.body.json identical 10577 10577 sha 1046ef2236361548
+98 screens, 5 differences; texts differing: 1 of 125 ['r_advisor_app-daymaster']

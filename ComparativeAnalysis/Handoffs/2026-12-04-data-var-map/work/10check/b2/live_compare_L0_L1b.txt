@@ -1,0 +1,8 @@
+prof_empty DIFFERENT box (40, 127, 635, 1129)
+prof_empty_low DIFFERENT box (40, 127, 635, 1129)
+year_free_2027-03-01_now DIFFERENT box (219, 244, 534, 291)
+mentor_owner_L0.context.txt DIFFERENT 10115 0 sha 9e658590abc45768
+mentor_plain_L0.context.txt DIFFERENT 9430 0 sha 29b8d039436058c9
+mentor_owner_L0.body.json DIFFERENT 11285 0 sha 4afebc5b2a5888e4
+mentor_plain_L0.body.json DIFFERENT 10577 0 sha 1046ef2236361548
+31 screens, 74 differences; texts differing: 73 of 125 ['r_free_app-today', 'r_free_app-day', 'r_free_app-month', 'r_free_app-year', 'r_free_app-guidance', 'r_free_app-codex', 'r_free_app-draw', 'r_free_app-manual', 'r_free_app-selfreport', 'r_free_app-consultant', 'r_free_app-reading', 'r_free_app-daymaster', 'r_free_app-pillars', 'r_free_app-compat', 'r_free_compat-friends', 'r_free_app-profile', 'r_free_chart-resonance', 'r_seeker_app-today', 'r_seeker_app-day', 'r_seeker_app-month', 'r_seeker_app-year', 'r_seeker_app-guidance', 'r_seeker_app-codex', 'r_seeker_app-draw', 'r_seeker_app-manual', 'r_seeker_app-selfreport', 'r_seeker_app-consultant', 'r_seeker_app-reading', 'r_seeker_app-daymaster', 'r_seeker_app-pillars', 'r_seeker_app-compat', 'r_seeker_compat-friends', 'r_seeker_app-profile', 'r_seeker_chart-resonance', 'r_advisor_app-today', 'r_advisor_app-day', 'r_advisor_app-month', 'r_advisor_app-year', 'r_advisor_app-guidance', 'r_advisor_app-codex']
