@@ -23,7 +23,10 @@ export const PAYMENT = {
   // Self-Report — one-time LIVE Payment Link ($6.99). ⚠ The webhook routes
   // products by amount (workers/stripe-webhook PRODUCTS) — price changes in
   // Stripe must ship with a matching worker update.
-  selfReportCheckout: 'https://buy.stripe.com/3cIcMY4Az8wcc21gJC7Re03',
+  // Not sold since 2026-12-05 (pricing.js SELF_REPORT_FOR_SALE): the link is
+  // deactivated in Stripe, so the app holds none. It was
+  // buy.stripe.com/3cIcMY4Az8wcc21gJC7Re03.
+  selfReportCheckout: null,
 };
 
 // A checkout URL carrying the buyer's account (client_reference_id), which is

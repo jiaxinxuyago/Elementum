@@ -14,6 +14,11 @@ export const TIER_PRICES_ANNUAL = { seeker: '$59.99/yr', advisor: '$119.99/yr' }
 
 // One-time Self-Report add-on (Seeker tier).
 export const SELF_REPORT_PRICE = '$6.99';
+// Owner 2026-12-05: Self-Report is no longer sold as its own item (PM_02
+// OWNER-5). While this is false the app offers no way to buy it: the Guidance
+// tile, the screen and the Consultant's hints show only to a reader who
+// already owns it. How it folds into Seeker is not ruled yet.
+export const SELF_REPORT_FOR_SALE = false;
 
 // Founding pass — beta-only one-time offer, capped at 300 and removed at public
 // launch (S5 A, 2026-10-22). Buyers from then get Seeker for life plus Advisor

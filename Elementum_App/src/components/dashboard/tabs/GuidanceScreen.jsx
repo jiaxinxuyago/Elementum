@@ -17,6 +17,7 @@ import HorizonHeader from '../../guidance/HorizonHeader.jsx';
 import InkTile from '../../guidance/InkTile.jsx';
 import { DEPTH_LIVE } from '../../../liveFlags.js';
 import { DRAW_ON } from '../../../designPass.js';
+import { SELF_REPORT_FOR_SALE } from '../../../infra/pricing.js';
 
 const TIER_RANK = { free: 0, seeker: 1, advisor: 2 };
 
@@ -36,13 +37,21 @@ const GRID = [
   { key: 'codex',      route: 'app-codex',      tier: 'free',    tint: '139,163,184', ink: '/art/ink-codex.png',      glyph: '典', glyphColor: 'rgb(106,132,154)', tierLabel: 'Learn',      tierColor: 'rgb(133,125,114)', title: 'BaZi Codex',   subtitle: 'The concepts, in plain words' },
 ];
 
+const COUNT_WORD = { 2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five' };
+
 export default function GuidanceScreen({ onOpen }) {
-  const { tier, chart } = useChart();
+  const { tier, chart, hasSelfReport } = useChart();
   const { openUpgrade, advisorGlow } = useUpgrade();
   const rank = TIER_RANK[tier] ?? 0;
   const locked = (t) => rank < (TIER_RANK[t] ?? 0);
   // Today's elemental current — drives the featured Draw tile's "{element} day".
   const dayEl = chart?.currentFlowDay?.stemElement || 'Metal';
+
+  // Self-Report is not sold (SELF_REPORT_FOR_SALE): its tile shows only to a
+  // reader who already owns it.
+  const grid = GRID.filter((c) => !(DEPTH_LIVE && c.key === 'manual')
+    && !(c.key === 'selfreport' && !SELF_REPORT_FOR_SALE && !hasSelfReport));
+  const count = COUNT_WORD[grid.length + (DRAW_ON ? 1 : 0)] || 'Three';
 
   const open = (card) => (locked(card.tier) ? openUpgrade(card.title) : onOpen?.(card.route));
 
@@ -55,13 +64,13 @@ export default function GuidanceScreen({ onOpen }) {
         sidePad={18}
         eyebrow="Your Guidance"
         title="Paths Forward"
-        subtitle={DRAW_ON ? 'Five ways to walk with your chart, from a daily question to a reading of your whole life.' : 'Three ways to walk with your chart, from one question to a reading of your whole life.'}
+        subtitle={DRAW_ON ? `${count} ways to walk with your chart, from a daily question to a reading of your whole life.` : `${count} ways to walk with your chart, from one question to a reading of your whole life.`}
       />
 
       {/* Five practices — mono divider */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 9, marginTop: 13 }}>
         <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 9, letterSpacing: '2px', textTransform: 'uppercase', color: 'rgb(133,125,114)' }}>
-          {DRAW_ON ? 'Five practices' : 'Three practices'}
+          {`${count} practices`}
         </span>
         <span style={{ flex: 1, height: 1, background: 'rgba(120,100,70,0.16)' }} />
       </div>
@@ -84,7 +93,7 @@ export default function GuidanceScreen({ onOpen }) {
 
       {/* 2×2 feature grid */}
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 11, marginTop: DRAW_ON ? 11 : 14 }}>
-        {GRID.filter((c) => !(DEPTH_LIVE && c.key === 'manual')).map((c) => (
+        {grid.map((c) => (
           <InkTile
             key={c.key}
             variant="grid"

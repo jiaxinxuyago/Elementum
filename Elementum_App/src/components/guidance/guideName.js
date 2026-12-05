@@ -14,6 +14,7 @@
 // (Not the Sage: that is the persona of 正印 in the reading.)
 // ===================================================================
 import { DP2 } from '../../designPass.js';
+import { SELF_REPORT_FOR_SALE } from '../../infra/pricing.js';
 
 export const GUIDE = DP2
   ? { name: 'Your Mentor', ask: 'Ask your Mentor', subject: 'Your Mentor', inline: 'your Mentor', feeds: 'your Mentor', eyebrow: 'Ask',
@@ -21,4 +22,6 @@ export const GUIDE = DP2
       selfReportHint: '', selfReportOff: '' }
   : { name: 'The Consultant', ask: 'AI Consultant', subject: 'The consultant', inline: 'your consultant', feeds: 'your AI Consultant', eyebrow: 'Counsel',
       locked: 'The full consultant opens with Advisor access.', plan: 'AI Consultant — full chat', founding: 'AI Consultant',
-      selfReportHint: " (Add a Self-Report in Guidance and I'll tune to your life context too.)", selfReportOff: '○ Self-Report (not added)' };
+      // Self-Report is not sold (pricing.js): no invitation to add one.
+      selfReportHint: SELF_REPORT_FOR_SALE ? " (Add a Self-Report in Guidance and I'll tune to your life context too.)" : '',
+      selfReportOff: SELF_REPORT_FOR_SALE ? '○ Self-Report (not added)' : '' };

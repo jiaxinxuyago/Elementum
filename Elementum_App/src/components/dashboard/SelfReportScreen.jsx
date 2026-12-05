@@ -11,7 +11,7 @@ import { useEffect, useState } from 'react';
 
 import { useChart } from '../../store/chartContext.jsx';
 import { useAuth } from '../../store/authContext.jsx';
-import { SELF_REPORT_PRICE, PAYMENT } from '../../infra/index.js';
+import { SELF_REPORT_PRICE, SELF_REPORT_FOR_SALE, PAYMENT } from '../../infra/index.js';
 import { composeSelfReport } from '../../content/index.js';
 import { useUpgrade } from './UpgradeModal.jsx';
 import AuthModal, { PURCHASE_INTENT_KEY } from './AuthModal.jsx';
@@ -113,7 +113,9 @@ export default function SelfReportScreen({ onBack }) {
         onBack={onBack}
       />
       <div style={{ height: 14 }} />
-      {!hasSelfReport && payState === 'waiting' ? (
+      {!hasSelfReport && !SELF_REPORT_FOR_SALE ? (
+        <NotOffered onBack={onBack} />
+      ) : !hasSelfReport && payState === 'waiting' ? (
         <PayJourneyCard
           headline="Complete your purchase in the page that just opened. This screen unlocks automatically."
           ctaLabel="I've paid, check now"
@@ -349,6 +351,25 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
           }}>Become a Seeker to unlock</button>
         </div>
       )}
+    </div>
+  );
+}
+
+// Self-Report is not sold (pricing.js SELF_REPORT_FOR_SALE). A reader who does
+// not own it and lands here, from an old link, sees this and nothing to buy.
+function NotOffered({ onBack }) {
+  return (
+    <div style={{
+      background: cardstockBg, border: `1px solid ${paperHair}`, borderRadius: 14, padding: '18px', textAlign: 'center',
+    }}>
+      <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.6, color: inkSoft, margin: '0 0 14px' }}>
+        Self-Report is not offered right now. Your readings are complete without it.
+      </p>
+      <button type="button" onClick={onBack} style={{
+        appearance: 'none', width: '100%', padding: '13px', borderRadius: 12, border: `1px solid ${paperHair}`,
+        background: 'transparent', color: bronzeDark, cursor: 'pointer',
+        fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14, fontWeight: 500, letterSpacing: 0.4,
+      }}>Back to Guidance</button>
     </div>
   );
 }
