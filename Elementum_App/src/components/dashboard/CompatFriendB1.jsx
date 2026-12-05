@@ -41,7 +41,7 @@ import {
 } from '../../store/chartContext.jsx';
 import { calculateBaziChart, computeCompatibility, compatMetrics } from '../../engine/index.js';
 import { STEM_CARD_DATA } from '../../content/index.js';
-import { ScrollPicker } from '../onboarding/OnboardingShell.jsx';
+import { ScrollPicker, daysInMonth } from '../onboarding/OnboardingShell.jsx';
 import StemSeal from '../shared/StemSeal.jsx';
 import PageBg from '../shared/PageBg.jsx';
 import { Icon } from '../shared/icons';
@@ -147,12 +147,14 @@ export default function CompatFriendFlowB1({ onExit, onDone }) {
 
   // the wheels' own places, held here so a step back finds them where they were left
   const years = useMemo(() => { const a = []; const now = new Date().getFullYear(); for (let y = now; y >= 1900; y--) a.push(y); return a; }, []);
-  const days = useMemo(() => Array.from({ length: 31 }, (_, i) => i + 1), []);
   const hours = useMemo(() => Array.from({ length: 24 }, (_, i) => i), []);
   const [nameDraft, setNameDraft] = useState('');
   const [yIdx, setYIdx] = useState(() => Math.max(0, years.indexOf(1991)));
   const [mIdx, setMIdx] = useState(0);
   const [dIdx, setDIdx] = useState(0);
+  // the day wheel holds the real length of the chosen month (CR-1 p), and a day past it moves to the last day
+  const days = useMemo(() => Array.from({ length: daysInMonth(years[yIdx], mIdx + 1) }, (_, i) => i + 1), [years, yIdx, mIdx]);
+  const dayIdx = Math.min(dIdx, days.length - 1);
   const [hIdx, setHIdx] = useState(9);
   const [win, setWin] = useState('morning');
   const [gender, setGender] = useState('prefer-not');
@@ -204,12 +206,12 @@ export default function CompatFriendFlowB1({ onExit, onDone }) {
       help = 'Their sign takes its seat as soon as the date is in.';
       input = (
         <div className="cfb-wheels three" role="group" aria-label="Day, month and year of birth">
-          <div><span className="cfb-col">Day</span><ScrollPicker values={days} selectedIndex={dIdx} onChange={setDIdx} formatter={two} visibleRows={rows} /></div>
+          <div><span className="cfb-col">Day</span><ScrollPicker values={days} selectedIndex={dayIdx} onChange={setDIdx} formatter={two} visibleRows={rows} /></div>
           <div><span className="cfb-col">Month</span><ScrollPicker values={MONTHS.map((_, i) => i)} selectedIndex={mIdx} onChange={setMIdx} formatter={(i) => MONTHS[i]} visibleRows={rows} /></div>
           <div><span className="cfb-col">Year</span><ScrollPicker values={years} selectedIndex={yIdx} onChange={setYIdx} visibleRows={rows} /></div>
         </div>
       );
-      go = () => { update({ year: years[yIdx], month: mIdx + 1, day: days[dIdx] }); setPhase('hour'); };
+      go = () => { update({ year: years[yIdx], month: mIdx + 1, day: days[dayIdx] }); setPhase('hour'); };
       back = () => setPhase('name');
       break;
     case 'hour':

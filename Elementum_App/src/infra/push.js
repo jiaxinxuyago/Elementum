@@ -28,11 +28,19 @@ function vapidKeyBytes() {
 }
 
 // The user picks a LOCAL send time (onboarding step 7 / Profile); the cron
-// matches on UTC hours, so convert using the device's current offset.
+// matches on UTC hours, so convert using the device's current offset. In a
+// zone off the whole hour (India, Nepal) the hour is taken down, so the
+// reminder comes up to 45 minutes early and never late (CR-1 m, C-L2).
 export function localHourToUtc(localHour) {
-  const offsetHours = Math.round(new Date().getTimezoneOffset() / 60);
-  return ((localHour + offsetHours) % 24 + 24) % 24;
+  const utcMinutes = localHour * 60 + new Date().getTimezoneOffset();
+  return ((Math.floor(utcMinutes / 60) % 24) + 24) % 24;
 }
+
+// The chosen local hour, kept on the device so a summer time change can move
+// the UTC hour with it (resyncPushHour). Times only, no birth data.
+const PUSH_PREF_KEY = 'elementum_push_pref_v1';
+const readPref = () => { try { return JSON.parse(localStorage.getItem(PUSH_PREF_KEY) || 'null'); } catch { return null; } };
+const writePref = (p) => { try { if (p) localStorage.setItem(PUSH_PREF_KEY, JSON.stringify(p)); else localStorage.removeItem(PUSH_PREF_KEY); } catch { /* storage off */ } };
 
 // serviceWorker.ready never resolves where no SW registers (e.g. vite dev
 // mode) — race it against a timeout so callers always settle.
@@ -67,7 +75,7 @@ export async function enablePush(localHour = 8, userId = null) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ subscription: sub.toJSON(), utcHour: localHourToUtc(localHour), userId }),
     });
-    if (res.ok) track('push_opt_in');
+    if (res.ok) { track('push_opt_in'); writePref({ localHour, utcHour: localHourToUtc(localHour), userId }); }
     return res.ok ? 'enabled' : 'error';
   } catch (err) {
     console.warn('[push] enable failed:', err);
@@ -91,7 +99,30 @@ export async function sendPreview() {
   } catch { return false; }
 }
 
+// On app open: when the device's clock has moved (summer time, travel) since
+// the reminder was set, send the same subscription with the new UTC hour, so
+// the reminder stays at the hour the reader chose. A reminder set before
+// 2026-12-05 has no stored hour and is left as it is.
+export async function resyncPushHour() {
+  const pref = readPref();
+  if (!pref || !Number.isInteger(pref.localHour)) return false;
+  const utcHour = localHourToUtc(pref.localHour);
+  if (utcHour === pref.utcHour) return false;
+  const sub = await getPushSubscription();
+  if (!sub) { writePref(null); return false; }
+  try {
+    const res = await fetch(`${WORKER}/subscribe`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ subscription: sub.toJSON(), utcHour, userId: pref.userId || null }),
+    });
+    if (res.ok) writePref({ ...pref, utcHour });
+    return res.ok;
+  } catch { return false; }
+}
+
 export async function disablePush() {
+  writePref(null);
   const sub = await getPushSubscription();
   if (!sub) return true;
   const endpoint = sub.endpoint;

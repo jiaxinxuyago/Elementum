@@ -34,6 +34,10 @@
     "SUPABASE_URL": "https://nbactbfxqslzehzbgetp.supabase.co",
     "VAPID_PUBLIC": "BLuEarHJvtRInQUcLSWdzjK2PxXwKWxNBuNd7kBEwVju0Or-ORY80QpQ_KpQZiAraVG9wUua23BQG1uan67AJ9Y",
     "VAPID_SUBJECT": "mailto:jiaxinxuyago@gmail.com",
-    "REPORT_TO": "lanterndigitalhodl@gmail.com"
+    "REPORT_TO": "lanterndigitalhodl@gmail.com",
+    // Your Almanac pushes (index.js almanacOn). Kept here so a deploy does not
+    // clear a value set in the dashboard (CR-1 m, S-13). "1" turns them on,
+    // after migration 0004.
+    "ALMANAC_PUSH": "0"
   }
 }

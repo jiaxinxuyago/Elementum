@@ -222,7 +222,7 @@ function ScreenFallback() {
 import { SILK, INK_LIGHT } from './styles/tokens.jsx';
 import { SCREEN_BG, PLATE_BG } from './styles/backgrounds.js';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
-import { track, trackAppOpen } from './infra/index.js';
+import { track, trackAppOpen, resyncPushHour } from './infra/index.js';
 
 // Dev-only. DevBar + phone-frame sit side-by-side on desktop; on mobile
 // viewports the DevBar hides so the phone frame fills the screen.
@@ -461,6 +461,8 @@ function ReturningUserGate({ screen, onEnter }) {
 // covers every way in: the hash, setScreen, the tab bar.
 // Every app route draws from the chart. Without one the tabs rendered a page of empty rows, and the day
 // page a line meant for developers (QA 2026-12-04), so the whole app sends a chartless visitor to Welcome.
+// The screen each screen was last opened from (CR-1 m). One App per page, so module state is enough.
+const NAV = { last: null, cameFrom: {} };
 const needsChart = (screen) => screen === 'reveal' || screen === 'compat-friends' || screen === 'chart-resonance' || screen.startsWith('app-');
 function ChartRouteGuard({ screen, onMissing }) {
   const { chart } = useChart();
@@ -524,6 +526,8 @@ export default function App() {
 
   // Analytics: where this visit came from, then the screen it opened on.
   useEffect(() => { trackAppOpen(); track('screen_view', { screen: readHash() }); }, []);
+  // The reminder keeps the reader's chosen hour across a summer time change (CR-1 m, C-L2).
+  useEffect(() => { resyncPushHour(); }, []);
 
   // Dev-only helper: window.__goto('step3') to jump to any screen for testing.
   // Gated to dev builds (IS_DEV) so the navigation/test hook never ships to users.
@@ -576,6 +580,15 @@ export default function App() {
 
   // Back handler: previous in the linear sequence, respecting conditionals
   // (so that a user on step5 who came through step4a returns to step4a).
+  // CR-1 m (C-L1): the Codex and chart resonance go back to the screen they were opened from, not to one fixed
+  // screen. A deep link or a reload has no earlier screen, so it falls back to the old target.
+  useEffect(() => {
+    if (NAV.last !== screen) { if (NAV.last) NAV.cameFrom[screen] = NAV.last; NAV.last = screen; }
+  }, [screen]);
+  const backFrom = (name, fallback) => () => {
+    const from = NAV.cameFrom[name];
+    setScreen(from && from !== name && (from.startsWith('app-') || from === 'compat-friends') ? from : fallback);
+  };
   const hourScreenRef = useRef('step4');
   const leaveHour = (from) => { hourScreenRef.current = from; setScreen('step5'); };
   const back = () => {
@@ -727,7 +740,7 @@ export default function App() {
     case 'app-codex':
       rendered = (
         <DashboardShell active="guidance" onTabChange={routeTab} veil>
-          <CodexScreen onBack={goto('app-guidance')} />
+          <CodexScreen onBack={backFrom('app-codex', 'app-guidance')} />
         </DashboardShell>
       );
       break;
@@ -802,7 +815,7 @@ export default function App() {
 
     case 'chart-resonance':
       // After recovering the hour, land on the D13 Pillar Chart (not the old raw chart).
-      rendered = <ChartResonanceScreen onBack={goto('app-profile')} onDone={goto('app-pillars')} />;
+      rendered = <ChartResonanceScreen onBack={backFrom('chart-resonance', 'app-profile')} onDone={goto('app-pillars')} />;
       break;
     default:
       rendered = <WelcomeScreen onContinue={goto('step1')} onEnterApp={enterReturning} />;
