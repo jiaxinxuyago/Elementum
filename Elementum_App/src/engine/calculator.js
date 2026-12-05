@@ -24,7 +24,7 @@ export { setLegacyTermTable };
 // v6 (2026-12-02, ENG1 A): the current flow's year turns at 立春, its month on the 节's local day and
 // its day at the reader's midnight, as Your Almanac reads them. The birth chart is unchanged. Where the
 // older version shows (elementum.life until ENG1_LIVE), setLegacyCurrentFlow keeps the output as it was.
-export const ENGINE_VERSION = 6;
+export const ENGINE_VERSION = 7; // 7: ENG6, ENG7 and ENG8 live on both links (owner 2026-12-05)
 
 // ---------- Heavenly Stems / Earthly Branches / element maps ----------
 export const HS = ["甲","乙","丙","丁","戊","己","庚","辛","壬","癸"];

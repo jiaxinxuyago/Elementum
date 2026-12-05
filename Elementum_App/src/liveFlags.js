@@ -110,7 +110,9 @@ export const ENG5_LIVE = false;
 // (tools/qa-birth-instant-impact.mjs). Off here means the dev link's new version only (ENG6 in designPass.js).
 // Flip to true only on the owner's word, raise ENGINE_VERSION in the same commit so stored charts are computed
 // again, then delete the older reading (setLegacyBirthInstant in engine/calculator.js).
-export const ENG6_LIVE = false;
+// Owner 2026-12-05: "make sure these code changes are being pushed to both links and on both versions". On for
+// elementum.life, the dev link's new version and the dev bar's before view.
+export const ENG6_LIVE = true;
 
 // ENG7_LIVE — an approximate birth window ("morning") is read as three pillars, the same as "I have no idea"
 // (owner ENG7 A, 2026-12-04). Before, the window's midpoint was scored as a full hour pillar, and every midpoint
@@ -118,7 +120,9 @@ export const ENG6_LIVE = false;
 // while Your reading already showed the hour as unset. This changes the chart of a reader who gave a window, so
 // it is released as ENG6 is: off here means the dev link's new version only (ENG7 in designPass.js). Flip to true
 // only on the owner's word.
-export const ENG7_LIVE = false;
+// Owner 2026-12-05: "make sure these code changes are being pushed to both links and on both versions". On for
+// elementum.life, the dev link's new version and the dev bar's before view.
+export const ENG7_LIVE = true;
 
 // DOM7_LIVE — the five Blueprint and Domains composer fixes (owner DOM-7 A, 2026-12-01: "Fix all five, each with a test
 // chart, on the dev site first"): two seats in one gate read the lead seat's beat; a pairing the state already names as a
@@ -136,4 +140,6 @@ export const DOM7_LIVE = false;
 // (tools/qa-term-table-impact.mjs lists them). Off here means the dev link's new version only (ENG8 in
 // designPass.js). Flip to true only on the owner's word, raise ENGINE_VERSION in the same commit, then delete the
 // older table (src/engine/almanac/solarTermsOlder.js and setLegacyTermTable).
-export const ENG8_LIVE = false;
+// Owner 2026-12-05: "make sure these code changes are being pushed to both links and on both versions". On for
+// elementum.life, the dev link's new version and the dev bar's before view.
+export const ENG8_LIVE = true;

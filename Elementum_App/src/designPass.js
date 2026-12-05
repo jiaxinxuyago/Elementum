@@ -37,12 +37,13 @@ export const ENG1 = (ENG1_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
 // ENG5 the chart's current chapter turns at the birthday (owner ENG5 A, 2026-12-03). Released as ENG1 is.
 export const ENG5 = (ENG5_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
 // ENG6 the birth instant: one solar time for all four pillars, the clock read in the birthplace's zone, the day
-// counted in calendar days (owner ENG3 A, ENG4 A, ENG6 A). Released as ENG1 is.
-export const ENG6 = (ENG6_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
-// ENG7 a birth window is read as three pillars (owner ENG7 A, 2026-12-04). Released as ENG1 is.
-export const ENG7 = (ENG7_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
-// ENG8 the 节 table from a fuller solar theory (owner ENG8 A, 2026-12-05). Released as ENG1 is.
-export const ENG8 = (ENG8_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
+// counted in calendar days (owner ENG3 A, ENG4 A, ENG6 A). Once its _LIVE switch is on it shows in both versions
+// (owner 2026-12-05: "on both links and on both versions"), so the before view keeps matching elementum.life.
+export const ENG6 = ENG6_LIVE || (IS_DEV_TOOLS && !DESIGN_BEFORE);
+// ENG7 a birth window is read as three pillars (owner ENG7 A, 2026-12-04). On in both versions, as ENG6.
+export const ENG7 = ENG7_LIVE || (IS_DEV_TOOLS && !DESIGN_BEFORE);
+// ENG8 the 节 table from a fuller solar theory (owner ENG8 A, 2026-12-05). On in both versions, as ENG6.
+export const ENG8 = ENG8_LIVE || (IS_DEV_TOOLS && !DESIGN_BEFORE);
 if (typeof document !== 'undefined') {
   const c = document.documentElement.classList;
   c.toggle('dp1', DP1); c.toggle('dp2', DP2); c.toggle('dp-before', DESIGN_BEFORE);
