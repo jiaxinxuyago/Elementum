@@ -1,0 +1,43 @@
+{
+ "F9_seeker": {
+  "calibration": "A one-time calibration that tunes your readings to how your energy actually shows up in your life.",
+  "foot": "Puts your readings in the context of your life.",
+  "mentor_named": false,
+  "page_errors": 0
+ },
+ "F9_free": {
+  "calibration": "A one-time calibration that tunes your readings to how your energy actually shows up in your life.",
+  "foot": "Puts your readings in the context of your life.",
+  "mentor_named": false,
+  "page_errors": 0
+ },
+ "F6_written": {
+  "main": [
+   "al yc"
+  ],
+  "unwritten": false,
+  "being_written": null,
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Wood Snake THIS YEAR Fire Horse THE YEAR AFTER Fire Goat THE YEAR’S ENERGY The Fire Horse year Fire is your Order Leadership Resp",
+  "page_errors": []
+ },
+ "F6_no_reading_seeker": {
+  "tab": true,
+  "main": [
+   "al yc"
+  ],
+  "unwritten": true,
+  "being_written": "The reading for the Fire Horse year is being written.",
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Fire Horse THIS YEAR Fire Goat THE YEAR AFTER Earth Monkey FROM 1 JULY 3 FEB 2026 TO 3 FEB 2027 The Fire Horse year Fire is your ",
+  "page_errors": []
+ },
+ "F6_no_reading_advisor": {
+  "tab": true,
+  "main": [
+   "al yc"
+  ],
+  "unwritten": true,
+  "being_written": "The reading for the Fire Horse year is being written.",
+  "text": "ALMANAC · YEAR THE YEAR BEFORE Fire Horse THIS YEAR Fire Goat THE YEAR AFTER Earth Monkey FROM 1 JULY 3 FEB 2026 TO 3 FEB 2027 The Fire Horse year Fire is your ",
+  "page_errors": []
+ }
+}

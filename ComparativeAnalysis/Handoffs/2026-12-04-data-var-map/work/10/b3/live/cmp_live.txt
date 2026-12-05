@@ -1,0 +1,31 @@
+advisor_app-codex identical  780x1688  sha256 750fd070861bc03e
+advisor_app-compat identical  780x1688  sha256 a92cc8a30db29bc7
+advisor_app-day identical  780x1688  sha256 d04cead8b1f3b938
+advisor_app-guidance identical  780x1688  sha256 71363fbf665bad0a
+advisor_app-month identical  780x1688  sha256 792549e69d132c55
+advisor_app-pillars identical  780x1688  sha256 9a8e76200bc28246
+advisor_app-reading identical  780x1688  sha256 d31412d72a704f6d
+advisor_app-selfreport-foot identical  780x1688  sha256 3388c563c9f9ea65
+advisor_app-selfreport identical  780x1688  sha256 3388c563c9f9ea65
+advisor_app-year identical  780x1688  sha256 7507d0cbdc0a4a9e
+free_app-codex DIFFERENT  3847 pixels, box (38, 264, 436, 1688)
+free_app-compat DIFFERENT  6276 pixels, box (41, 444, 520, 1291)
+free_app-day DIFFERENT  7063 pixels, box (63, 220, 716, 1325)
+free_app-guidance DIFFERENT  5634 pixels, box (46, 302, 634, 1293)
+free_app-month DIFFERENT  6930 pixels, box (63, 220, 687, 1175)
+free_app-pillars DIFFERENT  3706 pixels, box (67, 116, 701, 1688)
+free_app-reading DIFFERENT  7848 pixels, box (15, 118, 743, 1688)
+free_app-selfreport-foot DIFFERENT  1674 pixels, box (40, 264, 545, 1245)
+free_app-selfreport DIFFERENT  1674 pixels, box (40, 264, 545, 1245)
+free_app-year DIFFERENT  3076 pixels, box (218, 220, 693, 317)
+seeker_app-codex identical  780x1688  sha256 750fd070861bc03e
+seeker_app-compat identical  780x1688  sha256 a92cc8a30db29bc7
+seeker_app-day identical  780x1688  sha256 d04cead8b1f3b938
+seeker_app-guidance identical  780x1688  sha256 71363fbf665bad0a
+seeker_app-month identical  780x1688  sha256 792549e69d132c55
+seeker_app-pillars identical  780x1688  sha256 9a8e76200bc28246
+seeker_app-reading identical  780x1688  sha256 704ee760b1b56db4
+seeker_app-selfreport-foot identical  780x1688  sha256 3388c563c9f9ea65
+seeker_app-selfreport identical  780x1688  sha256 3388c563c9f9ea65
+seeker_app-year identical  780x1688  sha256 9dec332ec143e9fc
+30 screens compared, 10 differences

@@ -7,11 +7,13 @@ Ports: dev 5219, previews 5220 and 5221. Notes and proofs: this folder. Builds: 
 ## State
 
 - [x] read CHECK.md (should fix 1 and 2, note 2, note 6), App.jsx routing, JourneyStage Codex doors, SelfReportScreen, AlmanacYearB2, 7e59561
-- [ ] F1 code
-- [ ] F9 code (merge with 7e59561 tested)
-- [ ] F6 code
-- [ ] map source script b3, tool sequence
-- [ ] before captures (dev server on 308fa6d tree, live build before)
-- [ ] after captures, live pixel compare, door walk
-- [ ] gates
-- [ ] SUMMARY.md, servers stopped, wtH0 removed
+- [x] F1 code
+- [x] F9 code (merge with 7e59561 tested)
+- [x] F6 code
+- [x] map source script b3, tool sequence
+- [x] before captures (dev server on 308fa6d tree, live build before)
+- [x] after captures, live pixel compare, door walk
+- [x] gates
+- [x] SUMMARY.md, servers stopped, wtH0 removed
+
+DONE 2026-12-05. Map source: batch 3 folded into work/10/update_source.py (worktree argument required), not a separate script. Nothing committed.
