@@ -1,0 +1,66 @@
+member	CONDITION.reading	Balanced	CONDITION/balanced.json	candidates.reading.scenes[2][0]	holds 2 words; file key 中和
+member	POSITION.domain_climb	jiecai_year_branch_Wealth	POSITION/jiecai_year_branch.json	candidates.domain_climb.Wealth.recognition	holds 56 words; file key 劫财在年支
+member	ELEMENT_GOD.fn_reading	water_正财_grow	ELEMENT_GOD/水_正财.json	candidates.fn_reading.catalyst.ledger[0].angles.cost_others	holds 37 words; file key 水_正财
+member	ELEMENT_GOD.fn_reading	wood_偏财_grow	ELEMENT_GOD/木_偏财.json	candidates.fn_reading.catalyst.ledger[0].angles.cost_self	holds 37 words; file key 木_偏财
+member	STEM.gifts	甲	STEM/jia.json	candidates.gifts[1].desc	holds 26 words; file key 甲
+member	ELEMENT_GOD.fn_reading	earth_七杀_grow	ELEMENT_GOD/土_七杀.json	candidates.fn_reading.catalyst.ledger[2].angles.cost_self	holds 41 words; file key 土_七杀
+member	STEM.gifts	丙	STEM/bing.json	candidates.gifts[6].phrase	holds 3 words; file key 丙
+member	STEM.shadows	己	STEM/ji.json	candidates.shadows[4].phrase	holds 3 words; file key 己
+member	GOD.persona_name	偏印	GOD/pianyin.json	candidates.persona_name	holds 2 words; file key 偏印
+member	STEM.gifts	己	STEM/ji.json	candidates.gifts[2].desc	holds 26 words; file key 己
+member	GOD.decade_lines	正印.Health.helping	GOD/zhengyin.json	candidates.decade_lines.Health.helping.lived	holds 26 words; file key 正印
+member	ELEMENT_GOD.fn_reading	earth_正财_grow	ELEMENT_GOD/土_正财.json	candidates.fn_reading.catalyst.ledger[0].angles.cost_self	holds 41 words; file key 土_正财
+member	ELEMENT_GOD.fn_reading	earth_正印_grow	ELEMENT_GOD/土_正印.json	candidates.fn_reading.catalyst.ledger[0].angles.cost_others	holds 40 words; file key 土_正印
+member	POSITION.domains	jiecai_year_branch	POSITION/jiecai_year_branch.json	candidates.domains[1]	holds 1 words; file key 劫财在年支
+member	STEM.ladder	壬	STEM/ren.json	candidates.ladder.as_line	holds 10 words; file key 壬
+member	STEM.ladder	甲	STEM/jia.json	candidates.ladder.self_nature	holds 8 words; file key 甲
+member	POSITION.domains	zhengyin_hour_branch	POSITION/zhengyin_hour_branch.json	candidates.domains[0]	holds 1 words; file key 正印在时支
+member	ELEMENT_GOD.fn_reading	fire_七杀_release	ELEMENT_GOD/火_七杀.json	candidates.fn_reading.friction.define	holds 25 words; file key 火_七杀
+member	POSITION.domains	zhengcai_month_branch	POSITION/zhengcai_month_branch.json	candidates.domains[1]	holds 1 words; file key 正财在月支
+member	ELEMENT_PAIR.function	金_木	ELEMENT_PAIR/金_木.json	candidates.function.advise_catalyst	holds 41 words; file key 金_木
+templ	tpl_domains · domain_unruled_headline	Social	TEMPLATED/tpl_domains.json	candidates.domain_unruled_headline.Social	holds 6 words; file key tpl_domains
+templ	tpl_almanac · ENERGY · day	body.core_even	TEMPLATED/tpl_almanac.json	candidates.units["ENERGY body · day.core_even.b"]	holds 26 words; file key tpl_almanac
+templ	tpl_chapters · ENERGY · year	expression.grow	TEMPLATED/tpl_chapters.json	candidates.units["ENERGY expression · year.grow.early"]	holds 29 words; file key tpl_chapters
+templ	tpl_almanac · GOD · favours	伤官.Mind.heavy	TEMPLATED/tpl_almanac.json	candidates.units["GOD shangguan · favours.day.Mind.heavy"]	holds 5 words; file key tpl_almanac
+templ	tpl_depth · SEASON · reading	甲_酉	TEMPLATED/tpl_depth.json	candidates.units["SEASON jia.you · reading"]	holds 57 words; file key tpl_depth
+templ	tpl_depth · STRUCTURE · status	null	TEMPLATED/tpl_depth.json	candidates.units["STRUCTURE pianyin_ge · status.strained.exc	holds 28 words; file key tpl_depth
+templ	tpl_year · hex	29	TEMPLATED/tpl_year.json	candidates.units["hex.29"]	holds 73 words; file key tpl_year
+templ	tpl_depth · STRUCTURE · reading	null	TEMPLATED/tpl_depth.json	candidates.units["STRUCTURE shishen_ge · reading"]	holds 43 words; file key tpl_depth
+templ	tpl_depth · STRUCTURE · status	null	TEMPLATED/tpl_depth.json	candidates.units["STRUCTURE qisha_ge · status.formed.none.ou	holds 26 words; file key tpl_depth
+templ	tpl_year · lived.title.turn	one	TEMPLATED/tpl_year.json	candidates.units["lived.title.turn"]	holds 6 words; file key tpl_year
+templ	tpl_chapters · ENERGY · favours	order_Wealth_grow	TEMPLATED/tpl_chapters.json	candidates.units["ENERGY order · favours.decade.Wealth.grow"	holds 10 words; file key tpl_chapters
+templ	tpl_chapters · ENERGY · chapter_domain	expression_Family_release	TEMPLATED/tpl_chapters.json	candidates.units["ENERGY expression · chapter_domain.Family.	holds 22 words; file key tpl_chapters
+templ	tpl_depth · SEASON · reading	乙_亥	TEMPLATED/tpl_depth.json	candidates.units["SEASON yi.hai · reading"]	holds 56 words; file key tpl_depth
+templ	tpl_depth · SEASON · reading	乙_丑	TEMPLATED/tpl_depth.json	candidates.units["SEASON yi.chou · reading"]	holds 56 words; file key tpl_depth
+templ	tpl_chapters · ENERGY · chapter	mind_day_release	TEMPLATED/tpl_chapters.json	candidates.units["ENERGY mind · chapter.day.release.coming.e	holds 48 words; file key tpl_chapters
+templ	tpl_depth · TEMPLATED · rescue	order	TEMPLATED/tpl_depth.json	candidates.units["TEMPLATED tpl_depth · rescue.officer.lived	holds 22 words; file key tpl_depth
+templ	tpl_domains · domain_gaps	Health_day	TEMPLATED/tpl_domains.json	candidates.domain_gaps.Health.day	holds 19 words; file key tpl_domains
+templ	tpl_depth · TEMPLATED · bond	harm_month_day	TEMPLATED/tpl_depth.json	candidates.units["TEMPLATED tpl_depth · bond.harm.month_day"	holds 24 words; file key tpl_depth
+templ	tpl_chapters · TEMPLATED · land	frame_day	TEMPLATED/tpl_chapters.json	candidates.units["TEMPLATED tpl_almanac · land.year.frame.da	holds 16 words; file key tpl_chapters
+templ	tpl_chapters · ENERGY · decade	body_release	TEMPLATED/tpl_chapters.json	candidates.units["ENERGY body · decade.release.late.now"]	holds 57 words; file key tpl_chapters
+code	POSITION.term_zh	shangguan_year_stem	src/content/positions.js	positionZh (line 49), called at components/reading/positions	file exists; key names found: positionZh,line,called; entry "shangguan_year_stem" in file: true
+code	code.heluo.GRID	38	src/engine/almanac/heluo.js	GRID	file exists; key names found: GRID; entry "38" in file: true
+code	code.depthResolve.bond_label	bind	src/components/reading/depthResolve.js	resolveBlueprint · bonds[].label, BOND_LABEL	file exists; key names found: resolveBlueprint,bonds,label; entry "bind" in file: true
+code	POSITION.term_zh	zhengyin_year_branch	src/content/positions.js	positionZh (line 49), called at components/reading/positions	file exists; key names found: positionZh,line,called; entry "zhengyin_year_branch" in file: true
+code	code.heluo.GRID	16	src/engine/almanac/heluo.js	GRID	file exists; key names found: GRID; entry "16" in file: true
+code	POSITION.term_zh	jiecai_day_branch	src/content/positions.js	positionZh (line 49), called at components/reading/positions	file exists; key names found: positionZh,line,called; entry "jiecai_day_branch" in file: true
+code	code.depthResolve.seat_meta	one	src/components/reading/depthResolve.js	resolveDomainView · blocks[].meta	file exists; key names found: resolveDomainView,blocks,meta; entry "one" in file: true
+code	POSITION.term_zh	zhengguan_hour_stem	src/content/positions.js	positionZh (line 49), called at components/reading/positions	file exists; key names found: positionZh,line,called; entry "zhengguan_hour_stem" in file: true
+code	code.dayMetrics.STAGE_EN	胎	src/engine/dayMetrics.js	STAGE_EN	file exists; key names found: STAGE_EN; entry "胎" in file: true
+code	code.CodexScreen.ENTRIES	Void & Empty Branch	src/components/dashboard/CodexScreen.jsx	ENTRIES	file exists; key names found: ENTRIES; entry "Void & Empty Branch" in file: true
+engine	derived.season_cell	甲_寅	src/engine/depth/season.js	seasonOf · monthName	file exists; key names found: seasonOf,monthName; entry "甲_寅" in file: false
+engine	metric.year_hexagram.reader	10	src/engine/almanac/heluo.js	yearHexagram	file exists; key names found: yearHexagram; entry "10" in file: true
+engine	metric.year_hexagram.reader	37	src/engine/almanac/heluo.js	yearHexagram	file exists; key names found: yearHexagram; entry "37" in file: true
+engine	metric.year_hexagram.reader	18	src/engine/almanac/heluo.js	yearHexagram	file exists; key names found: yearHexagram; entry "18" in file: true
+engine	code.almanac.RARITY	quiet	src/engine/almanac/index.js	RARITY and RARITY_EXACT	file exists; key names found: RARITY,RARITY_EXACT; entry "quiet" in file: true
+engine	metric.year_hexagram.reader	59	src/engine/almanac/heluo.js	yearHexagram	file exists; key names found: yearHexagram; entry "59" in file: true
+icon	icon.cm	leads	src/icons/readingIcons.js	cm-chemistry, cm-comfort, cm-gives, cm-growth, cm-lasting, c	file exists; key names found: chemistry,comfort,gives; entry "leads" in file: true
+icon	icon.el	fire	src/components/journey/journeyDefs.js	el-earth, el-fire, el-metal, el-water, el-wood	file exists; key names found: earth,fire,metal; entry "fire" in file: true
+icon	icon.ar	grow	src/icons/readingIcons.js	ar-down, ar-up	file exists; key names found: down; entry "grow" in file: true
+icon	icon.fn	body	src/icons/readingIcons.js	fn-action, fn-body, fn-expression, fn-mind, fn-order	file exists; key names found: action,body,expression; entry "body" in file: true
+picture	image.scroll_strip	yi_metal	public/concept-arts/pairs/strip_{py}_{el}.png	stripArt(stem, el) · journey/inkArt.jsx	NO SUCH FILE (a pattern, not a file)
+picture	image.dm_painting	壬	public/concept-arts/stems/dm/{py}-d{1,2,3}.png	dmArt(stem, n) · journey/inkArt.jsx	NO SUCH FILE (a pattern, not a file)
+picture	image.stem_seal	乙	public/concept-arts/stems/{py}.png	stemSealSrc(stem) · shared/StemSeal.jsx	NO SUCH FILE (a pattern, not a file)
+picture	image.dm_painting	丙	public/concept-arts/stems/dm/{py}-d{1,2,3}.png	dmArt(stem, n) · journey/inkArt.jsx	NO SUCH FILE (a pattern, not a file)
+picture	image.dm_painting	甲	public/concept-arts/stems/dm/{py}-d{1,2,3}.png	dmArt(stem, n) · journey/inkArt.jsx	NO SUCH FILE (a pattern, not a file)
+picture	image.compat	earth_water	public/concept-arts/sections/compat_{a}_{b}.png	compatArt(a, b) · journey/inkArt.jsx	NO SUCH FILE (a pattern, not a file)
