@@ -2,7 +2,7 @@
 
 Date 2026-12-04. Builder's report for the design director. Nothing is committed or pushed.
 
-Second round, same day: the director's rulings on the first report are built (F7 reads by the clock, F6's line names the year). Every number and proof below is from the tree after those two changes.
+Second round, same day: the director's rulings on the first report are built (F7 reads by the clock, F6's line names the year). Third round, 5 December: the ruling on the figures of the hour title is built (lining figures, behind `DP2`). Every number and proof below is from the final tree.
 
 - Code: the worktree `/tmp/claude-0/-home-user-elementum/38f07762-0e2b-5fe4-ac80-7bcb73c29e1a/scratchpad/wtH`, uncommitted. A copy of the code diff: `work/10/code.diff`.
 - Map source: `work/10/update_source.py`, run in the worktree. Safe to run twice (the second run prints "0 changes").
@@ -10,12 +10,12 @@ Second round, same day: the director's rulings on the first report are built (F7
 
 ## Not done, or weak
 
-1. F7, new: the clock title draws "11" as "ıı". The title face (Cormorant Garamond) has old-style figures, so "11am–1pm" reads "ııam–ıpm". The look was not to change, so it is as built. One style property fixes it (QUESTIONS Q6, sample `shots/F7_figures_three.png`). 16 of the 64 answer sets land on that hour.
+1. Third round: the journey, route and schema sweeps were not run again after the one style property of the third round. `npm run check` was, with the live compare of the hour finder and the walk of all 64 answer sets. The sweeps last ran in the second round, all passing.
 2. F9: the privacy notice and the worker's charter are left as they are, by ruling (Q2 B, Q3 A at the release).
 3. F8: with the two items gone the Seeker card lists two things ("Full Energy Map readings", "Advanced BaZi Codex") and the welcome-back screen two. True, and thin. Nothing was added.
 4. F8: the welcome-back screen has no caller in a build without dev tools (`window.__welcomeSeeker` is a dev hook), so there is no live screen to compare. Its live words are unchanged in code (`UpgradeModal.jsx:613`, the `DP2` branch).
 5. F6: the older layout `AlmanacYearB1` stays in `AlmanacViews.jsx` with no caller (kept, by ruling). F14: `ChaptersViews.jsx:170` and `DepthViews.jsx:613, 614` are not changed, because they draw only where the pass is off (kept, by ruling).
-6. Captures must be taken one build at a time. In the second round I first took both builds at once, and the load changed pixels with no change of words: one Mentor screen of the build before, and the letter shapes of every Advisor screen of the build after. Taken one at a time, as in the first round, everything is identical. Both notes are in the compare files.
+6. Captures must be taken one build at a time, and both on the same day. In the second round I first took both builds at once, and the load changed pixels with no change of words: one Mentor screen of the build before, and the letter shapes of every Advisor screen of the build after. Taken one at a time, as in the first round, everything is identical. In the third round the day turned over between the two captures and the Mentor context, which holds today's date, differed by the date alone. Taken again on the same day it is byte identical. The notes are in the compare files.
 7. The schema sweep's short form: 0 failed in the second round (one run). In the first round one of three runs had one failed stop on the Codex route, a screen this batch does not touch.
 8. Servers were stopped by the tool's 30 minute limit once in the first round and started again. No result was taken from a stopped server.
 9. Seen and not touched: "Seek" still stands beside a Grow pill on the share card (`JourneyStage.jsx:1895`) and in the remedy of the older Day Master page (`ReadingDayMasterCard.jsx:56`). Neither is in F14.
@@ -56,11 +56,11 @@ Before: the year switch dropped the reader into the older layout, on this year a
 
 As ruled (Q1 A): the clock window is the title for all twelve hours, the small line under it is dropped, and the big branch character stays.
 
-- `components/dashboard/ChartResonanceScreen.jsx:19` (import of `DP2`), `:148` (title), `:150` (the small line, drawn only where the pass is off), `:161` (runner chips). The file has the same 188 lines as before.
+- `components/dashboard/ChartResonanceScreen.jsx:19` (import of `DP2`), `:147` (lining figures on the title, as ruled, Q6 A), `:148` (title), `:150` (the small line, drawn only where the pass is off), `:161` (runner chips). The file has the same 188 lines as before.
+- The title keeps its face, size and colour (Cormorant Garamond, 26 px, the ink colour). Where the pass is off the title's style holds no new property.
 - No romanised name is used, so `components/reading/pinyin.js` is gone and `depthResolve.js` is as committed.
 - Strings: "The Snake Hour" over "9–11am" → "9–11am" as the title. "also resonant · 卯 Rabbit" → "also resonant · 卯 5–7am". The body lines hold no animal, and this flow has no share text.
-- Proof: `shots/F7_before.png`, `F7_after.png`. All 64 answer sets were walked on the dev server (`probe5.mjs`): 0 with an animal, 0 with a chip on two lines. The dev bar's Schema tab finds every field of the page (`probe9.mjs`).
-- Weak: the figures of the title face (item 1 above, Q6).
+- Proof: `shots/F7_before.png`, `F7_after.png` (9–11am), `F7_after_wu.png` (the 午 hour, 11am–1pm), `F7_after_titles.png` (the ten hours the finder can land on). All 64 answer sets were walked on the dev server (`probe11.mjs`, rows in `logs/f7_64_answer_sets.json`): 64 titles drawn with lining figures (the style asks for them, and the drawn width is the lining width and not the old-style width), 0 with an animal, 0 with the small line, 0 with a chip on two lines. The dev bar's Schema tab finds every field of the page (`probe9.mjs`).
 
 ### F8. The Energy Manual and the Elemental Draw are not named
 
@@ -116,9 +116,9 @@ The dev bar's Schema tab names the new page on screen and finds all six of its f
 
 Two builds without dev tools, before and after the whole batch (`logs/build_before.log`, `build_after.log`, both exit 0), each captured on its own. All of it was done again in the second round, on the build after the rulings.
 
-- Every screen the fixes touch, F6 and F7 among them: 14 screens, all pixel identical (`live/compare_A_B.txt`, files `live/*_A.png` and `*_B.png`).
-- The Mentor request from both builds, for an owner of a Self-Report and for a reader without one: the context is byte for byte the same (10,107 and 9,427 bytes, sha256 7af8537301b6cef4 and 158cc2d834386df5).
-- Every route of the app as Free and as Advisor: 62 screens, all pixel identical (`live/compare_all_routes_A_B.txt`).
+- Every screen the fixes touch, F6 and F7 among them, and every screen of the hour finder (the intro, the three questions, the results for 巳 and 午): 20 screens, all pixel identical (`live/compare_A_B.txt`, files `live/*_A.png` and `*_B.png`). Third round, build `dist_after3`.
+- The Mentor request from both builds, for an owner of a Self-Report and for a reader without one: the context is byte for byte the same (10,110 and 9,430 bytes on 5 December, sha256 858d30d1c3995be7 and 29b8d039436058c9).
+- Every route of the app as Free and as Advisor: 62 screens, all pixel identical (`live/compare_all_routes_A_B.txt`). This one is from the second round. The third round changed one style property that is set only where the pass is on.
 - The dev bar's "before" view on the dev server keeps the old words on F1, F2, F7, F8 and F9 (`probe8.mjs`).
 - The F6 and F7 before screens were taken again from a clean copy of the committed tree. They are pixel identical to the first before set.
 - First round: the compare caught one slip of mine, fixed then. I had built the live hour title as one piece of text where it had been three, which moved 153 pixels of "The Snake Hour". The live branch draws the same three pieces as before.
@@ -126,7 +126,7 @@ Two builds without dev tools, before and after the whole batch (`logs/build_befo
 
 ## Gates
 
-All run again in the second round, on the final tree.
+`npm run check` and the build are from the third round, on the final tree. The three sweeps are from the second round (see item 1).
 
 | Gate | Untouched tree | Final tree |
 |---|---|---|

@@ -32,3 +32,12 @@ Dev server: port 5213. Preview of the build before: 5214. Preview of the build a
 - [x] gates: npm run check exit 0, journey 17 of 17, route sweep all zero, schema short form 0 failed
 - [x] SUMMARY.md, QUESTIONS.md (one new question, Q6: the figures of the clock title), code.diff
 - DONE. Servers stopped. Nothing committed. Lesson kept in SUMMARY item 6: take one build at a time.
+
+## Third round (ruling Q6 A, 5 December)
+
+- [x] F7: lining figures on the hour title behind DP2 (ChartResonanceScreen.jsx:147). No map source change (no label changed)
+- [x] F7_after.png retaken, F7_after_wu.png and F7_after_titles.png added, 64 answer sets walked: 64 titles with lining figures
+- [x] build after again (scratchpad/h/dist_after3), live compare one build at a time on the same day: 20 screens identical (14 touched and 6 of the hour finder), both payloads identical
+- [x] npm run check exit 0. The three sweeps were not run again in this round
+- [x] SUMMARY.md, QUESTIONS.md (no question open), code.diff
+- DONE. Servers stopped. Nothing committed.

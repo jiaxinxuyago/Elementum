@@ -50,7 +50,7 @@ index 608ec30..0123ddf 100644
          )}
        </div>
 diff --git a/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx b/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
-index f615d5a..dddc472 100644
+index f615d5a..927cfe1 100644
 --- a/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
 +++ b/Elementum_App/src/components/dashboard/ChartResonanceScreen.jsx
 @@ -16,7 +16,7 @@ import {
@@ -58,15 +58,17 @@ index f615d5a..dddc472 100644
  import { Icon } from '../shared/icons';
  import { ink, inkSoft, inkLight, bronzeDark, silk, paperHair, cardstockBg } from '../../styles/tokens';
 -
-+import { DP2 } from '../../designPass.js';   // F7 (owner Q9, 2026-12-04: "Sign and clock, no animal"): on the design pass no animal names the reader's hour. elementum.life keeps the animal
++import { DP2 } from '../../designPass.js';   // F7 (owner Q9, 2026-12-04: "Sign and clock, no animal"): on the design pass no animal names the reader's hour, and the clock title draws lining figures (the face's own 1 reads as a letter). elementum.life keeps the animal
  // 12 时辰 — branch · animal · clock window · representative hour · tags.
  const HOURS = [
    { br: '子', animal: 'Rat',     win: '11pm–1am', h: 0,  tags: ['night', 'still', 'inward'] },
-@@ -145,9 +145,9 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
+@@ -144,10 +144,10 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
+       <Eyebrow>Your hour resonates with</Eyebrow>
        <div style={{ textAlign: 'center', margin: '8px 0 16px' }}>
          <div style={{ fontFamily: "'Noto Serif SC', serif", fontSize: 56, color: bronzeDark, lineHeight: 1 }}>{top.br}</div>
-         <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6 }}>
+-        <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6 }}>
 -          The {top.animal} Hour
++        <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 26, color: ink, marginTop: 6, ...(DP2 ? { fontVariantNumeric: 'lining-nums' } : null) }}>
 +          {DP2 ? top.win : <>The {top.animal} Hour</>}
          </div>
 -        <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, color: inkLight, marginTop: 2 }}>{top.win}</div>

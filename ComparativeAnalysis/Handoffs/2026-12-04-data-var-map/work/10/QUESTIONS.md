@@ -1,14 +1,10 @@
 # Work 10: questions for the director
 
-## Open: one new question, from the second round
+No question is open.
 
-### Q6 (F7). The clock title draws "11" as "ıı"
+## Ruled by the director on 5 December (third round), and what was done
 
-With ruling Q1 A the clock window is the title, in the title's own face (Cormorant Garamond, 26 px). That face draws old-style figures, and its 1 looks like a small capital I. So "11am–1pm" reads "ııam–ıpm", and "9–11am", "11pm–1am", "1–3am" and "1–3pm" have the same trouble. 16 of the 64 answer sets land on 11am–1pm. The look was not to change, so it is left as built. Sample: `shots/F7_figures_three.png` (as built, option A, option B). The small line used EB Garamond, which is why the figures read well there today.
-
-- A (recommended). Lining figures on that one title: `fontVariantNumeric: 'lining-nums'` on `ChartResonanceScreen.jsx:147`, behind `DP2`. Same face, size and colour. Tried in the browser, not in code: it reads "11am–1pm".
-- B. The title in the small line's face (EB Garamond) at the title's size.
-- C. Leave it.
+- Q6 (F7): A. Lining figures on the hour title, behind `DP2`: `fontVariantNumeric: 'lining-nums'` at `ChartResonanceScreen.jsx:147`. Same face, size and colour. Done. The question as asked: the title face (Cormorant Garamond, 26 px) draws old-style figures and its 1 looks like a small capital I, so "11am–1pm" read "ııam–ıpm". Samples: `shots/F7_figures_three.png` (as it was, the option taken, the other option), `shots/F7_after_titles.png` (the ten hours the finder can land on, as built).
 
 ## Ruled by the director on 4 December (second round), and what was done
 
