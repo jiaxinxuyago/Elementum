@@ -160,3 +160,12 @@ B10 and B16, the buddy check (00:01 UTC, 5 December): FAIL on two small must fix
 - What held under the checker's own tests: no station JSON changed, all 7,610 station pointers lead to a key that holds text on the right member, 19 of the 23 member lists made again member for member, 359 templates and 10,982 slots counted from the files, the 725 to write equal to the map variable by variable, the check's fails and its warning, every other station tool, the production build (no template and no map file in it).
 
 The dev-link fixes, round 3 (00:09 UTC, 5 December): the hour finder's title is the clock window in lining figures (the title face drew "11am–1pm" as "ııam–ıpm" with its old-style figures. The director ruled lining figures on that one title, same face, size and colour). The year line names the year. Frozen as a local commit that is not pushed (`ab3f148`). Its buddy check is running (`work/10check/CHECK.md`). It lands after B10 and B16, because both change the map's source.
+
+## The owner's rulings, second set (00:22 UTC, 5 December 2026)
+
+Recorded as they came back, in the owner's own choice of option or own words.
+
+- Q20 Empty places for the next year sign (戊申): "Add them now (Recommended)". About 210 more slots to write. New item B22.
+- Q21 The dev bar's code in the live build, in the owner's words: "Take it out as long as it does not affect my dev link test". The dev link keeps the dev bar whole. New item B23.
+- Q22 The 18 Hour Gate lines only a reader born 1900 to 1905 reaches: "Keep them (Recommended)". They stay in the station and leave the hold list of F10.
+- Q23 The example charts in the rules for the BaZi reader, in the owner's words: "1995-04-29 is a real person's data, save it as golden chart that help me to do reading content analysis and feedback. This is the examplar reading templates to help me iterate and give feedback before scaling generation". The director's reading: the golden chart stays the golden chart inside the house, for the owner's analysis and feedback, and nothing about it changes in the tools. Because it is a real person's data, the document that goes to an outside reader works its examples on invented charts. New item B24.

@@ -73,3 +73,13 @@ Worktree: scratchpad/wtG (main at 2c761e3). Notes and one-off scripts: this fold
 wtG now holds round 1 and 2 as one local commit 1ddca01 (made by the director, not pushed). Round 3 is uncommitted work on top of it.
 To mend: M1 validate-template.mjs skip and a search by behaviour. M2 the tool never erases what a person typed (hold the file, say where, exit non-zero). S1 no reader words in a template (tpl_hour_chip). S2 picture pointers name the real file. S3 code cells with no line are not pointers. S4 a line gone from the station is said so in the template. S5 a station pointer must have the tool's shape. S6 a parked value is printed and warned about.
 PLAN: a seal in each template (a hash of all but the values) tells the tool's own text from a hand change. A hand change that the tool would erase holds the file. See the decisions below as they are taken.
+- (round 3) Built so far, all uncommitted on top of 1ddca01:
+  - M1: validate-template.mjs line 47 skips *.template.json. A search by behaviour of every listing call in Elementum_App/tools, ComparativeAnalysis/Prompts, workers and supabase is done (table goes into SUMMARY.md).
+  - M2, S5, S6: templates.mjs has a seal (sha256 of all but the values), readDisk, a hold on any file with words the tool would not write, parked values printed line by line, a stray template with words never removed. stationViews.mjs, build-data-var-map.mjs, recount.mjs and qa-data-var-map.mjs carry the hold, the parked lines and the warnings. One-time flag --adopt-unsealed was run once to seal the 359 templates.
+  - S1: source.key of tpl_hour_chip · pattern is now "line 116" and of tpl_relation_row · pattern "line 125" (work/9/source_edits_round3.mjs). No template holds the reader line.
+  - S2: picture pointers name the real file (13 families, every file exists).
+  - S3: members.mjs NO_LINE, 30 cells in 7 variables, written to variables.json as cells_with_no_line, proved by qa-data-var-map.mjs. Numbers now: 10,982 slots, 8,707 pointed at, 756 worked out, 725 to write, 794 unreachable. Section 9 lists 6 variables.
+  - S4: a line the map counts and the station does not hold gives an empty slot with that reason, and the header says so.
+  - READMEs updated. eslint on tools: 0 errors.
+  - Word scan with the checker's words2.mjs on the new templates: 44 station hits and 4 code hits, each four common words in a row or a name the map held before. No whole reader line.
+  NEXT: proof_hand_changes.sh again, proof_station_behind.sh again, the checker's scripts as regression, the gates, SUMMARY.md round 3, final message.
