@@ -27,7 +27,7 @@ import { termInstant, TERM_NAMES } from './solarTerms.js';
 
 export const ELEMENTS = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
 export const DOMAINS = ['Career', 'Wealth', 'Love', 'Family', 'Social', 'Health', 'Mind', 'Growth'];
-export const GATE_KEYS = ['year', 'month', 'day', 'hour'];
+const GATE_KEYS = ['year', 'month', 'day', 'hour'];
 // the gate's part of life, and the domain a landing there weighs (G7 A: the Hour Gate is Family)
 export const GATE_LIFE = { year: 'your first home', month: 'your work', day: 'your home and partner', hour: 'the people after you' };
 export const GATE_DOMAIN = { year: 'Family', month: 'Career', day: 'Love', hour: 'Family' };
@@ -51,7 +51,7 @@ export const RARITY = {
 };
 // an exact pillar repeat (伏吟, stem and branch) comes round with the sixty-pillar cycle, not the twelve branches
 // (owner ALM-9 A, 2026-12-01): sixty years for a year, sixty months for a month
-export const RARITY_EXACT = { month: 'once in 5 years', year: 'once in 60 years' };
+const RARITY_EXACT = { month: 'once in 5 years', year: 'once in 60 years' };
 const STEM_CLASH = { 甲: '庚', 乙: '辛', 丙: '壬', 丁: '癸', 庚: '甲', 辛: '乙', 壬: '丙', 癸: '丁' };
 const BRANCH_CLASH = { 子: '午', 午: '子', 丑: '未', 未: '丑', 寅: '申', 申: '寅', 卯: '酉', 酉: '卯', 辰: '戌', 戌: '辰', 巳: '亥', 亥: '巳' };
 
@@ -124,7 +124,7 @@ const ageOn = (ctx, day) => {
   return Number(day.slice(0, 4)) - by - (day.slice(5) < md ? 1 : 0);
 };
 export const MINOR_AGE = 16;
-export const liveGateAt = (age) => (age == null ? 'month' : age < 16 ? 'year' : age < 35 ? 'month' : age < 48 ? 'day' : 'hour');
+const liveGateAt = (age) => (age == null ? 'month' : age < 16 ? 'year' : age < 35 ? 'month' : age < 48 ? 'day' : 'hour');
 
 // ── what a period carries ─────────────────────────────────────────
 /** stem half, branch half split by its hidden stems' weights */

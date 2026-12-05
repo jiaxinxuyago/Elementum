@@ -29,7 +29,7 @@ const STEM_PINYIN_POLARITY = {
 };
 
 // Resolve the pair record for two element strings (symmetric).
-export function pairFor(elA, elB) {
+function pairFor(elA, elB) {
   return PAIRS[key(elA, elB)] || PAIRS['Metal×Fire'];
 }
 

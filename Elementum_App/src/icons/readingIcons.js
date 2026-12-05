@@ -67,7 +67,7 @@ export const READING_ICONS = {
 export const READING_ICON_IDS = Object.keys(READING_ICONS);
 
 /** one symbol, with an optional id prefix (the journey sprite uses jny-) */
-export const readingSymbol = (id, prefix = '') => (READING_ICONS[id] ? `<symbol id="${prefix}${id}" viewBox="0 0 24 24">${READING_ICONS[id]}</symbol>` : '');
+const readingSymbol = (id, prefix = '') => (READING_ICONS[id] ? `<symbol id="${prefix}${id}" viewBox="0 0 24 24">${READING_ICONS[id]}</symbol>` : '');
 
 /** several symbols as one string, in the order given */
 export const readingSymbols = (list, prefix = '') => list.map((id) => readingSymbol(id, prefix)).join('');

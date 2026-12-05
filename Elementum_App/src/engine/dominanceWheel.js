@@ -9,9 +9,9 @@
 // share one implementation.
 // ===================================================================
 
-export const D_MIN = 40;          // legibility floor — smallest disk that still holds icon + number
-export const D_MAX = 64;          // diameter of the dominant energy
-export const RING_ANGLES = [-90, -18, 54, 126, 198]; // seat 0 = top (12 o'clock), then clockwise
+const D_MIN = 40;          // legibility floor — smallest disk that still holds icon + number
+const D_MAX = 64;          // diameter of the dominant energy
+const RING_ANGLES = [-90, -18, 54, 126, 198]; // seat 0 = top (12 o'clock), then clockwise
 export const EL_ORDER = ['metal', 'earth', 'water', 'wood', 'fire']; // tie-break order
 
 // Wheel coordinate frame (base units; a wheel multiplies by its own scale).
@@ -23,7 +23,7 @@ export const SHENG = [
 ];
 
 // d(p) = D_MIN + (D_MAX − D_MIN) · (p / pMax)  — linear in presence, normalized to the chart's largest.
-export function diameterFor(p, pMax) {
+function diameterFor(p, pMax) {
   if (!(pMax > 0)) return D_MIN;
   const t = Math.max(0, Math.min(1, p / pMax));
   return Math.round(D_MIN + (D_MAX - D_MIN) * t);

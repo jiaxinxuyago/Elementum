@@ -121,7 +121,7 @@ const clampN = (el, n) => {
 // `n` defaults to 1 (the Yang stem's variant); pass the desired motif
 // index to grab an alternate (e.g. Dominant uses a different variant
 // from Elemental Nature even though both are the DM element).
-export function tileArt(element, n = 1) {
+function tileArt(element, n = 1) {
   if (!element) return null;
   const el = lowerEl(element);
   const idx = clampN(element, n);
@@ -131,7 +131,7 @@ export function tileArt(element, n = 1) {
 // 3:4 portrait card-face — for day-master hero, compat person cards,
 // reading-detail hero. The stem's variant index keeps Yin stems on
 // their own painting so 辛 the jewel reads differently from 庚 the blade.
-export function portArt(element, nOrStem) {
+function portArt(element, nOrStem) {
   if (!element) return null;
   const el = lowerEl(element);
   const n = typeof nOrStem === 'string' && STEM_VARIANT[nOrStem]
@@ -147,7 +147,7 @@ export function portArt(element, nOrStem) {
 // resolvers were retired 2026-07-07: zero consumers, ~62 MB shipped dead
 // weight — the review's §5-P6 finding. Restore from git if a redesign
 // slot wants them, and re-add the PNGs from the design bundle.)
-export function heroArt(n = 1) {
+function heroArt(n = 1) {
   const idx = ((n - 1) % 10 + 10) % 10 + 1;
   return `${LIBRARY_DIR}/g_hero_${idx}.png`;
 }

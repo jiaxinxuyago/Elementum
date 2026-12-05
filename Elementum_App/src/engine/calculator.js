@@ -32,16 +32,16 @@ export const EB = ["子","丑","寅","卯","辰","巳","午","未","申","酉","
 export const STEM_ELEM   = {甲:"Wood",乙:"Wood",丙:"Fire",丁:"Fire",戊:"Earth",己:"Earth",庚:"Metal",辛:"Metal",壬:"Water",癸:"Water"};
 export const BRANCH_ELEM = {子:"Water",丑:"Earth",寅:"Wood",卯:"Wood",辰:"Earth",巳:"Fire",午:"Fire",未:"Earth",申:"Metal",酉:"Metal",戌:"Earth",亥:"Water"};
 export const STEM_YIN    = {甲:0,乙:1,丙:0,丁:1,戊:0,己:1,庚:0,辛:1,壬:0,癸:1};
-export const BRANCH_YIN  = {子:0,丑:1,寅:0,卯:1,辰:0,巳:1,午:0,未:1,申:0,酉:1,戌:0,亥:1};
+const BRANCH_YIN  = {子:0,丑:1,寅:0,卯:1,辰:0,巳:1,午:0,未:1,申:0,酉:1,戌:0,亥:1};
 export const SOLAR_TERMS = [[1,6],[2,4],[3,6],[4,5],[5,6],[6,6],[7,7],[8,7],[9,8],[10,8],[11,7],[12,7]];
 
-export function getSolarTermDate(year, idx) {
+function getSolarTermDate(year, idx) {
   const [m, d] = SOLAR_TERMS[idx];
   const offset = year - 2000;
   const corr = offset * 0.2422 - Math.floor((offset + 1) / 4);
   return new Date(year, m - 1, Math.floor(d + corr));
 }
-export function getSolarMonthIndex(date) {
+function getSolarMonthIndex(date) {
   const y = date.getFullYear(); let idx = 0;
   for (let i = 0; i < 12; i++) if (date >= getSolarTermDate(y, i)) idx = i;
   return idx;
@@ -65,7 +65,7 @@ function exactMonthAndYear(birth, lon) {
   for (let i = 0; i < 12; i++) if (birth >= termAtLon(y, i, lon)) idx = i;
   return { idx, baziYear: birth < termAtLon(y, 1, lon) ? y - 1 : y };
 }
-export function getBaziYear(date) {
+function getBaziYear(date) {
   const y = date.getFullYear();
   return date < getSolarTermDate(y, 1) ? y - 1 : y;
 }
@@ -126,7 +126,7 @@ const PENALTY_TRIPLES = [['寅','巳','申'],['丑','戌','未']]; // 无恩之�
 const PENALTY_PAIRS   = [['子','卯']];                       // 无礼之刑
 const SELF_PENALTY    = ['辰','午','酉','亥'];                // 自刑
 
-export function detectPatterns(pillars) {
+function detectPatterns(pillars) {
   const branches = [
     pillars.year?.branch, pillars.month?.branch,
     pillars.day?.branch,  pillars.hour?.branch,
@@ -169,7 +169,7 @@ export const HIDDEN_STEMS = {
 };
 
 // Method B — 12-branch seasonal phase multipliers
-export const SEASONAL_PHASE = {
+const SEASONAL_PHASE = {
   "寅":{Wood:1.3,Fire:1.1,Earth:0.6,Metal:0.7,Water:0.9},
   "卯":{Wood:1.3,Fire:1.1,Earth:0.6,Metal:0.7,Water:0.9},
   "辰":{Wood:0.8,Fire:0.9,Earth:1.3,Metal:1.1,Water:0.8},
@@ -185,9 +185,9 @@ export const SEASONAL_PHASE = {
 };
 
 // Method C — Position weights
-export const POS_WEIGHTS = {yearStem:0.05,yearBranch:0.05,monthStem:0.15,monthBranch:0.40,dayBranch:0.20,hourStem:0.10,hourBranch:0.05};
+const POS_WEIGHTS = {yearStem:0.05,yearBranch:0.05,monthStem:0.15,monthBranch:0.40,dayBranch:0.20,hourStem:0.10,hourBranch:0.05};
 
-export function getRootMod(stemEl, pillars, pillarKey) {
+function getRootMod(stemEl, pillars, pillarKey) {
   const branchMap = {yearBranch:pillars.year.branch,monthBranch:pillars.month.branch,dayBranch:pillars.day.branch,hourBranch:pillars.hour.branch};
   const samePillar = {yearStem:"yearBranch",monthStem:"monthBranch",hourStem:"hourBranch"};
   let hasRoot=false, samePillarRoot=false;
@@ -201,7 +201,7 @@ export function getRootMod(stemEl, pillars, pillarKey) {
   return samePillarRoot?1.30:hasRoot?1.15:0.85;
 }
 
-export function computeElementComposition(pillars) {
+function computeElementComposition(pillars) {
   const phase = SEASONAL_PHASE[pillars.month.branch] || SEASONAL_PHASE["辰"];
   const posContrib = {};
   const raw = {Metal:0, Wood:0, Fire:0, Earth:0, Water:0};
@@ -240,7 +240,7 @@ export function computeElementComposition(pillars) {
 // DM-support), with no adjacency and no 化 conditions — which inflated both the
 // dominant element and the DM strength (QA-F2). Now: a 合 binds for the reading
 // layer (recorded by detectPatterns) but touches NO numbers unless 真化 fires.
-export function applyBondModifiers(raw, posContrib, pillars, dayStem) {
+function applyBondModifiers(raw, posContrib, pillars, dayStem) {
   const MAIN_QI = {"子":"Water","丑":"Earth","寅":"Wood","卯":"Wood","辰":"Earth","巳":"Fire","午":"Fire","未":"Earth","申":"Metal","酉":"Metal","戌":"Earth","亥":"Water"};
   const monthMQi = MAIN_QI[pillars.month.branch];
   const GEN = {Wood:"Fire",Fire:"Earth",Earth:"Metal",Metal:"Water",Water:"Wood"};
@@ -413,7 +413,7 @@ export function getEnergyBand(strength) {
 // all stems + hidden branch stems. (v2.1: this accumulation was computed inside
 // getDominantElementPolarity and then discarded; it is now exposed so the
 // reading can resolve BOTH polarity faces of an element, not just the winner.)
-export function getElementPolaritySplit(domEl, dmStem, pillars) {
+function getElementPolaritySplit(domEl, dmStem, pillars) {
   if (!pillars) return { yangW: 0, yinW: 0 };
   const { year, month, day, hour } = pillars;
   let yangW = 0, yinW = 0;
@@ -446,14 +446,14 @@ export function getElementPolaritySplit(domEl, dmStem, pillars) {
   return { yangW, yinW };
 }
 
-export function getDominantElementPolarity(domEl, dmStem, pillars) {
+function getDominantElementPolarity(domEl, dmStem, pillars) {
   if (!pillars) return STEM_YIN[dmStem];
   const { yangW, yinW } = getElementPolaritySplit(domEl, dmStem, pillars);
   if (yangW === 0 && yinW === 0) return STEM_YIN[dmStem];
   return yangW >= yinW ? 0 : 1;
 }
 
-export function computeTgPattern(chart) {
+function computeTgPattern(chart) {
   const dmEl   = chart.dayMaster.element;
   const GEN    = {Wood:"Fire",Fire:"Earth",Earth:"Metal",Metal:"Water",Water:"Wood"};
   const CTL    = {Wood:"Earth",Earth:"Water",Water:"Fire",Fire:"Metal",Metal:"Wood"};
@@ -529,7 +529,7 @@ export function resolveElementFaces(domEl, dmStem, pillars) {
   return { presentFaces: faces, absentGod, leadGod };
 }
 
-export function getPrimaryCatalyst(chart) {
+function getPrimaryCatalyst(chart) {
   const dmEl = chart.dayMaster.element;
   const band = getEnergyBand(chart.dayMaster.strength);
   const [primary, secondary] = CATALYST_MAP[dmEl]?.[band] || ["Fire","Water"];

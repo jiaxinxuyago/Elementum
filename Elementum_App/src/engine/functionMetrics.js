@@ -34,7 +34,7 @@ export function traitLevel(share) {
 /** The style bar's level: the energy's volume, or for the core the chart's condition.
  *  `condition` is the condition's name, the key the scale is written in: Underfueled, Balanced, Overfueled.
  *  A key the scale does not hold reads as Balanced (D1: the older version hands in the band key, which is not held). */
-export function styleLevel(r, condition) {
+function styleLevel(r, condition) {
   if (r.isCore) {
     if (r.coreExcess) return SCALE.style_core_band.OverfueledExcess;
     return SCALE.style_core_band[condition] ?? SCALE.style_core_band.Balanced;

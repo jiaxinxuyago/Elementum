@@ -27,7 +27,7 @@ export function birthBaziYear(chart) {
   return stemOf(y) === chart.pillars.year.stem ? y : y - 1;
 }
 /** The reader's two natal hexagrams, or null when the hour or the sex is not known. */
-export function natalHexagrams(chart) {
+function natalHexagrams(chart) {
   if (!chart || chart.meta?.hourUnknown) return null;
   const [, m, d] = String(chart.meta?.birthDate || '').split('-').map(Number);
   // 冬至 to 夏至, to the day (22 December and 21 June). Only a 乾 or 坤 birth hexagram reads it.

@@ -60,17 +60,6 @@ export async function searchCities(query, opts = {}) {
 }
 
 /**
- * Format a city result for single-line display:
- *   "London · England · United Kingdom"
- *   "Tokyo · Japan"       (when admin1 is absent)
- */
-export function formatCityLine(city) {
-  if (!city) return '';
-  const parts = [city.name, city.admin1, city.country].filter(Boolean);
-  return parts.join(' · ');
-}
-
-/**
  * Build the string that will be displayed inside the Location input
  * once the user has picked a suggestion.
  */

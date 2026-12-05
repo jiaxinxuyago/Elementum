@@ -13,7 +13,7 @@ import { linesOf } from './heluo.js';
 
 const nextDay = (iso) => { const [y, m, d] = iso.split('-').map(Number); const t = new Date(y, m - 1, d + 1, 12); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; };
 /** The twelve 节 months of the 立春 year holding a local date, from the 寅 month. */
-export function yearMonths(date) {
+function yearMonths(date) {
   const y = periodOf('year', date); const out = [];
   for (let day = y.start; day <= y.end && out.length < 12;) { const m = periodOf('month', day); out.push({ start: m.start, end: m.end, stem: m.stem, branch: m.branch }); day = nextDay(m.end); }
   return out;
