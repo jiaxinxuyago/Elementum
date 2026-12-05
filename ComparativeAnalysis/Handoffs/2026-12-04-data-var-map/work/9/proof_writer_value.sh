@@ -60,12 +60,15 @@ run node tools/build-data-var-map.mjs
 grep -n 'courage\|"slot":"drive"' "$T"
 run node tools/build-data-var-map.mjs --check
 
-step "8. a pointer to a station key changed by hand: the template is behind the station, which is a warning and exit 0 (round 2), and the tool writes it again. A code pointer changed by hand fails: see proof_station_behind.sh"
+step "8. a pointer to a station key changed by hand to a key the station does not hold: since round 3 a failure, and the file is left as it is (a code pointer the same: proof_hand_changes.sh). The person puts the line back"
 P="../Reading/Database/templates/by_axis/json/STEM/STEM.manifesto.template.json"
+cp "$P" "$SC/keep_p.json"
 sed -i 's#"file":"Reading/Database/templates/by_axis/json/STEM/jia.json"#"file":"Reading/Database/templates/by_axis/json/STEM/somewhere_else.json"#' "$P"
 TAIL=6 run node tools/build-data-var-map.mjs --check
-run node tools/build-data-var-map.mjs
+TAIL=6 run node tools/build-data-var-map.mjs
 grep -c 'somewhere_else' "$P"
+cp "$SC/keep_p.json" "$P"
+run node tools/build-data-var-map.mjs --check
 
 step "9. --check fails on a missing template, and the tool makes it again with nothing lost elsewhere"
 rm "$P"
