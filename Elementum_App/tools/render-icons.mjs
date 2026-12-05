@@ -2,7 +2,7 @@
 // Sizes: 192 + 512 (manifest "any"), 512 maskable (seal shrunk into the
 // 80% safe zone), 180 apple-touch-icon.
 // Run: node tools/render-icons.mjs   (from Elementum_App/)
-import { chromium } from 'playwright';
+import { launchBrowser } from './lib/launchBrowser.mjs';
 import path from 'node:path';
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -29,7 +29,7 @@ const JOBS = [
   { out: 'apple-touch-icon.png',  size: 180, sealScale: 0.78 },
 ];
 
-const browser = await chromium.launch();
+const browser = await launchBrowser();
 for (const j of JOBS) {
   const page = await browser.newPage({ viewport: { width: j.size, height: j.size } });
   await page.setContent(html(j.size, j.sealScale), { waitUntil: 'networkidle' });

@@ -49,7 +49,7 @@
 //   QA_BASE=http://localhost:4173/ node tools/qa-journey-sweep.mjs
 // ===================================================================
 
-import { chromium } from 'playwright';
+import { launchBrowser } from './lib/launchBrowser.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -535,7 +535,7 @@ async function scenarioB(browser) {
   fs.mkdirSync(SHOTS, { recursive: true });
 
   const t0 = Date.now();
-  const browser = await chromium.launch();
+  const browser = await launchBrowser();
   try {
     await scenarioA(browser);
     await scenarioB(browser);

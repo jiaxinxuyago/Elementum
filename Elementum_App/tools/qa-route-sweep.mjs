@@ -26,7 +26,7 @@
 // known noise — belongs to the qa-sweep agent (.claude/agents/qa-sweep.md).
 // ===================================================================
 
-import { chromium } from 'playwright';
+import { launchBrowser } from './lib/launchBrowser.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -150,7 +150,7 @@ function auditFn() {
   fs.rmSync(OUT_ROOT, { recursive: true, force: true });
   fs.mkdirSync(SHOTS, { recursive: true });
 
-  const browser = await chromium.launch();
+  const browser = await launchBrowser();
   const results = [];
   let routes = null;
 

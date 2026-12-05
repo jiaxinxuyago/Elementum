@@ -21,7 +21,7 @@ Written by the housekeeping session (session_01YXTNNQz6xY3gk9hcikgD9t). This is 
 - **`__DP_BUILD__`** (`vite.config.js`) is the build-time half of `DP2`. The few doors where the unreleased design's heavy modules come in read it through a local `DP_DOOR`, so the product build drops them.
 - **`npm run check` grew four tests:** `qa-birth-instant.mjs`, `qa-stripe-webhook.mjs`, `qa-llm-worker.mjs`, `qa-push-worker.mjs`. The three worker tests run the real worker against a database held in memory.
 - **Workers changed in code and not yet deployed:** `stripe-webhook` (needs migration 0006), `llm` (needs migration 0007), `push`. Until the owner deploys them, production runs the old versions.
-- **Cloud sessions and Playwright:** the repository's Playwright 1.60.0 asks for a Chromium build the cloud containers do not have. Make a folder with a symlink named for the build Playwright asks for (`chromium_headless_shell-<n>`) pointing at the installed build under `/opt/pw-browsers`, and run the sweeps with `PLAYWRIGHT_BROWSERS_PATH` set to that folder and `QA_BASE` set to the dev server. Do not run `playwright install`.
+- **Cloud sessions and Playwright:** since 2026-12-05 the route sweep, the journey sweep and `render-icons.mjs` launch `/opt/pw-browsers/chromium` themselves (`tools/lib/launchBrowser.mjs`). Run them with `QA_BASE` set to the dev server. Do not run `playwright install`.
 - **A dev server that was running across a rebase can hold an old `vite.config.js`.** Restart it before trusting a sweep.
 
 ## 3 · Working rules carried from the September notes
