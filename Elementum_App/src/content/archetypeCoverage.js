@@ -5,8 +5,8 @@
 //   - present / missing / deprecated
 //   - constraint violations (word caps, array length, enum mismatch)
 //
-// Used by the DevBar Schema panel to visualize field coverage for
-// whichever stem is currently active.
+// Read by tools/qa-archetype-schema.mjs (in npm run check), which holds the
+// ten cards and the schema in step (CR-1 g, 2026-12-05).
 // ===================================================================
 
 import { ARCHETYPE_SCHEMA, cardinalityOf } from '../contract/index.js';

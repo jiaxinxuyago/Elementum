@@ -35,7 +35,7 @@
 //   and keep them in the schema until the data is migrated.
 // ===================================================================
 
-export const SCHEMA_VERSION = '0.1.0-draft';
+export const SCHEMA_VERSION = '0.2.0-draft'; // 0.2: inscription, keywords, overview declared (CR-1 g)
 
 // -------------------------------------------------------------------
 // Enum-ish references (single source of truth for controlled vocab)
@@ -222,6 +222,22 @@ export const ARCHETYPE_SCHEMA = {
         note: 'Adjective-rich. Describes the vibe/presence of someone carrying this energy. No "you".',
         example: 'Sharp without announcement, cold without cruelty — it carries in a person the stillness of something that has already decided.',
       },
+    },
+    // Declared 2026-12-05 (CR-1 g): three live fields the pages read and the schema did not name.
+    inscription: {
+      type: 'string', wordMax: 16, tier: 'free', required: true,
+      note: 'One line under the archetype, second person. Read by reading/identity.js, the run sequence and the ladder.',
+      example: 'You say what others soften, then quietly pay for being the one who did.',
+    },
+    keywords: {
+      type: 'string[]', arrayLen: 3, itemWordCap: 1, tier: 'free', required: true,
+      note: 'Three one-word traits. Kept as Codex material (journeyData.js).',
+      example: ['Direct', 'Decisive', 'Sharp'],
+    },
+    overview: {
+      type: 'string', wordMin: 55, wordMax: 70, tier: 'free', required: true,
+      note: 'The Day Master overview paragraph, third person. Read by JourneyStage for the Day Master page.',
+      example: 'The Blade is Yang Metal, the metal that has already been through fire.',
     },
   },
 
