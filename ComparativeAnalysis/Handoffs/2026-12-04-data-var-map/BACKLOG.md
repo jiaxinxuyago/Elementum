@@ -177,7 +177,7 @@ Recorded as they came back, in the owner's own choice of option or own words.
 |---|---|---|
 | B22 | Empty slots for the next year sign, 戊申, in the 12 templates of the year lines (Q20) | todo, with the mending of B16 if the builder can take it, or right after |
 | B23 | The dev bar's code leaves the live build. The dev link keeps it whole (Q21) | todo, dev-link fixes batch 2 |
-| B24 | The rules for the BaZi reader work their examples on invented charts. The golden chart stays as it is inside the house (Q23) | todo |
+| B24 | The rules for the BaZi reader work their examples on invented charts. The golden chart stays as it is inside the house (Q23) | written at 00:32 UTC, 5 December: Charts A and B are invented births (1984-09-13 and 1991-04-28), every example run again with the engine, the measured day is 2026-12-07. The checker is running the numbers again. Weaker than before in two places, in the writer's words: no example now shows 天乙, 天德, 月德 or 文昌, and the Chemistry example shows neither 五合 nor 克 |
 | F17 | The Mentor's privacy notice on the dev link (Q24) | todo, dev-link fixes batch 2 |
 | B11 | The 76 rows into REA_01 (Q26) | todo, after B10 and B16 |
 

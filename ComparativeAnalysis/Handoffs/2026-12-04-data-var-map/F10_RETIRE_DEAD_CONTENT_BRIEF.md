@@ -13,11 +13,11 @@ Two kinds. Dormant: the only reader of the unit is a fallback that cannot fire, 
 | A | Retire. This session, alone | 310 | 7,744 | 29 station files |
 | B | Leave. It is retired only with a code session, in one change | 382 | 1,420 | 64 station files |
 | C | Leave. The text lives in code and has no station file | 34 | 156 | 2 code files |
-| D | Hold. Each waits on an answer from the owner | 20 | 910 | 3 station files |
-| E | Keep. The list named it and a chart reaches it | 1 | 18 | 1 station file |
+| D | Hold. Each waits on an answer from the owner | 2 | 34 | 2 station files |
+| E | Keep. The list named it and a chart reaches it | 19 | 894 | 2 station files |
 | All | | 747 | 10,248 | 94 station files, 2 code files |
 
-The ruling counted 741 units (420 dormant, 321 unreachable). The list holds 747: those 741, four child forms of a year line written on 4 December that sit in the same dead cell, and two units of class D that were written on 4 December. The other 18 units of class D are among the 741.
+The ruling counted 741 units (420 dormant, 321 unreachable). The list holds 747: those 741, four child forms of a year line written on 4 December that sit in the same dead cell, and the two units of class D, which were written on 4 December. The 19 units of class E are among the 741.
 
 ## 2. Class A: what to do, in order
 
@@ -33,7 +33,7 @@ Steps 1 to 5. One file at a time, by script. Move the text, exactly as it is, in
 | 4 | `TEMPLATED/tpl_year.json` | 53 | 3,412 | `node tools/build-year-content.mjs` |
 | 5 | `ELEMENT_PAIR/*.json`, all 25 | 137 | 1,417 | no tool: transcribe `src/content/pairs.js` |
 
-`TEMPLATED/tpl_stars.json` is not touched. Its 18 lines are held (section 5, class D).
+`TEMPLATED/tpl_stars.json` is not touched. Its 18 lines are kept (section 5, class E).
 
 Step 1 also rewrites `workers/push/almanacCopy.js`, a generated file. Three entries leave it (`mind.even`, `order.even`, `mark.decade`). For the first two the worker has a line of its own behind. For `mark.decade` it drops the second half of the headline. No reader meets an empty line. Do not deploy the worker.
 
@@ -107,19 +107,15 @@ The shape for a registry field, when that change is made, is the one of `STEM.wh
 
 Class C: 34 lines in `components/journey/journeyData.js` (`REL_HEAD_FALLBACK`, 5) and `components/reading/depthResolve.js` (`GLOSS`, 10, and `STAR_GLOSS`, 19). They have no station file, so they cannot go to `__ore`. They are the sentence the app falls back on when a unit is missing. A code session rules on them.
 
-Class D, 20 units in three files, each waiting on the owner:
+Class D, two units, each waiting on the owner. Both were written on 4 December:
 
-- `TEMPLATED tpl_depth · bond.none_hard.nohour` waits on the owner's answer to ENG-Q3. Written on 4 December.
-- `domain_note.ahead.Love` in `tpl_domains.json` is out of reach as the resolver stands, and the Beta 1 audit left it open for the owner. Written on 4 December.
-- The 18 lines `STAR <id> · reading.hour.lived` in `tpl_stars.json` (876 words). The map counts them as never read. They are read: the Hour Gate ends at age 120 (`components/reading/depthResolve.js:35`, read as lived past it at lines 77 to 80), the birth year list of the app starts at 1900 (`components/onboarding/OnboardingSteps.jsx:42`), and nothing caps the age. On 2026-12-04 every chart born from 1900 to 4 December 1905 with one of these stars in its Hour Gate draws the written line. The window grows by a year each year.
+- `TEMPLATED tpl_depth · bond.none_hard.nohour` waits on the owner's answer to ENG-Q3.
+- `domain_note.ahead.Love` in `tpl_domains.json` is out of reach as the resolver stands, and the Beta 1 audit left it open for the owner.
 
-The question for the owner on those 18 lines:
+Class E, 19 units a chart reaches. They stay where they are:
 
-- A (recommended). Keep them. Nothing changes. A reader who enters the birth of a grandparent born in 1900 reads a written line.
-- B. A code session first caps the age the Hour Gate reads as lived, or the first birth year the app offers. The 18 lines are then dead and go to `__ore` in a later pass.
-- C. Retire them now. A chart born 1900 to 1905 then shows the draft sentence of the code in place of the written line.
-
-Class E: `TEMPLATED tpl_chapters · ground.matches.grow.lived.b` is reachable. The map counts it as never met in 51,000 charts. A scan of 413,101 charts found 10 that draw it today, among them a reader born 1966-11-03 at 12:00 and one born 1983-07-26 at 12:00, both cast in Beijing.
+- `TEMPLATED tpl_chapters · ground.matches.grow.lived.b`. The map counts it as never met in 51,000 charts. A scan of 413,101 charts found 10 that draw it today, among them a reader born 1966-11-03 at 12:00 and one born 1983-07-26 at 12:00, both cast in Beijing.
+- The 18 lines `STAR <id> · reading.hour.lived` in `tpl_stars.json` (876 words). The map counts them as never read. A reader born 1900 to 1905 reaches them: the Hour Gate ends at age 120 (`components/reading/depthResolve.js:35`, read as lived past it at lines 77 to 80), the birth year list of the app starts at 1900 (`components/onboarding/OnboardingSteps.jsx:42`), and nothing caps the age. On 2026-12-04 every chart born from 1900 to 4 December 1905 with one of these stars in its Hour Gate draws the written line. The owner ruled on 2026-12-05 (Q22): "Keep them".
 
 Two dormant sets of class A keep a dead read in code: `almanacResolve.js:69` (the Almanac copy of a year energy line) and `almanacResolve.js:90` (the Blueprint copy of a year landing). With the unit gone each read falls to a sentence built in code, never to an empty line. Taking the two reads out is for a code session.
 
@@ -131,7 +127,7 @@ The map lives in `Reading/Database/datamap/`. Step 7 brings 29 variables in step
 2. `tpl_year · animal` (8 lines retired) and `tpl_year · lived.animal` (12 lines retired) need a ruling on their count: the map holds 25 units a sign, and a sign now holds 21 and 13 lines. Until then the recount names them as ahead.
 3. Two retired sets need an obsolete row, each with the date and the note of section 3 as its `why`: `ore.TEMPLATED.retired_<date>_never_shown` (3 files, 139 units, 5,584 words) and `ore.ELEMENT_PAIR.retired_<date>_never_shown` (25 files, 137 units, 1,417 words). The row `ore.TEMPLATED.retired.in_candidates` gains the 34 units of `tpl_chapters`.
 4. `tpl_chapters · TEMPLATED · ground` has 44 units, not 43, and nothing out of reach.
-5. `tpl_stars · STAR · reading` counts 18 lines as out of reach, and a chart born 1900 to 1905 reaches them. Its count follows the owner's answer to the question of section 5. `tpl_depth · TEMPLATED · bond.none_hard` and `tpl_domains · domain_note` keep 1 out of reach each. The three code variables of class C stay dormant.
+5. `tpl_stars · STAR · reading` has 190 units, not 172, and nothing out of reach: a chart born 1900 to 1905 reaches the 18 lines, and the owner ruled to keep them (Q22, 2026-12-05). `tpl_depth · TEMPLATED · bond.none_hard` and `tpl_domains · domain_note` keep 1 out of reach each. The three code variables of class C stay dormant.
 6. `tpl_depth · STRUCTURE · status` keeps 19 out of reach until class B is done.
 7. Section 12 of `work/2/base/counts.md` is settled for 17 of its 23 units: the ten `early.b` decade lines and the six punish alternates are out of reach by rule, and the ground alternate is reachable.
 
@@ -139,8 +135,8 @@ The map lives in `Reading/Database/datamap/`. Step 7 brings 29 variables in step
 
 The proof of every unit of class A is a rule in code, cited in its row. Two runs stand beside the rules.
 
-- The before and after run. 76,200 charts, births 1900 to 2026 (every year the app offers), one day and 24 hours a month, both genders, one birth in twelve with no hour, through every resolver, with 2026-12-04 as today. Before and after the retirement on the scratch copy it drew the same 1,644 unit keys the same number of times, read the same 1,177 year keys, and gave the same hash of every string on all 13 page models. The 18 held star lines were drawn 6,956 times, written.
-- What that run cannot see. A chart it does not hold: the line of class E is reached by 10 charts in 413,101, and the first run of this brief (51,000 charts, births 1940 to 2024) missed the star lines of class D because of its years. A day other than 2026-12-04 as today. A lead that falls on one day of a year: each chart reads the Almanac on one day, so a birthday that starts a decade is seldom met, and the two lines of the decade mark rest on the rule in code and on the 255,855 such birthdays the buddy check ran. And the count of keys does not see the 137 lines of step 5 at all, because they are not keyed units.
+- The before and after run. 76,200 charts, births 1900 to 2026 (every year the app offers), one day and 24 hours a month, both genders, one birth in twelve with no hour, through every resolver, with 2026-12-04 as today. Before and after the retirement on the scratch copy it drew the same 1,644 unit keys the same number of times, read the same 1,177 year keys, and gave the same hash of every string on all 13 page models. The 18 star lines of class E were drawn 6,956 times, written.
+- What that run cannot see. A chart it does not hold: the ground line of class E is reached by 10 charts in 413,101, and the first run of this brief (51,000 charts, births 1940 to 2024) missed the star lines of class E because of its years. A day other than 2026-12-04 as today. A lead that falls on one day of a year: each chart reads the Almanac on one day, so a birthday that starts a decade is seldom met, and the two lines of the decade mark rest on the rule in code and on the 255,855 such birthdays the buddy check ran. And the count of keys does not see the 137 lines of step 5 at all, because they are not keyed units.
 - Step 5 rests on the code search: no file under `src` reads `carry.catalyst` or `carry.friction`, and the only reader of a carry cell takes six other states (`components/journey/journeyData.js:619` to 628). The hash of the page strings is the second witness. The buddy check showed that it moves when a carry line a reader sees is dropped.
 
 Not confirmed:
@@ -156,7 +152,7 @@ Not confirmed:
 
 The buddy check is `work/11/CHECK.md`. What changed in this brief and in the list:
 
-- Must fix: the 18 `STAR <id> · reading.hour.lived` lines moved from class A to class D, with the reason and the question for the owner (A recommended: keep them). The old step 4 is gone and the steps are numbered again. Class A is 310 units, 7,744 words, 29 files. Class D is 20 units, 910 words, 3 files. The `meta` block of the list, its group names and the 18 rows are corrected.
+- Must fix: the 18 `STAR <id> · reading.hour.lived` lines moved out of class A, with the reason and a question for the owner (since answered, below). The old step 4 is gone and the steps are numbered again. Class A is 310 units, 7,744 words, 29 files. The `meta` block of the list, its group names and the 18 rows are corrected.
 - The run: its years are widened to births 1900 to 2026 and it now hashes every page string. Section 7 says what it sees, what it cannot see, and that step 5 rests on the code search.
 - Step 6: the order of the map tool and the twin tool is given, with the reason. The 95 twins are named as part of the change.
 - Step 7 is new: the recount and the edit of 29 variables of `variables.json`, with the four the loader does not let a session edit. Section 6 is cut down to what is left for the owner of the map.
@@ -168,3 +164,7 @@ After the second check (`work/11/RECHECK.md`), the same day:
 - Step 7: the sentence added to `notes` reads "1 line retired" where one line is retired.
 - The list: the 162 rows whose proof cited the first run of 51,000 charts now cite the run of 76,200 charts (births 1900 to 2026) beside it. Each was checked against that run: 145 keys are drawn 0 times, and the 17 lines of the Almanac copy are proven by the before and after run. The two rows of the decade mark say what a run cannot show for them.
 - Step 7 says that `variables.json` is edited by hand and that the map tool writes the other six files. Section 7 names one more thing the run cannot see.
+
+After the owner's ruling Q22 of 2026-12-05 ("Keep them"):
+
+- The 18 Hour Gate lines moved from class D to class E. The question for the owner is taken out. Class D is 2 units, 34 words, 2 files. Class E is 19 units, 894 words, 2 files. The `meta` block of the list and the 18 rows say the same. Nothing changes in class A or in the steps.
