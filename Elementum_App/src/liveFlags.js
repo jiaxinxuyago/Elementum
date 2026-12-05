@@ -128,3 +128,12 @@ export const ENG7_LIVE = false;
 // domainsResolve.js). Node tools (golden tests, coverage, the audit pages) have no build flag: ELM_DOM7=1 turns it on
 // there, and a resolver call can pass { dom7: true | false } to read either state. Flip to true only on the owner's word.
 export const DOM7_LIVE = false;
+
+// ENG8_LIVE — the 节 table rebuilt from a fuller solar theory (owner ENG8 A, 2026-12-05). The older table runs up to
+// 14 minutes before the published instants. The new one is within a minute of the 60 instants the Hong Kong
+// Observatory publishes for 2020 and 2024 to 2027 (tools/build-solar-terms.mjs --check). A birth in the minutes
+// between the two tables takes the month pillar of the other side, and the year pillar at 立春
+// (tools/qa-term-table-impact.mjs lists them). Off here means the dev link's new version only (ENG8 in
+// designPass.js). Flip to true only on the owner's word, raise ENGINE_VERSION in the same commit, then delete the
+// older table (src/engine/almanac/solarTermsOlder.js and setLegacyTermTable).
+export const ENG8_LIVE = false;

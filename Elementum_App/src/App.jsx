@@ -30,6 +30,7 @@ import LoadingScreen from './components/LoadingScreen.jsx';
 // Eager — cross-cutting providers + the dashboard shell (layout/nav wrapper).
 import DashboardShell from './components/dashboard/DashboardShell.jsx';
 import { UpgradeModalProvider, UpgradeModalHost, useUpgrade } from './components/dashboard/UpgradeModal.jsx';
+import DayMasterChangeNote from './components/DayMasterChangeNote.jsx';
 import { PURCHASE_INTENT_KEY } from './components/dashboard/AuthModal.jsx';
 import PasswordRecoveryModal from './components/dashboard/PasswordRecoveryModal.jsx';
 // Eager — the persistent dashboard chrome: the static D13 tab bar + the
@@ -843,6 +844,8 @@ export default function App() {
             {DASHBOARD_TAB[screen] && <ReadingTabBar active={DASHBOARD_TAB[screen]} onTab={routeTab} />}
             {/* Upgrade modal overlays only the phone frame (DES_04 §21) */}
             <UpgradeModalHost />
+            {/* ENG6-LIVE A: once, to a reader whose Day Master changed with the birth instant */}
+            <DayMasterChangeNote show={!!DASHBOARD_TAB[screen]} />
             {/* Return trip from a password-reset email (authContext recovery). */}
             <PasswordRecoveryModal />
           </PhoneFrame>

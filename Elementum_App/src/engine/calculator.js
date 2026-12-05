@@ -6,7 +6,9 @@
 // Output: Canonical JSON chart per DEV_01 §4.
 // ===================================================================
 
-import { termInstant } from './almanac/solarTerms.js';
+import { termInstant, setLegacyTermTable } from './almanac/solarTerms.js';
+// ENG8: the older 节 table, set by the app's store wherever the older version shows. Delete with ENG8_LIVE.
+export { setLegacyTermTable };
 
 // ---------- Engine version (chart-cache invalidation) ----------
 // Bump this WHENEVER the chart math changes (calculator / buildEnergyChart /

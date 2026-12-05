@@ -7,8 +7,8 @@
 // ===================================================================
 
 import { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
-import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow, setLegacyChapterTurn, setLegacyBirthInstant } from '../engine/index.js';
-import { ENG1, ENG5, ENG6, ENG7 } from '../designPass.js';
+import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow, setLegacyChapterTurn, setLegacyBirthInstant, setLegacyTermTable } from '../engine/index.js';
+import { ENG1, ENG5, ENG6, ENG7, ENG8 } from '../designPass.js';
 import { utcOffsetMinutesAt } from '../lib/birthZone.js';
 import { supabase } from '../infra/supabase.js';
 import { effectiveTier } from '../infra/entitlement.js';
@@ -67,6 +67,10 @@ function writeTierCache(userId, tier, hasFounding, hasSelfReport) {
 // null-chart default fallback. Versioned keys; a parse failure falls back cleanly.
 const BIRTH_KEY = 'elementum_birthdata_v1';
 const CHART_KEY = 'elementum_chart_v1';
+// ENG6-LIVE A (owner 2026-12-05): "a one-time note to readers whose Day Master changed". When the birth instant
+// reading first recomputes a stored chart and the day stem moves, the two stems are kept here until the reader
+// closes the note (components/DayMasterChangeNote.jsx).
+const DM_CHANGE_KEY = 'elementum_dmchange_v1';
 function readJSON(key) { try { return JSON.parse(localStorage.getItem(key) || 'null'); } catch { return null; } }
 
 // A persisted chart is only trusted if it was computed by the CURRENT engine.
@@ -105,7 +109,10 @@ setLegacyChapterTurn(!ENG5);
 // ENG6 with ENG3 and ENG4 (owner 2026-12-04): the birth instant is read once, in the birthplace's zone, on the
 // dev link's new version. Where it is off the cache key is unchanged, so elementum.life keeps its cached chart.
 setLegacyBirthInstant(!ENG6);
-const FLOW_MODE = `${ENG1 ? 'terms' : 'older'}${ENG5 ? '+birthday' : ''}${ENG6 ? '+instant' : ''}${ENG7 ? '+window3' : ''}`;
+// ENG8 (owner 2026-12-05): the 节 table from the fuller solar theory, on the dev link's new version. Where it is
+// off the cache key is unchanged, so elementum.life keeps its cached chart.
+setLegacyTermTable(!ENG8);
+const FLOW_MODE = `${ENG1 ? 'terms' : 'older'}${ENG5 ? '+birthday' : ''}${ENG6 ? '+instant' : ''}${ENG7 ? '+window3' : ''}${ENG8 ? '+terms2' : ''}`;
 
 // Returns the chart to seed state with: the cached chart if its engine version
 // matches AND it was computed today; otherwise a fresh recompute from birthData
@@ -122,7 +129,15 @@ function loadInitialChart() {
     return stored.chart;
   }
   const birth = readJSON(BIRTH_KEY) || INITIAL_BIRTH_DATA;
-  if (isCompleteBirthData(birth)) return computeChart(birth);
+  if (isCompleteBirthData(birth)) {
+    const fresh = computeChart(birth);
+    // the stored chart was read before the birth instant, this one after it, and the Day Master differs
+    const from = stored?.chart?.dayMaster?.stem, to = fresh?.dayMaster?.stem;
+    if (ENG6 && from && to && from !== to && !(stored.flow || '').includes('+instant')) {
+      try { localStorage.setItem(DM_CHANGE_KEY, JSON.stringify({ from, to })); } catch { /* storage unavailable: no note */ }
+    }
+    return fresh;
+  }
   // Stale-dated cache with no recomputable birth data (shouldn't happen —
   // birthData persists alongside the chart): better than serving a wrong today.
   return stored?.chart ?? null;
@@ -132,6 +147,12 @@ export function ChartProvider({ children }) {
   const { user } = useAuth();
   const [birthData, setBirthData] = useState(() => readJSON(BIRTH_KEY) || INITIAL_BIRTH_DATA);
   const [chart, setChart] = useState(loadInitialChart);
+  // after the chart, so a change found by loadInitialChart is already stored
+  const [dayMasterChange, setDayMasterChange] = useState(() => readJSON(DM_CHANGE_KEY));
+  const dismissDayMasterChange = useCallback(() => {
+    setDayMasterChange(null);
+    try { localStorage.removeItem(DM_CHANGE_KEY); } catch { /* storage unavailable */ }
+  }, []);
   // Boot from the per-user cache (last server-confirmed tier); the entitlement
   // fetch below refreshes it as soon as the session is known.
   const [tier, setTier] = useState(() => readTierCache(user?.id)?.tier || 'free');
@@ -262,12 +283,14 @@ export function ChartProvider({ children }) {
   const resetFlow = useCallback(() => {
     setBirthData(INITIAL_BIRTH_DATA);
     setChart(null);
-    try { localStorage.removeItem(BIRTH_KEY); localStorage.removeItem(CHART_KEY); } catch { /* storage unavailable (private mode) — ignore */ }
+    setDayMasterChange(null);
+    try { localStorage.removeItem(BIRTH_KEY); localStorage.removeItem(CHART_KEY); localStorage.removeItem(DM_CHANGE_KEY); } catch { /* storage unavailable (private mode) — ignore */ }
   }, []);
 
   const value = useMemo(
     () => ({
       birthData, updateBirthData, setBirthData,
+      dayMasterChange, dismissDayMasterChange,
       chart, setChart,
       tier, setTier,
       hasSelfReport, purchaseSelfReport, setHasSelfReport,
@@ -275,7 +298,7 @@ export function ChartProvider({ children }) {
       compatResult, setCompatResult,
       resetFlow,
     }),
-    [birthData, chart, tier, hasSelfReport, hasFounding, refreshEntitlements, compatResult, purchaseSelfReport, setHasSelfReport, updateBirthData, resetFlow]
+    [dayMasterChange, dismissDayMasterChange, birthData, chart, tier, hasSelfReport, hasFounding, refreshEntitlements, compatResult, purchaseSelfReport, setHasSelfReport, updateBirthData, resetFlow]
   );
 
   return <ChartContext.Provider value={value}>{children}</ChartContext.Provider>;
