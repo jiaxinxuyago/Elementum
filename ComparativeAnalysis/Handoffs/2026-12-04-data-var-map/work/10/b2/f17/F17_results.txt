@@ -1,0 +1,35 @@
+F17: the Mentor's first-use notice and the request sent after the reader agrees (f17.mjs). The reader is Advisor and owns a
+Self-Report (the fullest case). Clock set to 5 December 2026 10:00. Two messages sent; the last request is recorded.
+
+live build, ab3f148 (5220)
+  request keys: ['context', 'messages']   context keys: ['identity', 'pillars', 'positionalTenGods', 'elementFaces', 'composition', 'today', 'dailyGuidance', 'currents', 'yearFlow', 'lifeChapters', 'selfReport', 'authoredVoice']   context characters: 9976
+  personal items found in the context: ['the Self-Report text', 'a selfReport field', 'the composed Self-Report']   (looked for: the Self-Report text, a selfReport field, the composed Self-Report, the email, the account id, the birth place (Beijing), gender, a birth date field, the birth date 1995-04-29, a name field, the token)
+  messages: ['assistant', 'user', 'assistant', 'user']
+
+live build, with F17 and B23 (5221)
+  request keys: ['context', 'messages']   context keys: ['identity', 'pillars', 'positionalTenGods', 'elementFaces', 'composition', 'today', 'dailyGuidance', 'currents', 'yearFlow', 'lifeChapters', 'selfReport', 'authoredVoice']   context characters: 9976
+  personal items found in the context: ['the Self-Report text', 'a selfReport field', 'the composed Self-Report']   (looked for: the Self-Report text, a selfReport field, the composed Self-Report, the email, the account id, the birth place (Beijing), gender, a birth date field, the birth date 1995-04-29, a name field, the token)
+  messages: ['assistant', 'user', 'assistant', 'user']
+
+dev link build, ab3f148, new view (5220)
+  request keys: ['context', 'messages']   context keys: ['identity', 'pillars', 'positionalTenGods', 'elementFaces', 'composition', 'today', 'dailyGuidance', 'currents', 'yearFlow', 'lifeChapters', 'authoredVoice']   context characters: 9280
+  personal items found in the context: none   (looked for: the Self-Report text, a selfReport field, the composed Self-Report, the email, the account id, the birth place (Beijing), gender, a birth date field, the birth date 1995-04-29, a name field, the token)
+  messages: ['assistant', 'user', 'assistant', 'user']
+
+dev link build, with F17 and B23, new view (5221)
+  request keys: ['context', 'messages']   context keys: ['identity', 'pillars', 'positionalTenGods', 'elementFaces', 'composition', 'today', 'dailyGuidance', 'currents', 'yearFlow', 'lifeChapters', 'authoredVoice']   context characters: 9280
+  personal items found in the context: none   (looked for: the Self-Report text, a selfReport field, the composed Self-Report, the email, the account id, the birth place (Beijing), gender, a birth date field, the birth date 1995-04-29, a name field, the token)
+  messages: ['assistant', 'user', 'assistant', 'user']
+
+dev link build, with F17 and B23, the "before" view (5221)
+  request keys: ['context', 'messages']   context keys: ['identity', 'pillars', 'positionalTenGods', 'elementFaces', 'composition', 'today', 'dailyGuidance', 'currents', 'yearFlow', 'lifeChapters', 'selfReport', 'authoredVoice']   context characters: 9976
+  personal items found in the context: ['the Self-Report text', 'a selfReport field', 'the composed Self-Report']   (looked for: the Self-Report text, a selfReport field, the composed Self-Report, the email, the account id, the birth place (Beijing), gender, a birth date field, the birth date 1995-04-29, a name field, the token)
+  messages: ['assistant', 'user', 'assistant', 'user']
+
+The notice's words (the strong part), from the run log:
+  live build before and after:  "your chart and life context are sent to our AI provider (Anthropic)"   (F17_live_before.png, F17_live_after.png: pixel identical)
+  dev link, new view, before:   "your chart and life context are sent to our AI provider (Anthropic)"
+  dev link, new view, after:    "your chart and your messages are sent to our AI provider (Anthropic)"   (F17_dev_after.png)
+  dev link, "before" view:      "your chart and life context are sent to our AI provider (Anthropic)"   (F17_dev_after_beforeview.png)
+The worker (workers/llm/index.js, read, not changed) passes on to Anthropic the voice charter, the context string and the last 12
+messages, nothing else: not the token, not the account id.

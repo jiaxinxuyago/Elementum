@@ -139,6 +139,8 @@ edit "$J/GOD/NO_SUCH_VARIABLE.template.json" '{"slot":"year","member":"year","st
 node tools/build-data-var-map.mjs --check 2>&1 | grep -v "^✗ data\|files that repeat" | out; echo "exit ${PIPESTATUS[0]}"
 node tools/build-data-var-map.mjs 2>&1 | grep -v "^✓ data\|documents:" | out; echo "exit ${PIPESTATUS[0]}"
 grep -c 'BUILDER 11' "$J/GOD/NO_SUCH_VARIABLE.template.json"
+echo "\$ node tools/build-template-twins.mjs   (round 3, second builder: the twin tool holds it too and ends with exit 1)"; node tools/build-template-twins.mjs 2>&1 | grep -v "^✓" | out; echo "exit ${PIPESTATUS[0]}"
+grep -c 'BUILDER 11' "$J/GOD/NO_SUCH_VARIABLE.template.json"
 rm "$J/GOD/NO_SUCH_VARIABLE.template.json"
 
 step "12. (S4) a line the map counts is deleted from the station, and the cure is run: the template says the line is missing"

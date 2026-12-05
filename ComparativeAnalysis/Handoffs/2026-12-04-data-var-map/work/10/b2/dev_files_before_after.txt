@@ -1,0 +1,55 @@
+The dev link build (VITE_DEVTOOLS=1), before = ab3f148, after = ab3f148 with F17 and B23. Minified, as it ships.
+
+before: 338 files   after: 338 files
+gone: 0  
+new: 0  
+same name and same bytes: 313
+renamed (the hash in the name changed): 23
+same name, other bytes: 2  index.html, sw.js
+
+every file that changed its name or its bytes, with the names of chunks taken out:
+  OTHER CODE  assets/AIConsultantScreen-DUrbY6d4.js  ->  assets/AIConsultantScreen-DnrNAI67.js   (12800 -> 12823 bytes)
+  same code   assets/AlmanacViews-DX8-lTBv.js  ->  assets/AlmanacViews-DXhwKf9G.js
+  same code   assets/BackBar-1KqL-JVS.js  ->  assets/BackBar-Dk9PLkSB.js
+  same code   assets/ChartResonanceScreen-DMUN8fjd.js  ->  assets/ChartResonanceScreen-3vr85o-N.js
+  same code   assets/CodexScreen-BSJomThn.js  ->  assets/CodexScreen-OyQQzU87.js
+  same code   assets/CompatFriendFlow-CKV0kUnx.js  ->  assets/CompatFriendFlow-BhwhjJop.js
+  same code   assets/DayPage-D-_DEGsM.js  ->  assets/DayPage-DwuB8Y3c.js
+  same code   assets/DevBar-CO8YFe5Q.js  ->  assets/DevBar-ClrCU0Cr.js
+  same code   assets/ElementalDrawScreen-oP_wpT9g.js  ->  assets/ElementalDrawScreen-DEVrjsQU.js
+  same code   assets/EnergyManualScreen-DeHPiXGz.js  ->  assets/EnergyManualScreen-DYW9z4L8.js
+  same code   assets/HorizonHeader-zOvJC2Yf.js  ->  assets/HorizonHeader-gKFC4gCz.js
+  same code   assets/MonthPage-ByCYNnRl.js  ->  assets/MonthPage-BFKuuyVg.js
+  same code   assets/ReadingDayMasterScreen-Cr4c2wb-.js  ->  assets/ReadingDayMasterScreen-Bg2s0nrQ.js
+  same code   assets/ReadingPillarChartScreen-DnlmYkxU.js  ->  assets/ReadingPillarChartScreen-BD7hHJuV.js
+  same code   assets/SelfReportScreen-JbUW_P4n.js  ->  assets/SelfReportScreen-C7AAFsi2.js
+  same code   assets/YearPage-CITO-whI.js  ->  assets/YearPage-kyagfEW0.js
+  same code   assets/appCore-B1BeSnSV.js  ->  assets/appCore-BaUBSEKE.js
+  same code   assets/index-DwlLbH9c.js  ->  assets/index-4tp4HDC8.js
+  same code   assets/journeyDefs-xjSX_9zm.js  ->  assets/journeyDefs-DFCN33FF.js
+  same code   assets/paperPage-B5WXXBAq.js  ->  assets/paperPage-C7gyEaBX.js
+  same code   assets/pillars-CvKsAAVS.js  ->  assets/pillars-TsgoOQ1x.js
+  same code   assets/readingResolve-lK5UWnLg.js  ->  assets/readingResolve-DTlLDGlN.js
+  same code   assets/useReading-BwZ0bNfv.js  ->  assets/useReading-h5x8_l5G.js
+  same code   index.html  ->  index.html
+  OTHER CODE  sw.js  ->  sw.js   (4385 -> 4385 bytes)
+
+23 of 25 changed files hold the same code but for chunk names. 2 hold other code: assets/AIConsultantScreen.js, sw.js
+
+--- what changed in assets/AIConsultantScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  1 pieces only before, 3 pieces only after
+  before: children:`your chart and life context are sent to our AI provider (Anthropic)`}
+  after:  children:`your chart and ${
+  after:  C?`your messages`:`life context`}
+  after:   are sent to our AI provider (Anthropic)`}
+
+--- what changed in sw.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  4 pieces only before, 4 pieces only after
+  before: url:"assets/index.js",
+  after:  url:"assets/index.css",
+  before: url:"assets/index.css",
+  after:  url:"assets/index.js",
+  before: url:"assets/CompatFriendFlow.js",
+  after:  url:"assets/CompatFriendFlow.css",
+  before: url:"assets/CompatFriendFlow.css",
+  after:  url:"assets/CompatFriendFlow.js",

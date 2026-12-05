@@ -1,0 +1,40 @@
+The dev bar walked (devbar_walk.mjs) on VITE_DEVTOOLS=1 builds served by vite preview: before_build = ab3f148 (5220), after_build and
+after_build2 = ab3f148 with F17 and B23 (5221), one at a time. Every key of the walk's record, before against after:
+  before_build vs after_build: 17 keys, 0 differ []
+  before_build vs after_build2: 17 keys, 0 differ []
+  after_build: Jump to Screen 25 of 25 | doors {'life chapters': 'chapters', 'blueprint': 'blueprint', 'album': 'catalogue'} | device shell {'on': True, 'off': True}
+  the map JSON fetched before the Schema tab opens: False | on the Schema tab: ['/assets/dataVarMap.generated-*.json'] | 136 pages · 1050 fields · 359 variables · 133 axes
+  the Schema tab names the page on show (hook and tab agree):
+    app-today        ['almanac.hub']  rows 36, found on screen 36
+    app-year         ['almanac.year']  rows 22, found on screen 22
+    app-profile      ['profile']  rows 6, found on screen 5
+    app-pillars      ['profile.chart']  rows 14, found on screen 13
+    app-codex        ['codex.entry', 'codex.hub']  rows 13, found on screen 13
+    app-consultant   ['guidance.mentor']  rows 15, found on screen 1
+    chart-resonance  ['profile.hour.intro']  rows 0, found on screen 0
+  Axes: {'button': 'Axes · 133', 'rows': 133} | Flags rows: 7
+  before view: {'html_class': 'dp-before', 'pressed': ['Before the pass', 'Desktop frame'], 'guidance': 'YOUR GUIDANCE Paths Forward Five ways to walk with your chart, from a daily question to a '}
+  new view: {'html_class': 'dp1 dp2', 'guidance': '9:41 ●●● ⌃ ▮ YOUR READING YOU ARE The Blade Birth chart › Mind mode. Your chart is heavies'}
+  page errors: []
+
+Screens (1280 x 900):
+  before vs after  devbar_before_view DIFFERENT  99 pixels, box (258, 35, 837, 878)
+  before vs after  devbar_chart_tab DIFFERENT  45 pixels, box (647, 28, 1037, 872)
+  before vs after  devbar_new_view identical  1280x900  sha256 c05dea8c70c762fa
+  before vs after  devbar_schema_flags identical  1280x900  sha256 bc53f8b2d628e15f
+  before vs after  devbar_schema_page identical  1280x900  sha256 46fb4a2bef2d76cf
+  before vs after  5 screens compared, 2 differences
+  after vs after2  devbar_before_view DIFFERENT  82 pixels, box (258, 35, 568, 878)
+  after vs after2  devbar_chart_tab DIFFERENT  45 pixels, box (647, 28, 1037, 872)
+  after vs after2  devbar_new_view identical  1280x900  sha256 c05dea8c70c762fa
+  after vs after2  devbar_schema_flags identical  1280x900  sha256 bc53f8b2d628e15f
+  after vs after2  devbar_schema_page identical  1280x900  sha256 46fb4a2bef2d76cf
+  after vs after2  5 screens compared, 2 differences
+  before vs after2 devbar_before_view DIFFERENT  17 pixels, box (679, 559, 837, 695)
+  before vs after2 devbar_chart_tab identical  1280x900  sha256 6dd497e96e8f0746
+  before vs after2 devbar_new_view identical  1280x900  sha256 c05dea8c70c762fa
+  before vs after2 devbar_schema_flags identical  1280x900  sha256 bc53f8b2d628e15f
+  before vs after2 devbar_schema_page identical  1280x900  sha256 46fb4a2bef2d76cf
+  before vs after2 5 screens compared, 1 differences
+The two screens that differ also differ between two runs of the same build (after vs after2): a few scattered pixels on the
+edges of the dev bar and the phone frame. Run noise, not a change.

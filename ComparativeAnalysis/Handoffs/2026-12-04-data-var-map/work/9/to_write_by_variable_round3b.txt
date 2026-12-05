@@ -1,0 +1,31 @@
+tpl_year · tease                           to write 116  of the sign due   0   map units 120 written 4
+tpl_year · lived.world                     to write  80  of the sign due   0   map units 90 written 10
+MEASURES.function_line                     to write  75  of the sign due   0   map units 75 written 0
+tpl_year · world                           to write  70  of the sign due   0   map units 90 written 20
+tpl_almanac · GOD · month_line             to write  60  of the sign due   0   map units 60 written 0
+image.year_sign                            to write  59  of the sign due   0   map units 60 written 1
+tpl_year · title.animal                    to write  57  of the sign due   0   map units 60 written 3
+ELEMENT_GOD.edge_latent                    to write  50  of the sign due   0   map units 50 written 0
+tpl_almanac · ENERGY · day_portrait        to write  34  of the sign due   0   map units 34 written 0
+tpl_almanac · ENERGY · month_portrait      to write  34  of the sign due   0   map units 34 written 0
+MEASURES.day_line                          to write  30  of the sign due   0   map units 30 written 0
+MEASURES.pair_line                         to write  21  of the sign due   0   map units 21 written 0
+MEASURES.domain_line                       to write   9  of the sign due   0   map units 9 written 0
+tpl_year · lived.worldname                 to write   8  of the sign due   0   map units 9 written 1
+MEASURES.pair_ask                          to write   7  of the sign due   0   map units 7 written 0
+tpl_year · worldname                       to write   7  of the sign due   0   map units 9 written 2
+MEASURES.day_ask                           to write   5  of the sign due   0   map units 5 written 0
+MEASURES.domain_ask                        to write   3  of the sign due   0   map units 3 written 0
+tpl_year · animal                          to write   0  of the sign due  25   map units 25 written 42
+tpl_year · closing                         to write   0  of the sign due   3   map units 3 written 6
+tpl_year · feel                            to write   0  of the sign due  17   map units 17 written 34
+tpl_year · lived.animal                    to write   0  of the sign due  25   map units 25 written 13
+tpl_year · lived.closing                   to write   0  of the sign due   3   map units 3 written 3
+tpl_year · lived.feel                      to write   0  of the sign due  17   map units 17 written 17
+tpl_year · lived.makeup                    to write   0  of the sign due  17   map units 17 written 17
+tpl_year · lived.mantra                    to write   0  of the sign due  17   map units 17 written 17
+tpl_year · lived.seasons                   to write   0  of the sign due  13   map units 13 written 13
+tpl_year · makeup                          to write   0  of the sign due  17   map units 17 written 34
+tpl_year · mantra                          to write   0  of the sign due  17   map units 17 written 34
+tpl_year · seasons                         to write   0  of the sign due  13   map units 13 written 26
+variables 30 to write (not the sign due) 725 of the sign due 184 all 909

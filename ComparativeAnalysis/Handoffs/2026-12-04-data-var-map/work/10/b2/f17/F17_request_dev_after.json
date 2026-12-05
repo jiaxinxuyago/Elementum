@@ -1,9 +1,9 @@
 {
+ "requests_sent": 2,
  "request_keys": [
   "context",
   "messages"
  ],
- "headers_sent": "Content-Type, Authorization (the session token of the account, read by our worker and not passed on)",
  "messages": [
   {
    "role": "assistant",
@@ -12,6 +12,14 @@
   {
    "role": "user",
    "content": "What should I pay attention to this month?"
+  },
+  {
+   "role": "assistant",
+   "content": "A test reply."
+  },
+  {
+   "role": "user",
+   "content": "And next month?"
   }
  ],
  "context_keys": [
@@ -27,6 +35,20 @@
   "lifeChapters",
   "authoredVoice"
  ],
+ "context_chars": 9280,
+ "holds": {
+  "the Self-Report text": false,
+  "a selfReport field": false,
+  "the composed Self-Report": false,
+  "the email": false,
+  "the account id": false,
+  "the birth place (Beijing)": false,
+  "gender": false,
+  "a birth date field": false,
+  "the birth date 1995-04-29": false,
+  "a name field": false,
+  "the token": false
+ },
  "context_leaves": [
   "identity.stem",
   "identity.element",

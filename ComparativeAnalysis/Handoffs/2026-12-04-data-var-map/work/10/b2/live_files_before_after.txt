@@ -1,63 +1,158 @@
-The live build (no dev tools), before B23 (ab3f148 with F17) against after B23. Minified, as it ships.
-In a minified build the short names of variables change with any change to the main chunk, so the code is compared
-in live_files_before_after_unminified.txt (the same two trees built with --minify false).
+(b) The live build (no VITE_DEVTOOLS), before = ab3f148 as committed (clean worktree wtH0), after = ab3f148 with F17 and B23 (wtH).
+Built 2026-12-05 by b23/builds.sh and builds_after.sh (the after builds made again once the code was final). Part 1: the minified build,
+as it ships. Part 2: the same two trees built with --minify false, where the code can be read: the minifier gives local variables
+one-letter names by the order of the imports, so a file whose imports changed only their chunk names still shows other one-letter
+names in Part 1. Part 2 takes out the chunk names and the short names of exports.
 
+===== Part 1: minified
 before: 335 files   after: 334 files
-gone: 1  assets/DevBar-CMbLVTVb.js
+gone: 1  assets/DevBar-Coz_U7r_.js
 new: 0  
 same name and same bytes: 310
 renamed (the hash in the name changed): 22
 same name, other bytes: 2  index.html, sw.js
 
 every file that changed its name or its bytes, with the names of chunks taken out:
-  OTHER CODE  assets/AIConsultantScreen-D610Sos7.js  ->  assets/AIConsultantScreen-CwIvPUns.js   (12873 -> 12873 bytes)
-  OTHER CODE  assets/AlmanacViews-2fCC3Wi0.js  ->  assets/AlmanacViews-JGZOVU0W.js   (58605 -> 58607 bytes)
-  OTHER CODE  assets/BackBar-C6IEdiU6.js  ->  assets/BackBar-Tx5h4038.js   (515 -> 515 bytes)
-  OTHER CODE  assets/ChartResonanceScreen-Lkp54Yqn.js  ->  assets/ChartResonanceScreen-DyiQ0eBN.js   (7325 -> 7325 bytes)
-  OTHER CODE  assets/CodexScreen-BvKGjNij.js  ->  assets/CodexScreen-CIqD5YZ6.js   (9526 -> 9526 bytes)
-  OTHER CODE  assets/CompatFriendFlow-xp6FN6bS.js  ->  assets/CompatFriendFlow-C-tf1sVo.js   (23421 -> 23418 bytes)
-  OTHER CODE  assets/DayPage-C2lLLNYo.js  ->  assets/DayPage-B2r328xh.js   (5663 -> 5663 bytes)
-  OTHER CODE  assets/ElementalDrawScreen-B9SUwzTj.js  ->  assets/ElementalDrawScreen-Dck4xUoA.js   (7714 -> 7714 bytes)
-  OTHER CODE  assets/EnergyManualScreen-Dfo3NdTt.js  ->  assets/EnergyManualScreen-BINX0DQq.js   (7544 -> 7544 bytes)
-  OTHER CODE  assets/HorizonHeader-Cm6AP5qY.js  ->  assets/HorizonHeader-BHBelnR8.js   (3903 -> 3903 bytes)
-  OTHER CODE  assets/MonthPage-CQn8sEN6.js  ->  assets/MonthPage-Du7M8g8t.js   (6318 -> 6318 bytes)
-  OTHER CODE  assets/ReadingDayMasterScreen-CB1z3GGp.js  ->  assets/ReadingDayMasterScreen-DzoHaOm9.js   (12072 -> 12072 bytes)
-  OTHER CODE  assets/ReadingPillarChartScreen-4Ot3eVe0.js  ->  assets/ReadingPillarChartScreen-CQbFstad.js   (6020 -> 6020 bytes)
-  OTHER CODE  assets/SelfReportScreen-uCXAL-zc.js  ->  assets/SelfReportScreen-C8OeHHL_.js   (12279 -> 12284 bytes)
-  OTHER CODE  assets/YearPage-CVdaoWvY.js  ->  assets/YearPage-BscMw4wA.js   (4545 -> 4545 bytes)
-  OTHER CODE  assets/appCore-qWTygL6U.js  ->  assets/appCore-DYjiqG7R.js   (315334 -> 315330 bytes)
-  OTHER CODE  assets/index-BbVR8IKP.js  ->  assets/index-nSUolYsr.js   (703101 -> 702867 bytes)
-  OTHER CODE  assets/journeyDefs-CiF4Ufom.js  ->  assets/journeyDefs-BcoXSITI.js   (18936 -> 18936 bytes)
-  OTHER CODE  assets/paperPage-C1SlbTnN.js  ->  assets/paperPage-sGOTvM5X.js   (16298 -> 16298 bytes)
-  same code   assets/pillars-DgdsBUhu.js  ->  assets/pillars-Dg1A11W8.js
-  OTHER CODE  assets/readingResolve-CLJHvgNz.js  ->  assets/readingResolve-BbmrK8aQ.js   (41138 -> 41138 bytes)
-  OTHER CODE  assets/useReading-DzWs5NgD.js  ->  assets/useReading-DVpo1zMh.js   (2015 -> 2015 bytes)
+  OTHER CODE  assets/AIConsultantScreen-DUejxTzs.js  ->  assets/AIConsultantScreen-8_X6Hyd4.js   (12800 -> 12823 bytes)
+  OTHER CODE  assets/AlmanacViews-BvozcmGF.js  ->  assets/AlmanacViews-C7NqbTrn.js   (58605 -> 58607 bytes)
+  OTHER CODE  assets/BackBar-BMqb_Vnd.js  ->  assets/BackBar-C1MKiWSg.js   (515 -> 515 bytes)
+  OTHER CODE  assets/ChartResonanceScreen-BMj2qnX_.js  ->  assets/ChartResonanceScreen-DRDc4Kgx.js   (7325 -> 7325 bytes)
+  OTHER CODE  assets/CodexScreen-B5nD9ksU.js  ->  assets/CodexScreen-CNmubyGg.js   (9526 -> 9526 bytes)
+  OTHER CODE  assets/CompatFriendFlow-ctB3mcA3.js  ->  assets/CompatFriendFlow-CiIPIdBT.js   (23421 -> 23418 bytes)
+  OTHER CODE  assets/DayPage-DIqglYpx.js  ->  assets/DayPage-1V_syPyN.js   (5663 -> 5663 bytes)
+  OTHER CODE  assets/ElementalDrawScreen-B-EQm_gG.js  ->  assets/ElementalDrawScreen-yxwtlN9S.js   (7714 -> 7714 bytes)
+  OTHER CODE  assets/EnergyManualScreen-BejctNqC.js  ->  assets/EnergyManualScreen-DGrfjrti.js   (7544 -> 7544 bytes)
+  OTHER CODE  assets/HorizonHeader-BwPGAn4x.js  ->  assets/HorizonHeader-DkPYN1nv.js   (3903 -> 3903 bytes)
+  OTHER CODE  assets/MonthPage-CMME5D2h.js  ->  assets/MonthPage-D6aoq2ai.js   (6318 -> 6318 bytes)
+  OTHER CODE  assets/ReadingDayMasterScreen-CaWxF8UG.js  ->  assets/ReadingDayMasterScreen-BTsf7MVR.js   (12072 -> 12072 bytes)
+  OTHER CODE  assets/ReadingPillarChartScreen-BlJUj8HP.js  ->  assets/ReadingPillarChartScreen-Co4BJVmd.js   (6020 -> 6020 bytes)
+  OTHER CODE  assets/SelfReportScreen-DWHemsOD.js  ->  assets/SelfReportScreen-DHul6RUF.js   (12279 -> 12284 bytes)
+  OTHER CODE  assets/YearPage-DAZ8YZIb.js  ->  assets/YearPage-DenlJ7mp.js   (4545 -> 4545 bytes)
+  OTHER CODE  assets/appCore-c7DdqBpF.js  ->  assets/appCore-RUg8ewWX.js   (315334 -> 315330 bytes)
+  OTHER CODE  assets/index-CxDZGlQJ.js  ->  assets/index-C3JHExQ9.js   (703101 -> 702867 bytes)
+  OTHER CODE  assets/journeyDefs-CVfTW1rP.js  ->  assets/journeyDefs-DLE2G7yO.js   (18936 -> 18936 bytes)
+  OTHER CODE  assets/paperPage-zKJEcQX8.js  ->  assets/paperPage-D9UVg1Ug.js   (16298 -> 16298 bytes)
+  same code   assets/pillars-CBmqJ6TP.js  ->  assets/pillars-D1k5jmOB.js
+  OTHER CODE  assets/readingResolve-BBoPxfsF.js  ->  assets/readingResolve-DDAho3oB.js   (41138 -> 41138 bytes)
+  OTHER CODE  assets/useReading-CCZFLuF1.js  ->  assets/useReading-CV6rqw3k.js   (2015 -> 2015 bytes)
   same code   index.html  ->  index.html
   OTHER CODE  sw.js  ->  sw.js   (4333 -> 4333 bytes)
 
 2 of 24 changed files hold the same code but for chunk names. 22 hold other code: assets/AIConsultantScreen.js, assets/AlmanacViews.js, assets/BackBar.js, assets/ChartResonanceScreen.js, assets/CodexScreen.js, assets/CompatFriendFlow.js, assets/DayPage.js, assets/ElementalDrawScreen.js, assets/EnergyManualScreen.js, assets/HorizonHeader.js, assets/MonthPage.js, assets/ReadingDayMasterScreen.js, assets/ReadingPillarChartScreen.js, assets/SelfReportScreen.js, assets/YearPage.js, assets/appCore.js, assets/index.js, assets/journeyDefs.js, assets/paperPage.js, assets/readingResolve.js, assets/useReading.js, sw.js
 
-the 22 renamed files, before -> after:
-  AIConsultantScreen-D610Sos7.js               -> AIConsultantScreen-CwIvPUns.js                  12873 ->    12873 bytes
-  AlmanacViews-2fCC3Wi0.js                     -> AlmanacViews-JGZOVU0W.js                        58605 ->    58607 bytes
-  BackBar-C6IEdiU6.js                          -> BackBar-Tx5h4038.js                               515 ->      515 bytes
-  ChartResonanceScreen-Lkp54Yqn.js             -> ChartResonanceScreen-DyiQ0eBN.js                 7325 ->     7325 bytes
-  CodexScreen-BvKGjNij.js                      -> CodexScreen-CIqD5YZ6.js                          9526 ->     9526 bytes
-  CompatFriendFlow-xp6FN6bS.js                 -> CompatFriendFlow-C-tf1sVo.js                    23421 ->    23418 bytes
-  DayPage-C2lLLNYo.js                          -> DayPage-B2r328xh.js                              5663 ->     5663 bytes
-  DevBar-CMbLVTVb.js                           -> gone                                 63721 bytes
-  ElementalDrawScreen-B9SUwzTj.js              -> ElementalDrawScreen-Dck4xUoA.js                  7714 ->     7714 bytes
-  EnergyManualScreen-Dfo3NdTt.js               -> EnergyManualScreen-BINX0DQq.js                   7544 ->     7544 bytes
-  HorizonHeader-Cm6AP5qY.js                    -> HorizonHeader-BHBelnR8.js                        3903 ->     3903 bytes
-  MonthPage-CQn8sEN6.js                        -> MonthPage-Du7M8g8t.js                            6318 ->     6318 bytes
-  ReadingDayMasterScreen-CB1z3GGp.js           -> ReadingDayMasterScreen-DzoHaOm9.js              12072 ->    12072 bytes
-  ReadingPillarChartScreen-4Ot3eVe0.js         -> ReadingPillarChartScreen-CQbFstad.js             6020 ->     6020 bytes
-  SelfReportScreen-uCXAL-zc.js                 -> SelfReportScreen-C8OeHHL_.js                    12279 ->    12284 bytes
-  YearPage-CVdaoWvY.js                         -> YearPage-BscMw4wA.js                             4545 ->     4545 bytes
-  appCore-qWTygL6U.js                          -> appCore-DYjiqG7R.js                            315334 ->   315330 bytes
-  index-BbVR8IKP.js                            -> index-nSUolYsr.js                              703101 ->   702867 bytes
-  journeyDefs-CiF4Ufom.js                      -> journeyDefs-BcoXSITI.js                         18936 ->    18936 bytes
-  paperPage-C1SlbTnN.js                        -> paperPage-sGOTvM5X.js                           16298 ->    16298 bytes
-  pillars-DgdsBUhu.js                          -> pillars-Dg1A11W8.js                              9507 ->     9507 bytes
-  readingResolve-CLJHvgNz.js                   -> readingResolve-BbmrK8aQ.js                      41138 ->    41138 bytes
-  useReading-DzWs5NgD.js                       -> useReading-DVpo1zMh.js                           2015 ->     2015 bytes
+===== Part 2: unminified, chunk names and short export names taken out
+before: 335 files   after: 334 files
+gone: 1  assets/DevBar-DbxxWpoP.js
+new: 0  
+same name and same bytes: 310
+renamed (the hash in the name changed): 22
+same name, other bytes: 2  index.html, sw.js
+
+every file that changed its name or its bytes, with the names of chunks taken out and the short names of exports taken out:
+  OTHER CODE  assets/AIConsultantScreen-Bl4yRgNl.js  ->  assets/AIConsultantScreen-CXuQGxMt.js   (20933 -> 20962 bytes)
+  same code   assets/AlmanacViews-CUXVFARy.js  ->  assets/AlmanacViews-VOaF8v5z.js
+  same code   assets/BackBar-bI6TwEmt.js  ->  assets/BackBar-D6-zNg7U.js
+  same code   assets/ChartResonanceScreen-DpdGEwcm.js  ->  assets/ChartResonanceScreen-CVvWivTs.js
+  same code   assets/CodexScreen-xKI8blDD.js  ->  assets/CodexScreen-Dz6kISic.js
+  same code   assets/CompatFriendFlow-7gsbvUMF.js  ->  assets/CompatFriendFlow-BDaG1Kt-.js
+  same code   assets/DayPage-CGN7hC2o.js  ->  assets/DayPage-DHuG3RJE.js
+  same code   assets/ElementalDrawScreen-CNc59eb-.js  ->  assets/ElementalDrawScreen-B7WLjbFt.js
+  same code   assets/EnergyManualScreen-Cl9NetmU.js  ->  assets/EnergyManualScreen-vQkvLzMf.js
+  same code   assets/HorizonHeader-D8InDlqK.js  ->  assets/HorizonHeader-CtmJwTzB.js
+  same code   assets/MonthPage-DY-hibCg.js  ->  assets/MonthPage-AlPXAwFV.js
+  same code   assets/ReadingDayMasterScreen-Bc0HZ9iM.js  ->  assets/ReadingDayMasterScreen-BNb8SqpV.js
+  same code   assets/ReadingPillarChartScreen-FWiAUCRq.js  ->  assets/ReadingPillarChartScreen-BHN7CTCQ.js
+  same code   assets/SelfReportScreen-BxBhRoTu.js  ->  assets/SelfReportScreen-C0G15_uQ.js
+  same code   assets/YearPage-CIJ97LTw.js  ->  assets/YearPage-Cy42-Eo1.js
+  same code   assets/appCore-IP_41C4w.js  ->  assets/appCore-5U_XKupc.js
+  OTHER CODE  assets/index-BbRpvodn.js  ->  assets/index-C8M02sdO.js   (1848717 -> 1848177 bytes)
+  same code   assets/journeyDefs-BhcfpLjE.js  ->  assets/journeyDefs-CkzXqKdS.js
+  same code   assets/paperPage-HCnotrYU.js  ->  assets/paperPage-BnWDxXDn.js
+  same code   assets/pillars-DmQ495qr.js  ->  assets/pillars-Cwwt3P6A.js
+  same code   assets/readingResolve-DlAdDROT.js  ->  assets/readingResolve-Dg1L1fLh.js
+  same code   assets/useReading-BIScV48M.js  ->  assets/useReading-Ct9mdXqY.js
+  same code   index.html  ->  index.html
+  OTHER CODE  sw.js  ->  sw.js   (4333 -> 4333 bytes)
+
+21 of 24 changed files hold the same code but for chunk names and the short names of exports. 3 hold other code: assets/AIConsultantScreen.js, assets/index.js, sw.js
+
+--- what changed in assets/AIConsultantScreen.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  1 pieces only before, 3 pieces only after
+  before:  children: "your chart and life context are sent to our AI provider (Anthropic)" }
+  after:   children: `your chart and ${
+  after:  DP2 ? "your messages" : "life context"}
+  after:   are sent to our AI provider (Anthropic)` }
+
+--- what changed in assets/index.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  45 pieces only before, 11 pieces only after
+  before: "assets/DevBar.js",
+  before: //#endregion
+  before: //#region src/designPass.js
+  before: var DESIGN_KEY = "elm.dev.design";
+  before: 
+  before: var TIERS = [
+  before: 	"free",
+  before: 
+  before: 	"seeker",
+  before: 
+  before: 	"advisor"
+  before: ];
+  before: 
+  before: var DevBar = (0,
+  before:  import_react.lazy)(() => __vitePreload(() => import("./DevBar.js"),
+  before:  __vite__mapDeps([32,
+  before: 1])));
+  after:  var DEVTOOLS_BUILD = false;
+  before:  __vite__mapDeps([33,
+  after:   __vite__mapDeps([32,
+  before:  __vite__mapDeps([34,
+  after:   __vite__mapDeps([33,
+  before:  __vite__mapDeps([35,
+  after:   __vite__mapDeps([34,
+  before: 36])));
+  after:  35])));
+  before:  __vite__mapDeps([33,
+  after:   __vite__mapDeps([32,
+  before:  __vite__mapDeps([34,
+  after:   __vite__mapDeps([33,
+  before:  __vite__mapDeps([35,
+  after:   __vite__mapDeps([34,
+  before: 36]))
+  after:  35]))
+  before: 		children: [IS_DEV && showDev && /* @__PURE__ */ (0,
+  before:  import_jsx_runtime.jsx)(import_react.Suspense,
+  before:  {
+  before: 
+  before: 			fallback: null,
+  before: 
+  before: 			children: /* @__PURE__ */ (0,
+  before:  import_jsx_runtime.jsx)(DevBar,
+  before:  {
+  before: }
+  before: )
+  before: 		}
+  before: ),
+  after:  		children: [DEVTOOLS_BUILD,
+  before: 
+  before: 		if (IS_DEV && typeof window !== "undefined") window.__screen = screen;
+  before: 
+  before: 	}
+  after:  }
+  before:  DESIGN_BEFORE,
+  before:  DESIGN_KEY,
+  before:  TIERS,
+
+--- what changed in sw.js (names of chunks taken out, the code cut into pieces at ; , { }) ---
+  6 pieces only before, 6 pieces only after
+  before: url:"assets/paperPage.js",
+  after:  url:"assets/paperPage.css",
+  before: url:"assets/paperPage.css",
+  after:  url:"assets/paperPage.js",
+  before: url:"assets/appCore.js",
+  after:  url:"assets/appCore.css",
+  before: url:"assets/appCore.css",
+  after:  url:"assets/appCore.js",
+  before: url:"assets/AlmanacViews.css",
+  after:  url:"assets/AlmanacViews.js",
+  before: url:"assets/AlmanacViews.js",
+  after:  url:"assets/AlmanacViews.css",

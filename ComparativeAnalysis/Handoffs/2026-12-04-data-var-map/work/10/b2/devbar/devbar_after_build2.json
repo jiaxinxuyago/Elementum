@@ -7,9 +7,8 @@
   "head": "DEV ONLY · NOT SHIPPED"
  },
  "requests_at_load": [
-  "/src/components/dev/DevBar.jsx",
-  "/src/components/dev/dataVarMap.generated.json",
-  "/src/components/dev/schemaPage.js"
+  "/assets/DevBar-*.js",
+  "/assets/schemaPage-*.js"
  ],
  "seed_stem": true,
  "tier_click": true,
@@ -127,7 +126,7 @@
  },
  "map_requested_before_schema_tab": false,
  "map_requested_on_schema_tab": [
-  "/src/components/dev/dataVarMap.generated.json"
+  "/assets/dataVarMap.generated-*.json"
  ],
  "schema_foot": "136 pages · 1050 fields · 359 variables · 133 axes",
  "schema_pages": {

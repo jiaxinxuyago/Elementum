@@ -206,3 +206,140 @@ The dev bar's copy grew because eight axes of up to thirty members now print the
 ## Files of this folder
 
 `PROGRESS.md` (the ledger), `QUESTIONS.md` (with the rulings), `SUMMARY.md`, `source_edits.mjs` (Part C and `held_in`), `proof_writer_value.sh` and its log (run again after round 2), `proof_station_behind.sh` with its log and the log of its full check, `cmp_builds_norm.mjs` and `builds_compare.log`, `gates.log` and `npm_check.log` (round 1), `gates_round2.log` and `npm_check_round2.log`, `engine_run2.log`. The builds were not run again in round 2: the map's source did not change, so the dev copy is byte for byte the one the builds of proof 6 used. Scratch output (the six builds, the engine dump, the copies of the source before the edits) is under `scratchpad/t9/`.
+
+## Round 3 (2026-12-05): the buddy check mended, and the year sign due
+
+The buddy check (`work/9check/CHECK.md`) failed rounds 1 and 2 on M1 and M2 and named S1 to S6. The director ruled on each and the owner ruled Q5 (option A). The first builder built all of it and stopped on a usage limit while `npm run check` ran. A second builder looked over the work, mended one gap in M2, ran every gate and every proof again, and wrote this section. All of round 3 is uncommitted work on top of the local commit `1ddca01` in `wtG`. Nothing was committed, pushed, fetched, rebased or stashed. No station JSON changed. Under `src` only `components/dev/dataVarMap.generated.json` changed.
+
+### Not done, or weak
+
+1. **Q7 waits for the owner.** The six lived variables (`tpl_year · lived.*`) carry `per_next_sign: "戊申"`, as ruled. The map's own sentence says their next lived sign is 丙午. Their 92 empty slots are for the lived form of 戊申. One word in six records would change it (QUESTIONS.md, Q7).
+2. **The year animal has 25 slots of 戊申, and a sign reaches 13 to 21 landings.** The map does not name which. Between 4 and 12 of those slots are for a landing 戊申 does not reach. Each of the two templates says so.
+3. **A picture file that goes from disk reads as "behind the station".** A picture slot names a real file. If that file is deleted or renamed later, `--check` stays at exit 0 and prints the warning for a station key ("a station key was added, removed or renamed"), which names the wrong cause. The cure (the ordered run) brings the slot in step. Tried on a scratch copy with no `public/concept-arts/stems`.
+4. **A check stricter than ruling S5 in one case.** In a template whose seal is broken (a person changed it), a station pointer that names a key the station does not hold is a failure, not the warning. The tool cannot tell there a key a person retyped from a key the station dropped. A template nobody touched keeps the warning, as ruled.
+5. **A deletion by hand is not held.** A slot line or header line a person deletes is written again by the tool, and nothing typed is lost. `--check` fails until the tool has run.
+6. **The one-time flag `--adopt-unsealed` stays in the map tool.** It sealed the 359 templates of rounds 1 and 2 once. It is of use again only if a template from before round 3 comes back from an old branch.
+7. **Three axes with slots of the due sign stay in the tier "to home"** (`LANDING`, `POLE`, `FAMILY·PERIOD·POLE`). Their cards say nothing waits to be written. The tier turns on a planned or partial variable, and the year lines are counted apart.
+8. **The `VITE_DEVTOOLS=1` build was not run again.** Under `src` only the generated copy changed.
+9. **The variable name `Hour chip line (cast without your hour)` is in a template header.** The map held that name before this work. Four of its words open the reader line. The line itself is in no template.
+10. **Two of the checker's scripts need a reading.** `derive.mjs` reads `targets` in `TG_PATTERN` and the station key is `target_domains`, so it prints 0 for `TG_PAIRING_DOMAIN`. Made again by hand from `target_domains`: 18 equal 18. It prints 44 against 42 for `YEAR_REACTION·FAMILY·STRENGTH`, the two cells the map cuts, as the checker found. `count.mjs` does not know the sign due and lists the 12 year variables as differing.
+11. **The first builder's proof log `proof_hand_changes.log` was spoiled.** It ran while the twin tool rewrote `by_variable` in `wtG` (246 lines "cannot stat"). It was run again clean: `proof_hand_changes.round3b.log`.
+12. Items 1 to 5 and 8 to 12 of the first list above still stand. Item 6 is done (Q5). Item 7 is replaced by S5.
+
+### One line per finding, with its proof
+
+Logs are in this folder. `S` is the scratchpad.
+
+| Finding | Mended by | Proof |
+|---|---|---|
+| M1 | `validate-template.mjs` line 47 skips `*.template.json`. | The checker's command prints the page's own FAIL line, byte for byte the output at `2c761e3`, exit 1 both. By behaviour: a preload that records every read of a `*.template.json` file, run under the whole of `npm run check`, the twin tool, `voice-audit`, the validator, `lib.mjs zoneCorpus` (2338 words) and `audit/pages.mjs`: only the map's own tools read a template. `m1_behaviour_and_build_round3b.log`, the preload is `watch-templates.cjs`. |
+| M2 | A `seal` in each template. A file with anything the tool would not write is held: not written, named with file, place and first words, what to do, the run goes on and exits 1, `--check` and the twin tool say the same and exit 1. Second builder: a held stray template (one that lies where the map places none and holds a value) now ends the run and the twin tool with exit 1 and its first words, as `--check` does. Before, both ended with exit 0. | `proof_hand_changes.round3b.log` cases 1 to 4 are the checker's four (a line under another key, `"state":"written"` with `line`, a second copy of a slot, words in a pointer), 5 to 9 more: after the run and after the twin tool the file has the same sha256 and the words are on disk. Case 11: the stray, run and twin tool exit 1, the words on disk. `proof_writer_value.round3b.log`: a value in `value` survives every run. |
+| S1 | `source.key` of `tpl_hour_chip · pattern` is `line 116` and of `tpl_relation_row · pattern` `line 125`. | `grep -rl "Close, not exact"` over the templates: 0. The checker's `words2.mjs`: 44 station and 4 code hits, each four common words or a name the map held. `checker_scripts_round3b.log`. |
+| S2 | Each picture slot names the file found from its member. | `ptr4.mjs`: 162 picture pointers in 162 files, 0 missing, 0 patterns. `checker_scripts_round3b.log`. |
+| S3 | `cells_with_no_line` on 7 variables (30 cells), made unreachable with the file and key. | `qa-data-var-map.mjs`: "the cells with no line of 7 variables of code text equal the code (30 cells)". `npm_check_round3b.log`. |
+| S4 | A line the map counts and the station does not hold is an empty slot with that reason, and the first sentence of the template says so. | `proof_hand_changes.round3b.log` case 12: "1 line the map counts as written is not in the station", the slot `empty` with the reason. |
+| S5 | A station pointer is read only in the tool's shape (`kind`, `file`, `key`). Anything else is a hand change under M2. | Case 4 and case 7 of `proof_hand_changes.round3b.log` fail and hold. `proof_station_behind.round3b.log`: a key another session adds or removes is a warning with exit 0, also under the whole `npm run check`, and the cure clears it. |
+| S6 | The run prints a line for each value moved to `values_with_no_slot`. `--check` and the recount warn while one is held. | `proof_writer_value.round3b.log` step 7, `proof_hand_changes.round3b.log` case 10, `proof_sign_due.round3b.log` step 4. |
+| Q5 | `per_next_sign: "戊申"` on the 12 year variables. Their templates hold the empty slots of that sign. | 12 templates, 184 slots of 戊申. A slot of 戊申 deleted fails `--check` ("1 missing slot (closing.戊申.release)") and the tool puts it back: `proof_sign_due.round3b.log` step 2. |
+
+### The gates (second builder, after the mend)
+
+| Gate | Result | Log |
+|---|---|---|
+| eslint on the changed tools | exit 0, no warning | |
+| `node tools/build-data-var-map.mjs` | exit 0, wrote 0 | `gates_round3b.log` |
+| `node tools/build-template-twins.mjs` | exit 0 | `gates_round3b.log` |
+| the map tool again | wrote 0, unchanged 1416 | `gates_round3b.log` |
+| `--check` | exit 0, 914 files agree, no warning | `gates_round3b.log` |
+| the twin tool a second time | changed nothing (hash of every file under templates the same three times) | `gates_round3b.log` |
+| `node tools/export-reading-templates.mjs --check` | exit 0 | `gates_round3b.log` |
+| `npm run check` | exit 0 in 150 s, 0 errors, 90 eslint warnings, the worktree the same before and after | `npm_check_round3b.log` |
+| The four proofs | each exit 0, each ends with the worktree as it was | `proof_*.round3b.log` |
+| The checker's scripts | as in the table above | `checker_scripts_round3b.log` |
+| Production build | exit 0, 335 files, 0 templates, 0 map files, 0 JSON files. Against the baseline: 310 the same, 25 by hashed names only, 0 in content | `m1_behaviour_and_build_round3b.log` |
+| REA_03 | 410,973 bytes (limit 450 KB). §4b: 50 rows, byte for byte the parent's | |
+| No station JSON changed, `src` | `git diff` against `2c761e3` and `1ddca01`: no station JSON. Under `src` only the generated copy | |
+
+### The numbers, corrected
+
+| | Round 2 | After S3 | With the sign due (Q5) |
+|---|---|---|---|
+| Templates | 359 | 359 | 359 |
+| Slots | 10,982 | 10,982 | 11,166 |
+| Pointed at | 8,737 | 8,707 | 8,707 |
+| Worked out | 756 | 756 | 756 |
+| To write | 725 | 725 | 909 (725 and 184 of 戊申) |
+| Unreachable | 764 | 794 | 794 |
+| Filled | 0 | 0 | 0 |
+
+- The 725 fall on 18 variables, each equal to the map's units less written: `tpl_year · tease` 116, `lived.world` 80, `MEASURES.function_line` 75, `tpl_year · world` 70, `tpl_almanac · GOD · month_line` 60, `image.year_sign` 59, `tpl_year · title.animal` 57, `ELEMENT_GOD.edge_latent` 50, `ENERGY · day_portrait` 34, `ENERGY · month_portrait` 34, `MEASURES.day_line` 30, `MEASURES.pair_line` 21, `MEASURES.domain_line` 9, `lived.worldname` 8, `MEASURES.pair_ask` 7, `tpl_year · worldname` 7, `MEASURES.day_ask` 5, `MEASURES.domain_ask` 3 (`to_write_by_variable_round3b.txt`).
+- 8,737 fell by 30, not by the checker's 31. Thirty cells hold no line by design. They are now unreachable rows that name the file and the key: `code.almanac.RARITY` 11, `code.compatMetrics.labels` 5, `code.AlmanacViews.CODEX_NOTE` 4, `code.almanac.BOND_KIND` 4, `code.dayMetrics.labels` 4, `code.CodexScreen.ref` 1, `code.yearReactions.REACTION_ID` 1. The checker's 31 is pointers less lines over nine variables. It nets these 30 with four variables where the two differ for another reason: `need_label` +2 and `TIE_ZH` +2 (two cells share a line), `RARITY` -2 and `dayMetrics.labels` -1 (a cell holds two lines). 30 + 4 - 3 = 31.
+- Section 9 of `00_AXES.md` now lists 6 variables, not 11. Pointed at: 8,707 against 8,889 in the map, -182, each with its reason (`derived` facts -137 and -46 as before, `need_label` +2, `TIE_ZH` +2, `dayMetrics.labels` -1, `RARITY` -2). To write: 909 against 909, equal, no variable differs.
+- The map names the 30 cells: `cells_with_no_line` on 7 variables in `variables.json`, written by `node tools/datamap/members.mjs --write` from the code, and proved against the code by `node tools/qa-data-var-map.mjs` on every check.
+- The 184 of 戊申: `animal` 25, `closing` 3, `feel` 17, `makeup` 17, `mantra` 17, `seasons` 13, and the same six in the lived form.
+- REA_03 line 8 keeps "328 on chart classes" and "210 units" and adds "The sign due next is 戊申: 184 units on 12 variables". Its table of the 12 has the columns "sign due" and "to write". `00_AXES.md` section 7 ends 11,166 / 8,707 / 756 / 909 / 794, section 9 reads "909 in all ... Equal", section 10 "Filled: 0 of 909". The workbook: sheet Variables has "Year sign due next" and "To write for the sign due" (12 rows, 184). Sheet Totals has "of the sign due next" (150 reading, 34 template, 184 in all) and the 12 rows name 戊申.
+- Numbers given before that this changes: `BACKLOG.md` lines 129 and 160 (10,982, 8,737, 725, 764), `work/9check/CHECK.md`, and the round 1 and 2 parts of this summary.
+
+The first builder's full account of round 3 follows, with its open places filled.
+
+### Details of round 3 (the first builder)
+
+#### The owner's ruling on Q5: the next year sign has its slots
+
+- **Source.** `per_next_sign: "戊申"` beside `per_due_next` on the 12 variables (`work/9/source_edits_round3b.mjs`). The loader takes the field only on a variable written again for each year sign, and refuses a value that is not one of the 60 members of `JIAZI` or that is in `per_signs_written`.
+- **The number follows from the source.** `dueOfSign(v)` in `load.mjs` is the units of one sign for a variable that names a sign due, and 0 for any other. The map already counted this as "the need of one sign". Sum: 184.
+- **What changes, variable by variable.** To write was 0 on each of the 12. It is now the units of one sign: `tpl_year · animal` 25, `closing` 3, `feel` 17, `makeup` 17, `mantra` 17, `seasons` 13 (92 for the sign in progress), and `lived.animal` 25, `lived.closing` 3, `lived.feel` 17, `lived.makeup` 17, `lived.mantra` 17, `lived.seasons` 13 (92 for its lived form). 725 + 184 = 909.
+- **REA_03, opening lines.** "Units to write: 328 on chart classes" and "A year adds the lines of one year sign: 210 units" stand unchanged. One sentence is added: "The sign due next is 戊申: 184 units on 12 variables, each with an empty slot in the placeholder template of its variable." The 184 are part of the 210 (the other 26 are the variables keyed by the calendar alone). The table of units has a new last column, "Of the sign due next", and the table "Written again each year sign" has two new columns, the sign and the units to write for it. The line of `JIAZI` in M3 says the same sentence. REA_03 is 401 KB.
+- **The index.** Section 7, last line: 11,166 slots, 909 to write. Section 9: "725 units missing ... And 184 units of the year sign due next (戊申) on the 12 variables written again for each year sign: 909 in all. Equal." Section 10: "Filled: 0 of 909".
+- **The workbook.** Sheet Variables: two new columns after "Year signs written" ("Year sign due next", "To write for the sign due"). Sheet Totals: a row "of the sign due next" for each type, and the 12 rows "Written again each year sign" name the sign.
+- **The templates.** Each of the 12 holds, on every member, an empty slot of 戊申 for each cell the last written sign has, named as the station names the line (`closing.戊申.grow`). `each_year_sign` says the signs written, the sign due, the slots and the number of the map. The first sentence of the file says the slots of the due sign wait for a writer.
+- **The check.** A template with a slot of the due sign missing fails `--check` ("1 missing slot (closing.戊申.release)"), and the tool puts it back.
+- **When the line arrives in the station** the slot becomes a pointer, a value typed there is kept under `values_with_no_slot` and said, and the recount names the variable as behind until the map names the sign as written.
+- **Proof.** `work/9/proof_sign_due.sh`, log `proof_sign_due.log`, five steps on a scratch copy.
+- **Numbers the owner was given before, which this changes.** `BACKLOG.md` line 129 ("10,982 slots: 8,737 point at where the line lives today, 756 are worked out by the engine, 725 wait for a writer, 764 can never occur. The 725 equal the map's number to write") and line 160 ("359 templates and 10,982 slots ... the 725 to write equal to the map"). `work/9check/CHECK.md` (10,982, 8,737, 725, 764). The round 1 and 2 parts of this summary and of `PROGRESS.md`. In the repository only `00_AXES.md` printed these numbers, and it is generated. REA_03 printed none of them. The 328 and the 210 of REA_03 are unchanged.
+
+#### The eight findings
+
+**M1. `validate-template.mjs` read a template as a station file.** Line 47 now skips `*.template.json`. The validator prints its gate line where it crashed before. Then a search by behaviour: every call that lists a folder or reads a `.json` by pattern, in `Elementum_App/tools`, `ComparativeAnalysis/Prompts`, `Elementum_App/workers`, `supabase` and the root `tools`.
+
+| Place | What it lists | Meets a template? |
+|---|---|---|
+| `Prompts/lib.mjs` 367, 445, 467, 468, 489, 490 | station folders | skips `*.template.json` (round 1) |
+| `Prompts/audit/pages.mjs` 302 | station folders | skips (round 1) |
+| `Prompts/validate-template.mjs` 47 | `STEM` | skips (round 3) |
+| `Prompts/validate-template.mjs` 110, `validate-edge.mjs` 42 | the file named on the command line | cannot: one file by name |
+| `Prompts/read-sheet.mjs` 15, `handoff.mjs` 148, `file-rewrites.mjs` 17, `render-template.mjs` 10, `synth-picks.mjs` 18, `audit/consolidate.mjs` 12 | `Prompts/out`, the prompt files, a handoff folder | cannot: not the station |
+| `tools/build-template-twins.mjs` 60, 65 | station folders | skips (round 1) |
+| `tools/voice-audit.mjs` 113, 117, 224 | station folders | skips (round 1) |
+| `tools/qa-domains-gate.mjs` 30, 61, `qa-seat-gate.mjs` 110, `build-domains-content.mjs` 28, 39, `qa-schema-static.mjs` 139 | station folders | skips (round 1) |
+| `tools/datamap/recount.mjs` 80, 86, 366 | station folders | skips |
+| `tools/datamap/stationViews.mjs` 163, `templates.mjs` 91 | station folders | skips |
+| `tools/datamap/stationViews.mjs` 1031, 1074, 1101, 1122, `templates.mjs` 475 | `by_variable`, and the sweeps for templates and cards | reads templates on purpose |
+| `tools/build-year-content.mjs` 81, `build-almanac-content.mjs` 27, `build-chapters-content.mjs` 45, 58, 76, `build-stars-content.mjs` 33, `build-depth-content.mjs` 32 | a handoff folder | cannot: not the station. They read a station file by its name |
+| `tools/datamap/members.mjs` 87, `qa-data-var-map.mjs` 117, `compress-art.mjs` 23, `build-ink-art.mjs` 50 | picture folders | cannot |
+| `tools/datamap/recount.mjs` 394, `qa-depth-golden.mjs` 128 | `src` | cannot |
+| `tools/backup-customer-data.mjs` 100 | the backup folder | cannot (never edited) |
+| `tools/domains-gate`, `tools/routines`, the `.ps1` files, root `tools/*.mjs`, `Elementum_App/workers`, `supabase/migrations` | no station folder | no mention of the station |
+
+The two READMEs name `validate-template.mjs` and say the rule for a script that lists a station folder. Proof: the checker's command now ends with the validator's own result line, and `npm run check` passes.
+
+**M2. The tool never erases what a person typed.** Each template carries a `seal`: a sha256 of the whole file as the tool writes it, less the values. A true seal means the file holds nothing typed by hand but values. A broken seal makes the tool compare the file with what it would itself write. Anything on disk the tool would not write holds the file: it is not written, the tool prints the file, the place and the first words, says what to do, writes the other files and exits 1. `--check` and the twin tool say the same words and exit 1. No message for a held file says "run the tool". Proof: `work/9/proof_hand_changes.sh`, log `proof_hand_changes.log`. The checker's cases: (1) a line under another key of a slot, (2) `"state":"written"` with a key `line`, (3) a second copy of a slot with its own value, (4) words typed into a station pointer. Mine: (5) a key of the person's own at the top and words over a header line, (6) words over the reason of a row and the same key twice in one slot, (8) a code pointer changed, (9) a row of another shape in `values_with_no_slot`. In each: check exit 1, run exit 1, the file byte for byte the same (sha256 printed), and grep finds the words on disk after the tool and after the twin tool.
+
+**S5. Words cannot ride in under the warning.** A station pointer is read from a file only in the exact shape the tool writes (`kind`, `file`, `key`, a station file, a key of `candidates`). In step and "behind the station" are as ruled. Anything else in a pointer is a hand change and holds the file (case 4 above: `slot "jia · manifesto", at.copy: CHECKER 12 ...`). Case 7: a pointer changed by hand to a key the station does not hold fails. `proof_station_behind.sh` still passes: a key another session adds, removes or renames is a warning with exit 0.
+
+**S6. A value that leaves its slot is said.** The tool prints one line for each value moved to `values_with_no_slot` (file, old slot, first words in quotes). `--check` and the recount warn while any template holds one (how many, the first by name, what to do). A template that lies where the map places none and holds a value or typed words is never removed: `--check` fails and says to move each value into the template of its variable and then delete the file. Proof: cases 10 and 11 of `proof_hand_changes.log`.
+
+**S1. No reader line in a template.** The line came from `source.key` of `tpl_hour_chip · pattern`, which held the reader line where a key belongs. Changed in `variables.json` (`work/9/source_edits_round3.mjs`): `source.key` of `tpl_hour_chip · pattern` is now `"line 116"` and of `tpl_relation_row · pattern`, which had the same fault, `"line 125"`. The scan, with the checker's `scripts/words2.mjs` on the new templates: every string of the 359 templates against 438,409 four-word runs of station text and 304,860 seven-word runs of code strings. 44 station hits and 4 code hits. Each is four common words in a row ("as it is and") or a name the map held before (item 8 above). No whole reader line, and no slot holds a value.
+
+**S2. A picture pointer names the real file.** 162 picture pointers in 13 families. Each names one file, and each file is on disk (0 with a pattern in the name, 0 missing). The file is found from the member: its own spelling, its aliases, the element of a stem, the words of `member_names`. Where a family is not whole the slot says what picks the picture and the header lists the files once. No family needs that today.
+
+**S3. Cells with no line.** See the numbers above. 30 slots in 7 variables are now `unreachable` with the reason "No line by design" and the file and key. The map names them and the check proves them against the code.
+
+**S4. The header and the slots say the same thing.** The first sentence of a template and the state of its slots come from one count: the lines the map counts as written, less the lines the station holds. When a line is gone the first sentence reads "1 line the map counts as written is not in the station", the cell is an `empty` slot whose reason says that, and the writer's note says to put the line back in the station or correct the map. Proof: case 12 of `proof_hand_changes.log` (a line deleted from `tpl_depth.json` on the scratch copy, the cure run).
+
+#### Files of round 3 in this folder
+
+`source_edits_round3.mjs` (S1), `source_edits_round3b.mjs` (Q5), `proof_hand_changes.sh` and `.log` (M2, S4, S5, S6), `proof_sign_due.sh` and `.log` (Q5), `proof_writer_value.sh` and `.log`, `proof_station_behind.sh`, `.log` and `proof_station_behind_npm_check.log` (run again), `gates_round3.log`, `npm_check_round3.log`, `builds_compare_round3.log`.
+
+
+Added by the second builder: `gates_r3b.sh` and `gates_round3b.log`, `npm_check_round3b.log`, `proof_*.round3b.log` (the four proofs run again after the mend), `proof_station_behind_npm_check.round3b.log`, `checker_scripts_round3b.log`, `watch-templates.cjs` and `m1_behaviour_and_build_round3b.log`, `to_write_by_variable_round3b.txt`. The first builder's draft of this section is `_round3_section.md`.

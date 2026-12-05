@@ -1,4 +1,13 @@
-the dev link build (VITE_DEVTOOLS=1): 53 entries before B23, 53 after. sw.js sha256 dad99141607bfbca -> dad99141607bfbca (the same file, byte for byte)
-  same list of files once the hash is taken out of each name: True. Entries with exactly the same url: 51. DevBar in the list: before False, after False
-the live build: 52 entries before B23, 52 after. sw.js sha256 6233cd3348e565eb -> 843a2f4785b48a30
-  same list of files once the hash is taken out of each name: True. Entries with exactly the same url: 28. DevBar in the list: before False, after False
+the dev link build (VITE_DEVTOOLS=1), ab3f148 against ab3f148 with F17 and B23:
+53 entries before, 53 after. sw.js sha256 a32f0d513c611cde -> 8e4474ac31b79038
+  same list of files once the hash is taken out of each name: True
+  entries with exactly the same url and revision: 28
+  only before: []   only after: []
+  DevBar in the list: before False, after False.  dataVarMap: before False, after False
+
+the live build (no dev tools):
+52 entries before, 52 after. sw.js sha256 ff3bacdc71d79702 -> 553cbf199f9c2c64
+  same list of files once the hash is taken out of each name: True
+  entries with exactly the same url and revision: 27
+  only before: []   only after: []
+  DevBar in the list: before False, after False.  dataVarMap: before False, after False
