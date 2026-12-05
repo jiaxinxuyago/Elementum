@@ -38,6 +38,13 @@
 //     inside a reader fail.
 //   · a sheet is open and the page under it is not named
 //   · a page with fields in the map shows no rows
+//   · a page told by its route or its screen alone (no selector, text, part guide or reader in
+//     its test: the first run steps, the profile, the birth chart, the Mentor, the Codex hub)
+//     shows nothing of its own: none of its fields is found on the page and none of its fixed
+//     labels is read on it. The tab would name such a page on an empty screen too, so the
+//     route alone is no proof. When no field of the page is due at the tier of the run, or
+//     none has a path, and no label is read, the stop is no fault: the page is listed as
+//     "unseen" with the reason, apart from the passes
 //   · a row has no variable, no axis or no count (a number or a date has the axis
 //     NONE and prints "no axis", which passes)
 //   · a card of Life Chapters holds a chapter's reading ("The energy", "Underneath",
@@ -302,7 +309,7 @@ const walkLog = [];   // steps that could not be walked
 const notes = [];     // what happened on the way that is not a failure
 let tabRows = 0;      // rows whose words in the tab were held against the hook
 const continuedSeen = [];   // cards that continue a reading: a lock or labels only, no page of their own
-const rec = (id) => (seen[id] ||= { runs: new Set(), heights: new Set(), stops: 0, second: 0, fails: [], lit: 0 });
+const rec = (id) => (seen[id] ||= { runs: new Set(), heights: new Set(), stops: 0, second: 0, fails: [], lit: 0, own: 0, unseen: null });
 const byHeight = {}; const failsByHeight = {};
 let nStops = 0;
 
@@ -394,12 +401,39 @@ async function open(browser, chartName, tier, { height = 844, width = 390, date 
   return R;
 }
 
+// A page whose test reads the route or the journey screen and nothing on the page.
+const BARE = (p) => { const t = p.test || {}; return t.visible == null && t.text == null && t.guide == null && t.reader == null; };
+const TIER_RANK = { free: 0, seeker: 1, advisor: 2 };
+const plain = (x) => String(x || '').replace(/\s+/g, ' ').trim().toLowerCase();
+// In the page: the words on show inside the phone frame.
+const frameText = () => {
+  const V = (e) => { if (!e || e.closest('.jscreen:not(.active), [data-lf-off], [data-devbar]')) return false; const r = e.getBoundingClientRect(); return r.width > 0.5 && r.height > 0.5 && (!e.checkVisibility || e.checkVisibility({ opacityProperty: true, visibilityProperty: true })); };
+  const out = []; const w = document.createTreeWalker(document.querySelector('.el-frame') || document.body, NodeFilter.SHOW_TEXT); let nd; let len = 0;
+  while ((nd = w.nextNode()) && len < 12000) { const t = nd.nodeValue.trim(); if (!t || !V(nd.parentElement)) continue; out.push(t); len += t.length + 1; }
+  return out.join(' ');
+};
+// Does a page told by its route alone show something of its own? Returns { fail }, { unseen: reason } or {}.
+async function ownContent(R, id, res) {
+  const rows = res.rows.filter((r) => r.page === id);
+  if (rows.some((r) => r.on)) return {};
+  const labels = ((PAGE[id].fixed && PAGE[id].fixed.labels) || []).map(plain).filter((x) => x.length >= 4);
+  const text = plain(await R.page.evaluate(frameText));
+  if (labels.some((l) => text.includes(l))) return {};
+  const pathed = (r) => { const sel = PAGE[id].fields[r.fi].sel; return !!sel && !/^\(from code\)/.test(sel); };
+  const open = rows.filter((r) => (TIER_RANK[r.from] ?? 0) <= TIER_RANK[R.tier] && !(r.locked || []).includes(R.tier));
+  const due = new Set(open.filter(pathed).map((r) => r.fi)).size;
+  const by = PAGE[id].test.hash != null ? 'route' : 'screen';
+  if (due) return { fail: `${id} is told by its ${by} alone and the page shows nothing of its own: none of its ${due} fields is found, none of its ${labels.length} labels is read` };
+  if (!rows.length) return labels.length ? { fail: `${id} is told by its ${by} alone and the page shows nothing of its own: none of its ${labels.length} labels is read (the map lists no field for it)` } : { unseen: 'the map lists no field and no label for this page' };
+  return { unseen: open.length ? 'no field of this page has a path on the page (read from code), and none of its labels is read' : `every field of this page is locked at ${R.tier}, and none of its labels is read` };
+}
+
 // One stop. `exp` is { id } for an exact page (with `also` for templates that share its screen) or { family } for a card of a reader.
 async function stop(R, exp, label) {
-  let res = null; let problems = [];
+  let res = null; let problems = []; let bare = {};
   for (const wait of [0, 450, 1000]) {
     if (wait) await sleep(wait);
-    problems = [];
+    problems = []; bare = {};
     try { res = await R.page.evaluate(() => window.__schemaPage({ probe: true })); } catch (e) { res = null; problems.push(`__schemaPage threw: ${String(e).slice(0, 120)}`); continue; }
     const first = res.ids.filter((id) => !res.second.includes(id));
     if (!res.ids.length) problems.push(`no id (route ${res.at.hash}, screen ${res.at.screen}, reader ${res.at.reader})`);
@@ -419,6 +453,7 @@ async function stop(R, exp, label) {
       if (PAGE[id].fields.length > 0 && rows.length === 0 && !res.continued) problems.push(`${id}: no rows`);
     }
     if (res.continued && !exp.card) problems.push('the tab calls a page that is no reader card a continuation');
+    if (!res.sheet) for (const id of first) if (BARE(PAGE[id])) { const v = await ownContent(R, id, res); if (v.fail) problems.push(v.fail); else bare[id] = v.unseen || ''; }
     for (const r of res.rows) if (!r.var || !r.axis || (r.axis !== 'NONE' && !(r.count > 0)) || !ROW_FORM.test(r.text)) problems.push(`row without variable, axis or count: ${r.text}`);
     if (exp.card) { const now = await R.eyes(); const n0 = continuedSeen.length; const faults = judgeCard(tellCard(now), res, now, { run: R.name, label, height: R.height }); if (faults.length) continuedSeen.length = n0; problems.push(...faults); }
     if (!problems.length) break;
@@ -431,6 +466,7 @@ async function stop(R, exp, label) {
     const keys = new Set(); let on = 0;
     for (const r of res.rows) if (r.page === id) { const k = r.fi; if (!keys.has(k)) { keys.add(k); if (r.on) on++; } }
     if (keys.size) s.lit = Math.max(s.lit, on / keys.size);
+    if (!problems.length && id in bare) { if (bare[id]) s.unseen = bare[id]; else s.own++; }
   }
   if (problems.length) {
     const line = `${R.name} ${label}: ${problems.slice(0, 3).join(' | ')}`;
@@ -822,7 +858,7 @@ await browser.close();
 
 // ── the report ──────────────────────────────────────────────────────
 const fullRuns = RUNS.filter((r) => CHARTS[r.split(':')[0]] && !SHORT.includes(r.split(':')[0]) && !r.split(':')[2]);
-const rows = []; let pass = 0; let fail = 0; let missed = 0; let notWalked = 0; let thin = 0;
+const rows = []; let pass = 0; let fail = 0; let missed = 0; let notWalked = 0; let thin = 0; let unseen = 0;
 for (const p of MAP.pages) {
   const s = seen[p.id];
   const runs = s ? [...s.runs].sort() : [];
@@ -830,16 +866,17 @@ for (const p of MAP.pages) {
   let state;
   if (p.overlay) state = s && s.stops ? 'FAIL' : 'bar';
   else if (s && s.fails.length) state = 'FAIL';
+  else if (s && s.stops && BARE(p) && !s.own && s.unseen) state = 'unseen';   // told by its route alone, and nothing of its own could be looked for
   else if (s && s.stops) state = 'pass';
   else state = p.from_code ? 'not walked' : 'MISSED';
   const wantTiers = (p.tiers || TIERS).filter((t) => fullRuns.some((r) => r.endsWith(`:${t}`)));
   const short = state === 'pass' && !p.from_code && (charts.size < Math.min(2, new Set(RUNS.map((r) => r.split(':')[0]).filter((c) => CHARTS[c])).size) || wantTiers.some((t) => !tiers.has(t)));
-  if (state === 'pass') pass++; else if (state === 'FAIL') fail++; else if (state === 'MISSED') missed++; else if (state === 'not walked') notWalked++;
+  if (state === 'pass') pass++; else if (state === 'FAIL') fail++; else if (state === 'MISSED') missed++; else if (state === 'not walked') notWalked++; else if (state === 'unseen') unseen++;
   if (short) thin++;
-  rows.push({ id: p.id, state, from_code: !!p.from_code, stops: s ? s.stops : 0, as_second_block: s ? s.second : 0, charts: [...charts], tiers: TIERS.filter((t) => tiers.has(t)), page_tiers: p.tiers, heights: s ? [...s.heights].sort() : [], short, fields: p.fields.length, lit: s ? Math.round(s.lit * 100) : null, fails: s ? s.fails.slice(0, 6) : [] });
+  rows.push({ id: p.id, state, from_code: !!p.from_code, stops: s ? s.stops : 0, as_second_block: s ? s.second : 0, charts: [...charts], tiers: TIERS.filter((t) => tiers.has(t)), page_tiers: p.tiers, heights: s ? [...s.heights].sort() : [], short, fields: p.fields.length, lit: s ? Math.round(s.lit * 100) : null, bare: BARE(p), unseen: state === 'unseen' ? s.unseen : null, fails: s ? s.fails.slice(0, 6) : [] });
 }
 console.log('\npage · state · stops (of which as a second block on a page) · charts · tiers · frame heights · fields found on the page at best');
-for (const r of rows) console.log(`${r.id.padEnd(34)} ${r.state.padEnd(10)} ${String(r.stops).padStart(4)}${(r.as_second_block ? ` (${r.as_second_block})` : '').padEnd(7)} ${r.charts.join(',').padEnd(10)} ${r.tiers.map((t) => t[0]).join(',').padEnd(6)} ${r.heights.join('/').padEnd(8)} ${r.fields ? `${r.lit == null ? '-' : r.lit + '%'} of ${r.fields}` : 'no field'}${r.from_code ? (r.state === 'pass' ? '  (read from code, stood on by this sweep)' : '  (from code)') : ''}${r.short ? '  (thin: not on two charts and each of its tiers)' : ''}`);
+for (const r of rows) console.log(`${r.id.padEnd(34)} ${r.state.padEnd(10)} ${String(r.stops).padStart(4)}${(r.as_second_block ? ` (${r.as_second_block})` : '').padEnd(7)} ${r.charts.join(',').padEnd(10)} ${r.tiers.map((t) => t[0]).join(',').padEnd(6)} ${r.heights.join('/').padEnd(8)} ${r.fields ? `${r.lit == null ? '-' : r.lit + '%'} of ${r.fields}` : 'no field'}${r.from_code ? (r.state === 'pass' ? '  (read from code, stood on by this sweep)' : '  (from code)') : ''}${r.short ? '  (thin: not on two charts and each of its tiers)' : ''}${r.unseen ? `  (told by its route alone, nothing of its own to see: ${r.unseen})` : ''}`);
 if (walkLog.length) { console.log('\nSteps the walk could not make:'); for (const w of walkLog) console.log(`  ${w}`); }
 if (notes.length) { console.log('\nNotes:'); for (const w of notes) console.log(`  ${w}`); }
 if (continuedSeen.length) { console.log('\nCards that continue a reading and have no page of their own (the tab names the reading and says so):'); for (const c of continuedSeen) console.log(`  ${c.run} ${c.label}: ${c.page}, holds ${c.holds}, ${c.rows} rows`); }
@@ -848,9 +885,9 @@ if (pageErrs.length) { console.log('\nPage errors:'); for (const w of pageErrs.s
 const failed = rows.filter((r) => r.state === 'FAIL');
 if (failed.length) { console.log('\nFailures:'); for (const r of failed) for (const f of r.fails) console.log(`  ${r.id}: ${f}`); }
 const walkedFromCode = rows.filter((r) => r.from_code && r.state === 'pass').map((r) => r.id);
-const total = { pages: MAP.pages.length, pass, fail, missed, not_walked: notWalked, bar: rows.filter((r) => r.state === 'bar').length, thin, from_code_signal_tested: walkedFromCode, stops: nStops, stray_fails: strays.length, runs: RUNS, seconds: Math.round((Date.now() - t0) / 1000) };
+const total = { pages: MAP.pages.length, pass, fail, missed, unseen, not_walked: notWalked, bar: rows.filter((r) => r.state === 'bar').length, thin, from_code_signal_tested: walkedFromCode, stops: nStops, stray_fails: strays.length, runs: RUNS, seconds: Math.round((Date.now() - t0) / 1000) };
 fs.writeFileSync(path.join(OUT, 'report.json'), JSON.stringify({ base: BASE, map: MAP.hash, total, by_height: HEIGHTS.map((h) => ({ frame: h, stops: byHeight[h] || 0, failed: failsByHeight[h] || 0 })), continued_cards: continuedSeen, rows, walkLog, notes, strays, pageErrs }, null, 1));
 const ok = fail === 0 && missed === 0 && strays.length === 0 && walkLog.length === 0 && pageErrs.length === 0;
 const heightLine = HEIGHTS.map((h) => `Frame ${h}: ${byHeight[h] || 0} stops, ${failsByHeight[h] || 0} failed.`).join(' ');
-console.log(`\nSCHEMA SWEEP ${ok ? 'PASS' : 'FAIL'}: ${MAP.pages.length} pages. ${pass} pass, ${fail} fail, ${missed} missed, ${notWalked} not walked (from code), ${total.bar} a bar and never a page. ${thin} thin. ${rows.reduce((n, r) => n + r.as_second_block, 0)} second blocks met. ${heightLine} ${continuedSeen.length} continuation cards. ${tabRows} rows read in the tab. ${walkLog.length} steps not made, ${pageErrs.length} page errors. ${nStops} stops on ${RUNS.length} runs in ${total.seconds}s.`);
+console.log(`\nSCHEMA SWEEP ${ok ? 'PASS' : 'FAIL'}: ${MAP.pages.length} pages. ${pass} pass, ${fail} fail, ${missed} missed, ${unseen} unseen (told by the route alone, nothing of their own to see), ${notWalked} not walked (from code), ${total.bar} a bar and never a page. ${thin} thin. ${rows.reduce((n, r) => n + r.as_second_block, 0)} second blocks met. ${heightLine} ${continuedSeen.length} continuation cards. ${tabRows} rows read in the tab. ${walkLog.length} steps not made, ${pageErrs.length} page errors. ${nStops} stops on ${RUNS.length} runs in ${total.seconds}s.`);
 process.exit(ok ? 0 : 1);

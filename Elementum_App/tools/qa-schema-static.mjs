@@ -22,12 +22,36 @@
 //     and once, for the tab itself: the selectors and window names that schemaPage.js reads the
 //     page with (the reader, the part guide, the chosen tab, what counts as on screen). They are
 //     read out of schemaPage.js, so this guard follows the tab
+//
+// Where a signal's own pieces are looked for: in the code that draws that page, not in any file
+// (buddy check of 2026-12-04, S2: 21 of the 107 classes of the signals are set in more than one
+// file, so a rename in the file of one page left the guard green). The map names the file and
+// the component of each page. A file is cut into units, one for each name declared at its top
+// level. The code that draws a page is: its component, every unit that component reaches through
+// the names it uses and its imports (what it draws), every unit that reaches it (what holds it),
+// and what a holder wraps it in or hands to it (the reader around a page, a kit of pieces). A
+// `visible` selector, a `text` selector and a reader id must be set there. What a page names of
+// other pages (`absent`, `no_text`, a class inside :not()) is looked for in the whole source.
+// Three rules go with it:
+//   together  the classes of one compound (.dpp-page.dpp-bpopen) sit on one element: a class set
+//             whole must share a className with another of them, or sit in a className that is
+//             put together from parts, where the others can come in
+//   not       .al-behind:not(.al-card): the class must be set on some element that does not
+//             always carry the class inside :not()
+//   default   a class that is only the default of a prop (pageClass = 'paper dpp-page') counts
+//             for the callers that leave that prop out
+// A page whose file or component is not in the source is held against the whole source, and the
+// run names it in a line "note". Today all 135 pages are tied to their code.
+//
 //   every field's `sel` path                             a missing piece is a WARNING (exit 0)
 //     the fixed part of each step, as schemaPage.js stepCss reads it on its looser second try:
 //     the tag, the first class of the step, and the stem of a class written with {..} or #
 //     (two letters or more). The later classes of a step may change with the chart, so they
 //     are counted and never warned about (--verbose lists them). A path written by hand as a
 //     selector is checked as a selector. A step named by its font holds no name to check.
+//     A field is held against the whole source: its path runs through the app's shell and the
+//     reader around the page, and through pieces a holder draws beside the page's component.
+//     The total says how many fields the page's own code does not cover (--verbose lists them).
 //
 // When is a class "found"? When a component still sets it. A css rule alone sets nothing, so a
 // class that only a css file names is missing, and the line says which css file still names it.
@@ -88,7 +112,8 @@
 // What the patterns cost: a class that passes by prefix or slot is not pinned to one element, so
 // a rename of the table value and of the class together is seen, a rename of the class alone on
 // its element is not. The attributes of one compound ([role="dialog"][aria-label="Sign in"])
-// must sit together on one element.
+// must sit together on one element. And what no static test can see: a class kept alive by a
+// component that nothing draws, and the order of elements on the page. The sweep sees those.
 //
 // What it prints: one line for each page with a missing piece (the page id, the test key or the
 // field, the name not found), then a total. With --blame each missing class is looked up with
@@ -156,9 +181,122 @@ const IDX = {
   winSet: new Set(),      // window.NAME that the app sets
   fileToks: new Map(),    // file -> Set(token of any string)
   fileExact: new Map(),   // file -> Set(whole string)
+  unitTok: new Map(),     // a whole token of any string -> Set(file#unit)
 };
 const AST = new Map();    // file -> { ast, decl: Map(name -> [init]), src }
 const NOT_READ = [];      // files that do not parse: what they set cannot be read
+
+// ── the code that draws a page ──────────────────────────────────────
+// A file is cut into units: each name declared at its top level (a component, a helper, a table) is one, and
+// what is left is the unit "(module)". A unit points to the units it names: in its own file, or through an import.
+// The map says which component of which file draws a page. The code that draws the page is then that unit, every
+// unit it reaches (what it draws), every unit that reaches it (what holds it: the screen, the shell), and what a
+// holder puts around it or hands to it: in <LeafReader><RunSequence Use={Use} /></LeafReader> the reader wraps
+// the page and Use is handed down, so both count, with all they reach.
+const MODS = new Map();   // file -> { tops:Set, imports: Map(local -> { from, name }), exports: Map(name -> local | { from, name }), stars:[from], edges: Map(unit -> Set) }
+function readModule(file, ast) {
+  const mod = { tops: new Set(['(module)']), imports: new Map(), exports: new Map(), stars: [], edges: new Map(), near: new Map(), uses: [] };
+  MODS.set(file, mod);
+  const unitsOf = (st) => {
+    const d = (st.type === 'ExportNamedDeclaration' || st.type === 'ExportDefaultDeclaration') && st.declaration ? st.declaration : st;
+    if (d.type === 'FunctionDeclaration' || d.type === 'ClassDeclaration') return [[d.id ? d.id.name : 'default', d]];
+    if (d.type === 'VariableDeclaration') return d.declarations.map((x) => [x.id.type === 'Identifier' ? x.id.name : '(module)', x]);
+    return [[st.type === 'ExportDefaultDeclaration' ? 'default' : '(module)', d]];
+  };
+  const body = [];
+  const rawOf = (ref) => { if (mod.tops.has(ref)) return ref; const i = mod.imports.get(ref); return i ? `>${i.from}>${i.name}` : null; };
+  for (const st of ast.body) {
+    if (st.type === 'ImportDeclaration') { for (const x of st.specifiers) mod.imports.set(x.local.name, { from: st.source.value, name: x.type === 'ImportDefaultSpecifier' ? 'default' : x.type === 'ImportNamespaceSpecifier' ? '*' : x.imported.name }); continue; }
+    if (st.type === 'ExportAllDeclaration') { mod.stars.push(st.source.value); continue; }
+    if (st.type === 'ExportNamedDeclaration' && !st.declaration) { for (const x of st.specifiers) mod.exports.set(x.exported.name, st.source ? { from: st.source.value, name: x.local.name } : x.local.name); continue; }
+    for (const [name, node] of unitsOf(st)) {
+      mod.tops.add(name); node.unit = name; body.push([name, node]);
+      if (st.type === 'ExportNamedDeclaration') mod.exports.set(name, name);
+      if (st.type === 'ExportDefaultDeclaration') mod.exports.set('default', name);
+    }
+  }
+  for (const [name, node] of body) each(node, (n) => {
+    let ref = null;
+    if (n.type === 'Identifier') { if ((n.up.type === 'MemberExpression' && n.up.property === n && !n.up.computed) || (n.up.type === 'Property' && n.up.key === n && !n.up.computed && !n.up.shorthand)) return; ref = n.name; }
+    else if (n.type === 'JSXIdentifier') { if (n.up.type === 'JSXAttribute' || (n.up.type === 'JSXMemberExpression' && n.up.property === n)) return; ref = n.name; }
+    else if (n.type === 'ImportExpression' && n.source.type === 'Literal') { put(mod.edges, name, `>${n.source.value}>*`); return; }
+    // <PhoneFrame>{rendered}</PhoneFrame>: the frame wraps whatever the holder puts in that name.
+    if (n.type === 'JSXExpressionContainer' && n.up.type === 'JSXElement' && n.expression.type === 'Identifier') {
+      for (let a = n.up; a && a !== node.up; a = a.up) { const tag = a.type === 'JSXElement' ? a.openingElement.name : null; const c = tag && tag.type === 'JSXIdentifier' && /^[A-Z]/.test(tag.name) ? rawOf(tag.name) : null; if (c) put(mod.near, `${name}|*`, c); }
+      return;
+    }
+    if (!ref || ref === name || n.up.type === 'JSXClosingElement') return;
+    const raw = rawOf(ref); if (!raw) return;
+    put(mod.edges, name, raw);
+    // The component elements this name sits in: it is handed to them. When it is an element itself, they wrap it.
+    const isTag = n.type === 'JSXIdentifier' && n.up.type === 'JSXOpeningElement';
+    if (isTag) mod.uses.push({ unit: name, c: raw, attrs: new Set(n.up.attributes.filter((a) => a.type === 'JSXAttribute').map((a) => a.name.name)), spread: n.up.attributes.some((a) => a.type === 'JSXSpreadAttribute') });
+    for (let a = isTag ? n.up.up.up : n.up; a && a !== node.up; a = a.up) {
+      if (a.type !== 'JSXElement') continue;
+      const tag = a.openingElement.name; const tn = tag.type === 'JSXIdentifier' ? tag.name : null;
+      const c = tn && /^[A-Z]/.test(tn) ? rawOf(tn) : null;
+      if (!c || c === raw) continue;
+      put(mod.near, `${name}|${c}`, raw);
+      if (isTag) put(mod.near, `${name}|${raw}`, c);
+    }
+  });
+}
+// The unit a node sits in.
+const unitOf = (node) => { for (let n = node; n; n = n.up) if (n.unit !== undefined) return n.unit; return '(module)'; };
+const USES = new Map();   // a component -> how it is used: [{ by, attrs, spread }]
+const FWD = new Map(); const REV = new Map(); const NEAR = new Map();   // NEAR: holder -> Map(component -> what the holder wraps it in or hands it)
+function linkUnits() {
+  const fileOf = (from, spec) => { if (!/^\.{1,2}\//.test(spec)) return null; const base = path.posix.join(path.posix.dirname(from), spec); return [base, `${base}.jsx`, `${base}.js`, `${base}/index.js`, `${base}/index.jsx`].find((c) => MODS.has(c)) || null; };
+  const every = (file) => [...MODS.get(file).tops].map((t) => `${file}#${t}`);
+  const exported = (file, name, depth = 0) => {
+    const mod = MODS.get(file); if (!mod || depth > 6) return [];
+    if (name === '*') return every(file);
+    const x = mod.exports.get(name);
+    if (typeof x === 'string') return [`${file}#${x}`];
+    if (x) { const f = fileOf(file, x.from); return f ? exported(f, x.name, depth + 1) : []; }
+    for (const st of mod.stars) { const f = fileOf(file, st); const got = f ? exported(f, name, depth + 1) : []; if (got.length && !(got.length > 1 && MODS.get(f).exports.get(name) === undefined && !MODS.get(f).stars.length)) return got; }
+    return mod.tops.has(name) ? [`${file}#${name}`] : every(file);   // an export this reader cannot follow: the whole file
+  };
+  const keysOf = (file, e) => { if (e[0] !== '>') return [`${file}#${e}`]; const [, spec, name] = e.split('>'); const f = fileOf(file, spec); return f ? exported(f, name) : []; };
+  for (const [file, mod] of MODS) {
+    for (const t of mod.tops) {
+      const u = `${file}#${t}`; const to = new Set([`${file}#(module)`]);
+      for (const e of mod.edges.get(t) || []) for (const x of keysOf(file, e)) to.add(x);
+      to.delete(u); FWD.set(u, to);
+      for (const v of to) put(REV, v, u);
+    }
+    for (const x of mod.uses) for (const ck of keysOf(file, x.c)) push(USES, ck, { by: `${file}#${x.unit}`, attrs: x.attrs, spread: x.spread });
+    for (const [k, set] of mod.near) {
+      const [t, c] = k.split('|'); const u = `${file}#${t}`; let m = NEAR.get(u); if (!m) NEAR.set(u, m = new Map());
+      for (const ck of c === '*' ? ['*'] : keysOf(file, c)) for (const e of set) for (const x of keysOf(file, e)) put(m, ck, x);
+    }
+  }
+}
+// The code that draws a page: { id, units, files }, or null when the map's file or component cannot be found.
+const reachMemo = new Map();
+function reachOf(p) {
+  const mod = MODS.get(p.file); if (!mod) return null;
+  const names = [...String(p.component || '').matchAll(/[A-Z][A-Za-z0-9_]*/g)].map((m) => m[0]).filter((x) => mod.tops.has(x));
+  if (!names.length) return null;
+  const id = `${p.file}#${names.join('+')}`;
+  if (reachMemo.has(id)) return reachMemo.get(id);
+  const roots = names.map((x) => `${p.file}#${x}`);
+  const walk = (g, from) => { const seen = new Set(from); const todo = [...from]; while (todo.length) for (const v of g.get(todo.pop()) || []) if (!seen.has(v)) { seen.add(v); todo.push(v); } return seen; };
+  const draws = walk(FWD, roots); const holds = walk(REV, roots);
+  const near = []; for (const u of holds) for (const [c, set] of NEAR.get(u) || []) if (c === '*' || holds.has(c)) near.push(...set);
+  const units = new Set([...draws, ...holds, ...walk(FWD, near)]);
+  const r = { id, units, files: new Set([...units].map((u) => u.slice(0, u.indexOf('#')))) };
+  reachMemo.set(id, r);
+  return r;
+}
+let REACH = null;         // the code that draws the page being checked, null for the whole source
+// A class that is only the default of a prop (pageClass = 'paper dpp-page') is set for the callers that leave the prop out.
+const inReach = (x) => {
+  if (!REACH) return true;
+  const u = `${x.file}#${x.unit}`;
+  if (!REACH.units.has(u)) return false;
+  return !x.dflt || (USES.get(u) || []).some((use) => REACH.units.has(use.by) && (use.spread || !use.attrs.has(x.dflt)));
+};
 
 function parse(file, src) {
   const ast = espree.parse(src, { ecmaVersion: 'latest', sourceType: 'module', ecmaFeatures: { jsx: true }, range: true });
@@ -298,8 +436,18 @@ function readClasses(node, ctx, site, depth = 0) {
     default: break;
   }
 }
+// The classes an expression always sets: the words written out in it, outside any choice.
+function alwaysSet(node, ctx, out = new Set(), depth = 0) {
+  if (!node || depth > 3) return out;
+  if (node.type === 'Literal' && typeof node.value === 'string') for (const t of words(node.value)) out.add(t);
+  else if (node.type === 'JSXExpressionContainer') alwaysSet(node.expression, ctx, out, depth);
+  else if (node.type === 'TemplateLiteral') for (const q of node.quasis) for (const t of words(q.value.cooked || '')) out.add(t);
+  else if (node.type === 'BinaryExpression' && node.operator === '+') { alwaysSet(node.left, ctx, out, depth + 1); alwaysSet(node.right, ctx, out, depth + 1); }
+  else if (node.type === 'Identifier') { const inits = ctx.decl.get(node.name); if (inits && inits.length === 1) alwaysSet(inits[0], ctx, out, depth + 1); }
+  return out;
+}
 function addSite(file, tags, node, ctx) {
-  const site = { file, tags, toks: new Set(), prefixes: [], slot: false, names: new Set() };
+  const site = { file, unit: unitOf(node), tags, toks: new Set(), prefixes: [], slot: false, names: new Set(), always: alwaysSet(node, ctx) };
   readClasses(node, ctx, site);
   IDX.sites.push(site);
   for (const t of site.toks) push(IDX.siteOf, t, site);
@@ -318,19 +466,20 @@ const compOf = (node) => { for (let f = node.up; f; f = f.up) if (isFn(f)) { con
 const attrName = (a) => (a.name.type === 'JSXNamespacedName' ? `${a.name.namespace.name}:${a.name.name.name}` : a.name.name);
 const dashed = (s) => s.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
 // An attribute set outside JSX (setAttribute, dataset, a props object): the rest of its element is not there to read.
-const loose = (file, name, v) => push(IDX.attrs, name, { file, tags: null, attrs: new Map([[name, v]]) });
+const loose = (file, name, v, node) => push(IDX.attrs, name, { file, unit: unitOf(node), tags: null, attrs: new Map([[name, v]]) });
 
 function indexFile(file, src) {
-  const ctx = parse(file, src); AST.set(file, ctx);
+  const ctx = parse(file, src); AST.set(file, ctx); readModule(file, ctx.ast);
   const toks = new Set(); const exact = new Set(); const texts = []; const chunks = new Set();
   IDX.fileToks.set(file, toks); IDX.fileExact.set(file, exact); IDX.texts.set(file, texts); IDX.chunks.set(file, chunks);
   const chunk = (s) => { for (const c of String(s).split(/[.,:;!?]/)) if (/[a-z]{2}/i.test(c)) chunks.add(squash(c).toLowerCase()); };
-  const str = (s) => { exact.add(s); put(IDX.exact, s, file); texts.push(s); for (const t of words(s)) { toks.add(t); put(IDX.anyTok, t, file); }
-    for (const m of s.matchAll(/<([a-z][a-z0-9]*)\b[^<>]*?\bclass="([^"]*)"/g)) { const site = { file, tags: new Set([m[1]]), toks: new Set(words(m[2])), prefixes: [], slot: false, names: new Set() }; IDX.sites.push(site); for (const t of site.toks) push(IDX.siteOf, t, site); } };
+  const str = (s, n) => { exact.add(s); put(IDX.exact, s, file); texts.push(s); const u = `${file}#${unitOf(n)}`; const dflt = n.up.type === 'AssignmentPattern' && n.up.left.type === 'Identifier' && CLASS_NAME.test(n.up.left.name);
+    for (const t of words(s)) { toks.add(t); put(IDX.anyTok, t, file); if (!dflt) put(IDX.unitTok, t, u); }
+    for (const m of s.matchAll(/<([a-z][a-z0-9]*)\b[^<>]*?\bclass="([^"]*)"/g)) { const site = { file, unit: unitOf(n), tags: new Set([m[1]]), toks: new Set(words(m[2])), prefixes: [], slot: false, names: new Set(), always: new Set(words(m[2])) }; IDX.sites.push(site); for (const t of site.toks) push(IDX.siteOf, t, site); } };
   each(ctx.ast, (n) => {
     switch (n.type) {
-      case 'Literal': if (typeof n.value === 'string') str(n.value); break;
-      case 'TemplateElement': str(n.value.cooked || ''); if (n.up.expressions.length) chunk(n.value.cooked || ''); break;
+      case 'Literal': if (typeof n.value === 'string') str(n.value, n); break;
+      case 'TemplateElement': str(n.value.cooked || '', n); if (n.up.expressions.length) chunk(n.value.cooked || ''); break;
       case 'JSXText': if (n.value.trim()) { texts.push(n.value); if (n.up.children.some((c) => c.type === 'JSXExpressionContainer')) chunk(n.value); } break;
       case 'JSXAttribute': {
         const name = attrName(n); const open = n.up; const tags = tagsOf(open, ctx);
@@ -339,13 +488,13 @@ function indexFile(file, src) {
         const expr = n.value && n.value.type === 'JSXExpressionContainer' ? n.value.expression : n.value;
         const v = expr ? valuesOf(expr, ctx) : { vals: new Set(), open: false };
         give(name, v);
-        if (!open.elem) open.elem = { file, tags, attrs: new Map() };
+        if (!open.elem) open.elem = { file, unit: unitOf(open), tags, attrs: new Map() };
         open.elem.attrs.set(name, v); push(IDX.attrs, name, open.elem);
         if (name === 'data-leaf') { const c = compOf(n); if (c) IDX.leafComps.add(c); }
         if (name === 'id' && open.name.type === 'JSXIdentifier' && /^[A-Z]/.test(open.name.name) && expr) {
           const inComp = compOf(n);
           if (expr.type === 'Identifier' && !ctx.decl.has(expr.name) && !paramValues(expr, ctx) && inComp) IDX.passes.push({ from: inComp, to: open.name.name });
-          else IDX.ids.push({ file, comp: open.name.name, parts: partsOf(expr).map((p) => (p.str != null ? p : valuesOf(p.expr, ctx))) });
+          else IDX.ids.push({ file, unit: unitOf(open), comp: open.name.name, parts: partsOf(expr).map((p) => (p.str != null ? p : valuesOf(p.expr, ctx))) });
         }
         break;
       }
@@ -354,11 +503,11 @@ function indexFile(file, src) {
         if (k == null) break;
         IDX.keys.add(k); give(k, valuesOf(n.value, ctx));
         if (CLASS_NAME.test(k) && n.up.type === 'ObjectExpression') addSite(file, null, n.value, ctx);
-        if (/^(data-|aria-)|^role$/.test(k) && n.up.type === 'ObjectExpression') loose(file, k, valuesOf(n.value, ctx));
+        if (/^(data-|aria-)|^role$/.test(k) && n.up.type === 'ObjectExpression') loose(file, k, valuesOf(n.value, ctx), n);
         break;
       }
       case 'VariableDeclarator': if (n.id.type === 'Identifier' && n.init) { give(n.id.name, valuesOf(n.init, ctx)); if (CLASS_NAME.test(n.id.name)) addSite(file, null, n.init, ctx); } break;
-      case 'AssignmentPattern': if (n.left.type === 'Identifier') give(n.left.name, valuesOf(n.right, ctx)); break;
+      case 'AssignmentPattern': if (n.left.type === 'Identifier') { give(n.left.name, valuesOf(n.right, ctx)); if (CLASS_NAME.test(n.left.name)) addSite(file, null, n.right, ctx).dflt = n.left.name; } break;
       case 'CallExpression': {
         const c = n.callee; if (c.type !== 'MemberExpression' || c.computed) break;
         const m = c.property.name;
@@ -366,7 +515,7 @@ function indexFile(file, src) {
         if (/^(set|toggle|remove|has|get)Attribute$/.test(m) && n.arguments[0] && n.arguments[0].type === 'Literal') {
           const name = String(n.arguments[0].value);
           if (name === 'class' && n.arguments[1]) addSite(file, null, n.arguments[1], ctx);
-          else loose(file, name, n.arguments[1] && m === 'setAttribute' ? valuesOf(n.arguments[1], ctx) : { vals: new Set(), open: true });
+          else loose(file, name, n.arguments[1] && m === 'setAttribute' ? valuesOf(n.arguments[1], ctx) : { vals: new Set(), open: true }, n);
         }
         break;
       }
@@ -374,7 +523,7 @@ function indexFile(file, src) {
         const l = n.left; if (l.type !== 'MemberExpression' || l.computed) break;
         if (l.property.name === 'className') addSite(file, null, n.right, ctx);
         if (l.object.type === 'Identifier' && l.object.name === 'window') IDX.winSet.add(l.property.name);
-        if (l.object.type === 'MemberExpression' && l.object.property.name === 'dataset') loose(file, `data-${dashed(l.property.name)}`, valuesOf(n.right, ctx));
+        if (l.object.type === 'MemberExpression' && l.object.property.name === 'dataset') loose(file, `data-${dashed(l.property.name)}`, valuesOf(n.right, ctx), n);
         break;
       }
       default: break;
@@ -388,6 +537,8 @@ for (const f of filesUnder(SRC)) {
   if (/\.css$/.test(f)) { for (const m of fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/\.(-?[_a-zA-Z][\w-]*)/g)) put(IDX.css, m[1], r); continue; }
   if (/\.(jsx?|mjs)$/.test(f)) { try { indexFile(r, fs.readFileSync(f, 'utf8')); } catch (e) { NOT_READ.push(`${r} does not parse (${String(e.message).slice(0, 80)}, line ${e.lineNumber || '?'})`); } }
 }
+
+linkUnits();
 
 // ── what the app builds ─────────────────────────────────────────────
 // The route list: FLOW of src/App.jsx, worked out by running the expression the app runs.
@@ -422,43 +573,46 @@ for (let grew = true; grew;) { grew = false; for (const p of IDX.passes) if (REA
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const READER_IDS = IDX.ids.filter((x) => READERS.has(x.comp)).map((x) => {
   const re = new RegExp(`^${x.parts.map((p) => (p.str != null ? esc(p.str) : p.open ? '(.+)' : `(?:${[...p.vals].map(esc).join('|')})`)).join('')}$`);
-  return { file: x.file, comp: x.comp, re, shown: x.parts.map((p) => (p.str != null ? p.str : p.open ? '${..}' : `(${[...p.vals].join('|')})`)).join(''), slots: x.parts.some((p) => p.open), fixed: x.parts.reduce((n, p) => n + (p.str != null ? p.str.length : 0), 0) };
+  return { file: x.file, unit: x.unit, comp: x.comp, re, shown: x.parts.map((p) => (p.str != null ? p.str : p.open ? '${..}' : `(${[...p.vals].join('|')})`)).join(''), slots: x.parts.some((p) => p.open), fixed: x.parts.reduce((n, p) => n + (p.str != null ? p.str.length : 0), 0) };
 }).sort((a, b) => b.fixed - a.fixed);
 
 // ── the checks ──────────────────────────────────────────────────────
 const used = {};                                   // pattern -> Map(what passed by it -> where: a signal, a field)
-let NOW = 'signal';
-const allow = (pattern, what) => { const m = (used[pattern] ||= new Map()); m.set(what, new Set([...(m.get(what) || []), NOW])); };
+let NOW = 'signal'; let QUIET = false;
+const allow = (pattern, what) => { if (QUIET) return; const m = (used[pattern] ||= new Map()); m.set(what, new Set([...(m.get(what) || []), NOW])); };
 
 // Is the class still set? Returns { ok, how, file } or { ok:false, why }.
 const NONE = new Set();
 const classMemo = new Map();
 function classFound(c, mates = []) {
-  const key = `${c}|${mates.join(' ')}`;
+  const key = `${REACH ? REACH.id : ''}|${c}|${mates.join(' ')}`;
   if (classMemo.has(key)) { const r = classMemo.get(key); if (r.note) allow(r.how, r.note); return r; }
   const done = (r) => { classMemo.set(key, r); if (r.note) allow(r.how, r.note); return r; };
-  const sites = IDX.siteOf.get(c);
-  if (sites) return done({ ok: true, how: 'set', file: sites[0].file });
+  const anywhere = IDX.siteOf.get(c) || []; const sites = anywhere.filter(inReach);
+  if (sites.length) return done({ ok: true, how: 'set', file: sites[0].file });
   // prefix: a fixed start glued to a value. The rest of the name must be a string the source gives to the name that value goes by
   // (`t-${c.k}` and { k: 'who' }). A value with no name: the rest must be a whole string of that file.
-  for (const s of IDX.sites) for (const p of s.prefixes) {
+  for (const s of IDX.sites) if (s.prefixes.length && inReach(s)) for (const p of s.prefixes) {
     if (!(c.length > p.head.length + p.tail.length && c.startsWith(p.head) && c.endsWith(p.tail)) || p.head.length + p.tail.length < 2) continue;
     const rest = c.slice(p.head.length, c.length - p.tail.length);
     if (p.names.length ? p.names.some((x) => (IDX.given.get(x) || NONE).has(rest)) : IDX.fileExact.get(s.file).has(rest)) return done({ ok: true, how: 'prefix', file: s.file, note: `${c} (${p.head}\${..}${p.tail} in ${s.file})` });
   }
   // slot: a whole class from a value, beside a class the selector also names. The same rule for the value.
   for (const m of mates) for (const s of IDX.siteOf.get(m) || []) {
-    if (s.slot && (s.names.size ? [...s.names].some((x) => (IDX.given.get(x) || NONE).has(c)) : IDX.fileToks.get(s.file).has(c))) return done({ ok: true, how: 'slot', file: s.file, note: `${c} (beside ${m} in ${s.file})` });
+    if (s.slot && inReach(s) && (s.names.size ? [...s.names].some((x) => (IDX.given.get(x) || NONE).has(c)) : IDX.fileToks.get(s.file).has(c))) return done({ ok: true, how: 'slot', file: s.file, note: `${c} (beside ${m} in ${s.file})` });
   }
   // string: a class kept in a table or handed on under another name.
-  if (classy(c) && IDX.anyTok.has(c)) { const file = [...IDX.anyTok.get(c)][0]; return done({ ok: true, how: 'string', file, note: `${c} (${file})` }); }
+  const held = classy(c) ? [...(IDX.unitTok.get(c) || [])].find((u) => !REACH || REACH.units.has(u)) : null;
+  if (held) { const file = held.slice(0, held.indexOf('#')); return done({ ok: true, how: 'string', file, note: `${c} (${file})` }); }
+  // Set, and not by the code that draws this page: the tab is blind here all the same.
+  if (anywhere.length) return done({ ok: false, why: `the code that draws this page does not set it (${[...new Set(anywhere.map((x) => x.file))].slice(0, 2).join(' and ')} does)` });
   const css = IDX.css.get(c);
   return done({ ok: false, why: css ? `no component sets it (a css rule still names it: ${[...css][0]})` : IDX.anyTok.has(c) ? 'no className holds it (a plain word in some string is not enough)' : 'not in the source' });
 }
 // Is the class on that tag? Fails only when the class is seen on plain tags and never on this one.
 function tagFault(tag, classes) {
   let seen = false; const on = new Set();
-  for (const c of classes) for (const s of IDX.siteOf.get(c) || []) { seen = true; if (!s.tags) return null; if (s.tags.has(tag)) return null; for (const t of s.tags) on.add(t); }
+  for (const c of classes) for (const s of (IDX.siteOf.get(c) || []).filter(inReach)) { seen = true; if (!s.tags) return null; if (s.tags.has(tag)) return null; for (const t of s.tags) on.add(t); }
   if (!seen) return null;                                    // found by a pattern: the tag is not there to read
   return `${tag}.${classes[0]}: the class is on <${[...on].join('>, <')}> and never on <${tag}>`;
 }
@@ -472,29 +626,34 @@ function attrFault(attrs, tag) {
     if (a.value == null || x.vals.has(a.value)) return 'set';
     return x.open && IDX.fileExact.get(e.file).has(a.value) ? 'value' : null;
   };
+  let other = null;
   for (const e of new Set(attrs.flatMap((a) => IDX.attrs.get(a.name)))) {
     if (tag && e.tags && !e.tags.has(tag)) continue;
     const how = attrs.map((a) => one(e, a));
     if (how.includes(null)) continue;
+    if (!inReach(e)) { other = e.file; continue; }
     if (how.includes('value')) allow('value', `${shown} (${e.file})`);
     return null;
   }
+  if (other) return `${shown}: the code that draws this page does not set that (${other} does)`;
   return `${shown}: no element sets ${attrs.length > 1 || tag ? 'that together' : 'that value'}`;
 }
 
 // A selector, cut into the compounds it names. Each: { tag, classes, id, attrs:[{name, op, value}] }.
 function compounds(selector) {
   const out = [];
-  const read = (s) => {
+  const read = (s, not = false) => {
     // The brackets come out first: a value may hold a space, a comma or a sign that would cut the selector.
     const held = []; let rest = s.replace(/\[[^\]]*\]/g, (m) => `\u0002${held.push(m) - 1}\u0003`);
     const inner = [];
-    for (let m; (m = rest.match(/:(?:not|is|where|has)\(([^()]*)\)/));) { inner.push(m[1]); rest = rest.replace(m[0], ' '); }
+    for (let m; (m = rest.match(/:(not|is|where|has)\(([^()]*)\)/));) { inner.push(m[2]); rest = rest.replace(m[0], m[1] === 'not' && /^\.[\w-]+$/.test(m[2].trim()) ? `\u0004${m[2].trim().slice(1)}\u0005` : ' '); }
     const back = (x) => x.replace(/\u0002(\d+)\u0003/g, (_, k) => held[Number(k)]);
     for (const part of rest.split(',')) for (const piece of part.split(/\s*[>+~]\s*|\s+/)) {
       if (!piece) continue;
-      const c = { tag: null, classes: [], id: null, attrs: [], raw: back(piece) };
-      let p = back(piece);
+      const nots = [...piece.matchAll(/\u0004([\w-]+)\u0005/g)].map((m) => m[1]); const bare = piece.replace(/\u0004[\w-]+\u0005/g, '');
+      if (!bare) continue;
+      const c = { tag: null, classes: [], id: null, attrs: [], raw: back(bare), not, nots };
+      let p = back(bare);
       for (let m; (m = p.match(/\[\s*([\w:-]+)\s*(?:([*^$~|]?=)\s*(?:"([^"]*)"|'([^']*)'|([^\]]*)))?\s*\]/));) { c.attrs.push({ name: m[1], op: m[2] || null, value: m[2] ? (m[3] ?? m[4] ?? (m[5] || '').trim()) : null }); p = p.replace(m[0], ''); }
       p = p.replace(/::?[a-z-]+(\([^)]*\))?/g, '');
       const t = p.match(/^[a-zA-Z][\w-]*/); if (t) c.tag = t[0].toLowerCase();
@@ -502,7 +661,7 @@ function compounds(selector) {
       const id = p.match(/#([\w-]+)/); if (id) c.id = id[1];
       if (c.classes.length || c.id || c.attrs.length) out.push(c);
     }
-    for (const i of inner) read(back(i));
+    for (const i of inner) read(back(i), true);
   };
   read(String(selector));
   return out;
@@ -510,21 +669,43 @@ function compounds(selector) {
 const camel = (s) => s.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
 const OWN = /devbar/;                                        // the dev bar's own names, set in the folder this guard leaves out
 function selectorFaults(selector, count) {
-  const faults = [];
+  const faults = []; const mine = REACH;
   for (const c of compounds(selector)) {
+    REACH = c.not ? null : mine;                             // what :not() names is another page's block: the whole source
     for (const k of c.classes) {
       if (OWN.test(k)) continue;
       count.classes++;
       const r = classFound(k, c.classes.filter((x) => x !== k));
       if (!r.ok) faults.push({ text: `class .${k}: ${r.why}`, cls: k });
     }
+    // The classes of one compound sit on one element: each class set whole must share a className with another of
+    // them, or sit in one that is put together from parts (a slot, a glued start), where the others can come in.
+    if (!c.not && c.classes.length > 1 && c.classes.every((k) => OWN.test(k) || classFound(k, c.classes.filter((x) => x !== k)).ok)) {
+      const built = (x) => x.slot || x.prefixes.length > 0;
+      const mine = (k) => (IDX.siteOf.get(k) || []).filter(inReach);
+      for (const k of c.classes) {
+        const others = c.classes.filter((x) => x !== k); const at = mine(k);
+        if (!at.length || classFound(k, others).how !== 'set') continue;
+        count.together = (count.together || 0) + 1;
+        if (at.some((x) => built(x) || others.some((o) => x.toks.has(o))) || others.some((o) => mine(o).some(built))) continue;
+        faults.push({ text: `${c.raw}: .${k} is set (${at[0].file}), and never on an element with .${others.join(' or .')}`, cls: k });
+        break;
+      }
+    }
+    // .al-behind:not(.al-card): the class must be set on some element that does not always carry the other.
+    if (!c.not && c.nots.length) for (const k of c.classes) {
+      const at = (IDX.siteOf.get(k) || []).filter(inReach);
+      if (!at.length || at.some((x) => !c.nots.some((n) => x.always.has(n)))) continue;
+      faults.push({ text: `${c.raw}:not(.${c.nots.join('):not(.')}): .${k} is set (${at[0].file}), and only on an element that always carries .${c.nots.find((n) => at.every((x) => x.always.has(n))) || c.nots[0]}`, cls: k });
+      break;
+    }
     if (c.tag && c.classes.length && c.classes.every((k) => classFound(k, c.classes.filter((x) => x !== k)).ok)) {
       count.tags++;
       const f = tagFault(c.tag, c.classes);
       if (f) faults.push({ text: f });
-      else if (!c.classes.some((k) => (IDX.siteOf.get(k) || []).some((s) => s.tags && s.tags.has(c.tag)))) allow('tag', `${c.tag}.${c.classes[0]}`);
+      else if (!c.classes.some((k) => (IDX.siteOf.get(k) || []).some((s) => inReach(s) && s.tags && s.tags.has(c.tag)))) allow('tag', `${c.tag}.${c.classes[0]}`);
     }
-    if (c.id) { count.attrs++; if (!(IDX.attrs.get('id') || []).some((e) => e.attrs.get('id').vals.has(c.id))) faults.push({ text: `id #${c.id} is not in the source` }); }
+    if (c.id) { count.attrs++; if (!(IDX.attrs.get('id') || []).some((e) => inReach(e) && e.attrs.get('id').vals.has(c.id))) faults.push({ text: `id #${c.id} is not in the source` }); }
     const rest = [];
     for (const a of c.attrs) {
       if (OWN.test(a.name)) continue;
@@ -538,6 +719,7 @@ function selectorFaults(selector, count) {
     }
     if (rest.length) { const f = attrFault(rest, c.tag); if (f) faults.push({ text: f }); }
   }
+  REACH = mine;
   return faults;
 }
 
@@ -611,8 +793,8 @@ function readerFaults(reSrc) {
     return faults;
   }
   for (const w of wanted) {
-    const from = READER_IDS.map((r) => ({ r, m: w.id.match(r.re) })).filter((x) => x.m);
-    if (!from.length) { faults.push(`reader id ${w.shown}: no component gives its reader an id of this form`); continue; }
+    const any = READER_IDS.map((r) => ({ r, m: w.id.match(r.re) })).filter((x) => x.m); const from = any.filter((x) => inReach(x.r));
+    if (!from.length) { faults.push(any.length ? `reader id ${w.shown}: the code that draws this page gives no reader that id (${any[0].r.file} does)` : `reader id ${w.shown}: no component gives its reader an id of this form`); continue; }
     if (from.some((x) => !x.r.slots)) continue;
     // The id has a slot. A value the regex names for it must be a string or a key of the source.
     const good = from.find((x) => x.m.slice(1).every((v) => { const val = v.replace(/\u0001/g, ''); return !val || v.includes('\u0001') || IDX.exact.has(val) || IDX.keys.has(val) || IDX.anyTok.has(val); }));
@@ -658,7 +840,7 @@ function fieldFaults(sel, count) {
       count.classes++;
       const r = classFound(plain[0], plain.slice(1));
       if (!r.ok) faults.push({ text: `class .${plain[0]} of the step ${s}: ${r.why}`, cls: plain[0] });
-      else { count.tags++; const f = tagFault(tag, [plain[0]]); if (f) faults.push({ text: `step ${s}: ${f}` }); else if (!(IDX.siteOf.get(plain[0]) || []).some((x) => x.tags && x.tags.has(tag))) allow('tag', `${tag}.${plain[0]}`); }
+      else { count.tags++; const f = tagFault(tag, [plain[0]]); if (f) faults.push({ text: `step ${s}: ${f}` }); else if (!(IDX.siteOf.get(plain[0]) || []).some((x) => inReach(x) && x.tags && x.tags.has(tag))) allow('tag', `${tag}.${plain[0]}`); }
       for (const c of plain.slice(1)) if (!classFound(c, plain.filter((x) => x !== c)).ok) later.push(`${s}: .${c}`);
     }
     for (const c of cls.filter((x) => /[{#]/.test(x))) {
@@ -689,8 +871,10 @@ const cap = (list) => (VERBOSE || list.length <= 6 ? list.join(' | ') : `${list.
 // ── run ─────────────────────────────────────────────────────────────
 let pages;
 try { pages = JSON.parse(fs.readFileSync(PAGES_FILE, 'utf8')).pages; } catch (e) { console.error(`qa-schema-static: ${path.relative(REPO, PAGES_FILE)} cannot be read (${String(e.message).slice(0, 80)})`); process.exit(2); }
-const sig = { classes: 0, tags: 0, attrs: 0, names: 0, routes: 0, screens: 0, readers: 0, texts: 0 };
+const sig = { classes: 0, tags: 0, together: 0, attrs: 0, names: 0, routes: 0, screens: 0, readers: 0, texts: 0 };
 const fld = { classes: 0, tags: 0, attrs: 0, names: 0, font: 0, nopath: 0, byhand: 0 };
+const untied = [];       // pages the map ties to no file and component of the source
+const outside = [];      // fields with a piece that only code outside the page's own sets
 const lines = []; let failPages = 0; let failPieces = 0; let warnPages = 0; let warnFields = 0; let fields = 0; const laterAll = [];
 
 const tab = tabFaults(sig);
@@ -702,15 +886,19 @@ for (const p of pages) {
   NOW = 'signal';
   const t = (p.signal && p.signal.test) || null; const bad = [];
   const add = (key, list) => { for (const f of list) bad.push(`${key}: ${say(f)}`); };
+  // The page's own pieces are looked for in the code that draws it. What it names of other pages (absent, no_text)
+  // is looked for in the whole source. A page the map ties to no file and component keeps the whole source.
+  const reach = reachOf(p); if (!reach) untied.push(p.id);
+  const own = (fn) => { REACH = reach; try { return fn(); } finally { REACH = null; } };
   if (!t) bad.push('the page has no signal.test');
   else {
     if (t.hash != null && ROUTES.list) { sig.routes++; if (!ROUTES.list.includes(t.hash)) bad.push(`hash: the route ${t.hash} is not in FLOW of src/App.jsx`); }
     if (t.screen != null) { sig.screens++; if (!SCREENS.has(t.screen)) bad.push(`screen: no .jscreen element carries data-screen="${t.screen}"${screensOpen ? ' (one takes its name from a value this guard cannot read)' : ''}`); }
-    if (t.reader != null) { sig.readers++; add('reader', readerFaults(t.reader)); }
-    if (t.visible != null) add('visible', selectorFaults(t.visible, sig));
+    if (t.reader != null) { sig.readers++; add('reader', own(() => readerFaults(t.reader))); }
+    if (t.visible != null) add('visible', own(() => selectorFaults(t.visible, sig)));
     for (const s of t.absent || []) add('absent', selectorFaults(s, sig));
     for (const [key, list] of [['text', t.text ? [t.text] : []], ['no_text', t.no_text || []]]) for (const x of list) {
-      add(key, selectorFaults(x.sel, sig)); sig.texts++;
+      add(key, key === 'text' ? own(() => selectorFaults(x.sel, sig)) : selectorFaults(x.sel, sig)); sig.texts++;
       const f = textFault(x.re, p.file, p.id); if (f) bad.push(`${key}: ${f}`);
     }
     for (const key of ['guide', 'tab', 'no_tab']) if (typeof t[key] === 'string') { sig.texts++; const f = textFault(t[key], p.file, p.id); if (f) bad.push(`${key}: ${f}`); }
@@ -719,7 +907,10 @@ for (const p of pages) {
   const warn = []; NOW = 'field';
   for (const f of p.fields || []) {
     fields++;
+    // A field's path runs through the shell and the reader around the page, and through pieces a holder draws beside
+    // it, so a field keeps the whole source. How many fields the page's own code does not cover is counted, not warned.
     const r = fieldFaults(f.sel, fld);
+    QUIET = true; if (reach && !r.faults.length && own(() => fieldFaults(f.sel, { ...fld })).faults.length) outside.push(`${p.id} · ${f.field}`); QUIET = false;
     for (const x of r.later) laterAll.push(`${p.id} · ${f.field} · ${x}`);
     if (r.faults.length) { warnFields++; warn.push(`field "${f.field}": ${r.faults.map(say).join(', ')}`); }
   }
@@ -729,16 +920,19 @@ for (const p of pages) {
 for (const l of lines.filter((x) => x.startsWith('FAIL'))) console.log(l);
 for (const l of lines.filter((x) => x.startsWith('warn'))) console.log(l);
 for (const [x] of used.elsewhere || []) console.log(`note ${x}`);
+if (untied.length) console.log(`warn ${untied.length} pages are tied to no file and component of the source, and are held against the whole source, where a rename in one file can pass: ${untied.join(', ')}. Correct the file and the component of each page in Reading/Database/datamap/pages.json, then run node tools/build-data-var-map.mjs.`);
 if (VERBOSE) {
+  console.log(`\nFields with a piece of their path that the code of their page does not set, and other code does (${outside.length}). Not warned about:`);
+  for (const x of outside) console.log(`  ${x}`);
   console.log(`\nLater classes of a step that are not set as written (${laterAll.length}). The tab finds these fields by its looser try:`);
   for (const x of laterAll) console.log(`  ${x}`);
   for (const [k, v] of Object.entries(used)) { console.log(`\nPassed by the pattern "${k}" (${v.size}):`); for (const [x, where] of v) console.log(`  ${x}  [${[...where].join(', ')}]`); }
 }
 const inSignal = (v) => [...v.values()].filter((w) => w.has('signal')).length;
 const byPattern = Object.entries(used).map(([k, v]) => `${k} ${v.size} (${inSignal(v)} in a signal)`).join(', ') || 'none';
-const sigN = sig.classes + sig.tags + sig.attrs + sig.names + sig.routes + sig.screens + sig.readers + sig.texts;
+const sigN = sig.classes + sig.tags + sig.together + sig.attrs + sig.names + sig.routes + sig.screens + sig.readers + sig.texts;
 const fldN = fld.classes + fld.tags + fld.attrs;
-console.log(`${lines.length ? '\n' : ''}SCHEMA STATIC ${failPieces ? 'FAIL' : 'PASS'}: ${pages.length} pages. Signals: ${sigN} pieces read (${sig.classes} classes, ${sig.tags} tags with a class, ${sig.attrs} attributes, ${sig.routes} routes, ${sig.screens} screens, ${sig.readers} reader ids, ${sig.texts} texts, ${sig.names} window names), ${failPieces} missing on ${failPages} pages. `
-  + `Fields: ${fields} (${fld.nopath} with no path, ${fld.byhand} written by hand), ${fldN} pieces read, ${warnFields} fields with a missing piece on ${warnPages} pages (warnings). ${laterAll.length} later classes not set as written, not warned about. `
+console.log(`${lines.length ? '\n' : ''}SCHEMA STATIC ${failPieces ? 'FAIL' : 'PASS'}: ${pages.length} pages. Signals: ${sigN} pieces read (${sig.classes} classes, ${sig.tags} tags with a class, ${sig.together} classes that must sit together, ${sig.attrs} attributes, ${sig.routes} routes, ${sig.screens} screens, ${sig.readers} reader ids, ${sig.texts} texts, ${sig.names} window names), ${failPieces} missing on ${failPages} pages. ${pages.length - untied.length} pages held against the code that draws them, ${untied.length} against the whole source. `
+  + `Fields: ${fields} (${fld.nopath} with no path, ${fld.byhand} written by hand), ${fldN} pieces read, ${warnFields} fields with a missing piece on ${warnPages} pages (warnings). ${laterAll.length} later classes not set as written and ${outside.length} fields the page's own code does not cover, not warned about. `
   + `Passed by a pattern: ${byPattern}. ${IDX.sites.length} places that set a class in ${AST.size} files, ${ROUTES.list ? ROUTES.list.length : 0} routes, ${SCREENS.size} screens, ${READER_IDS.length} reader ids. ${((Date.now() - T0) / 1000).toFixed(1)}s.`);
 process.exit(failPieces ? 1 : 0);
