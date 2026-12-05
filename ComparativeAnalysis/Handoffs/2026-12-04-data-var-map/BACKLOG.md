@@ -180,3 +180,5 @@ Recorded as they came back, in the owner's own choice of option or own words.
 | B24 | The rules for the BaZi reader work their examples on invented charts. The golden chart stays as it is inside the house (Q23) | todo |
 | F17 | The Mentor's privacy notice on the dev link (Q24) | todo, dev-link fixes batch 2 |
 | B11 | The 76 rows into REA_01 (Q26) | todo, after B10 and B16 |
+
+The owner, 00:28 UTC, 5 December, on the director's reading of Q23 (the golden chart stays as it is inside the house, and the document for the outside BaZi reader works its examples on invented charts): "Approved". The director takes this as approval of that reading and of the hand-offs listed with it, and of nothing else.

@@ -1,0 +1,79 @@
+before: 335 files   after: 334 files
+gone: 1  assets/DevBar-CMbLVTVb.js
+new: 0  
+same name and same bytes: 310
+renamed (the hash in the name changed): 22
+same name, other bytes: 2  index.html, sw.js
+
+every file that changed its name or its bytes, with the names of chunks taken out:
+  OTHER CODE  assets/AIConsultantScreen-D610Sos7.js  ->  assets/AIConsultantScreen-CwIvPUns.js   (12873 -> 12873 bytes)
+  OTHER CODE  assets/AlmanacViews-2fCC3Wi0.js  ->  assets/AlmanacViews-JGZOVU0W.js   (58605 -> 58607 bytes)
+  OTHER CODE  assets/BackBar-C6IEdiU6.js  ->  assets/BackBar-Tx5h4038.js   (515 -> 515 bytes)
+  OTHER CODE  assets/ChartResonanceScreen-Lkp54Yqn.js  ->  assets/ChartResonanceScreen-DyiQ0eBN.js   (7325 -> 7325 bytes)
+  OTHER CODE  assets/CodexScreen-BvKGjNij.js  ->  assets/CodexScreen-CIqD5YZ6.js   (9526 -> 9526 bytes)
+  OTHER CODE  assets/CompatFriendFlow-xp6FN6bS.js  ->  assets/CompatFriendFlow-C-tf1sVo.js   (23421 -> 23418 bytes)
+  OTHER CODE  assets/DayPage-C2lLLNYo.js  ->  assets/DayPage-B2r328xh.js   (5663 -> 5663 bytes)
+  OTHER CODE  assets/ElementalDrawScreen-B9SUwzTj.js  ->  assets/ElementalDrawScreen-Dck4xUoA.js   (7714 -> 7714 bytes)
+  OTHER CODE  assets/EnergyManualScreen-Dfo3NdTt.js  ->  assets/EnergyManualScreen-BINX0DQq.js   (7544 -> 7544 bytes)
+  OTHER CODE  assets/HorizonHeader-Cm6AP5qY.js  ->  assets/HorizonHeader-BHBelnR8.js   (3903 -> 3903 bytes)
+  OTHER CODE  assets/MonthPage-CQn8sEN6.js  ->  assets/MonthPage-Du7M8g8t.js   (6318 -> 6318 bytes)
+  OTHER CODE  assets/ReadingDayMasterScreen-CB1z3GGp.js  ->  assets/ReadingDayMasterScreen-DzoHaOm9.js   (12072 -> 12072 bytes)
+  OTHER CODE  assets/ReadingPillarChartScreen-4Ot3eVe0.js  ->  assets/ReadingPillarChartScreen-CQbFstad.js   (6020 -> 6020 bytes)
+  OTHER CODE  assets/SelfReportScreen-uCXAL-zc.js  ->  assets/SelfReportScreen-C8OeHHL_.js   (12279 -> 12284 bytes)
+  OTHER CODE  assets/YearPage-CVdaoWvY.js  ->  assets/YearPage-BscMw4wA.js   (4545 -> 4545 bytes)
+  OTHER CODE  assets/appCore-qWTygL6U.js  ->  assets/appCore-DYjiqG7R.js   (315334 -> 315330 bytes)
+  OTHER CODE  assets/index-BbVR8IKP.js  ->  assets/index-nSUolYsr.js   (703101 -> 702867 bytes)
+  OTHER CODE  assets/journeyDefs-CiF4Ufom.js  ->  assets/journeyDefs-BcoXSITI.js   (18936 -> 18936 bytes)
+  OTHER CODE  assets/paperPage-C1SlbTnN.js  ->  assets/paperPage-sGOTvM5X.js   (16298 -> 16298 bytes)
+  same code   assets/pillars-DgdsBUhu.js  ->  assets/pillars-Dg1A11W8.js
+  OTHER CODE  assets/readingResolve-CLJHvgNz.js  ->  assets/readingResolve-BbmrK8aQ.js   (41138 -> 41138 bytes)
+  OTHER CODE  assets/useReading-DzWs5NgD.js  ->  assets/useReading-DVpo1zMh.js   (2015 -> 2015 bytes)
+  same code   index.html  ->  index.html
+  OTHER CODE  sw.js  ->  sw.js   (4333 -> 4333 bytes)
+
+2 of 24 changed files hold the same code but for chunk names. 22 hold other code: assets/AIConsultantScreen.js, assets/AlmanacViews.js, assets/BackBar.js, assets/ChartResonanceScreen.js, assets/CodexScreen.js, assets/CompatFriendFlow.js, assets/DayPage.js, assets/ElementalDrawScreen.js, assets/EnergyManualScreen.js, assets/HorizonHeader.js, assets/MonthPage.js, assets/ReadingDayMasterScreen.js, assets/ReadingPillarChartScreen.js, assets/SelfReportScreen.js, assets/YearPage.js, assets/appCore.js, assets/index.js, assets/journeyDefs.js, assets/paperPage.js, assets/readingResolve.js, assets/useReading.js, sw.js
+
+--- what changed in assets/AIConsultantScreen.js (names of chunks taken out) ---
+  replace: before 's d,p as f,r as p,u as m}from"./tokens.js";import{' [['Ct']]  after [['U']]
+  replace: before ' f,r as p,u as m}from"./tokens.js";import{Ct as h,' [['S']]  after [['_']]
+  replace: before 'p,u as m}from"./tokens.js";import{Ct as h,St as g,' [['W']]  after [['bt']]
+  replace: before 'm}from"./tokens.js";import{Ct as h,St as g,W as _,' [['b']]  after [['d']]
+  replace: before '/tokens.js";import{Ct as h,St as g,W as _,bt as v,' [['d']]  after [['f']]
+  replace: before 'js";import{Ct as h,St as g,W as _,bt as v,dt as y,' [['f']]  after [['m']]
+  replace: before 'rt{Ct as h,St as g,W as _,bt as v,dt as y,ft as b,' [['h']]  after [['n']]
+  replace: before ' h,St as g,W as _,bt as v,dt as y,ft as b,ht as x,' [['m']]  after [['p']]
+  replace: before ' g,W as _,bt as v,dt as y,ft as b,ht as x,mt as S,' [['p']]  after [['u']]
+  replace: before '_,bt as v,dt as y,ft as b,ht as x,mt as S,pt as C,' [['r']]  after [['y']]
+  replace: before 's";import{t as N}from"./HorizonHeader.js";var P=e(' [['h']]  after [['_']]
+  replace: before 'ents||null,today:(()=>{let e=new Date;return{date:' [['g']]  after [['w']]
+  replace: before '.stemTenGod?.zh)}:null},yearFlow:(()=>{try{return ' [['g']]  after [['w']]
+  replace: before ':r(t[n-1]),current:r(t[n]),next:r(t[n+1])}})(),...' [['v']]  after [['g']]
+  replace: before 'n]&&(e[t]={persona:I(n),...k[n]})}return e})(),...' [['v']]  after [['g']]
+  replace: before 'eturn null}})()}}};return JSON.stringify(u)}var B=' [['C']]  after [['y']]
+  replace: before 'null}})()}}};return JSON.stringify(u)}var B=C(),V=' [['x']]  after [['b']]
+  replace: before 'nction X({onBack:e}){let{chart:t,hasSelfReport:n}=' [['y']]  after [['C']]
+  replace: before 'ack:e}){let{chart:t,hasSelfReport:n}=y(),{user:r}=' [['b']]  after [['v']]
+  replace: before 'eport:n}=y(),{user:r}=b(),i=(0,P.useMemo)(()=>n&&!' [['v']]  after [['g']]
+  replace: before 'n]),a=n&&!!i,o=(0,P.useMemo)(()=>z(t,i),[t,i]),[u,' [['h']]  after [['_']]
+  replace: before 'eMemo)(()=>z(t,i),[t,i]),[u,h]=(0,P.useState)(U),[' [['g']]  after [['y']]
+  replace: before 'emo)(()=>z(t,i),[t,i]),[u,h]=(0,P.useState)(U),[g,' [['x']]  after [['b']]
+  replace: before ',[u,h]=(0,P.useState)(U),[g,x]=(0,P.useState)(!1),' [['C']]  after [['w']]
+  replace: before 'u,h]=(0,P.useState)(U),[g,x]=(0,P.useState)(!1),C=' [['v']]  after [['g']]
+  replace: before "hart says. Tell me what's actually on your mind.${" [['w']]  after [['x']]
+  replace: before '}]),O(``))},55)};(0,P.useEffect)(()=>(T.length||L(' [['C']]  after [['w']]
+  replace: before '},[T,D]);let R=async()=>{let e=k.trim();if(!e||D||' [['g']]  after [['y']]
+  replace: before 'turn;let t=[...T,{role:`user`,text:e}];E(t),A(``),' [['x']]  after [['b']]
+  replace: before 'on(),n=e?.session?.access_token;if(!n){O(``),L(`${' [['w']]  after [['x']]
+  replace: before 'ch(()=>({}));O(``),L(e.error===`advisor required`?' [['w']]  after [['x']]
+  replace: before 'e.error===`advisor required`?w.locked:e.error||`${' [['w']]  after [['x']]
+  replace: before 'ole:`consultant`,text:c}]),O(``)}catch{O(``),L(`${' [['w']]  after [['x']]
+  replace: before 'ily unavailable. Try again in a moment.`)}finally{' [['x']]  after [['b']]
+  replace: before ':`122,94,154`,ruleColor:`rgb(112,86,144)`,eyebrow:' [['w']]  after [['x']]
+  replace: before 'leColor:`rgb(112,86,144)`,eyebrow:w.eyebrow,title:' [['w']]  after [['x']]
+  replace: before 'x`,alignItems:`center`,gap:5},children:[(0,B.jsx)(' [['_']]  after [['h']]
+  replace: before 'r:`#4A433B`,marginTop:4,lineHeight:1.5},children:(' [['v']]  after [['g']]
+  replace: before '✓ Full chart`,`✓ Energy Manual`,a?`✓ Self-Report`:' [['w']]  after [['x']]
+  replace: before '{type:`button`,onClick:R,disabled:!k.trim()||!!D||' [['g']]  after [['y']]
+  ... more
+
+--- what changed in assets/AlmanacViews.js (names of chunks taken out) ---
